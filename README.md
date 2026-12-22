@@ -4,6 +4,8 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
+> **v1.7 新增**：词库扩充到 **6,021 词**（基础 3,036 + 增补 2,985，新增日常主题词与进阶学术/科学/社会词汇；S6 从 8 词增至 361 词），复核队列扩展到 600 条。新增增补词使 IPA 覆盖 98.0%、词性 88.9%、语域 51.5%、具象度 88.5%，仍有 118 个词缺 IPA、463 个低置信度词，全部词条仍未人工复核。
+>
 > **v1.6 新增**：词库 v1.1 质量完善——加入原创常见词词性白名单（修正 `bed/garden/family/red/get` 等形态规则误判，词性覆盖 87.1%→100%，具象度覆盖 87.1%→99.4%），并生成 400 条优先人工复核队列 `reports/lexicon_v1/review_queue.tsv`。语域仍保守弃权、`opacity` 仍留空，全部词条仍未人工复核。
 >
 > **v1.5 新增**：原创轻量分级词库 v1——从自拟的 3,036 个候选词生成 `data/cijie_lexicon.tsv`（附 IPA、自动词性/语域/具象度、CGF-1.4 阶段、CJI、Monte Carlo 区间、校准阶别概率与复核状态），并新增 `python -m cijie check-graded-lexicon` 质检入口。词库为**自动辅助未复核版**（`review_status=auto_assisted_unreviewed`），不是人工词典，也不是教材同步词表；详见 [`docs/LEXICON.md`](docs/LEXICON.md)。
@@ -181,7 +183,7 @@ python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate 
 
 ## 分级词库 v1（轻量自动标注版）
 
-仓库内置一份**原创选词**的轻量分级词库：`data/cijie_lexicon.tsv`（3,036 词，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, pos, register, concreteness, opacity, zipf, stage_code, cji, cji_low, cji_high, stage_probability, confidence, evidence_ratio, review_status` 等。选词由项目自拟，未复制教材词表、词典释义、考纲或商业词库；IPA 由 CMUdict 经 `eng-to-ipa` 转写并致谢 CMU，词频仅用 `wordfreq==3.1.1` 数值特征。
+仓库内置一份**原创选词**的分级词库：`data/cijie_lexicon.tsv`（**6,021 词**，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, pos, register, concreteness, opacity, zipf, stage_code, cji, cji_low, cji_high, stage_probability, confidence, evidence_ratio, review_status` 等。选词由项目自拟，未复制教材词表、词典释义、考纲或商业词库；IPA 由 CMUdict 经 `eng-to-ipa` 转写并致谢 CMU，词频仅用 `wordfreq==3.1.1` 数值特征。
 
 ```powershell
 # 质检（列、重复、字符、阶段、置信度、数值范围）
@@ -191,7 +193,7 @@ python -m cijie check-graded-lexicon data/cijie_lexicon.tsv --json
 python scripts/build_lexicon.py --src-dir data/lexicon_src --out data/cijie_lexicon.tsv --summary reports/lexicon_v1/summary.json --samples 300 --seed 42
 ```
 
-**重要边界**：这是自动辅助词库，不是精校词典。`pos` 采用原创常见词白名单 + 形态规则（本候选集覆盖 100%，但只给一个首要词性），`register` 覆盖率 68.0%，`concreteness` 为粗估，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布偏基础（S1–S3 占 89.0%，S6 仅 8 词）。已生成 400 条优先复核队列 `reports/lexicon_v1/review_queue.tsv`，应按队列逐词人工核对后再标记为已复核。完整字段、覆盖率、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
+**重要边界**：这是自动辅助词库，不是精校词典。`pos` 采用原创常见词白名单 + 形态规则（整体覆盖 88.9%，只给一个首要词性），`register` 覆盖率 51.5%，`concreteness` 为粗估，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布 S1–S3 占 68.3%，S6 仅 361 词。已生成 600 条优先复核队列 `reports/lexicon_v1/review_queue.tsv`，应按队列逐词人工核对后再标记为已复核。完整字段、覆盖率、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
 
 ## 校准、验证与心理测量工具
 
@@ -290,8 +292,8 @@ cijie-grading/
 ├── data/
 │   ├── anchor_lexicon.tsv       150 词原创锚点词表（开发/校准用）
 │   ├── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2–v1.4 复评）
-│   ├── cijie_lexicon.tsv        3,036 词原创轻量分级词库 v1（自动标注辅助版）
-│   └── lexicon_src/             原创候选词源（part1–part5.txt）
+│   ├── cijie_lexicon.tsv        6,021 词原创分级词库（自动标注辅助版）
+│   └── lexicon_src/             原创候选词源（part1–part16.txt）
 ├── docs/
 │   ├── ALGORITHM.md             算法规范与公式（CGF-1.4）
 │   ├── LEXICON.md               分级词库 v1：字段、覆盖、已知局限与许可

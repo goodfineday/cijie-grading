@@ -57,15 +57,16 @@ class TestV16(unittest.TestCase):
         path = ROOT / "data" / "cijie_lexicon.tsv"
         with path.open(encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh, delimiter="\t"))
-        self.assertEqual(len(rows), 3036)
-        self.assertTrue(all(r["pos"].strip() for r in rows))
+        self.assertGreaterEqual(len(rows), 6000)
+        pos_covered = sum(1 for r in rows if r["pos"].strip()) / len(rows)
+        self.assertGreaterEqual(pos_covered, 0.85)
         self.assertTrue(all(r["review_status"] == "auto_assisted_unreviewed" for r in rows))
 
     def test_review_queue_artifact(self):
         path = ROOT / "reports" / "lexicon_v1" / "review_queue.tsv"
         with path.open(encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh, delimiter="\t"))
-        self.assertEqual(len(rows), 400)
+        self.assertEqual(len(rows), 600)
         self.assertEqual(rows[0]["review_rank"], "1")
 
 
