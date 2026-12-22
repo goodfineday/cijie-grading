@@ -85,7 +85,7 @@ class TestGradeAlignment(unittest.TestCase):
 
     def test_default_quotas_match_declared_total(self):
         self.assertEqual(len(GRADE_BANDS), 7)
-        self.assertEqual(sum(DEFAULT_GRADE_QUOTAS.values()), 15312)
+        self.assertEqual(sum(DEFAULT_GRADE_QUOTAS.values()), 15745)
 
 
 class TestL2Profile(unittest.TestCase):
@@ -179,7 +179,7 @@ class TestCliAndProvenance(unittest.TestCase):
         report = audit_lexicon(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertTrue(report["ok"])
         self.assertEqual(report["content_license"], CONTENT_LICENSE)
-        self.assertEqual(report["n_rows"], 15312)
+        self.assertEqual(report["n_rows"], 15745)
         self.assertIn("grade_counts", report)
         self.assertFalse(any("espeak_ng_ipa" in w for w in report["warnings"]))
         self.assertIn("misaki_lexicon_ipa", report["ipa_sources"])

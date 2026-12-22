@@ -1,0 +1,315 @@
+{
+  "framework": "CGM-PASSAGES-1.0",
+  "content_license": "CiJie-Original-Content-1.0",
+  "originality": "全部短文、对话与听力脚本均为本项目独立创作；不对应任何教材单元、课文或角色。",
+  "grade_note": "G1–G6 是原创文本复杂度梯度（篇幅、句式与话题），不是词级 CJI 的严格等距；词级平均 CJI 仅温和上升，语法复杂度不由 CJI 单独测量。",
+  "n_texts": 18,
+  "items": [
+    {
+      "id": "g1_garden_window",
+      "grade_band": "G1",
+      "kind": "passage",
+      "title": "The Garden Window",
+      "theme": "nature",
+      "file": "G1/passage_garden_window.md",
+      "stats": {
+        "word_tokens": 56,
+        "unique_words": 39,
+        "lexicon_coverage": 0.9464,
+        "mean_cji_covered": 31.36,
+        "unmatched_words": [
+          "mina"
+        ]
+      }
+    },
+    {
+      "id": "g1_new_pencil",
+      "grade_band": "G1",
+      "kind": "dialogue",
+      "title": "A New Pencil",
+      "theme": "school",
+      "file": "G1/dialogue_new_pencil.md",
+      "stats": {
+        "word_tokens": 65,
+        "unique_words": 41,
+        "lexicon_coverage": 0.8769,
+        "mean_cji_covered": 30.56,
+        "unmatched_words": [
+          "kai",
+          "nora"
+        ]
+      }
+    },
+    {
+      "id": "g1_morning_sounds",
+      "grade_band": "G1",
+      "kind": "listening",
+      "title": "Morning Sounds",
+      "theme": "daily",
+      "file": "G1/listening_morning_sounds.md",
+      "stats": {
+        "word_tokens": 54,
+        "unique_words": 44,
+        "lexicon_coverage": 1.0,
+        "mean_cji_covered": 30.96,
+        "unmatched_words": []
+      }
+    },
+    {
+      "id": "g2_library_map",
+      "grade_band": "G2",
+      "kind": "passage",
+      "title": "The Library Map",
+      "theme": "school",
+      "file": "G2/passage_library_map.md",
+      "stats": {
+        "word_tokens": 68,
+        "unique_words": 48,
+        "lexicon_coverage": 0.9559,
+        "mean_cji_covered": 31.69,
+        "unmatched_words": [
+          "toby"
+        ]
+      }
+    },
+    {
+      "id": "g2_lost_umbrella",
+      "grade_band": "G2",
+      "kind": "dialogue",
+      "title": "The Lost Umbrella",
+      "theme": "school",
+      "file": "G2/dialogue_lost_umbrella.md",
+      "stats": {
+        "word_tokens": 74,
+        "unique_words": 49,
+        "lexicon_coverage": 0.8919,
+        "mean_cji_covered": 31.51,
+        "unmatched_words": [
+          "lina",
+          "sam"
+        ]
+      }
+    },
+    {
+      "id": "g2_weekend_market",
+      "grade_band": "G2",
+      "kind": "listening",
+      "title": "Weekend Market",
+      "theme": "food",
+      "file": "G2/listening_weekend_market.md",
+      "stats": {
+        "word_tokens": 62,
+        "unique_words": 45,
+        "lexicon_coverage": 0.9194,
+        "mean_cji_covered": 32.49,
+        "unmatched_words": [
+          "loaf",
+          "mia",
+          "o'clock"
+        ]
+      }
+    },
+    {
+      "id": "g3_science_fair_boat",
+      "grade_band": "G3",
+      "kind": "passage",
+      "title": "The Science Fair Boat",
+      "theme": "science",
+      "file": "G3/passage_science_fair_boat.md",
+      "stats": {
+        "word_tokens": 78,
+        "unique_words": 52,
+        "lexicon_coverage": 0.9487,
+        "mean_cji_covered": 31.84,
+        "unmatched_words": [
+          "hull",
+          "nora"
+        ]
+      }
+    },
+    {
+      "id": "g3_balcony_bird",
+      "grade_band": "G3",
+      "kind": "dialogue",
+      "title": "A Bird on the Balcony",
+      "theme": "animals",
+      "file": "G3/dialogue_balcony_bird.md",
+      "stats": {
+        "word_tokens": 78,
+        "unique_words": 53,
+        "lexicon_coverage": 0.9487,
+        "mean_cji_covered": 31.64,
+        "unmatched_words": [
+          "kai"
+        ]
+      }
+    },
+    {
+      "id": "g3_school_concert",
+      "grade_band": "G3",
+      "kind": "listening",
+      "title": "The School Concert",
+      "theme": "music",
+      "file": "G3/listening_school_concert.md",
+      "stats": {
+        "word_tokens": 59,
+        "unique_words": 43,
+        "lexicon_coverage": 0.9831,
+        "mean_cji_covered": 32.26,
+        "unmatched_words": [
+          "o'clock"
+        ]
+      }
+    },
+    {
+      "id": "g4_bridge_repair",
+      "grade_band": "G4",
+      "kind": "passage",
+      "title": "The Bridge Repair",
+      "theme": "society",
+      "file": "G4/passage_bridge_repair.md",
+      "stats": {
+        "word_tokens": 82,
+        "unique_words": 66,
+        "lexicon_coverage": 1.0,
+        "mean_cji_covered": 34.52,
+        "unmatched_words": []
+      }
+    },
+    {
+      "id": "g4_repair_cafe",
+      "grade_band": "G4",
+      "kind": "dialogue",
+      "title": "The Repair Café",
+      "theme": "community",
+      "file": "G4/dialogue_repair_cafe.md",
+      "stats": {
+        "word_tokens": 85,
+        "unique_words": 59,
+        "lexicon_coverage": 0.9529,
+        "mean_cji_covered": 33.14,
+        "unmatched_words": [
+          "ben"
+        ]
+      }
+    },
+    {
+      "id": "g4_weather_warning",
+      "grade_band": "G4",
+      "kind": "listening",
+      "title": "A Weather Warning",
+      "theme": "weather",
+      "file": "G4/listening_weather_warning.md",
+      "stats": {
+        "word_tokens": 69,
+        "unique_words": 55,
+        "lexicon_coverage": 0.9855,
+        "mean_cji_covered": 31.81,
+        "unmatched_words": [
+          "flashlight"
+        ]
+      }
+    },
+    {
+      "id": "g5_tide_pool_survey",
+      "grade_band": "G5",
+      "kind": "passage",
+      "title": "The Tide Pool Survey",
+      "theme": "environment",
+      "file": "G5/passage_tide_pool_survey.md",
+      "stats": {
+        "word_tokens": 80,
+        "unique_words": 65,
+        "lexicon_coverage": 0.975,
+        "mean_cji_covered": 33.69,
+        "unmatched_words": [
+          "rocky",
+          "waterproof"
+        ]
+      }
+    },
+    {
+      "id": "g5_choosing_project",
+      "grade_band": "G5",
+      "kind": "dialogue",
+      "title": "Choosing a Project",
+      "theme": "science",
+      "file": "G5/dialogue_choosing_project.md",
+      "stats": {
+        "word_tokens": 96,
+        "unique_words": 66,
+        "lexicon_coverage": 0.9167,
+        "mean_cji_covered": 32.15,
+        "unmatched_words": [
+          "checklist",
+          "leo",
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "g5_museum_night",
+      "grade_band": "G5",
+      "kind": "listening",
+      "title": "The Museum Night",
+      "theme": "arts",
+      "file": "G5/listening_museum_night.md",
+      "stats": {
+        "word_tokens": 73,
+        "unique_words": 55,
+        "lexicon_coverage": 0.9863,
+        "mean_cji_covered": 32.09,
+        "unmatched_words": [
+          "planetarium"
+        ]
+      }
+    },
+    {
+      "id": "g6_seed_library",
+      "grade_band": "G6",
+      "kind": "passage",
+      "title": "The Seed Library",
+      "theme": "community",
+      "file": "G6/passage_seed_library.md",
+      "stats": {
+        "word_tokens": 91,
+        "unique_words": 72,
+        "lexicon_coverage": 0.989,
+        "mean_cji_covered": 34.7,
+        "unmatched_words": [
+          "growers"
+        ]
+      }
+    },
+    {
+      "id": "g6_garden_interview",
+      "grade_band": "G6",
+      "kind": "dialogue",
+      "title": "The Garden Internship Interview",
+      "theme": "work",
+      "file": "G6/dialogue_garden_interview.md",
+      "stats": {
+        "word_tokens": 94,
+        "unique_words": 70,
+        "lexicon_coverage": 1.0,
+        "mean_cji_covered": 34.33,
+        "unmatched_words": []
+      }
+    },
+    {
+      "id": "g6_council_meeting",
+      "grade_band": "G6",
+      "kind": "listening",
+      "title": "The Council Meeting",
+      "theme": "society",
+      "file": "G6/listening_council_meeting.md",
+      "stats": {
+        "word_tokens": 89,
+        "unique_words": 66,
+        "lexicon_coverage": 1.0,
+        "mean_cji_covered": 33.67,
+        "unmatched_words": []
+      }
+    }
+  ]
+}

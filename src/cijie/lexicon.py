@@ -118,7 +118,7 @@ def validate_lexicon_file(path: str) -> Dict[str, object]:
             errors.append(f"缺少列：{missing}")
         raw_rows = list(reader)
     valid_stages = {"S1", "S2", "S3", "S4", "S5", "S6"}
-    allowed_pos = {"noun", "verb", "adj", "adv", "prep", "conj", "pron", "det", "aux", "modal", "art", "num", "phrase", "idiom"}
+    allowed_pos = {"noun", "verb", "adj", "adv", "prep", "conj", "pron", "det", "aux", "modal", "art", "num", "interj", "phrase", "idiom"}
     allowed_reg = {"everyday", "school", "formal", "academic", "daily", "core"}
     seen: Dict[str, int] = {}
     stage_counts: Dict[str, int] = {}
@@ -210,7 +210,7 @@ def validate_graded_lexicon(path: str) -> Dict[str, object]:
     valid_stages = {"S1", "S2", "S3", "S4", "S5", "S6"}
     allowed_pos = {
         "noun", "verb", "adj", "adv", "prep", "conj", "pron", "det",
-        "aux", "modal", "art", "num", "phrase", "idiom",
+        "aux", "modal", "art", "num", "interj", "phrase", "idiom",
     }
     allowed_reg = {"everyday", "school", "formal", "academic", "daily", "core"}
     seen: Dict[str, int] = {}

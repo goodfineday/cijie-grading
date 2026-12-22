@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.16.0
+version: 1.17.0
 date-released: "2026-12-22"
 license: MIT
 authors:
@@ -28,5 +28,7 @@ abstract: >-
   original-content license, real-human L2 age-of-acquisition external criterion
   validation (Wang & Chen, 2020, CC BY 4.0, aggregate statistics only),
   build-time Misaki-referenced plus original-rule G2P without eSpeak,
-  full G1 original gloss/example coverage (501 original entries), 41 themes,
+  full G1 original gloss/example coverage (678 original entries), 41 themes,
+  15,745-word original graded lexicon with deep-audit fixes (G1 POS review,
+  calendar/nationality/country facts, comparative/superlative lemmatization),
   and 18 original graded passages/dialogues/listening scripts.

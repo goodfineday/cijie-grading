@@ -177,9 +177,10 @@ CORE_ENTRIES += [
 ]
 
 from .core_content_g1 import G1_ENTRIES
+from .core_content_g1_plus import G1_PLUS_ENTRIES
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
-for _w, _meaning, _example in G1_ENTRIES:
+for _w, _meaning, _example in list(G1_ENTRIES) + list(G1_PLUS_ENTRIES):
     if _w not in _existing_words:
         CORE_ENTRIES.append(
             {

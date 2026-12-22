@@ -10,6 +10,8 @@ from typing import List, Tuple
 
 _G1_TSV = """
 a\t一个（用于辅音音素开头的词前）\tA red boat rested by the lake.
+go\t去；走；进行\tWe go to the park after school on Fridays.
+ten\t十\tTen small lanterns hung along the garden path.
 act\t行动；行为；表演\tOne small act of kindness changed her morning.
 action\t行动；动作\tThe team made a plan and put it into action.
 ago\t以前\tWe moved to this town two years ago.

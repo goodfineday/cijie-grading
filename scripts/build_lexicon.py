@@ -35,6 +35,12 @@ from cijie.scoring import analyze, estimate_uncertainty
 from cijie.senses_phrases import content_seed_summary
 from cijie.themes import theme_counts
 
+# 极少数 CMU 词典返回了逐字母读法/展开读法，按常用词典读法人工校正。
+MANUAL_IPA_OVERRIDES = {
+    "cod": "kɑd",
+    "tv": "ˌtiˈvi",
+}
+
 COLUMNS = [
     "word",
     "ipa",
@@ -70,6 +76,8 @@ COLUMNS = [
     "theme",
     "content_flag",
     "lemma_id",
+    "syllable_count",
+    "phoneme_count",
 ]
 
 
@@ -232,7 +240,10 @@ def build_lexicon(
     for word in words:
         zipf = float(zipf_frequency(word, "en"))
         ipa_source = ""
-        if word in cmu_ipa:
+        if word in MANUAL_IPA_OVERRIDES:
+            ipa = MANUAL_IPA_OVERRIDES[word]
+            ipa_source = "cijie_rule_ipa"
+        elif word in cmu_ipa:
             ipa = cmu_ipa[word]
             ipa_source = "cmudict_ipa"
         elif word in cmu_variant:
@@ -277,6 +288,9 @@ def build_lexicon(
             calibrate_probabilities=True,
         )
         stage = res["stage"]
+        p_detail = res.get("dimensions", {}).get("P", {}).get("detail", {})
+        syllable_count = p_detail.get("syllables")
+        phoneme_count = p_detail.get("phoneme_count")
         stage_counts[stage["code"]] += 1
         confidence_counts[res["confidence"]] += 1
         cji_values.append(float(res["cji"]))
@@ -313,6 +327,8 @@ def build_lexicon(
                     if word in CURATED_WORDS
                     else "auto_assisted_unreviewed"
                 ),
+                "syllable_count": "" if syllable_count is None else str(syllable_count),
+                "phoneme_count": "" if phoneme_count is None else str(phoneme_count),
             }
         )
 
@@ -326,6 +342,12 @@ def build_lexicon(
         "samples": samples,
         "seed": seed,
         "ipa_coverage": round(ipa_available / n, 4) if n else 0.0,
+        "syllable_count_mean": round(
+            sum(int(r["syllable_count"]) for r in rows if r["syllable_count"] != "") / n, 2
+        ) if n else None,
+        "phoneme_count_mean": round(
+            sum(int(r["phoneme_count"]) for r in rows if r["phoneme_count"] != "") / n, 2
+        ) if n else None,
         "ipa_cmudict_count": sum(1 for r in rows if r["ipa_source"] == "cmudict_ipa"),
         "ipa_cmudict_spelling_variant_count": ipa_variant,
         "ipa_misaki_count": sum(1 for r in rows if r["ipa_source"] == "misaki_lexicon_ipa"),

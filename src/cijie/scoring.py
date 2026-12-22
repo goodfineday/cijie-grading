@@ -39,7 +39,7 @@ REGISTER_SCORES: Dict[str, float] = {
 
 POS_SCORES: Dict[str, float] = {
     "prep": 0.20, "conj": 0.20, "pron": 0.20, "det": 0.20, "aux": 0.20,
-    "modal": 0.20, "art": 0.20, "num": 0.25,
+    "modal": 0.20, "art": 0.20, "num": 0.25, "interj": 0.15,
     "noun": 0.30, "n": 0.30,
     "adj": 0.45, "adjective": 0.45,
     "verb": 0.50, "v": 0.50,

@@ -14,13 +14,13 @@ IRREGULAR_LEMMAS = {
     "am": "be", "is": "be", "are": "be", "was": "be", "were": "be", "been": "be", "being": "be",
     "has": "have", "had": "have", "having": "have",
     "does": "do", "did": "do", "done": "do", "doing": "do",
-    # 高频不规则名词
+    # 高频不规则名词复数
     "children": "child", "people": "person", "men": "man", "women": "woman",
     "mice": "mouse", "geese": "goose", "feet": "foot", "teeth": "tooth",
     "oxen": "ox", "lives": "life", "knives": "knife", "wives": "wife",
     "leaves": "leaf", "halves": "half", "wolves": "wolf", "shelves": "shelf",
     "thieves": "thief", "loaves": "loaf", "scarves": "scarf",
-    # 高频不规则动词
+    # 高频不规则动词（过去式/过去分词）
     "went": "go", "gone": "go", "goes": "go",
     "took": "take", "taken": "take",
     "came": "come",
@@ -77,8 +77,10 @@ IRREGULAR_LEMMAS = {
     "won": "win",
     "knew": "know", "known": "know",
     "made": "make",
-    "lay": "lie", "lain": "lie",
-    "lost": "lose",
+    "lay": "lie", "lain": "lie", "lying": "lie",
+    "laid": "lay",
+    "died": "die", "dying": "die",
+    "tied": "tie", "tying": "tie",
     "shot": "shoot",
     "woke": "wake", "woken": "wake",
     "rode": "ride", "ridden": "ride",
@@ -90,6 +92,88 @@ IRREGULAR_LEMMAS = {
     "blew": "blow", "blown": "blow",
     "fed": "feed",
     "froze": "freeze", "frozen": "freeze",
+    # 原表遗漏的高频不规则变化
+    "shown": "show", "showed": "show",
+    "forgot": "forget", "forgotten": "forget",
+    "stuck": "stick",
+    "beaten": "beat",
+    "dealt": "deal",
+    "lit": "light",
+    "hung": "hang",
+    "torn": "tear", "tore": "tear",
+    "fled": "flee",
+    "shook": "shake", "shaken": "shake",
+    "struck": "strike",
+    "swept": "sweep",
+    "burnt": "burn", "burned": "burn",
+    "dug": "dig",
+    "bred": "breed",
+    "proven": "prove", "proved": "prove",
+    "dreamt": "dream", "dreamed": "dream",
+    "spelt": "spell", "spelled": "spell",
+    "smelt": "smell", "smelled": "smell",
+    "spilt": "spill", "spilled": "spill",
+    "spoilt": "spoil", "spoiled": "spoil",
+    "learnt": "learn", "learned": "learn",
+    "leant": "lean", "leaned": "lean",
+    "leapt": "leap", "leaped": "leap",
+    "dwelt": "dwell",
+    "crept": "creep",
+    "knelt": "kneel",
+    "wove": "weave", "woven": "weave",
+    "sewn": "sew", "sowed": "sow", "sown": "sow",
+    "sawn": "saw", "sawed": "saw",
+    "strewn": "strew",
+    "strode": "stride", "stridden": "stride",
+    "strove": "strive", "striven": "strive",
+    "swore": "swear", "sworn": "swear",
+    "swollen": "swell", "swelled": "swell",
+    "shrunk": "shrink", "shrank": "shrink",
+    "sprang": "spring", "sprung": "spring",
+    "stung": "sting",
+    "stank": "stink", "stunk": "stink",
+    "spun": "spin",
+    "slid": "slide",
+    "clung": "cling",
+    "slung": "sling",
+    "slunk": "slink",
+    "snuck": "sneak", "sneaked": "sneak",
+    "spat": "spit",
+    "swung": "swing",
+    "shone": "shine", "shined": "shine",
+    "strove": "strive", "striven": "strive",
+    "withdrawn": "withdraw", "withdrew": "withdraw",
+    "withheld": "withhold",
+    "withstood": "withstand",
+    "undertaken": "undertake", "undertook": "undertake",
+    "overtaken": "overtake", "overtook": "overtake",
+    "overcame": "overcome",
+    "overheard": "overhear",
+    "oversaw": "oversee", "overseen": "oversee",
+    "outgrew": "outgrow", "outgrown": "outgrow",
+    "outran": "outrun",
+    "outdid": "outdo", "outdone": "outdo",
+    "misled": "mislead",
+    "misunderstood": "misunderstand",
+    "mistook": "mistake", "mistaken": "mistake",
+    "rebuilt": "rebuild",
+    "retold": "retell",
+    "resold": "resell",
+    "remade": "remake",
+    "rewrote": "rewrite", "rewritten": "rewrite",
+    "reran": "rerun",
+    "repaid": "repay",
+    "outsold": "outsell",
+    "arose": "arise", "arisen": "arise",
+    "awoke": "awake", "awoken": "awake",
+    "bore": "bear", "borne": "bear",
+    "mown": "mow", "mowed": "mow",
+    "outshone": "outshine",
+    "slain": "slay", "slew": "slay",
+    # 高频不规则比较级/最高级
+    "better": "good", "best": "good",
+    "worse": "bad", "worst": "bad",
+    "further": "far", "furthest": "far", "farther": "far", "farthest": "far",
 }
 
 
@@ -132,6 +216,21 @@ def _regular_candidates(token: str) -> List[str]:
         out.append(base + "e")  # making -> make
         if len(base) > 2 and base[-1] == base[-2]:
             out.append(base[:-1])  # running -> run
+    # 形容词/副词的规则比较级与最高级（仅用于候选召回，不直接改词）。
+    if len(token) > 4 and token.endswith("ier"):
+        out.append(token[:-3] + "y")  # earlier -> early
+    if len(token) > 5 and token.endswith("iest"):
+        out.append(token[:-4] + "y")  # earliest -> early
+    if len(token) > 3 and token.endswith("er"):
+        if len(token) > 4 and token[-3] == token[-4]:
+            out.append(token[:-3])  # bigger -> big
+        out.append(token[:-2])  # longer -> long
+        out.append(token[:-1])  # larger -> large
+    if len(token) > 4 and token.endswith("est"):
+        if len(token) > 5 and token[-4] == token[-5]:
+            out.append(token[:-4])  # biggest -> big
+        out.append(token[:-3])  # longest -> long
+        out.append(token[:-2])  # largest -> large
     # 去重且保持顺序
     seen = set()
     unique: List[str] = []

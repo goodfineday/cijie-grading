@@ -17,7 +17,7 @@ CODE_LICENSE = "MIT"
 SOURCE_LEDGER = [
     {
         "id": "original_selection",
-        "used_in": "data/lexicon_src/**, data/cijie_lexicon.tsv (word, stage, CJI, GAI, annotations)",
+        "used_in": "data/lexicon_src/** (part1–part38), data/cijie_lexicon.tsv (word, stage, CJI, GAI, annotations)",
         "origin": "本项目原创选词、规则、标注与计算",
         "license": CONTENT_LICENSE,
         "commercial_use": "allowed_with_attribution",
@@ -59,21 +59,21 @@ SOURCE_LEDGER = [
     },
     {
         "id": "original_core_content",
-        "used_in": "src/cijie/core_content.py, src/cijie/core_content_g1.py, src/cijie/senses_phrases.py, generated materials",
-        "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例；G1 400 词释义与例句全部覆盖",
+        "used_in": "src/cijie/core_content.py, src/cijie/core_content_g1.py, src/cijie/core_content_g1_plus.py, src/cijie/senses_phrases.py, generated materials",
+        "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例；v1.17 共 678 条，G1 400 词释义与例句全部覆盖，并持续扩充核心层",
         "license": CONTENT_LICENSE,
         "commercial_use": "allowed_with_attribution",
     },
     {
         "id": "original_passages",
-        "used_in": "src/cijie/passages.py, reports/v1.16/passages/**",
+        "used_in": "src/cijie/passages.py, reports/v1.17/passages/**",
         "origin": "本项目独立创作的 G1–G6 分级短文、对话与听力脚本，不对应任何教材单元或课文",
         "license": CONTENT_LICENSE,
         "commercial_use": "allowed_with_attribution",
     },
     {
         "id": "external_l2aoa_norm",
-        "used_in": "reports/v1.16/external_aoa_validation.json (aggregate statistics only)",
+        "used_in": "reports/v1.17/external_aoa_validation.json (aggregate statistics only)",
         "origin": "Wang & Chen (2020), Frontiers in Psychology 11:554785, DOI 10.3389/fpsyg.2020.554785, CC BY 4.0",
         "license": "CC BY 4.0; raw supplementary data not redistributed in this repository",
         "commercial_use": "allowed_with_attribution",

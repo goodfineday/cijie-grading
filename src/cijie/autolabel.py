@@ -14,7 +14,9 @@ import re
 from dataclasses import dataclass
 from typing import Dict, Optional
 
+from .pos_core_g1 import CORE_G1_CONCRETENESS, CORE_G1_POS
 from .pos_lexicon import CURATED_POS
+from .pos_supplement import EXPLICIT_WORD_POS
 from .pos_extra import EXTRA_POS
 from .register_extra import REGISTER_OVERRIDES
 from .semantics_extra import CONCRETENESS_OVERRIDES, CURATED_WORDS, OPACITY_OVERRIDES
@@ -105,6 +107,10 @@ def guess_pos(word: str) -> Optional[str]:
     w = re.sub(r"[^a-z]", "", word.lower())
     if not w:
         return None
+    if w in CORE_G1_POS:
+        return CORE_G1_POS[w]
+    if w in EXPLICIT_WORD_POS:
+        return EXPLICIT_WORD_POS[w]
     if w in FUNCTION_WORDS:
         return FUNCTION_WORDS[w]
     if w in CURATED_POS:
@@ -198,10 +204,12 @@ def guess_concreteness(
     w = re.sub(r"[^a-z]", "", word.lower())
     if not w:
         return None
+    if w in CORE_G1_CONCRETENESS:
+        return float(CORE_G1_CONCRETENESS[w])
     if w in CONCRETENESS_OVERRIDES:
         return float(CONCRETENESS_OVERRIDES[w])
     pos = pos or guess_pos(w)
-    if pos in ("art", "prep", "conj", "pron", "det", "aux", "modal"):
+    if pos in ("art", "prep", "conj", "pron", "det", "aux", "modal", "interj"):
         return 1.5
     for s in ABSTRACT_SUFFIXES:
         if w.endswith(s) and len(w) - len(s) >= 3:

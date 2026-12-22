@@ -22,9 +22,9 @@
 3. **证据可插拔与可靠性折减机制**：维度缺失时权重重新归一化、证据充分度与置信度分级；v1.1 新增按测量方式折减可靠性（有效权重 \(w_k q_k\)）与相应的来源/置信度披露；v1.3 用锚点经验校准代理可靠性（P/C/X 与自动词性/语域）；
 4. **正字法/语音/形态特征规则**：不发音模式表、标记性音素集、拼写估计规则、v1.1 重写的形态剥离规则（后缀优先、最多 2 轮、词首辅音丛合法性校验 `VALID_ONSET2/3`、不透明词保护集 `MORPH_OPAQUE`、短前缀守卫）；
 5. **六阶阶段体系**：萌发/具象/情境/结构/概念/学术六阶的命名、描述与区间；
-6. **锚点、留出与分级词库**：150 词原创开发锚点（`anchor_lexicon.tsv`）、60 词原创留出集（`holdout_lexicon.tsv`）与 3,036 词原创轻量分级词库 v1（`cijie_lexicon.tsv`，自拟候选词源），及其自动辅助标注、原创例句、相邻阶中位数中点规则；
+6. **锚点、留出与分级词库**：150 词原创开发锚点（`anchor_lexicon.tsv`）、60 词原创留出集（`holdout_lexicon.tsv`）与 15,745 词原创分级词库（`cijie_lexicon.tsv`，自拟候选词源），及其自动辅助标注、原创例句、相邻阶中位数中点规则；
 7. **学习画像**：`balanced / receptive / productive` 三套自定权重与对应冻结边界（专家先验）；
-8. **自动标注启发式与词性白名单**：`autolabel.py` 中自编的封闭词类小词表、词缀猜测、语域保守弃权规则/具象度估计规则；`pos_lexicon.py` 中原创编排的常见词词性白名单（语言事实 + 人工归纳，不来自任何词典/教材）；`lexicon_review.py` 的复核优先级规则；
+8. **自动标注启发式与词性白名单**：`autolabel.py` 中自编的封闭词类小词表、词缀猜测、语域保守弃权规则/具象度估计规则；`pos_lexicon.py`、`pos_core_g1.py`、`pos_supplement.py` 中原创编排的常见词/G1/补词词性核定表（语言事实 + 人工归纳，不来自任何词典/教材）；`lexicon_review.py` 的复核优先级规则；
 9. **校准、验证与心理测量工具**：纯 Python 的 Spearman、中点边界、Bradley–Terry（含 Bootstrap CI）、分层 K 折与嵌套/重复嵌套交叉验证、配对 Bootstrap、Bootstrap 边界抽样、经验可靠性校准、维度相关/VIF/消融增量/概率校准、岭回归闭式解、Rasch 1PL（标准误/MNSQ/分离信度）、Mantel–Haenszel DIF、Krippendorff α、加权 Cohen κ、ICC(2,1) 自实现与合成数据自检；
 10. **代码与文档**：全部源文件、测试、示例文本、验证协议（`docs/VALIDATION_PROTOCOL.md`）。
 11. **面向中国学生的扩展层（v1.14）**：
@@ -41,10 +41,15 @@
     - `ai_validation.py`：合成 AI 教师盲评与学生 Rasch 预验证模型（合成数据，非真人证据）；
     - `feedback.py`：匿名作答日志到 Rasch 词项校准的原创数据闭环代码。
 13. **v1.16 增量原创内容**：
-    - `core_content_g1.py`：G1 344 词原创中文释义与原创例句，使 G1 400/400 全覆盖（合计 501 条）；
+    - `core_content_g1.py`：G1 344 词原创中文释义与原创例句（v1.16 时合计 501 条；v1.17 经 `core_content_g1_plus.py` 扩至 678 条，G1 400/400 全覆盖）；
     - `passages.py`：18 篇 G1–G6 原创短文、对话与听力脚本（独立场景、原创理解题，不对应任何教材）；
     - `g2p.py`：原创拼写变体、词缀组合、复合词与手写 IPA 规则；
     - `external_validation.py`：对 Wang & Chen (2020) 聚合统计的验证代码（原始数据不再分发）。
+14. **v1.17 增量原创内容与数据质量收口**：
+    - `core_content_g1_plus.py`：补充 G1 扩充词/边界词原创中文释义与英文例句，使原创核心内容达到 678 条；
+    - `pos_core_g1.py`、`pos_supplement.py`：G1 全量 400 词词性复核层，以及补词/低置信词的显式词性核定；
+    - `scripts/audit_lexicon_deep.py`：词库深度审计脚本（G1 核心覆盖、词性一致、词形还原探针、高频覆盖率、多主重音披露）；
+    - `part37.txt`、`part38.txt`：补充基础/现代常用词、星期月份、国籍/语言、国家/城市、节日与感叹词；均属公有领域词汇/事实性名称。
 
 ## 3. 明确排除的第三方内容
 
@@ -63,8 +68,8 @@
 |---|---|---|
 | `wordfreq`（可选安装） | 批量模式 `--use-wordfreq` 与词库构建时读取英文词频 zipf 值 | 本仓库不分发其代码或数据，仅在用户本地环境运行时调用；请以 `wordfreq` 仓库当期许可声明为准，商业使用前自行核实其上游数据许可 |
 | CMU Pronouncing Dictionary（经 `eng-to-ipa`，仅词库构建时使用） | 为 `cijie_lexicon.tsv` 生成 IPA 转写 `ipa` 与 `ipa_source=cmudict_ipa` | 本仓库不分发 CMUdict 原始文件，只保存生成的 IPA 事实转写并致谢 Carnegie Mellon University；构建工具 `eng-to-ipa` 不随包分发。商业分发前请复核 CMUdict 当期许可 |
-| Misaki 英语发音词典（仅词库构建时读取） | 为 1,054 个 CMU 未收录词提供 `ipa_source=misaki_lexicon_ipa` 参考 | 上游为 Apache-2.0；本仓库不分发原始词典，只保存生成的音素串；商用前复核当期条款并保留 NOTICE |
-| 本项目规则 G2P | 为 50 个词生成 `cijie_morph_ipa` / `cijie_rule_ipa` | 规则代码与输出均为本项目原创（`CiJie-Original-Content-1.0`）；仍建议人工抽审 |
+| Misaki 英语发音词典（仅词库构建时读取） | 为 1,055 个 CMU 未收录词提供 `ipa_source=misaki_lexicon_ipa` 参考 | 上游为 Apache-2.0；本仓库不分发原始词典，只保存生成的音素串；商用前复核当期条款并保留 NOTICE |
+| 本项目规则 G2P | 为 52 个词生成 `cijie_morph_ipa` / `cijie_rule_ipa` | 规则代码与输出均为本项目原创（`CiJie-Original-Content-1.0`）；仍建议人工抽审 |
 | Wang & Chen (2020) L2 AoA 常模 | 外部效标验证（聚合统计） | 论文/补充数据为 CC BY 4.0；仓库不分发原始 `Table_1.xlsx`，保留完整引用与署名 |
 | 用户自有语料 | `cijie corpus` 估计词频 | 由用户自行确保语料来源合法（自著文本、授权文本或已进入公有领域的作品） |
 
@@ -88,6 +93,8 @@
 - 本轮工作日期：2026-12-22；仓库内所有文件时间线一致；v1.0、v1.1、v1.2、v1.3 升级在同一日期由本项目独立完成并留有完整提交历史；
 - 锚点词表 150 行 + 留出词表 60 行 + 104 项单元测试 + `reports/v1.3/` 基准/诊断/模拟报告共同锁定行为，任何改动可被审计；随包内置的 `src/cijie/data/*.tsv` 只是同一原创词表的数据副本，不是第三方数据；
 - 基准结果可由任何人按 `docs/CALIBRATION.md` 的复现清单重算（确定性的 Python 纯标准库实现）。
+
+> **关于“零法律风险”的诚实说明**：本项目已把工程层面的许可链做到尽可能清晰——原创内容可商用且需署名、代码 MIT、未使用 GPL/AGPL/NC/SA 等 copyleft 或非商业限制、未分发第三方原始词典或原始外部数据、第三方只保留必要转写/聚合统计/数值特征并保留署名。但任何工程审计都不能替代法律意见，也不能承诺“绝对零风险”；正式商业发布前请按 `docs/PROVENANCE.md` 的清单由律师复核第三方许可原文与署名位置。
 
 ## 7. 免责声明
 

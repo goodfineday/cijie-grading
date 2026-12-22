@@ -10,7 +10,7 @@ CGM-1.1 把已分级词库转换为可直接使用或二次加工的原创学习
 - `answer_key.md`：参考答案；
 - `manifest.json`：词条、原创释义/例句覆盖数、文件、原创声明、许可与质检结果。
 
-所有标题、中文指令、练习模板、排版与学习提示由本项目代码原创生成；**不复制教材课文、单元标题、词典释义或第三方例句**。v1.16 的原创核心内容含 501 条中文释义与例句，其中 G1 400/400 全覆盖；**未覆盖词不编造释义**，请在输入 TSV 提供合法的 `meaning_zh` / `example_original` 列。
+所有标题、中文指令、练习模板、排版与学习提示由本项目代码原创生成；**不复制教材课文、单元标题、词典释义或第三方例句**。v1.17 的原创核心内容含 678 条中文释义与例句，其中 G1 400/400 全覆盖；**未覆盖词不编造释义**，请在输入 TSV 提供合法的 `meaning_zh` / `example_original` 列。
 
 ## 2. 生成流程
 
@@ -45,7 +45,7 @@ python -m cijie make-materials --input data/cijie_lexicon.tsv --out reports/mate
 python -m cijie make-materials --input data/cijie_lexicon.tsv --out reports/materials/safe --band G2 --exclude-flagged
 
 # 生成 G1–G6 原创短文/对话/听力脚本与统计清单
-python -m cijie make-passages --out reports/v1.16/passages --lexicon data/cijie_lexicon.tsv
+python -m cijie make-passages --out reports/v1.17/passages --lexicon data/cijie_lexicon.tsv
 ```
 
 ## 4. 文本级检查
@@ -60,9 +60,9 @@ python -m cijie profile-text examples/sample_corpus.txt --lexicon data/cijie_lex
 
 - 生成器只使用本项目模板与输入词库字段；不调用外部教材语料，不复制词典释义。
 - 词库仍为自动辅助/curated 未复核版；`manifest.json` 的 `review_notice` 会明确提示。用于儿童出版物或正式商用前，请完成核心词人工审校。
-- 原创核心内容 501 条（G1 400/400 全覆盖）、32 条多义项、30 条短语；未覆盖词不编造释义，需教师按合法来源补充。
-- 短文/对话/听力脚本：`passages.py` 提供 18 篇 G1–G6 原创样库（场景、文本、理解题均为原创，不对应任何教材单元），输出到 `reports/v1.16/passages/`；需要更多文本时应由作者/教师原创或使用合法授权文本，再用 `profile-text` 检查。
-- `theme` 标签来自 `themes.py` 的 41 个原创主题种子 + 屈折/派生/复合词启发式，覆盖 4,140/15,312 词（27.04%），未命中为 `general`，不是完整语义分类。
+- 原创核心内容 678 条（G1 400/400 全覆盖）、32 条多义项、30 条短语；未覆盖词不编造释义，需教师按合法来源补充。
+- 短文/对话/听力脚本：`passages.py` 提供 18 篇 G1–G6 原创样库（场景、文本、理解题均为原创，不对应任何教材单元），输出到 `reports/v1.17/passages/`；需要更多文本时应由作者/教师原创或使用合法授权文本，再用 `profile-text` 检查。
+- `theme` 标签来自 `themes.py` 的 41 个原创主题种子 + 屈折/派生/复合词启发式，覆盖 4,321/15,745 词（27.44%），未命中为 `general`，不是完整语义分类。
 
 ## 6. 许可
 

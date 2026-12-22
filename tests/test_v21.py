@@ -27,7 +27,7 @@ class TestCoreContentV116(unittest.TestCase):
         self.assertEqual(len(g1), 400)
         missing = sorted(w for w in g1 if core_for_word(w) is None)
         self.assertEqual(missing, [])
-        self.assertGreaterEqual(len(CORE_ENTRIES), 501)
+        self.assertEqual(len(CORE_ENTRIES), 678)
 
     def test_core_entries_original_fields(self):
         for entry in CORE_ENTRIES:

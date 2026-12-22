@@ -33,15 +33,15 @@
     "coverage": 1.0,
     "missing": [],
     "stage_counts": {
-      "S1": 23,
-      "S2": 25,
+      "S1": 13,
+      "S2": 35,
       "S3": 2,
       "S4": 0,
       "S5": 0,
       "S6": 0
     },
     "meets_max_share": 1.0,
-    "mean_cji": 30.59,
+    "mean_cji": 32.65,
     "above_max": []
   }
 }

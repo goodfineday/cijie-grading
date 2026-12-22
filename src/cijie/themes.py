@@ -390,6 +390,18 @@ def _inflection_bases(word: str) -> list[str]:
     return [b for b in dict.fromkeys(out) if b and b != word]
 
 
+# v1.17 补入的历法、地理、称谓与感叹词：精确覆盖，避免 europe→rope 之类子串误判。
+_THEME_OVERRIDES = {}
+for _w in "monday tuesday wednesday thursday friday saturday sunday january february april june july september october november december christmas thanksgiving halloween easter".split():
+    _THEME_OVERRIDES[_w] = "time"
+for _w in "chinese american british french german japanese korean russian italian spanish indian australian canadian mexican brazilian egyptian greek dutch swedish swiss thai vietnamese singaporean malaysian indonesian african european asian china america britain england france germany japan korea russia italy spain india australia canada mexico brazil egypt greece netherlands sweden switzerland thailand vietnam singapore malaysia indonesia africa europe beijing shanghai london paris tokyo".split():
+    _THEME_OVERRIDES[_w] = "geography"
+for _w in "mr mrs ms dr madam".split():
+    _THEME_OVERRIDES[_w] = "society"
+for _w in "thanks oh ah hmm oops ouch yay hooray".split():
+    _THEME_OVERRIDES[_w] = "communication"
+
+
 def theme_for_word(word: str) -> str:
     """返回单词所属主题；未命中返回 ``general``。
 
@@ -399,6 +411,8 @@ def theme_for_word(word: str) -> str:
     w = (word or "").strip().lower()
     if not w:
         return "general"
+    if w in _THEME_OVERRIDES:
+        return _THEME_OVERRIDES[w]
     # 先直接、再一层词形/派生还原；仍无命中再试复合词包含关系。
     bases = list(dict.fromkeys([w] + _inflection_bases(w)))
     # education 先于 school，避免“教育研究/课程论”类词全部被 general school 吸走；

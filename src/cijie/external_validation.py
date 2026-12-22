@@ -336,7 +336,7 @@ def evaluate_l2aoa_external(
         ),
         "limitations": [
             "L2 AoA 是主观习得年龄评分，不是课程难度或考试难度直接测量。",
-            "常模仅 1,835 词，匹配 1,714 词；L2 AoA 集中在约 9.6–17.0 岁，存在明显范围限制，会压低相关；S5→S6、G6→G7 的 AoA 均值出现小幅回落，不声称严格单调。",
+            f"常模仅 {len({r['word'] for r in aoa_records})} 词，匹配 {len(matched)} 词；L2 AoA 集中在约 9.6–17.0 岁，存在明显范围限制，会压低相关；相邻阶段均值可能出现小幅波动（本版 stage_means_strictly_increasing={stage_increasing}，grade_means_strictly_increasing={grade_increasing}），不声称严格单调。",
             "该证据支持外部效标方向，不等于 G1–G7 学段配额已经过中国课标或教材校准。",
             "仍需真实教师盲评、真实学生作答与课程效度研究；AI 模拟结果只作内部预验证。",
         ],

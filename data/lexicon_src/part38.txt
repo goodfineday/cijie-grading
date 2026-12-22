@@ -1,0 +1,104 @@
+# part38：历法、国籍/语言、国家/城市、节日与常用称谓/感叹词（v1.17 补全）
+# 说明：均为不可版权保护的事实性名称或通用词汇；按小写词形加入本项目词库。
+# 星期
+monday
+tuesday
+wednesday
+thursday
+friday
+saturday
+sunday
+# 月份（march/may/august 已作为普通词存在）
+january
+february
+april
+june
+july
+september
+october
+november
+december
+# 国籍/语言/地区形容词
+chinese
+american
+british
+french
+german
+japanese
+korean
+russian
+italian
+spanish
+indian
+australian
+canadian
+mexican
+brazilian
+egyptian
+greek
+dutch
+swedish
+swiss
+thai
+vietnamese
+singaporean
+malaysian
+indonesian
+african
+european
+asian
+# 国家与地区
+china
+america
+britain
+england
+france
+germany
+japan
+korea
+russia
+italy
+spain
+india
+australia
+canada
+mexico
+brazil
+egypt
+greece
+netherlands
+sweden
+switzerland
+thailand
+vietnam
+singapore
+malaysia
+indonesia
+africa
+europe
+# 常见城市
+beijing
+shanghai
+london
+paris
+tokyo
+# 节日
+christmas
+thanksgiving
+halloween
+easter
+# 称谓缩写（按读法注音）
+mr
+mrs
+ms
+dr
+# 常用感叹词/礼貌用语
+thanks
+oh
+ah
+hmm
+oops
+ouch
+yay
+hooray
+madam

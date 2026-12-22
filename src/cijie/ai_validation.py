@@ -30,7 +30,7 @@ EXTERNAL_VALIDITY = False
 
 _POS_LOAD = {
     "art": 0.05, "prep": 0.05, "conj": 0.05, "pron": 0.08, "det": 0.05,
-    "aux": 0.08, "modal": 0.10, "num": 0.15, "noun": 0.30, "adj": 0.45,
+    "aux": 0.08, "modal": 0.10, "num": 0.15, "interj": 0.15, "noun": 0.30, "adj": 0.45,
     "verb": 0.50, "adv": 0.55, "phrase": 0.75, "idiom": 0.90,
 }
 _REG_LOAD = {"everyday": 0.0, "daily": 0.0, "core": 0.05, "school": 0.25, "formal": 0.60, "academic": 0.95}

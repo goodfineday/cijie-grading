@@ -352,9 +352,9 @@ GAI=100\left(0.60\cdot\frac{CJI}{100}+0.40(1-\text{ease})\right)
 核心 CGF-1.4 六维公式与冻结边界不变；v1.15 增强「可教性、内容安全、内部预验证与数据闭环」：
 
 1. **GAI-1.1**：在 GAI 排序前加入 `content_flag`（`maturity.py`）：medium/high 暴力、成瘾、成人、严重疾病词默认后置，不删除；教师可在自有产品覆盖。
-2. **词形还原**（`lemmatize.py`）：轻量不规则表 + 规则候选，用于文本画像、主题匹配与 `lemma_id` 字段；不是完整形态学分析器。
-3. **内容种子 layer**：`core_content.py` + `core_content_g1.py`（501 条原创中文释义+例句，G1 400/400 全覆盖）、`senses_phrases.py`（32 条多义项 + 30 条短语）；`materials.py` 自动填充并标注覆盖数，未覆盖不编造。
-4. **主题层扩充**：v1.16 扩到 41 个主题 + 屈折/派生/复合词启发式，覆盖 4,140/15,312 词（27.04%）；仍是种子式主题标签，不是完整语义分类。
+2. **词形还原**（`lemmatize.py`）：轻量不规则表 + 规则候选（v1.17 加入规则比较级/最高级），用于文本画像与主题匹配；`lemma_id` 自 v1.17 起等于词条自身，不再盲目词干化；不是完整形态学分析器。
+3. **内容种子 layer**：`core_content.py` + `core_content_g1.py` + `core_content_g1_plus.py`（v1.17 共 678 条原创中文释义+例句，G1 400/400 全覆盖）、`senses_phrases.py`（32 条多义项 + 30 条短语）；`materials.py` 自动填充并标注覆盖数，未覆盖不编造。
+4. **主题层扩充**：v1.16 扩到 41 个主题 + 屈折/派生/复合词启发式；v1.17 覆盖 4,321/15,745 词（27.44%）；仍是种子式主题标签，不是完整语义分类。
 5. **AI 模拟预验证**（`ai_validation.py`，AI-VALIDATION-1.0）：合成教师盲评与合成学生 Rasch；明确标注 `synthetic_ai_validation`、`external_validity=false`，只作内部回归与流程自检，详见 [`AI_VALIDATION.md`](AI_VALIDATION.md)。
 6. **匿名作答数据闭环**（`feedback.py`，CJI-FEEDBACK-1.0）：最小字段 `participant_id,item_id,correct`，拒绝疑似手机号/邮箱 ID，拟合 Rasch 并输出去标识化汇总；详见 [`DATA_LOOP.md`](DATA_LOOP.md)。
 
@@ -365,5 +365,17 @@ GAI=100\left(0.60\cdot\frac{CJI}{100}+0.40(1-\text{ease})\right)
 1. **外部效标层**（`external_validation.py`，EXT-AOA-1.0）：用 Wang & Chen (2020) 中国英语学习者 L2 AoA 常模（CC BY 4.0）计算与 CJI/GAI 的 Spearman、Bootstrap 区间与阶段均值；属于真实人类方向性效标，不是课程效度。
 2. **构建期 G2P 桥**（`g2p.py`）：优先 Misaki gold/silver 词典，其次本项目拼写变体/词缀/复合规则与手写例外表；不再依赖 eSpeak，输出 `misaki_lexicon_ipa`、`cijie_morph_ipa`、`cijie_rule_ipa`。
 3. **原创分级文本层**（`passages.py`，CGM-PASSAGES-1.0）：G1–G6 共 18 篇原创短文/对话/听力脚本，含理解题、词数、词库覆盖率与平均 CJI；不对应任何教材单元。
-4. **原创核心内容扩展**：G1 400/400 词原创中文释义与例句全覆盖（501 条）；主题扩至 41 个，覆盖 27.04%。
+4. **原创核心内容扩展**：G1 400/400 词原创中文释义与例句全覆盖（v1.16 为 501 条，v1.17 随补词扩至 678 条）；主题扩至 41 个，覆盖 27.44%。
 5. **复核队列**：新增 G1–G4 定向人工复核队列，仍不表示人工复核已完成。
+## 16. v1.17 增量层：词库深审、G1 词性复核与词形还原收口
+
+核心 CGF-1.4 六维公式、GAI-1.1 公式与 CGM-1.1 模板均未改动；v1.17 是数据质量与可审计性版本：
+
+1. **G1 全量词性复核**（`pos_core_g1.py`）：对 G1 400 个核心词按原创例句与首要中文义项逐词核定首要词性；并修正 106 个 G1 抽象名词的具象度，避免 `ago/ahead/far/clean/cut/go` 被误判为名词。
+2. **补词与低置信词显式核定**（`pos_supplement.py`）：对 v1.17 新增的 94 个事实性名称/称谓/感叹词与 38 个原低置信词显式核定词性，使"低置信且无词性"样本清零；词库词性覆盖 95.09%。
+3. **词库补全**：`part37.txt` 补 339 个基础/现代常用词；`part38.txt` 补 94 个星期、月份、国籍/语言、国家/城市、节日、称谓与感叹词；按小写词形入表并加显式主题覆盖，避免 `europe→rope` 的子串误判。
+4. **词形还原修复**：补全大量不规则动词/过去分词与 `lying/dying/tying/laid` 等映射，并支持规则 `-er/-est/-ier/-iest` 比较级/最高级；`lemma_id` 改为词条自身标识，不再把 `always→alway`、`abacus→abacu` 等词错误词干化。
+5. **音标与音节补充**：新增 `syllable_count` / `phoneme_count`；`cod`（/kɑd/）与 `tv`（/ˌtiˈvi/）加入构建期人工校正例外；IPA 覆盖仍 100%；115 个 CMU 多主重音词保留原标注并在审计中披露，不强行改写。
+6. **深度审计**（`scripts/audit_lexicon_deep.py` → `reports/v1.17/deep_audit.json`）：自动核对 G1 核心覆盖/词性一致、`lemma_id` 一致性、不规则词形探针、元数据空值、高频 5k/10k 还原覆盖率与多主重音；结果作为可复现验收的一部分。
+
+边界：本层仍是可审计的预标注词库，不是人工词典；G2–G7 没有全量人工释义；主题标签是种子启发式；高频文本缺口主要是有原则排除的专名/缩写/脏话/口语缩合。

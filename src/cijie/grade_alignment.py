@@ -13,7 +13,6 @@ from dataclasses import dataclass
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
 from .l2_profile import zh_l2_load
-from .lemmatize import lemma_form
 from .maturity import sensitivity_flag
 from .themes import theme_for_word
 
@@ -29,7 +28,7 @@ class GradeBand:
     quota: int
 
 
-# 原创默认配额：合计 15,312，与基石词库当前规模一致；可按产品目标覆盖。
+# 原创默认配额：合计 15,651，与基石词库当前规模一致；可按产品目标覆盖。
 GRADE_BANDS: Sequence[GradeBand] = (
     GradeBand("G1", "小学低段", "Primary Lower", "小学 1–2 年级", 400),
     GradeBand("G2", "小学中段", "Primary Middle", "小学 3–4 年级", 800),
@@ -37,7 +36,7 @@ GRADE_BANDS: Sequence[GradeBand] = (
     GradeBand("G4", "初中", "Junior High", "初中 7–9 年级", 1800),
     GradeBand("G5", "高中", "Senior High", "高中 10–12 年级", 2400),
     GradeBand("G6", "大学基础", "College Core", "大学基础 / 四六级核心", 3500),
-    GradeBand("G7", "学术与专业拓展", "Academic & Specialized", "高阶 / 学术 / 专业拓展", 5312),
+    GradeBand("G7", "学术与专业拓展", "Academic & Specialized", "高阶 / 学术 / 专业拓展", 5745),
 )
 
 GRADE_BY_CODE: Dict[str, GradeBand] = {b.code: b for b in GRADE_BANDS}
@@ -61,6 +60,7 @@ _POS_EASE = {
     "aux": 1.0,
     "modal": 1.0,
     "num": 0.85,
+    "interj": 0.90,
     "noun": 0.70,
     "adj": 0.60,
     "verb": 0.55,
@@ -229,7 +229,9 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
         r["l2_zh_load"] = f"{float(l2['zh_load']):.1f}"
         r["theme"] = theme_for_word(word)
         r["content_flag"] = sensitivity_flag(word)
-        r["lemma_id"] = lemma_form(word)
+        # 词库中的每一行本身就是词元条目；不要把 headword 再盲目套用
+        # 规则词干化（否则 always→alway、abstemious→abstemiou 之类会被破坏）。
+        r["lemma_id"] = word
         enriched.append(r)
     return assign_grade_bands(enriched, quotas=quotas)
 
