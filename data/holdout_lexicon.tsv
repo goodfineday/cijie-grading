@@ -1,0 +1,61 @@
+word	ipa	pos	register	concreteness	opacity	expect_stage	example
+pig	pɪɡ	noun	everyday	5	0	S1	The pig rolled happily in the cool mud.
+cow	kaʊ	noun	everyday	5	0	S1	A brown cow chewed grass near the fence.
+bus	bʌs	noun	everyday	5	0	S1	The yellow bus arrived five minutes early.
+tea	tiː	noun	everyday	5	0	S1	She poured warm tea into a blue cup.
+box	bɑːks	noun	everyday	5	0	S1	He kept his crayons inside a wooden box.
+leg	lɛɡ	noun	everyday	5	0	S1	The puppy hurt one leg while jumping.
+ear	ɪr	noun	everyday	5	0	S1	The rabbit's ear twitched at every sound.
+eye	aɪ	noun	everyday	5	0	S1	One bright eye peeked over the fence.
+toy	tɔɪ	noun	everyday	5	0	S1	The broken toy was easy to fix.
+hot	hɑːt	adj	everyday	3	0	S1	The soup was too hot to drink.
+duck	dʌk	noun	everyday	5	0	S2	A yellow duck paddled behind its mother.
+sheep	ʃiːp	noun	everyday	5	0	S2	Every sheep followed the sheepdog across the field.
+bread	brɛd	noun	everyday	5	0	S2	Warm bread was cooling on the windowsill.
+chair	tʃɛr	noun	everyday	5	0	S2	He climbed onto a chair to reach the shelf.
+table	ˈteɪbəl	noun	everyday	5	0	S2	The whole table was covered with shells.
+street	striːt	noun	everyday	4	0	S2	Lanterns lit the narrow street after sunset.
+bottle	ˈbɑːtəl	noun	everyday	5	0	S2	She filled a bottle with cold spring water.
+farmer	ˈfɑːrmər	noun	school	4	0	S2	The farmer woke before dawn to feed the chickens.
+winter	ˈwɪntər	noun	everyday	3	0	S2	Thick frost covered the fields all winter.
+summer	ˈsʌmər	noun	everyday	3	0	S2	We spent every summer at my aunt's cottage.
+museum	mjuˈziːəm	noun	school	4	0	S3	The museum displayed fossils and old maps.
+station	ˈsteɪʃən	noun	school	4	0	S3	The train station was crowded after the concert.
+airport	ˈɛrpɔːrt	noun	school	4	0	S3	Heavy fog delayed every flight at the airport.
+village	ˈvɪlɪdʒ	noun	school	4	0	S3	A small village sits below the mountain pass.
+history	ˈhɪstəri	noun	school	1.5	0	S3	Local history is full of surprising stories.
+computer	kəmˈpjuːtər	noun	everyday	4	0	S3	The school library has ten new computers.
+culture	ˈkʌltʃər	noun	school	1	0	S3	Food is an important part of every culture.
+friendly	ˈfrɛndli	adj	everyday	2	0	S3	The librarian gave us a friendly wave.
+quietly	ˈkwaɪətli	adv	school	2	0	S3	She closed the door quietly behind her.
+explain	ɪkˈspleɪn	verb	school	1.5	0	S3	Can you explain why the moon changes shape?
+situation	ˌsɪtʃuˈeɪʃən	noun	school	1	0	S4	The captain stayed calm in a difficult situation.
+competition	ˌkɑːmpəˈtɪʃən	noun	school	1.5	0	S4	Our team entered a regional robotics competition.
+conversation	ˌkɑːnvərˈseɪʃən	noun	everyday	2	0	S4	A short conversation with a stranger changed her day.
+independent	ˌɪndɪˈpɛndənt	adj	school	1.5	0	S4	The study suggests independent reading helps fluency.
+responsible	rɪˈspɑːnsəbəl	adj	school	1.5	0	S4	Leaders should be responsible for their promises.
+introduce	ˌɪntrəˈduːs	verb	school	1.5	0	S4	The teacher will introduce two new topics today.
+recommend	ˌrɛkəˈmɛnd	verb	formal	1.5	0	S4	The guide recommended booking seats in advance.
+reduce	rɪˈduːs	verb	school	1.5	0	S4	Simple repairs reduced the family's fuel costs.
+survey	ˈsɜːrveɪ	noun	school	2	0	S4	The class survey showed a clear preference for outdoor lessons.
+available	əˈveɪləbəl	adj	formal	1	0	S4	Free maps are available at the front counter.
+demonstrate	ˈdɛmənstreɪt	verb	formal	1.5	0	S5	The experiment demonstrates how salt lowers the freezing point.
+illustrate	ˈɪləstreɪt	verb	academic	1.5	0	S5	One small story can illustrate a broad idea.
+notion	ˈnoʊʃən	noun	academic	1	0	S5	The notion that talent alone brings success is misleading.
+dimension	dɪˈmɛnʃən	noun	academic	1	0	S5	Cost is only one dimension of the problem.
+criterion	kraɪˈtɪriən	noun	academic	1	0	S5	Clarity is a key criterion for judging the entry.
+furthermore	ˌfɜːrðərˈmɔːr	adv	academic	1	0	S5	Furthermore, the data covers only three northern districts.
+nevertheless	ˌnɛvərðəˈlɛs	adv	academic	1	0	S5	The road was steep; nevertheless, the cyclists kept going.
+constitute	ˈkɑːnstətuːt	verb	academic	1.5	0	S5	Together these three pieces constitute the whole framework.
+undertake	ˌʌndərˈteɪk	verb	formal	1.5	0	S5	The team will undertake a full review next spring.
+initiative	ɪˈnɪʃətɪv	noun	formal	1.5	0	S5	The library's reading initiative doubled student participation.
+anomaly	əˈnɑːməli	noun	academic	1	0	S6	The unusually warm winter was an anomaly in the record.
+arbitrary	ˈɑːrbətrɛri	adj	academic	1	0	S6	The boundary between the two zones is largely arbitrary.
+coherent	koʊˈhɪrənt	adj	academic	1	0	S6	Her essay offers a coherent argument for safer streets.
+comprehensive	ˌkɑːmprɪˈhɛnsɪv	adj	academic	1	0	S6	The city published a comprehensive plan for flood control.
+controversial	ˌkɑːntrəˈvɜːrʃəl	adj	formal	1	0	S6	The proposal proved controversial among local residents.
+deteriorate	dɪˈtɪriəreɪt	verb	academic	1.5	0	S6	Without repairs, the stone wall will continue to deteriorate.
+exacerbate	ɪɡˈzæsərbeɪt	verb	academic	1.5	0	S6	Heavy traffic can exacerbate air quality problems.
+indigenous	ɪnˈdɪdʒənəs	adj	academic	1	0	S6	The reserve protects several indigenous plant species.
+mitigate	ˈmɪtɪɡeɪt	verb	academic	1.5	0	S6	Planting trees along the river may mitigate flood damage.
+nuanced	ˈnuːɑːnst	adj	academic	1	0	S6	The article gives a nuanced view of a heated debate.

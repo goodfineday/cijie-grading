@@ -40,6 +40,14 @@ class TestMorphology(unittest.TestCase):
         self.assertLessEqual(r.score, 1.0)
         self.assertGreaterEqual(r.morphemes, 3)
 
+    def test_opaque_words_not_over_stripped(self):
+        for w in ("happy", "water", "family", "library"):
+            r = score_morphology(w)
+            self.assertTrue(r.opaque, w)
+            self.assertEqual(r.morphemes, 1, w)
+            self.assertEqual(r.affixes, [], w)
+        self.assertFalse(score_morphology("unhappiness").opaque)
+
     def test_invalid(self):
         with self.assertRaises(ValueError):
             score_morphology("!!!")

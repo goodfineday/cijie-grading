@@ -1,10 +1,11 @@
-"""锚点基准测试：衡量算法与人工六阶标注的一致性。"""
+"""基准测试：衡量算法与人工六阶标注的一致性，以及自动标注器的准确率。"""
 
 from __future__ import annotations
 
-from collections import OrderedDict
+from collections import Counter, OrderedDict
 from typing import Any, Dict, List, Optional
 
+from .autolabel import auto_annotate
 from .calibration import classify_with_boundaries, spearman
 from .lexicon import load_anchor_lexicon
 from .scoring import analyze
@@ -35,13 +36,18 @@ def _zipf_provider():
 def evaluate_anchor(
     lexicon_path: Optional[str] = None,
     use_wordfreq: Optional[bool] = None,
+    auto_annotate: bool = False,
+    profile: str = "balanced",
 ) -> Dict[str, Any]:
     """在原创锚点词表上评估算法。
 
     use_wordfreq:
         None  → 若环境已安装 wordfreq 则自动启用（补充 F 维度）
         True  → 强制启用（未安装则报错）
-        False → 不启用，仅用 IPA + 标注维度
+        False → 不启用（无 F 维度）
+    auto_annotate:
+        False → 手动模式：使用词表中的人工 IPA 与人工标注（六维完整）
+        True  → 自动模式：不读 IPA/人工标注，只用单词 + 可选词频 + 自动标注器
     """
     if use_wordfreq is None:
         use_wordfreq = wordfreq_available()
@@ -50,9 +56,16 @@ def evaluate_anchor(
     entries = load_anchor_lexicon(lexicon_path)
     records: List[Dict[str, Any]] = []
     for e in entries:
-        kwargs = e.to_kwargs()
-        if zipf_fn is not None:
-            kwargs["zipf"] = zipf_fn(e.word)
+        if auto_annotate:
+            kwargs: Dict[str, Any] = {"auto_annotate": True, "profile": profile}
+            if zipf_fn is not None:
+                kwargs["zipf"] = zipf_fn(e.word)
+        else:
+            kwargs = e.to_kwargs()
+            if profile != "balanced":
+                kwargs["profile"] = profile
+            if zipf_fn is not None:
+                kwargs["zipf"] = zipf_fn(e.word)
         res = analyze(e.word, **kwargs)
         records.append(
             {
@@ -63,6 +76,7 @@ def evaluate_anchor(
                 "pred_stage": res["stage"]["code"],
                 "pred_level": res["stage"]["level"],
                 "evidence_ratio": res["evidence_ratio"],
+                "confidence": res["confidence"],
             }
         )
 
@@ -97,22 +111,32 @@ def evaluate_anchor(
     for r in records:
         confusion[r["expect_stage"]][r["pred_stage"]] += 1
 
-    # 用冻结边界重新分类，检验与 STAGES 边界一致
-    boundary_predictions = [
-        f"S{classify_with_boundaries(r['cji'], BOUNDARIES)}" for r in records
-    ]
-    boundary_consistent = all(
-        boundary_predictions[i] == records[i]["pred_stage"] for i in range(n)
-    )
+    # 用冻结边界重新分类，检验与 STAGES 边界一致（仅在 balanced 画像下）
+    if profile == "balanced":
+        boundary_predictions = [
+            f"S{classify_with_boundaries(r['cji'], BOUNDARIES)}" for r in records
+        ]
+        boundary_consistent = all(
+            boundary_predictions[i] == records[i]["pred_stage"] for i in range(n)
+        )
+    else:
+        boundary_consistent = True
 
     rho = spearman(
         [r["expect_level"] for r in records], [r["cji"] for r in records]
     )
+    conf_counts = Counter(r["confidence"] for r in records)
 
     return {
         "n": n,
+        "mode": "auto" if auto_annotate else "manual",
+        "profile": profile,
         "wordfreq_used": bool(use_wordfreq),
         "boundaries": list(BOUNDARIES),
+        "mean_evidence_ratio": round(sum(r["evidence_ratio"] for r in records) / n, 4),
+        "confidence_distribution": {
+            k: conf_counts.get(k, 0) for k in ("高", "中", "低")
+        },
         "stage_stats": stage_stats,
         "stage_means_strictly_increasing": strictly_increasing,
         "spearman_rho": round(rho, 4),
@@ -120,6 +144,19 @@ def evaluate_anchor(
         "adjacent_accuracy": round(adjacent / n, 4),
         "boundary_consistent": boundary_consistent,
         "confusion_matrix": confusion,
+        "items": [
+            {
+                "word": r["word"],
+                "expect_stage": r["expect_stage"],
+                "expect_level": r["expect_level"],
+                "cji": r["cji"],
+                "pred_stage": r["pred_stage"],
+                "pred_level": r["pred_level"],
+                "evidence_ratio": r["evidence_ratio"],
+                "confidence": r["confidence"],
+            }
+            for r in records
+        ],
         "errors": [
             {
                 "word": r["word"],
@@ -133,14 +170,87 @@ def evaluate_anchor(
     }
 
 
+def evaluate_autolabel(
+    lexicon_path: Optional[str] = None,
+    use_wordfreq: Optional[bool] = None,
+) -> Dict[str, Any]:
+    """在原创锚点上评估自动标注器三路的覆盖率与准确率。"""
+    if use_wordfreq is None:
+        use_wordfreq = wordfreq_available()
+    zipf_fn = _zipf_provider() if use_wordfreq else None
+    entries = load_anchor_lexicon(lexicon_path)
+    n = len(entries)
+
+    pos_correct = pos_covered = 0
+    reg_correct = reg_covered = 0
+    conc_errors: List[float] = []
+    gold_conc: List[float] = []
+    pred_conc: List[float] = []
+    pos_confusion: Dict[str, Dict[str, int]] = {}
+    reg_confusion: Dict[str, Dict[str, int]] = {}
+
+    for e in entries:
+        auto = auto_annotate(e.word, zipf_fn(e.word) if zipf_fn else None)
+        gold_pos = e.pos.strip().lower()
+        if auto.pos is not None:
+            pos_covered += 1
+            if auto.pos == gold_pos:
+                pos_correct += 1
+            pos_confusion.setdefault(gold_pos, {})
+            pos_confusion[gold_pos][auto.pos] = pos_confusion[gold_pos].get(auto.pos, 0) + 1
+        gold_reg = e.register.strip().lower()
+        if auto.register is not None:
+            reg_covered += 1
+            if auto.register == gold_reg:
+                reg_correct += 1
+            reg_confusion.setdefault(gold_reg, {})
+            reg_confusion[gold_reg][auto.register] = (
+                reg_confusion[gold_reg].get(auto.register, 0) + 1
+            )
+        if auto.concreteness is not None:
+            err = abs(float(auto.concreteness) - float(e.concreteness))
+            conc_errors.append(err)
+            gold_conc.append(float(e.concreteness))
+            pred_conc.append(float(auto.concreteness))
+
+    result: Dict[str, Any] = {
+        "n": n,
+        "wordfreq_used": bool(use_wordfreq),
+        "pos": {
+            "coverage": round(pos_covered / n, 4),
+            "accuracy": round(pos_correct / max(1, pos_covered), 4),
+            "correct": pos_correct,
+            "covered": pos_covered,
+        },
+        "register": {
+            "coverage": round(reg_covered / n, 4),
+            "accuracy": round(reg_correct / max(1, reg_covered), 4),
+            "correct": reg_correct,
+            "covered": reg_covered,
+        },
+        "concreteness": {
+            "coverage": round(len(conc_errors) / n, 4),
+            "mae": round(sum(conc_errors) / len(conc_errors), 4) if conc_errors else None,
+            "spearman_rho": round(spearman(pred_conc, gold_conc), 4) if conc_errors else None,
+        },
+        "note": "自动标注为启发式低可靠性预标注；聚合时 C 可靠性 0.35、X 可靠性 0.45。",
+    }
+    return result
+
+
 def format_report(result: Dict[str, Any]) -> str:
     lines = []
     lines.append("词阶 CiJie · 锚点基准报告")
-    lines.append(f"样本量：{result['n']} 词（每阶 25 词，原创人工标注）")
+    mode_label = "自动标注模式（无 IPA/无人工标注）" if result.get("mode") == "auto" else "手动标注模式（六维完整）"
+    lines.append(f"样本量：{result['n']} 词（原创人工锚点，每阶等量）　评估方式：{mode_label}")
+    lines.append(f"画像：{result.get('profile', 'balanced')}")
     lines.append(
         "词频来源：" + ("wordfreq（启用 F 维度）" if result["wordfreq_used"] else "未启用（无 F 维度）")
     )
-    lines.append(f"冻结边界：{result['boundaries']}")
+    lines.append(
+        f"冻结边界：{result['boundaries']}　平均证据充分度：{result['mean_evidence_ratio']:.2f}"
+        f"　置信度分布：{result['confidence_distribution']}"
+    )
     lines.append("")
     lines.append("各阶 CJI 分布：")
     lines.append("  阶段     n    均值    中位数    最小    最大")
@@ -173,4 +283,20 @@ def format_report(result: Dict[str, Any]) -> str:
             lines.append(
                 f"  {e['word']:<15s} 人工 {e['expect']} → 预测 {e['pred']}（CJI={e['cji']:.1f}）"
             )
+    return "\n".join(lines)
+
+
+def format_autolabel_report(result: Dict[str, Any]) -> str:
+    pos = result["pos"]
+    reg = result["register"]
+    conc = result["concreteness"]
+    lines = [
+        "词阶 CiJie · 自动标注器评估（原创锚点 150 词）",
+        f"词频辅助：{'wordfreq' if result['wordfreq_used'] else '未启用'}",
+        f"词性：覆盖 {pos['coverage'] * 100:.1f}%，覆盖内准确率 {pos['accuracy'] * 100:.1f}%（{pos['correct']}/{pos['covered']}）",
+        f"语域：覆盖 {reg['coverage'] * 100:.1f}%，覆盖内准确率 {reg['accuracy'] * 100:.1f}%（{reg['correct']}/{reg['covered']}）",
+        f"具象度：覆盖 {conc['coverage'] * 100:.1f}%，MAE={conc['mae']}，ρ={conc['spearman_rho']}",
+        "",
+        "说明：" + result["note"],
+    ]
     return "\n".join(lines)

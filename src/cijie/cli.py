@@ -2,10 +2,15 @@
 
 用法示例：
     python -m cijie score ambiguous --ipa "æmˈbɪɡjuəs" --pos adj --register formal --concreteness 1
-    python -m cijie batch words.csv --out scored.csv --use-wordfreq
+    python -m cijie batch words.csv --out scored.csv --use-wordfreq --auto-annotate
     python -m cijie corpus book.txt --out freq.tsv
     python -m cijie benchmark
+    python -m cijie benchmark --auto
+    python -m cijie autolabel-eval
+    python -m cijie validate
     python -m cijie calibrate labels.tsv
+    python -m cijie fit-weights data/anchor_lexicon.tsv --use-wordfreq
+    python -m cijie rasch responses.csv
 """
 
 from __future__ import annotations
@@ -19,12 +24,20 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from . import __algorithm_version__, __version__
-from .benchmark import evaluate_anchor, format_report
+from .benchmark import (
+    evaluate_anchor,
+    evaluate_autolabel,
+    format_autolabel_report,
+    format_report,
+    wordfreq_available,
+)
 from .calibration import classify_with_boundaries, midpoint_boundaries
 from .corpus import build_frequency_table, write_frequency_tsv
-from .lexicon import default_data_dir
+from .profiles import PROFILES, get_profile, profile_names
+from .psychometrics import fit_rasch, learn_dimension_weights
 from .scoring import DIMENSION_ORDER, analyze, format_explanation
-from .stages import BOUNDARIES
+from .stages import BOUNDARIES, STAGES
+from .validation import bootstrap_confidence_intervals, cross_validate_boundaries
 
 ANNOTATION_FIELDS = ("ipa", "zipf", "pos", "register", "concreteness", "opacity")
 
@@ -36,6 +49,15 @@ def _add_annotation_args(p: argparse.ArgumentParser) -> None:
     p.add_argument("--register", help="语域：everyday/school/formal/academic")
     p.add_argument("--concreteness", type=float, help="具象度 1（最抽象）~ 5（最具体）")
     p.add_argument("--opacity", type=float, help="语义不透明性 0~1")
+
+
+def _add_profile_arg(p: argparse.ArgumentParser) -> None:
+    p.add_argument(
+        "--profile",
+        default="balanced",
+        choices=list(profile_names()),
+        help="学习者画像：balanced（默认）/ receptive（听读）/ productive（说写）",
+    )
 
 
 def _parse_float(value: Any, field: str) -> Optional[float]:
@@ -87,6 +109,35 @@ def _read_table(path: Path, encoding: str) -> Tuple[List[Dict[str, str]], List[s
     return rows, [f.strip().lower() for f in fieldnames]
 
 
+def _analyze_row(
+    raw: Dict[str, str],
+    zipf_fn,
+    *,
+    auto_annotate: bool = False,
+    profile: str = "balanced",
+    use_manual: bool = True,
+) -> Dict[str, Any]:
+    word = str(raw.get("word", "")).strip()
+    if not word:
+        raise ValueError("空词条")
+    zipf = _parse_float(raw.get("zipf"), "zipf") if use_manual else None
+    if zipf is None and zipf_fn is not None:
+        zipf = zipf_fn(word)
+    if use_manual:
+        return analyze(
+            word,
+            ipa=_optional_str(raw.get("ipa")),
+            zipf=zipf,
+            pos=_optional_str(raw.get("pos")),
+            register=_optional_str(raw.get("register")),
+            concreteness=_parse_float(raw.get("concreteness"), "concreteness"),
+            opacity=_parse_float(raw.get("opacity"), "opacity"),
+            auto_annotate=auto_annotate,
+            profile=profile,
+        )
+    return analyze(word, zipf=zipf, auto_annotate=True, profile=profile)
+
+
 def cmd_score(args: argparse.Namespace) -> int:
     try:
         result = analyze(
@@ -97,6 +148,8 @@ def cmd_score(args: argparse.Namespace) -> int:
             register=args.register,
             concreteness=args.concreteness,
             opacity=args.opacity,
+            auto_annotate=args.auto_annotate,
+            profile=args.profile,
         )
     except ValueError as exc:
         print(f"错误：{exc}", file=sys.stderr)
@@ -132,8 +185,10 @@ def cmd_batch(args: argparse.Namespace) -> int:
         "cji",
         "stage_code",
         "stage_name_zh",
+        "profile",
         "evidence_ratio",
         "confidence",
+        "auto_annotated",
         *[f"score_{k}" for k in DIMENSION_ORDER],
         "error",
     ]
@@ -151,23 +206,22 @@ def cmd_batch(args: argparse.Namespace) -> int:
             out_rows.append(out)
             continue
         try:
-            zipf = _parse_float(raw.get("zipf"), "zipf")
-            if zipf is None and zipf_fn is not None:
-                zipf = zipf_fn(word)
-            result = analyze(
-                word,
-                ipa=_optional_str(raw.get("ipa")),
-                zipf=zipf,
-                pos=_optional_str(raw.get("pos")),
-                register=_optional_str(raw.get("register")),
-                concreteness=_parse_float(raw.get("concreteness"), "concreteness"),
-                opacity=_parse_float(raw.get("opacity"), "opacity"),
+            result = _analyze_row(
+                raw,
+                zipf_fn,
+                auto_annotate=args.auto_annotate,
+                profile=args.profile,
+                use_manual=True,
             )
             out["cji"] = result["cji"]
             out["stage_code"] = result["stage"]["code"]
             out["stage_name_zh"] = result["stage"]["name_zh"]
+            out["profile"] = result["profile"]
             out["evidence_ratio"] = result["evidence_ratio"]
             out["confidence"] = result["confidence"]
+            out["auto_annotated"] = ",".join(
+                k for k, v in result.get("auto_annotated", {}).items() if v
+            )
             for k in DIMENSION_ORDER:
                 d = result["dimensions"][k]
                 out[f"score_{k}"] = d["score"] if d["available"] else ""
@@ -215,6 +269,8 @@ def cmd_benchmark(args: argparse.Namespace) -> int:
         result = evaluate_anchor(
             lexicon_path=args.data,
             use_wordfreq=(False if args.no_wordfreq else None),
+            auto_annotate=bool(args.auto),
+            profile=args.profile,
         )
     except Exception as exc:
         print(f"错误：{exc}", file=sys.stderr)
@@ -223,6 +279,92 @@ def cmd_benchmark(args: argparse.Namespace) -> int:
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:
         print(format_report(result))
+    return 0
+
+
+def cmd_autolabel_eval(args: argparse.Namespace) -> int:
+    try:
+        result = evaluate_autolabel(
+            lexicon_path=args.data,
+            use_wordfreq=(False if args.no_wordfreq else None),
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(format_autolabel_report(result))
+    return 0
+
+
+def cmd_validate(args: argparse.Namespace) -> int:
+    try:
+        base = evaluate_anchor(
+            lexicon_path=args.data,
+            use_wordfreq=(False if args.no_wordfreq else None),
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    items = base["items"]
+    levels = [int(it["expect_level"]) for it in items]
+    scores = [float(it["cji"]) for it in items]
+    try:
+        cv = cross_validate_boundaries(levels, scores, k=args.folds, seed=args.seed)
+        boot = bootstrap_confidence_intervals(
+            levels, scores, BOUNDARIES, n_boot=args.bootstrap, seed=args.seed
+        )
+    except ValueError as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+
+    out = {
+        "n": base["n"],
+        "mode": base["mode"],
+        "wordfreq_used": base["wordfreq_used"],
+        "in_sample": {
+            "spearman_rho": base["spearman_rho"],
+            "exact_accuracy": base["exact_accuracy"],
+            "adjacent_accuracy": base["adjacent_accuracy"],
+        },
+        "cross_validation": cv,
+        "bootstrap": boot,
+        "note": "交叉验证每折仅用训练折重拟合边界；bootstrap 使用当前冻结边界评估固定分数。",
+    }
+    if args.json:
+        print(json.dumps(out, ensure_ascii=False, indent=2))
+    else:
+        print("词阶 CiJie · 验证报告（分层 K 折 + Bootstrap）")
+        print(
+            f"样本量：{out['n']}　模式：{'自动' if out['mode'] == 'auto' else '手动'}　"
+            f"词频：{'wordfreq' if out['wordfreq_used'] else '未启用'}"
+        )
+        print(
+            f"样本内：ρ={out['in_sample']['spearman_rho']:.3f}，"
+            f"精确={out['in_sample']['exact_accuracy'] * 100:.1f}%，"
+            f"相邻={out['in_sample']['adjacent_accuracy'] * 100:.1f}%"
+        )
+        print(
+            f"{cv['k']} 折交叉验证（重拟合边界）："
+            f"精确={cv['mean_exact'] * 100:.1f}%±{cv['sd_exact'] * 100:.1f}，"
+            f"相邻={cv['mean_adjacent'] * 100:.1f}%±{cv['sd_adjacent'] * 100:.1f}"
+        )
+        print(
+            f"  （留出折合并后：精确={cv['pooled_exact_accuracy'] * 100:.1f}%，"
+            f"相邻={cv['pooled_adjacent_accuracy'] * 100:.1f}%）"
+        )
+        b = boot
+        print(
+            f"Bootstrap 95% CI（{b['n_boot']} 次）："
+            f"ρ [{b['spearman']['low']:.3f}, {b['spearman']['high']:.3f}]，"
+            f"精确 [{b['exact_accuracy']['low'] * 100:.1f}%, {b['exact_accuracy']['high'] * 100:.1f}%]，"
+            f"相邻 [{b['adjacent_accuracy']['low'] * 100:.1f}%, {b['adjacent_accuracy']['high'] * 100:.1f}%]"
+        )
+        print("说明：" + out["note"])
+    if args.out:
+        Path(args.out).write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"已写入：{args.out}")
     return 0
 
 
@@ -258,18 +400,7 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
             skipped += 1
             continue
         try:
-            zipf = _parse_float(raw.get("zipf"), "zipf")
-            if zipf is None and zipf_fn is not None:
-                zipf = zipf_fn(word)
-            res = analyze(
-                word,
-                ipa=_optional_str(raw.get("ipa")),
-                zipf=zipf,
-                pos=_optional_str(raw.get("pos")),
-                register=_optional_str(raw.get("register")),
-                concreteness=_parse_float(raw.get("concreteness"), "concreteness"),
-                opacity=_parse_float(raw.get("opacity"), "opacity"),
-            )
+            res = _analyze_row(raw, zipf_fn, profile="balanced", use_manual=True)
         except ValueError:
             skipped += 1
             continue
@@ -290,7 +421,7 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
         "boundaries": boundaries,
         "in_sample_exact_accuracy": round(exact / len(records), 4),
         "stage_counts": {f"S{k}": len(v) for k, v in scores_by_stage.items()},
-        "note": "样本内阈值；正式使用请用独立测试集交叉验证。",
+        "note": "样本内阈值；请用 validate 子命令查看交叉验证结果。",
     }
     print(json.dumps(result, ensure_ascii=False, indent=2))
     if args.out:
@@ -301,10 +432,107 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_fit_weights(args: argparse.Namespace) -> int:
+    in_path = Path(args.input)
+    try:
+        rows, _ = _read_table(in_path, args.encoding)
+    except (OSError, ValueError) as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    zipf_fn = None
+    if args.use_wordfreq:
+        try:
+            zipf_fn = _get_wordfreq_fn()
+        except RuntimeError as exc:
+            print(f"错误：{exc}", file=sys.stderr)
+            return 2
+
+    records: List[Dict[str, Any]] = []
+    skipped = 0
+    for raw in rows:
+        stage_raw = str(raw.get("expect_stage", raw.get("stage", ""))).strip().upper()
+        try:
+            level = int(stage_raw.lstrip("S"))
+            if not 1 <= level <= 6:
+                raise ValueError
+            res = _analyze_row(raw, zipf_fn, profile="balanced", use_manual=True)
+        except ValueError:
+            skipped += 1
+            continue
+        dim_scores = {
+            k: (res["dimensions"][k]["score"] if res["dimensions"][k]["available"] else None)
+            for k in DIMENSION_ORDER
+        }
+        if any(v is None for v in dim_scores.values()):
+            skipped += 1
+            continue
+        records.append(
+            {"word": str(raw.get("word", "")).strip(), "expect_level": level, "dim_scores": dim_scores}
+        )
+    try:
+        result = learn_dimension_weights(records, ridge=args.ridge)
+    except ValueError as exc:
+        print(f"错误：{exc}（已跳过 {skipped} 行）", file=sys.stderr)
+        return 2
+    result["skipped"] = skipped
+    result["note"] = "数据驱动权重仅用于对照/研究，默认先验权重不随单次拟合自动替换。"
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0
+
+
+def cmd_rasch(args: argparse.Namespace) -> int:
+    in_path = Path(args.input)
+    if not in_path.exists():
+        print(f"错误：找不到输入文件 {in_path}", file=sys.stderr)
+        return 2
+    text = in_path.read_text(encoding=args.encoding)
+    reader = csv.reader(io.StringIO(text))
+    all_rows = [r for r in reader if any(cell.strip() for cell in r)]
+    if len(all_rows) < 2:
+        print("错误：Rasch 输入需要表头行 + 至少一行作答数据", file=sys.stderr)
+        return 2
+    header = [h.strip() for h in all_rows[0]]
+    responses: List[List[Optional[int]]] = []
+    for r in all_rows[1:]:
+        row: List[Optional[int]] = []
+        for idx in range(len(header)):
+            cell = r[idx].strip() if idx < len(r) else ""
+            if cell in ("", "NA", "na", "null", "None", "-"):
+                row.append(None)
+            else:
+                try:
+                    v = int(float(cell))
+                except ValueError:
+                    print(f"错误：无法解析作答值 {cell!r}", file=sys.stderr)
+                    return 2
+                row.append(v)
+        responses.append(row)
+    try:
+        result = fit_rasch(responses, item_names=header)
+    except ValueError as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print("Rasch 1PL 拟合结果（b 越高越难，θ 越高能力越强，均中心化为均值 0）：")
+        print(f"  收敛：{result['converged']}（{result['iterations']} 轮）")
+        print("  题项难度 b：")
+        pairs = [
+            (name, b) for name, b in zip(result["item_names"], result["item_difficulties"]) if b is not None
+        ]
+        for name, b in sorted(pairs, key=lambda x: x[1], reverse=True):
+            print(f"    {name:<14s} {b:+.3f}")
+        if result["dropped_items"]:
+            print("  剔除题项（全对/全错/无区分度）：" + ", ".join(result["dropped_items"]))
+        print(f"  有效被试：{len(result['active_persons'])}/{len(result['person_names'])}")
+    return 0
+
+
 def cmd_demo(args: argparse.Namespace) -> int:
     words = ["cat", "rabbit", "library", "environment", "ambiguous", "ubiquitous"]
     print(f"词阶 CiJie v{__version__}（{__algorithm_version__}）零标注基线演示")
-    print(f"默认权重：{analyze('cat')['dimensions']['O']['weight']} 等，边界：{list(BOUNDARIES)}")
+    print(f"默认画像：balanced；边界：{list(BOUNDARIES)}；可选画像：{', '.join(profile_names())}")
     print("")
     print(f"{'单词':<14s}{'CJI':>7s}  {'阶段':<4s}{'置信度':<5s} 阶段名")
     for w in words:
@@ -314,14 +542,14 @@ def cmd_demo(args: argparse.Namespace) -> int:
             f"{r['stage']['name_zh']}"
         )
     print("")
-    print("提示：使用 `python -m cijie score <word> --json` 查看六维分解。")
+    print("提示：使用 `python -m cijie score <word> --json` 查看六维分解与可靠性折减。")
     return 0
 
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="cijie",
-        description="词阶 CiJie · 六维六阶词汇难度分级算法（CGF-1.0）",
+        description="词阶 CiJie · 六维六阶词汇难度分级算法（CGF-1.1）",
     )
     parser.add_argument(
         "--version", action="version", version=f"cijie {__version__} ({__algorithm_version__})"
@@ -331,6 +559,8 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("score", help="给单个单词打分并解释")
     p.add_argument("word")
     _add_annotation_args(p)
+    p.add_argument("--auto-annotate", action="store_true", help="缺失标注用自动标注器补齐（低可靠性）")
+    _add_profile_arg(p)
     p.add_argument("--json", action="store_true", help="输出 JSON")
     p.set_defaults(func=cmd_score)
 
@@ -338,6 +568,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("input")
     p.add_argument("--out", help="输出 CSV 路径（默认：<输入名>_scored.csv）")
     p.add_argument("--use-wordfreq", action="store_true", help="用 wordfreq 自动补充 zipf")
+    p.add_argument("--auto-annotate", action="store_true", help="缺失标注用自动标注器补齐")
+    _add_profile_arg(p)
     p.add_argument("--encoding", default="utf-8-sig")
     p.add_argument("--strict", action="store_true", help="有失败行时返回非零退出码")
     p.set_defaults(func=cmd_batch)
@@ -352,8 +584,26 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("benchmark", help="在原创锚点词表上评估算法")
     p.add_argument("--data", help="锚点词表路径（默认 data/anchor_lexicon.tsv）")
     p.add_argument("--no-wordfreq", action="store_true", help="禁用 wordfreq 词频")
+    p.add_argument("--auto", action="store_true", help="自动标注模式（不使用 IPA 与人工标注）")
+    _add_profile_arg(p)
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_benchmark)
+
+    p = sub.add_parser("autolabel-eval", help="评估自动标注器在锚点上的覆盖率与准确率")
+    p.add_argument("--data", help="锚点词表路径（默认 data/anchor_lexicon.tsv）")
+    p.add_argument("--no-wordfreq", action="store_true")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_autolabel_eval)
+
+    p = sub.add_parser("validate", help="分层 K 折交叉验证 + Bootstrap 置信区间")
+    p.add_argument("--data", help="词表路径（默认 data/anchor_lexicon.tsv）")
+    p.add_argument("--no-wordfreq", action="store_true")
+    p.add_argument("--folds", type=int, default=5)
+    p.add_argument("--bootstrap", type=int, default=1000)
+    p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--out", help="把报告写成 JSON 文件")
+    p.set_defaults(func=cmd_validate)
 
     p = sub.add_parser("calibrate", help="用自带的带阶段标签词表重新校准边界")
     p.add_argument("input", help="CSV/TSV，至少含 word 与 expect_stage（或 stage）列")
@@ -361,6 +611,19 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--use-wordfreq", action="store_true")
     p.add_argument("--encoding", default="utf-8-sig")
     p.set_defaults(func=cmd_calibrate)
+
+    p = sub.add_parser("fit-weights", help="用岭回归从标注数据学习六维权重（研究/对照）")
+    p.add_argument("input", help="含 word、expect_stage 与六维标注的 CSV/TSV")
+    p.add_argument("--use-wordfreq", action="store_true")
+    p.add_argument("--ridge", type=float, default=0.1)
+    p.add_argument("--encoding", default="utf-8-sig")
+    p.set_defaults(func=cmd_fit_weights)
+
+    p = sub.add_parser("rasch", help="对 0/1 作答矩阵拟合 Rasch 1PL 模型")
+    p.add_argument("input", help="CSV：表头为词项名，每行为一名学习者的 0/1 作答")
+    p.add_argument("--encoding", default="utf-8-sig")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_rasch)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)

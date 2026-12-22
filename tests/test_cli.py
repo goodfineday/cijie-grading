@@ -82,6 +82,83 @@ class TestCli(unittest.TestCase):
         code, out, _ = run_cli("demo")
         self.assertEqual(code, 0)
         self.assertIn("萌发阶", out)
+        self.assertIn("balanced", out)
+
+    def test_score_auto_and_profile(self):
+        code, out, _ = run_cli("score", "cat", "--auto-annotate", "--profile", "receptive", "--json")
+        self.assertEqual(code, 0)
+        data = json.loads(out)
+        self.assertEqual(data["profile"], "receptive")
+        self.assertTrue(all(data["auto_annotated"].values()))
+        self.assertEqual(data["dimensions"]["C"]["reliability"], 0.35)
+
+    def test_benchmark_auto_json(self):
+        code, out, _ = run_cli("benchmark", "--auto", "--no-wordfreq", "--json")
+        self.assertEqual(code, 0)
+        data = json.loads(out)
+        self.assertEqual(data["mode"], "auto")
+        self.assertEqual(data["n"], 150)
+        self.assertIn("mean_evidence_ratio", data)
+
+    def test_autolabel_eval_json(self):
+        code, out, _ = run_cli("autolabel-eval", "--no-wordfreq", "--json")
+        self.assertEqual(code, 0)
+        data = json.loads(out)
+        self.assertEqual(data["n"], 150)
+        self.assertGreater(data["pos"]["coverage"], 0.5)
+
+    def test_validate_json(self):
+        code, out, _ = run_cli(
+            "validate", "--no-wordfreq", "--folds", "3", "--bootstrap", "30", "--json"
+        )
+        self.assertEqual(code, 0)
+        data = json.loads(out)
+        self.assertEqual(data["n"], 150)
+        self.assertEqual(data["cross_validation"]["k"], 3)
+        self.assertEqual(data["bootstrap"]["n_boot"], 30)
+        self.assertLessEqual(data["bootstrap"]["spearman"]["low"], data["bootstrap"]["spearman"]["high"])
+
+    def test_fit_weights_command(self):
+        root = Path(__file__).resolve().parents[1]
+        with (root / "data" / "anchor_lexicon.tsv").open(encoding="utf-8") as fh:
+            anchor = list(csv.DictReader(fh, delimiter="\t"))
+        picked = []
+        for stage in ("S1", "S2", "S3", "S4", "S5", "S6"):
+            picked.extend([r for r in anchor if r["expect_stage"] == stage][:2])
+        with tempfile.TemporaryDirectory() as td:
+            inp = Path(td) / "labeled.csv"
+            fields = ["word", "ipa", "zipf", "pos", "register", "concreteness", "opacity", "expect_stage"]
+            with inp.open("w", encoding="utf-8-sig", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=fields)
+                w.writeheader()
+                for i, r in enumerate(picked):
+                    row = {k: r.get(k, "") for k in fields}
+                    row["zipf"] = round(2.5 + 0.4 * i, 2)
+                    row["expect_stage"] = r["expect_stage"]
+                    w.writerow(row)
+            code, out, err = run_cli("fit-weights", str(inp), "--ridge", "0.5")
+            self.assertEqual(code, 0, err)
+            data = json.loads(out)
+            self.assertEqual(data["n_samples"], 12)
+            self.assertAlmostEqual(sum(data["normalized_weights"].values()), 1.0, places=4)
+
+    def test_rasch_command(self):
+        rows = ["itemA,itemB,itemC,itemD"]
+        for i in range(30):
+            a = 1 if (i % 3) else 0
+            b = 1 if (i % 4) else 0
+            c = 1 if (i % 2) else 0
+            d = 1 if (i % 5 == 0) else 0
+            rows.append(f"{a},{b},{c},{d}")
+        with tempfile.TemporaryDirectory() as td:
+            inp = Path(td) / "resp.csv"
+            inp.write_text("\n".join(rows), encoding="utf-8")
+            code, out, err = run_cli("rasch", str(inp), "--json")
+            self.assertEqual(code, 0, err)
+            data = json.loads(out)
+            self.assertEqual(len(data["item_names"]), 4)
+            self.assertEqual(len(data["item_difficulties"]), 4)
+            self.assertIn("converged", data)
 
 
 if __name__ == "__main__":
