@@ -4,6 +4,8 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
+> **v1.6 新增**：词库 v1.1 质量完善——加入原创常见词词性白名单（修正 `bed/garden/family/red/get` 等形态规则误判，词性覆盖 87.1%→100%，具象度覆盖 87.1%→99.4%），并生成 400 条优先人工复核队列 `reports/lexicon_v1/review_queue.tsv`。语域仍保守弃权、`opacity` 仍留空，全部词条仍未人工复核。
+>
 > **v1.5 新增**：原创轻量分级词库 v1——从自拟的 3,036 个候选词生成 `data/cijie_lexicon.tsv`（附 IPA、自动词性/语域/具象度、CGF-1.4 阶段、CJI、Monte Carlo 区间、校准阶别概率与复核状态），并新增 `python -m cijie check-graded-lexicon` 质检入口。词库为**自动辅助未复核版**（`review_status=auto_assisted_unreviewed`），不是人工词典，也不是教材同步词表；详见 [`docs/LEXICON.md`](docs/LEXICON.md)。
 
 > **v1.4 升级要点**：阶别概率校准产品化（`score/batch --calibrate-probabilities`，默认仍保留原始 MC 概率并同时输出 `stage_probability_raw`）；新增影子结构实验（去 M 五维、P/O 合并、四维核心均与完整六维在同一冻结边界下对比，不自动改默认模型）；新增不确定性来源分解（输入测量误差 vs 权重/λ，边界翻转率单独报告）；新增分组公平性诊断（阶段/词长/词频段）；新增外部验证工具包（匿名评分表生成、预注册模板、Rasch/IRR 导入样例）；补充 `CITATION.cff` / `CONTRIBUTING.md`，110 项测试与 v1.4 诊断报告。
@@ -189,7 +191,7 @@ python -m cijie check-graded-lexicon data/cijie_lexicon.tsv --json
 python scripts/build_lexicon.py --src-dir data/lexicon_src --out data/cijie_lexicon.tsv --summary reports/lexicon_v1/summary.json --samples 300 --seed 42
 ```
 
-**重要边界**：这是自动辅助词库，不是精校词典。自动词性/语域/具象度存在误判，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布偏基础（S1–S3 占 88.6%，S6 仅 8 词）。完整字段、覆盖率、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
+**重要边界**：这是自动辅助词库，不是精校词典。`pos` 采用原创常见词白名单 + 形态规则（本候选集覆盖 100%，但只给一个首要词性），`register` 覆盖率 68.0%，`concreteness` 为粗估，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布偏基础（S1–S3 占 89.0%，S6 仅 8 词）。已生成 400 条优先复核队列 `reports/lexicon_v1/review_queue.tsv`，应按队列逐词人工核对后再标记为已复核。完整字段、覆盖率、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
 
 ## 校准、验证与心理测量工具
 
@@ -272,6 +274,8 @@ cijie-grading/
 │   ├── stages.py                六阶与冻结边界
 │   ├── profiles.py              学习画像（balanced / receptive / productive）
 │   ├── lexicon.py               词表加载与结构校验
+│   ├── pos_lexicon.py           原创常见词词性白名单
+│   ├── lexicon_review.py        词库人工复核优先级
 │   ├── corpus.py                自有语料词频（zipf）估计
 │   ├── irr.py                   评分者一致性（Krippendorff α / Cohen κ / ICC）
 │   ├── calibration.py           Spearman / 阈值校准 / Bradley–Terry / 概率校准变换
@@ -297,7 +301,7 @@ cijie-grading/
 │   ├── PREREGISTRATION_TEMPLATE.md 外部验证预注册模板
 │   └── COPYRIGHT.md             版权与合规白皮书
 ├── examples/                    原创示例文本、示例词表、评分/Rasch 模板
-├── tests/                       115 项单元测试（纯标准库）
+├── tests/                       120 项单元测试（纯标准库）
 └── .github/workflows/ci.yml     GitHub Actions（3.9/3.11/3.13：测试、基线、嵌套 CV、打包）
 ```
 

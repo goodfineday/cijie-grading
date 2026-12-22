@@ -14,6 +14,8 @@ import re
 from dataclasses import dataclass
 from typing import Dict, Optional
 
+from .pos_lexicon import CURATED_POS
+
 FUNCTION_WORDS: Dict[str, str] = {}
 _FUNC_GROUPS = {
     "art": "a an the",
@@ -85,7 +87,7 @@ class AutoAnnotation:
     pos: Optional[str]
     register: Optional[str]
     concreteness: Optional[float]
-    method: str = "cijie-heuristic-v2-conservative"
+    method: str = "cijie-heuristic-v3-curated-core"
 
 
 def guess_pos(word: str) -> Optional[str]:
@@ -95,6 +97,8 @@ def guess_pos(word: str) -> Optional[str]:
         return None
     if w in FUNCTION_WORDS:
         return FUNCTION_WORDS[w]
+    if w in CURATED_POS:
+        return CURATED_POS[w]
     if w in ADJ_LY_EXCEPTIONS:
         return "adj"
     if w.endswith("ly") and len(w) > 4:
@@ -195,8 +199,11 @@ def guess_concreteness(
             return 2.0
         return 3.0
     if pos == "noun":
+        # 常见抽象/集合名词词尾（-y/-em/-ice/-age/-ing/-or）降低默认具象度
+        if w.endswith(("y", "em", "ice", "age", "ing", "or")):
+            return 2.0
         if zipf is not None and zipf >= 5.0:
-            return 4.5
+            return 4.0
         if len(w) >= 9:
             return 3.0
         return 4.0

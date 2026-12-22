@@ -1,6 +1,6 @@
 # 分级词库 v1（轻量自动标注版）
 
-**状态：v1 基础词库已生成，可复现、可校验；但仍是自动标注辅助版，尚未经过逐词人工复核或外部独立评分者验证。**
+**状态：v1 基础词库已生成，可复现、可校验；v1.1 起加入高频常见词词性白名单（原创编排）与人工复核队列。词库整体仍是自动辅助版，尚未经过逐词人工复核或外部独立评分者验证。**
 
 ## 1. 当前规模与文件
 
@@ -10,7 +10,10 @@
 | `data/cijie_lexicon.tsv` | 生成的分级词库：**3,036 词**（去重后；目标 3000，实际 3036） |
 | `src/cijie/data/cijie_lexicon.tsv` | 随包分发的副本（与根 `data/` 同步） |
 | `reports/lexicon_v1/summary.json` | 覆盖率、阶段分布、置信度分布、许可说明等汇总 |
+| `reports/lexicon_v1/review_queue.tsv` | 400 条优先人工复核队列（按风险优先级排序，附原因） |
 | `scripts/build_lexicon.py` | 可复现构建脚本 |
+| `scripts/make_lexicon_review_queue.py` | 从词库生成人工复核队列 |
+| `src/cijie/pos_lexicon.py` | 原创编排的常见词词性白名单（修正形态规则误判） |
 | `reports/v1.4/diagnostics.json` | 算法诊断（词库评分使用 CGF-1.4 默认参数） |
 
 > 选词说明：3,036 个词由本项目按通用英语常用词自拟（`original_curated_v1`），**没有从任何教材单元词表、词典、考试大纲或商业词库复制**。`wordfreq==3.1.1` 只提供每词的数值词频（zipf）特征，不参与选词。
@@ -38,14 +41,16 @@
 | `source` | `original_curated_v1` |
 | `review_status` | `auto_assisted_unreviewed`（尚未逐词人工复核） |
 
-## 3. 覆盖率与分布（300 词抽样 MC；构建报告）
+## 3. 覆盖率与分布（v1.1，300 次抽样 MC；构建报告）
 
 - 词数：**3,036**
 - IPA 覆盖：**100%**（CMUdict 全部命中）
-- 自动词性覆盖：87.1%；自动语域覆盖：68.0%；自动具象度覆盖：87.1%
-- 阶段分布：S1 491、S2 1292、S3 907、S4 233、S5 105、S6 8
-- 置信度：中 2,886、低 150、高 0（没有 IPA + 人工标注时，证据充分度按公式自然落在「中/低」）
-- 平均 CJI 40.76（范围 15.6–76.8）
+- 词性覆盖：**100%**（原创常见词白名单 + 形态规则；每个词只给一个首要词性）
+- 自动语域覆盖：**68.0%**（保守弃权）
+- 具象度覆盖：**99.4%**
+- 阶段分布：S1 306、S2 1,436、S3 960、S4 225、S5 101、S6 8
+- 置信度：中 3,036、低 0（这是「证据覆盖率」而非准确率；全部词条仍未经外部验证）
+- 平均 CJI 41.6（范围 16.8–76.8），平均 evidence_ratio 0.7881
 
 ## 4. 构建与校验
 
@@ -60,6 +65,12 @@ python scripts/build_lexicon.py `
   --summary reports/lexicon_v1/summary.json `
   --samples 300 --seed 42
 
+# 生成 400 条优先复核队列
+python scripts/make_lexicon_review_queue.py `
+  --input data/cijie_lexicon.tsv `
+  --out reports/lexicon_v1/review_queue.tsv `
+  --limit 400
+
 # 结构、重复、取值、阶段校验
 python -m cijie check-graded-lexicon data/cijie_lexicon.tsv --json
 
@@ -69,11 +80,12 @@ python -m cijie batch data/cijie_lexicon.tsv --auto-annotate --use-wordfreq --ou
 
 ## 5. 已知局限（必须诚实披露）
 
-1. **自动标注不是词典释义**：`pos / register / concreteness` 是启发式候选，锚点自动词性准确率约 70%、语域覆盖内准确率约 69.9%、具象度 MAE 约 1.03；存在明显误判（如部分短词被默认为名词、`garden` 可能被误判为动词）。当前 `review_status` 全部为 `auto_assisted_unreviewed`。
-2. **证据充分度以「中」为主**：因为使用自动标注而不是人工标注，`evidence_ratio` 平均值约 0.77，没有高置信度词条；`cji_low/high` 反映的是这种测量不确定性。
+1. **自动标注不是词典释义**：`pos` 现由「原创常见词词性白名单 + 形态规则」给出，本候选集的覆盖率 100%，但每个词只保留一个首要词性，多词性词仍可能不符合具体语境；`register` 仍是保守启发式（覆盖 68.0%），`concreteness` 是粗估（1–5）。锚点自动词性准确率 100% 是开发集拟合结果（白名单包含锚点常见词），**不能当作独立验证准确率**；留出集自动精确命中 41.7%、相邻 86.7%。当前 `review_status` 全部为 `auto_assisted_unreviewed`。
+2. **证据充分度以「中」为主**：因为词性白名单与 IPA 覆盖提高，`evidence_ratio` 平均值约 0.788，全部词条置信度为「中」；这不代表已经人工核对或外部验证，`evidence_ratio` 只衡量字段覆盖与来源可靠性，不衡量标签正确率。
 3. **阶段分布偏向基础词**：常用词库天然集中在 S1–S3，S6 仅 8 词；如果要覆盖学术阅读，需要另建「进阶/学术补充词表」，不要误称本词库覆盖全学段。
 4. **词库不是教材同步词表**：不包含任何教材版本、单元顺序或课标对应；`stage` 是 CGF 算法输出，不是官方学段。
 5. **尚未外部验证**：独立评分者与真实学习者 Rasch 数据仍缺；本词库只能作为「可复现的自动预标注基础词库 v1」。
+6. **复核队列只排优先级**：`review_queue.tsv` 按「置信度、词频、字段弃权、短词、易误判词尾、边界距离」排序，不表示排名靠后的词已经正确。
 
 ## 6. 版权与许可
 
@@ -84,6 +96,6 @@ python -m cijie batch data/cijie_lexicon.tsv --auto-annotate --use-wordfreq --ou
 
 ## 7. 下一步建议
 
-1. 按当前词库生成一份「人工复核队列」：优先复核高频且自动标注可能出错的词（短词、`-en/-er/-ing` 结尾、多词性词），把复核后的词条写入 `review_status=manual_reviewed`。
+1. **先做人工复核**：`reports/lexicon_v1/review_queue.tsv` 已按风险排出 400 条优先队列；从第 1 名开始逐词核对 `pos / register / concreteness / stage_code`，复核后将词条标记为 `manual_reviewed`（不要整表直接改成已复核）。
 2. 若要覆盖 S4–S6 学术阅读，新增一份原创进阶词源（约 500–1000 词），单独质检，不要用教材词表补。
 3. 用 `scripts/make_rating_sheets.py` 抽取 300 词做独立评分者盲评，检查自动阶段与人类判断的一致性；在此之前不宣称词库已达到产品级效度。

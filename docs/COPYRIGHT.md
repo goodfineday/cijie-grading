@@ -24,7 +24,7 @@
 5. **六阶阶段体系**：萌发/具象/情境/结构/概念/学术六阶的命名、描述与区间；
 6. **锚点、留出与分级词库**：150 词原创开发锚点（`anchor_lexicon.tsv`）、60 词原创留出集（`holdout_lexicon.tsv`）与 3,036 词原创轻量分级词库 v1（`cijie_lexicon.tsv`，自拟候选词源），及其自动辅助标注、原创例句、相邻阶中位数中点规则；
 7. **学习画像**：`balanced / receptive / productive` 三套自定权重与对应冻结边界（专家先验）；
-8. **自动标注启发式**：`autolabel.py` 中自编的封闭词类小词表、词缀猜测、语域保守弃权规则/具象度估计规则；
+8. **自动标注启发式与词性白名单**：`autolabel.py` 中自编的封闭词类小词表、词缀猜测、语域保守弃权规则/具象度估计规则；`pos_lexicon.py` 中原创编排的常见词词性白名单（语言事实 + 人工归纳，不来自任何词典/教材）；`lexicon_review.py` 的复核优先级规则；
 9. **校准、验证与心理测量工具**：纯 Python 的 Spearman、中点边界、Bradley–Terry（含 Bootstrap CI）、分层 K 折与嵌套/重复嵌套交叉验证、配对 Bootstrap、Bootstrap 边界抽样、经验可靠性校准、维度相关/VIF/消融增量/概率校准、岭回归闭式解、Rasch 1PL（标准误/MNSQ/分离信度）、Mantel–Haenszel DIF、Krippendorff α、加权 Cohen κ、ICC(2,1) 自实现与合成数据自检；
 10. **代码与文档**：全部源文件、测试、示例文本、验证协议（`docs/VALIDATION_PROTOCOL.md`）。
 
