@@ -89,4 +89,82 @@ def load_anchor_lexicon(path: Optional[str] = None) -> List[AnchorEntry]:
                 raise ValueError(f"锚点词表第 {i} 行数据有误：{exc}") from exc
     if not entries:
         raise ValueError("锚点词表为空")
+    words = [e.word for e in entries]
+    if len(words) != len(set(words)):
+        dups = sorted({w for w in words if words.count(w) > 1})
+        raise ValueError(f"锚点词表存在重复词条：{dups}")
+    for e in entries:
+        if e.expect_stage not in ("S1", "S2", "S3", "S4", "S5", "S6"):
+            raise ValueError(f"锚点词表 expect_stage 非法：{e.word} -> {e.expect_stage}")
+        if not (1.0 <= e.concreteness <= 5.0):
+            raise ValueError(f"锚点词表具象度越界：{e.word} -> {e.concreteness}")
+        if not (0.0 <= e.opacity <= 1.0):
+            raise ValueError(f"锚点词表 opacity 越界：{e.word} -> {e.opacity}")
     return entries
+
+
+def validate_lexicon_file(path: str) -> Dict[str, object]:
+    """独立数据质量检查：返回错误/警告列表，不抛异常，供 CLI `check-lexicon` 使用。"""
+    file_path = Path(path)
+    errors: List[str] = []
+    warnings: List[str] = []
+    if not file_path.exists():
+        return {"file": str(file_path), "ok": False, "errors": [f"文件不存在：{file_path}"], "warnings": [], "n_rows": 0}
+    with file_path.open("r", encoding="utf-8", newline="") as fh:
+        reader = csv.DictReader(fh, delimiter="\t")
+        fieldnames = [f.strip() for f in (reader.fieldnames or [])]
+        missing = [c for c in REQUIRED_COLUMNS if c not in fieldnames]
+        if missing:
+            errors.append(f"缺少列：{missing}")
+        raw_rows = list(reader)
+    valid_stages = {"S1", "S2", "S3", "S4", "S5", "S6"}
+    allowed_pos = {"noun", "verb", "adj", "adv", "prep", "conj", "pron", "det", "aux", "modal", "art", "num", "phrase", "idiom"}
+    allowed_reg = {"everyday", "school", "formal", "academic", "daily", "core"}
+    seen: Dict[str, int] = {}
+    stage_counts: Dict[str, int] = {}
+    for i, row in enumerate(raw_rows, start=2):
+        word = (row.get("word") or "").strip()
+        if not word:
+            errors.append(f"第 {i} 行 word 为空")
+            continue
+        if word in seen:
+            errors.append(f"第 {i} 行重复词条 {word!r}（首次出现在第 {seen[word]} 行）")
+        seen[word] = i
+        if not all(ch.isalpha() or ch in "' -" for ch in word):
+            errors.append(f"第 {i} 行 word 含非法字符：{word!r}")
+        stage = (row.get("expect_stage") or "").strip().upper()
+        if stage not in valid_stages:
+            errors.append(f"第 {i} 行 expect_stage 非法：{stage!r}")
+        else:
+            stage_counts[stage] = stage_counts.get(stage, 0) + 1
+        try:
+            c = float(row.get("concreteness") or "")
+            if not (1.0 <= c <= 5.0):
+                errors.append(f"第 {i} 行 concreteness 越界：{c}")
+        except ValueError:
+            errors.append(f"第 {i} 行 concreteness 不是数字")
+        try:
+            o = float(row.get("opacity") or "")
+            if not (0.0 <= o <= 1.0):
+                errors.append(f"第 {i} 行 opacity 越界：{o}")
+        except ValueError:
+            errors.append(f"第 {i} 行 opacity 不是数字")
+        pos = (row.get("pos") or "").strip().lower()
+        if pos and pos not in allowed_pos:
+            errors.append(f"第 {i} 行 pos 非法：{pos!r}")
+        reg = (row.get("register") or "").strip().lower()
+        if reg and reg not in allowed_reg:
+            errors.append(f"第 {i} 行 register 非法：{reg!r}")
+        for col in ("ipa", "example"):
+            if not (row.get(col) or "").strip():
+                warnings.append(f"第 {i} 行 {col} 为空")
+    if len(set(stage_counts.values())) > 1:
+        warnings.append(f"各阶样本数不均衡：{stage_counts}")
+    return {
+        "file": str(file_path),
+        "ok": not errors,
+        "n_rows": len(raw_rows),
+        "stage_counts": stage_counts,
+        "errors": errors,
+        "warnings": warnings,
+    }

@@ -1,0 +1,416 @@
+{
+  "n": 150,
+  "mode": "manual",
+  "wordfreq_used": true,
+  "in_sample": {
+    "spearman_rho": 0.9666,
+    "exact_accuracy": 0.7867,
+    "adjacent_accuracy": 0.9933
+  },
+  "cross_validation": {
+    "k": 5,
+    "seed": 42,
+    "folds": [
+      {
+        "fold": 1,
+        "n_test": 30,
+        "exact_accuracy": 0.7333,
+        "adjacent_accuracy": 1.0,
+        "boundaries": [
+          29.5,
+          42.0,
+          56.0,
+          64.9,
+          72.3
+        ]
+      },
+      {
+        "fold": 2,
+        "n_test": 30,
+        "exact_accuracy": 0.7667,
+        "adjacent_accuracy": 1.0,
+        "boundaries": [
+          29.3,
+          42.3,
+          56.2,
+          65.1,
+          73.3
+        ]
+      },
+      {
+        "fold": 3,
+        "n_test": 30,
+        "exact_accuracy": 0.8,
+        "adjacent_accuracy": 1.0,
+        "boundaries": [
+          29.3,
+          41.9,
+          55.9,
+          64.6,
+          72.3
+        ]
+      },
+      {
+        "fold": 4,
+        "n_test": 30,
+        "exact_accuracy": 0.8333,
+        "adjacent_accuracy": 1.0,
+        "boundaries": [
+          29.4,
+          42.2,
+          56.0,
+          64.4,
+          72.3
+        ]
+      },
+      {
+        "fold": 5,
+        "n_test": 30,
+        "exact_accuracy": 0.7667,
+        "adjacent_accuracy": 0.9667,
+        "boundaries": [
+          29.3,
+          42.0,
+          55.9,
+          65.1,
+          73.2
+        ]
+      }
+    ],
+    "mean_exact": 0.78,
+    "sd_exact": 0.038,
+    "mean_adjacent": 0.9933,
+    "sd_adjacent": 0.0149,
+    "pooled_exact_accuracy": 0.78,
+    "pooled_adjacent_accuracy": 0.9933,
+    "in_sample_exact_accuracy": 0.7867,
+    "in_sample_adjacent_accuracy": 0.9933
+  },
+  "bootstrap": {
+    "n_boot": 1000,
+    "seed": 42,
+    "alpha": 0.05,
+    "spearman": {
+      "point": 0.9666,
+      "low": 0.9538,
+      "high": 0.9738
+    },
+    "exact_accuracy": {
+      "point": 0.7867,
+      "low": 0.72,
+      "high": 0.8533
+    },
+    "adjacent_accuracy": {
+      "point": 0.9933,
+      "low": 0.98,
+      "high": 1.0
+    }
+  },
+  "note": "交叉验证每折仅用训练折重拟合边界；bootstrap 使用当前冻结边界评估固定分数。",
+  "nested_cv": {
+    "k": 5,
+    "inner_k": 3,
+    "ridge": 0.1,
+    "seed": 42,
+    "lambdas": [
+      0.0,
+      0.1,
+      0.2,
+      0.25,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "folds": [
+      {
+        "fold": 1,
+        "n_test": 30,
+        "selected_lambda": 0.2,
+        "learned_weights": {
+          "F": 0.3336,
+          "P": 0.0892,
+          "O": 0.1028,
+          "M": 0.0,
+          "C": 0.1306,
+          "X": 0.3439
+        },
+        "nested_boundaries": [
+          29.1,
+          40.3,
+          52.9,
+          62.5,
+          70.4
+        ],
+        "nested_exact_accuracy": 0.7667,
+        "nested_adjacent_accuracy": 1.0,
+        "fixed_exact_accuracy": 0.7333,
+        "fixed_adjacent_accuracy": 1.0,
+        "inner_lambda_scores": {
+          "0.0": {
+            "exact": 0.7844,
+            "adjacent": 1.0
+          },
+          "0.1": {
+            "exact": 0.8029,
+            "adjacent": 1.0
+          },
+          "0.2": {
+            "exact": 0.8056,
+            "adjacent": 1.0
+          },
+          "0.25": {
+            "exact": 0.7897,
+            "adjacent": 1.0
+          },
+          "0.3": {
+            "exact": 0.7751,
+            "adjacent": 0.9907
+          },
+          "0.4": {
+            "exact": 0.7672,
+            "adjacent": 0.9907
+          },
+          "0.5": {
+            "exact": 0.7011,
+            "adjacent": 0.9907
+          }
+        }
+      },
+      {
+        "fold": 2,
+        "n_test": 30,
+        "selected_lambda": 0.25,
+        "learned_weights": {
+          "F": 0.3513,
+          "P": 0.1035,
+          "O": 0.0683,
+          "M": 0.0,
+          "C": 0.1505,
+          "X": 0.3264
+        },
+        "nested_boundaries": [
+          30.2,
+          42.6,
+          55.9,
+          64.7,
+          73.2
+        ],
+        "nested_exact_accuracy": 0.6667,
+        "nested_adjacent_accuracy": 1.0,
+        "fixed_exact_accuracy": 0.7667,
+        "fixed_adjacent_accuracy": 1.0,
+        "inner_lambda_scores": {
+          "0.0": {
+            "exact": 0.7884,
+            "adjacent": 1.0
+          },
+          "0.1": {
+            "exact": 0.7897,
+            "adjacent": 1.0
+          },
+          "0.2": {
+            "exact": 0.8122,
+            "adjacent": 1.0
+          },
+          "0.25": {
+            "exact": 0.8201,
+            "adjacent": 1.0
+          },
+          "0.3": {
+            "exact": 0.8029,
+            "adjacent": 0.9921
+          },
+          "0.4": {
+            "exact": 0.8108,
+            "adjacent": 0.9921
+          },
+          "0.5": {
+            "exact": 0.7619,
+            "adjacent": 0.9921
+          }
+        }
+      },
+      {
+        "fold": 3,
+        "n_test": 30,
+        "selected_lambda": 0.3,
+        "learned_weights": {
+          "F": 0.316,
+          "P": 0.076,
+          "O": 0.0862,
+          "M": 0.0,
+          "C": 0.1593,
+          "X": 0.3624
+        },
+        "nested_boundaries": [
+          30.5,
+          43.2,
+          58.1,
+          67.3,
+          74.6
+        ],
+        "nested_exact_accuracy": 0.7667,
+        "nested_adjacent_accuracy": 1.0,
+        "fixed_exact_accuracy": 0.8,
+        "fixed_adjacent_accuracy": 1.0,
+        "inner_lambda_scores": {
+          "0.0": {
+            "exact": 0.75,
+            "adjacent": 1.0
+          },
+          "0.1": {
+            "exact": 0.7421,
+            "adjacent": 1.0
+          },
+          "0.2": {
+            "exact": 0.7421,
+            "adjacent": 1.0
+          },
+          "0.25": {
+            "exact": 0.7593,
+            "adjacent": 0.9921
+          },
+          "0.3": {
+            "exact": 0.7685,
+            "adjacent": 0.9921
+          },
+          "0.4": {
+            "exact": 0.7328,
+            "adjacent": 0.9921
+          },
+          "0.5": {
+            "exact": 0.664,
+            "adjacent": 0.9921
+          }
+        }
+      },
+      {
+        "fold": 4,
+        "n_test": 30,
+        "selected_lambda": 0.1,
+        "learned_weights": {
+          "F": 0.3267,
+          "P": 0.0671,
+          "O": 0.0957,
+          "M": 0.0,
+          "C": 0.1455,
+          "X": 0.365
+        },
+        "nested_boundaries": [
+          25.7,
+          36.8,
+          48.6,
+          58.3,
+          68.1
+        ],
+        "nested_exact_accuracy": 0.7667,
+        "nested_adjacent_accuracy": 1.0,
+        "fixed_exact_accuracy": 0.8333,
+        "fixed_adjacent_accuracy": 1.0,
+        "inner_lambda_scores": {
+          "0.0": {
+            "exact": 0.7844,
+            "adjacent": 1.0
+          },
+          "0.1": {
+            "exact": 0.7923,
+            "adjacent": 1.0
+          },
+          "0.2": {
+            "exact": 0.7844,
+            "adjacent": 1.0
+          },
+          "0.25": {
+            "exact": 0.7685,
+            "adjacent": 1.0
+          },
+          "0.3": {
+            "exact": 0.7685,
+            "adjacent": 0.9907
+          },
+          "0.4": {
+            "exact": 0.7354,
+            "adjacent": 0.9907
+          },
+          "0.5": {
+            "exact": 0.705,
+            "adjacent": 0.9907
+          }
+        }
+      },
+      {
+        "fold": 5,
+        "n_test": 30,
+        "selected_lambda": 0.3,
+        "learned_weights": {
+          "F": 0.3377,
+          "P": 0.0936,
+          "O": 0.0795,
+          "M": 0.0,
+          "C": 0.1666,
+          "X": 0.3226
+        },
+        "nested_boundaries": [
+          31.3,
+          44.4,
+          58.2,
+          67.0,
+          75.0
+        ],
+        "nested_exact_accuracy": 0.8333,
+        "nested_adjacent_accuracy": 0.9667,
+        "fixed_exact_accuracy": 0.7667,
+        "fixed_adjacent_accuracy": 0.9667,
+        "inner_lambda_scores": {
+          "0.0": {
+            "exact": 0.7646,
+            "adjacent": 1.0
+          },
+          "0.1": {
+            "exact": 0.7579,
+            "adjacent": 1.0
+          },
+          "0.2": {
+            "exact": 0.7593,
+            "adjacent": 1.0
+          },
+          "0.25": {
+            "exact": 0.7593,
+            "adjacent": 1.0
+          },
+          "0.3": {
+            "exact": 0.7751,
+            "adjacent": 1.0
+          },
+          "0.4": {
+            "exact": 0.7262,
+            "adjacent": 1.0
+          },
+          "0.5": {
+            "exact": 0.7421,
+            "adjacent": 1.0
+          }
+        }
+      }
+    ],
+    "nested": {
+      "mean_exact": 0.76,
+      "sd_exact": 0.0596,
+      "mean_adjacent": 0.9933,
+      "sd_adjacent": 0.0149,
+      "pooled_exact_accuracy": 0.76,
+      "pooled_adjacent_accuracy": 0.9933
+    },
+    "fixed_prior": {
+      "mean_exact": 0.78,
+      "sd_exact": 0.038,
+      "mean_adjacent": 0.9933,
+      "sd_adjacent": 0.0149,
+      "pooled_exact_accuracy": 0.78,
+      "pooled_adjacent_accuracy": 0.9933
+    },
+    "delta_pooled_exact": -0.02,
+    "delta_pooled_adjacent": 0.0,
+    "note": "嵌套折在训练集内部重新学习权重、选择 lambda 并拟合边界；fixed_prior 只用先验权重与 lambda=0.25，仅重拟合边界。"
+  }
+}

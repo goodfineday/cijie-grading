@@ -17,8 +17,34 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Run unit tests (stdlib only)
+      - name: Install pinned frequency adapter
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "wordfreq==3.1.1"
+      - name: Compile check
+        run: python -m compileall -q src tests scripts
+      - name: Run unit tests
         run: python -m unittest discover -s tests -v
+      - name: Baseline regression checks
+        run: |
+          PYTHONPATH=src python scripts/check_baseline.py
+      - name: Nested cross-validation smoke check (wordfreq)
+        run: |
+          PYTHONPATH=src python -m cijie validate --nested --folds 5 --bootstrap 200 --json --out nested.json
+          python - <<'PY'
+          import json, sys
+          d = json.load(open("nested.json", encoding="utf-8"))
+          nc = d["nested_cv"]
+          assert nc["k"] == 5 and len(nc["folds"]) == 5
+          assert nc["nested"]["pooled_exact_accuracy"] >= 0.65, nc["nested"]
+          assert nc["nested"]["pooled_adjacent_accuracy"] >= 0.95, nc["nested"]
+          print("nested OK:", nc["nested"])
+          PY
       - name: Run anchor benchmark (no external frequency data)
         run: |
           PYTHONPATH=src python -m cijie benchmark --no-wordfreq
+      - name: Packaging smoke test
+        run: |
+          python -m pip install --no-deps .
+          cijie --version
+          cijie score cat --json > /dev/null

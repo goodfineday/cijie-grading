@@ -8,6 +8,7 @@ from pathlib import Path
 
 import context  # noqa: F401
 
+from cijie.benchmark import wordfreq_available
 from cijie.cli import main
 
 
@@ -159,6 +160,77 @@ class TestCli(unittest.TestCase):
             self.assertEqual(len(data["item_names"]), 4)
             self.assertEqual(len(data["item_difficulties"]), 4)
             self.assertIn("converged", data)
+            self.assertIn("item_standard_errors", data)
+
+    def test_score_interval_and_metadata(self):
+        code, out, _ = run_cli(
+            "score", "cat", "--interval", "--samples", "150",
+            "--lemma", "cat", "--sense", "animal", "--json"
+        )
+        self.assertEqual(code, 0)
+        data = json.loads(out)
+        self.assertEqual(data["lemma"], "cat")
+        self.assertEqual(data["sense"], "animal")
+        u = data["uncertainty"]
+        self.assertLessEqual(u["low"], u["high"])
+        self.assertEqual(u["n_samples"], 150)
+
+    def test_batch_interval_columns(self):
+        with tempfile.TemporaryDirectory() as td:
+            txt = Path(td) / "words.txt"
+            txt.write_text("cat\nlibrary\n", encoding="utf-8")
+            out_csv = Path(td) / "out.csv"
+            code, out, _ = run_cli(
+                "batch", str(txt), "--out", str(out_csv), "--interval", "--samples", "120"
+            )
+            self.assertEqual(code, 0)
+            with out_csv.open(encoding="utf-8-sig") as fh:
+                rows = list(csv.DictReader(fh))
+            self.assertNotEqual(rows[0]["cji_low"], "")
+            self.assertNotEqual(rows[0]["cji_high"], "")
+            self.assertIn("S1", rows[0]["stage_probability"])
+
+    @unittest.skipUnless(wordfreq_available(), "未安装 wordfreq")
+    def test_validate_nested_json(self):
+        code, out, err = run_cli(
+            "validate", "--nested", "--folds", "3", "--bootstrap", "20", "--json"
+        )
+        self.assertEqual(code, 0, err)
+        data = json.loads(out)
+        self.assertIn("nested_cv", data)
+        nc = data["nested_cv"]
+        self.assertEqual(nc["k"], 3)
+        self.assertIn("nested", nc)
+        self.assertIn("fixed_prior", nc)
+        self.assertEqual(len(nc["folds"]), 3)
+
+    def test_irr_and_dif_commands(self):
+        with tempfile.TemporaryDirectory() as td:
+            ratings = Path(td) / "ratings.csv"
+            ratings.write_text(
+                "unit,r1,r2,r3\n"
+                "a,1,1,1\nb,2,2,3\nc,3,3,3\nd,4,4,4\ne,5,5,4\nf,2,2,2\n",
+                encoding="utf-8",
+            )
+            code, out, err = run_cli("irr", str(ratings))
+            self.assertEqual(code, 0, err)
+            data = json.loads(out)
+            self.assertEqual(data["n_units"], 6)
+            self.assertEqual(len(data["raters"]), 3)
+            self.assertIn("alpha", data["krippendorff"])
+            self.assertIn("icc_2_1", data)
+            self.assertIsNotNone(data["icc_2_1"])
+
+            resp = Path(td) / "resp.csv"
+            rows = ["group,i1,i2,i3"]
+            for i in range(20):
+                rows.append(f"{i % 2},{1 if i % 3 else 0},{1 if i % 2 else 0},{0 if i % 4 else 1}")
+            resp.write_text("\n".join(rows), encoding="utf-8")
+            code, out, err = run_cli("dif", str(resp))
+            self.assertEqual(code, 0, err)
+            dif = json.loads(out)
+            self.assertEqual(len(dif["items"]), 3)
+            self.assertEqual(dif["items"][0]["item"], "i1")
 
 
 if __name__ == "__main__":

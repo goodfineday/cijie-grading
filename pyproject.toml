@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cijie-grading"
-version = "1.1.0"
-description = "词阶 CiJie：六维六阶词汇难度分级算法（可靠性折减、可解释、可校准、可验证）"
+version = "1.2.0"
+description = "词阶 CiJie：六维六阶词汇难度分级算法（可靠性折减、收缩瓶颈、不确定性、可校准、可验证）"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -19,8 +19,8 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-# 可选：用开源词频包 wordfreq 自动补充「频率与接触度」维度
-freq = ["wordfreq>=3.1"]
+# 可选：用开源词频包 wordfreq 自动补充「频率与接触度」维度（固定版本以保证可复现）
+freq = ["wordfreq==3.1.1"]
 dev = ["pytest>=7"]
 
 [project.scripts]

@@ -9,6 +9,7 @@ from cijie.psychometrics import (
     fit_rasch,
     fit_ridge_regression,
     learn_dimension_weights,
+    mantel_haenszel_dif,
     predict_linear,
     r_squared,
     solve_linear_system,
@@ -124,6 +125,66 @@ class TestRasch(unittest.TestCase):
             fit_rasch([[1, 1], [1, 1]])
         with self.assertRaises(ValueError):
             fit_rasch([[0, 1], [1, 0]], item_names=["a"])
+
+    def test_rasch_fit_statistics_and_reliability(self):
+        _, _, responses = self._simulate(n_persons=120, n_items=8)
+        res = fit_rasch(responses)
+        self.assertTrue(res["converged"])
+        for i in res["active_items"]:
+            self.assertIsNotNone(res["item_standard_errors"][i])
+            self.assertGreater(res["item_standard_errors"][i], 0.0)
+            self.assertIsNotNone(res["item_infit"][i])
+            self.assertGreater(res["item_outfit"][i], 0.3)
+            self.assertLess(res["item_outfit"][i], 2.0)
+        for j in res["active_persons"]:
+            self.assertIsNotNone(res["person_standard_errors"][j])
+            self.assertGreater(res["person_standard_errors"][j], 0.0)
+        self.assertIsNotNone(res["item_separation_reliability"])
+        self.assertGreater(res["item_separation_reliability"], 0.7)
+        self.assertGreater(res["person_separation_reliability"], 0.5)
+        # 被剔除题项对应统计量为 None
+        with_drop = [row + [0] for row in responses]
+        res_drop = fit_rasch(with_drop)
+        self.assertIsNone(res_drop["item_standard_errors"][8])
+        self.assertIsNone(res_drop["item_infit"][8])
+
+
+class TestDIF(unittest.TestCase):
+    def test_mantel_haenszel_detects_uniform_dif(self):
+        rng = random.Random(11)
+        n_ref = n_focal = 80
+        b = [-1.0, -0.5, 0.0, 0.5, 1.0, -0.3]
+        rows = []
+        groups = []
+        # 两组使用同一能力网格，避免抽样能力差异伪装成 DIF
+        thetas = [rng.uniform(-1.8, 1.8) for _ in range(n_ref)]
+        for g in (0, 1):
+            for theta in thetas:
+                row = []
+                for i, bi in enumerate(b):
+                    diff = 1.8 if (g == 1 and i == 0) else 0.0
+                    p = 1.0 / (1.0 + math.exp(-(theta - bi - diff)))
+                    row.append(1 if rng.random() < p else 0)
+                rows.append(row)
+                groups.append(g)
+        res = mantel_haenszel_dif(rows, groups)
+        self.assertEqual(res["n_items"], 6)
+        target = res["items"][0]
+        self.assertEqual(target["ets_class"], "C")
+        self.assertLess(target["delta_mh"], -1.5)  # 焦点组在该题更难 → delta 为负
+        self.assertGreater(target["odds_ratio_reference_vs_focal"], 2.0)
+        # 其余题不应出现显著 C 类
+        self.assertFalse(any(it["ets_class"] == "C" for it in res["items"][1:]))
+
+    def test_dif_invalid_and_missing(self):
+        with self.assertRaises(ValueError):
+            mantel_haenszel_dif([], [])
+        with self.assertRaises(ValueError):
+            mantel_haenszel_dif([[0, 1], [0, 1]], [0])
+        with self.assertRaises(ValueError):
+            mantel_haenszel_dif([[0, 1], [1, 0]], [0, 2])
+        res = mantel_haenszel_dif([[1, None, 0], [0, 1, None], [1, 0, 1], [0, 1, 0]], [0, 0, 1, 1])
+        self.assertEqual(len(res["items"]), 3)
 
 
 if __name__ == "__main__":

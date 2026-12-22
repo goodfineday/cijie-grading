@@ -14,6 +14,10 @@ from .calibration import (
     midpoint_boundaries,
     spearman,
 )
+from .psychometrics import learn_dimension_weights
+from .scoring import DIMENSION_ORDER, Weights, shrunk_score
+
+DEFAULT_LAMBDAS = (0.0, 0.1, 0.2, 0.25, 0.3, 0.4, 0.5)
 
 
 def _mean(xs: Sequence[float]) -> float:
@@ -227,3 +231,251 @@ def bootstrap_confidence_intervals(
         "exact_accuracy": summarize(point_metrics["exact_accuracy"], exacts),
         "adjacent_accuracy": summarize(point_metrics["adjacent_accuracy"], adjacents),
     }
+
+
+def _compose_cji(
+    dim_scores: Mapping[str, Optional[float]],
+    reliability: Mapping[str, float],
+    weights: Mapping[str, float],
+    lam: float,
+) -> float:
+    num = 0.0
+    den = 0.0
+    shrunk = []
+    for key in DIMENSION_ORDER:
+        d = dim_scores.get(key)
+        if d is None:
+            continue
+        q = float(reliability.get(key, 1.0))
+        eff = float(weights.get(key, 0.0)) * q
+        if eff <= 0:
+            continue
+        num += eff * float(d)
+        den += eff
+        shrunk.append(shrunk_score(float(d), q))
+    if den <= 0 or len(shrunk) < 2:
+        raise ValueError("有效维度不足 2 个，无法合成 CJI")
+    a = num / den
+    b = max(shrunk)
+    return 100.0 * ((1.0 - lam) * a + lam * b)
+
+
+def nested_cross_validate(
+    records: Sequence[Mapping[str, Any]],
+    *,
+    k: int = 5,
+    inner_k: int = 3,
+    lambdas: Sequence[float] = DEFAULT_LAMBDAS,
+    ridge: float = 0.1,
+    seed: int = 42,
+) -> Dict[str, Any]:
+    """完整嵌套交叉验证：每一外折内部重新学习权重、选择 lambda、拟合边界。
+
+    records 每条需含 expect_level、dim_scores（六维齐全）与 reliability（可缺省=1.0）。
+    同时返回「固定先验权重 + lambda=0.25，仅重拟合边界」的对照，用于估计数据驱动选择带来的增益。
+    """
+    if len(records) < 12:
+        raise ValueError("嵌套交叉验证至少需要 12 条记录")
+    levels: List[int] = []
+    scores_by_rec: List[Dict[str, float]] = []
+    reliability: List[Dict[str, float]] = []
+    for idx, rec in enumerate(records):
+        dims = rec.get("dim_scores")
+        if not isinstance(dims, Mapping):
+            raise ValueError(f"第 {idx} 条记录缺少 dim_scores")
+        missing = [d for d in DIMENSION_ORDER if dims.get(d) is None]
+        if missing:
+            raise ValueError(f"第 {idx} 条记录缺少维度：{missing}")
+        scores_by_rec.append({d: float(dims[d]) for d in DIMENSION_ORDER})
+        rel = rec.get("reliability") or {}
+        reliability.append({d: float(rel.get(d, 1.0)) for d in DIMENSION_ORDER})
+        levels.append(int(rec["expect_level"]))
+    if len(set(levels)) < 2:
+        raise ValueError("目标阶段没有变化，无法嵌套验证")
+    lambdas = tuple(float(x) for x in lambdas)
+    if not lambdas or any(not (0.0 <= x <= 1.0) for x in lambdas):
+        raise ValueError("lambdas 必须是 0~1 之间的非空序列")
+
+    def scores_for(idx: int, weights: Mapping[str, float], lam: float) -> float:
+        return _compose_cji(scores_by_rec[idx], reliability[idx], weights, lam)
+
+    def boundaries_from(indices: Sequence[int], weights: Mapping[str, float], lam: float) -> List[float]:
+        by: Dict[int, List[float]] = {lv: [] for lv in range(1, 7)}
+        for i in indices:
+            by[levels[i]].append(scores_for(i, weights, lam))
+        return midpoint_boundaries(by)
+
+    prior_weights = Weights().as_dict()
+    outer_folds = stratified_kfold_indices(levels, k=k, seed=seed)
+    fold_results: List[Dict[str, Any]] = []
+    nested_exact = nested_adj = nested_n = 0
+    fixed_exact = fixed_adj = fixed_n = 0
+
+    for fold_no, test_idx in enumerate(outer_folds, start=1):
+        test_set = set(test_idx)
+        train_idx = [i for i in range(len(records)) if i not in test_set]
+        train_records = [records[i] for i in train_idx]
+        learned = learn_dimension_weights(train_records, ridge=ridge)
+        weights = {d: float(learned["normalized_weights"][d]) for d in DIMENSION_ORDER}
+
+        # 内层选择 lambda
+        inner_folds = stratified_kfold_indices(
+            [levels[i] for i in train_idx], k=inner_k, seed=seed + fold_no
+        )
+        best_lam = lambdas[0]
+        best_key = (-1.0, -1.0)
+        lam_inner_scores: Dict[float, Dict[str, float]] = {}
+        for lam in lambdas:
+            exacts = []
+            adjs = []
+            for inner_test in inner_folds:
+                test_subset = {train_idx[t] for t in inner_test}
+                inner_train = [i for i in train_idx if i not in test_subset]
+                bnd = boundaries_from(inner_train, weights, lam)
+                m = classification_metrics(
+                    [levels[train_idx[t]] for t in inner_test],
+                    [scores_for(train_idx[t], weights, lam) for t in inner_test],
+                    bnd,
+                )
+                exacts.append(m["exact_accuracy"])
+                adjs.append(m["adjacent_accuracy"])
+            key = (_mean(exacts), _mean(adjs))
+            lam_inner_scores[lam] = {"exact": round(key[0], 4), "adjacent": round(key[1], 4)}
+            if key > best_key:
+                best_key = key
+                best_lam = lam
+
+        nested_bnd = boundaries_from(train_idx, weights, best_lam)
+        nested_metrics = classification_metrics(
+            [levels[i] for i in test_idx],
+            [scores_for(i, weights, best_lam) for i in test_idx],
+            nested_bnd,
+        )
+        nested_exact += nested_metrics["exact_correct"]
+        nested_adj += nested_metrics["adjacent_correct"]
+        nested_n += nested_metrics["n"]
+
+        fixed_bnd = boundaries_from(train_idx, prior_weights, 0.25)
+        fixed_metrics = classification_metrics(
+            [levels[i] for i in test_idx],
+            [scores_for(i, prior_weights, 0.25) for i in test_idx],
+            fixed_bnd,
+        )
+        fixed_exact += fixed_metrics["exact_correct"]
+        fixed_adj += fixed_metrics["adjacent_correct"]
+        fixed_n += fixed_metrics["n"]
+
+        fold_results.append(
+            {
+                "fold": fold_no,
+                "n_test": nested_metrics["n"],
+                "selected_lambda": best_lam,
+                "learned_weights": {d: round(weights[d], 4) for d in DIMENSION_ORDER},
+                "nested_boundaries": nested_bnd,
+                "nested_exact_accuracy": round(nested_metrics["exact_accuracy"], 4),
+                "nested_adjacent_accuracy": round(nested_metrics["adjacent_accuracy"], 4),
+                "fixed_exact_accuracy": round(fixed_metrics["exact_accuracy"], 4),
+                "fixed_adjacent_accuracy": round(fixed_metrics["adjacent_accuracy"], 4),
+                "inner_lambda_scores": {str(lam): val for lam, val in lam_inner_scores.items()},
+            }
+        )
+
+    def summarize(prefix: str, exact_total: int, adj_total: int, total: int) -> Dict[str, Any]:
+        exacts = [f[f"{prefix}_exact_accuracy"] for f in fold_results]
+        adjs = [f[f"{prefix}_adjacent_accuracy"] for f in fold_results]
+        return {
+            "mean_exact": round(_mean(exacts), 4),
+            "sd_exact": round(_sd(exacts), 4),
+            "mean_adjacent": round(_mean(adjs), 4),
+            "sd_adjacent": round(_sd(adjs), 4),
+            "pooled_exact_accuracy": round(exact_total / total, 4),
+            "pooled_adjacent_accuracy": round(adj_total / total, 4),
+        }
+
+    nested_summary = summarize("nested", nested_exact, nested_adj, nested_n)
+    fixed_summary = summarize("fixed", fixed_exact, fixed_adj, fixed_n)
+    return {
+        "k": k,
+        "inner_k": inner_k,
+        "ridge": ridge,
+        "seed": seed,
+        "lambdas": list(lambdas),
+        "folds": fold_results,
+        "nested": nested_summary,
+        "fixed_prior": fixed_summary,
+        "delta_pooled_exact": round(
+            nested_summary["pooled_exact_accuracy"] - fixed_summary["pooled_exact_accuracy"], 4
+        ),
+        "delta_pooled_adjacent": round(
+            nested_summary["pooled_adjacent_accuracy"] - fixed_summary["pooled_adjacent_accuracy"], 4
+        ),
+        "note": "嵌套折在训练集内部重新学习权重、选择 lambda 并拟合边界；fixed_prior 只用先验权重与 lambda=0.25，仅重拟合边界。",
+    }
+
+
+def paired_bootstrap_comparison(
+    levels: Sequence[int],
+    scores_a: Sequence[float],
+    scores_b: Sequence[float],
+    boundaries: Sequence[float],
+    *,
+    n_boot: int = 1000,
+    seed: int = 42,
+    alpha: float = 0.05,
+) -> Dict[str, Any]:
+    """配对 Bootstrap：比较两个打分系统在同一批词上的 Spearman / 精确 / 相邻指标差异。
+
+    返回每个指标的 a、b 点估计及差值 (b - a) 的百分位置信区间与双侧 Bootstrap p 值。
+    """
+    if len(levels) != len(scores_a) or len(levels) != len(scores_b):
+        raise ValueError("levels、scores_a、scores_b 长度必须一致")
+    n = len(levels)
+    if n < 3 or n_boot < 10:
+        raise ValueError("样本至少 3 条且 n_boot 至少 10")
+    levels = [int(v) for v in levels]
+    a = [float(v) for v in scores_a]
+    b = [float(v) for v in scores_b]
+    rng = random.Random(seed)
+
+    def metrics(scores: Sequence[float]) -> Dict[str, float]:
+        m = classification_metrics(levels, scores, boundaries)
+        return {
+            "spearman": spearman(scores, levels),
+            "exact_accuracy": m["exact_accuracy"],
+            "adjacent_accuracy": m["adjacent_accuracy"],
+        }
+
+    point_a = metrics(a)
+    point_b = metrics(b)
+    diffs: Dict[str, List[float]] = {"spearman": [], "exact_accuracy": [], "adjacent_accuracy": []}
+    for _ in range(n_boot):
+        idx = [rng.randrange(n) for _ in range(n)]
+        s_lev = [levels[i] for i in idx]
+        s_a = [a[i] for i in idx]
+        s_b = [b[i] for i in idx]
+        rho_a = spearman(s_a, s_lev)
+        rho_b = spearman(s_b, s_lev)
+        ma = classification_metrics(s_lev, s_a, boundaries)
+        mb = classification_metrics(s_lev, s_b, boundaries)
+        diffs["spearman"].append(rho_b - rho_a)
+        diffs["exact_accuracy"].append(mb["exact_accuracy"] - ma["exact_accuracy"])
+        diffs["adjacent_accuracy"].append(mb["adjacent_accuracy"] - ma["adjacent_accuracy"])
+
+    out: Dict[str, Any] = {"n_boot": n_boot, "seed": seed, "alpha": alpha, "boundaries": list(boundaries)}
+    for metric in ("spearman", "exact_accuracy", "adjacent_accuracy"):
+        d_sorted = sorted(diffs[metric])
+        d_point = point_b[metric] - point_a[metric]
+        low = _quantile(d_sorted, alpha / 2.0)
+        high = _quantile(d_sorted, 1.0 - alpha / 2.0)
+        le = sum(1 for x in d_sorted if x <= 0.0) / n_boot
+        ge = sum(1 for x in d_sorted if x >= 0.0) / n_boot
+        p = min(1.0, 2.0 * min(le, ge))
+        out[metric] = {
+            "a": round(point_a[metric], 4),
+            "b": round(point_b[metric], 4),
+            "diff_b_minus_a": round(d_point, 4),
+            "diff_low": round(low, 4),
+            "diff_high": round(high, 4),
+            "p_two_sided": round(p, 4),
+        }
+    return out

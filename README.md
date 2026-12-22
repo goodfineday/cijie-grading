@@ -1,18 +1,18 @@
 # 词阶 CiJie · 六维六阶词汇难度分级算法
 
-**CiJie Grading Framework（CGF-1.1）** 是一套独立原创的英文词汇难度分级算法：输入单词（可选附带音标、词频、词性、语域、具象度），输出 0–100 的**词阶指数 CJI**、六阶认知阶段（S1–S6）以及可逐项审计的六维分解。
+**CiJie Grading Framework（CGF-1.2）** 是一套独立原创的英文词汇难度分级算法：输入单词（可选附带音标、词频、词性、语域、具象度），输出 0–100 的**词阶指数 CJI**、六阶认知阶段（S1–S6）、可逐项审计的六维分解，以及可选的每词不确定性区间与双轴画像。
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
-> **v1.1 升级要点**：证据可靠性折减、边界与权重再校准、自动标注器（低可靠性折减）、接收/产出学习画像、分层交叉验证与 Bootstrap 置信区间、纯 Python 岭回归与 Rasch 1PL 工具、60 词盲测留出集。
+> **v1.2 升级要点**：修复瓶颈项的可靠性漏洞（收缩瓶颈）、嵌套交叉验证与配对 Bootstrap、每词 Monte Carlo 不确定性区间、形式/意义双轴与 `lemma/sense` 粒度、评分者一致性工具（Krippendorff α / 加权 κ / ICC(2,1)）、Rasch 标准误与拟合/分离信度、Mantel–Haenszel DIF、Bradley–Terry 置信区间、词表数据校验、固定 `wordfreq==3.1.1`、CI 基线断言与打包验证、`docs/VALIDATION_PROTOCOL.md`。
 
 ## 为什么是「六维六阶」
 
 - **不是单看词频**：*happy* 很常见，但对初学者并不比 *rabbit* 更容易拼读和理解；*environment* 与 *ambiguous* 长度相近，难度却不在一个层面。
 - **六维证据**：频率与接触度、语音负荷、正字法负荷、形态负荷、语义抽象度、句法-语用负荷。
 - **证据可插拔，可靠性有折扣**：有 IPA/标注/词频就用；没有 IPA 时拼写估计的语音负荷、没有标注时的自动标注，都按较低可靠性折减有效权重，并在可用维度上重新归一化。输出「证据充分度」与「置信度」，不假装确定。
-- **瓶颈修正**：最吃力的那个维度会通过「木桶项」抬高整体难度，避免被其他容易维度稀释。
-- **可验证**：150 词原创锚点用于开发校准，另设 60 词留出集只评一次；提供 5 折交叉验证、Bootstrap 置信区间、岭回归权重对照与 Rasch 1PL 心理测量工具。
+- **收缩瓶颈修正**：最吃力的维度通过「木桶项」抬高整体难度，但先按可靠性 \(s=0.5+q(d-0.5)\) 向中性点收缩，避免低可靠性代理（如自动语域）凭噪声成为瓶颈。
+- **可验证、不夸大**：150 词原创锚点用于开发校准，60 词留出集在 v1.1 首次评估、v1.2 复评；提供分层 CV、嵌套 CV、Bootstrap 区间、不确定性区间与心理测量工具。外部独立评分者与真实学习者数据尚未收集，方案见验证协议。
 
 ## 六阶体系（默认 balanced 画像）
 
@@ -40,11 +40,17 @@
 
 \[
 A=\frac{\sum_{k\in\mathcal{A}} w_k q_k d_k}{\sum_{k\in\mathcal{A}} w_k q_k},\qquad
-B=\max_{k\in\mathcal{A}} d_k,\qquad
+B=\max_{k\in\mathcal{A}}\left[0.5+q_k\,(d_k-0.5)\right],\qquad
 \text{CJI}=100\cdot\left[(1-\lambda)A+\lambda B\right],\quad \lambda=0.25
 \]
 
 证据充分度 \(=\sum_{k\in\mathcal{A}} w_k q_k / \sum_k w_k\)：≥0.85 为高、≥0.55 为中、否则为低。
+
+**附加输出**：
+
+- `axes`：形式负荷（P/O/M）/ 意义负荷（C/X）与差值；零标注时意义轴为 `None`。
+- `uncertainty`（可选 `--interval`）：Monte Carlo 误差传播，给定 `low / high / stage_probability / median_stage`；默认 2000 次、seed=42，`n_samples < 100` 报错。
+- `lemma` / `sense`：可选回显，便于多义词按义项、词形按词元管理。
 
 ### 学习画像（专家先验，尚未经真实任务验证）
 
@@ -58,88 +64,96 @@ B=\max_{k\in\mathcal{A}} d_k,\qquad
 
 完整公式、规则边界与设计论证见 [`docs/ALGORITHM.md`](docs/ALGORITHM.md)。
 
-## 实测表现（全部可由 `python -m cijie` 复现）
+## 实测表现（全部可由 `python -m cijie` 复现，原始 JSON 在 `reports/v1.2/`）
 
 ### 开发集：150 词原创锚点（权重与边界在此确定）
 
 | 证据配置 | 可用维度 | Spearman ρ | 精确命中 | 相邻阶以内 | 平均证据充分度 |
 |---|---|---|---|---|---|
-| 六维完整（IPA + 人工标注 + wordfreq） | F P O M C X | **0.967** | **78.7%** | **99.3%** | 0.964（全为高置信） |
+| 六维完整（IPA + 人工标注 + wordfreq 3.1.1） | F P O M C X | **0.967** | **78.7%** | **99.3%** | 0.964（全为高置信） |
 | 五维无词频（IPA + 人工标注） | P O M C X | 0.960 | 66.7% | 100% | 0.664（中） |
-| 自动标注 + wordfreq（无 IPA、无人工标注） | F P O M C X，C/X 折减 | 0.805 | 32.0% | 85.3% | 0.638（中） |
+| 自动标注 + wordfreq（无 IPA、无人工标注） | F P O M C X，C/X 折减 | 0.805 | 32.7% | 82.7% | 0.638（中） |
 | 仅词频（无 IPA、无标注） | F P O | 0.810 | 30.0% | 82.7% | 0.456（低） |
 | 零标注（仅拼写出分） | P O M | 0.751 | 49.3% | 73.3% | 0.156（低） |
 
-- 5 折分层交叉验证（每折只用训练折重拟合边界）：精确命中 **78.0% ± 3.8%**，相邻阶以内 **99.3% ± 1.5%**。
-- Bootstrap 95% CI（1000 次）：ρ **[0.954, 0.974]**，精确命中 **[72.0%, 85.3%]**，相邻阶 **[98.0%, 100.0%]**。
-- 自动标注器（含 wordfreq 辅助，150 词）：词性覆盖 80.0%、覆盖内准确率 70.0%；语域覆盖 100%、准确率 40.0%；具象度 MAE 1.03、ρ 0.64——因此只作低可靠性预标注，聚合时按 0.35/0.45 折减。
-- 岭回归对照（150 锚点，分项→人工阶别，ridge=0.1）：原始系数 F 3.23、P 0.80、O 0.82、M −0.23、C 1.42、X 3.24；留一 ρ=0.963、R²=0.934。负的 M 系数说明在控制其他维度后，锚点上的形态启发式几乎没有独立增量，这也是把 M 可靠性降到 0.40 的依据之一。
+- **分层 5 折 CV**（每折只用训练折重拟合边界）：精确 **78.0% ± 3.8%**，相邻 **99.3% ± 1.5%**。
+- **Bootstrap 95% CI**（1000 次）：ρ **[0.954, 0.974]**，精确 **[72.0%, 85.3%]**，相邻 **[98.0%, 100.0%]**。
+- **嵌套 5 折 CV**（训练折内重学权重 + 选 λ + 拟合边界，需 wordfreq）：精确 **76.0% ± 6.0%**、相邻 **99.3% ± 1.5%**；对照固定先验权重 + 仅重拟合边界为 78.0%，**Δ = −2.0 个百分点**——当前样本规模下保留先验权重更稳，如实披露。
+- **不确定性示例**（*ambiguous* 完整六维）：CJI 74.6，95% 区间 **[74.1, 75.9]**，S6 概率 1.0；区间仅传播输入测量误差，不含标签体系/模型结构偏差。
+- **自动标注器**（150 词）：词性覆盖 80.0%、覆盖内准确率 70.0%；语域覆盖 100%、准确率 40.0%；具象度 MAE 1.03、ρ 0.64——因此只作低可靠性预标注（C 0.35 / X 0.45）。
+- **岭回归对照**（150 锚点，ridge=0.1）：原始系数 F 3.23、P 0.80、O 0.82、M −0.23、C 1.42、X 3.24；留一 ρ=0.963、R²=0.934。负的 M 系数说明控制其他维度后形态启发式几乎没有独立增量。
 
-### 留出集：60 词原创盲测（参数冻结后仅评一次）
+### 留出集复评：60 词（v1.1 首次评估，v1.2 复评；非预注册盲测）
 
 | 证据配置 | Spearman ρ | 精确命中 | 相邻阶以内 | 各阶均值严格递增 |
 |---|---|---|---|---|
 | 六维完整 + wordfreq | **0.953** | **63.3%** | **100%** | 是 |
-| 五维无词频 | 0.957 | 53.3% | 98.3% | 是 |
-| 自动标注 + wordfreq（无 IPA、无人工标注） | 0.845 | 40.0% | 83.3% | 是 |
+| 五维无词频 | 0.956 | 53.3% | 98.3% | 是 |
+| 自动标注 + wordfreq（无 IPA、无人工标注） | 0.846 | 38.3% | 83.3% | 是 |
 
-> 留出集由同一作者独立编写，属于「同一标注体系的伪留出集」，只能说明排序与相邻阶在大方向上的可复现性；精确命中的主要误差集中在具体名词靠 S2/S3 边界、学术词靠 S5/S6 边界的位置，单维规则难以复刻人工对「认知阶段」的整体判断。详细分布、混淆矩阵与误差词表见 [`docs/CALIBRATION.md`](docs/CALIBRATION.md)。
+留出集 `validate`（5 折、Bootstrap 1000 次）：CV 精确 56.7% ± 14.9%、相邻 100%；Bootstrap 95% CI：ρ [0.920, 0.968]，精确 [50.0%, 75.0%]。
+
+> 留出集由同一作者独立编写，属于「同一标注体系的伪留出集」，只能说明排序与相邻阶在大方向上的可复现性；精确命中的主要误差集中在 S2/S3 与 S5/S6 边界。详细分布、混淆矩阵与误差词表见 [`docs/CALIBRATION.md`](docs/CALIBRATION.md)。
 
 ## 快速开始
 
-要求 Python 3.9+，**核心功能零第三方依赖**（仅标准库）。`wordfreq` 为可选的词频适配器。
+要求 Python 3.9+，**核心功能零第三方依赖**（仅标准库）。`wordfreq`（固定 `==3.1.1`，Apache-2.0）为可选词频适配器。
 
 ```powershell
 # 在仓库根目录直接运行（无需安装）
 $env:PYTHONPATH = "src"
 
-# 1) 单词语法解释（零标注基线）
+# 1) 单词语法解释（零标注基线）与不确定性区间
 python -m cijie score cat
+python -m cijie score ambiguous --ipa "æmˈbɪɡjuəs" --pos adj --register formal --concreteness 1 --zipf 3.57 --interval
 
-# 2) 带完整证据打分（含画像切换与自动标注）
-python -m cijie score ambiguous --ipa "æmˈbɪɡjuəs" --pos adj --register formal --concreteness 1 --zipf 3.57
+# 2) 带完整证据打分（含画像切换、自动标注、词元/义项回显）
 python -m cijie score ambiguous --auto-annotate --zipf 3.57 --profile productive
+python -m cijie score record --pos noun --lemma record --sense document --interval
 
 # 3) 锚点基准、自动模式与自动标注器评估
 python -m cijie benchmark
 python -m cijie benchmark --auto
 python -m cijie autolabel-eval
 
-# 4) 交叉验证 + Bootstrap
+# 4) 交叉验证 + Bootstrap；嵌套交叉验证（需 wordfreq）
 python -m cijie validate
 python -m cijie validate --data data/holdout_lexicon.tsv
+python -m cijie validate --nested --bootstrap 1000
 
-# 5) 演示与全部 75 项单元测试
+# 5) 词表数据校验、演示与全部 97 项单元测试
+python -m cijie check-lexicon data/anchor_lexicon.tsv
 python -m cijie demo
 python -m unittest discover -s tests
+PYTHONPATH=src python scripts/check_baseline.py
 ```
 
 也可安装为命令行工具（可选）：
 
 ```powershell
-pip install -e .
+pip install -e ".[freq]"
 cijie score cat
 ```
 
 ## 批量给你的词库打分
 
-输入支持 `.txt`（每行一个单词）、`.csv` 与 `.tsv`。除 `word` 外，下列列均为可选且能自动识别：`ipa, zipf, pos, register, concreteness, opacity`。
+输入支持 `.txt`（每行一个单词）、`.csv` 与 `.tsv`。除 `word` 外，下列列均为可选且能自动识别：`ipa, zipf, pos, register, concreteness, opacity, lemma, sense`。
 
 ```powershell
 # 仅有单词的清单：零标注基线（置信度「低」，适合初筛/排序）
 python -m cijie batch words.txt --out scored.csv
 
-# 有词频但没有任何标注：自动标注器补齐（低可靠性）+ wordfreq
-python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate
+# 有词频但没有任何标注：自动标注器补齐（低可靠性）+ wordfreq；附不确定性区间
+python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate --interval --samples 500
 ```
 
 输出在原始列后追加：
 
-`cji, stage_code, stage_name_zh, profile, evidence_ratio, confidence, auto_annotated, score_F, score_P, score_O, score_M, score_C, score_X, error`
+`cji, stage_code, stage_name_zh, profile, evidence_ratio, confidence, auto_annotated, cji_low, cji_high, stage_probability, lemma, sense, score_F, score_P, score_O, score_M, score_C, score_X, error`。其中 `cji_low / cji_high / stage_probability` 仅在 `--interval` 时填充，`lemma / sense` 回显输入列（未提供则为空）。
 
 **没有标注数据怎么办？**
 
-1. 词频：`pip install wordfreq` 后加 `--use-wordfreq`；或用自有合法语料 `python -m cijie corpus my_texts/*.txt --out freq.tsv` 生成自己的 `zipf` 列再合并进词表。
+1. 词频：`pip install "wordfreq==3.1.1"` 后加 `--use-wordfreq`；或用自有合法语料 `python -m cijie corpus my_texts/*.txt --out freq.tsv` 生成自己的 `zipf` 列再合并进词表。
 2. 语义/语域：可批量补充 `pos / register / concreteness` 三列，或使用 `--auto-annotate`；也可只补充部分词、其余自动降级。
 3. IPA：有最好；没有则由拼写规则估计，输出中 `score_P` 仍可用但可靠性折减为 0.40。
 
@@ -149,22 +163,32 @@ python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate
 # 用自有标签重算边界（锚点应复现 [29.6, 42.2, 56.0, 64.8, 72.7]）
 python -m cijie calibrate data/anchor_lexicon.tsv --use-wordfreq
 
-# 分层 K 折交叉验证 + Bootstrap
+# 分层 K 折交叉验证 + Bootstrap / 嵌套交叉验证
 python -m cijie validate --folds 5 --bootstrap 1000 --out validation.json
+python -m cijie validate --nested --bootstrap 1000 --out nested.json
 
 # 岭回归学习维度权重（研究/对照）
 python -m cijie fit-weights data/anchor_lexicon.tsv --use-wordfreq --ridge 0.1
 
 # 对 0/1 作答矩阵拟合 Rasch 1PL（表头为词项，每行一名学习者）
 python -m cijie rasch responses.csv --json
+
+# 独立评分者一致性（Krippendorff α / 加权 κ / ICC(2,1)）
+python -m cijie irr ratings.csv --level ordinal
+
+# 分组 DIF（第一列 group=0/1，其余列为 0/1 题项）
+python -m cijie dif responses.csv
+
+# 词表结构校验
+python -m cijie check-lexicon data/holdout_lexicon.tsv --json
 ```
 
-Python 库还提供：`cijie.calibration.fit_bradley_terry`、`cijie.psychometrics.fit_rasch`、`cijie.psychometrics.learn_dimension_weights`、`cijie.validation.cross_validate_boundaries` 等，详见 [`docs/ALGORITHM.md`](docs/ALGORITHM.md) 与 [`docs/CALIBRATION.md`](docs/CALIBRATION.md)。
+Python 库还提供：`cijie.irr.cohen_kappa / krippendorff_alpha / icc_2_1`、`cijie.psychometrics.mantel_haenszel_dif`、`cijie.psychometrics.fit_rasch`、`cijie.calibration.bradley_terry_bootstrap_ci`、`cijie.validation.nested_cross_validate / paired_bootstrap_comparison`、`cijie.estimate_uncertainty` 等，详见 [`docs/ALGORITHM.md`](docs/ALGORITHM.md)、[`docs/CALIBRATION.md`](docs/CALIBRATION.md) 与 [`docs/VALIDATION_PROTOCOL.md`](docs/VALIDATION_PROTOCOL.md)。
 
 ## 作为 Python 库使用
 
 ```python
-from cijie import analyze
+from cijie import analyze, analyze_with_uncertainty
 
 res = analyze(
     "ambiguous",
@@ -179,6 +203,11 @@ print(res["cji"], res["stage"]["name_zh"])          # 74.6 学术阶
 print(res["dimensions"]["C"]["score"])              # 1.0
 print(res["evidence_ratio"], res["confidence"])     # 0.964 高
 print(res["aggregation"]["bottleneck_dimension"])   # C
+print(res["axes"])                                  # 形式/意义负荷与差值
+
+full = analyze_with_uncertainty("cat", n_samples=1000, seed=42)
+print(full["uncertainty"]["low"], full["uncertainty"]["high"])
+print(full["uncertainty"]["stage_probability"])     # 各阶概率
 ```
 
 ## 仓库结构
@@ -189,32 +218,36 @@ cijie-grading/
 ├── LICENSE                      MIT（代码）
 ├── LICENSE-DOCS.md              CC BY-NC-SA 4.0（文档/锚点数据）
 ├── CHANGELOG.md                 版本记录
-├── pyproject.toml               打包与 cijie 命令行入口
+├── pyproject.toml               打包与 cijie 命令行入口；freq 可选依赖固定 wordfreq==3.1.1
+├── scripts/check_baseline.py    CI 冻结指标回归断言
+├── reports/v1.2/                v1.2 全量评估 JSON（可复现）
 ├── src/cijie/
 │   ├── orthography.py           维度 O：正字法负荷
 │   ├── phonology.py             维度 P：语音负荷（IPA / 拼写估计）
 │   ├── morphology.py            维度 M：形态负荷（不透明词保护 + 词首合法性校验）
 │   ├── autolabel.py             低可靠性自动标注启发式
-│   ├── scoring.py               六维、可靠性折减、F/C/X 合成与聚合
+│   ├── scoring.py               六维、可靠性折减、收缩瓶颈、双轴、不确定性、聚合
 │   ├── stages.py                六阶与冻结边界
 │   ├── profiles.py              学习画像（balanced / receptive / productive）
-│   ├── lexicon.py               词表加载
+│   ├── lexicon.py               词表加载与结构校验
 │   ├── corpus.py                自有语料词频（zipf）估计
-│   ├── calibration.py           Spearman / 阈值校准 / Bradley–Terry
-│   ├── validation.py            分层 K 折交叉验证 / Bootstrap 置信区间
-│   ├── psychometrics.py         纯 Python 岭回归权重学习 / Rasch 1PL
+│   ├── irr.py                   评分者一致性（Krippendorff α / Cohen κ / ICC）
+│   ├── calibration.py           Spearman / 阈值校准 / Bradley–Terry（含 Bootstrap CI）
+│   ├── validation.py            分层 K 折 / 嵌套 CV / Bootstrap / 配对 Bootstrap
+│   ├── psychometrics.py         岭回归 / Rasch 1PL（SE、MNSQ、分离信度）/ MH DIF
 │   ├── benchmark.py             锚点基准与自动标注器评估
 │   └── cli.py                   命令行工具
 ├── data/
 │   ├── anchor_lexicon.tsv       150 词原创锚点词表（开发/校准用）
-│   └── holdout_lexicon.tsv      60 词原创留出集（冻结后盲测）
+│   └── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2 复评）
 ├── docs/
-│   ├── ALGORITHM.md             算法规范与公式（CGF-1.1）
+│   ├── ALGORITHM.md             算法规范与公式（CGF-1.2）
 │   ├── CALIBRATION.md           校准、验证结果与误差分析
+│   ├── VALIDATION_PROTOCOL.md   外部评分者/学习者/DIF 验证协议
 │   └── COPYRIGHT.md             版权与合规白皮书
 ├── examples/                    原创示例文本、示例词表
-├── tests/                       75 项单元测试（纯标准库）
-└── .github/workflows/ci.yml     GitHub Actions（Python 3.9 / 3.11 / 3.13）
+├── tests/                       97 项单元测试（纯标准库）
+└── .github/workflows/ci.yml     GitHub Actions（3.9/3.11/3.13：测试、基线、嵌套 CV、打包）
 ```
 
 ## 版权与合规
@@ -225,18 +258,19 @@ cijie-grading/
 
 ## 局限与诚实的边界
 
-- 一维分数无法穷尽多义词、词形变化、短语与习语；形态切分与拼写语音估计是启发式代理，可靠性已折减而非「精确测量」。
-- **自动标注模式只适合预标注与粗排**：锚点上精确命中 32.0%、留出集 40.0%，明显弱于人工标注模式；不应把它当成答案。
-- 词频随语料领域变化；`wordfreq` 为第三方开源数据源（Apache-2.0），不随本仓库分发。
-- 开发锚点（150 词）与留出集（60 词）均由同一作者编写，标签带主观性，仍是「作者体系内」验证；尚缺少独立标注者一致性（IRR）与真实学习者常模。
-- 学习画像权重、Rasch 与岭回归工具已就绪，但尚未接入真实学生作答数据；留出集误差分析显示 S2/S3、S5/S6 边界处最容易出现相邻阶偏移。
+- 一维分数无法穷尽多义词、词形变化、短语与习语；建议按 `lemma` + `sense` 分条打分。形态切分与拼写语音估计是启发式代理，可靠性已折减而非「精确测量」。
+- **自动标注模式只适合预标注与粗排**：锚点上精确命中 32.7%、留出集 38.3%，明显弱于人工标注模式；不应把它当成答案。
+- **不确定性区间只传播输入测量误差**（独立、正态、由可靠性近似），不包含词频领域偏差、标签体系或模型结构偏差。
+- **嵌套 CV 显示重学权重在小样本上不如先验权重**（76.0% vs 78.0%）；默认权重未改动。
+- 词频随语料领域变化；`wordfreq` 为第三方开源数据源（Apache-2.0），固定 `==3.1.1`，不随本仓库分发。
+- 开发锚点与留出集均由同一作者编写，仍是「作者体系内」验证；**尚无独立评分者数据、真实学习者作答常模或外部 AoA 效标**——工具与协议已就绪，但工具存在不等于效度已被验证。
 - 六阶的「参考学段」只是阅读体感参考，不是任何教材或课标的官方对应。
 
 ## 引用
 
 ```bibtex
 @software{cijie2026,
-  title  = {词阶 CiJie: 六维六阶词汇难度分级算法 (CGF-1.1)},
+  title  = {词阶 CiJie: 六维六阶词汇难度分级算法 (CGF-1.2)},
   author = {goodfineday},
   year   = {2026},
   url    = {https://github.com/goodfineday/cijie-grading}

@@ -335,16 +335,92 @@ def fit_rasch(
         if converged or iterations >= max_iter:
             item_out: List[Optional[float]] = [None] * n_items
             person_out: List[Optional[float]] = [None] * n_persons
+            item_se: List[Optional[float]] = [None] * n_items
+            person_se: List[Optional[float]] = [None] * n_persons
+            item_infit: List[Optional[float]] = [None] * n_items
+            item_outfit: List[Optional[float]] = [None] * n_items
+            person_infit: List[Optional[float]] = [None] * n_persons
+            person_outfit: List[Optional[float]] = [None] * n_persons
+
             for i in active_items:
                 item_out[i] = round(b[i], 6)
+                info = 0.0
+                sq_resid = 0.0
+                std_sq = 0.0
+                n_obs = 0
+                for j in active_persons:
+                    v = data[j][i]
+                    if v is None:
+                        continue
+                    p = _sigmoid(theta[j] - b[i])
+                    w = p * (1.0 - p)
+                    info += w
+                    resid = v - p
+                    sq_resid += resid * resid
+                    if w > 1e-12:
+                        std_sq += (resid * resid) / w
+                    n_obs += 1
+                item_se[i] = round(1.0 / math.sqrt(info), 6) if info > 1e-12 else None
+                if info > 1e-12 and n_obs:
+                    item_infit[i] = round(sq_resid / info, 4)
+                    item_outfit[i] = round(std_sq / n_obs, 4)
+
             for j in active_persons:
                 person_out[j] = round(theta[j], 6)
+                info = 0.0
+                sq_resid = 0.0
+                std_sq = 0.0
+                n_obs = 0
+                for i in active_items:
+                    v = data[j][i]
+                    if v is None:
+                        continue
+                    p = _sigmoid(theta[j] - b[i])
+                    w = p * (1.0 - p)
+                    info += w
+                    resid = v - p
+                    sq_resid += resid * resid
+                    if w > 1e-12:
+                        std_sq += (resid * resid) / w
+                    n_obs += 1
+                person_se[j] = round(1.0 / math.sqrt(info), 6) if info > 1e-12 else None
+                if info > 1e-12 and n_obs:
+                    person_infit[j] = round(sq_resid / info, 4)
+                    person_outfit[j] = round(std_sq / n_obs, 4)
+
+            def separation_reliability(
+                estimates: Sequence[Optional[float]],
+                standard_errors: Sequence[Optional[float]],
+                active: Sequence[int],
+            ) -> Optional[float]:
+                vals = [float(estimates[k]) for k in active if estimates[k] is not None]
+                ses = [float(standard_errors[k]) for k in active if standard_errors[k] is not None]
+                if len(vals) < 2 or not ses:
+                    return None
+                mean_v = sum(vals) / len(vals)
+                var_obs = sum((v - mean_v) ** 2 for v in vals) / (len(vals) - 1)
+                err_var = sum(se * se for se in ses) / len(ses)
+                true_var = max(0.0, var_obs - err_var)
+                if true_var <= 0:
+                    return 0.0
+                return round(true_var / (true_var + err_var), 4)
+
             return {
                 "model": "Rasch 1PL (P = sigmoid(theta - b))",
                 "item_names": list(item_names),
                 "person_names": list(person_names),
                 "item_difficulties": item_out,
+                "item_standard_errors": item_se,
                 "person_abilities": person_out,
+                "person_standard_errors": person_se,
+                "item_infit": item_infit,
+                "item_outfit": item_outfit,
+                "person_infit": person_infit,
+                "person_outfit": person_outfit,
+                "item_separation_reliability": separation_reliability(item_out, item_se, active_items),
+                "person_separation_reliability": separation_reliability(
+                    person_out, person_se, active_persons
+                ),
                 "active_items": list(active_items),
                 "active_persons": list(active_persons),
                 "dropped_items": [item_names[i] for i in range(n_items) if i not in active_items],
@@ -355,3 +431,89 @@ def fit_rasch(
                 "converged": converged,
             }
     raise ValueError("Rasch 拟合未能稳定，请检查作答矩阵")
+
+
+def mantel_haenszel_dif(
+    responses: Sequence[Sequence[Optional[int]]],
+    groups: Sequence[int],
+) -> Dict[str, Any]:
+    """Mantel–Haenszel DIF（二分题，两组：0=参照组，1=焦点组）。
+
+    对每个题项，以「除该题外的总分」分层，计算参照组相对焦点组的胜算比 alpha_MH：
+        alpha = sum(a*d/N) / sum(b*c/N)
+        delta_MH = -2.35 * ln(alpha)
+    解释：alpha > 1 / delta < 0 表示参照组在该题上占优（该题对焦点组更难）。
+    ETS 分类按 |delta|：<1.0 为 A（可忽略），1.0–1.5 为 B（中等），>=1.5 为 C（显著）。
+    零单元格在每个分层内对四格各加 0.5 校正。仅为筛查工具，不替代专家评审。
+    """
+    n_persons = len(responses)
+    if n_persons == 0 or len(groups) != n_persons:
+        raise ValueError("responses 与 groups 长度必须一致且非空")
+    n_items = len(responses[0])
+    if n_items == 0 or any(len(row) != n_items for row in responses):
+        raise ValueError("作答矩阵必须是非空矩形")
+    if any(int(g) not in (0, 1) for g in groups):
+        raise ValueError("groups 只能取 0 或 1")
+
+    results = []
+    for item in range(n_items):
+        # 分层：除本题外的有效总分
+        strata: Dict[int, List[int]] = {}
+        for j in range(n_persons):
+            v = responses[j][item]
+            if v is None or int(v) not in (0, 1):
+                continue
+            others = [
+                int(responses[j][k])
+                for k in range(n_items)
+                if k != item and responses[j][k] is not None and int(responses[j][k]) in (0, 1)
+            ]
+            total = sum(others)
+            counts = strata.setdefault(total, [0, 0, 0, 0])  # a,b,c,d
+            g = int(groups[j])
+            if g == 0:
+                counts[0 if int(v) == 1 else 1] += 1
+            else:
+                counts[2 if int(v) == 1 else 3] += 1
+
+        num = 0.0
+        den = 0.0
+        valid_strata = 0
+        for counts in strata.values():
+            a, b, c, d = (float(x) for x in counts)
+            if (a + b) == 0 or (c + d) == 0:
+                continue
+            if a * d == 0 or b * c == 0:
+                a += 0.5
+                b += 0.5
+                c += 0.5
+                d += 0.5
+            n = a + b + c + d
+            num += a * d / n
+            den += b * c / n
+            valid_strata += 1
+        if valid_strata == 0 or den <= 0 or num <= 0:
+            alpha = None
+            delta = None
+            classification = "NA"
+        else:
+            alpha = num / den
+            delta = -2.35 * math.log(alpha)
+            ad = abs(delta)
+            classification = "A" if ad < 1.0 else ("B" if ad < 1.5 else "C")
+        results.append(
+            {
+                "item_index": item,
+                "odds_ratio_reference_vs_focal": None if alpha is None else round(alpha, 4),
+                "delta_mh": None if delta is None else round(delta, 4),
+                "ets_class": classification,
+                "strata_used": valid_strata,
+            }
+        )
+    return {
+        "method": "Mantel-Haenszel DIF (binary, reference=0 vs focal=1)",
+        "sign_note": "alpha>1 / delta<0 表示参照组占优，即该题对焦点组更难",
+        "n_persons": n_persons,
+        "n_items": n_items,
+        "items": results,
+    }

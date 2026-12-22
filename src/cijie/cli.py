@@ -33,11 +33,28 @@ from .benchmark import (
 )
 from .calibration import classify_with_boundaries, midpoint_boundaries
 from .corpus import build_frequency_table, write_frequency_tsv
+from .irr import cohen_kappa, icc_2_1, krippendorff_alpha
+from .lexicon import load_anchor_lexicon, validate_lexicon_file
 from .profiles import PROFILES, get_profile, profile_names
-from .psychometrics import fit_rasch, learn_dimension_weights
-from .scoring import DIMENSION_ORDER, analyze, format_explanation
+from .psychometrics import (
+    fit_rasch,
+    learn_dimension_weights,
+    mantel_haenszel_dif,
+)
+from .scoring import (
+    DIMENSION_ORDER,
+    analyze,
+    analyze_with_uncertainty,
+    estimate_uncertainty,
+    format_explanation,
+)
 from .stages import BOUNDARIES, STAGES
-from .validation import bootstrap_confidence_intervals, cross_validate_boundaries
+from .validation import (
+    bootstrap_confidence_intervals,
+    cross_validate_boundaries,
+    nested_cross_validate,
+    paired_bootstrap_comparison,
+)
 
 ANNOTATION_FIELDS = ("ipa", "zipf", "pos", "register", "concreteness", "opacity")
 
@@ -134,23 +151,32 @@ def _analyze_row(
             opacity=_parse_float(raw.get("opacity"), "opacity"),
             auto_annotate=auto_annotate,
             profile=profile,
+            lemma=_optional_str(raw.get("lemma")),
+            sense=_optional_str(raw.get("sense")),
         )
     return analyze(word, zipf=zipf, auto_annotate=True, profile=profile)
 
 
 def cmd_score(args: argparse.Namespace) -> int:
+    common = dict(
+        ipa=args.ipa,
+        zipf=args.zipf,
+        pos=args.pos,
+        register=args.register,
+        concreteness=args.concreteness,
+        opacity=args.opacity,
+        auto_annotate=args.auto_annotate,
+        profile=args.profile,
+        lemma=args.lemma,
+        sense=args.sense,
+    )
     try:
-        result = analyze(
-            args.word,
-            ipa=args.ipa,
-            zipf=args.zipf,
-            pos=args.pos,
-            register=args.register,
-            concreteness=args.concreteness,
-            opacity=args.opacity,
-            auto_annotate=args.auto_annotate,
-            profile=args.profile,
-        )
+        if args.interval:
+            result = analyze_with_uncertainty(
+                args.word, n_samples=args.samples, seed=42, **common
+            )
+        else:
+            result = analyze(args.word, **common)
     except ValueError as exc:
         print(f"错误：{exc}", file=sys.stderr)
         return 2
@@ -189,6 +215,11 @@ def cmd_batch(args: argparse.Namespace) -> int:
         "evidence_ratio",
         "confidence",
         "auto_annotated",
+        "cji_low",
+        "cji_high",
+        "stage_probability",
+        "lemma",
+        "sense",
         *[f"score_{k}" for k in DIMENSION_ORDER],
         "error",
     ]
@@ -222,6 +253,18 @@ def cmd_batch(args: argparse.Namespace) -> int:
             out["auto_annotated"] = ",".join(
                 k for k, v in result.get("auto_annotated", {}).items() if v
             )
+            out["lemma"] = result.get("lemma") or ""
+            out["sense"] = result.get("sense") or ""
+            if args.interval:
+                result["uncertainty"] = estimate_uncertainty(
+                    result, n_samples=args.samples, seed=42
+                )
+                u = result["uncertainty"]
+                out["cji_low"] = u["low"]
+                out["cji_high"] = u["high"]
+                out["stage_probability"] = ",".join(
+                    f"{k}:{v:.2f}" for k, v in u["stage_probability"].items()
+                )
             for k in DIMENSION_ORDER:
                 d = result["dimensions"][k]
                 out[f"score_{k}"] = d["score"] if d["available"] else ""
@@ -332,6 +375,33 @@ def cmd_validate(args: argparse.Namespace) -> int:
         "bootstrap": boot,
         "note": "交叉验证每折仅用训练折重拟合边界；bootstrap 使用当前冻结边界评估固定分数。",
     }
+    if args.nested:
+        if not base["wordfreq_used"]:
+            print("错误：--nested 需要词频维度，请勿同时使用 --no-wordfreq 并确保已安装 wordfreq", file=sys.stderr)
+            return 2
+        try:
+            zipf_fn = _get_wordfreq_fn()
+            entries = load_anchor_lexicon(args.data)
+            recs = []
+            for e in entries:
+                res = analyze(e.word, **e.to_kwargs(), zipf=zipf_fn(e.word))
+                recs.append(
+                    {
+                        "expect_level": int(e.expect_stage[1]),
+                        "dim_scores": {
+                            k: res["dimensions"][k]["score"] for k in DIMENSION_ORDER
+                        },
+                        "reliability": {
+                            k: res["dimensions"][k]["reliability"] for k in DIMENSION_ORDER
+                        },
+                    }
+                )
+            out["nested_cv"] = nested_cross_validate(
+                recs, k=args.folds, ridge=args.ridge, seed=args.seed
+            )
+        except Exception as exc:
+            print(f"错误：{exc}", file=sys.stderr)
+            return 2
     if args.json:
         print(json.dumps(out, ensure_ascii=False, indent=2))
     else:
@@ -362,6 +432,19 @@ def cmd_validate(args: argparse.Namespace) -> int:
             f"相邻 [{b['adjacent_accuracy']['low'] * 100:.1f}%, {b['adjacent_accuracy']['high'] * 100:.1f}%]"
         )
         print("说明：" + out["note"])
+        if "nested_cv" in out:
+            nc = out["nested_cv"]
+            print(
+                f"嵌套 {nc['k']} 折（训练折内重学权重+选 λ+拟合边界）："
+                f"精确={nc['nested']['mean_exact'] * 100:.1f}%±{nc['nested']['sd_exact'] * 100:.1f}，"
+                f"相邻={nc['nested']['mean_adjacent'] * 100:.1f}%±{nc['nested']['sd_adjacent'] * 100:.1f}"
+            )
+            print(
+                f"  对照（先验权重+固定 λ=0.25，仅重拟合边界）："
+                f"精确={nc['fixed_prior']['mean_exact'] * 100:.1f}%，"
+                f"相邻={nc['fixed_prior']['mean_adjacent'] * 100:.1f}%；"
+                f"嵌套增益 Δ精确={nc['delta_pooled_exact'] * 100:+.1f} 个百分点"
+            )
     if args.out:
         Path(args.out).write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"已写入：{args.out}")
@@ -529,6 +612,123 @@ def cmd_rasch(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_check_lexicon(args: argparse.Namespace) -> int:
+    result = validate_lexicon_file(args.path)
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(f"词表检查：{result['file']}")
+        print(f"  行数：{result.get('n_rows', 0)}，阶段分布：{result.get('stage_counts', {})}")
+        print(f"  结果：{'通过' if result['ok'] else '未通过'}（错误 {len(result['errors'])}，警告 {len(result['warnings'])}）")
+        for e in result["errors"]:
+            print("  [错误] " + e)
+        for w in result["warnings"]:
+            print("  [警告] " + w)
+    return 0 if result["ok"] else 1
+
+
+def cmd_irr(args: argparse.Namespace) -> int:
+    in_path = Path(args.input)
+    if not in_path.exists():
+        print(f"错误：找不到输入文件 {in_path}", file=sys.stderr)
+        return 2
+    text = in_path.read_text(encoding=args.encoding)
+    rows = [r for r in csv.reader(io.StringIO(text)) if any(c.strip() for c in r)]
+    if len(rows) < 3:
+        print("错误：ratings CSV 需要表头 + 至少 2 个被评对象", file=sys.stderr)
+        return 2
+    raters = [c.strip() for c in rows[0][1:]]
+    if len(raters) < 2:
+        print("错误：至少需要 2 名评分者", file=sys.stderr)
+        return 2
+    matrix = []
+    all_numeric = True
+    for r in rows[1:]:
+        row = []
+        for idx in range(len(raters)):
+            cell = r[idx + 1].strip() if idx + 1 < len(r) else ""
+            if cell == "":
+                row.append(None)
+            else:
+                try:
+                    row.append(float(cell))
+                except ValueError:
+                    row.append(cell)
+                    all_numeric = False
+        matrix.append(row)
+    try:
+        alpha = krippendorff_alpha(matrix, level=args.level)
+    except ValueError as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    col0 = [row[0] for row in matrix]
+    col1 = [row[1] for row in matrix]
+    try:
+        kappa = cohen_kappa(col0, col1, weights="quadratic" if all_numeric else "nominal")
+    except ValueError:
+        kappa = None
+    icc = icc_2_1(matrix) if all_numeric else None
+    out = {
+        "n_units": len(matrix),
+        "raters": raters,
+        "krippendorff": alpha,
+        "cohen_kappa_first_two": kappa,
+        "icc_2_1": icc,
+    }
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+    return 0
+
+
+def cmd_dif(args: argparse.Namespace) -> int:
+    in_path = Path(args.input)
+    if not in_path.exists():
+        print(f"错误：找不到输入文件 {in_path}", file=sys.stderr)
+        return 2
+    text = in_path.read_text(encoding=args.encoding)
+    all_rows = [r for r in csv.reader(io.StringIO(text)) if any(c.strip() for c in r)]
+    if len(all_rows) < 3:
+        print("错误：DIF CSV 需要表头 + 至少 2 行数据", file=sys.stderr)
+        return 2
+    header = [h.strip() for h in all_rows[0]]
+    if not header or header[0].lower() not in ("group", "l1", "cohort"):
+        print("错误：第一列必须是分组列 group（0=参照组，1=焦点组）", file=sys.stderr)
+        return 2
+    groups = []
+    responses = []
+    for r in all_rows[1:]:
+        try:
+            groups.append(int(float(r[0])))
+        except (IndexError, ValueError):
+            print("错误：分组列只能为 0 或 1", file=sys.stderr)
+            return 2
+        row = []
+        for idx in range(1, len(header)):
+            cell = r[idx].strip() if idx < len(r) else ""
+            if cell in ("", "NA", "na", "null", "None", "-"):
+                row.append(None)
+            else:
+                try:
+                    row.append(int(float(cell)))
+                except ValueError:
+                    print(f"错误：无法解析作答值 {cell!r}", file=sys.stderr)
+                    return 2
+        responses.append(row)
+    try:
+        res = mantel_haenszel_dif(responses, groups)
+    except ValueError as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    item_names = header[1:]
+    for item, name in zip(res["items"], item_names):
+        item["item"] = name
+    res["items"] = [
+        {"item": it["item"], **{k: v for k, v in it.items() if k != "item"}}
+        for it in res["items"]
+    ]
+    print(json.dumps(res, ensure_ascii=False, indent=2))
+    return 0
+
+
 def cmd_demo(args: argparse.Namespace) -> int:
     words = ["cat", "rabbit", "library", "environment", "ambiguous", "ubiquitous"]
     print(f"词阶 CiJie v{__version__}（{__algorithm_version__}）零标注基线演示")
@@ -549,7 +749,7 @@ def cmd_demo(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="cijie",
-        description="词阶 CiJie · 六维六阶词汇难度分级算法（CGF-1.1）",
+        description="词阶 CiJie · 六维六阶词汇难度分级算法（CGF-1.2）",
     )
     parser.add_argument(
         "--version", action="version", version=f"cijie {__version__} ({__algorithm_version__})"
@@ -560,6 +760,10 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("word")
     _add_annotation_args(p)
     p.add_argument("--auto-annotate", action="store_true", help="缺失标注用自动标注器补齐（低可靠性）")
+    p.add_argument("--interval", action="store_true", help="附带 Monte Carlo 不确定性区间与阶别概率")
+    p.add_argument("--samples", type=int, default=2000, help="不确定性抽样次数（默认 2000，至少 100）")
+    p.add_argument("--lemma", help="词元（可选，原样回显，用于多义/多词性分词条管理）")
+    p.add_argument("--sense", help="义项编号或说明（可选，原样回显）")
     _add_profile_arg(p)
     p.add_argument("--json", action="store_true", help="输出 JSON")
     p.set_defaults(func=cmd_score)
@@ -569,6 +773,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--out", help="输出 CSV 路径（默认：<输入名>_scored.csv）")
     p.add_argument("--use-wordfreq", action="store_true", help="用 wordfreq 自动补充 zipf")
     p.add_argument("--auto-annotate", action="store_true", help="缺失标注用自动标注器补齐")
+    p.add_argument("--interval", action="store_true", help="输出 Monte Carlo 不确定性区间与阶别概率")
+    p.add_argument("--samples", type=int, default=1000, help="不确定性抽样次数（默认 1000）")
     _add_profile_arg(p)
     p.add_argument("--encoding", default="utf-8-sig")
     p.add_argument("--strict", action="store_true", help="有失败行时返回非零退出码")
@@ -601,6 +807,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--folds", type=int, default=5)
     p.add_argument("--bootstrap", type=int, default=1000)
     p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--nested", action="store_true", help="完整嵌套交叉验证（训练折内重学权重/选 λ/拟合边界；需词频）")
+    p.add_argument("--ridge", type=float, default=0.1, help="嵌套验证中岭回归正则系数")
     p.add_argument("--json", action="store_true")
     p.add_argument("--out", help="把报告写成 JSON 文件")
     p.set_defaults(func=cmd_validate)
@@ -624,6 +832,22 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--encoding", default="utf-8-sig")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_rasch)
+
+    p = sub.add_parser("dif", help="Mantel–Haenszel DIF 筛查（CSV：第一列 group 0/1，其余列为题项）")
+    p.add_argument("input")
+    p.add_argument("--encoding", default="utf-8-sig")
+    p.set_defaults(func=cmd_dif)
+
+    p = sub.add_parser("irr", help="评分者一致性：Krippendorff α、加权 Kappa、ICC(2,1)")
+    p.add_argument("input", help="CSV：行=被评对象，列=评分者（首行表头）")
+    p.add_argument("--level", default="ordinal", choices=["nominal", "ordinal", "interval"])
+    p.add_argument("--encoding", default="utf-8-sig")
+    p.set_defaults(func=cmd_irr)
+
+    p = sub.add_parser("check-lexicon", help="检查 TSV 词表的列、重复、阶段与取值范围")
+    p.add_argument("path")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_check_lexicon)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)

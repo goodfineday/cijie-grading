@@ -137,3 +137,68 @@ def bradley_terry_abilities(pi: Mapping[str, float]) -> Dict[str, float]:
     logs = {p: math.log(v) for p, v in pi.items()}
     mean = sum(logs.values()) / len(logs)
     return {p: v - mean for p, v in logs.items()}
+
+
+def bradley_terry_bootstrap_ci(
+    pairs: Iterable[Tuple[str, str]],
+    n_boot: int = 200,
+    seed: int = 42,
+    alpha: float = 0.05,
+    max_iter: int = 300,
+    tol: float = 1e-8,
+) -> Dict[str, object]:
+    """对 Bradley–Terry 成对比较做配对 Bootstrap，返回各词 log 尺度能力的点估计与百分位区间。"""
+    import random
+
+    pair_list = [(a, b) for a, b in pairs if a != b]
+    if len(pair_list) < 2:
+        raise ValueError("至少需要 2 条有效成对比较")
+    if n_boot < 10:
+        raise ValueError("n_boot 至少为 10")
+    if not (0.0 < alpha < 1.0):
+        raise ValueError("alpha 必须在 (0,1) 之间")
+    point = bradley_terry_abilities(
+        fit_bradley_terry(pair_list, max_iter=max_iter, tol=tol)
+    )
+    players = sorted(point)
+    rng = random.Random(seed)
+    samples: Dict[str, List[float]] = {p: [] for p in players}
+    for _ in range(n_boot):
+        boot = [pair_list[rng.randrange(len(pair_list))] for _ in range(len(pair_list))]
+        try:
+            ab = bradley_terry_abilities(fit_bradley_terry(boot, max_iter=max_iter, tol=tol))
+        except (ValueError, ZeroDivisionError):
+            continue
+        if all(p in ab for p in players):
+            for p in players:
+                samples[p].append(ab[p])
+    if not samples or len(next(iter(samples.values()))) < 3:
+        raise ValueError("Bootstrap 有效重采样不足")
+
+    def qtl(sorted_xs: Sequence[float], q: float) -> float:
+        pos = q * (len(sorted_xs) - 1)
+        lo = int(math.floor(pos))
+        hi = int(math.ceil(pos))
+        frac = pos - lo
+        return sorted_xs[lo] * (1 - frac) + sorted_xs[hi] * frac
+
+    out: Dict[str, object] = {
+        "method": "Bradley-Terry MM + paired bootstrap percentile CI",
+        "n_boot": n_boot,
+        "seed": seed,
+        "alpha": alpha,
+        "abilities": {},
+    }
+    abilities: Dict[str, Dict[str, float]] = {}
+    for p in players:
+        xs = sorted(samples[p])
+        mean_x = sum(xs) / len(xs)
+        sd = math.sqrt(sum((x - mean_x) ** 2 for x in xs) / (len(xs) - 1))
+        abilities[p] = {
+            "point": round(point[p], 4),
+            "low": round(qtl(xs, alpha / 2.0), 4),
+            "high": round(qtl(xs, 1.0 - alpha / 2.0), 4),
+            "bootstrap_se": round(sd, 4),
+        }
+    out["abilities"] = abilities
+    return out

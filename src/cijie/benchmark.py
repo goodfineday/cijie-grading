@@ -8,8 +8,8 @@ from typing import Any, Dict, List, Optional
 from .autolabel import auto_annotate
 from .calibration import classify_with_boundaries, spearman
 from .lexicon import load_anchor_lexicon
+from .profiles import get_profile
 from .scoring import analyze
-from .stages import BOUNDARIES
 
 STAGE_CODES = ("S1", "S2", "S3", "S4", "S5", "S6")
 
@@ -21,6 +21,15 @@ def wordfreq_available() -> bool:
         return True
     except Exception:
         return False
+
+
+def wordfreq_version() -> Optional[str]:
+    try:
+        from importlib import metadata
+
+        return metadata.version("wordfreq")
+    except Exception:
+        return None
 
 
 def _zipf_provider():
@@ -111,16 +120,15 @@ def evaluate_anchor(
     for r in records:
         confusion[r["expect_stage"]][r["pred_stage"]] += 1
 
-    # 用冻结边界重新分类，检验与 STAGES 边界一致（仅在 balanced 画像下）
-    if profile == "balanced":
-        boundary_predictions = [
-            f"S{classify_with_boundaries(r['cji'], BOUNDARIES)}" for r in records
-        ]
-        boundary_consistent = all(
-            boundary_predictions[i] == records[i]["pred_stage"] for i in range(n)
-        )
-    else:
-        boundary_consistent = True
+    prof = get_profile(profile)
+    boundaries = list(prof["boundaries"])  # type: ignore[arg-type]
+    # 用画像冻结边界重新分类，检验与 STAGES 边界一致
+    boundary_predictions = [
+        f"S{classify_with_boundaries(r['cji'], boundaries)}" for r in records
+    ]
+    boundary_consistent = all(
+        boundary_predictions[i] == records[i]["pred_stage"] for i in range(n)
+    )
 
     rho = spearman(
         [r["expect_level"] for r in records], [r["cji"] for r in records]
@@ -132,7 +140,8 @@ def evaluate_anchor(
         "mode": "auto" if auto_annotate else "manual",
         "profile": profile,
         "wordfreq_used": bool(use_wordfreq),
-        "boundaries": list(BOUNDARIES),
+        "wordfreq_version": wordfreq_version() if use_wordfreq else None,
+        "boundaries": boundaries,
         "mean_evidence_ratio": round(sum(r["evidence_ratio"] for r in records) / n, 4),
         "confidence_distribution": {
             k: conf_counts.get(k, 0) for k in ("高", "中", "低")
@@ -245,7 +254,12 @@ def format_report(result: Dict[str, Any]) -> str:
     lines.append(f"样本量：{result['n']} 词（原创人工锚点，每阶等量）　评估方式：{mode_label}")
     lines.append(f"画像：{result.get('profile', 'balanced')}")
     lines.append(
-        "词频来源：" + ("wordfreq（启用 F 维度）" if result["wordfreq_used"] else "未启用（无 F 维度）")
+        "词频来源："
+        + (
+            f"wordfreq {result.get('wordfreq_version') or ''}（启用 F 维度）"
+            if result["wordfreq_used"]
+            else "未启用（无 F 维度）"
+        )
     )
     lines.append(
         f"冻结边界：{result['boundaries']}　平均证据充分度：{result['mean_evidence_ratio']:.2f}"

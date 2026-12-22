@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import math
+import random
 from dataclasses import dataclass, asdict
 from typing import Any, Dict, Iterable, Mapping, Optional
 
@@ -10,9 +12,9 @@ from .morphology import score_morphology
 from .orthography import score_orthography
 from .phonology import score_phonology
 from .profiles import DEFAULT_PROFILE, get_profile
-from .stages import stage_for
+from .stages import STAGES, stage_for
 
-ALGORITHM_VERSION = "CGF-1.1"
+ALGORITHM_VERSION = "CGF-1.2"
 
 DIMENSION_ORDER = ("F", "P", "O", "M", "C", "X")
 
@@ -200,6 +202,25 @@ def _confidence(evidence: float) -> str:
     return "低"
 
 
+def shrunk_score(score: float, reliability: float) -> float:
+    """可靠性收缩：d* = 0.5 + q·(d - 0.5)，让低可靠性维度既参与又不主导瓶颈项。"""
+    q = max(0.0, min(1.0, float(reliability)))
+    return 0.5 + q * (float(score) - 0.5)
+
+
+def _axis_mean(scores: Mapping[str, float], wmap: Mapping[str, float], qmap: Mapping[str, float], keys: Iterable[str]) -> Optional[float]:
+    num = 0.0
+    den = 0.0
+    for k in keys:
+        if k in scores:
+            eff = wmap[k] * qmap[k]
+            num += eff * scores[k]
+            den += eff
+    if den <= 0:
+        return None
+    return round(num / den, 6)
+
+
 def analyze(
     word: str,
     *,
@@ -213,6 +234,8 @@ def analyze(
     lam: float = DEFAULT_LAMBDA,
     auto_annotate: bool = False,
     profile: str = DEFAULT_PROFILE,
+    lemma: Optional[str] = None,
+    sense: Optional[str] = None,
 ) -> Dict[str, Any]:
     """对单个词做六维解析，返回完整可解释结果。
 
@@ -344,11 +367,19 @@ def analyze(
         raise ValueError("可用维度的有效权重之和为 0，请检查权重与可靠性配置")
 
     mean_score = weighted_sum / available_weight
+    reliability_map = {
+        k: float(dimensions[k]["reliability"]) for k in available_scores
+    }
+    shrunk_scores = {
+        k: shrunk_score(available_scores[k], reliability_map[k])
+        for k in available_scores
+    }
     bottleneck_dim = max(
-        (k for k in DIMENSION_ORDER if k in available_scores),
-        key=lambda k: available_scores[k],
+        (k for k in DIMENSION_ORDER if k in shrunk_scores),
+        key=lambda k: shrunk_scores[k],
     )
-    bottleneck_score = available_scores[bottleneck_dim]
+    bottleneck_score = shrunk_scores[bottleneck_dim]
+    bottleneck_raw = available_scores[bottleneck_dim]
     composite = (1.0 - lam) * mean_score + lam * bottleneck_score
     cji = round(100.0 * composite, 1)
     evidence = available_weight / total_weight
@@ -387,11 +418,22 @@ def analyze(
         )
 
     stage = stage_for(cji, boundaries=prof["boundaries"])  # type: ignore[arg-type]
+    axes = {
+        "form": _axis_mean(available_scores, wmap, reliability_map, ("P", "O", "M")),
+        "meaning": _axis_mean(available_scores, wmap, reliability_map, ("F", "C", "X")),
+    }
+    axes["gap_meaning_minus_form"] = (
+        None
+        if axes["form"] is None or axes["meaning"] is None
+        else round(axes["meaning"] - axes["form"], 6)
+    )
 
     return {
         "word": word.strip(),
         "algorithm_version": ALGORITHM_VERSION,
         "profile": profile_key,
+        "lemma": _canonical(lemma),
+        "sense": _canonical(sense),
         "cji": cji,
         "stage": {
             "level": stage.level,
@@ -402,12 +444,15 @@ def analyze(
             "range": [stage.low, None if stage.high == float("inf") else stage.high],
         },
         "dimensions": dimensions,
+        "axes": axes,
         "aggregation": {
-            "method": "reliability_weighted_mean_with_bottleneck",
+            "method": "reliability_weighted_mean_with_shrunk_bottleneck",
             "lambda": lam,
             "mean": round(mean_score, 6),
             "bottleneck_dimension": bottleneck_dim,
             "bottleneck_score": round(bottleneck_score, 6),
+            "bottleneck_raw_score": round(bottleneck_raw, 6),
+            "bottleneck_formula": "0.5 + q*(score-0.5)",
             "composite": round(composite, 6),
             "contributions": contributions,
         },
@@ -416,6 +461,97 @@ def analyze(
         "auto_annotated": auto_flags,
         "notes": notes,
     }
+
+
+def estimate_uncertainty(
+    result: Mapping[str, Any],
+    *,
+    n_samples: int = 2000,
+    seed: int = 42,
+) -> Dict[str, Any]:
+    """基于测量可靠性的 Monte Carlo 不确定性估计（敏感性分析，不是频率学派置信区间）。
+
+    误差模型：对每个可用维度 k，假设观测分 d_k 的抽样方差上界为 0.25（[0,1] 均匀先验），
+    其中误差方差占 (1-q_k)，故 sigma_k = 0.5*sqrt(1-q_k)，在 [0,1] 截断正态下抽样；
+    权重、可靠性、lambda 固定，B 仍用收缩瓶颈。确定性种子保证可复现。
+    """
+    if n_samples < 100:
+        raise ValueError("n_samples 至少为 100")
+    dims = result["dimensions"]
+    profile = get_profile(str(result.get("profile", "balanced")))
+    boundaries = profile["boundaries"]  # type: ignore[assignment]
+    lam = float(result["aggregation"]["lambda"])
+    keys: Dict[str, Dict[str, float]] = {}
+    for k in DIMENSION_ORDER:
+        d = dims[k]
+        if not d["available"]:
+            continue
+        q = float(d["reliability"])
+        eff = float(d["effective_weight"])
+        if eff <= 0:
+            continue
+        keys[k] = {
+            "score": float(d["score"]),
+            "q": q,
+            "eff": eff,
+            "sigma": 0.5 * math.sqrt(max(0.0, 1.0 - q)),
+        }
+    if len(keys) < 2:
+        raise ValueError("可用维度不足 2 个，无法估计不确定性")
+    eff_total = sum(v["eff"] for v in keys.values())
+    rng = random.Random(seed)
+    samples = []
+    stage_counts = {st.code: 0 for st in STAGES}
+    for _ in range(n_samples):
+        a_sum = 0.0
+        b_max = -1.0
+        for v in keys.values():
+            d = v["score"]
+            if v["sigma"] > 0:
+                d = d + rng.gauss(0.0, v["sigma"])
+                d = min(1.0, max(0.0, d))
+            a_sum += v["eff"] * d
+            shrunk = shrunk_score(d, v["q"])
+            if shrunk > b_max:
+                b_max = shrunk
+        a = a_sum / eff_total
+        cji = round(100.0 * ((1.0 - lam) * a + lam * b_max), 1)
+        samples.append(cji)
+        stage_counts[stage_for(cji, boundaries=boundaries).code] += 1
+    ordered = sorted(samples)
+    n = len(ordered)
+
+    def qtl(p: float) -> float:
+        pos = p * (n - 1)
+        lo = int(math.floor(pos))
+        hi = int(math.ceil(pos))
+        frac = pos - lo
+        return ordered[lo] * (1 - frac) + ordered[hi] * frac
+
+    stage_prob = {
+        code: round(count / n_samples, 4)
+        for code, count in stage_counts.items()
+        if count > 0
+    }
+    return {
+        "method": "monte_carlo_reliability_sensitivity",
+        "assumption": "sigma_k = 0.5*sqrt(1-q_k), truncated normal on [0,1]; fixed weights/lambda",
+        "n_samples": n_samples,
+        "seed": seed,
+        "mean": round(sum(samples) / n, 2),
+        "low": round(qtl(0.025), 2),
+        "high": round(qtl(0.975), 2),
+        "stage_probability": stage_prob,
+        "median_stage": stage_for(qtl(0.5), boundaries=boundaries).code,
+    }
+
+
+def analyze_with_uncertainty(
+    word: str, *, n_samples: int = 2000, seed: int = 42, **kwargs: Any
+) -> Dict[str, Any]:
+    result = analyze(word, **kwargs)
+    result["uncertainty"] = estimate_uncertainty(result, n_samples=n_samples, seed=seed)
+    return result
 
 
 def score_word(word: str, **kwargs: Any) -> float:
@@ -460,8 +596,15 @@ def format_explanation(result: Mapping[str, Any]) -> str:
     lines.append(
         f"加权均值 A = {agg['mean'] * 100:.1f}；瓶颈项 = {agg['bottleneck_dimension']}"
         f"（{agg['bottleneck_score'] * 100:.1f}）；"
-        f"CJI = (1-λ)·A + λ·B = {result['cji']:.1f}（λ={agg['lambda']}）"
+        f"CJI = (1-λ)·A + λ·B = {result['cji']:.1f}（λ={agg['lambda']}；B 为可靠性收缩后瓶颈）"
     )
+    if result.get("uncertainty"):
+        u = result["uncertainty"]
+        probs = "，".join(f"{k}:{v * 100:.0f}%" for k, v in u["stage_probability"].items())
+        lines.append(
+            f"不确定性（Monte Carlo 敏感性，{u['n_samples']} 次）："
+            f"CJI 约 [{u['low']:.1f}, {u['high']:.1f}]；阶别概率 {probs}"
+        )
     if result.get("notes"):
         lines.append("")
         lines.append("提示：")

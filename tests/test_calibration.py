@@ -6,6 +6,7 @@ import context  # noqa: F401
 from cijie.benchmark import evaluate_anchor, wordfreq_available
 from cijie.calibration import (
     bradley_terry_abilities,
+    bradley_terry_bootstrap_ci,
     classify_with_boundaries,
     fit_bradley_terry,
     midpoint_boundaries,
@@ -48,6 +49,32 @@ class TestCalibration(unittest.TestCase):
     def test_bradley_terry_no_data(self):
         with self.assertRaises(ValueError):
             fit_bradley_terry([])
+
+    def test_bradley_terry_bootstrap_ci(self):
+        # 构造带轻微随机的成对比较
+        import random
+
+        rng = random.Random(5)
+        pairs = []
+        strength = {"hard": 0.85, "medium": 0.55, "easy": 0.2}
+        names = list(strength)
+        for a in names:
+            for b in names:
+                if a == b:
+                    continue
+                for _ in range(12):
+                    if strength[a] > strength[b] or rng.random() < 0.15:
+                        pairs.append((a, b))
+                    else:
+                        pairs.append((b, a))
+        res = bradley_terry_bootstrap_ci(pairs, n_boot=25, seed=3)
+        ab = res["abilities"]
+        self.assertGreater(ab["hard"]["point"], ab["easy"]["point"])
+        for name in names:
+            self.assertLessEqual(ab[name]["low"], ab[name]["high"])
+            self.assertGreaterEqual(ab[name]["bootstrap_se"], 0.0)
+        with self.assertRaises(ValueError):
+            bradley_terry_bootstrap_ci([("a", "b")], n_boot=20)
 
     def test_corpus_frequency(self):
         rows = build_frequency_table(["The cat saw a cat!"])

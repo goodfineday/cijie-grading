@@ -1,4 +1,4 @@
-# 词阶 CiJie 算法规范（CGF-1.1）
+# 词阶 CiJie 算法规范（CGF-1.2）
 
 > CiJie Grading Framework v1.1 · 六维六阶词汇难度分级算法
 > 本文档与代码实现一一对应（`src/cijie/`），所有公式均可在单元测试中复核。
@@ -14,8 +14,9 @@
 3. **形态模块重写**：后缀优先、最多 2 轮剥离；剥离后的词干须通过英语词首辅音丛合法性校验（onset plausibility），并设 `MORPH_OPAQUE` 不透明词保护集，减少误切。
 4. **自动标注器**：新增 `autolabel.py`，只用单词 + 可选词频给出词性/语域/具象度候选；明确标为低可靠性代理测量，不冒充人工标注。
 5. **学习画像**：`balanced / receptive / productive` 三套权重与对应边界，区分听读与说写场景。
-6. **验证与心理测量工具**：`validation.py`（按阶分层 K 折交叉验证、边界重拟合、Bootstrap 置信区间）；`psychometrics.py`（纯 Python 岭回归权重学习、Rasch 1PL）。
-7. **独立留出集**：`data/holdout_lexicon.tsv`（60 词，冻结后仅评一次），与 150 词开发锚点分开报告。
+6. **验证与心理测量工具**：`validation.py`（按阶分层 K 折交叉验证、嵌套交叉验证、配对 Bootstrap 比较）；`psychometrics.py`（纯 Python 岭回归权重学习、Rasch 1PL + 标准误/拟合/分离信度、Mantel–Haenszel DIF）；`irr.py`（Krippendorff's α、加权 Cohen's κ、ICC(2,1)）；`calibration.py`（Bradley–Terry + Bootstrap CI）。
+7. **独立留出集**：`data/holdout_lexicon.tsv`（60 词，v1.1 冻结后首次评估，v1.2 作为复评；不用于调参）。
+8. **不确定性与粒度**：每词可输出 Monte Carlo 不确定性区间与六阶概率；支持按 `lemma`（词元）与 `sense`（义项）维度分别打分；输出形式负荷/意义负荷双轴。
 
 CGF 仍遵循六条原则：
 
@@ -39,6 +40,8 @@ CGF 仍遵循六条原则：
 | `opacity` | 可选 | 语义不透明性，0（完全透明）至 1（完全不可推） |
 | `auto_annotate` | 可选（默认关） | 为缺失的词性/语域/具象度调用自动标注器补齐，并按低可靠性折减 |
 | `profile` | 可选（默认 `balanced`） | 学习画像：`balanced / receptive / productive` |
+| `lemma` | 可选 | 词元标记，原样回显（用于同一词元不同词形的粒度管理） |
+| `sense` | 可选 | 义项标记，原样回显（多义词建议按义项分别打分与存表） |
 
 **可用维度必须不少于 2 个**，否则报错。只有 `word` 的最简模式（默认画像）下，P、O、M 可用，有效权重合计 \(0.08\times0.40+0.10\times1.0+0.06\times0.40=0.156\)。
 
@@ -177,21 +180,39 @@ X=\operatorname{clip}\left(0.60\,R+0.25\,P_{\text{pos}}+0.15\,U,0,1\right)
 
 \[
 A=\frac{\sum_{k\in\mathcal{A}} w_k' d_k}{\sum_{k\in\mathcal{A}} w_k'},\qquad
-B=\max_{k\in\mathcal{A}} d_k,\qquad
+s(d,q)=0.5+q\,(d-0.5),\qquad
+B=\max_{k\in\mathcal{A}} s(d_k,q_k),\qquad
 \text{CJI}=100\cdot\left[(1-\lambda)A+\lambda B\right]
 \]
 
-默认 \(\lambda=0.25\)。\(A\) 是可靠性加权均值，\(B\) 是「木桶瓶颈项」（最吃力的那个维度）。直觉：一个词只要在某方面特别难（如 *ambiguous* 的语义抽象），整体难度不应被其余容易的维度完全稀释；\(\lambda=0.25\) 提供温和而非压倒性的瓶颈惩罚。聚合结果四舍五入到 1 位小数。
+默认 \(\lambda=0.25\)。\(A\) 是可靠性加权均值，\(B\) 是**收缩后的木桶瓶颈项**：先按 \(s(d,q)=0.5+q(d-0.5)\) 把每个维度分向中性点 0.5 收缩，再取最大值。设计动机有两个：
+
+1. 原始最大维度如果来自低可靠性代理（例如自动标注的语域或形态启发式），它可能是噪声而不是真难点；收缩后低可靠性维度不再主导瓶颈。v1.1 审计发现自动模式下 150 锚点中有 44 个、60 留出词中有 8 个词的原始瓶颈来自低可靠性维度，v1.2 修复了该漏洞。
+2. 收缩同时避免把低于 0.5 的低可靠性维度过度拉低或把 0.5 以上代理分原样放大；可靠度 1 的维度不受影响，因此完整人工模式下结果与 v1.1 一致（边界无需改动）。
+
+直觉：一个词只要在某方面特别难（如 *ambiguous* 的语义抽象），整体难度不应被其余容易的维度完全稀释；\(\lambda=0.25\) 提供温和而非压倒性的瓶颈惩罚。聚合结果四舍五入到 1 位小数。
 
 **输出元信息**：
 
 - `dimensions[k].weight / reliability / effective_weight`：先验权重、可靠性、有效权重，三者透明可审计；
-- `aggregation.contributions`：各可用维度对 \(A\) 的贡献之和等于 \(A\)；
+- `aggregation.contributions`：各可用维度对 \(A\) 的贡献之和等于 \(A\)；`aggregation.bottleneck_score`（收缩后）、`bottleneck_raw_score`（原始最大分）、`bottleneck_formula`；
+- `axes`：形式负荷（P/O/M 有效权重平均）与意义负荷（C/X 有效权重平均）及差值 `gap_meaning_minus_form`；意义标注缺失时为 `None`；
+- `lemma` / `sense`：可选回显字段，用于词元 + 词性 + 义项粒度管理（不改变公式，仅标记该分数对应哪个词元/义项）；
 - `evidence_ratio` \(=\sum_{k\in\mathcal{A}} w_k q_k / \sum_k w_k\)；
 - `confidence`：证据充分度 ≥ 0.85 为「高」，≥ 0.55 为「中」，否则「低」；
 - `notes`：逐条说明缺失证据、估计项与自动标注；
 - `auto_annotated`：标记哪些字段由自动标注补齐；
-- 计算不涉及随机数，相同输入必得相同输出（除非使用固定种子的验证工具）。
+- 主评分路径不涉及随机数，相同输入必得相同输出；不确定性估计使用固定种子（默认 42），也完全可复现。
+
+### 4.3 每词不确定性区间（Monte Carlo）
+
+`estimate_uncertainty(result, n_samples=2000, seed=42)`（CLI：`score --interval --samples N`、`batch --interval`）对每个可用维度做一次受约束抽样：
+
+- 将测量误差建模为截断正态：\(d_k^{*}=\operatorname{clip}\big(\mathcal{N}(d_k,\;\sigma_k^2),0,1\big)\)，其中 \(\sigma_k=0.5\sqrt{1-q_k}\)——可靠性越低，抽样方差越大，\(q=1\) 时方差为 0；
+- 固定权重、\(\lambda\) 与收缩瓶颈公式，重新计算 CJI，得到样本分布；
+- 输出 `mean / low / high`（默认 2.5% 与 97.5% 分位）、`stage_probability`（各阶概率）、`median_stage`、`method = "monte_carlo_error_propagation"`、`assumption`、`n_samples`、`seed`。
+
+**假设与边界**：这是「测量误差独立、正态、由可靠性系数近似」的一阶误差传播，不包含词频领域偏差、标签体系偏差或模型结构不确定性；`n_samples < 100` 会报错。它回答的是「在当前可靠性与输入不变时，分数本身的抽样波动有多大」，不是「真实认知难度的置信区间」。
 
 ## 5. 学习画像
 
@@ -215,7 +236,7 @@ B=\max_{k\in\mathcal{A}} d_k,\qquad
 
 ## 7. 六阶映射
 
-CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚点在 CGF-1.1 下按「相邻阶中位数中点」规则冻结（方法见 `CALIBRATION.md`）：
+CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚点在 CGF-1.2 下按「相邻阶中位数中点」规则冻结（方法见 `CALIBRATION.md`）：
 
 | 阶 | 代码 | 名称 | CJI 区间 | 认知特征 | 参考学段 |
 |---|---|---|---|---|---|
@@ -232,16 +253,20 @@ CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚�
 
 1. **权重探索**：在 150 锚点上用岭回归（`fit-weights`，ridge=0.1）拟合「六维分项 → 人工阶别」，得到原始系数 F 3.23、P 0.80、O 0.82、M −0.23、C 1.42、X 3.24（留一 ρ=0.963）。结合消融（无词频五维与完整六维表现）与可解释性，取正则化后的先验权重 `F .30 / P .08 / O .10 / M .06 / C .15 / X .31`，而不是直接把回归系数归一化（避免把负系数清零后的不稳定估计当真理）。
 2. **证据可靠性**：形态维度独立增量弱且误切风险高 → 0.40；拼写估计语音 → 0.40；自动标注 → 0.35/0.45。
-3. **边界冻结**：用 `midpoint_boundaries` 在六维完整证据、balanced 画像下计算相邻阶中位数中点，得 `(29.6, 42.2, 56.0, 64.8, 72.7)`。
-4. **开发集验证**：5 折分层交叉验证（每折重拟合边界）+ Bootstrap 置信区间 + 消融/模式对比。
-5. **留出集验证**：60 词 `data/holdout_lexicon.tsv` 在代码与边界冻结后仅评一次，用于估计作者体系内的泛化衰减，不再据其调参。
+3. **边界冻结**：用 `midpoint_boundaries` 在六维完整证据、balanced 画像下计算相邻阶中位数中点，得 `(29.6, 42.2, 56.0, 64.8, 72.7)`；v1.2 引入收缩瓶颈后完整人工模式仅有 M 低可靠且不作为瓶颈，复算边界不变。
+4. **开发集验证**：分层 5 折交叉验证（每折只用训练折重拟合边界）+ Bootstrap 置信区间 + 消融/模式对比。
+5. **嵌套交叉验证**：`python -m cijie validate --nested` 在每个外层训练折内重新学习维度权重、选择 \(\lambda\) 并拟合边界，冻结的测试折只评一次，并与「先验权重 + 固定 \(\lambda=0.25\)，仅重拟合边界」对照；配对 Bootstrap 同时比较两条流水线的 ρ/精确/相邻指标。v1.2 实测嵌套 CV 精确 76.0%±6.0%，略低于对照 78.0%（Δ=−2.0 个百分点），说明在 150 词规模上「每折重学权重」的方差增益不足以超过先验权重，保留先验权重是诚实且更稳的选择。
+6. **留出集复评**：60 词 `data/holdout_lexicon.tsv` 在 v1.1 冻结后首次评估，v1.2 作为复评报告，不据此调参；其数字不是预注册试验。
+7. **外部验证协议**：独立评分者一致性（Krippendorff α / 加权 κ / ICC(2,1)）、真实学习者 Rasch 效标、DIF 公平性方案见 [`VALIDATION_PROTOCOL.md`](VALIDATION_PROTOCOL.md)；当前尚无真实外部数据，工具与协议先行。
 
-## 9. 心理测量工具
+## 9. 心理测量与公平性工具
 
 - **岭回归**（`psychometrics.fit_ridge_regression` / `learn_dimension_weights`）：闭式解 \(\hat\beta=(X^\top X+\alpha I)^{-1}X^\top y\)（截距中心化、不惩罚），返回原始系数、非负归一化权重、样本内 R² 与留一 CV R² / Spearman。用于检查权重方向或为特定词表拟合数据驱动权重。
-- **Rasch 1PL**（`psychometrics.fit_rasch`）：\(P(X_{ji}=1)=\sigma(\theta_j-b_i)\)，交替 Newton 更新被试能力 \(\theta_j\) 与词项难度 \(b_i\)，剔除全对/全错的极端被试与题项，中心化使 \(b\) 均值为 0。用于未来用真实学习者作答数据校准词项难度。
-- **Bradley–Terry**（`calibration.fit_bradley_terry`）：成对比较「哪个词更难」，MM 迭代估计相对强度。
-- **分半/重测信度、DIF**：当前锚点缺少独立评分者与受试者数据，尚未实现真实数据上的信效度检验；工具层已为接入这些数据做好准备。
+- **Rasch 1PL**（`psychometrics.fit_rasch`）：\(P(X_{ji}=1)=\sigma(\theta_j-b_i)\)，交替 Newton 更新被试能力 \(\theta_j\) 与词项难度 \(b_i\)，剔除全对/全错的极端被试与题项，中心化使 \(b\) 均值为 0。v1.2 增加：词项/被试标准误、Infit/Outfit MNSQ、分离信度（separation reliability）。用于未来用真实学习者作答数据校准词项难度并检查拟合。
+- **Mantel–Haenszel DIF**（`psychometrics.mantel_haenszel_dif`，CLI `cijie dif`）：按除本题外的总分分层，0.5 零格校正，输出每题参照/焦点比值比、\(\delta_{\mathrm{MH}}=-2.35\ln\alpha\) 与 ETS A/B/C 分类；\(\alpha>1\)（\(\delta<0\)）表示控制总分后参照组更易通过，即该题对焦点组更难。
+- **Bradley–Terry**（`calibration.fit_bradley_terry` / `bradley_terry_bootstrap_ci`）：成对比较「哪个词更难」，MM 迭代估计相对强度；Bootstrap 给出每个词能力的 95% CI 与标准误。
+- **评分者一致性**（`irr.py`）：Krippendorff's α（nominal/ordinal/interval，允许缺失）、Cohen's κ（nominal/linear/quadratic，配对删除缺失）、ICC(2,1)（双向随机绝对一致，complete-case 并报告剔除行数）。当前 `icc_2_1` 不含 p 值与 CI。
+- **验证协议**：`docs/VALIDATION_PROTOCOL.md` 给出独立评分者、学习者 Rasch 与 DIF 的采样、盲评、验收阈值、伦理与预注册方案；**在真实数据收集前，不把工具存在等同于效度已被验证**。
 
 ## 10. 与常见方案的差异
 
@@ -259,19 +284,25 @@ CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚�
 2. **形态与拼写语音估计是启发式**：仍可能出现误切或重音误判，已用不透明词保护、词首合法性校验与可靠性折减降低影响，但不等同于严格词源或词典音系。
 3. **自动标注模式弱**：精确命中与相邻命中均明显低于人工标注模式，只能用于预标注、初筛和相对排序。
 4. **词频来源敏感**：不同语料（口语/教材/学术）频率不同；小语料估计的 zipf 只适合同语料内相对比较。`wordfreq` 是第三方可选依赖（Apache-2.0），不随仓库分发。
-5. **验证仍是「作者体系内」**：150 锚点与 60 留出集由同一作者编写，缺少独立标注者间一致性（IRR）、真实学生作答常模与外部专家效标；精确阶段的误差主要集中在相邻阶边界（S2/S3、S5/S6）。
+5. **验证仍是「作者体系内」**：150 锚点与 60 留出集由同一作者编写；v1.2 已提供独立评分者一致性工具与协议，但尚无真实独立评分者数据、真实学生作答常模与外部专家效标。不确定性区间仅传播输入测量误差，不含标签体系或模型结构偏差。
 6. **画像权重尚未实证**：`receptive / productive` 是专家先验，不是学习者在真实听读/说写任务中的表现数据拟合结果。
 7. **没有年龄习得顺序（AoA）等发展性数据**：本算法衡量的是词汇**认知-语言难度**，不等于「第几册会学到」。
+8. **嵌套 CV 的诚实结论**：当前 150 词规模下重学权重的嵌套精确率（76.0%）不优于固定先验权重对照（78.0%）；默认权重保持不变，待更大外部样本再评估数据驱动权重。
 
 ## 12. 版本与复现
 
-- 算法版本号：`CGF-1.1`；包版本：`1.1.0`。
+- 算法版本号：`CGF-1.2`；包版本：`1.2.0`；可选词频依赖固定为 `wordfreq==3.1.1`（Apache-2.0）。
 - 复现关键结果：
-  - `python -m unittest discover -s tests`（75 项测试）
+  - `python -m unittest discover -s tests`（97 项测试）
+  - `PYTHONPATH=src python scripts/check_baseline.py`（CI 基线校验）
   - `python -m cijie benchmark`（150 锚点手动/完整）
   - `python -m cijie benchmark --auto`（自动标注模式）
+  - `python -m cijie benchmark --data data/holdout_lexicon.tsv --auto`（留出集复评）
   - `python -m cijie autolabel-eval`（自动标注器评估）
-  - `python -m cijie validate`（交叉验证 + Bootstrap）
-  - `python -m cijie benchmark --data data/holdout_lexicon.tsv`（60 词留出集）
+  - `python -m cijie validate`（分层 CV + Bootstrap）
+  - `python -m cijie validate --nested`（嵌套 CV，需 wordfreq）
   - `python -m cijie fit-weights data/anchor_lexicon.tsv --use-wordfreq`（岭回归对照）
+  - `python -m cijie check-lexicon data/anchor_lexicon.tsv`（词表数据校验）
+  - `python -m cijie irr ratings.csv` / `python -m cijie dif responses.csv`（外部数据工具）
+  - `python -m cijie score ambiguous --interval`（每词不确定性区间）
 - 修改权重、可靠性、阈值、特征规则或锚点数据时，须同步更新本文档、`CALIBRATION.md` 与测试；留出集不得用于调参。
