@@ -16,6 +16,7 @@ from typing import Dict, Optional
 
 from .pos_lexicon import CURATED_POS
 from .pos_extra import EXTRA_POS
+from .register_extra import REGISTER_OVERRIDES
 
 FUNCTION_WORDS: Dict[str, str] = {}
 _FUNC_GROUPS = {
@@ -150,6 +151,8 @@ def guess_register(
     w = re.sub(r"[^a-z]", "", word.lower())
     if not w:
         return None
+    if w in REGISTER_OVERRIDES:
+        return REGISTER_OVERRIDES[w]
     latinian = _has_latin_affix(w)
     long_word = len(w) >= 9
     if conservative:

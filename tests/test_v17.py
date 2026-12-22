@@ -1,4 +1,4 @@
-"""v1.11 回归验收：质量修复、专八对齐检查集与低置信度控制。"""
+"""v1.12 回归验收：全 IPA 覆盖、高阶词性/语域修正、专八对齐检查集与低置信度控制。"""
 
 from __future__ import annotations
 
@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(ROOT / "scripts"))
 
+from audit_ipa import audit  # noqa: E402
 from validate_advanced import evaluate  # noqa: E402
 
 
@@ -42,31 +43,65 @@ class TestV17(unittest.TestCase):
 
     def test_ipa_coverage_and_source_transparency(self):
         ipa_cov = sum(1 for r in self.rows if r["ipa"].strip()) / self.n
-        self.assertGreaterEqual(ipa_cov, 0.935)
-        allowed = {"cmudict_ipa", "affix_composed_approx", ""}
+        self.assertEqual(ipa_cov, 1.0)
+        allowed = {
+            "cmudict_ipa",
+            "cmudict_spelling_variant",
+            "espeak_ng_ipa",
+            "affix_composed_approx",
+        }
         self.assertTrue(all(r["ipa_source"] in allowed for r in self.rows))
         for r in self.rows:
-            if r["ipa"].strip():
-                self.assertTrue(r["ipa_source"])
-            else:
-                self.assertFalse(r["ipa_source"])
+            self.assertTrue(r["ipa"].strip(), r["word"])
+            self.assertTrue(r["ipa_source"], r["word"])
+        espeak = sum(1 for r in self.rows if r["ipa_source"] == "espeak_ng_ipa")
+        variant = sum(
+            1 for r in self.rows if r["ipa_source"] == "cmudict_spelling_variant"
+        )
         composed = sum(
             1 for r in self.rows if r["ipa_source"] == "affix_composed_approx"
         )
-        self.assertGreaterEqual(composed, 100)
-        self.assertLessEqual(composed, 400)
+        self.assertGreaterEqual(espeak, 1000)
+        self.assertLessEqual(espeak, 1200)
+        self.assertGreaterEqual(variant, 30)
+        self.assertLessEqual(variant, 60)
+        self.assertLessEqual(composed, 5)
+
+    def test_ipa_audit_has_no_structural_errors(self):
+        result = audit(ROOT / "data" / "cijie_lexicon.tsv")
+        self.assertEqual(result["missing_ipa"], 0)
+        self.assertEqual(result["bad_source_words"], [])
+        self.assertEqual(result["bad_char_words"], [])
+        self.assertEqual(result["no_vowel_words"], [])
 
     def test_derived_word_spot_check_fix(self):
         self.assertEqual(self.by_word["accrual"]["pos"], "noun")
         self.assertEqual(self.by_word["antithesis"]["pos"], "noun")
         self.assertEqual(self.by_word["abstractly"]["pos"], "adv")
 
+    def test_advanced_word_pos_and_register_fixes(self):
+        expected_pos = {
+            "arcane": "adj",
+            "daunting": "adj",
+            "inveterate": "adj",
+            "rhapsody": "noun",
+            "torrid": "adj",
+            "bellicose": "adj",
+            "conundrum": "noun",
+            "iconoclast": "noun",
+        }
+        for word, pos in expected_pos.items():
+            self.assertEqual(self.by_word[word]["pos"], pos, word)
+        self.assertEqual(self.by_word["paradigm"]["register"], "academic")
+        self.assertEqual(self.by_word["pragmatic"]["register"], "academic")
+        self.assertEqual(self.by_word["bellicose"]["register"], "formal")
+
     def test_advanced_humanities_check_set(self):
         report = evaluate(ROOT / "data" / "cijie_lexicon.tsv")
         adv = report["advanced"]
         self.assertEqual(adv["coverage"], 1.0)
         self.assertGreaterEqual(adv["meets_min_share"], 0.85)
-        self.assertGreaterEqual(adv["s5_s6_share"], 0.60)
+        self.assertGreaterEqual(adv["s5_s6_share"], 0.65)
         self.assertGreaterEqual(adv["mean_cji"], 65.0)
 
     def test_polysemy_collocation_not_inflated(self):

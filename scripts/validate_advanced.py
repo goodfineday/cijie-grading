@@ -1,6 +1,6 @@
 """验证高阶学术/文学词与熟词僻义检查集（独立原创抽样，不使用教材或商业词表）。
 
-输出：reports/v1.11/advanced_check.json
+输出：reports/v1.12/advanced_check.json
 """
 
 from __future__ import annotations
@@ -115,7 +115,7 @@ def evaluate(lexicon_path: Path) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lexicon", default="data/cijie_lexicon.tsv")
-    ap.add_argument("--out", default="reports/v1.11/advanced_check.json")
+    ap.add_argument("--out", default="reports/v1.12/advanced_check.json")
     args = ap.parse_args()
 
     result = evaluate(Path(args.lexicon))

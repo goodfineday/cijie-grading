@@ -193,3 +193,28 @@ _add("adj", "alright")
 _add("noun", "accrual")
 
 _add("noun", "anathema panacea surfeit stalwart")
+
+
+# v1.12: part35/36 高阶词人工复查后的首要词性修正（覆盖早期后缀规则/补充表的误判）。
+POS_OVERRIDES: dict[str, str] = {
+    "bellicose": "adj", "conundrum": "noun", "daunt": "verb", "effrontery": "noun",
+    "fickle": "adj", "flout": "verb", "gauche": "adj", "glib": "adj",
+    "hackneyed": "adj", "iconoclast": "noun", "idiosyncrasy": "noun", "inane": "adj",
+    "inept": "adj", "inured": "adj", "invective": "noun", "irresolute": "adj",
+    "jaded": "adj", "lethargy": "noun", "malinger": "verb", "misanthrope": "noun",
+    "morose": "adj", "obstinate": "adj", "penchant": "noun", "penury": "noun",
+    "polemic": "noun", "profligate": "adj", "prolix": "adj", "proximate": "adj",
+    "quotidian": "adj", "raconteur": "noun", "rarefied": "adj", "recondite": "adj",
+    "ribald": "adj", "rife": "adj", "saturnine": "adj", "scathing": "adj",
+    "scintillating": "adj", "screed": "noun", "sequester": "verb", "sordid": "adj",
+    "spendthrift": "noun", "staid": "adj", "stanch": "verb", "stentorian": "adj",
+    "stolid": "adj", "suave": "adj", "subterfuge": "noun", "sycophant": "noun",
+    "tacit": "adj", "tantamount": "adj", "tepid": "adj", "terse": "adj",
+    "torpid": "adj", "trite": "adj", "turbid": "adj", "turgid": "adj",
+    "ulterior": "adj", "unfeigned": "adj", "urbane": "adj", "usury": "noun",
+    "vagary": "noun", "vapid": "adj", "variegated": "adj", "wan": "adj",
+    "wanton": "adj", "watershed": "noun", "arcane": "adj", "daunting": "adj",
+    "exhort": "verb", "fecund": "adj", "florid": "adj", "inveterate": "adj",
+    "rhapsody": "noun", "torrid": "adj", "reprobate": "noun",
+}
+EXTRA_POS.update(POS_OVERRIDES)

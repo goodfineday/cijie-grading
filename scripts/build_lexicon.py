@@ -10,6 +10,7 @@
 依赖（仅构建时需要）：
     wordfreq==3.1.1  （F 维度 zipf）
     eng-to-ipa       （基于 CMUdict 生成 IPA 标注）
+    piper-tts        （可选：内置 eSpeak NG，为 CMUdict 未收录词生成 IPA；缺失时回退词缀合成）
 """
 
 from __future__ import annotations
@@ -18,6 +19,7 @@ import argparse
 import csv
 import json
 import re
+import unicodedata
 import warnings
 from collections import Counter
 from pathlib import Path
@@ -91,7 +93,9 @@ def build_lexicon(
     warnings.filterwarnings("ignore")
 
     # 第一遍：先建立 CMUdict/eng-to-ipa 的可信 IPA 表。
-    # 对 CMUdict 未收录的词，仅用保守词缀拼接给出近似音标，并在 ipa_source 中显式标注。
+    # 对 CMUdict 未收录的词，优先使用 piper-tts 内置 eSpeak NG 生成 IPA（标注为
+    # espeak_ng_ipa）；若 eSpeak 不可用或输出异常，再回退到保守词缀合成
+    # （affix_composed_approx）。两类来源都在 ipa_source 中显式区分，绝不冒充 CMU。
     cmu_ipa: dict[str, str] = {}
     for word in words:
         try:
@@ -100,6 +104,105 @@ def build_lexicon(
             ipa_raw = ""
         if ipa_raw and "*" not in ipa_raw and " " not in ipa_raw:
             cmu_ipa[word] = ipa_raw
+
+    # 英式拼写 -> 美式拼写归一化（仅在归一词确实存在于 CMU 表时采用），
+    # 用于恢复 authorise/calibre/flavour 等词的 CMU 音标。
+    def spelling_variants(word: str) -> list[str]:
+        out: list[str] = []
+
+        def add(candidate: str) -> None:
+            if candidate != word and candidate in cmu_ipa:
+                out.append(candidate)
+
+        for a, b in (
+            ("isations", "izations"),
+            ("isation", "ization"),
+            ("isers", "izers"),
+            ("iser", "izer"),
+            ("ised", "ized"),
+            ("ises", "izes"),
+            ("ising", "izing"),
+            ("ise", "ize"),
+            ("ysed", "yzed"),
+            ("ysing", "yzing"),
+            ("yse", "yze"),
+        ):
+            if word.endswith(a):
+                add(word[: -len(a)] + b)
+        if "our" in word:
+            add(word.replace("our", "or"))
+        if word.endswith("re"):
+            add(word[:-2] + "er")
+        if "ae" in word:
+            add(word.replace("ae", "e"))
+        if "oe" in word:
+            add(word.replace("oe", "e"))
+        if word.endswith("ogue"):
+            add(word[:-4] + "og")
+        if word.endswith("mme"):
+            add(word[:-1])
+        for a, b in (
+            ("defence", "defense"),
+            ("offence", "offense"),
+            ("pretence", "pretense"),
+        ):
+            add(word.replace(a, b))
+        return list(dict.fromkeys(out))
+
+    cmu_variant: dict[str, tuple[str, str]] = {}
+    for word in words:
+        if word in cmu_ipa:
+            continue
+        for variant in spelling_variants(word):
+            cmu_variant[word] = (variant, cmu_ipa[variant])
+            break
+
+    espeak = None
+    try:
+        from piper_tts.phonemize_espeak import EspeakPhonemizer
+
+        espeak = EspeakPhonemizer()
+    except Exception:
+        espeak = None
+
+    IPA_ALLOWED_RE = re.compile(r"[a-zA-Zʤʧəɪɛæʊɑɔˈˌŋθðʃʒ]+")
+
+    def normalize_espeak(ipa_text: str) -> str:
+        s = unicodedata.normalize("NFC", ipa_text)
+        for a, b in (
+            ("ʲ", ""),
+            ("̩", ""),
+            ("ᵻ", "ɪ"),
+            ("ɜ", "ər"),
+            ("ɹ", "r"),
+            ("ɾ", "t"),
+            ("ɐ", "ə"),
+            ("ɚ", "ər"),
+            ("ɝ", "ər"),
+            ("ɡ", "g"),
+            ("ː", ""),
+            ("ˑ", ""),
+            ("ʔ", ""),
+            ("dʒ", "ʤ"),
+            ("tʃ", "ʧ"),
+            ("rr", "r"),
+            ("ʌ", "ə"),
+        ):
+            s = s.replace(a, b)
+        return re.sub(r"[ˈˌ]+$", "", s)
+
+    def espeak_ipa(word: str) -> str:
+        if espeak is None:
+            return ""
+        try:
+            phonemes = espeak.phonemize("en-us", word)
+        except Exception:
+            return ""
+        text = " ".join("".join(clause) for clause in phonemes).strip()
+        text = normalize_espeak(text)
+        if not text or not IPA_ALLOWED_RE.fullmatch(text):
+            return ""
+        return text
 
     affix_rules: list[tuple[str, str]] = [
         ("ability", "əˈbɪləti"),
@@ -138,6 +241,8 @@ def build_lexicon(
     stage_counts: Counter = Counter()
     confidence_counts: Counter = Counter()
     ipa_available = 0
+    ipa_variant = 0
+    ipa_espeak = 0
     ipa_composed = 0
     pos_available = 0
     register_available = 0
@@ -151,11 +256,21 @@ def build_lexicon(
         if word in cmu_ipa:
             ipa = cmu_ipa[word]
             ipa_source = "cmudict_ipa"
+        elif word in cmu_variant:
+            ipa = cmu_variant[word][1]
+            ipa_source = "cmudict_spelling_variant"
         else:
-            ipa = compose_ipa(word)
-            ipa_source = "affix_composed_approx" if ipa else ""
+            ipa = espeak_ipa(word)
+            ipa_source = "espeak_ng_ipa" if ipa else ""
+            if not ipa:
+                ipa = compose_ipa(word)
+                ipa_source = "affix_composed_approx" if ipa else ""
         if ipa:
             ipa_available += 1
+        if ipa_source == "cmudict_spelling_variant":
+            ipa_variant += 1
+        if ipa_source == "espeak_ng_ipa":
+            ipa_espeak += 1
         if ipa_source == "affix_composed_approx":
             ipa_composed += 1
         auto = auto_annotate(word, zipf)
@@ -220,6 +335,8 @@ def build_lexicon(
         "seed": seed,
         "ipa_coverage": round(ipa_available / n, 4) if n else 0.0,
         "ipa_cmudict_count": sum(1 for r in rows if r["ipa_source"] == "cmudict_ipa"),
+        "ipa_cmudict_spelling_variant_count": ipa_variant,
+        "ipa_espeak_count": ipa_espeak,
         "ipa_affix_composed_count": ipa_composed,
         "pos_coverage": round(pos_available / n, 4) if n else 0.0,
         "register_coverage": round(register_available / n, 4) if n else 0.0,
@@ -231,7 +348,7 @@ def build_lexicon(
         "cji_max": round(max(cji_values), 1) if cji_values else None,
         "evidence_ratio_mean": round(sum(evidence_values) / n, 4) if n else None,
         "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
-        "ipa_notice": "Most IPA transcriptions generated from CMU Pronouncing Dictionary (BSD-style license; acknowledge Carnegie Mellon University); a small number are explicitly marked ipa_source=affix_composed_approx as conservative affix-composed approximations; see docs/LEXICON.md",
+        "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use piper-tts bundled eSpeak NG phonemizer and are marked espeak_ng_ipa; affix_composed_approx is only a fallback. See docs/LEXICON.md",
         "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; opacity left blank (abstained)",
         "data_license": "CC-BY-NC-SA-4.0 (word list and generated annotation); commercial use requires written permission",
     }
