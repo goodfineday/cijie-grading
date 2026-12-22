@@ -201,7 +201,7 @@ note\t笔记；便条；注意\tHe left a note on the table to remind us.
 number\t数字；号码；数量\tWrite the number of books you read this week.
 of\t……的；属于\tThe cover of the book is torn.
 oil\t油；石油\tAdd a little oil to the pan before frying.
-ok\t好的；可以\tIs it okay if I open the window?
+ok\t好的；可以\tIs it ok if I open the window?
 on\t在……上面；开启\tThe cat is sleeping on the warm rug.
 one\t一；一个\tOne bird sat on the fence and sang.
 online\t在线的；网上的\tThe library lets us renew books online.

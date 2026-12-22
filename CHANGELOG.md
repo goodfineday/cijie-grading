@@ -2,6 +2,15 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.18.1] — 2026-12-23
+
+### 内容与验证收口
+
+- **原创内容 QA**：新增 `scripts/audit_core_content.py`，检查 1,100 条原创释义/例句的词头出现、冠词搭配、敏感词示例、重复/空字段；修正 `bake`（a apple → an apple）、`ok`（okay → ok）、`beer`（改为成人限定中性例句）三处；输出 `reports/v1.18/core_content_audit.json`（issue_counts 为空）。
+- **核心内容学段动态同步**：`core_content.py` 启动时用随包词库同步 `grade_band`，`export_core_content.py` 同样按词库导出；修复历史 G1 标签残留（如 `attack/battle→G4`、`beer→G5`）。
+- **AI 模拟真人验证扩展**：`ai_validation.py` 新增 `simulate_child_review()`，用独立于 CJI/GAI/child_tier 的特征模拟 3 位儿童适龄审查员，对全部 G1/G2 共 683 词评分（1–5，≥4 视为适龄）；共识均分 4.522、适龄率 96.63%、23 词进入复核清单；输出 `ai_child_review.csv` 与 `ai_validation.json` 的 `child_appropriateness_review`。明确标注为合成预验证，不是真人评审。
+- **测试**：181 项测试通过。
+
 ## [1.18.0] — 2026-12-23
 
 ### 新增与修复（儿童适龄、全库词性纠错、敏感词派生匹配、稳定难度层与学段预设）

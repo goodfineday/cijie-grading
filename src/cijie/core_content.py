@@ -210,6 +210,32 @@ for _w, _meaning, _example in CORE_G2_V118_ENTRIES:
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 
 
+def _sync_grade_bands() -> None:
+    """让核心内容的 grade_band 与随包词库保持一致，避免历史 G1 标签残留。"""
+    import csv
+    from pathlib import Path
+
+    path = Path(__file__).with_name("data") / "cijie_lexicon.tsv"
+    if not path.exists():
+        return
+    try:
+        with path.open("r", encoding="utf-8-sig", newline="") as fh:
+            grades = {
+                str(r.get("word", "")).strip().lower(): str(r.get("grade_band", "")).strip()
+                for r in csv.DictReader(fh, delimiter="\t")
+                if r.get("word") and r.get("grade_band")
+            }
+    except OSError:
+        return
+    for entry in CORE_ENTRIES:
+        g = grades.get(entry["word"].strip().lower())
+        if g:
+            entry["grade_band"] = g
+
+
+_sync_grade_bands()
+
+
 def core_for_word(word: str) -> Optional[Dict[str, str]]:
     return CORE_BY_WORD.get((word or "").strip().lower())
 

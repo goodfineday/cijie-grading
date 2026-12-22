@@ -5,7 +5,7 @@
 v1.18 为儿童适龄层、绝对难度层、全库词性/敏感词复核与学段预设版本。
 """
 
-__version__ = "1.18.0"
+__version__ = "1.18.1"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 

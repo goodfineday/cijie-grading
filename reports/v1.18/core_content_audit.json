@@ -1,0 +1,34 @@
+{
+  "n_entries": 1100,
+  "n_unique": 1100,
+  "grade_counts": {
+    "G1": 854,
+    "G2": 246
+  },
+  "issue_counts": {},
+  "issues": [],
+  "review_notes": [
+    {
+      "word": "attack",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "beer",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "beer",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "battle",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    }
+  ],
+  "ok": true,
+  "note": "检查词头出现、冠词搭配、敏感词示例、重复/空字段；flagged_headword_in_core 仅作提示，需按内容标记过滤；不替代真人语义审校。"
+}

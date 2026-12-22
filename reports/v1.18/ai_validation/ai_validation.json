@@ -17,6 +17,97 @@
     "spearman_mean_score_vs_cji": 0.9537,
     "note": "合成 AI 盲评者使用独立特征（不含 CJI/GAI）并加噪声；仅用于内部预验证。"
   },
+  "child_appropriateness_review": {
+    "n_words": 683,
+    "n_raters": 3,
+    "noise_sd": 0.25,
+    "mean_score": 4.522,
+    "acceptable_rate": 0.9663,
+    "borderline_or_low_count": 23,
+    "lowest_20": [
+      {
+        "word": "supermarket",
+        "score": 2.67
+      },
+      {
+        "word": "dangerous",
+        "score": 3.33
+      },
+      {
+        "word": "expensive",
+        "score": 3.33
+      },
+      {
+        "word": "important",
+        "score": 3.33
+      },
+      {
+        "word": "work",
+        "score": 3.33
+      },
+      {
+        "word": "beautiful",
+        "score": 3.67
+      },
+      {
+        "word": "candy",
+        "score": 3.67
+      },
+      {
+        "word": "cheerful",
+        "score": 3.67
+      },
+      {
+        "word": "classroom",
+        "score": 3.67
+      },
+      {
+        "word": "evening",
+        "score": 3.67
+      },
+      {
+        "word": "famous",
+        "score": 3.67
+      },
+      {
+        "word": "grandfather",
+        "score": 3.67
+      },
+      {
+        "word": "have",
+        "score": 3.67
+      },
+      {
+        "word": "office",
+        "score": 3.67
+      },
+      {
+        "word": "playground",
+        "score": 3.67
+      },
+      {
+        "word": "push",
+        "score": 3.67
+      },
+      {
+        "word": "six",
+        "score": 3.67
+      },
+      {
+        "word": "sky",
+        "score": 3.67
+      },
+      {
+        "word": "station",
+        "score": 3.67
+      },
+      {
+        "word": "strawberry",
+        "score": 3.67
+      }
+    ],
+    "note": "AI 模拟儿童适龄审查员（1–5 分，≥4 视为适龄），特征独立于 CJI/GAI/child_tier；分数集中在高分区，故只报告共识均分与复核排序，不把 α/ICC 当作信度证据；不是真人教师评审。"
+  },
   "student_pilot": {
     "n_items": 42,
     "n_students": 210,
@@ -31,6 +122,7 @@
   },
   "files": [
     "ai_teacher_ratings.csv",
+    "ai_child_review.csv",
     "ai_student_responses.csv",
     "ai_validation.json"
   ],

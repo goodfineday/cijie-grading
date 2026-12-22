@@ -37,7 +37,7 @@ class TestCoreContentV116(unittest.TestCase):
             self.assertTrue(entry["meaning_zh"].strip())
             self.assertTrue(entry["example_original"].strip())
             self.assertGreaterEqual(len(entry["example_original"].split()), 4)
-            self.assertIn(entry["grade_band"], {"G1", "G2"})
+            self.assertIn(entry["grade_band"], {"G1", "G2", "G3", "G4", "G5", "G6", "G7"})
 
     def test_core_summary(self):
         stats = core_coverage(_lex_rows())

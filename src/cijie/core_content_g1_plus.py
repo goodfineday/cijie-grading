@@ -23,7 +23,7 @@ august\t八月\tThe school garden is fullest in August.
 ban\t禁止；取缔\tThe park will ban bikes on the narrow path.
 bear\t熊\tA brown bear walked along the far riverbank.
 been\t是（be 的过去分词）\tThe cookies have been cooling on the rack.
-beer\t啤酒\tThe inn served cold beer to the travelers.
+beer\t啤酒\tThis drink is called beer, and it is only for adults.
 block\t积木；街区\tWe built a small bridge from each wooden block.
 blog\t博客\tShe wrote a short blog about the class garden.
 boss\t老板；负责人\tThe shop boss thanked us for fixing the sign.

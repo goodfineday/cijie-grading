@@ -239,6 +239,69 @@ def simulate_student_pilot(
     return students, words, metrics, responses
 
 
+def simulate_child_review(
+    rows: Sequence[Mapping[str, Any]],
+    *,
+    n_raters: int = 3,
+    seed: int = 42,
+    noise_sd: float = 0.25,
+) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    """AI 模拟“儿童适龄审查员”对 G1/G2 词做 1–5 分适龄性评审。
+
+    这是内部预验证：评分特征独立于 CJI/GAI，不使用 child_tier 标签；
+    模拟评分员不是真人教师，报告保留 synthetic 标签。
+    """
+    if n_raters < 2:
+        raise ValueError("n_raters 至少为 2")
+    adult_themes = {"work", "law", "politics", "business", "finance", "military", "economy"}
+    biases = [-0.30, 0.0, 0.30] if n_raters == 3 else [(-0.35 + 0.70 * i / max(1, n_raters - 1)) for i in range(n_raters)]
+    rngs = [random.Random(seed + 7919 * (i + 1)) for i in range(n_raters)]
+    records: List[Dict[str, Any]] = []
+    matrix: List[List[Optional[float]]] = []
+    for row in rows:
+        if str(row.get("grade_band", "")).strip().upper() not in {"G1", "G2"}:
+            continue
+        word = str(row.get("word", "")).strip().lower()
+        zipf = _float(row.get("zipf"), 3.0)
+        concrete = _float(row.get("concreteness"), 3.0)
+        theme = str(row.get("theme", "")).strip().lower()
+        base = 5.05
+        base -= max(0.0, 5.0 - concrete) * 0.30
+        base -= max(0.0, 4.2 - zipf) * 0.45
+        base -= max(0, len(word) - 6) * 0.12
+        base -= 0.40 if _suffix_morph(word) else 0.0
+        base -= 0.60 if theme in adult_themes else 0.0
+        base = max(1.0, min(5.0, base))
+        scores = [int(max(1, min(5, round(base + biases[i] + rngs[i].gauss(0.0, noise_sd))))) for i in range(n_raters)]
+        consensus = round(sum(scores) / len(scores), 2)
+        matrix.append(scores)
+        rec = {
+            "word": word,
+            "grade_band": row.get("grade_band", ""),
+            "theme": theme,
+            "zipf": row.get("zipf", ""),
+            "concreteness": row.get("concreteness", ""),
+            "consensus_score": consensus,
+            "acceptable": "1" if consensus >= 4.0 else "0",
+        }
+        for i, v in enumerate(scores, start=1):
+            rec[f"rater{i}_score"] = v
+        records.append(rec)
+    records.sort(key=lambda r: (float(r["consensus_score"]), r["word"]))
+    scores_all = [float(r["consensus_score"]) for r in records]
+    metrics = {
+        "n_words": len(records),
+        "n_raters": n_raters,
+        "noise_sd": noise_sd,
+        "mean_score": round(sum(scores_all) / len(scores_all), 3) if scores_all else None,
+        "acceptable_rate": round(sum(1 for r in records if r["acceptable"] == "1") / len(records), 4) if records else None,
+        "borderline_or_low_count": sum(1 for r in records if r["acceptable"] == "0"),
+        "lowest_20": [{"word": r["word"], "score": r["consensus_score"]} for r in records[:20]],
+        "note": "AI 模拟儿童适龄审查员（1–5 分，≥4 视为适龄），特征独立于 CJI/GAI/child_tier；分数集中在高分区，故只报告共识均分与复核排序，不把 α/ICC 当作信度证据；不是真人教师评审。",
+    }
+    return records, metrics
+
+
 def run_ai_validation(
     lexicon_rows: Sequence[Mapping[str, Any]],
     out_dir: str | Path,
@@ -257,6 +320,13 @@ def run_ai_validation(
     students, words, student_metrics, responses = simulate_student_pilot(
         lexicon_rows, items_per_band=items_per_band, students_per_band=students_per_band, seed=seed
     )
+    child_rows, child_metrics = simulate_child_review(lexicon_rows, n_raters=n_raters, seed=seed)
+    child_path = out / "ai_child_review.csv"
+    if child_rows:
+        with child_path.open("w", encoding="utf-8-sig", newline="") as fh:
+            writer = csv.DictWriter(fh, fieldnames=list(child_rows[0].keys()))
+            writer.writeheader()
+            writer.writerows(child_rows)
     # 教师盲评 CSV
     teacher_path = out / "ai_teacher_ratings.csv"
     if teacher_rows:
@@ -279,8 +349,9 @@ def run_ai_validation(
         "disclaimer": "本报告全部由合成 AI 评分者/学生生成，不是真人教师盲评或真实学生常模；只能作为内部预验证与回归基准。",
         "seed": seed,
         "teacher_blind_rating": teacher_metrics,
+        "child_appropriateness_review": child_metrics,
         "student_pilot": student_metrics,
-        "files": ["ai_teacher_ratings.csv", "ai_student_responses.csv", "ai_validation.json"],
+        "files": ["ai_teacher_ratings.csv", "ai_child_review.csv", "ai_student_responses.csv", "ai_validation.json"],
     }
     _write_report(out, report)
     return report

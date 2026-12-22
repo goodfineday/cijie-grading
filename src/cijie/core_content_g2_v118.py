@@ -16,7 +16,7 @@ angle\t角；角度\tDraw a right angle with your ruler.
 animal\t动物\tThe zebra is my favorite animal at the zoo.
 athlete\t运动员\tThe athlete trains every morning before school.
 backyard\t后院\tWe planted tomatoes in our backyard.
-bake\t烘烤\tGrandma will bake a apple cake for us.
+bake\t烘烤\tGrandma will bake an apple cake for us.
 baker\t面包师；烘焙师\tThe baker opened the shop before sunrise.
 ballet\t芭蕾舞\tMy sister learns ballet on Saturday afternoons.
 balloon\t气球\tA red balloon floated above the children.

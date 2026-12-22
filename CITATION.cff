@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.18.0
+version: 1.18.1
 date-released: "2026-12-23"
 license: MIT
 authors:
@@ -20,7 +20,8 @@ abstract: >-
   reliability calibration, conservative autolabel abstention, shrunk-bottleneck
   aggregation, uncertainty estimation, probability calibration, diagnostics and
   psychometric validation tools. CiJie-2.1 adds the Grade Alignment Index
-  (GAI-1.1) for Chinese learner stage suggestions with content-safety deferral,
+  (GAI-1.2) for Chinese learner stage suggestions with child-appropriateness pool,
+stable absolute levels, content-safety floors,
   a Chinese-L1 transfer load profile, lightweight lemmatization, text-level
   profiling, original learning-material generation, original core gloss/example
   seeds, AI-simulated internal pre-validation (not human external validity),

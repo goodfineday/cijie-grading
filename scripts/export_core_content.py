@@ -11,6 +11,18 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 def main() -> int:
     root = Path(__file__).resolve().parents[1]
+    lex_path = root / "data" / "cijie_lexicon.tsv"
+    lex_grade = {}
+    if lex_path.exists():
+        with lex_path.open("r", encoding="utf-8-sig", newline="") as fh:
+            for r in csv.DictReader(fh, delimiter="\t"):
+                if r.get("word") and r.get("grade_band"):
+                    lex_grade[r["word"].strip().lower()] = r["grade_band"]
+    core_rows = []
+    for e in CORE_ENTRIES:
+        row = dict(e)
+        row["grade_band"] = lex_grade.get(e["word"].strip().lower(), row.get("grade_band", ""))
+        core_rows.append(row)
     core_path = root / "data" / "cijie_core_content.tsv"
     with core_path.open("w", encoding="utf-8-sig", newline="") as fh:
         writer = csv.DictWriter(
@@ -18,7 +30,7 @@ def main() -> int:
             fieldnames=["word", "meaning_zh", "example_original", "grade_band"],
         )
         writer.writeheader()
-        writer.writerows(CORE_ENTRIES)
+        writer.writerows(core_rows)
     sp_path = root / "data" / "cijie_senses_phrases.tsv"
     rows = [
         {
