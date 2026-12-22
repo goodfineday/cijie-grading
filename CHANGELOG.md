@@ -2,6 +2,25 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.10.0] — 2026-12-22
+
+### 新增
+
+- **高阶人文补漏包**：在 15,001 词基础上新增 `data/lexicon_src/part35.txt` 276 个高阶人文/学术抽象词（如 arbiter、bellicose、brevity、ebullient、fastidious、inexorable、perspicacious、proclivity、sagacious、serendipity、surreptitious、verisimilitude 等），重建 `data/cijie_lexicon.tsv` 与 `reports/lexicon_v1/summary.json`。
+- **补漏验收**：内部 509 个专八/GRE 级高阶人文词抽样命中率从 46% 提升到 100%；该抽样不是官方专八词表，只用于验证“高阶人文词条缺口”已补上。
+- **文档与元数据**：`docs/LEXICON.md`、`README.md` 更新到 15,276 词；版本号升至 1.10.0。
+
+### 实测变化
+
+- 15,276 词；阶段分布 S1 320 / S2 1,741 / S3 4,562 / S4 2,984 / S5 2,804 / S6 2,865（S6 增加 105 词）。
+- 覆盖率：IPA 92.56%、词性 85.26%、语域 48.79%、具象度 85.14%；置信度 中 13,795 / 低 1,481；平均 CJI 58.52。
+- 词库质检 0 错误、1,138 条警告（1,137 条缺 IPA + 1 条阶段分布不均衡）；全部词条仍为 `auto_assisted_unreviewed`。
+
+### 已知局限
+
+- 该包补的是高阶人文词条覆盖，不是官方专八词表；专八的词义辨析、搭配、翻译写作能力不能由词库覆盖直接推出。
+- 1,137 个词缺 CMUdict IPA，1,481 个低置信度词；仍需按复核队列人工核对。
+
 ## [1.9.0] — 2026-12-22
 
 ### 新增
