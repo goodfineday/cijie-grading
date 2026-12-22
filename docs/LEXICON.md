@@ -128,6 +128,6 @@ python -m cijie batch data/cijie_lexicon.tsv --auto-annotate --use-wordfreq --ou
 ## 7. 下一步建议
 
 1. **先做人工复核**：`reports/lexicon_v1/review_queue.tsv` 已按风险排出 800 条优先队列；从第 1 名开始逐词核对 `pos / register / concreteness / stage_code`，复核后将词条标记为 `manual_reviewed`（不要整表直接改成已复核）。
-2. **人工复核剩余缺口**：优先按 `review_queue.tsv` 核对 1,104 个 eSpeak 音标词、37 个拼写变体音标词、746 个词性弃权词，以及高阶检查集中低于预期阶段的 13 个词；不要用教材词表补。
+2. **人工复核剩余缺口**：优先按 `review_queue.tsv` 核对 1,104 个 eSpeak 音标词、37 个拼写变体音标词、746 个词性弃权词，以及高阶检查集中低于预期阶段的 14 个词；不要用教材词表补。
 3. **若继续向 1.8 万–2 万扩展**：建议作为独立的「扩展包」而非改动基石词库，优先收入真实学习/学术语料中高频出现但当前缺失的词条，并同步扩充词性白名单与复核队列。
 4. 用 `scripts/make_rating_sheets.py` 抽取 300 词做独立评分者盲评，检查自动阶段与人类判断的一致性；在此之前不宣称词库已达到产品级效度。
