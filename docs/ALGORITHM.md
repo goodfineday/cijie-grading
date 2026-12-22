@@ -301,7 +301,7 @@ CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚�
 
 ## 12. 版本与复现
 
-- 算法版本号：`CGF-1.4`；包版本：`1.4.0`；可选词频依赖固定为 `wordfreq==3.1.1`（Apache-2.0）。
+- 算法版本号：`CGF-1.4`；整体框架版本：`CiJie-2.0`；包版本：`1.14.0`；可选词频依赖固定为 `wordfreq==3.1.1`（Apache-2.0）。
 - 复现关键结果：
   - `python -m unittest discover -s tests`（110 项测试）
   - `PYTHONPATH=src python scripts/check_baseline.py`（CI 基线校验）
@@ -320,3 +320,29 @@ CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚�
   - `python -m cijie irr ratings.csv` / `python -m cijie dif responses.csv`（外部数据工具）
   - `python -m cijie score ambiguous --interval --calibrate-probabilities --decompose-uncertainty`（校准概率与不确定性分解）
 - 修改权重、可靠性、阈值、特征规则或锚点数据时，须同步更新本文档、`CALIBRATION.md` 与测试；留出集不得用于调参。
+
+## 13. CiJie-2.0 扩展层（v1.14）
+
+CGF-1.4 六维公式与冻结边界保持不变；以下三层为产品化扩展，独立计算、独立披露：
+
+1. **GAI-1.0 学段对齐层**（`grade_alignment.py`）：以 `GAI = 100 × (0.60×CJI/100 + 0.40×(1−ease))` 计算 0–100 学段适配指数，再按 G1–G7 原创默认配额确定性分配。它是「参考学段建议」，不是官方课标/教材对应；详见 [`GRADE_ALIGNMENT.md`](GRADE_ALIGNMENT.md)。
+2. **中文母语迁移画像**（`l2_profile.py`）：输出 0–100 的 `l2_zh_load` 辅助列，不进入 CJI。覆盖齿擦音、/v/、/ʒ/、/r/、/æ/、辅音丛、词尾辅音、长词与不规则拼写；无 IPA 时用拼写估计并标记。
+3. **CGM-1.0 学习资料生成层**（`materials.py`）：从已分级词库按学段/主题/指定词选词，生成词卡、练习纸、答案页与 manifest，并由 `validate_materials` 做文件与词条覆盖质检；`text_profile.py` 对配套文本做阶段覆盖与新词画像。所有模板与中文指令原创，不复制教材/词典/第三方例句；详见 [`MATERIALS.md`](MATERIALS.md)。
+
+### 13.1 GAI 公式
+
+\[
+\text{ease}=0.45 e_{freq}+0.20 e_{conc}+0.12 e_{len}+0.13 e_{reg}+0.10 e_{pos}
+\]
+
+\[
+GAI=100\left(0.60\cdot\frac{CJI}{100}+0.40(1-\text{ease})\right)
+\]
+
+其中 \(e_{freq}=\mathrm{clip}((zipf-2)/5,0,1)\)，\(e_{conc}=\mathrm{clip}((concreteness-1)/4,0,1)\)，\(e_{len}=\mathrm{clip}(1-(L-2)/10,0,1)\)，语域与词性按表映射；缺失字段用中性值并写入 `gai_missing`。
+
+### 13.2 扩展层的效度边界
+
+- G1–G7 配额、GAI 权重与 `l2_zh_load` 是透明专家启发式，尚未用真实教师/学生数据校准；
+- 学习资料模板解决的是「版权洁净、可审计、可扩展的生成管线」，不是替代教师审校；
+- 因此对外应表述为「参考学段建议 / 原创教学内容生成工具」，不得宣称官方教材同步或已获得外部效度认证。

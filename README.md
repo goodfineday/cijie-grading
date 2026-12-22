@@ -4,6 +4,8 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
+> **v1.14 新增（自有版权 + 学段对齐 + 原创资料）**：整体框架升级为 **CiJie-2.0** = 冻结的核心测量层 CGF-1.4 + 新增学段对齐层 **GAI-1.0** + 学习资料生成层 **CGM-1.0**。新增 `grade_alignment.py`：按 `GAI = 100 × (0.60×CJI/100 + 0.40×(1−ease))` 与 G1–G7 原创默认配额（400/800/1100/1800/2400/3500/5312）生成可配置学段词表；新增 `l2_profile.py` 中文母语迁移负荷、`themes.py` 原创主题标签、`text_profile.py` 文本级阶段画像、`materials.py` 原创词卡/练习纸/答案页/manifest 生成与质检、`provenance.py` 来源与许可审计。**原创内容许可改为可商用的 CiJie Original Content License 1.0**（作者保留版权，允许含商业用途的使用并须署名；第三方组件另见 `docs/PROVENANCE.md`）。新增 CLI：`grade-map`、`make-materials`、`profile-text`、`license-audit`。
+>
 > **v1.13 新增（诚实局限再收口）**：修复 eSpeak NG 音标归一化中丢失成音节辅音/喉塞音还原的缺陷（如 *glutton* → `glˈətən`、*button* → `bˈətən`），1,104 个 eSpeak 音标全部重新生成。新增高阶词语义标注层 `semantics_extra.py`：为 312 个高阶词补齐具象度与语义不透明性，并将 curated 字段按 annotation 证据计、用 `review_status=curated_overrides_unreviewed` 透明标注；修正 X 维度把缺失 opacity 当成 0 的模型偏差，改为按已提供分项归一化。高阶检查集达标率 **99.16%**（118/119，仅 *pariah* 仍在 S4），S5/S6 占比 **94.96%**，平均 CJI 71.4；熟词僻义集 100% ≤ S3。阶段分布 S1 288 / S2 1,941 / S3 4,903 / S4 2,438 / S5 1,871 / S6 3,871；IPA 100%、词性 95.13%、语域 49.83%、具象度 95.01%、不透明性 2.04%（312 个高阶词）；133 项测试通过。
 >
 > **v1.12 历史（剩余局限收口）**：IPA 覆盖达到 **100%**——CMUdict 14,171 词 + 英式拼写归一化复用 CMU 37 词 + eSpeak NG 1,104 词，全部在 `ipa_source` 透明标注；词缀近似回退归零。复查并修正 `part35/36` 75 个高阶词词性误判，为 312 个高阶词补 formal/academic 语域。高阶检查集达标率 **88.24%**，S5/S6 占比 **68.07%**，熟词僻义集 100% 不超过 S3。阶段分布 S1 320 / S2 1,741 / S3 4,949 / S4 3,014 / S5 2,565 / S6 2,723；词性 95.13%、语域 49.83%、具象度 95.00%；128 项测试通过。全部词条仍为自动辅助未复核版。
@@ -155,7 +157,13 @@ python -m cijie calibrate-reliability
 python -m cijie diagnostics
 python -m cijie simulate --reps 20 --persons 80 --items 12
 
-# 6) 外部验证工具包与词表校验、演示
+# 6) v1.14 学段对齐、原创学习资料、文本画像与许可审计
+python -m cijie grade-map --input data/cijie_lexicon.tsv --out data/cijie_grade_aligned.tsv --summary reports/v1.14/grade_alignment.json --json
+python -m cijie make-materials --input data/cijie_lexicon.tsv --out reports/materials/G1 --band G1 --limit 12
+python -m cijie profile-text examples/sample_corpus.txt --lexicon data/cijie_lexicon.tsv --known-band G3 --json
+python -m cijie license-audit data/cijie_lexicon.tsv --json
+
+# 7) 外部验证工具包与词表校验、演示
 python scripts/make_rating_sheets.py --input data/anchor_lexicon.tsv --out reports/external_kit --raters 3 --seed 42
 python -m cijie check-lexicon data/anchor_lexicon.tsv
 python -m cijie check-graded-lexicon data/cijie_lexicon.tsv
@@ -269,7 +277,7 @@ print(full["uncertainty"]["stage_probability_raw"])   # 原始 MC 概率
 cijie-grading/
 ├── README.md                    本文件
 ├── LICENSE                      MIT（代码）
-├── LICENSE-DOCS.md              CC BY-NC-SA 4.0（文档/锚点数据）
+├── LICENSE-DOCS.md              CiJie Original Content License 1.0（原创文档/词表/模板，可商用须署名）
 ├── CHANGELOG.md                 版本记录
 ├── CITATION.cff                 引用元数据
 ├── CONTRIBUTING.md              贡献与版权规范
@@ -287,6 +295,12 @@ cijie-grading/
 │   ├── scoring.py               六维、可靠性折减、收缩瓶颈、双轴、不确定性、聚合
 │   ├── stages.py                六阶与冻结边界
 │   ├── profiles.py              学习画像（balanced / receptive / productive）
+│   ├── grade_alignment.py       v1.14 GAI-1.0 学段对齐与 G1–G7 配额
+│   ├── l2_profile.py            v1.14 中文母语迁移负荷（辅助列）
+│   ├── themes.py                v1.14 原创轻量主题标签
+│   ├── text_profile.py          v1.14 文本级阶段覆盖与新词画像
+│   ├── materials.py             v1.14 CGM-1.0 原创词卡/练习纸/答案页生成与质检
+│   ├── provenance.py            v1.14 来源台账与许可审计
 │   ├── lexicon.py               词表加载与结构校验
 │   ├── pos_lexicon.py           原创常见词词性白名单
 │   ├── lexicon_review.py        词库人工复核优先级
@@ -321,8 +335,8 @@ cijie-grading/
 
 ## 版权与合规
 
-- **算法、代码、规范、锚点词表、留出词表、分级词库选词、例句与示例文本均为原创**；仓库不含任何教材词表/目录/课文/角色名、词典释义或考纲原文。词库 IPA 由 CMU Pronouncing Dictionary 转写并致谢 CMU，词频仅用 `wordfreq` 数值特征。
-- 代码：MIT；文档与锚点/留出数据：CC BY-NC-SA 4.0；**商业授权请联系作者**。
+- **算法、代码、规范、锚点词表、留出词表、分级词库选词、GAI 学段对齐、学习资料模板、例句与示例文本均为原创**；仓库不含任何教材词表/目录/课文/角色名、词典释义或考纲原文。词库 IPA 由 CMU Pronouncing Dictionary 转写并致谢 CMU（1,104 词由 build-time eSpeak NG 音素化），词频仅用 `wordfreq` 数值特征。
+- 代码：MIT；原创文档、词表、标注、学段配额与学习资料模板：**CiJie Original Content License 1.0**（见 `LICENSE-DOCS.md`）——作者保留版权，允许含商业用途的使用并须署名；作者本人可不受限制地用于自己的小程序与商业产品。第三方组件条款与商业发布清单见 `docs/PROVENANCE.md`。
 - 你输入词表的权利状态不因使用本算法而改变；请自行确保其来源合法。详见 [`docs/COPYRIGHT.md`](docs/COPYRIGHT.md)。
 
 ## 局限与诚实的边界
@@ -345,7 +359,7 @@ cijie-grading/
   title  = {词阶 CiJie: 六维六阶词汇难度分级算法 (CGF-1.4)},
   author = {goodfineday},
   year   = {2026},
-  version = {1.4.0},
+  version = {1.14.0},
   url    = {https://github.com/goodfineday/cijie-grading}
 }
 ```

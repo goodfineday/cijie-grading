@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.13.0
+version: 1.14.0
 date-released: "2026-12-22"
 license: MIT
 authors:
@@ -19,4 +19,7 @@ abstract: >-
   six-stage English vocabulary difficulty grading algorithm with empirical
   reliability calibration, conservative autolabel abstention, shrunk-bottleneck
   aggregation, uncertainty estimation, probability calibration, diagnostics and
-  psychometric validation tools.
+  psychometric validation tools. CiJie-2.0 adds the Grade Alignment Index
+  (GAI-1.0) for Chinese learner stage suggestions, a Chinese-L1 transfer load
+  profile, text-level profiling, original learning-material generation and a
+  commercial-friendly original-content license.

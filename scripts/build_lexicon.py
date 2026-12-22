@@ -26,9 +26,13 @@ from pathlib import Path
 
 from cijie import __algorithm_version__
 from cijie.autolabel import auto_annotate
+from cijie.grade_alignment import enrich_rows as enrich_grade_rows
+from cijie.grade_alignment import grade_summary
 from cijie.phonology import normalize_espeak_ipa
+from cijie.provenance import CONTENT_LICENSE
 from cijie.semantics_extra import CURATED_WORDS
 from cijie.scoring import analyze, estimate_uncertainty
+from cijie.themes import theme_counts
 
 COLUMNS = [
     "word",
@@ -53,6 +57,16 @@ COLUMNS = [
     "profile",
     "source",
     "review_status",
+    "gai",
+    "gai_ease",
+    "gai_missing",
+    "grade_band",
+    "grade_band_zh",
+    "grade_band_en",
+    "grade_span",
+    "grade_rank",
+    "l2_zh_load",
+    "theme",
 ]
 
 
@@ -314,6 +328,9 @@ def build_lexicon(
         )
 
     n = len(rows)
+    rows = enrich_grade_rows(rows)
+    g_summary = grade_summary(rows)
+    l2_values = [float(r["l2_zh_load"]) for r in rows if r.get("l2_zh_load") not in ("", None)]
     summary = {
         "algorithm_version": __algorithm_version__,
         "n_words": n,
@@ -338,7 +355,16 @@ def build_lexicon(
         "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
         "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use piper-tts bundled eSpeak NG phonemizer and are marked espeak_ng_ipa; affix_composed_approx is only a fallback. See docs/LEXICON.md",
         "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
-        "data_license": "CC-BY-NC-SA-4.0 (word list and generated annotation); commercial use requires written permission",
+        "grade_framework": g_summary["framework"],
+        "grade_counts": g_summary["grade_counts"],
+        "cumulative_grade_counts": g_summary["cumulative_counts"],
+        "gai_mean": g_summary["gai_mean"],
+        "gai_min": g_summary["gai_min"],
+        "gai_max": g_summary["gai_max"],
+        "l2_zh_load_mean": round(sum(l2_values) / len(l2_values), 2) if l2_values else None,
+        "theme_counts": theme_counts([r["word"] for r in rows]),
+        "grade_quota_note": "G1–G7 为原创默认学段配额建议，不是任何官方课标或教材的官方对应；可用 grade-map --quotas 自定义。",
+        "data_license": f"{CONTENT_LICENSE} (original word list, annotations, templates; commercial use permitted with attribution; third-party components remain under their own terms)",
     }
     return rows, summary
 

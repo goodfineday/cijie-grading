@@ -1,4 +1,4 @@
-"""音标质量审计：覆盖率、来源透明性与可疑模式（v1.13）。"""
+"""音标质量审计：覆盖率、来源透明性与可疑模式（v1.14）。"""
 
 from __future__ import annotations
 
@@ -57,7 +57,7 @@ def audit(path: Path) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lexicon", default="data/cijie_lexicon.tsv")
-    ap.add_argument("--out", default="reports/v1.13/ipa_audit.json")
+    ap.add_argument("--out", default="reports/v1.14/ipa_audit.json")
     args = ap.parse_args()
     result = audit(Path(args.lexicon))
     out = Path(args.out)

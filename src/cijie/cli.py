@@ -41,8 +41,14 @@ from .diagnostics import (
     subgroup_diagnostics,
     uncertainty_attribution,
 )
+from .grade_alignment import enrich_rows as enrich_grade_rows
+from .grade_alignment import grade_summary
 from .irr import cohen_kappa, icc_2_1, krippendorff_alpha
 from .lexicon import load_anchor_lexicon, validate_graded_lexicon, validate_lexicon_file
+from .materials import select_rows as select_material_rows
+from .materials import write_materials as write_material_files
+from .provenance import audit_lexicon
+from .text_profile import load_lexicon_rows, profile_text
 from .profiles import PROFILES, get_profile, profile_names
 from .reliability import calibrate_reliability
 from .simulation import run_simulation_suite
@@ -1013,6 +1019,144 @@ def cmd_demo(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_grade_map(args: argparse.Namespace) -> int:
+    quotas = None
+    if getattr(args, "quotas", None):
+        try:
+            quotas = [int(x.strip()) for x in args.quotas.split(",")]
+        except ValueError:
+            print("错误：--quotas 需要 7 个逗号分隔的非负整数", file=sys.stderr)
+            return 2
+    try:
+        rows = load_lexicon_rows(args.input)
+        if not rows:
+            print("错误：输入词库为空", file=sys.stderr)
+            return 2
+        enriched = enrich_grade_rows(rows, quotas=quotas)
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    existing = list(rows[0].keys())
+    extra = [
+        "gai", "gai_ease", "gai_missing", "grade_band", "grade_band_zh",
+        "grade_band_en", "grade_span", "grade_rank", "l2_zh_load", "theme",
+    ]
+    fieldnames = existing + [c for c in extra if c not in existing]
+    out_path = Path(args.out)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=fieldnames, delimiter="\t", extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(enriched)
+    summary = grade_summary(enriched)
+    summary["package_version"] = __version__
+    summary["input"] = str(args.input)
+    summary["output"] = str(out_path)
+    if args.summary:
+        sp = Path(args.summary)
+        sp.parent.mkdir(parents=True, exist_ok=True)
+        sp.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    if args.json:
+        print(json.dumps(summary, ensure_ascii=False, indent=2))
+    else:
+        print(f"已生成学段对齐词库：{out_path}")
+        print(f"词条数：{summary['n_words']}，学段分布：{summary['grade_counts']}")
+        print(f"GAI 范围：{summary['gai_min']}–{summary['gai_max']}（均值 {summary['gai_mean']}）")
+        if args.summary:
+            print(f"摘要：{args.summary}")
+    return 0
+
+
+def cmd_make_materials(args: argparse.Namespace) -> int:
+    try:
+        rows = load_lexicon_rows(args.input)
+        words = [w.strip() for w in args.words.split(",") if w.strip()] if args.words else None
+        selected = select_material_rows(
+            rows,
+            band=args.band,
+            theme=args.theme,
+            words=words,
+            limit=args.limit,
+        )
+        if not selected:
+            print("错误：没有匹配的词条，请检查 --band / --theme / --words / --input", file=sys.stderr)
+            return 2
+        manifest = write_material_files(
+            selected,
+            args.out,
+            band=args.band,
+            theme=args.theme,
+            title=args.title,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(manifest, ensure_ascii=False, indent=2))
+    else:
+        print(f"已生成 {manifest['n_words']} 词学习资料：{args.out}")
+        print("文件：" + "、".join(manifest["files"]))
+        print("质检：" + ("通过" if manifest["checks"]["ok"] else "未通过"))
+        if not manifest["checks"]["ok"]:
+            for e in manifest["checks"]["errors"]:
+                print("  [错误] " + e)
+            return 1
+    return 0
+
+
+def cmd_profile_text(args: argparse.Namespace) -> int:
+    try:
+        in_path = Path(args.input)
+        if not in_path.exists():
+            print(f"错误：找不到文件 {in_path}", file=sys.stderr)
+            return 2
+        text = in_path.read_text(encoding=args.encoding)
+        rows = load_lexicon_rows(args.lexicon)
+        result = profile_text(
+            text, rows, known_band=args.known_band, known_stage=args.known_stage
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(f"文本画像：{args.input}")
+        print(
+            f"  词元 {result['n_tokens']}（不同词 {result['n_unique_tokens']}），"
+            f"词库覆盖 {result['lexicon_coverage'] * 100:.1f}%，平均 CJI {result['mean_cji']}"
+        )
+        print(f"  主导阶段：{result['dominant_stage']}，平均阶段：{result['mean_stage_level']}")
+        print("  阶段占比：" + "，".join(f"{k}={v * 100:.1f}%" for k, v in result["stage_share"].items()))
+        if result["unknown_words"]:
+            print("  未登录词：" + ", ".join(result["unknown_words"][:20]))
+        if result["new_words"]:
+            print("  相对已学边界的新词：" + ", ".join(result["new_words"][:20]))
+    if args.out:
+        Path(args.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.out).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    return 0
+
+
+def cmd_license_audit(args: argparse.Namespace) -> int:
+    report = audit_lexicon(args.path)
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        print(f"许可与来源审计：{report.get('file', args.path)}")
+        print(f"  结果：{'通过' if report.get('ok') else '未通过'}")
+        print("  IPA 来源：" + "，".join(f"{k}={v}" for k, v in report.get("ipa_sources", {}).items()))
+        print("  复核状态：" + "，".join(f"{k}={v}" for k, v in report.get("review_status", {}).items()))
+        print("  学段分布：" + "，".join(f"{k}={v}" for k, v in report.get("grade_counts", {}).items()))
+        print(f"  内容许可：{report.get('content_license')}（含商业用途，须署名）")
+        for w in report.get("warnings", []):
+            print("  [提示] " + w)
+        for e in report.get("errors", []):
+            print("  [错误] " + e)
+        print("  说明：" + report.get("note", ""))
+    return 0 if report.get("ok") else 1
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="cijie",
@@ -1154,6 +1298,40 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("path")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_check_graded_lexicon)
+
+    p = sub.add_parser("grade-map", help="为分级词库补充 GAI 学段对齐、中文迁移负荷与主题标签")
+    p.add_argument("--input", default="data/cijie_lexicon.tsv", help="输入分级词库 TSV")
+    p.add_argument("--out", default="data/cijie_grade_aligned.tsv", help="输出 TSV")
+    p.add_argument("--quotas", help="可选：7 个逗号分隔的 G1–G7 配额，如 400,800,1100,1800,2400,3500,5312")
+    p.add_argument("--summary", help="输出 GAI 摘要 JSON")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_grade_map)
+
+    p = sub.add_parser("make-materials", help="生成原创词卡、练习纸、答案页与 manifest")
+    p.add_argument("--input", default="data/cijie_lexicon.tsv", help="已分级词库 TSV（建议含 GAI 列）")
+    p.add_argument("--out", required=True, help="输出目录")
+    p.add_argument("--band", help="学段：G1–G7")
+    p.add_argument("--theme", help="主题标签，如 animals / school / science")
+    p.add_argument("--words", help="逗号分隔的指定词表（覆盖 --band/--theme 排序）")
+    p.add_argument("--limit", type=int, default=12, help="最多选词数（默认 12）")
+    p.add_argument("--title", help="资料标题（可选）")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_make_materials)
+
+    p = sub.add_parser("profile-text", help="对英文文本做阶段覆盖、平均 CJI 与新词画像")
+    p.add_argument("input", help="文本文件（.txt）")
+    p.add_argument("--lexicon", default="data/cijie_lexicon.tsv", help="词库 TSV")
+    p.add_argument("--known-band", help="已学学段边界，如 G3")
+    p.add_argument("--known-stage", help="已学词阶边界，如 S3")
+    p.add_argument("--encoding", default="utf-8-sig")
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--out", help="输出 JSON 路径")
+    p.set_defaults(func=cmd_profile_text)
+
+    p = sub.add_parser("license-audit", help="审计词库的来源、复核状态与许可提醒")
+    p.add_argument("path", nargs="?", default="data/cijie_lexicon.tsv")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_license_audit)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)

@@ -2,6 +2,25 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.14.0] — 2026-12-22
+
+### 新增
+
+- **整体框架 CiJie-2.0**：核心测量层 CGF-1.4 保持冻结，新增学段对齐层 **GAI-1.0** 与学习资料生成层 **CGM-1.0**；包版本 1.14.0。
+- **GAI 学段对齐**：新增 `src/cijie/grade_alignment.py`，按 `GAI = 100 × (0.60×CJI/100 + 0.40×(1−ease))` 计算 0–100 学段适配指数，按 G1–G7 原创默认配额（400/800/1100/1800/2400/3500/5312）确定性分配；支持 `grade-map --quotas` 自定义配额。
+- **中文母语迁移画像**：新增 `src/cijie/l2_profile.py`，输出 `l2_zh_load`（0–100，辅助列，不进入 CJI），覆盖 θ/ð、/v/、/ʒ/、/r/、/æ/、辅音丛、词尾辅音、长词与不规则拼写；无 IPA 时拼写估计并标记。
+- **主题与文本画像**：新增 `src/cijie/themes.py`（原创轻量主题标签）与 `src/cijie/text_profile.py`（文本词元覆盖、阶段/学段占比、平均 CJI、新词列表）。
+- **原创学习资料生成与质检**：新增 `src/cijie/materials.py`（CGM-1.0），生成 `word_list.tsv`、`word_cards.md`、`worksheet.md`、`answer_key.md`、`manifest.json`；所有模板/中文指令原创，不复制教材课文、单元标题、词典释义或第三方例句。
+- **来源台账与许可审计**：新增 `src/cijie/provenance.py`、`docs/PROVENANCE.md`；新增 `license-audit` 命令，审计 `ipa_source`、`review_status`、学段分布与第三方声明。
+- **许可改为可商用**：`LICENSE-DOCS.md` 改为 **CiJie Original Content License 1.0**（作者保留版权，允许含商业用途的使用并须署名；作者本人自用不受限制）；代码仍为 MIT；不再使用 CC BY-NC-SA 数据许可。
+- **CLI 与文档**：新增 `grade-map`、`make-materials`、`profile-text`、`license-audit`；新增 `docs/GRADE_ALIGNMENT.md`、`docs/MATERIALS.md`；新增 `tests/test_v19.py`。
+- **词库新增列**：`gai / gai_ease / gai_missing / grade_band / grade_band_zh / grade_band_en / grade_span / grade_rank / l2_zh_load / theme`。
+
+### 已知边界
+
+- G1–G7 配额与 GAI 为原创启发式，不是官方课标/教材对应；仍需教师盲评与学生数据校准。
+- 词库复核状态不变：15,000 词 `auto_assisted_unreviewed`、312 词 `curated_overrides_unreviewed`；1,104 个 `espeak_ng_ipa` 为机器 G2P。商用许可覆盖原创内容，不等于自动完成内容审校或第三方条款审查。
+
 ## [1.13.0] — 2026-12-22
 
 ### 新增与修复

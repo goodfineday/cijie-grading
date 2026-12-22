@@ -8,10 +8,10 @@
 | 内容 | 示例 | 许可 |
 |---|---|---|
 | 源代码 | `src/cijie/**`、`tests/**`、`examples/**/*.py` | MIT（见 `LICENSE`） |
-| 算法规范、文档、锚点/留出词表、分级词库选词与数据、示例文本 | `docs/**`、`data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv`、`data/cijie_lexicon.tsv`、`data/lexicon_src/**`、`examples/**`、`README.md` | CC BY-NC-SA 4.0（见 `LICENSE-DOCS.md`）；词库 IPA 标注另见第 4 节 CMU 致谢 |
+| 算法规范、文档、锚点/留出词表、分级词库选词与数据、示例文本、学习资料模板 | `docs/**`、`data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv`、`data/cijie_lexicon.tsv`、`data/lexicon_src/**`、`examples/**`、`README.md` | **CiJie Original Content License 1.0**（见 `LICENSE-DOCS.md`）：作者保留版权，允许含商业用途的使用并须署名；词库 IPA 标注另见第 4 节 CMU 致谢 |
 | 名称与标识 | 「词阶」「CiJie」「CGF」 | 作者保留相关名称权益；如需商标注册请作者自行办理 |
 
-商业使用（包括但不限于付费课程、会员小程序、商业出版、SaaS 服务）须另行取得作者书面商业授权。
+作者本人可不受许可条件限制，将自己的原创算法、词表与资料用于自己的小程序、课程和商业产品；第三方使用者按 `CiJie Original Content License 1.0` 获得含商业用途的许可（须署名）。第三方组件仍按各自条款处理，详见 `docs/PROVENANCE.md`。
 
 ## 2. 原创性清单（本项目的「独立产权」来自哪里）
 
@@ -27,6 +27,13 @@
 8. **自动标注启发式与词性白名单**：`autolabel.py` 中自编的封闭词类小词表、词缀猜测、语域保守弃权规则/具象度估计规则；`pos_lexicon.py` 中原创编排的常见词词性白名单（语言事实 + 人工归纳，不来自任何词典/教材）；`lexicon_review.py` 的复核优先级规则；
 9. **校准、验证与心理测量工具**：纯 Python 的 Spearman、中点边界、Bradley–Terry（含 Bootstrap CI）、分层 K 折与嵌套/重复嵌套交叉验证、配对 Bootstrap、Bootstrap 边界抽样、经验可靠性校准、维度相关/VIF/消融增量/概率校准、岭回归闭式解、Rasch 1PL（标准误/MNSQ/分离信度）、Mantel–Haenszel DIF、Krippendorff α、加权 Cohen κ、ICC(2,1) 自实现与合成数据自检；
 10. **代码与文档**：全部源文件、测试、示例文本、验证协议（`docs/VALIDATION_PROTOCOL.md`）。
+11. **面向中国学生的扩展层（v1.14）**：
+    - `grade_alignment.py`：GAI-1.0 学段对齐公式、G1–G7 原创默认配额与确定性分配规则；
+    - `l2_profile.py`：中文母语者英语迁移负荷的原创启发式；
+    - `themes.py`：原创轻量主题词集；
+    - `text_profile.py`：文本级阶段覆盖与新词画像；
+    - `materials.py`：CGM-1.0 词卡、练习纸、答案页与 manifest 生成及质检模板；
+    - `provenance.py`：来源台账、许可与发布前审计。
 
 ## 3. 明确排除的第三方内容
 
@@ -45,7 +52,10 @@
 |---|---|---|
 | `wordfreq`（可选安装） | 批量模式 `--use-wordfreq` 与词库构建时读取英文词频 zipf 值 | 本仓库不分发其代码或数据，仅在用户本地环境运行时调用；请以 `wordfreq` 仓库当期许可声明为准，商业使用前自行核实其上游数据许可 |
 | CMU Pronouncing Dictionary（经 `eng-to-ipa`，仅词库构建时使用） | 为 `cijie_lexicon.tsv` 生成 IPA 转写 `ipa` 与 `ipa_source=cmudict_ipa` | 本仓库不分发 CMUdict 原始文件，只保存生成的 IPA 事实转写并致谢 Carnegie Mellon University；构建工具 `eng-to-ipa` 不随包分发。商业分发前请复核 CMUdict 当期许可 |
+| eSpeak NG（经 `piper-tts`，仅词库构建时使用） | 为 1,104 个 CMU 未收录词生成 `ipa_source=espeak_ng_ipa` | 本仓库不分发 eSpeak NG 代码或语音数据，仅保存音素串；eSpeak NG 为 GPL 系工具，商业发布前请复核工具输出条款并优先人工听审/替换高风险词 |
 | 用户自有语料 | `cijie corpus` 估计词频 | 由用户自行确保语料来源合法（自著文本、授权文本或已进入公有领域的作品） |
+
+> 完整来源矩阵、第三方署名文本与商业发布检查清单见 `docs/PROVENANCE.md`。
 
 未安装上述组件时，算法仍可完整运行（降级为无词频模式）。
 

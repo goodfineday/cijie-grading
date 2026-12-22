@@ -1,0 +1,47 @@
+{
+  "lexicon": "data\\cijie_lexicon.tsv",
+  "advanced": {
+    "n_total": 119,
+    "n_present": 119,
+    "coverage": 1.0,
+    "missing": [],
+    "stage_counts": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 6,
+      "S5": 72,
+      "S6": 41
+    },
+    "s5_s6_share": 0.9496,
+    "meets_min_share": 0.9916,
+    "mean_cji": 71.4,
+    "below_min": [
+      {
+        "word": "pariah",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 62.8,
+        "meets_min": false
+      }
+    ]
+  },
+  "polysemy_collocation": {
+    "n_total": 50,
+    "n_present": 50,
+    "coverage": 1.0,
+    "missing": [],
+    "stage_counts": {
+      "S1": 23,
+      "S2": 25,
+      "S3": 2,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0
+    },
+    "meets_max_share": 1.0,
+    "mean_cji": 30.59,
+    "above_max": []
+  }
+}

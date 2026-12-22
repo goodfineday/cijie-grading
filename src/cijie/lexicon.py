@@ -271,11 +271,31 @@ def validate_graded_lexicon(path: str) -> Dict[str, object]:
     for row in raw_rows:
         status = (row.get("review_status") or "").strip()
         review_counts[status] = review_counts.get(status, 0) + 1
+    grade_counts: Dict[str, int] = {}
+    valid_grades = {"G1", "G2", "G3", "G4", "G5", "G6", "G7"}
+    for i, row in enumerate(raw_rows, start=2):
+        grade = (row.get("grade_band") or "").strip().upper()
+        if grade:
+            if grade not in valid_grades:
+                errors.append(f"第 {i} 行 grade_band 非法：{grade!r}")
+            else:
+                grade_counts[grade] = grade_counts.get(grade, 0) + 1
+        for col, lo, hi in (("gai", 0.0, 100.0), ("l2_zh_load", 0.0, 100.0)):
+            raw_val = (row.get(col) or "").strip()
+            if raw_val == "":
+                continue
+            try:
+                val = float(raw_val)
+                if not (lo <= val <= hi):
+                    errors.append(f"第 {i} 行 {col} 越界：{val}")
+            except ValueError:
+                errors.append(f"第 {i} 行 {col} 不是数字")
     return {
         "file": str(file_path),
         "ok": not errors,
         "n_rows": len(raw_rows),
         "stage_counts": stage_counts,
+        "grade_counts": grade_counts,
         "confidence_counts": confidence_counts,
         "review_counts": review_counts,
         "errors": errors,
