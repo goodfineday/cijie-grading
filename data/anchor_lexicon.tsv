@@ -1,0 +1,151 @@
+word	ipa	pos	register	concreteness	opacity	expect_stage	example
+cat	kæt	noun	everyday	5	0	S1	The gray cat naps beside the warm stove.
+dog	dɔɡ	noun	everyday	5	0	S1	Our dog waits by the gate every afternoon.
+sun	sʌn	noun	everyday	5	0	S1	The sun climbed above the quiet harbor.
+red	rɛd	adj	everyday	4	0	S1	She painted the old bench bright red.
+blue	bluː	adj	everyday	4	0	S1	A blue kite danced over the field.
+milk	mɪlk	noun	everyday	5	0	S1	He poured cold milk into a tall cup.
+egg	ɛɡ	noun	everyday	5	0	S1	One egg rolled off the kitchen counter.
+bed	bɛd	noun	everyday	5	0	S1	My little brother hid a storybook under his bed.
+hat	hæt	noun	everyday	5	0	S1	A straw hat hung on the wooden hook.
+car	kɑːr	noun	everyday	5	0	S1	Their car stopped outside the bakery.
+cake	keɪk	noun	everyday	5	0	S1	Grandma baked a lemon cake for the picnic.
+ball	bɔːl	noun	everyday	5	0	S1	The ball bounced down the stone steps.
+fish	fɪʃ	noun	everyday	5	0	S1	Three small fish swam around the rock.
+bird	bɜːrd	noun	everyday	5	0	S1	A brown bird sang outside my window.
+tree	triː	noun	everyday	5	0	S1	We rested under a tall tree by the lake.
+hand	hænd	noun	everyday	5	0	S1	She held the ticket tightly in one hand.
+book	bʊk	noun	everyday	5	0	S1	This book has pictures of boats and stars.
+apple	ˈæpəl	noun	everyday	5	0	S1	He sliced an apple for the morning snack.
+water	ˈwɔːtər	noun	everyday	5	0	S1	Cold water filled the clay jar.
+rain	reɪn	noun	everyday	5	0	S1	Heavy rain drummed on the tin roof.
+house	haʊs	noun	everyday	5	0	S1	A small white house stood at the corner.
+happy	ˈhæpi	adj	everyday	2	0	S1	The children were happy to see fresh snow.
+big	bɪɡ	adj	everyday	3	0	S1	A big yellow bus turned into the lane.
+small	smɔːl	adj	everyday	3	0	S1	A small boat floated near the shore.
+green	ɡriːn	adj	everyday	4	0	S1	The hills turned green after the spring showers.
+rabbit	ˈræbɪt	noun	everyday	5	0	S2	A white rabbit disappeared into the hedge.
+garden	ˈɡɑːrdən	noun	everyday	5	0	S2	Tiny tomatoes grow along the garden wall.
+pencil	ˈpɛnsəl	noun	everyday	5	0	S2	He sharpened his pencil before the drawing lesson.
+window	ˈwɪndoʊ	noun	everyday	5	0	S2	Raindrops slid slowly down the window.
+monkey	ˈmʌŋki	noun	everyday	5	0	S2	The monkey peeled a banana with great care.
+banana	bəˈnænə	noun	everyday	5	0	S2	She packed a banana and a bottle of juice.
+orange	ˈɔːrɪndʒ	noun	everyday	5	0	S2	The orange tasted sweet and a little tart.
+family	ˈfæməli	noun	everyday	3	0	S2	The whole family gathered around the table.
+sister	ˈsɪstər	noun	everyday	5	0	S2	My sister drew a map of our street.
+brother	ˈbrʌðər	noun	everyday	5	0	S2	Her brother fixed the chain on his bicycle.
+doctor	ˈdɑːktər	noun	everyday	4	0	S2	The doctor listened carefully to his cough.
+teacher	ˈtiːtʃər	noun	school	4	0	S2	Our teacher brought a jar of river sand.
+school	skuːl	noun	everyday	5	0	S2	The school garden has a tiny greenhouse.
+kitchen	ˈkɪtʃɪn	noun	everyday	5	0	S2	Warm bread smell filled the kitchen.
+animal	ˈænəməl	noun	school	3	0	S2	Every animal in the shelter needs a blanket.
+flower	ˈflaʊər	noun	everyday	5	0	S2	One purple flower opened beside the path.
+river	ˈrɪvər	noun	everyday	5	0	S2	The river bent east below the stone bridge.
+mountain	ˈmaʊntən	noun	school	5	0	S2	Snow still covered the mountain in late May.
+breakfast	ˈbrɛkfəst	noun	everyday	4	0	S2	We ate porridge and eggs for breakfast.
+holiday	ˈhɑːlədeɪ	noun	everyday	3	0	S2	The holiday ended with fireworks over the bay.
+weather	ˈwɛðər	noun	everyday	3	0	S2	The weather changed quickly during our hike.
+morning	ˈmɔːrnɪŋ	noun	everyday	3	0	S2	A cool breeze came through the morning air.
+evening	ˈiːvnɪŋ	noun	everyday	3	0	S2	Fireflies appeared in the garden that evening.
+yellow	ˈjɛloʊ	adj	everyday	4	0	S2	Yellow leaves gathered along the curb.
+purple	ˈpɜːrpəl	adj	everyday	4	0	S2	She wore a purple scarf in the wind.
+library	ˈlaɪbrɛri	noun	school	4	0	S3	A quiet library is a good place to think.
+hospital	ˈhɑːspɪtəl	noun	school	4	0	S3	The new hospital stands beside the river park.
+restaurant	ˈrɛstərɑːnt	noun	everyday	4	0	S3	The little restaurant serves fresh noodles at noon.
+dictionary	ˈdɪkʃənɛri	noun	school	4	0	S3	Look up the word in a paper dictionary first.
+exercise	ˈɛksərsaɪz	noun	school	3	0	S3	Morning exercise made everyone hungry.
+festival	ˈfɛstɪvəl	noun	school	3	0	S3	The lantern festival lit up the whole street.
+journey	ˈdʒɜːrni	noun	school	2	0	S3	Their journey across the desert took nine days.
+message	ˈmɛsɪdʒ	noun	everyday	2	0	S3	I left a short message on the kitchen table.
+problem	ˈprɑːbləm	noun	school	1.5	0	S3	He solved the last problem in five minutes.
+program	ˈproʊɡræm	noun	school	2	0	S3	Our school radio program starts at noon.
+science	ˈsaɪəns	noun	school	2	0	S3	Science explains why the sky looks blue.
+subject	ˈsʌbdʒɪkt	noun	school	2	0	S3	History is my favorite subject this term.
+question	ˈkwɛstʃən	noun	school	1.5	0	S3	She raised a clever question about the ending.
+answer	ˈænsər	noun	school	1.5	0	S3	Nobody knew the answer to that riddle.
+carefully	ˈkɛrfəli	adv	school	2	0	S3	Carry the glass bowl carefully to the table.
+different	ˈdɪfərənt	adj	everyday	1.5	0	S3	Each shell has a different pattern on it.
+important	ɪmˈpɔːrtənt	adj	school	1.5	0	S3	Clean water is important for every village.
+interesting	ˈɪntrəstɪŋ	adj	school	1.5	0	S3	The museum tour was surprisingly interesting.
+wonderful	ˈwʌndərfəl	adj	everyday	1.5	0	S3	We had a wonderful view from the hilltop.
+beautiful	ˈbjuːtɪfəl	adj	everyday	1.5	0	S3	The lake looked beautiful under the moonlight.
+together	təˈɡɛðər	adv	everyday	1.5	0	S3	The two teams built a bridge together.
+remember	rɪˈmɛmbər	verb	everyday	1.5	0	S3	Remember to bring your raincoat tomorrow.
+practice	ˈpræktɪs	noun	school	1.5	0	S3	Piano practice takes patience and daily effort.
+language	ˈlæŋɡwɪdʒ	noun	school	2	0	S3	Music is a language everyone can enjoy.
+invitation	ˌɪnvɪˈteɪʃən	noun	everyday	2.5	0	S3	The invitation arrived in a bright blue envelope.
+environment	ɪnˈvaɪrənmənt	noun	school	1.5	0	S4	Recycling paper helps protect the environment.
+experience	ɪkˈspɪriəns	noun	school	1	0	S4	Living abroad was a valuable experience for her.
+knowledge	ˈnɑːlɪdʒ	noun	school	1	0	S4	Reading widely builds practical knowledge.
+opinion	əˈpɪnjən	noun	school	1	0	S4	In my opinion, the ending is too sudden.
+decision	dɪˈsɪʒən	noun	school	1	0	S4	Moving to the coast was a brave decision.
+advantage	ədˈvæntɪdʒ	noun	school	1	0	S4	Small classes have one clear advantage.
+community	kəˈmjuːnəti	noun	school	2	0	S4	The community planted trees along the stream.
+technology	tɛkˈnɑːlədʒi	noun	school	2	0	S4	New technology changed how farmers water crops.
+education	ˌɛdʒʊˈkeɪʃən	noun	formal	1.5	0	S4	Education should teach children to ask questions.
+communicate	kəˈmjuːnɪkeɪt	verb	school	1.5	0	S4	Birds communicate through songs and calls.
+describe	dɪˈskraɪb	verb	school	1.5	0	S4	Please describe the lost bag to the clerk.
+develop	dɪˈvɛləp	verb	school	1.5	0	S4	The town plans to develop the old harbor.
+improve	ɪmˈpruːv	verb	school	1.5	0	S4	Daily reading will improve your writing.
+prepare	prɪˈpɛr	verb	school	1.5	0	S4	We need to prepare the garden before winter.
+suggest	səˈdʒɛst	verb	school	1.5	0	S4	The guide suggested a shorter route through the valley.
+discover	dɪˈskʌvər	verb	school	1.5	0	S4	Divers discover new coral near the reef every year.
+protect	prəˈtɛkt	verb	school	1.5	0	S4	Thick gloves protect your hands from thorns.
+organize	ˈɔːrɡənaɪz	verb	school	1.5	0	S4	They organize a book swap every month.
+achievement	əˈtʃiːvmənt	noun	school	1	0	S4	Winning the regional contest was a proud achievement.
+relationship	rɪˈleɪʃənʃɪp	noun	school	1	0	S4	A healthy relationship needs honest conversation.
+responsibility	rɪˌspɑːnsəˈbɪləti	noun	school	1	0	S4	Feeding the rabbit is my responsibility this week.
+opportunity	ˌɑːpərˈtuːnəti	noun	school	1	0	S4	The exchange program offers a rare opportunity.
+information	ˌɪnfərˈmeɪʃən	noun	school	1	0	S4	The station desk provides free information about buses.
+equipment	ɪˈkwɪpmənt	noun	school	2.5	0	S4	The rock-climbing club checks its equipment twice.
+influence	ˈɪnfluəns	noun	formal	1	0	S4	Her aunt had a strong influence on her interest in astronomy.
+analysis	əˈnæləsɪs	noun	academic	1	0	S5	Their analysis of the survey revealed two clear trends.
+approach	əˈproʊtʃ	noun	formal	1	0	S5	The team tried a different approach to the puzzle.
+concept	ˈkɑːnsɛpt	noun	academic	1	0	S5	The concept of time varies across cultures.
+consequence	ˈkɑːnsəkwɛns	noun	formal	1	0	S5	Every choice carries a consequence.
+contribute	kənˈtrɪbjuːt	verb	formal	1.5	0	S5	Small habits contribute to long-term success.
+establish	ɪˈstæblɪʃ	verb	formal	1.5	0	S5	The club hopes to establish a public garden.
+evaluate	ɪˈvæljueɪt	verb	academic	1.5	0	S5	Teachers evaluate progress in several ways.
+evidence	ˈɛvɪdəns	noun	academic	1.5	0	S5	The fossil evidence points to a warmer climate.
+factor	ˈfæktər	noun	school	1	0	S5	Cost was the main factor in their decision.
+hypothesis	haɪˈpɑːθəsɪs	noun	academic	1	0	S5	The experiment supported her original hypothesis.
+interpret	ɪnˈtɜːrprɪt	verb	academic	1.5	0	S5	Scientists interpret the same data in different ways.
+maintain	meɪnˈteɪn	verb	formal	1.5	0	S5	The bike path is cheap to build and maintain.
+perspective	pərˈspɛktɪv	noun	academic	1	0	S5	Travel gave him a wider perspective on history.
+principle	ˈprɪnsəpəl	noun	formal	1	0	S5	Fairness is a basic principle of the contest.
+significant	sɪɡˈnɪfɪkənt	adj	academic	1	0	S5	The study found a significant drop in noise levels.
+strategy	ˈstrætədʒi	noun	formal	1	0	S5	Their strategy was simple: listen first, then speak.
+theory	ˈθɪri	noun	academic	1	0	S5	The theory explains why ice floats.
+assume	əˈsuːm	verb	academic	1.5	0	S5	Do not assume the map is still accurate.
+derive	dɪˈraɪv	verb	academic	1.5	0	S5	Many medicines derive from plants.
+imply	ɪmˈplaɪ	verb	academic	1.5	0	S5	His quiet smile implied that he already knew.
+indicate	ˈɪndɪkeɪt	verb	academic	1.5	0	S5	Dark clouds indicate that a storm is near.
+emerge	ɪˈmɜːrdʒ	verb	formal	1.5	0	S5	New patterns emerge when we compare the maps.
+framework	ˈfreɪmwɜːrk	noun	academic	1	0	S5	The report offers a framework for planning safer streets.
+distribution	ˌdɪstrɪˈbjuːʃən	noun	academic	1	0	S5	The distribution of rainfall is uneven this year.
+emphasize	ˈɛmfəsaɪz	verb	formal	1.5	0	S5	The coach emphasized the value of rest.
+phenomenon	fəˈnɑːmɪnən	noun	academic	1	0	S6	The northern lights are a natural phenomenon.
+paradigm	ˈpærədaɪm	noun	academic	1	0	S6	The discovery created a new paradigm in geology.
+methodology	ˌmɛθəˈdɑːlədʒi	noun	academic	1	0	S6	Their methodology combined field notes with satellite images.
+cognitive	ˈkɑːɡnətɪv	adj	academic	1	0	S6	Sleep plays a key role in cognitive performance.
+empirical	ɪmˈpɪrɪkəl	adj	academic	1	0	S6	The claim rests on solid empirical data.
+inherent	ɪnˈhɪrənt	adj	academic	1	0	S6	Every language has inherent rhythm and melody.
+ambiguous	æmˈbɪɡjuəs	adj	formal	1	0	S6	The final paragraph is deliberately ambiguous.
+feasible	ˈfiːzəbəl	adj	formal	1	0	S6	Building a tunnel here is technically feasible.
+hierarchical	ˌhaɪəˈrɑːrkɪkəl	adj	academic	1	0	S6	The company has a hierarchical management structure.
+implicit	ɪmˈplɪsɪt	adj	academic	1	0	S6	There was an implicit warning in his tone.
+intrinsic	ɪnˈtrɪnzɪk	adj	academic	1	0	S6	Curiosity has intrinsic value for young learners.
+notorious	noʊˈtɔːriəs	adj	formal	1	0	S6	That crossroads is notorious for sudden accidents.
+plausible	ˈplɔːzəbəl	adj	academic	1	0	S6	She offered a plausible explanation for the delay.
+pragmatic	præɡˈmætɪk	adj	academic	1	0	S6	The mayor took a pragmatic view of the budget.
+preliminary	prɪˈlɪmɪnɛri	adj	academic	1	0	S6	Preliminary results suggest the vaccine is safe.
+prevalent	ˈprɛvələnt	adj	academic	1	0	S6	Smartphone use is prevalent among teenagers.
+profound	prəˈfaʊnd	adj	formal	1	0	S6	The invention had a profound effect on trade.
+rigorous	ˈrɪɡərəs	adj	academic	1	0	S6	The trial followed a rigorous safety protocol.
+sophisticated	səˈfɪstəkeɪtɪd	adj	formal	1	0	S6	The telescope uses sophisticated image sensors.
+subsequent	ˈsʌbsɪkwənt	adj	academic	1	0	S6	Subsequent tests confirmed the first result.
+substantial	səbˈstænʃəl	adj	academic	1	0	S6	The library received a substantial grant.
+ubiquitous	juːˈbɪkwɪtəs	adj	academic	1	0	S6	Plastic packaging has become ubiquitous in daily life.
+vulnerability	ˌvʌlnərəˈbɪləti	noun	academic	1	0	S6	The flood exposed the vulnerability of the old bridge.
+corroborate	kəˈrɑːbəreɪt	verb	academic	1	0	S6	Two witnesses corroborate the driver's account.
+disseminate	dɪˈsɛmɪneɪt	verb	academic	1	0	S6	The agency will disseminate the findings next month.
