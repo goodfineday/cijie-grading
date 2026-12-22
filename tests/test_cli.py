@@ -90,8 +90,10 @@ class TestCli(unittest.TestCase):
         self.assertEqual(code, 0)
         data = json.loads(out)
         self.assertEqual(data["profile"], "receptive")
-        self.assertTrue(all(data["auto_annotated"].values()))
-        self.assertEqual(data["dimensions"]["C"]["reliability"], 0.35)
+        self.assertTrue(data["auto_annotated"]["pos"])
+        # 无语频证据时语域保守弃权，不再伪造标注
+        self.assertFalse(data["auto_annotated"]["register"])
+        self.assertEqual(data["dimensions"]["C"]["reliability"], 0.46)
 
     def test_benchmark_auto_json(self):
         code, out, _ = run_cli("benchmark", "--auto", "--no-wordfreq", "--json")

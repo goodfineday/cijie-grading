@@ -9,7 +9,7 @@ from .autolabel import auto_annotate
 from .calibration import classify_with_boundaries, spearman
 from .lexicon import load_anchor_lexicon
 from .profiles import get_profile
-from .scoring import analyze
+from .scoring import ALGORITHM_VERSION, analyze
 
 STAGE_CODES = ("S1", "S2", "S3", "S4", "S5", "S6")
 
@@ -136,6 +136,7 @@ def evaluate_anchor(
     conf_counts = Counter(r["confidence"] for r in records)
 
     return {
+        "algorithm_version": ALGORITHM_VERSION,
         "n": n,
         "mode": "auto" if auto_annotate else "manual",
         "profile": profile,
@@ -242,7 +243,7 @@ def evaluate_autolabel(
             "mae": round(sum(conc_errors) / len(conc_errors), 4) if conc_errors else None,
             "spearman_rho": round(spearman(pred_conc, gold_conc), 4) if conc_errors else None,
         },
-        "note": "自动标注为启发式低可靠性预标注；聚合时 C 可靠性 0.35、X 可靠性 0.45。",
+        "note": "自动标注为启发式低可靠性预标注；v1.3 起语域采用保守弃权规则，聚合时 C 可靠性约 0.46、X 按子字段合成可靠性。",
     }
     return result
 

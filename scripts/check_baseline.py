@@ -3,9 +3,9 @@
 用法（仓库根目录）：
     PYTHONPATH=src python scripts/check_baseline.py
 
-阈值设在 v1.2 实测值之下留出安全边际，但足以拦截：
+阈值设在 v1.3 实测值之下留出安全边际，但足以拦截：
   - 权重/规则/聚合被误改导致排序或精确率大幅下降
-  - 自动标注器或留出集表现异常退化
+  - 自动标注器（保守弃权规则）或留出集表现异常退化
   - 锚点/留出词表被破坏（重复、越界、阶段缺失）
 
 需要安装固定版本的 wordfreq（pyproject 的 freq 可选依赖）。
@@ -88,8 +88,8 @@ def main() -> int:
         _find_lexicon("anchor_lexicon.tsv"), use_wordfreq=True, auto_annotate=True
     )
     c.at_least("anchor/auto/rho", auto["spearman_rho"], 0.78)
-    c.at_least("anchor/auto/exact", auto["exact_accuracy"], 0.28)
-    c.at_least("anchor/auto/adjacent", auto["adjacent_accuracy"], 0.78)
+    c.at_least("anchor/auto/exact", auto["exact_accuracy"], 0.35)
+    c.at_least("anchor/auto/adjacent", auto["adjacent_accuracy"], 0.74)
 
     hold = evaluate_anchor(
         _find_lexicon("holdout_lexicon.tsv"), use_wordfreq=True, auto_annotate=False
@@ -107,13 +107,14 @@ def main() -> int:
         _find_lexicon("holdout_lexicon.tsv"), use_wordfreq=True, auto_annotate=True
     )
     c.at_least("holdout/auto/rho", hold_auto["spearman_rho"], 0.82)
-    c.at_least("holdout/auto/exact", hold_auto["exact_accuracy"], 0.33)
-    c.at_least("holdout/auto/adjacent", hold_auto["adjacent_accuracy"], 0.80)
+    c.at_least("holdout/auto/exact", hold_auto["exact_accuracy"], 0.39)
+    c.at_least("holdout/auto/adjacent", hold_auto["adjacent_accuracy"], 0.82)
 
     lbl = evaluate_autolabel(_find_lexicon("anchor_lexicon.tsv"), use_wordfreq=True)
     c.at_least("autolabel/pos_coverage", lbl["pos"]["coverage"], 0.75)
     c.at_least("autolabel/pos_accuracy", lbl["pos"]["accuracy"], 0.65)
-    c.at_least("autolabel/register_accuracy", lbl["register"]["accuracy"], 0.35)
+    c.at_least("autolabel/register_coverage", lbl["register"]["coverage"], 0.55)
+    c.at_least("autolabel/register_accuracy", lbl["register"]["accuracy"], 0.62)
     c.at_most("autolabel/concreteness_mae", lbl["concreteness"]["mae"], 1.15)
 
     if c.failures:

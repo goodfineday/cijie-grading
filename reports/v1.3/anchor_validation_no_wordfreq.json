@@ -1,0 +1,110 @@
+{
+  "n": 150,
+  "mode": "manual",
+  "wordfreq_used": false,
+  "in_sample": {
+    "spearman_rho": 0.96,
+    "exact_accuracy": 0.6667,
+    "adjacent_accuracy": 1.0
+  },
+  "cross_validation": {
+    "k": 5,
+    "seed": 42,
+    "folds": [
+      {
+        "fold": 1,
+        "n_test": 30,
+        "exact_accuracy": 0.8,
+        "adjacent_accuracy": 1.0,
+        "boundaries": [
+          18.2,
+          37.1,
+          56.6,
+          66.8,
+          75.0
+        ]
+      },
+      {
+        "fold": 2,
+        "n_test": 30,
+        "exact_accuracy": 0.8333,
+        "adjacent_accuracy": 1.0,
+        "boundaries": [
+          18.7,
+          37.8,
+          56.8,
+          67.3,
+          76.8
+        ]
+      },
+      {
+        "fold": 3,
+        "n_test": 30,
+        "exact_accuracy": 0.7,
+        "adjacent_accuracy": 1.0,
+        "boundaries": [
+          18.2,
+          36.5,
+          55.6,
+          65.9,
+          74.8
+        ]
+      },
+      {
+        "fold": 4,
+        "n_test": 30,
+        "exact_accuracy": 0.7333,
+        "adjacent_accuracy": 1.0,
+        "boundaries": [
+          16.9,
+          36.1,
+          56.3,
+          65.8,
+          74.7
+        ]
+      },
+      {
+        "fold": 5,
+        "n_test": 30,
+        "exact_accuracy": 0.7333,
+        "adjacent_accuracy": 0.9667,
+        "boundaries": [
+          17.6,
+          36.1,
+          55.8,
+          66.1,
+          74.8
+        ]
+      }
+    ],
+    "mean_exact": 0.76,
+    "sd_exact": 0.0548,
+    "mean_adjacent": 0.9933,
+    "sd_adjacent": 0.0149,
+    "pooled_exact_accuracy": 0.76,
+    "pooled_adjacent_accuracy": 0.9933,
+    "in_sample_exact_accuracy": 0.7533,
+    "in_sample_adjacent_accuracy": 0.9933
+  },
+  "bootstrap": {
+    "n_boot": 1000,
+    "seed": 42,
+    "alpha": 0.05,
+    "spearman": {
+      "point": 0.96,
+      "low": 0.943,
+      "high": 0.9697
+    },
+    "exact_accuracy": {
+      "point": 0.6667,
+      "low": 0.5867,
+      "high": 0.7467
+    },
+    "adjacent_accuracy": {
+      "point": 1.0,
+      "low": 1.0,
+      "high": 1.0
+    }
+  },
+  "note": "交叉验证每折仅用训练折重拟合边界；bootstrap 使用当前冻结边界评估固定分数。"
+}

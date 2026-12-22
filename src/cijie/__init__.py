@@ -1,11 +1,11 @@
 """词阶 CiJie · 六维六阶词汇难度分级算法。
 
-CiJie Grading Framework (CGF) v1.2：可靠性折减、收缩瓶颈、不确定性、自动标注、
-学习画像、嵌套验证与心理测量工具。
+CiJie Grading Framework (CGF) v1.3：经验可靠性校准、保守弃权自动标注、
+收缩瓶颈、不确定性、学习画像、嵌套验证、维度诊断与心理测量工具。
 """
 
-__version__ = "1.2.0"
-__algorithm_version__ = "CGF-1.2"
+__version__ = "1.3.0"
+__algorithm_version__ = "CGF-1.3"
 
 from .scoring import (
     Weights,

@@ -1,0 +1,892 @@
+{
+  "algorithm_version": "CGF-1.3",
+  "n": 60,
+  "mode": "manual",
+  "profile": "balanced",
+  "wordfreq_used": false,
+  "wordfreq_version": null,
+  "boundaries": [
+    29.6,
+    42.2,
+    56.0,
+    64.8,
+    72.7
+  ],
+  "mean_evidence_ratio": 0.664,
+  "confidence_distribution": {
+    "高": 0,
+    "中": 60,
+    "低": 0
+  },
+  "stage_stats": {
+    "S1": {
+      "n": 10,
+      "mean": 12.97,
+      "median": 11.3,
+      "min": 11.3,
+      "max": 26.0
+    },
+    "S2": {
+      "n": 10,
+      "mean": 20.61,
+      "median": 17.3,
+      "min": 12.4,
+      "max": 31.6
+    },
+    "S3": {
+      "n": 10,
+      "mean": 44.36,
+      "median": 40.2,
+      "min": 32.6,
+      "max": 59.6
+    },
+    "S4": {
+      "n": 10,
+      "mean": 62.32,
+      "median": 63.7,
+      "min": 49.2,
+      "max": 73.2
+    },
+    "S5": {
+      "n": 10,
+      "mean": 75.69,
+      "median": 75.85,
+      "min": 68.1,
+      "max": 85.2
+    },
+    "S6": {
+      "n": 10,
+      "mean": 78.56,
+      "median": 79.0,
+      "min": 71.7,
+      "max": 84.4
+    }
+  },
+  "stage_means_strictly_increasing": true,
+  "spearman_rho": 0.9562,
+  "exact_accuracy": 0.5333,
+  "adjacent_accuracy": 0.9833,
+  "boundary_consistent": true,
+  "confusion_matrix": {
+    "S1": {
+      "S1": 10,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0
+    },
+    "S2": {
+      "S1": 7,
+      "S2": 3,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0
+    },
+    "S3": {
+      "S1": 0,
+      "S2": 5,
+      "S3": 3,
+      "S4": 2,
+      "S5": 0,
+      "S6": 0
+    },
+    "S4": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 2,
+      "S4": 4,
+      "S5": 3,
+      "S6": 1
+    },
+    "S5": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 3,
+      "S6": 7
+    },
+    "S6": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 9
+    }
+  },
+  "items": [
+    {
+      "word": "pig",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 11.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "cow",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 11.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "bus",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 11.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "tea",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 11.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "box",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 12.6,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "leg",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 11.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "ear",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 11.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "eye",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 11.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "toy",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 12.0,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "hot",
+      "expect_stage": "S1",
+      "expect_level": 1,
+      "cji": 26.0,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "duck",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 12.4,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "sheep",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 15.0,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "bread",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 14.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "chair",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 13.5,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "table",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 14.5,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "street",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 24.3,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "bottle",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 19.6,
+      "pred_stage": "S1",
+      "pred_level": 1,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "farmer",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 31.6,
+      "pred_stage": "S2",
+      "pred_level": 2,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "winter",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 30.6,
+      "pred_stage": "S2",
+      "pred_level": 2,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "summer",
+      "expect_stage": "S2",
+      "expect_level": 2,
+      "cji": 30.3,
+      "pred_stage": "S2",
+      "pred_level": 2,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "museum",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 32.6,
+      "pred_stage": "S2",
+      "pred_level": 2,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "station",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 34.9,
+      "pred_stage": "S2",
+      "pred_level": 2,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "airport",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 34.1,
+      "pred_stage": "S2",
+      "pred_level": 2,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "village",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 34.8,
+      "pred_stage": "S2",
+      "pred_level": 2,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "history",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 55.9,
+      "pred_stage": "S3",
+      "pred_level": 3,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "computer",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 33.8,
+      "pred_stage": "S2",
+      "pred_level": 2,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "culture",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 59.3,
+      "pred_stage": "S4",
+      "pred_level": 4,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "friendly",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 45.5,
+      "pred_stage": "S3",
+      "pred_level": 3,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "quietly",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 53.1,
+      "pred_stage": "S3",
+      "pred_level": 3,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "explain",
+      "expect_stage": "S3",
+      "expect_level": 3,
+      "cji": 59.6,
+      "pred_stage": "S4",
+      "pred_level": 4,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "situation",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 64.5,
+      "pred_stage": "S4",
+      "pred_level": 4,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "competition",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 62.9,
+      "pred_stage": "S4",
+      "pred_level": 4,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "conversation",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 57.1,
+      "pred_stage": "S4",
+      "pred_level": 4,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "independent",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 65.3,
+      "pred_stage": "S5",
+      "pred_level": 5,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "responsible",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 65.3,
+      "pred_stage": "S5",
+      "pred_level": 5,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "introduce",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 61.5,
+      "pred_stage": "S4",
+      "pred_level": 4,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "recommend",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 68.6,
+      "pred_stage": "S5",
+      "pred_level": 5,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "reduce",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 55.6,
+      "pred_stage": "S3",
+      "pred_level": 3,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "survey",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 49.2,
+      "pred_stage": "S3",
+      "pred_level": 3,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "available",
+      "expect_stage": "S4",
+      "expect_level": 4,
+      "cji": 73.2,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "demonstrate",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 72.7,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "illustrate",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 77.0,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "notion",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 71.1,
+      "pred_stage": "S5",
+      "pred_level": 5,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "dimension",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 77.9,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "criterion",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 78.2,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "furthermore",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 83.1,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "nevertheless",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 85.2,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "constitute",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 74.7,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "undertake",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 68.1,
+      "pred_stage": "S5",
+      "pred_level": 5,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "initiative",
+      "expect_stage": "S5",
+      "expect_level": 5,
+      "cji": 68.9,
+      "pred_stage": "S5",
+      "pred_level": 5,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "anomaly",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 75.9,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "arbitrary",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 79.4,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "coherent",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 79.2,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "comprehensive",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 84.4,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "controversial",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 78.8,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "deteriorate",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 79.7,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "exacerbate",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 78.2,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "indigenous",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 82.5,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "mitigate",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 71.7,
+      "pred_stage": "S5",
+      "pred_level": 5,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    },
+    {
+      "word": "nuanced",
+      "expect_stage": "S6",
+      "expect_level": 6,
+      "cji": 75.8,
+      "pred_stage": "S6",
+      "pred_level": 6,
+      "evidence_ratio": 0.664,
+      "confidence": "中"
+    }
+  ],
+  "errors": [
+    {
+      "word": "duck",
+      "expect": "S2",
+      "pred": "S1",
+      "cji": 12.4
+    },
+    {
+      "word": "sheep",
+      "expect": "S2",
+      "pred": "S1",
+      "cji": 15.0
+    },
+    {
+      "word": "bread",
+      "expect": "S2",
+      "pred": "S1",
+      "cji": 14.3
+    },
+    {
+      "word": "chair",
+      "expect": "S2",
+      "pred": "S1",
+      "cji": 13.5
+    },
+    {
+      "word": "table",
+      "expect": "S2",
+      "pred": "S1",
+      "cji": 14.5
+    },
+    {
+      "word": "street",
+      "expect": "S2",
+      "pred": "S1",
+      "cji": 24.3
+    },
+    {
+      "word": "bottle",
+      "expect": "S2",
+      "pred": "S1",
+      "cji": 19.6
+    },
+    {
+      "word": "museum",
+      "expect": "S3",
+      "pred": "S2",
+      "cji": 32.6
+    },
+    {
+      "word": "station",
+      "expect": "S3",
+      "pred": "S2",
+      "cji": 34.9
+    },
+    {
+      "word": "airport",
+      "expect": "S3",
+      "pred": "S2",
+      "cji": 34.1
+    },
+    {
+      "word": "village",
+      "expect": "S3",
+      "pred": "S2",
+      "cji": 34.8
+    },
+    {
+      "word": "computer",
+      "expect": "S3",
+      "pred": "S2",
+      "cji": 33.8
+    },
+    {
+      "word": "culture",
+      "expect": "S3",
+      "pred": "S4",
+      "cji": 59.3
+    },
+    {
+      "word": "explain",
+      "expect": "S3",
+      "pred": "S4",
+      "cji": 59.6
+    },
+    {
+      "word": "independent",
+      "expect": "S4",
+      "pred": "S5",
+      "cji": 65.3
+    },
+    {
+      "word": "responsible",
+      "expect": "S4",
+      "pred": "S5",
+      "cji": 65.3
+    },
+    {
+      "word": "recommend",
+      "expect": "S4",
+      "pred": "S5",
+      "cji": 68.6
+    },
+    {
+      "word": "reduce",
+      "expect": "S4",
+      "pred": "S3",
+      "cji": 55.6
+    },
+    {
+      "word": "survey",
+      "expect": "S4",
+      "pred": "S3",
+      "cji": 49.2
+    },
+    {
+      "word": "available",
+      "expect": "S4",
+      "pred": "S6",
+      "cji": 73.2
+    },
+    {
+      "word": "demonstrate",
+      "expect": "S5",
+      "pred": "S6",
+      "cji": 72.7
+    },
+    {
+      "word": "illustrate",
+      "expect": "S5",
+      "pred": "S6",
+      "cji": 77.0
+    },
+    {
+      "word": "dimension",
+      "expect": "S5",
+      "pred": "S6",
+      "cji": 77.9
+    },
+    {
+      "word": "criterion",
+      "expect": "S5",
+      "pred": "S6",
+      "cji": 78.2
+    },
+    {
+      "word": "furthermore",
+      "expect": "S5",
+      "pred": "S6",
+      "cji": 83.1
+    },
+    {
+      "word": "nevertheless",
+      "expect": "S5",
+      "pred": "S6",
+      "cji": 85.2
+    },
+    {
+      "word": "constitute",
+      "expect": "S5",
+      "pred": "S6",
+      "cji": 74.7
+    },
+    {
+      "word": "mitigate",
+      "expect": "S6",
+      "pred": "S5",
+      "cji": 71.7
+    }
+  ]
+}

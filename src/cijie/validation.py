@@ -268,6 +268,7 @@ def nested_cross_validate(
     lambdas: Sequence[float] = DEFAULT_LAMBDAS,
     ridge: float = 0.1,
     seed: int = 42,
+    n_boot: int = 500,
 ) -> Dict[str, Any]:
     """完整嵌套交叉验证：每一外折内部重新学习权重、选择 lambda、拟合边界。
 
@@ -310,6 +311,8 @@ def nested_cross_validate(
     fold_results: List[Dict[str, Any]] = []
     nested_exact = nested_adj = nested_n = 0
     fixed_exact = fixed_adj = fixed_n = 0
+    oof_nested_scores: Dict[int, float] = {}
+    oof_fixed_scores: Dict[int, float] = {}
 
     for fold_no, test_idx in enumerate(outer_folds, start=1):
         test_set = set(test_idx)
@@ -346,21 +349,27 @@ def nested_cross_validate(
                 best_lam = lam
 
         nested_bnd = boundaries_from(train_idx, weights, best_lam)
+        nested_scores_test = [scores_for(i, weights, best_lam) for i in test_idx]
         nested_metrics = classification_metrics(
             [levels[i] for i in test_idx],
-            [scores_for(i, weights, best_lam) for i in test_idx],
+            nested_scores_test,
             nested_bnd,
         )
+        for i, sc in zip(test_idx, nested_scores_test):
+            oof_nested_scores[i] = sc
         nested_exact += nested_metrics["exact_correct"]
         nested_adj += nested_metrics["adjacent_correct"]
         nested_n += nested_metrics["n"]
 
         fixed_bnd = boundaries_from(train_idx, prior_weights, 0.25)
+        fixed_scores_test = [scores_for(i, prior_weights, 0.25) for i in test_idx]
         fixed_metrics = classification_metrics(
             [levels[i] for i in test_idx],
-            [scores_for(i, prior_weights, 0.25) for i in test_idx],
+            fixed_scores_test,
             fixed_bnd,
         )
+        for i, sc in zip(test_idx, fixed_scores_test):
+            oof_fixed_scores[i] = sc
         fixed_exact += fixed_metrics["exact_correct"]
         fixed_adj += fixed_metrics["adjacent_correct"]
         fixed_n += fixed_metrics["n"]
@@ -394,6 +403,16 @@ def nested_cross_validate(
 
     nested_summary = summarize("nested", nested_exact, nested_adj, nested_n)
     fixed_summary = summarize("fixed", fixed_exact, fixed_adj, fixed_n)
+    from .stages import BOUNDARIES
+
+    paired = paired_bootstrap_comparison(
+        levels,
+        [oof_fixed_scores[i] for i in range(len(records))],
+        [oof_nested_scores[i] for i in range(len(records))],
+        BOUNDARIES,
+        n_boot=n_boot,
+        seed=seed,
+    )
     return {
         "k": k,
         "inner_k": inner_k,
@@ -409,7 +428,117 @@ def nested_cross_validate(
         "delta_pooled_adjacent": round(
             nested_summary["pooled_adjacent_accuracy"] - fixed_summary["pooled_adjacent_accuracy"], 4
         ),
-        "note": "嵌套折在训练集内部重新学习权重、选择 lambda 并拟合边界；fixed_prior 只用先验权重与 lambda=0.25，仅重拟合边界。",
+        "paired_bootstrap": paired,
+        "note": "嵌套折在训练集内部重新学习权重、选择 lambda 并拟合边界；fixed_prior 只用先验权重与 lambda=0.25，仅重拟合边界。paired_bootstrap 对合并的 OOF 分数使用统一冻结边界比较 nested - fixed。",
+    }
+
+
+def repeated_nested_cv(
+    records: Sequence[Mapping[str, Any]],
+    *,
+    repeats: int = 3,
+    k: int = 5,
+    inner_k: int = 3,
+    lambdas: Sequence[float] = DEFAULT_LAMBDAS,
+    ridge: float = 0.1,
+    seed: int = 42,
+    n_boot: int = 200,
+) -> Dict[str, Any]:
+    """重复嵌套交叉验证：用不同随机种子重复整套流程，报告均值和标准差。"""
+    if repeats < 1:
+        raise ValueError("repeats 至少为 1")
+    runs: List[Dict[str, Any]] = []
+    for r in range(repeats):
+        res = nested_cross_validate(
+            records,
+            k=k,
+            inner_k=inner_k,
+            lambdas=lambdas,
+            ridge=ridge,
+            seed=seed + 100 * r,
+            n_boot=n_boot,
+        )
+        runs.append(res)
+
+    def agg(prefix: str, key: str) -> Dict[str, float]:
+        vals = [run[prefix][key] for run in runs]
+        return {"mean": round(_mean(vals), 4), "sd": round(_sd(vals), 4)}
+
+    return {
+        "repeats": repeats,
+        "k": k,
+        "inner_k": inner_k,
+        "ridge": ridge,
+        "seed": seed,
+        "runs": [
+            {
+                "seed": run["seed"],
+                "nested": run["nested"],
+                "fixed_prior": run["fixed_prior"],
+                "delta_pooled_exact": run["delta_pooled_exact"],
+                "selected_lambdas": [f["selected_lambda"] for f in run["folds"]],
+                "paired_bootstrap": run["paired_bootstrap"],
+            }
+            for run in runs
+        ],
+        "summary": {
+            "nested_pooled_exact": agg("nested", "pooled_exact_accuracy"),
+            "nested_pooled_adjacent": agg("nested", "pooled_adjacent_accuracy"),
+            "fixed_pooled_exact": agg("fixed_prior", "pooled_exact_accuracy"),
+            "fixed_pooled_adjacent": agg("fixed_prior", "pooled_adjacent_accuracy"),
+            "delta_pooled_exact": {
+                "mean": round(_mean([r["delta_pooled_exact"] for r in runs]), 4),
+                "sd": round(_sd([r["delta_pooled_exact"] for r in runs]), 4),
+            },
+        },
+    }
+
+
+def bootstrap_boundary_samples(
+    levels: Sequence[int],
+    scores: Sequence[float],
+    *,
+    n_boot: int = 500,
+    seed: int = 42,
+    alpha: float = 0.05,
+) -> Dict[str, Any]:
+    """按阶段内重抽样估计边界分布（供模型不确定性传播/阶段概率使用）。"""
+    if len(levels) != len(scores):
+        raise ValueError("levels 与 scores 长度必须一致")
+    if n_boot < 10:
+        raise ValueError("n_boot 至少为 10")
+    if not (0.0 < alpha < 1.0):
+        raise ValueError("alpha 必须在 (0,1) 之间")
+    by_stage: Dict[int, List[float]] = {lv: [] for lv in range(1, 7)}
+    for lv, sc in zip(levels, scores):
+        by_stage[int(lv)].append(float(sc))
+    missing = [lv for lv, vals in by_stage.items() if not vals]
+    if missing:
+        raise ValueError(f"以下阶段没有样本，无法bootstrap边界：{missing}")
+    rng = random.Random(seed)
+    samples: List[List[float]] = []
+    for _ in range(n_boot):
+        bnd: List[float] = []
+        medians: Dict[int, float] = {}
+        for lv in range(1, 7):
+            vals = by_stage[lv]
+            draw = [vals[rng.randrange(len(vals))] for _ in range(len(vals))]
+            medians[lv] = _quantile(sorted(draw), 0.5)
+        for lv in range(1, 6):
+            bnd.append(round((medians[lv] + medians[lv + 1]) / 2.0, 1))
+        samples.append(bnd)
+    cols = [[s[i] for s in samples] for i in range(5)]
+    return {
+        "n_boot": n_boot,
+        "seed": seed,
+        "alpha": alpha,
+        "median_boundaries": [
+            round(_quantile(sorted(col), 0.5), 2) for col in cols
+        ],
+        "low": [round(_quantile(sorted(col), alpha / 2.0), 2) for col in cols],
+        "high": [round(_quantile(sorted(col), 1.0 - alpha / 2.0), 2) for col in cols],
+        "samples": samples,
+        "note": "按人工阶段分层内部重抽样后重算中位数中点边界；只反映锚点抽样波动。",
     }
 
 

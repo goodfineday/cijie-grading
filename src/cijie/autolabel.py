@@ -85,7 +85,7 @@ class AutoAnnotation:
     pos: Optional[str]
     register: Optional[str]
     concreteness: Optional[float]
-    method: str = "cijie-heuristic-v1"
+    method: str = "cijie-heuristic-v2-conservative"
 
 
 def guess_pos(word: str) -> Optional[str]:
@@ -124,13 +124,37 @@ def _has_latin_affix(w: str) -> bool:
     )
 
 
-def guess_register(word: str, zipf: Optional[float] = None) -> Optional[str]:
-    """语域启发式（低可靠性）：拉丁词缀 + 词长 + 词频（若提供）。"""
+def guess_register(
+    word: str, zipf: Optional[float] = None, conservative: bool = True
+) -> Optional[str]:
+    """语域启发式（低可靠性）：拉丁词缀 + 词长 + 词频（若提供）。
+
+    v1.3 起默认启用**保守弃权**：只有在启发式信号明确时才返回语域，
+    否则返回 None（交给上层按缺失证据处理）。v1.2 审计显示旧规则覆盖率
+    100% 但准确率仅约 40%，大量 school 预测实际是 everyday，把噪声通过
+    X 维度（权重 0.31）放大；保守规则在开发锚点上的覆盖率约 70%、准确率
+    约 69%，质量优先于覆盖率。需要旧行为时可显式传 conservative=False。
+    """
     w = re.sub(r"[^a-z]", "", word.lower())
     if not w:
         return None
     latinian = _has_latin_affix(w)
     long_word = len(w) >= 9
+    if conservative:
+        if zipf is None:
+            return None
+        z = float(zipf)
+        # 高频/中高频短词：接近 everyday（锚点上高置信）
+        if not latinian and len(w) <= 7 and z >= 4.2:
+            return "everyday"
+        # 很长且低频：academic 信号较强
+        if z < 4.2 and len(w) >= 9:
+            return "academic"
+        # 非拉丁中长、中频：school 信号相对可靠
+        if not latinian and 7 <= len(w) <= 8 and 4.2 <= z < 5.3:
+            return "school"
+        # 拉丁词缀长词但中频：不足以区分 school/formal，弃权
+        return None
     if zipf is not None:
         z = float(zipf)
         if latinian and z < 4.2:

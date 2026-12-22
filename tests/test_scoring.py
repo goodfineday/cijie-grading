@@ -17,14 +17,14 @@ from cijie.stages import BOUNDARIES, STAGES, stage_for
 class TestScoring(unittest.TestCase):
     def test_baseline_structure(self):
         r = analyze("cat")
-        self.assertEqual(r["algorithm_version"], "CGF-1.2")
+        self.assertEqual(r["algorithm_version"], "CGF-1.3")
         self.assertEqual(r["profile"], "balanced")
         self.assertTrue(0 <= r["cji"] <= 100)
         self.assertEqual(r["stage"]["code"], "S1")
-        # 零标注只有 P/O/M 可用：P 0.08×0.40 + O 0.10×1.0 + M 0.06×0.40 = 0.156
-        self.assertAlmostEqual(r["evidence_ratio"], 0.156, places=3)
+        # 零标注只有 P/O/M 可用：P 0.08×0.76 + O 0.10×1.0 + M 0.06×0.40 = 0.1848
+        self.assertAlmostEqual(r["evidence_ratio"], 0.1848, places=3)
         self.assertEqual(r["confidence"], "低")
-        self.assertAlmostEqual(r["dimensions"]["P"]["effective_weight"], 0.032, places=6)
+        self.assertAlmostEqual(r["dimensions"]["P"]["effective_weight"], 0.0608, places=6)
         self.assertAlmostEqual(r["dimensions"]["M"]["effective_weight"], 0.024, places=6)
         self.assertTrue(r["dimensions"]["P"]["detail"]["estimated"])
         self.assertFalse(r["dimensions"]["F"]["available"])
@@ -67,16 +67,17 @@ class TestScoring(unittest.TestCase):
         lam = r["aggregation"]["lambda"]
         expected = round(100 * ((1 - lam) * mean + lam * best), 1)
         self.assertAlmostEqual(r["cji"], expected, places=5)
-        # 0.30 + 0.08×0.40 + 0.10 + 0.06×0.40
-        self.assertAlmostEqual(r["evidence_ratio"], 0.456, places=6)
+        # 0.30 + 0.08×0.76 + 0.10 + 0.06×0.40
+        self.assertAlmostEqual(r["evidence_ratio"], 0.4848, places=6)
 
     def test_auto_annotate_reduces_reliability(self):
         auto = analyze("cat", zipf=6.0, auto_annotate=True)
         self.assertEqual(auto["auto_annotated"], {"pos": True, "register": True, "concreteness": True})
         self.assertEqual(auto["dimensions"]["C"]["source"], "auto")
-        self.assertEqual(auto["dimensions"]["C"]["reliability"], 0.35)
+        self.assertEqual(auto["dimensions"]["C"]["reliability"], 0.46)
         self.assertEqual(auto["dimensions"]["X"]["source"], "auto")
-        self.assertEqual(auto["dimensions"]["X"]["reliability"], 0.45)
+        # X 自动可靠性按已提供子字段权重合成：register .69 / pos .70 / opacity .42
+        self.assertAlmostEqual(auto["dimensions"]["X"]["reliability"], 0.6929, places=4)
         self.assertEqual(auto["confidence"], "中")
         self.assertTrue(any("自动标注" in n for n in auto["notes"]))
         manual = analyze(

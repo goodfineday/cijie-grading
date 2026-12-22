@@ -24,7 +24,10 @@ class TestAutolabel(unittest.TestCase):
         # 低频拉丁词缀长词 → 学术；高频短词 → 日常
         self.assertEqual(guess_register("methodology", zipf=3.0), "academic")
         self.assertEqual(guess_register("cat", zipf=6.0), "everyday")
-        self.assertIsNotNone(guess_register("book"))
+        # 无语频证据时保守弃权，不再猜测语域
+        self.assertIsNone(guess_register("book"))
+        # 中频短词不足以区分 school/formal，同样弃权
+        self.assertIsNone(guess_register("movement", zipf=4.2))
 
     def test_concreteness_range_and_convention(self):
         self.assertEqual(guess_concreteness("the", pos="art"), 1.5)
@@ -38,7 +41,7 @@ class TestAutolabel(unittest.TestCase):
         a = auto_annotate("movement", zipf=4.2)
         self.assertIsInstance(a, AutoAnnotation)
         self.assertEqual(a.pos, "noun")
-        self.assertIn(a.register, ("everyday", "school", "formal", "academic"))
+        self.assertIn(a.register, ("everyday", "school", "formal", "academic", None))
         self.assertIsNotNone(a.concreteness)
         b = auto_annotate("cat", zipf=5.9)
         self.assertEqual(b.register, "everyday")

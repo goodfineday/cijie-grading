@@ -1,0 +1,47 @@
+{
+  "algorithm_version": "CGF-1.3",
+  "anchor": {
+    "zero_annotation": {
+      "n": 150,
+      "spearman_rho": 0.7513,
+      "exact_accuracy": 0.44,
+      "adjacent_accuracy": 0.7066666666666667,
+      "mean_evidence_ratio": 0.1848,
+      "confidence_distribution": {
+        "低": 150
+      }
+    },
+    "frequency_only": {
+      "n": 150,
+      "spearman_rho": 0.8079,
+      "exact_accuracy": 0.29333333333333333,
+      "adjacent_accuracy": 0.7866666666666666,
+      "mean_evidence_ratio": 0.4848,
+      "confidence_distribution": {
+        "低": 150
+      }
+    }
+  },
+  "holdout": {
+    "zero_annotation": {
+      "n": 60,
+      "spearman_rho": 0.818,
+      "exact_accuracy": 0.4666666666666667,
+      "adjacent_accuracy": 0.7666666666666667,
+      "mean_evidence_ratio": 0.1848,
+      "confidence_distribution": {
+        "低": 60
+      }
+    },
+    "frequency_only": {
+      "n": 60,
+      "spearman_rho": 0.8752,
+      "exact_accuracy": 0.4166666666666667,
+      "adjacent_accuracy": 0.8833333333333333,
+      "mean_evidence_ratio": 0.4848,
+      "confidence_distribution": {
+        "低": 60
+      }
+    }
+  }
+}

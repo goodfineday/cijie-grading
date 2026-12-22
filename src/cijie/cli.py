@@ -33,9 +33,12 @@ from .benchmark import (
 )
 from .calibration import classify_with_boundaries, midpoint_boundaries
 from .corpus import build_frequency_table, write_frequency_tsv
+from .diagnostics import ablation_analysis, dimension_correlations, probability_calibration_from_lexicon
 from .irr import cohen_kappa, icc_2_1, krippendorff_alpha
 from .lexicon import load_anchor_lexicon, validate_lexicon_file
 from .profiles import PROFILES, get_profile, profile_names
+from .reliability import calibrate_reliability
+from .simulation import run_simulation_suite
 from .psychometrics import (
     fit_rasch,
     learn_dimension_weights,
@@ -50,10 +53,12 @@ from .scoring import (
 )
 from .stages import BOUNDARIES, STAGES
 from .validation import (
+    bootstrap_boundary_samples,
     bootstrap_confidence_intervals,
     cross_validate_boundaries,
     nested_cross_validate,
     paired_bootstrap_comparison,
+    repeated_nested_cv,
 )
 
 ANNOTATION_FIELDS = ("ipa", "zipf", "pos", "register", "concreteness", "opacity")
@@ -322,6 +327,9 @@ def cmd_benchmark(args: argparse.Namespace) -> int:
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:
         print(format_report(result))
+    if getattr(args, "out", None):
+        Path(args.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.out).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     return 0
 
 
@@ -338,6 +346,9 @@ def cmd_autolabel_eval(args: argparse.Namespace) -> int:
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:
         print(format_autolabel_report(result))
+    if getattr(args, "out", None):
+        Path(args.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.out).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     return 0
 
 
@@ -396,8 +407,21 @@ def cmd_validate(args: argparse.Namespace) -> int:
                         },
                     }
                 )
+            if args.repeats > 1:
+                out["repeated_nested_cv"] = repeated_nested_cv(
+                    recs,
+                    repeats=args.repeats,
+                    k=args.folds,
+                    ridge=args.ridge,
+                    seed=args.seed,
+                    n_boot=min(200, args.bootstrap),
+                )
             out["nested_cv"] = nested_cross_validate(
-                recs, k=args.folds, ridge=args.ridge, seed=args.seed
+                recs,
+                k=args.folds,
+                ridge=args.ridge,
+                seed=args.seed,
+                n_boot=min(500, args.bootstrap),
             )
         except Exception as exc:
             print(f"错误：{exc}", file=sys.stderr)
@@ -445,6 +469,20 @@ def cmd_validate(args: argparse.Namespace) -> int:
                 f"相邻={nc['fixed_prior']['mean_adjacent'] * 100:.1f}%；"
                 f"嵌套增益 Δ精确={nc['delta_pooled_exact'] * 100:+.1f} 个百分点"
             )
+            pb = nc.get("paired_bootstrap", {}).get("exact_accuracy")
+            if pb:
+                print(
+                    f"  配对 Bootstrap（嵌套−对照，95% CI）："
+                    f"Δ精确 [{pb['diff_low'] * 100:+.1f}, {pb['diff_high'] * 100:+.1f}] 个百分点，"
+                    f"双侧 p={pb['p_two_sided']:.3f}"
+                )
+            if "repeated_nested_cv" in out:
+                rc = out["repeated_nested_cv"]["summary"]
+                print(
+                    f"  重复嵌套 CV（{out['repeated_nested_cv']['repeats']} 次）："
+                    f"嵌套精确 {rc['nested_pooled_exact']['mean'] * 100:.1f}%±{rc['nested_pooled_exact']['sd'] * 100:.1f}，"
+                    f"对照 {rc['fixed_pooled_exact']['mean'] * 100:.1f}%±{rc['fixed_pooled_exact']['sd'] * 100:.1f}"
+                )
     if args.out:
         Path(args.out).write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"已写入：{args.out}")
@@ -729,6 +767,153 @@ def cmd_dif(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_calibrate_reliability(args: argparse.Namespace) -> int:
+    try:
+        result = calibrate_reliability(
+            args.data,
+            use_wordfreq=(False if args.no_wordfreq else True),
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print("词阶 CiJie · 经验可靠性校准（作者锚点，非独立评分者）")
+        est = result["estimates"]
+        for key in ("P_spelling", "C_auto", "X_auto", "M_heuristic"):
+            item = est[key]
+            val = item.get("estimate")
+            method = item.get("method") or result.get("method")
+            print(f"  {key}: {val}（{method}，n={item.get('n')}）")
+        print(
+            f"  自动词性：覆盖 {est['pos_auto']['coverage']}，覆盖内准确率 {est['pos_auto']['accuracy']}"
+        )
+        print(
+            f"  自动语域：覆盖 {est['register_auto']['coverage']}，覆盖内准确率 {est['register_auto']['accuracy']}"
+        )
+    if args.out:
+        Path(args.out).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"已写入：{args.out}")
+    return 0
+
+
+def _diagnostic_records(data_path: Optional[str], use_wordfreq: bool) -> list:
+    zipf_fn = _get_wordfreq_fn() if use_wordfreq else None
+    entries = load_anchor_lexicon(data_path)
+    recs = []
+    for e in entries:
+        kwargs = e.to_kwargs()
+        if zipf_fn is not None:
+            kwargs["zipf"] = zipf_fn(e.word)
+        res = analyze(e.word, **kwargs)
+        recs.append(
+            {
+                "word": e.word,
+                "expect_level": int(e.expect_stage[1]),
+                "dim_scores": {k: res["dimensions"][k]["score"] for k in DIMENSION_ORDER},
+                "reliability": {k: res["dimensions"][k]["reliability"] for k in DIMENSION_ORDER},
+            }
+        )
+    return recs
+
+
+def cmd_diagnostics(args: argparse.Namespace) -> int:
+    try:
+        if not wordfreq_available() and not args.no_wordfreq:
+            print("错误：diagnostics 默认需要 wordfreq；如明确要无词频诊断请加 --no-wordfreq", file=sys.stderr)
+            return 2
+        use_wf = not args.no_wordfreq
+        recs = _diagnostic_records(args.data, use_wf)
+        out = {
+            "algorithm_version": __algorithm_version__,
+            "n": len(recs),
+            "wordfreq_used": use_wf,
+            "dimension_structure": dimension_correlations(recs),
+            "ablation": ablation_analysis(recs, n_boot=args.bootstrap, seed=args.seed),
+        }
+        if not args.no_probability:
+            out["stage_probability_calibration"] = probability_calibration_from_lexicon(
+                args.data,
+                use_wordfreq=use_wf,
+                n_samples=args.prob_samples,
+                seed=args.seed,
+                limit=args.limit,
+            )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(out, ensure_ascii=False, indent=2))
+    else:
+        print("词阶 CiJie · 维度结构诊断")
+        print("  VIF：" + "，".join(f"{k}={v}" for k, v in out["dimension_structure"]["vif"].items()))
+        full = out["ablation"]["full"]
+        print(
+            f"  完整模型：ρ={full['spearman_rho']:.3f}，精确={full['exact_accuracy'] * 100:.1f}%，"
+            f"相邻={full['adjacent_accuracy'] * 100:.1f}%"
+        )
+        for d, item in out["ablation"]["ablation"].items():
+            dm = item["dropped_metrics"]
+            print(
+                f"  去掉 {d}：精确={dm['exact_accuracy'] * 100:.1f}%（Δ={item['delta_exact_full_minus_dropped'] * 100:+.1f}pp，"
+                f"95%CI [{item['exact_diff_ci'][0] * 100:+.1f}, {item['exact_diff_ci'][1] * 100:+.1f}]，p={item['exact_p_two_sided']:.3f}）"
+            )
+        if "stage_probability_calibration" in out:
+            pc = out["stage_probability_calibration"]
+            print(
+                f"  阶段概率校准：Brier={pc['multiclass_brier']}，ECE={pc['top_label_ece']}，"
+                f"top-1 准确={pc['top_label_accuracy'] * 100:.1f}%"
+            )
+            if "calibrated_oof" in pc:
+                co = pc["calibrated_oof"]
+                print(
+                    f"  折外校准后：Brier={co['multiclass_brier']}，ECE={co['top_label_ece']}，"
+                    f"log loss={co['log_loss']}"
+                )
+    if args.out:
+        Path(args.out).write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"已写入：{args.out}")
+    return 0
+
+
+def cmd_simulate(args: argparse.Namespace) -> int:
+    try:
+        out = run_simulation_suite(
+            reps=args.reps,
+            rasch_persons=args.persons,
+            rasch_items=args.items,
+            seed=args.seed,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(out, ensure_ascii=False, indent=2))
+    else:
+        print("词阶 CiJie · 统计工具蒙特卡洛自检（合成数据，非真实效度）")
+        r = out["rasch"]
+        print(
+            f"  Rasch：收敛 {r['converged_reps']}/{r['n_reps']}，难度相关={r['mean_difficulty_rho']}，"
+            f"RMSE={r['mean_difficulty_rmse']}，SE 95%覆盖率={r['ci95_coverage']}，"
+            f"Infit={r['mean_item_infit']}，分离信度={r['mean_item_separation_reliability']}"
+        )
+        print(
+            f"  DIF 零效应：C 类误报率={out['dif_null']['false_or_true_positive_rate_any_C']}；"
+            f"1.2 logit 信号：目标题 C 类检出率={out['dif_signal']['target_item_C_rate']}"
+        )
+        print(
+            f"  Bradley–Terry：CI 覆盖率={out['bt']['ci95_coverage']}，能力 RMSE={out['bt']['ability_rmse']}"
+        )
+        print(
+            f"  IRR：ICC(2,1) 均值={out['irr']['mean_icc_2_1']}，Krippendorff α 均值={out['irr']['mean_krippendorff_alpha_ordinal']}"
+        )
+    if args.out:
+        Path(args.out).write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"已写入：{args.out}")
+    return 0
+
+
 def cmd_demo(args: argparse.Namespace) -> int:
     words = ["cat", "rabbit", "library", "environment", "ambiguous", "ubiquitous"]
     print(f"词阶 CiJie v{__version__}（{__algorithm_version__}）零标注基线演示")
@@ -749,7 +934,7 @@ def cmd_demo(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="cijie",
-        description="词阶 CiJie · 六维六阶词汇难度分级算法（CGF-1.2）",
+        description="词阶 CiJie · 六维六阶词汇难度分级算法（CGF-1.3）",
     )
     parser.add_argument(
         "--version", action="version", version=f"cijie {__version__} ({__algorithm_version__})"
@@ -788,30 +973,61 @@ def build_parser() -> argparse.ArgumentParser:
     p.set_defaults(func=cmd_corpus)
 
     p = sub.add_parser("benchmark", help="在原创锚点词表上评估算法")
-    p.add_argument("--data", help="锚点词表路径（默认 data/anchor_lexicon.tsv）")
+    p.add_argument("--data", help="锚点词表路径（默认使用包内置原创锚点词表）")
     p.add_argument("--no-wordfreq", action="store_true", help="禁用 wordfreq 词频")
     p.add_argument("--auto", action="store_true", help="自动标注模式（不使用 IPA 与人工标注）")
     _add_profile_arg(p)
     p.add_argument("--json", action="store_true")
+    p.add_argument("--out", help="把 JSON 报告写入文件")
     p.set_defaults(func=cmd_benchmark)
 
     p = sub.add_parser("autolabel-eval", help="评估自动标注器在锚点上的覆盖率与准确率")
-    p.add_argument("--data", help="锚点词表路径（默认 data/anchor_lexicon.tsv）")
+    p.add_argument("--data", help="锚点词表路径（默认内置锚点词表）")
     p.add_argument("--no-wordfreq", action="store_true")
     p.add_argument("--json", action="store_true")
+    p.add_argument("--out", help="把 JSON 报告写入文件")
     p.set_defaults(func=cmd_autolabel_eval)
 
     p = sub.add_parser("validate", help="分层 K 折交叉验证 + Bootstrap 置信区间")
-    p.add_argument("--data", help="词表路径（默认 data/anchor_lexicon.tsv）")
+    p.add_argument("--data", help="词表路径（默认使用包内置原创锚点词表）")
     p.add_argument("--no-wordfreq", action="store_true")
     p.add_argument("--folds", type=int, default=5)
     p.add_argument("--bootstrap", type=int, default=1000)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--nested", action="store_true", help="完整嵌套交叉验证（训练折内重学权重/选 λ/拟合边界；需词频）")
     p.add_argument("--ridge", type=float, default=0.1, help="嵌套验证中岭回归正则系数")
+    p.add_argument("--repeats", type=int, default=1, help="嵌套验证重复次数（不同随机种子，默认 1）")
     p.add_argument("--json", action="store_true")
     p.add_argument("--out", help="把报告写成 JSON 文件")
     p.set_defaults(func=cmd_validate)
+
+    p = sub.add_parser("calibrate-reliability", help="在锚点上经验校准代理测量可靠性系数")
+    p.add_argument("--data", help="带人工标注的锚点词表（默认内置锚点词表）")
+    p.add_argument("--no-wordfreq", action="store_true", help="禁用 wordfreq（拟校准词频相关特征时可关闭）")
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--out", help="输出 JSON 文件")
+    p.set_defaults(func=cmd_calibrate_reliability)
+
+    p = sub.add_parser("diagnostics", help="六维结构、消融增量与阶段概率校准诊断")
+    p.add_argument("--data", help="带人工标注的锚点词表（默认内置锚点词表）")
+    p.add_argument("--no-wordfreq", action="store_true", help="不启用词频（诊断将偏离主配置）")
+    p.add_argument("--no-probability", action="store_true", help="跳过阶段概率校准（节省时间）")
+    p.add_argument("--prob-samples", type=int, default=300, help="概率校准的 Monte Carlo 抽样次数")
+    p.add_argument("--bootstrap", type=int, default=200, help="消融配对 Bootstrap 次数")
+    p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--limit", type=int, default=None, help="仅用前 N 条做概率校准（调试）")
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--out", help="输出 JSON 文件")
+    p.set_defaults(func=cmd_diagnostics)
+
+    p = sub.add_parser("simulate", help="用已知真值合成数据自检 Rasch/DIF/BT/IRR 工具")
+    p.add_argument("--reps", type=int, default=10, help="每个场景重复次数（默认 10）")
+    p.add_argument("--persons", type=int, default=60, help="Rasch 模拟被试数")
+    p.add_argument("--items", type=int, default=10, help="Rasch 模拟题项数")
+    p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--out", help="输出 JSON 文件")
+    p.set_defaults(func=cmd_simulate)
 
     p = sub.add_parser("calibrate", help="用自带的带阶段标签词表重新校准边界")
     p.add_argument("input", help="CSV/TSV，至少含 word 与 expect_stage（或 stage）列")

@@ -1,4 +1,4 @@
-"""维度权重、证据可靠性折减、六维聚合与解释输出（CGF-1.1）。"""
+"""维度权重、证据可靠性折减、六维聚合与解释输出（CGF-1.3）。"""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from .phonology import score_phonology
 from .profiles import DEFAULT_PROFILE, get_profile
 from .stages import STAGES, stage_for
 
-ALGORITHM_VERSION = "CGF-1.2"
+ALGORITHM_VERSION = "CGF-1.3"
 
 DIMENSION_ORDER = ("F", "P", "O", "M", "C", "X")
 
@@ -50,16 +50,32 @@ POS_SCORES: Dict[str, float] = {
 DEFAULT_LAMBDA = 0.25
 
 # 证据可靠性（0~1）：同一维度因测量方式不同而打折。
-# 说明：P 的拼写估计、M 的词缀启发式、C/X 的自动标注属于代理测量，可靠性较低；
-# 人工标注、IPA、词频、拼写长度等属于直接测量，可靠性 1.0。
+# v1.3 起，可实证估计的代理测量可靠性来自 `python -m cijie calibrate-reliability`
+# 在 150 词原创锚点上与人工/音标参照的平方相关（r²）：
+#   P 拼写估计 vs IPA：r² ≈ 0.76；C 自动 vs 人工：r² ≈ 0.46；
+#   X 自动 vs 人工（保守弃权规则下 139 词）：r² ≈ 0.47。
+# 尚未有独立参照的 M 形态启发式保留保守先验 0.40。
+# X 维度在自动模式下按子字段（语域 .60 / 词性 .25 / 不透明性 .15）合成可靠性；
+# 单独字段的自动可靠性：词性 .70、语域 .69（保守规则覆盖内准确率）。
+RELIABILITY_CALIBRATION = {
+    "P_spelling": {"value": 0.76, "method": "r2_spelling_vs_ipa", "n": 150},
+    "C_auto": {"value": 0.46, "method": "r2_auto_vs_manual", "n": 120},
+    "X_auto": {"value": 0.47, "method": "r2_auto_vs_manual", "n": 139},
+    "M_heuristic": {"value": 0.40, "method": "prior_no_independent_criterion", "n": 0},
+    "pos_auto": {"value": 0.70, "method": "accuracy_anchor", "n": 120},
+    "register_auto": {"value": 0.69, "method": "accuracy_anchor_conservative", "n": 105},
+}
+
 RELIABILITY: Dict[str, float] = {
     "P_ipa": 1.0,
-    "P_spelling": 0.40,
+    "P_spelling": 0.76,
     "M_heuristic": 0.40,
     "C_manual": 1.0,
-    "C_auto": 0.35,
+    "C_auto": 0.46,
     "X_manual": 1.0,
-    "X_auto": 0.45,
+    "X_auto": 0.47,
+    "pos_auto": 0.70,
+    "register_auto": 0.69,
     "F": 1.0,
     "O": 1.0,
 }
@@ -69,7 +85,9 @@ def clip01(x: float) -> float:
     return max(0.0, min(1.0, x))
 
 
-def reliability_for(key: str, source: str) -> float:
+def reliability_for(
+    key: str, source: str, detail: Optional[Mapping[str, Any]] = None
+) -> float:
     if key == "P":
         return RELIABILITY["P_ipa"] if source == "ipa" else RELIABILITY["P_spelling"]
     if key == "M":
@@ -77,7 +95,35 @@ def reliability_for(key: str, source: str) -> float:
     if key == "C":
         return RELIABILITY["C_manual"] if source == "annotation" else RELIABILITY["C_auto"]
     if key == "X":
-        return RELIABILITY["X_manual"] if source == "annotation" else RELIABILITY["X_auto"]
+        if source == "annotation":
+            return RELIABILITY["X_manual"]
+        # 子字段级合成：语域 .60 / 词性 .25 / 不透明性 .15；人工字段 q=1，自动字段按实测，
+        # 缺失字段不进入分母（其默认值只是占位，不代表测量证据）。
+        if detail:
+            provided = detail.get("provided") or {}
+            total_w = 0.0
+            weighted_q = 0.0
+            if provided.get("register"):
+                w = 0.60
+                total_w += w
+                weighted_q += w * (
+                    RELIABILITY["register_auto"]
+                    if detail.get("auto_register")
+                    else 1.0
+                )
+            if provided.get("pos"):
+                w = 0.25
+                total_w += w
+                weighted_q += w * (
+                    RELIABILITY["pos_auto"] if detail.get("auto_pos") else 1.0
+                )
+            if provided.get("opacity"):
+                w = 0.15
+                total_w += w
+                weighted_q += w
+            if total_w > 0:
+                return max(0.05, min(1.0, weighted_q / total_w))
+        return RELIABILITY["X_auto"]
     return 1.0
 
 
@@ -190,7 +236,16 @@ def compute_X(
     return {
         "score": round(score, 6),
         "source": "annotation" if source == "annotation" else "auto",
-        "detail": {"register": r_use, "pos": p_use, "opacity": o_use},
+        "detail": {
+            "register": r_use,
+            "pos": p_use,
+            "opacity": o_use,
+            "provided": {
+                "register": r is not None,
+                "pos": p is not None,
+                "opacity": o is not None,
+            },
+        },
     }
 
 
@@ -340,7 +395,11 @@ def analyze(
         meta = DIMENSION_META[key]
         available = item is not None
         source = None if item is None else item["source"]
-        q = reliability_for(key, source) if available else 0.0
+        q = (
+            reliability_for(key, source, item.get("detail"))
+            if available and item is not None
+            else 0.0
+        )
         eff_w = w * q
         entry: Dict[str, Any] = {
             "dimension": key,
@@ -396,7 +455,9 @@ def analyze(
 
     notes = []
     if p_res.estimated:
-        notes.append("未提供 IPA：语音负荷由拼写规则估计，可靠性折减为 0.40")
+        notes.append(
+            f"未提供 IPA：语音负荷由拼写规则估计，可靠性折减为 {RELIABILITY['P_spelling']:.2f}"
+        )
     if "F" not in available_scores:
         notes.append("未提供词频（zipf）：频率与接触度维度未参与计算")
     if "C" not in available_scores:
@@ -468,18 +529,32 @@ def estimate_uncertainty(
     *,
     n_samples: int = 2000,
     seed: int = 42,
+    boundary_samples: Optional[Iterable[Iterable[float]]] = None,
 ) -> Dict[str, Any]:
     """基于测量可靠性的 Monte Carlo 不确定性估计（敏感性分析，不是频率学派置信区间）。
 
     误差模型：对每个可用维度 k，假设观测分 d_k 的抽样方差上界为 0.25（[0,1] 均匀先验），
     其中误差方差占 (1-q_k)，故 sigma_k = 0.5*sqrt(1-q_k)，在 [0,1] 截断正态下抽样；
     权重、可靠性、lambda 固定，B 仍用收缩瓶颈。确定性种子保证可复现。
+
+    boundary_samples 可选：传入 `validation.bootstrap_boundary_samples(...)["samples"]`
+    时，每个 Monte Carlo 抽样随机使用一组 bootstrap 边界，把边界估计不确定性也计入阶段概率。
     """
     if n_samples < 100:
         raise ValueError("n_samples 至少为 100")
     dims = result["dimensions"]
     profile = get_profile(str(result.get("profile", "balanced")))
     boundaries = profile["boundaries"]  # type: ignore[assignment]
+    b_list: Optional[list] = None
+    if boundary_samples is not None:
+        b_list = []
+        for b in boundary_samples:
+            edge = tuple(float(x) for x in b)
+            if len(edge) != 5 or list(edge) != sorted(edge):
+                raise ValueError("boundary_samples 中每组边界需为 5 个升序数值")
+            b_list.append(edge)
+        if not b_list:
+            raise ValueError("boundary_samples 不能为空")
     lam = float(result["aggregation"]["lambda"])
     keys: Dict[str, Dict[str, float]] = {}
     for k in DIMENSION_ORDER:
@@ -517,7 +592,8 @@ def estimate_uncertainty(
         a = a_sum / eff_total
         cji = round(100.0 * ((1.0 - lam) * a + lam * b_max), 1)
         samples.append(cji)
-        stage_counts[stage_for(cji, boundaries=boundaries).code] += 1
+        use_bnd = b_list[rng.randrange(len(b_list))] if b_list else boundaries
+        stage_counts[stage_for(cji, boundaries=use_bnd).code] += 1
     ordered = sorted(samples)
     n = len(ordered)
 
@@ -535,9 +611,15 @@ def estimate_uncertainty(
     }
     return {
         "method": "monte_carlo_reliability_sensitivity",
-        "assumption": "sigma_k = 0.5*sqrt(1-q_k), truncated normal on [0,1]; fixed weights/lambda",
+        "assumption": (
+            "sigma_k = 0.5*sqrt(1-q_k), truncated normal on [0,1]; fixed weights/lambda"
+            + ("; bootstrap boundary samples integrated" if b_list else "; boundaries fixed")
+        ),
         "n_samples": n_samples,
         "seed": seed,
+        "boundary_model": (
+            f"bootstrap_samples(n={len(b_list)})" if b_list else "frozen_profile_boundaries"
+        ),
         "mean": round(sum(samples) / n, 2),
         "low": round(qtl(0.025), 2),
         "high": round(qtl(0.975), 2),
@@ -547,10 +629,17 @@ def estimate_uncertainty(
 
 
 def analyze_with_uncertainty(
-    word: str, *, n_samples: int = 2000, seed: int = 42, **kwargs: Any
+    word: str,
+    *,
+    n_samples: int = 2000,
+    seed: int = 42,
+    boundary_samples: Optional[Iterable[Iterable[float]]] = None,
+    **kwargs: Any,
 ) -> Dict[str, Any]:
     result = analyze(word, **kwargs)
-    result["uncertainty"] = estimate_uncertainty(result, n_samples=n_samples, seed=seed)
+    result["uncertainty"] = estimate_uncertainty(
+        result, n_samples=n_samples, seed=seed, boundary_samples=boundary_samples
+    )
     return result
 
 

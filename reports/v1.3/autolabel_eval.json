@@ -1,0 +1,22 @@
+{
+  "n": 150,
+  "wordfreq_used": true,
+  "pos": {
+    "coverage": 0.8,
+    "accuracy": 0.7,
+    "correct": 84,
+    "covered": 120
+  },
+  "register": {
+    "coverage": 0.62,
+    "accuracy": 0.6989,
+    "correct": 65,
+    "covered": 93
+  },
+  "concreteness": {
+    "coverage": 0.8,
+    "mae": 1.0292,
+    "spearman_rho": 0.6413
+  },
+  "note": "自动标注为启发式低可靠性预标注；v1.3 起语域采用保守弃权规则，聚合时 C 可靠性约 0.46、X 按子字段合成可靠性。"
+}

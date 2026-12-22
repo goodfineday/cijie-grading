@@ -2,6 +2,38 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.3.0] — 2026-12-22
+
+### 新增
+
+- **经验可靠性校准** `reliability.py`：`python -m cijie calibrate-reliability` 在 150 词原创锚点上用平方 Pearson 相关校准代理测量可靠性 → P 拼写 0.76、C 自动 0.46、X 自动 0.47（n=139）、M 无独立参照保留先验 0.40；自动词性覆盖 80.0%/覆盖内准确率 70.0%，自动语域覆盖 62.0%/覆盖内准确率 69.9%。X 自动可靠性改为按已提供子字段（语域 .60 / 词性 .25 / 不透明性 .15）加权合成。
+- **保守弃权自动标注** `autolabel.py`：语域只在有词频证据时给出高置信判断（非拉丁长词低 zipf→academic、特定 7–8 字母中频段→school、高频短词→everyday），其余返回 `None`；覆盖率从 100% 降至 62%，覆盖内准确率从 40.0% 升至 69.9%，自动模式锚点精确 32.7%→40.0%、相邻 82.7%→78.0%，留出集自动精确 38.3%→45.0%、相邻 83.3%→86.7%。人工与无词频（含 IPA）主结果不变。
+- **边界不确定性传播**：`validation.bootstrap_boundary_samples` 按阶段内重抽样重算中位数中点边界；`estimate_uncertainty(..., boundary_samples=...)` 将边界抽样纳入 `stage_probability`，并输出 `boundary_model`。
+- **嵌套验证增强**：`nested_cross_validate` 新增合并 OOF 的配对 Bootstrap（nested vs fixed）；`repeated_nested_cv` 支持 `validate --nested --repeats N`。v1.3 实测 Δ精确 −5.3 pp，95% CI [−13.0, +1.3]、p=0.172；5 次重复：嵌套 76.1%±1.5% vs 对照 77.1%±0.8%。
+- **维度结构与增量诊断** `diagnostics.py`：`dimension_correlations`（Spearman/Pearson 矩阵、VIF）、`ablation_analysis`（逐维删除 + 配对 Bootstrap CI/p）、`evaluate_stage_probabilities`（Brier/log loss/top-label ECE）。v1.3 锚点 VIF 全部 <5（Max P 4.48）；删除 F/C/X 显著下降（+12.0/+33.3/+20.7 pp，p<0.001），P/O/M 不显著（M Δ 0.0 pp, p=1.000）。
+- **阶段概率校准**：`temperature_uniform_transform`、`fit_probability_calibrator`、`cross_validated_probability_calibration`（5 折折外温度缩放+均匀混合）。锚点原始概率过度自信（Brier 0.393 / ECE 0.195 / log loss 3.73），折外校准后 Brier 0.356 / ECE 0.080 / log loss 0.77，top-1 准确率保持 79.3%。
+- **统计工具蒙特卡洛自证** `simulation.py` + `python -m cijie simulate`：Rasch 难度恢复 ρ=0.970、RMSE=0.291、SE 95% 覆盖 95.8%、Infit=1.000、分离信度 0.937；MH DIF 零效应目标题误报 0.0%（任意题 2.5%）、1.2 logit 目标题检出 100%；BT 95% CI 覆盖率 100%、RMSE=0.132；IRR ICC(2,1)=0.819、α=0.808。仅自证实现，不代表真实效度。
+- **可安装包数据**：`data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv` 同步到 `src/cijie/data/` 并写入 `package-data`，`default_data_dir()` 安装后可用；新增数据副本一致性测试与异地加载测试。
+- **CLI**：新增 `calibrate-reliability`、`diagnostics`、`simulate`；`benchmark` / `autolabel-eval` 新增 `--out`；`validate` 新增 `--repeats`。
+- **报告与测试**：新增 `reports/v1.3/` 全量报告（基准/验证/可靠性/诊断/模拟/零标注与仅词频）；新增 `tests/test_v13.py`，全套测试 97 → **104 项**；CI 更新（见 worktree）。
+
+### 变更/修复
+
+- 算法版本 `CGF-1.2` → `CGF-1.3`；包版本 `1.2.0` → `1.3.0`。
+- 自动/零标注模式的证据权重随经验可靠性更新：P 拼写 0.40→0.76、C 自动 0.35→0.46、X 自动 0.45→0.47（按子字段合成）。完整人工模式与无词频含 IPA 模式指标及冻结边界 `[29.6, 42.2, 56.0, 64.8, 72.7]` 不变。
+- `diagnostics.dimension_correlations` 在缺词频时可自动退化到可用维度子集（≥3 维），完全共线时以 VIF=999 哨兵值披露。
+- 修复 `scripts/check_baseline.py` 阈值（按 v1.3 自动模式新实测值留安全边际），新增自动语域覆盖率断言。
+- 文档全面更新为 CGF-1.3：`README.md`、`docs/ALGORITHM.md`、`docs/CALIBRATION.md`、`docs/COPYRIGHT.md`、`docs/VALIDATION_PROTOCOL.md`。
+
+### 已知局限（v1.3 仍需诚实披露）
+
+- 参照标签由同一作者编写：经验可靠性是「作者体系内代理」，不是独立评分者信度；M 无独立参照保留 0.40。
+- 维度并非正交（P–O 相关 0.849、C–X 0.822）；M 在当前锚点缺少可检出独立增量，保留它仅为形态学可解释性与后续检验。
+- 默认 `stage_probability` 仍是未校准的 Monte Carlo 敏感性概率，系统性过度自信（ECE 0.195）；用于决策前应使用折外校准器或按自有数据重新拟合。
+- 尚未收集独立评分者、真实学习者 Rasch 数据或外部常模；`simulate` 只验证工具实现与区间行为。
+- 150 词规模下数据驱动权重的嵌套 CV 仍不优于先验权重；默认权重保持不变。
+- GitHub 推送仍受本机令牌 401 与 `github.com` DNS 解析失败阻塞，仓库暂未推送到远端。
+
 ## [1.2.0] — 2026-12-22
 
 ### 新增
