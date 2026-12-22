@@ -4,7 +4,9 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
-> **v1.10 新增**：针对专八/GRE 级高阶人文与抽象词补漏，新增 `data/lexicon_src/part35.txt` 276 词，词库达到 **15,276 词**（基础 3,036 + 增补 12,240）；内部 509 个高阶人文词抽样命中率从 46% 提升到 100%。阶段分布 S1 320 / S2 1,741 / S3 4,562 / S4 2,984 / S5 2,804 / S6 2,865；IPA 92.56%、词性 85.26%、语域 48.79%、具象度 85.14%。这不是官方专八词表，专八能力仍需另做题型与词义深度验证。
+> **v1.11 新增（P0–P2 质量收口）**：新增 `pos_extra.py` 原创词性表，低置信度词从 1,481 降至 **0**；对 CMUdict 未收录词做保守词缀合成并以 `ipa_source=affix_composed_approx` 显式标注，补 177 词，IPA 覆盖率升至 **93.70%**；新增 `part36.txt` 36 个高阶学术/文学词，词库达到 **15,312 词**。新增独立高阶检查集（119 词）与熟词僻义/搭配检查集（50 词），并写入 `tests/test_v17.py` 自动验收。阶段分布 S1 320 / S2 1,741 / S3 4,970 / S4 3,001 / S5 2,496 / S6 2,784；词性 95.04%、语域 48.80%、具象度 94.92%。全部词条仍为自动辅助未复核版。
+>
+> **v1.10 历史**：针对专八/GRE 级高阶人文与抽象词补漏，新增 `data/lexicon_src/part35.txt` 276 词，词库达到 15,276 词；内部 509 个高阶人文词抽样命中率从 46% 提升到 100%。这不是官方专八词表，专八能力仍需另做题型与词义深度验证。
 >
 > **v1.9 新增**：词库扩充到 **15,001 词**（基础 3,036 + 增补 11,965，新增派生词与分领域学术/专业词；S6 从 663 词增至 2,760 词），复核队列保持 800 条。经评估，**15,000 词条是“英语学习基石词库”的合理目标**（约对应 7,000–9,000 个词族，覆盖 C1–C2/书面英语 98% 的核心范围；1.8 万–2 万更适合作为后续扩展包）。覆盖率：IPA 92.67%、词性 85.26%、语域 48.79%、具象度 85.17%；1,099 个词缺 IPA、1,448 个低置信度词，全部词条仍未人工复核。
 >
@@ -189,7 +191,7 @@ python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate 
 
 ## 分级词库 v1（轻量自动标注版）
 
-仓库内置一份**原创选词**的分级词库：`data/cijie_lexicon.tsv`（**15,276 词**，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, pos, register, concreteness, opacity, zipf, stage_code, cji, cji_low, cji_high, stage_probability, confidence, evidence_ratio, review_status` 等。选词由项目自拟/派生并人工筛选，未复制教材词表、词典释义、考纲或商业词库；IPA 由 CMUdict 经 `eng-to-ipa` 转写并致谢 CMU，词频仅用 `wordfreq==3.1.1` 数值特征。
+仓库内置一份**原创选词**的分级词库：`data/cijie_lexicon.tsv`（**15,312 词**，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, pos, register, concreteness, opacity, zipf, stage_code, cji, cji_low, cji_high, stage_probability, confidence, evidence_ratio, review_status` 等。选词由项目自拟/派生并人工筛选，未复制教材词表、词典释义、考纲或商业词库；IPA 主要由 CMUdict 经 `eng-to-ipa` 转写并致谢 CMU；少量词用保守词缀合成并以 `ipa_source=affix_composed_approx` 显式标注（近似值，非 CMU 发音）；词频仅用 `wordfreq==3.1.1` 数值特征。
 
 ```powershell
 # 质检（列、重复、字符、阶段、置信度、数值范围）
@@ -199,7 +201,7 @@ python -m cijie check-graded-lexicon data/cijie_lexicon.tsv --json
 python scripts/build_lexicon.py --src-dir data/lexicon_src --out data/cijie_lexicon.tsv --summary reports/lexicon_v1/summary.json --samples 300 --seed 42
 ```
 
-**重要边界**：这是自动辅助词库，不是精校词典。`pos` 采用原创常见词白名单 + 扩充形态规则（整体覆盖 85.26%，只给一个首要词性），`register` 覆盖率 48.79%，`concreteness` 为粗估，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布 S1 320 / S2 1,741 / S3 4,562 / S4 2,984 / S5 2,804 / S6 2,865。已生成 800 条优先复核队列 `reports/lexicon_v1/review_queue.tsv`，应按队列逐词人工核对后再标记为已复核。完整字段、覆盖率、目标规模评估、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
+**重要边界**：这是自动辅助词库，不是精校词典。`pos` 采用原创常见词白名单 + 补充首要词性表 + 扩充形态规则（整体覆盖 95.04%，只给一个首要词性），`register` 覆盖率 48.80%，`concreteness` 为粗估，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布 S1 320 / S2 1,741 / S3 4,970 / S4 3,001 / S5 2,496 / S6 2,784，IPA 93.70%（其中 177 词为显式标记的保守词缀近似合成）。已生成 800 条优先复核队列 `reports/lexicon_v1/review_queue.tsv`，应按队列逐词人工核对后再标记为已复核。完整字段、覆盖率、目标规模评估、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
 
 ## 校准、验证与心理测量工具
 
@@ -298,7 +300,7 @@ cijie-grading/
 ├── data/
 │   ├── anchor_lexicon.tsv       150 词原创锚点词表（开发/校准用）
 │   ├── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2–v1.4 复评）
-│   ├── cijie_lexicon.tsv        15,276 词原创分级词库（自动标注辅助版）
+│   ├── cijie_lexicon.tsv        15,312 词原创分级词库（自动标注辅助版）
 │   └── lexicon_src/             原创候选词源（part1–part21.txt）
 ├── docs/
 │   ├── ALGORITHM.md             算法规范与公式（CGF-1.4）

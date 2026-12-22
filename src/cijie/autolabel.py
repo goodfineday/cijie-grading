@@ -15,6 +15,7 @@ from dataclasses import dataclass
 from typing import Dict, Optional
 
 from .pos_lexicon import CURATED_POS
+from .pos_extra import EXTRA_POS
 
 FUNCTION_WORDS: Dict[str, str] = {}
 _FUNC_GROUPS = {
@@ -104,6 +105,8 @@ def guess_pos(word: str) -> Optional[str]:
         return FUNCTION_WORDS[w]
     if w in CURATED_POS:
         return CURATED_POS[w]
+    if w in EXTRA_POS:
+        return EXTRA_POS[w]
     if w in ADJ_LY_EXCEPTIONS:
         return "adj"
     if w.endswith("ly") and len(w) > 4:

@@ -1,30 +1,31 @@
 {
   "algorithm_version": "CGF-1.4",
-  "n_words": 15276,
+  "n_words": 15312,
   "samples": 300,
   "seed": 42,
-  "ipa_coverage": 0.9256,
-  "pos_coverage": 0.8526,
-  "register_coverage": 0.4879,
-  "concreteness_coverage": 0.8514,
+  "ipa_coverage": 0.937,
+  "ipa_cmudict_count": 14171,
+  "ipa_affix_composed_count": 177,
+  "pos_coverage": 0.9504,
+  "register_coverage": 0.488,
+  "concreteness_coverage": 0.9492,
   "stage_counts": {
     "S1": 320,
     "S2": 1741,
-    "S3": 4562,
-    "S4": 2984,
-    "S5": 2804,
-    "S6": 2865
+    "S3": 4970,
+    "S4": 3001,
+    "S5": 2496,
+    "S6": 2784
   },
   "confidence_counts": {
-    "中": 13795,
-    "低": 1481
+    "中": 15312
   },
-  "cji_mean": 58.52,
+  "cji_mean": 58.0,
   "cji_min": 16.8,
   "cji_max": 87.5,
-  "evidence_ratio_mean": 0.7562,
+  "evidence_ratio_mean": 0.7842,
   "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
-  "ipa_notice": "IPA transcriptions generated from CMU Pronouncing Dictionary (BSD-style license; acknowledge Carnegie Mellon University); see docs/LEXICON.md",
+  "ipa_notice": "Most IPA transcriptions generated from CMU Pronouncing Dictionary (BSD-style license; acknowledge Carnegie Mellon University); a small number are explicitly marked ipa_source=affix_composed_approx as conservative affix-composed approximations; see docs/LEXICON.md",
   "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; opacity left blank (abstained)",
   "data_license": "CC-BY-NC-SA-4.0 (word list and generated annotation); commercial use requires written permission",
   "duplicates_removed": 10817

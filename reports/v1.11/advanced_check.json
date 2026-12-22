@@ -1,0 +1,175 @@
+{
+  "lexicon": "data\\cijie_lexicon.tsv",
+  "advanced": {
+    "n_total": 119,
+    "n_present": 119,
+    "coverage": 1.0,
+    "missing": [],
+    "stage_counts": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 9,
+      "S4": 35,
+      "S5": 40,
+      "S6": 35
+    },
+    "s5_s6_share": 0.6303,
+    "meets_min_share": 0.8571,
+    "mean_cji": 68.09,
+    "below_min": [
+      {
+        "word": "anathema",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 58.8,
+        "meets_min": false
+      },
+      {
+        "word": "arcane",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S3",
+        "cji": 53.7,
+        "meets_min": false
+      },
+      {
+        "word": "daunting",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S3",
+        "cji": 55.8,
+        "meets_min": false
+      },
+      {
+        "word": "exhort",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 60.6,
+        "meets_min": false
+      },
+      {
+        "word": "fecund",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 61.5,
+        "meets_min": false
+      },
+      {
+        "word": "florid",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 57.5,
+        "meets_min": false
+      },
+      {
+        "word": "myriad",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S3",
+        "cji": 49.3,
+        "meets_min": false
+      },
+      {
+        "word": "panacea",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 57.3,
+        "meets_min": false
+      },
+      {
+        "word": "paradigm",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S3",
+        "cji": 50.3,
+        "meets_min": false
+      },
+      {
+        "word": "pariah",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S3",
+        "cji": 54.7,
+        "meets_min": false
+      },
+      {
+        "word": "penitent",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 61.9,
+        "meets_min": false
+      },
+      {
+        "word": "rhapsody",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 57.9,
+        "meets_min": false
+      },
+      {
+        "word": "stalwart",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S3",
+        "cji": 55.4,
+        "meets_min": false
+      },
+      {
+        "word": "surfeit",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S4",
+        "cji": 59.8,
+        "meets_min": false
+      },
+      {
+        "word": "torrid",
+        "category": "academic",
+        "expected_min_stage": "S5",
+        "stage_code": "S3",
+        "cji": 55.3,
+        "meets_min": false
+      },
+      {
+        "word": "debacle",
+        "category": "literary",
+        "expected_min_stage": "S4",
+        "stage_code": "S3",
+        "cji": 53.8,
+        "meets_min": false
+      },
+      {
+        "word": "maverick",
+        "category": "literary",
+        "expected_min_stage": "S4",
+        "stage_code": "S3",
+        "cji": 52.4,
+        "meets_min": false
+      }
+    ]
+  },
+  "polysemy_collocation": {
+    "n_total": 50,
+    "n_present": 50,
+    "coverage": 1.0,
+    "missing": [],
+    "stage_counts": {
+      "S1": 24,
+      "S2": 24,
+      "S3": 2,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0
+    },
+    "meets_max_share": 1.0,
+    "mean_cji": 30.26,
+    "above_max": []
+  }
+}

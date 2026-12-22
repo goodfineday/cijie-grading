@@ -90,10 +90,55 @@ def build_lexicon(
         raise RuntimeError("构建 IPA 列需要 eng-to-ipa") from exc
     warnings.filterwarnings("ignore")
 
+    # 第一遍：先建立 CMUdict/eng-to-ipa 的可信 IPA 表。
+    # 对 CMUdict 未收录的词，仅用保守词缀拼接给出近似音标，并在 ipa_source 中显式标注。
+    cmu_ipa: dict[str, str] = {}
+    for word in words:
+        try:
+            ipa_raw = eng_to_ipa.convert(word).strip()
+        except Exception:
+            ipa_raw = ""
+        if ipa_raw and "*" not in ipa_raw and " " not in ipa_raw:
+            cmu_ipa[word] = ipa_raw
+
+    affix_rules: list[tuple[str, str]] = [
+        ("ability", "əˈbɪləti"),
+        ("ibility", "əˈbɪləti"),
+        ("ization", "aɪˈzeɪʃən"),
+        ("isation", "aɪˈzeɪʃən"),
+        ("ment", "mənt"),
+        ("ness", "nəs"),
+        ("less", "ləs"),
+        ("able", "əbəl"),
+        ("ible", "əbəl"),
+        ("ship", "ʃɪp"),
+        ("hood", "hʊd"),
+        ("ward", "wərd"),
+        ("wise", "waɪz"),
+        ("like", "laɪk"),
+        ("proof", "pruːf"),
+        ("ful", "fəl"),
+        ("ism", "ɪzəm"),
+        ("ist", "ɪst"),
+        ("dom", "dəm"),
+        ("ly", "li"),
+        ("er", "ər"),
+        ("or", "ər"),
+    ]
+
+    def compose_ipa(word: str) -> str:
+        for suffix, suffix_ipa in affix_rules:
+            if word.endswith(suffix) and len(word) > len(suffix) + 2:
+                base = word[: -len(suffix)]
+                if base in cmu_ipa:
+                    return cmu_ipa[base] + suffix_ipa
+        return ""
+
     rows: list[dict[str, str]] = []
     stage_counts: Counter = Counter()
     confidence_counts: Counter = Counter()
     ipa_available = 0
+    ipa_composed = 0
     pos_available = 0
     register_available = 0
     concreteness_available = 0
@@ -102,13 +147,17 @@ def build_lexicon(
 
     for word in words:
         zipf = float(zipf_frequency(word, "en"))
-        try:
-            ipa_raw = eng_to_ipa.convert(word).strip()
-        except Exception:
-            ipa_raw = ""
-        ipa = ipa_raw if ipa_raw and "*" not in ipa_raw and " " not in ipa_raw else ""
+        ipa_source = ""
+        if word in cmu_ipa:
+            ipa = cmu_ipa[word]
+            ipa_source = "cmudict_ipa"
+        else:
+            ipa = compose_ipa(word)
+            ipa_source = "affix_composed_approx" if ipa else ""
         if ipa:
             ipa_available += 1
+        if ipa_source == "affix_composed_approx":
+            ipa_composed += 1
         auto = auto_annotate(word, zipf)
         pos = auto.pos or ""
         register = auto.register or ""
@@ -136,7 +185,7 @@ def build_lexicon(
             {
                 "word": word,
                 "ipa": ipa,
-                "ipa_source": "cmudict_ipa" if ipa else "",
+                "ipa_source": ipa_source,
                 "pos": pos,
                 "register": register,
                 "concreteness": concreteness,
@@ -170,6 +219,8 @@ def build_lexicon(
         "samples": samples,
         "seed": seed,
         "ipa_coverage": round(ipa_available / n, 4) if n else 0.0,
+        "ipa_cmudict_count": sum(1 for r in rows if r["ipa_source"] == "cmudict_ipa"),
+        "ipa_affix_composed_count": ipa_composed,
         "pos_coverage": round(pos_available / n, 4) if n else 0.0,
         "register_coverage": round(register_available / n, 4) if n else 0.0,
         "concreteness_coverage": round(concreteness_available / n, 4) if n else 0.0,
@@ -180,7 +231,7 @@ def build_lexicon(
         "cji_max": round(max(cji_values), 1) if cji_values else None,
         "evidence_ratio_mean": round(sum(evidence_values) / n, 4) if n else None,
         "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
-        "ipa_notice": "IPA transcriptions generated from CMU Pronouncing Dictionary (BSD-style license; acknowledge Carnegie Mellon University); see docs/LEXICON.md",
+        "ipa_notice": "Most IPA transcriptions generated from CMU Pronouncing Dictionary (BSD-style license; acknowledge Carnegie Mellon University); a small number are explicitly marked ipa_source=affix_composed_approx as conservative affix-composed approximations; see docs/LEXICON.md",
         "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; opacity left blank (abstained)",
         "data_license": "CC-BY-NC-SA-4.0 (word list and generated annotation); commercial use requires written permission",
     }
