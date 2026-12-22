@@ -1,31 +1,31 @@
 {
   "algorithm_version": "CGF-1.4",
-  "n_words": 6021,
+  "n_words": 8276,
   "samples": 300,
   "seed": 42,
-  "ipa_coverage": 0.9804,
-  "pos_coverage": 0.8886,
-  "register_coverage": 0.5152,
-  "concreteness_coverage": 0.8854,
+  "ipa_coverage": 0.9827,
+  "pos_coverage": 0.8719,
+  "register_coverage": 0.4755,
+  "concreteness_coverage": 0.8696,
   "stage_counts": {
-    "S1": 309,
-    "S2": 1564,
-    "S3": 2238,
-    "S4": 876,
-    "S5": 673,
-    "S6": 361
+    "S1": 311,
+    "S2": 1660,
+    "S3": 3143,
+    "S4": 1379,
+    "S5": 1120,
+    "S6": 663
   },
   "confidence_counts": {
-    "中": 5558,
-    "低": 463
+    "中": 7544,
+    "低": 732
   },
-  "cji_mean": 49.91,
+  "cji_mean": 52.37,
   "cji_min": 16.8,
-  "cji_max": 85.2,
-  "evidence_ratio_mean": 0.7639,
+  "cji_max": 86.3,
+  "evidence_ratio_mean": 0.7604,
   "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
   "ipa_notice": "IPA transcriptions generated from CMU Pronouncing Dictionary (BSD-style license; acknowledge Carnegie Mellon University); see docs/LEXICON.md",
   "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; opacity left blank (abstained)",
   "data_license": "CC-BY-NC-SA-4.0 (word list and generated annotation); commercial use requires written permission",
-  "duplicates_removed": 2997
+  "duplicates_removed": 5510
 }

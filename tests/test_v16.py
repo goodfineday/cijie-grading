@@ -57,7 +57,7 @@ class TestV16(unittest.TestCase):
         path = ROOT / "data" / "cijie_lexicon.tsv"
         with path.open(encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh, delimiter="\t"))
-        self.assertGreaterEqual(len(rows), 6000)
+        self.assertGreaterEqual(len(rows), 8000)
         pos_covered = sum(1 for r in rows if r["pos"].strip()) / len(rows)
         self.assertGreaterEqual(pos_covered, 0.85)
         self.assertTrue(all(r["review_status"] == "auto_assisted_unreviewed" for r in rows))
@@ -66,7 +66,7 @@ class TestV16(unittest.TestCase):
         path = ROOT / "reports" / "lexicon_v1" / "review_queue.tsv"
         with path.open(encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh, delimiter="\t"))
-        self.assertEqual(len(rows), 600)
+        self.assertEqual(len(rows), 800)
         self.assertEqual(rows[0]["review_rank"], "1")
 
 

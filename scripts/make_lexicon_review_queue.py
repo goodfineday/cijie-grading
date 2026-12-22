@@ -35,7 +35,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="生成分级词库人工复核队列")
     ap.add_argument("--input", default="data/cijie_lexicon.tsv")
     ap.add_argument("--out", default="reports/lexicon_v1/review_queue.tsv")
-    ap.add_argument("--limit", type=int, default=600)
+    ap.add_argument("--limit", type=int, default=800)
     args = ap.parse_args()
 
     with Path(args.input).open("r", encoding="utf-8-sig", newline="") as fh:
