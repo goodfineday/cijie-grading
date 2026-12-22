@@ -8,7 +8,7 @@
 | 内容 | 示例 | 许可 |
 |---|---|---|
 | 源代码 | `src/cijie/**`、`tests/**`、`examples/**/*.py` | MIT（见 `LICENSE`） |
-| 算法规范、文档、锚点词表、留出词表、示例文本 | `docs/**`、`data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv`、`examples/**`、`README.md` | CC BY-NC-SA 4.0（见 `LICENSE-DOCS.md`） |
+| 算法规范、文档、锚点/留出词表、分级词库选词与数据、示例文本 | `docs/**`、`data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv`、`data/cijie_lexicon.tsv`、`data/lexicon_src/**`、`examples/**`、`README.md` | CC BY-NC-SA 4.0（见 `LICENSE-DOCS.md`）；词库 IPA 标注另见第 4 节 CMU 致谢 |
 | 名称与标识 | 「词阶」「CiJie」「CGF」 | 作者保留相关名称权益；如需商标注册请作者自行办理 |
 
 商业使用（包括但不限于付费课程、会员小程序、商业出版、SaaS 服务）须另行取得作者书面商业授权。
@@ -22,7 +22,7 @@
 3. **证据可插拔与可靠性折减机制**：维度缺失时权重重新归一化、证据充分度与置信度分级；v1.1 新增按测量方式折减可靠性（有效权重 \(w_k q_k\)）与相应的来源/置信度披露；v1.3 用锚点经验校准代理可靠性（P/C/X 与自动词性/语域）；
 4. **正字法/语音/形态特征规则**：不发音模式表、标记性音素集、拼写估计规则、v1.1 重写的形态剥离规则（后缀优先、最多 2 轮、词首辅音丛合法性校验 `VALID_ONSET2/3`、不透明词保护集 `MORPH_OPAQUE`、短前缀守卫）；
 5. **六阶阶段体系**：萌发/具象/情境/结构/概念/学术六阶的命名、描述与区间；
-6. **锚点与留出词表**：150 词原创开发锚点（`anchor_lexicon.tsv`）与 60 词原创留出集（`holdout_lexicon.tsv`），及其音标/具象度/语域/词性标注、原创例句、相邻阶中位数中点规则；
+6. **锚点、留出与分级词库**：150 词原创开发锚点（`anchor_lexicon.tsv`）、60 词原创留出集（`holdout_lexicon.tsv`）与 3,036 词原创轻量分级词库 v1（`cijie_lexicon.tsv`，自拟候选词源），及其自动辅助标注、原创例句、相邻阶中位数中点规则；
 7. **学习画像**：`balanced / receptive / productive` 三套自定权重与对应冻结边界（专家先验）；
 8. **自动标注启发式**：`autolabel.py` 中自编的封闭词类小词表、词缀猜测、语域保守弃权规则/具象度估计规则；
 9. **校准、验证与心理测量工具**：纯 Python 的 Spearman、中点边界、Bradley–Terry（含 Bootstrap CI）、分层 K 折与嵌套/重复嵌套交叉验证、配对 Bootstrap、Bootstrap 边界抽样、经验可靠性校准、维度相关/VIF/消融增量/概率校准、岭回归闭式解、Rasch 1PL（标准误/MNSQ/分离信度）、Mantel–Haenszel DIF、Krippendorff α、加权 Cohen κ、ICC(2,1) 自实现与合成数据自检；
@@ -43,7 +43,8 @@
 
 | 组件 | 用途 | 许可与合规提示 |
 |---|---|---|
-| `wordfreq`（可选安装） | 批量模式 `--use-wordfreq` 时读取英文词频 zipf 值 | 本仓库不分发其代码或数据，仅在用户本地环境运行时调用；请以 `wordfreq` 仓库当期许可声明为准，商业使用前自行核实其上游数据许可 |
+| `wordfreq`（可选安装） | 批量模式 `--use-wordfreq` 与词库构建时读取英文词频 zipf 值 | 本仓库不分发其代码或数据，仅在用户本地环境运行时调用；请以 `wordfreq` 仓库当期许可声明为准，商业使用前自行核实其上游数据许可 |
+| CMU Pronouncing Dictionary（经 `eng-to-ipa`，仅词库构建时使用） | 为 `cijie_lexicon.tsv` 生成 IPA 转写 `ipa` 与 `ipa_source=cmudict_ipa` | 本仓库不分发 CMUdict 原始文件，只保存生成的 IPA 事实转写并致谢 Carnegie Mellon University；构建工具 `eng-to-ipa` 不随包分发。商业分发前请复核 CMUdict 当期许可 |
 | 用户自有语料 | `cijie corpus` 估计词频 | 由用户自行确保语料来源合法（自著文本、授权文本或已进入公有领域的作品） |
 
 未安装上述组件时，算法仍可完整运行（降级为无词频模式）。

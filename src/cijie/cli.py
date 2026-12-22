@@ -42,7 +42,7 @@ from .diagnostics import (
     uncertainty_attribution,
 )
 from .irr import cohen_kappa, icc_2_1, krippendorff_alpha
-from .lexicon import load_anchor_lexicon, validate_lexicon_file
+from .lexicon import load_anchor_lexicon, validate_graded_lexicon, validate_lexicon_file
 from .profiles import PROFILES, get_profile, profile_names
 from .reliability import calibrate_reliability
 from .simulation import run_simulation_suite
@@ -697,6 +697,29 @@ def cmd_check_lexicon(args: argparse.Namespace) -> int:
     return 0 if result["ok"] else 1
 
 
+def cmd_check_graded_lexicon(args: argparse.Namespace) -> int:
+    result = validate_graded_lexicon(args.path)
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(f"分级词库检查：{result['file']}")
+        print(
+            f"  行数：{result.get('n_rows', 0)}，阶段分布：{result.get('stage_counts', {})}，"
+            f"置信度分布：{result.get('confidence_counts', {})}"
+        )
+        print(
+            f"  结果：{'通过' if result['ok'] else '未通过'}"
+            f"（错误 {len(result['errors'])}，警告 {len(result['warnings'])}）"
+        )
+        for e in result["errors"]:
+            print("  [错误] " + e)
+        for w in result["warnings"][:10]:
+            print("  [警告] " + w)
+        if len(result["warnings"]) > 10:
+            print(f"  ... 其余 {len(result['warnings']) - 10} 条警告省略")
+    return 0 if result["ok"] else 1
+
+
 def cmd_irr(args: argparse.Namespace) -> int:
     in_path = Path(args.input)
     if not in_path.exists():
@@ -1126,6 +1149,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("path")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_check_lexicon)
+
+    p = sub.add_parser("check-graded-lexicon", help="检查轻量分级词库（自动标注版）")
+    p.add_argument("path")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_check_graded_lexicon)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)

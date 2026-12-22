@@ -168,3 +168,116 @@ def validate_lexicon_file(path: str) -> Dict[str, object]:
         "errors": errors,
         "warnings": warnings,
     }
+
+
+GRADED_REQUIRED_COLUMNS = (
+    "word",
+    "ipa",
+    "pos",
+    "register",
+    "concreteness",
+    "opacity",
+    "zipf",
+    "stage_code",
+    "cji",
+    "confidence",
+    "evidence_ratio",
+    "source",
+    "review_status",
+)
+
+
+def validate_graded_lexicon(path: str) -> Dict[str, object]:
+    """检查轻量分级词库（自动标注版）的结构与取值范围。"""
+    file_path = Path(path)
+    errors: List[str] = []
+    warnings: List[str] = []
+    if not file_path.exists():
+        return {
+            "file": str(file_path),
+            "ok": False,
+            "errors": [f"文件不存在：{file_path}"],
+            "warnings": [],
+            "n_rows": 0,
+        }
+    with file_path.open("r", encoding="utf-8-sig", newline="") as fh:
+        reader = csv.DictReader(fh, delimiter="\t")
+        fieldnames = [f.strip() for f in (reader.fieldnames or [])]
+        missing = [c for c in GRADED_REQUIRED_COLUMNS if c not in fieldnames]
+        if missing:
+            errors.append(f"缺少列：{missing}")
+        raw_rows = list(reader)
+    valid_stages = {"S1", "S2", "S3", "S4", "S5", "S6"}
+    allowed_pos = {
+        "noun", "verb", "adj", "adv", "prep", "conj", "pron", "det",
+        "aux", "modal", "art", "num", "phrase", "idiom",
+    }
+    allowed_reg = {"everyday", "school", "formal", "academic", "daily", "core"}
+    seen: Dict[str, int] = {}
+    stage_counts: Dict[str, int] = {}
+    confidence_counts: Dict[str, int] = {}
+    for i, row in enumerate(raw_rows, start=2):
+        word = (row.get("word") or "").strip()
+        if not word:
+            errors.append(f"第 {i} 行 word 为空")
+            continue
+        if word in seen:
+            errors.append(f"第 {i} 行重复词条 {word!r}（首次出现在第 {seen[word]} 行）")
+        seen[word] = i
+        if not all(ch.isalpha() or ch in "' -" for ch in word):
+            errors.append(f"第 {i} 行 word 含非法字符：{word!r}")
+        stage = (row.get("stage_code") or "").strip().upper()
+        if stage not in valid_stages:
+            errors.append(f"第 {i} 行 stage_code 非法：{stage!r}")
+        else:
+            stage_counts[stage] = stage_counts.get(stage, 0) + 1
+        conf = (row.get("confidence") or "").strip()
+        if conf not in {"高", "中", "低"}:
+            errors.append(f"第 {i} 行 confidence 非法：{conf!r}")
+        else:
+            confidence_counts[conf] = confidence_counts.get(conf, 0) + 1
+        for col, lo, hi, allow_blank in (
+            ("concreteness", 1.0, 5.0, True),
+            ("opacity", 0.0, 1.0, True),
+            ("cji", 0.0, 100.0, False),
+            ("evidence_ratio", 0.0, 1.0, False),
+        ):
+            raw_val = (row.get(col) or "").strip()
+            if raw_val == "":
+                if not allow_blank:
+                    errors.append(f"第 {i} 行 {col} 为空")
+                continue
+            try:
+                val = float(raw_val)
+                if not (lo <= val <= hi):
+                    errors.append(f"第 {i} 行 {col} 越界：{val}")
+            except ValueError:
+                errors.append(f"第 {i} 行 {col} 不是数字")
+        try:
+            float((row.get("zipf") or "").strip())
+        except ValueError:
+            errors.append(f"第 {i} 行 zipf 不是数字")
+        pos = (row.get("pos") or "").strip().lower()
+        if pos and pos not in allowed_pos:
+            errors.append(f"第 {i} 行 pos 非法：{pos!r}")
+        reg = (row.get("register") or "").strip().lower()
+        if reg and reg not in allowed_reg:
+            errors.append(f"第 {i} 行 register 非法：{reg!r}")
+        if not (row.get("ipa") or "").strip():
+            warnings.append(f"第 {i} 行 ipa 为空")
+    if len(set(stage_counts.values())) > 1:
+        warnings.append(f"各阶样本数不均衡：{stage_counts}")
+    review_counts: Dict[str, int] = {}
+    for row in raw_rows:
+        status = (row.get("review_status") or "").strip()
+        review_counts[status] = review_counts.get(status, 0) + 1
+    return {
+        "file": str(file_path),
+        "ok": not errors,
+        "n_rows": len(raw_rows),
+        "stage_counts": stage_counts,
+        "confidence_counts": confidence_counts,
+        "review_counts": review_counts,
+        "errors": errors,
+        "warnings": warnings,
+    }

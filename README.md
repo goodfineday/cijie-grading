@@ -4,6 +4,8 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
+> **v1.5 新增**：原创轻量分级词库 v1——从自拟的 3,036 个候选词生成 `data/cijie_lexicon.tsv`（附 IPA、自动词性/语域/具象度、CGF-1.4 阶段、CJI、Monte Carlo 区间、校准阶别概率与复核状态），并新增 `python -m cijie check-graded-lexicon` 质检入口。词库为**自动辅助未复核版**（`review_status=auto_assisted_unreviewed`），不是人工词典，也不是教材同步词表；详见 [`docs/LEXICON.md`](docs/LEXICON.md)。
+
 > **v1.4 升级要点**：阶别概率校准产品化（`score/batch --calibrate-probabilities`，默认仍保留原始 MC 概率并同时输出 `stage_probability_raw`）；新增影子结构实验（去 M 五维、P/O 合并、四维核心均与完整六维在同一冻结边界下对比，不自动改默认模型）；新增不确定性来源分解（输入测量误差 vs 权重/λ，边界翻转率单独报告）；新增分组公平性诊断（阶段/词长/词频段）；新增外部验证工具包（匿名评分表生成、预注册模板、Rasch/IRR 导入样例）；补充 `CITATION.cff` / `CONTRIBUTING.md`，110 项测试与 v1.4 诊断报告。
 
 > **v1.3 升级要点**：用 150 词锚点经验校准代理测量可靠性（P 拼写 0.76、C 自动 0.46、X 自动 0.47，M 仍保守 0.40）；自动语域改为**保守弃权规则**（覆盖 62%、覆盖内准确率 69.9%，不再硬猜 100%）；不确定性支持传播 Bootstrap 边界；嵌套 CV 增配对 Bootstrap 与重复验证；新增维度相关/VIF/消融显著性诊断、阶段概率折外校准（Brier .393→.356、ECE .195→.080）、Rasch/DIF/BT/IRR 的蒙特卡洛自证；词表数据随包内置（异地 `cijie benchmark` 可用）；104 项测试与 v1.3 全量报告。
@@ -140,6 +142,7 @@ python -m cijie simulate --reps 20 --persons 80 --items 12
 # 6) 外部验证工具包与词表校验、演示
 python scripts/make_rating_sheets.py --input data/anchor_lexicon.tsv --out reports/external_kit --raters 3 --seed 42
 python -m cijie check-lexicon data/anchor_lexicon.tsv
+python -m cijie check-graded-lexicon data/cijie_lexicon.tsv
 python -m cijie demo
 python -m unittest discover -s tests
 PYTHONPATH=src python scripts/check_baseline.py
@@ -173,6 +176,20 @@ python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate 
 1. 词频：`pip install "wordfreq==3.1.1"` 后加 `--use-wordfreq`；或用自有合法语料 `python -m cijie corpus my_texts/*.txt --out freq.tsv` 生成自己的 `zipf` 列再合并进词表。
 2. 语义/语域：可批量补充 `pos / register / concreteness` 三列，或使用 `--auto-annotate`；也可只补充部分词、其余自动降级。
 3. IPA：有最好；没有则由拼写规则估计，输出中 `score_P` 仍可用但可靠性按经验校准折减为 0.76。
+
+## 分级词库 v1（轻量自动标注版）
+
+仓库内置一份**原创选词**的轻量分级词库：`data/cijie_lexicon.tsv`（3,036 词，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, pos, register, concreteness, opacity, zipf, stage_code, cji, cji_low, cji_high, stage_probability, confidence, evidence_ratio, review_status` 等。选词由项目自拟，未复制教材词表、词典释义、考纲或商业词库；IPA 由 CMUdict 经 `eng-to-ipa` 转写并致谢 CMU，词频仅用 `wordfreq==3.1.1` 数值特征。
+
+```powershell
+# 质检（列、重复、字符、阶段、置信度、数值范围）
+python -m cijie check-graded-lexicon data/cijie_lexicon.tsv --json
+
+# 用固定随机种子复现构建（需 pip install "wordfreq==3.1.1" eng-to-ipa）
+python scripts/build_lexicon.py --src-dir data/lexicon_src --out data/cijie_lexicon.tsv --summary reports/lexicon_v1/summary.json --samples 300 --seed 42
+```
+
+**重要边界**：这是自动辅助词库，不是精校词典。自动词性/语域/具象度存在误判，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布偏基础（S1–S3 占 88.6%，S6 仅 8 词）。完整字段、覆盖率、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
 
 ## 校准、验证与心理测量工具
 
@@ -268,22 +285,25 @@ cijie-grading/
 │   └── cli.py                   命令行工具
 ├── data/
 │   ├── anchor_lexicon.tsv       150 词原创锚点词表（开发/校准用）
-│   └── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2/v1.3/v1.4 复评）
+│   ├── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2–v1.4 复评）
+│   ├── cijie_lexicon.tsv        3,036 词原创轻量分级词库 v1（自动标注辅助版）
+│   └── lexicon_src/             原创候选词源（part1–part5.txt）
 ├── docs/
 │   ├── ALGORITHM.md             算法规范与公式（CGF-1.4）
+│   ├── LEXICON.md               分级词库 v1：字段、覆盖、已知局限与许可
 │   ├── CALIBRATION.md           校准、验证结果与误差分析
 │   ├── VALIDATION_PROTOCOL.md   外部评分者/学习者/DIF 验证协议
 │   ├── EXTERNAL_VALIDATION_KIT.md 外部盲评/Rasch 导入工具包说明
 │   ├── PREREGISTRATION_TEMPLATE.md 外部验证预注册模板
 │   └── COPYRIGHT.md             版权与合规白皮书
 ├── examples/                    原创示例文本、示例词表、评分/Rasch 模板
-├── tests/                       110 项单元测试（纯标准库）
+├── tests/                       115 项单元测试（纯标准库）
 └── .github/workflows/ci.yml     GitHub Actions（3.9/3.11/3.13：测试、基线、嵌套 CV、打包）
 ```
 
 ## 版权与合规
 
-- **算法、代码、规范、锚点词表、留出词表、例句与示例文本均为原创**；仓库不含任何教材词表/目录/课文/角色名、词典释义或考纲原文。
+- **算法、代码、规范、锚点词表、留出词表、分级词库选词、例句与示例文本均为原创**；仓库不含任何教材词表/目录/课文/角色名、词典释义或考纲原文。词库 IPA 由 CMU Pronouncing Dictionary 转写并致谢 CMU，词频仅用 `wordfreq` 数值特征。
 - 代码：MIT；文档与锚点/留出数据：CC BY-NC-SA 4.0；**商业授权请联系作者**。
 - 你输入词表的权利状态不因使用本算法而改变；请自行确保其来源合法。详见 [`docs/COPYRIGHT.md`](docs/COPYRIGHT.md)。
 
@@ -291,6 +311,7 @@ cijie-grading/
 
 - 一维分数无法穷尽多义词、词形变化、短语与习语；建议按 `lemma` + `sense` 分条打分。形态切分与拼写语音估计是启发式代理，可靠性已折减而非「精确测量」。
 - **自动标注模式只适合预标注与粗排**：锚点上精确命中 40.0%、留出集 45.0%，明显弱于人工标注模式；语域自动标注覆盖仅 62%，不应把它当成答案。
+- **分级词库 v1 是自动辅助未复核版**：`pos/register/concreteness` 为启发式候选，存在明显误判；`opacity` 留空弃权；全部词条 `auto_assisted_unreviewed`；S6 仅 8 词，不覆盖全学段或学术阅读。它适合作为可复现的预标注基础词库，不应未经人工复核直接作为权威词表发布。
 - **维度并非正交**：P–O 相关 0.849、C–X 相关 0.822，VIF 虽均 <5 但提示部分维度共享词长/语义方差；消融显示 M 在当前锚点无显著独立增量。
 - **默认仍保留原始阶段概率**：`estimate_uncertainty(..., calibrate_probabilities=True)` / `--calibrate-probabilities` 才输出锚点拟合的温度缩放+均匀混合校准概率（ECE 0.074）；默认参数来自作者锚点，高 stakes 决策前应在自有独立数据上重新拟合。
 - **不确定性区间只传播输入测量误差**（独立、正态、由可靠性近似）；可选传播 Bootstrap 边界，但不包含词频领域偏差、标签体系或模型结构偏差。

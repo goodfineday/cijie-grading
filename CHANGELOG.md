@@ -2,6 +2,26 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.5.0] — 2026-12-22
+
+### 新增
+
+- **原创轻量分级词库 v1**：`data/lexicon_src/part1.txt` … `part5.txt` 自拟候选词（3,036 个唯一小写英文词）→ `scripts/build_lexicon.py` 生成 `data/cijie_lexicon.tsv` 与 `reports/lexicon_v1/summary.json`；同步随包分发至 `src/cijie/data/cijie_lexicon.tsv`。字段含 IPA、词性、语域、具象度、zipf、阶段、CJI、Monte Carlo 区间、校准阶别概率、置信度、证据充分度与复核状态。选词完全原创，未引用教材/词典/大纲/商业词库。
+- **分级词库质检**：`lexicon.validate_graded_lexicon` 与 CLI `check-graded-lexicon <path> [--json]`，校验必需列、重复词、字符、阶段、置信度、数值范围、词性/语域合法值；同时报告阶段/置信度/复核状态分布与不均衡警告。
+- **文档**：新增 `docs/LEXICON.md`（规模、字段、覆盖率、已知局限、版权许可、复核路线）；`pyproject.toml` 新增 `lexicon` 可选依赖（`wordfreq==3.1.1`、`eng-to-ipa`）。
+- **测试**：`tests/test_v15.py` 新增 5 项，全套 110 → **115 项**。
+
+### 词库 v1 实测统计
+
+- 3,036 词；IPA 覆盖 100%；自动词性 87.1%、语域 68.0%、具象度 87.1%；opacity 留空弃权。
+- 阶段分布：S1 491 / S2 1,292 / S3 907 / S4 233 / S5 105 / S6 8；置信度：中 2,886、低 150、高 0。
+- 全部词条 `review_status=auto_assisted_unreviewed`，`source=original_curated_v1`。
+
+### 已知局限（词库 v1）
+
+- 自动词性/语域/具象度为启发式候选，存在误判（如短词被默认名词、部分动词/名词混淆）；尚未逐词人工复核或外部评分者验证。
+- 词库偏基础词，S6 仅 8 词；不是教材同步词表，也不是覆盖全学段的学术词库。
+
 ## [1.4.0] — 2026-12-22
 
 ### 新增
