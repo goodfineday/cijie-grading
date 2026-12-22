@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cijie-grading"
+version = "1.0.0"
+description = "词阶 CiJie：六维六阶词汇难度分级算法（零外部数据依赖、可解释、可校准）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "goodfineday" }]
+keywords = ["vocabulary", "word-difficulty", "grading", "lexical", "教育", "词汇分级"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+# 可选：用开源词频包 wordfreq 自动补充「频率与接触度」维度
+freq = ["wordfreq>=3.1"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+cijie = "cijie.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
