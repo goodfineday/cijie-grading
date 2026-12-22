@@ -1,10 +1,18 @@
-"""学段对齐层（Grade Alignment Index，GAI-1.0）。
+"""学段对齐层（Grade Alignment Index，GAI-1.2）。
 
 CGF-1.4 衡量「词本身有多难」；GAI 衡量「在中国学生的英语学习路径中，
 这个词更适合放到哪个学段」。GAI 不复制任何教材目录、课标词表或机构词表：
 它使用本项目原创的透明启发式，把 CGF 难度与可教性代理（词频、具象度、
-词长、语域、词性）合成为 0–100 的学段适配指数，再用**可配置配额**把词
-分配到 G1–G7。配额是为了得到可教学、数量可控的分段词表，而不是官方大纲。
+词长、语域、词性）合成为 0–100 的学段适配指数。
+
+v1.18 起：
+- 增加 `level`（L1–L7）绝对难度层，用固定 GAI 切点，不随词库扩容漂移；
+- G1/G2 从儿童适龄候选池（child_language.py）选词，避免把 access/beer
+  这类高频成人词推入低龄；
+- 内容敏感词单独用 content_flag 设“最低学段地板”，不再把所有敏感词
+  堆进 G7；
+- 旧版“固定配额切段”仍可通过显式传入 quotas 复现，用于兼容导出与测试；
+- 另提供小学/初中/高中/CET4/CET6 的累计上限预设，供词表导出使用。
 """
 
 from __future__ import annotations
@@ -12,11 +20,35 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
+from .child_language import child_pool, child_suitability
 from .l2_profile import zh_l2_load
 from .maturity import sensitivity_flag
+from .pos_review_v118 import LEMMA_OVERRIDES, POS_SECONDARY
 from .themes import theme_for_word
 
-FRAMEWORK = "GAI-1.1"
+FRAMEWORK = "GAI-1.2"
+
+# 绝对 GAI 切点（L1–L7）。由 v1.17 的 15,745 词分位边界冻结而来，
+# 目的是让同一词在词库扩容后仍保持稳定层级；G1/G2 另有儿童池约束。
+LEVEL_CUTS = (32.0, 37.0, 43.5, 50.0, 57.0, 68.0)
+LEVEL_LABELS = {
+    1: ("L1", "启蒙层", "Emergent"),
+    2: ("L2", "基础层", "Foundation"),
+    3: ("L3", "发展层", "Developing"),
+    4: ("L4", "进阶层", "Intermediate"),
+    5: ("L5", "拓展层", "Upper"),
+    6: ("L6", "学术层", "Academic"),
+    7: ("L7", "专业层", "Specialized"),
+}
+
+# 学段导出预设（累计上限；不是官方课标，只是产品可配置预设）
+SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
+    "primary_core": {"label": "小学核心（累计约 800）", "target": 800, "max_band": "G3", "exclude_flags": {"high", "medium"}},
+    "junior_core": {"label": "初中核心（累计约 1,800）", "target": 1800, "max_band": "G4", "exclude_flags": {"high", "medium"}},
+    "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G6", "exclude_flags": {"high"}},
+    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G6", "exclude_flags": set()},
+    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "exclude_flags": set()},
+}
 
 
 @dataclass(frozen=True)
@@ -28,15 +60,16 @@ class GradeBand:
     quota: int
 
 
-# 原创默认配额：合计 15,651，与基石词库当前规模一致；可按产品目标覆盖。
+# 原创默认配额：合计 15,753，与 v1.18 词库规模一致；可按产品目标覆盖。
+# 默认构建不再使用固定配额，而是绝对 level + 儿童池；配额仅用于兼容模式。
 GRADE_BANDS: Sequence[GradeBand] = (
     GradeBand("G1", "小学低段", "Primary Lower", "小学 1–2 年级", 400),
-    GradeBand("G2", "小学中段", "Primary Middle", "小学 3–4 年级", 800),
-    GradeBand("G3", "小学高段", "Primary Upper", "小学 5–6 年级", 1100),
+    GradeBand("G2", "小学中段", "Primary Middle", "小学 3–4 年级", 400),
+    GradeBand("G3", "小学高段", "Primary Upper", "小学 5–6 年级", 1500),
     GradeBand("G4", "初中", "Junior High", "初中 7–9 年级", 1800),
     GradeBand("G5", "高中", "Senior High", "高中 10–12 年级", 2400),
     GradeBand("G6", "大学基础", "College Core", "大学基础 / 四六级核心", 3500),
-    GradeBand("G7", "学术与专业拓展", "Academic & Specialized", "高阶 / 学术 / 专业拓展", 5745),
+    GradeBand("G7", "学术与专业拓展", "Academic & Specialized", "高阶 / 学术 / 专业拓展", 5753),
 )
 
 GRADE_BY_CODE: Dict[str, GradeBand] = {b.code: b for b in GRADE_BANDS}
@@ -158,21 +191,36 @@ def _quota_values(quotas: Optional[Any], n: int) -> List[int]:
     return values
 
 
-def assign_grade_bands(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None) -> List[Dict[str, Any]]:
-    """按 GAI 升序和配额把词条分配到 G1–G7（保留输入顺序返回）。
+def difficulty_level(gai: float) -> int:
+    """把 GAI 映射到稳定的 L1–L7 绝对难度层。"""
+    for idx, cut in enumerate(LEVEL_CUTS, start=1):
+        if gai < cut:
+            return idx
+    return 7
 
-    排序规则：内容敏感性（high/medium 后置）→ GAI 升序 → zipf 降序 → 单词升序。
-    高敏感词不会被删除，只是默认不进入低龄学段；教师可在自有产品中覆盖。
-    """
-    work = [dict(r) for r in rows]
-    if not work:
-        return []
+
+def content_band_floor(flag: str) -> int:
+    """内容敏感词的最低学段地板：high→G5，medium→G4；只是默认过滤。"""
+    f = (flag or "none").strip().lower()
+    if f == "high":
+        return 5
+    if f == "medium":
+        return 4
+    return 1
+
+
+def _set_band(r: Dict[str, Any], code: str, rank: int) -> None:
+    band = GRADE_BY_CODE[code]
+    r["grade_band"] = band.code
+    r["grade_band_zh"] = band.name_zh
+    r["grade_band_en"] = band.name_en
+    r["grade_span"] = band.span
+    r["grade_rank"] = rank
+
+
+def _assign_quota_bands(work: List[Dict[str, Any]], quotas: Optional[Any]) -> List[Dict[str, Any]]:
+    """旧版固定配额切段：仅用于显式 quotas 兼容模式与测试。"""
     n = len(work)
-    for r in work:
-        if "gai" not in r or str(r.get("gai", "")).strip() == "":
-            r["gai"] = f"{compute_gai(r)['gai']:.1f}"
-        if not r.get("content_flag"):
-            r["content_flag"] = sensitivity_flag(str(r.get("word", "")))
     values = _quota_values(quotas, n)
     order = sorted(
         range(n),
@@ -190,33 +238,109 @@ def assign_grade_bands(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] 
             band_idx += 1
         remaining = values[band_idx] if band_idx < len(GRADE_BANDS) - 1 else n - cursor
         take = min(remaining, n - cursor)
-        band = GRADE_BANDS[band_idx]
         for pos in range(cursor, cursor + take):
-            r = work[order[pos]]
-            r["grade_band"] = band.code
-            r["grade_band_zh"] = band.name_zh
-            r["grade_band_en"] = band.name_en
-            r["grade_span"] = band.span
-            r["grade_rank"] = pos + 1
+            _set_band(work[order[pos]], GRADE_BANDS[band_idx].code, pos + 1)
         cursor += take
         values[band_idx] = max(0, values[band_idx] - take)
         band_idx += 1
         if band_idx >= len(GRADE_BANDS) and cursor < n:
-            # 防御：把所有剩余词条放入最后一个学段
-            band = GRADE_BANDS[-1]
             for pos in range(cursor, n):
-                r = work[order[pos]]
-                r["grade_band"] = band.code
-                r["grade_band_zh"] = band.name_zh
-                r["grade_band_en"] = band.name_en
-                r["grade_span"] = band.span
-                r["grade_rank"] = pos + 1
+                _set_band(work[order[pos]], GRADE_BANDS[-1].code, pos + 1)
             break
     return work
 
 
+def _child_selection(work: List[Dict[str, Any]]) -> tuple[List[int], List[int]]:
+    """从儿童池中选 G1 400 / G2 至多 400；tier 3 通用高频词不进入低龄带。
+
+    低龄带宁缺毋滥：若儿童池不足，不把成人/抽象通用词补进 G1/G2，剩余词
+    交给 G3 及以上的绝对 level 层。
+    """
+    pool = child_pool(work)
+    by_word = {str(r.get("word", "")).lower(): i for i, r in enumerate(work)}
+    g1: List[int] = []
+    g2: List[int] = []
+    used: set[int] = set()
+    for cand in pool:
+        if int(cand.get("child_tier", 3)) >= 3:
+            continue
+        idx = by_word.get(str(cand.get("word", "")).lower())
+        if idx is None or idx in used:
+            continue
+        if len(g1) < 400:
+            g1.append(idx)
+            used.add(idx)
+        elif len(g2) < 400:
+            g2.append(idx)
+            used.add(idx)
+        else:
+            break
+    return g1, g2
+
+
+def assign_grade_bands(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None) -> List[Dict[str, Any]]:
+    """把词条分配到 G1–G7（保留输入顺序返回）。
+
+    默认模式（v1.18）：
+    - G1/G2：从儿童适龄池按 tier/儿童分/GAI 选 400/800 词；
+    - G3：剩余词中 level L1–L3 的衔接层；
+    - G4–G7：按绝对 GAI level，并应用内容敏感最低学段地板（medium→G4，high→G5）；
+    - 每个词同时有稳定 ``level``（L1–L7），不随词库扩容漂移。
+
+    显式传入 ``quotas`` 时保留旧版固定配额切段，仅用于兼容调用。
+    """
+    work = [dict(r) for r in rows]
+    if not work:
+        return []
+    for r in work:
+        if "gai" not in r or str(r.get("gai", "")).strip() == "":
+            r["gai"] = f"{compute_gai(r)['gai']:.1f}"
+        if not r.get("content_flag"):
+            r["content_flag"] = sensitivity_flag(str(r.get("word", "")))
+        level = difficulty_level(_float(r.get("gai"), 50.0) or 50.0)
+        r["level"] = f"L{level}"
+        r["level_label_zh"] = LEVEL_LABELS[level][1]
+        r["level_label_en"] = LEVEL_LABELS[level][2]
+
+    if quotas is not None:
+        return _assign_quota_bands(work, quotas)
+
+    g1_idx, g2_idx = _child_selection(work)
+    assigned: set[int] = set()
+    for rank, idx in enumerate(g1_idx, start=1):
+        _set_band(work[idx], "G1", rank)
+        assigned.add(idx)
+    for rank, idx in enumerate(g2_idx, start=1):
+        _set_band(work[idx], "G2", rank)
+        assigned.add(idx)
+
+    buckets: Dict[str, List[int]] = {b.code: [] for b in GRADE_BANDS}
+    for i, r in enumerate(work):
+        if i in assigned:
+            continue
+        lvl = difficulty_level(_float(r.get("gai"), 50.0) or 50.0)
+        band_idx = 3 if lvl <= 3 else lvl
+        band_idx = max(band_idx, content_band_floor(str(r.get("content_flag", "none"))))
+        band_idx = min(7, band_idx)
+        buckets[GRADE_BANDS[band_idx - 1].code].append(i)
+    for code in ("G3", "G4", "G5", "G6", "G7"):
+        items = buckets[code]
+        items.sort(
+            key=lambda i: (
+                difficulty_level(_float(work[i].get("gai"), 100.0) or 100.0),
+                -float(work[i].get("gai", 100.0)),
+                -(_float(work[i].get("zipf"), 0.0) or 0.0),
+                str(work[i].get("word", "")),
+            )
+        )
+        for rank, idx in enumerate(items, start=1):
+            _set_band(work[idx], code, rank)
+    return work
+
+
 def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None) -> List[Dict[str, Any]]:
-    """为词库行补充 GAI、学段、中文二语迁移负荷与主题标签。"""
+    """为词库行补充 GAI、学段、稳定 level、儿童适龄信息、lemma 与多词性。"""
+    all_words = {str(r.get("word", "")).strip().lower() for r in rows}
     enriched: List[Dict[str, Any]] = []
     for source in rows:
         r = dict(source)
@@ -229,20 +353,62 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
         r["l2_zh_load"] = f"{float(l2['zh_load']):.1f}"
         r["theme"] = theme_for_word(word)
         r["content_flag"] = sensitivity_flag(word)
-        # 词库中的每一行本身就是词元条目；不要把 headword 再盲目套用
-        # 规则词干化（否则 always→alway、abstemious→abstemiou 之类会被破坏）。
+        # 词库中的每一行本身就是词元条目；lemma_id 保留稳定 ID。
         r["lemma_id"] = word
+        # 独立 lemma 字段：只使用高置信映射，且目标词必须在词库中，避免误词干化。
+        lemma = LEMMA_OVERRIDES.get(word, word)
+        r["lemma"] = lemma if lemma in all_words else word
+        r["pos_secondary"] = POS_SECONDARY.get(word, "")
+        child = child_suitability(r)
+        r["child_eligible"] = "1" if child["eligible"] else "0"
+        r["child_tier"] = str(child["tier"])
+        r["child_score"] = f"{child['score']:.4f}"
+        r["child_reasons"] = ",".join(child["reasons"])
         enriched.append(r)
     return assign_grade_bands(enriched, quotas=quotas)
 
 
+def select_school_preset(
+    rows: Sequence[Mapping[str, Any]],
+    preset: str = "primary_core",
+) -> List[Dict[str, Any]]:
+    """按学段预设的累计上限选词；不复制任何官方词表，只按本库顺序截取。"""
+    key = (preset or "").strip().lower()
+    if key not in SCHOOL_PRESETS:
+        raise KeyError(f"未知学段预设：{preset!r}（可选：{', '.join(SCHOOL_PRESETS)}）")
+    cfg = SCHOOL_PRESETS[key]
+    target = int(cfg["target"])
+    max_band = str(cfg.get("max_band", "G7")).upper()
+    max_idx = BAND_ORDER.get(max_band, 7)
+    exclude = set(cfg.get("exclude_flags") or set())
+    order = {b.code: i for i, b in enumerate(GRADE_BANDS, start=1)}
+    eligible = [
+        dict(r) for r in rows
+        if order.get(str(r.get("grade_band", "")).strip().upper(), 99) <= max_idx
+        and str(r.get("content_flag", "none")).strip().lower() not in exclude
+    ]
+    eligible.sort(
+        key=lambda r: (
+            order.get(str(r.get("grade_band", "")).strip().upper(), 99),
+            int(str(r.get("grade_rank", "999999")).strip() or 999999) if str(r.get("grade_rank", "")).strip().isdigit() else 999999,
+            float(r.get("gai", 100.0) or 100.0),
+            str(r.get("word", "")),
+        )
+    )
+    return eligible[:target]
+
+
 def grade_summary(rows: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
     counts = {b.code: 0 for b in GRADE_BANDS}
+    level_counts = {f"L{i}": 0 for i in range(1, 8)}
     gai_values: List[float] = []
     for r in rows:
         code = str(r.get("grade_band", "")).strip()
         if code in counts:
             counts[code] += 1
+        lv = str(r.get("level", "")).strip()
+        if lv in level_counts:
+            level_counts[lv] += 1
         v = _float(r.get("gai"), None)
         if v is not None:
             gai_values.append(v)
@@ -257,6 +423,12 @@ def grade_summary(rows: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
         "default_quotas": dict(DEFAULT_GRADE_QUOTAS),
         "grade_counts": counts,
         "cumulative_counts": cumulative,
+        "level_counts": level_counts,
+        "level_cuts": list(LEVEL_CUTS),
+        "school_presets": {
+            k: {"label": v["label"], "target": v["target"], "max_band": v["max_band"]}
+            for k, v in SCHOOL_PRESETS.items()
+        },
         "gai_mean": round(sum(gai_values) / len(gai_values), 2) if gai_values else None,
         "gai_min": round(min(gai_values), 1) if gai_values else None,
         "gai_max": round(max(gai_values), 1) if gai_values else None,
@@ -264,7 +436,7 @@ def grade_summary(rows: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
             k: sum(1 for r in rows if str(r.get("content_flag", "none")) == k)
             for k in ("none", "medium", "high")
         },
-        "note": "G1–G7 是原创学段配额建议，不是任何官方课标或教材的官方对应；需用教师评定与学生数据校准。",
+        "note": "G1–G7 是原创学段适配带，不是任何官方课标或教材的官方对应；需用教师评定与学生数据校准。level 是绝对 GAI 难度层，稳定不随词库扩容漂移。",
     }
 
 

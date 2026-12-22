@@ -1,13 +1,13 @@
 """词阶 CiJie · 六维六阶词汇难度分级算法。
 
-整体框架 CiJie-2.1 = 核心测量层 CGF-1.4 + 学段对齐层 GAI-1.1 +
-学习资料生成层 CGM-1.1 + AI 模拟预验证层。核心六维公式保持冻结；
-v1.17 为词库深度审计与内容质量收口版本（数据/标注/核心内容更新，算法公式不变）。
+整体框架 CiJie-2.2 = 核心测量层 CGF-1.4 + 学段对齐层 GAI-1.2 +
+学习资料生成层 CGM-1.1 + AI 模拟预验证层。
+v1.18 为儿童适龄层、绝对难度层、全库词性/敏感词复核与学段预设版本。
 """
 
-__version__ = "1.17.0"
+__version__ = "1.18.0"
 __algorithm_version__ = "CGF-1.4"
-__framework_version__ = "CiJie-2.1"
+__framework_version__ = "CiJie-2.2"
 
 from .ai_validation import run_ai_validation
 from .core_content import CORE_ENTRIES, core_for_word

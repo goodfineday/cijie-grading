@@ -60,7 +60,7 @@ SOURCE_LEDGER = [
     {
         "id": "original_core_content",
         "used_in": "src/cijie/core_content.py, src/cijie/core_content_g1.py, src/cijie/core_content_g1_plus.py, src/cijie/senses_phrases.py, generated materials",
-        "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例；v1.17 共 678 条，G1 400 词释义与例句全部覆盖，并持续扩充核心层",
+        "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例；v1.18 共 1,100 条，G1 400 词与 G2 283 词的释义与例句全部覆盖，并持续扩充核心层",
         "license": CONTENT_LICENSE,
         "commercial_use": "allowed_with_attribution",
     },

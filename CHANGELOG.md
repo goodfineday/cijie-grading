@@ -2,6 +2,34 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.18.0] — 2026-12-23
+
+### 新增与修复（儿童适龄、全库词性纠错、敏感词派生匹配、稳定难度层与学段预设）
+
+- **儿童语义场层 CLS-1.0**：新增 `src/cijie/child_language.py`，含早阶核心词、儿童核心词、儿童主题、成人主题排除与显式成人概念排除。G1 400 词全部来自早阶/儿童核心池，补齐颜色、家庭、食物、动物、动作动词；`beer/access/debt/attack/battle/evil/career/market/region/growth` 不再进入 G1。G2 只从儿童池选词（本版 283 词），`child_tier=3` 通用高频词不再进入低龄带；儿童池不足时不兜底成人词。
+- **全库词性纠错**：新增 `src/cijie/pos_review_v118.py`，修复 `children/grandchildren/abdomen/oxygen` 等名词、`awful/naive/pious/edible/usable/viable/liable/stable/golden/barren` 等形容词、`waive/lament/shoot/kill/attack` 等动词及 `-en` 结尾伪动词；补 8 个新增基础词词性；新增 72 条 `pos_secondary` 与 31 条高置信 `lemma` 映射（仅当目标词在词库内）。`autolabel.py` 将 `POS_FIXES` 置于 `CORE_G1_POS` 之前。
+- **敏感词与派生匹配**：重写 `maturity.py`，存量 high/medium 词扩充并加入屈折/派生词干匹配；`cigarettes/smoking/killers/deaths/guns/wars/drugs` 等可识别；G1/G2 全部 `content_flag=none`。新增最低学段地板：medium→G4、high→G5，不再把所有敏感词堆入 G7。
+- **GAI-1.2 稳定难度层**：固定 `LEVEL_CUTS=(32.0,37.0,43.5,50.0,57.0,68.0)` 生成 L1–L7 绝对层；新增 `select_school_preset()` 与 `SCHOOL_PRESETS`（primary 800 / junior 1800 / senior 3500 / CET4 4500 / CET6 6000）；新增 CLI `school-presets` 并导出 `reports/v1.18/school_presets/` 五套 TSV。旧固定配额模式保留为 `quotas=` 兼容入口。
+- **词库扩至 15,753 词**：`part39.txt` 补 `cent/eraser/glasses/grandma/noodles/rainy/snowy/windy`。
+- **原创核心内容扩至 1,100 条**：新增 `core_content_g1_v118.py`（197 条）与 `core_content_g2_v118.py`（217 条）；G1 400/400、G2 283/283 全部拥有原创中文释义与原创英文例句；其余为种子层，缺词不编造释义。
+- **审计、验证与发布**：`audit_lexicon_deep.py` 增加 G1 敏感词/词性探针、`pos_review`、`levels`、`child_bands_eligible`；重跑 AI 模拟教师盲评与学生试测（`reports/v1.18/ai_validation/`，`synthetic_ai_validation` 标签）；重跑真实 L2 AoA 外部效标（`reports/v1.18/external_aoa/`）；新增 `tests/test_v22.py`，181 项测试通过；`pyproject.toml`、`CITATION.cff`、README、来源台账同步。
+
+### 实测变化
+
+- 词库 15,753 词；G1 400 / G2 283 / G3 1,874 / G4 1,873 / G5 2,743 / G6 3,257 / G7 5,323；L1 456 / L2 933 / L3 1,057 / L4 1,983 / L5 2,735 / L6 3,264 / L7 5,325。
+- 覆盖率：IPA 100%、词性 95.09%、语域 49.71%、具象度 94.82%、主题非 general 27.47%；内容标记 none 15,672 / medium 42 / high 39。
+- G1 400/400、G2 283/283 原创释义与例句全覆盖；G3 种子覆盖 22.0%。
+- 外部效标：匹配 1,743/1,835（94.99%）；CJI vs L2 AoA Spearman 0.4666（95% CI 0.4268–0.5041），GAI 0.4734；方向自检 −0.8243。
+- AI 模拟验证（非真人）：教师盲评 α 0.8324、ICC 0.8765、相邻学段命中 96.29%；学生试测 42 题 × 210 人收敛，Rasch 难度 vs CJI Spearman 0.9335。
+
+### 已知边界
+
+- 词库仍是自动辅助预标注版：POS 95.09%（773 词空值，主要是高阶词）、语域 49.71%、具象度 94.82%；G1/G2 已做规则化与儿童池专项治理，但不等同于 15,753 词逐词人工词典审校。
+- G3–G7 绝大多数词仍无原创释义/例句（G3 22.0%，G4–G7 接近 0），不编造释义；后续可按同一格式扩充或由教师按合法来源补充。
+- AI 模拟教师/学生为合成数据，不是真人外部效度；外部效标仍只是与 L2 AoA 的中等相关（0.4666），不是课程效度或考试难度。
+- 115 个多主重音词、Misaki 与自研规则音标未逐词母语者听审；G2 283 词中仍可能有个别偏成人或抽象的边缘词，需真实教师复核。
+- “零法律风险”不能由工程审计担保：许可链已尽量清晰（无 GPL/AGPL/NC/SA，未分发第三方原始词典/数据，保留署名），正式商发前仍需律师复核第三方许可原文。
+
 ## [1.17.0] — 2026-12-22
 
 ### 新增与修复（词库深审、G1 词性复核、词形还原收口；CGF-1.4 / GAI-1.1 公式不变）

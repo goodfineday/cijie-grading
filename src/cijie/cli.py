@@ -45,7 +45,7 @@ from .diagnostics import (
     uncertainty_attribution,
 )
 from .grade_alignment import enrich_rows as enrich_grade_rows
-from .grade_alignment import grade_summary
+from .grade_alignment import grade_summary, select_school_preset, SCHOOL_PRESETS
 from .irr import cohen_kappa, icc_2_1, krippendorff_alpha
 from .lexicon import load_anchor_lexicon, validate_graded_lexicon, validate_lexicon_file
 from .materials import select_rows as select_material_rows
@@ -1045,7 +1045,8 @@ def cmd_grade_map(args: argparse.Namespace) -> int:
     extra = [
         "gai", "gai_ease", "gai_missing", "grade_band", "grade_band_zh",
         "grade_band_en", "grade_span", "grade_rank", "l2_zh_load", "theme",
-        "content_flag", "lemma_id",
+        "content_flag", "lemma_id", "level", "level_label_zh", "level_label_en",
+        "lemma", "pos_secondary", "child_eligible", "child_tier", "child_score",
     ]
     fieldnames = existing + [c for c in extra if c not in existing]
     out_path = Path(args.out)
@@ -1070,6 +1071,37 @@ def cmd_grade_map(args: argparse.Namespace) -> int:
         print(f"GAI 范围：{summary['gai_min']}–{summary['gai_max']}（均值 {summary['gai_mean']}）")
         if args.summary:
             print(f"摘要：{args.summary}")
+    return 0
+
+
+def cmd_school_presets(args: argparse.Namespace) -> int:
+    try:
+        rows = load_lexicon_rows(args.input)
+        names = [args.preset] if args.preset else list(SCHOOL_PRESETS)
+        out_dir = Path(args.out_dir)
+        out_dir.mkdir(parents=True, exist_ok=True)
+        summary = {}
+        for name in names:
+            if name not in SCHOOL_PRESETS:
+                print(f"错误：未知学段预设 {name!r}", file=sys.stderr)
+                return 2
+            selected = select_school_preset(rows, name)
+            path = out_dir / f"{name}.tsv"
+            if selected:
+                with path.open("w", encoding="utf-8-sig", newline="") as fh:
+                    writer = csv.DictWriter(fh, fieldnames=list(selected[0].keys()), delimiter="\t")
+                    writer.writeheader()
+                    writer.writerows(selected)
+            summary[name] = {
+                "label": SCHOOL_PRESETS[name]["label"],
+                "target": SCHOOL_PRESETS[name]["target"],
+                "selected": len(selected),
+                "file": str(path),
+            }
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    print(json.dumps(summary, ensure_ascii=False, indent=2))
     return 0
 
 
@@ -1429,6 +1461,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--summary", help="输出 GAI 摘要 JSON")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_grade_map)
+
+    p = sub.add_parser("school-presets", help="按小学/初中/高中/CET 累计上限导出学段词表预设")
+    p.add_argument("--input", default="data/cijie_lexicon.tsv", help="已分级词库 TSV")
+    p.add_argument("--preset", help="单个预设名；省略则导出全部", choices=list(SCHOOL_PRESETS))
+    p.add_argument("--out-dir", default="reports/v1.18/school_presets", help="输出目录")
+    p.set_defaults(func=cmd_school_presets)
 
     p = sub.add_parser("make-materials", help="生成原创词卡、练习纸、答案页与 manifest")
     p.add_argument("--input", default="data/cijie_lexicon.tsv", help="已分级词库 TSV（建议含 GAI 列）")

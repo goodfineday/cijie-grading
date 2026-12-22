@@ -27,7 +27,10 @@ class TestCoreContentV116(unittest.TestCase):
         self.assertEqual(len(g1), 400)
         missing = sorted(w for w in g1 if core_for_word(w) is None)
         self.assertEqual(missing, [])
-        self.assertEqual(len(CORE_ENTRIES), 678)
+        self.assertEqual(len(CORE_ENTRIES), 1100)
+        g2 = {r["word"] for r in rows if r["grade_band"] == "G2"}
+        self.assertGreaterEqual(len(g2), 250)
+        self.assertEqual(sorted(w for w in g2 if core_for_word(w) is None), [])
 
     def test_core_entries_original_fields(self):
         for entry in CORE_ENTRIES:

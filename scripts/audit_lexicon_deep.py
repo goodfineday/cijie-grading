@@ -22,6 +22,7 @@ from typing import Iterable
 from cijie.core_content import CORE_BY_WORD
 from cijie.lemmatize import candidate_lemmas, lemma_form
 from cijie.pos_core_g1 import CORE_G1_POS
+from cijie.pos_review_v118 import POS_FIXES
 
 IRREGULAR_PROBES = """
 went gone goes took taken came saw seen said got gotten gave given found thought told
@@ -81,9 +82,40 @@ def main() -> int:
     g1_rows = [r for r in rows if r.get("grade_band") == "G1"]
     g1_missing_core = sorted(r["word"] for r in g1_rows if r["word"] not in CORE_BY_WORD)
     g1_pos_mismatch = sorted(
-        r["word"] for r in g1_rows if r.get("pos", "") != CORE_G1_POS.get(r["word"])
+        r["word"]
+        for r in g1_rows
+        if r["word"] in CORE_G1_POS and r["word"] not in POS_FIXES
+        and r.get("pos", "") != CORE_G1_POS.get(r["word"])
     )
-    g1_unmapped = sorted(r["word"] for r in g1_rows if r["word"] not in CORE_G1_POS)
+    g1_unmapped = sorted(r["word"] for r in g1_rows if not r.get("pos", "").strip())
+    g1_flagged = sorted(
+        r["word"]
+        for r in g1_rows
+        if str(r.get("content_flag", "none")).strip().lower() in {"high", "medium"}
+    )
+    pos_probes = {
+        "children": "noun", "grandchildren": "noun", "moment": "noun", "awful": "adj",
+        "naive": "adj", "waive": "verb", "pious": "adj", "lily": "noun",
+        "edible": "adj", "usable": "adj", "viable": "adj", "liable": "adj",
+        "stable": "adj", "abdomen": "noun", "oxygen": "noun", "golden": "adj",
+    }
+    by_word = {r["word"]: r for r in rows}
+    pos_probe_failures = [
+        {"word": w, "expected": p, "actual": by_word.get(w, {}).get("pos", "")}
+        for w, p in pos_probes.items()
+        if w in by_word and by_word[w].get("pos", "") != p
+    ]
+    en_verb_offpos = sorted(
+        r["word"] for r in rows
+        if r["word"].endswith("en") and r.get("pos") == "verb"
+        and r["word"] in {
+            "abdomen", "acumen", "allergen", "androgen", "antigen", "bracken",
+            "canteen", "carcinogen", "children", "collagen", "denizen", "estrogen",
+            "glycogen", "grandchildren", "hydrogen", "kindergarten", "kitten",
+            "lichen", "linden", "mangosteen", "mitten", "nitrogen", "oxygen",
+            "pathogen", "pigpen", "pollen", "specimen", "stamen", "warden",
+        }
+    )
 
     lemma_failures: list[dict[str, str]] = []
     for token in IRREGULAR_PROBES:
@@ -128,6 +160,16 @@ def main() -> int:
             "missing_core_content": g1_missing_core,
             "pos_mismatch": g1_pos_mismatch,
             "pos_unmapped": g1_unmapped,
+            "flagged_content_words": g1_flagged,
+        },
+        "pos_review": {
+            "known_probe_failures": pos_probe_failures,
+            "en_suffix_false_verbs": en_verb_offpos,
+            "pos_secondary_filled": sum(1 for r in rows if str(r.get("pos_secondary", "")).strip()),
+        },
+        "levels": {
+            "level_counts": dict(Counter(r.get("level", "") for r in rows)),
+            "child_eligible": sum(1 for r in rows if str(r.get("child_eligible", "")) == "1"),
         },
         "metadata": {
             "pos_blank_count": len(pos_blank),

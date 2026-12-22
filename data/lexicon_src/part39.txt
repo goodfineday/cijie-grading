@@ -1,0 +1,9 @@
+# v1.18 基础词补缺：货币、家庭、眼镜、文具、面食与天气
+cent
+eraser
+glasses
+grandma
+noodles
+rainy
+snowy
+windy

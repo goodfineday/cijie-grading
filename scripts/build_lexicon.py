@@ -78,6 +78,15 @@ COLUMNS = [
     "lemma_id",
     "syllable_count",
     "phoneme_count",
+    "level",
+    "level_label_zh",
+    "level_label_en",
+    "lemma",
+    "pos_secondary",
+    "child_eligible",
+    "child_tier",
+    "child_score",
+    "child_reasons",
 ]
 
 
@@ -371,6 +380,13 @@ def build_lexicon(
         "grade_framework": g_summary["framework"],
         "grade_counts": g_summary["grade_counts"],
         "cumulative_grade_counts": g_summary["cumulative_counts"],
+        "level_counts": g_summary.get("level_counts"),
+        "level_cuts": g_summary.get("level_cuts"),
+        "school_presets": g_summary.get("school_presets"),
+        "child_pool_eligible": sum(1 for r in rows if str(r.get("child_eligible")) == "1"),
+        "child_bands_eligible": sum(1 for r in rows if str(r.get("child_eligible")) == "1" and str(r.get("child_tier")) in {"0", "1", "2"}),
+        "pos_secondary_filled": sum(1 for r in rows if str(r.get("pos_secondary", "")).strip()),
+        "lemma_linked": sum(1 for r in rows if str(r.get("lemma", "")) and str(r.get("lemma")) != str(r.get("word"))),
         "gai_mean": g_summary["gai_mean"],
         "gai_min": g_summary["gai_min"],
         "gai_max": g_summary["gai_max"],
@@ -378,7 +394,7 @@ def build_lexicon(
         "theme_counts": theme_counts([r["word"] for r in rows]),
         "content_flags": g_summary.get("content_flags"),
         "core_content": content_seed_summary(rows),
-        "grade_quota_note": "G1–G7 为原创默认学段配额建议，不是任何官方课标或教材的官方对应；可用 grade-map --quotas 自定义。",
+        "grade_quota_note": "G1–G7 为原创学段适配带（G1/G2 儿童池 + L1–L7 绝对 GAI 层 + 内容敏感最低学段地板），不是任何官方课标或教材的官方对应；可用 school-presets 导出累计上限。",
         "data_license": f"{CONTENT_LICENSE} (original word list, annotations, templates; commercial use permitted with attribution; third-party components remain under their own terms)",
     }
     return rows, summary

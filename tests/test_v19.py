@@ -85,7 +85,7 @@ class TestGradeAlignment(unittest.TestCase):
 
     def test_default_quotas_match_declared_total(self):
         self.assertEqual(len(GRADE_BANDS), 7)
-        self.assertEqual(sum(DEFAULT_GRADE_QUOTAS.values()), 15745)
+        self.assertEqual(sum(DEFAULT_GRADE_QUOTAS.values()), 15753)
 
 
 class TestL2Profile(unittest.TestCase):
@@ -170,7 +170,7 @@ class TestCliAndProvenance(unittest.TestCase):
             code, out, _ = run_cli("grade-map", "--input", str(inp), "--out", str(aligned), "--summary", str(summary), "--json")
             self.assertEqual(code, 0)
             data = json.loads(out)
-            self.assertEqual(data["framework"], "GAI-1.1")
+            self.assertEqual(data["framework"], "GAI-1.2")
             self.assertEqual(data["n_words"], 2)
             code, _, _ = run_cli("make-materials", "--input", str(aligned), "--out", str(Path(td) / "mat"), "--band", "G1", "--limit", "2", "--json")
             self.assertEqual(code, 0)
@@ -179,7 +179,7 @@ class TestCliAndProvenance(unittest.TestCase):
         report = audit_lexicon(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertTrue(report["ok"])
         self.assertEqual(report["content_license"], CONTENT_LICENSE)
-        self.assertEqual(report["n_rows"], 15745)
+        self.assertEqual(report["n_rows"], 15753)
         self.assertIn("grade_counts", report)
         self.assertFalse(any("espeak_ng_ipa" in w for w in report["warnings"]))
         self.assertIn("misaki_lexicon_ipa", report["ipa_sources"])
