@@ -1,0 +1,139 @@
+"""校准工具：斯皮尔曼相关、锚点阈值校准、Bradley–Terry 成对比较。
+
+这些函数不依赖 numpy，全部用纯 Python 实现，便于在教育场景的小设备上运行。
+"""
+
+from __future__ import annotations
+
+import math
+from collections import defaultdict
+from typing import Dict, Iterable, List, Mapping, Sequence, Tuple
+
+
+def _average_ranks(values: Sequence[float]) -> List[float]:
+    """对数值求平均秩（并列取平均），返回与输入等长的秩列表。"""
+    order = sorted(range(len(values)), key=lambda i: values[i])
+    ranks = [0.0] * len(values)
+    i = 0
+    while i < len(order):
+        j = i
+        while j + 1 < len(order) and values[order[j + 1]] == values[order[i]]:
+            j += 1
+        avg = (i + j) / 2.0 + 1.0
+        for k in range(i, j + 1):
+            ranks[order[k]] = avg
+        i = j + 1
+    return ranks
+
+
+def pearson(xs: Sequence[float], ys: Sequence[float]) -> float:
+    n = len(xs)
+    if n != len(ys) or n < 2:
+        raise ValueError("pearson 需要等长且至少 2 个样本")
+    mx = sum(xs) / n
+    my = sum(ys) / n
+    num = sum((x - mx) * (y - my) for x, y in zip(xs, ys))
+    dx = math.sqrt(sum((x - mx) ** 2 for x in xs))
+    dy = math.sqrt(sum((y - my) ** 2 for y in ys))
+    if dx == 0 or dy == 0:
+        return 0.0
+    return num / (dx * dy)
+
+
+def spearman(xs: Sequence[float], ys: Sequence[float]) -> float:
+    """Spearman 等级相关（对并列值做平均秩处理）。"""
+    return pearson(_average_ranks(list(xs)), _average_ranks(list(ys)))
+
+
+def median(values: Sequence[float]) -> float:
+    xs = sorted(float(v) for v in values)
+    n = len(xs)
+    if n == 0:
+        raise ValueError("空列表没有中位数")
+    mid = n // 2
+    if n % 2 == 1:
+        return xs[mid]
+    return (xs[mid - 1] + xs[mid]) / 2.0
+
+
+def midpoint_boundaries(
+    scores_by_stage: Mapping[int, Sequence[float]],
+) -> List[float]:
+    """「相邻阶中位数中点」规则：b_k = (median_k + median_{k+1}) / 2。
+
+    返回 k=1..5 的五个边界（保留 1 位小数）。
+    """
+    levels = sorted(scores_by_stage)
+    if levels != [1, 2, 3, 4, 5, 6]:
+        raise ValueError(f"需要 1~6 六个阶段，实际为 {levels}")
+    meds = {lv: median(scores_by_stage[lv]) for lv in levels}
+    return [round((meds[k] + meds[k + 1]) / 2.0, 1) for k in range(1, 6)]
+
+
+def classify_with_boundaries(score: float, boundaries: Sequence[float]) -> int:
+    level = 1
+    for b in boundaries:
+        if score >= b:
+            level += 1
+        else:
+            break
+    return min(6, level)
+
+
+def fit_bradley_terry(
+    pairs: Iterable[Tuple[str, str]],
+    max_iter: int = 500,
+    tol: float = 1e-10,
+) -> Dict[str, float]:
+    """用 MM（Zermelo）迭代拟合 Bradley–Terry 模型。
+
+    参数:
+        pairs: (胜者, 负者) 序列。在本项目里「胜者」= 人工判断为更难的词。
+    返回:
+        {词: 相对难度强度 π}，几何均值归一化为 1；比值 π_a/π_b 即 a 比 b 更难的胜算比。
+    """
+    wins: Dict[str, float] = defaultdict(float)
+    games: Dict[Tuple[str, str], int] = defaultdict(int)
+    players = set()
+    for winner, loser in pairs:
+        if winner == loser:
+            continue
+        wins[winner] += 1.0
+        games[(winner, loser)] += 1
+        games[(loser, winner)] += 1
+        players.add(winner)
+        players.add(loser)
+    if not players:
+        raise ValueError("没有有效的成对比较记录")
+
+    # 伪计数，避免全胜/全负选手发散
+    for p in players:
+        wins[p] += 0.5
+    pi: Dict[str, float] = {p: 1.0 for p in players}
+    for _ in range(max_iter):
+        new: Dict[str, float] = {}
+        for p in players:
+            denom = 0.0
+            for q in players:
+                if q == p:
+                    continue
+                n_pq = games.get((p, q), 0)
+                if n_pq:
+                    denom += n_pq / (pi[p] + pi[q])
+            new[p] = wins[p] / denom if denom > 0 else pi[p] * 10.0
+        # 几何均值归一化
+        log_mean = sum(math.log(v) for v in new.values()) / len(new)
+        scale = math.exp(log_mean)
+        new = {p: v / scale for p, v in new.items()}
+        diff = max(abs(math.log(new[p] / pi[p])) for p in players)
+        pi = new
+        if diff < tol:
+            break
+    return pi
+
+
+def bradley_terry_abilities(pi: Mapping[str, float]) -> Dict[str, float]:
+    """把强度转换为 log 尺度能力值（中心化）。"""
+    logs = {p: math.log(v) for p, v in pi.items()}
+    mean = sum(logs.values()) / len(logs)
+    return {p: v - mean for p, v in logs.items()}
