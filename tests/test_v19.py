@@ -181,7 +181,8 @@ class TestCliAndProvenance(unittest.TestCase):
         self.assertEqual(report["content_license"], CONTENT_LICENSE)
         self.assertEqual(report["n_rows"], 15312)
         self.assertIn("grade_counts", report)
-        self.assertTrue(any("espeak_ng_ipa" in w for w in report["warnings"]))
+        self.assertFalse(any("espeak_ng_ipa" in w for w in report["warnings"]))
+        self.assertIn("misaki_lexicon_ipa", report["ipa_sources"])
 
 
 if __name__ == "__main__":

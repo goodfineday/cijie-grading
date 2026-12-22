@@ -23,6 +23,7 @@ COLUMNS = [
     "register",
     "concreteness",
     "stage_code",
+    "grade_band",
     "cji",
     "confidence",
     "evidence_ratio",
@@ -36,10 +37,18 @@ def main() -> int:
     ap.add_argument("--input", default="data/cijie_lexicon.tsv")
     ap.add_argument("--out", default="reports/lexicon_v1/review_queue.tsv")
     ap.add_argument("--limit", type=int, default=800)
+    ap.add_argument(
+        "--grade-bands",
+        help="只导出指定学段，如 G1,G2,G3,G4（用于小学低段到初中的定向复核队列）",
+    )
     args = ap.parse_args()
 
     with Path(args.input).open("r", encoding="utf-8-sig", newline="") as fh:
         rows = list(csv.DictReader(fh, delimiter="\t"))
+    wanted = None
+    if args.grade_bands:
+        wanted = {g.strip().upper() for g in args.grade_bands.split(",") if g.strip()}
+        rows = [r for r in rows if (r.get("grade_band") or "").strip().upper() in wanted]
     ranked = []
     for row in rows:
         info = review_priority(row)
@@ -61,6 +70,7 @@ def main() -> int:
                     "register": row["register"],
                     "concreteness": row["concreteness"],
                     "stage_code": row["stage_code"],
+                    "grade_band": row.get("grade_band", ""),
                     "cji": row["cji"],
                     "confidence": row["confidence"],
                     "evidence_ratio": row["evidence_ratio"],

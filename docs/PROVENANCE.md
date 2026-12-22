@@ -1,55 +1,73 @@
-# 词阶 CiJie 来源台账与商业合规说明
+# 词阶 CiJie 来源台账与商业合规说明（v1.16）
 
-> 结论先行：**原创算法、选词、标注、学段配额与学习资料模板归作者所有，采用可商用的 CiJie Original Content License 1.0；商业小程序可以使用。** 但第三方工具生成的音标、词频和未复核标注仍需按本页逐项确认，不能把“算法原创”误当成“所有字段已经法律审查”。
+> 结论先行：**算法、选词、标注、学段配额、原创释义/例句/短文/对话/听力脚本归作者所有，采用可商用的 CiJie Original Content License 1.0；代码为 MIT。商业小程序可以使用。** 但这不构成法律意见：第三方词典/词频/外部常模仍受各自许可约束，未人工复核的自动标注也仍是“预标注”。
 
 ## 1. 来源矩阵
 
 | 内容 | 位置/字段 | 来源 | 许可/状态 | 商业使用提示 |
 |---|---|---|---|---|
-| 六维算法、GAI、CGM 模板 | `src/cijie/**`、`docs/**` | 本项目原创 | 代码 MIT；文档 `CiJie-Original-Content-1.0` | 可商用；保留版权与署名 |
+| 六维算法、GAI、CGM、G2P 规则 | `src/cijie/**`、`docs/**` | 本项目原创 | 代码 MIT；文档/内容是 `CiJie-Original-Content-1.0` | 可商用；保留版权与署名 |
 | 选词与词库编排 | `data/lexicon_src/**`、`data/cijie_lexicon.tsv` | 本项目原创候选与整理 | `CiJie-Original-Content-1.0` | 可商用；不复制教材/词典/考纲词表 |
-| 锚点/留出集 | `data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv` | 本项目原创 | `CiJie-Original-Content-1.0` | 可商用；建议保留引文 |
+| 锚点/留出集 | `data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv` | 本项目原创 | `CiJie-Original-Content-1.0` | 可商用 |
 | 学段配额 G1–G7 | `grade_alignment.py` | 本项目原创默认配额 | `CiJie-Original-Content-1.0` | 是“建议配额”，不是官方大纲 |
-| 学习资料模板 | `materials.py` 生成的词卡/练习纸/答案页 | 本项目原创 | `CiJie-Original-Content-1.0` | 可商用；不复制教材练习/课文 |
+| 原创核心内容 | `core_content.py`、`core_content_g1.py`、`senses_phrases.py`、`data/cijie_core_content.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 501 词原创中文释义+例句；G1 400/400 全覆盖 |
+| 原创分级短文/对话/听力脚本 | `passages.py`、`reports/v1.16/passages/**` | 本项目独立创作 | `CiJie-Original-Content-1.0` | 18 篇 G1–G6 文本；不对应任何教材单元/课文 |
 | CMUdict IPA | `ipa_source=cmudict_ipa` / `cmudict_spelling_variant` | CMU Pronouncing Dictionary（构建时经 `eng-to-ipa`） | CMUdict 通知条款；仓库不分发原始词典 | 保留 Carnegie Mellon University 致谢并复核当期条款 |
-| eSpeak NG IPA | `ipa_source=espeak_ng_ipa`（1,104 词） | `piper-tts` 内置 eSpeak NG 音素化器（仅构建时） | eSpeak NG 为 GPL 系工具；仓库不分发其代码/语音数据，只保存音素串 | 商用发布前复核“工具输出”条款；建议逐步人工听审或替换高风险词 |
+| Misaki IPA 参考 | `ipa_source=misaki_lexicon_ipa`（1,054 词） | Misaki 英语 gold/silver 发音词典（Apache-2.0，仅构建时读取） | Apache-2.0；仓库不分发原始词典，仅保存音素串 | 保留上游 NOTICE；按 Apache-2.0 条款复核 |
+| 自研规则 IPA | `ipa_source=cijie_morph_ipa` / `cijie_rule_ipa` | 本项目拼写变体、词缀组合、复合词与手写标准 IPA 规则 | `CiJie-Original-Content-1.0` | 可商用；仍建议对低资源词人工抽审 |
 | wordfreq zipf | `zipf` 字段 | `wordfreq==3.1.1`（仅构建时读取数值） | Apache-2.0 上游条款；仓库不分发包与语料 | 保留通知并按上游条款复核 |
-| 用户输入词表 | `cijie batch/grade-map/make-materials` 输入 | 用户提供 | 由用户自行确保权利 | 算法只计算，不改变输入权属 |
+| 外部效标常模 | `reports/v1.16/external_aoa_validation.json` | Wang & Chen (2020), Frontiers in Psychology 11:554785, DOI 10.3389/fpsyg.2020.554785 | CC BY 4.0；仓库不分发原始补充数据，只保留聚合统计与署名 | 可商用；保留完整引用与许可证声明 |
+| 用户输入词表 | `batch/grade-map/make-materials` 输入 | 用户提供 | 由用户自行确保权利 | 算法只计算，不改变输入权属 |
 
-## 2. 为什么“词库可商用”不等于“可以不再复核”
+## 2. eSpeak 许可边界已从数据层移除
 
-- **许可层面**：原创内容已改为可商用许可，不再有 CC BY-NC-SA 的非商业限制；作者自己的小程序可直接使用。
-- **事实层面**：15,000 词仍是 `auto_assisted_unreviewed`，312 个高阶词是 `curated_overrides_unreviewed`；1,104 个 eSpeak 音标是机器 G2P。许可是“授权”，不是“内容准确率保证”。
-- **发布层面**：小程序/出版物面向用户时，建议把 `review_status` 与 `ipa_source` 留在后台/说明页；核心词表按 `review_queue.tsv` 做人工抽审，尤其是儿童启蒙内容。
+v1.16 不再使用 `piper-tts`/eSpeak NG。原 1,104 个 `espeak_ng_ipa` 词已按以下顺序重建：
 
-## 3. 第三方署名文本（可直接放入 About / 版权页）
+1. Misaki gold/silver 词典命中 1,054 词（`misaki_lexicon_ipa`）；
+2. 英式拼写变体、派生前缀/后缀、复合词由本项目 `cijie.g2p` 规则组合 43 词（`cijie_morph_ipa`）；
+3. 少量极端拼写用手写标准 IPA 例外表 7 词（`cijie_rule_ipa`）。
+
+当前 `ipa_source` 中 eSpeak 为 0；IPA 覆盖仍为 100%。这些音标仍是**机器/规则预标注**，未逐词由母语者人工听审，不能宣称达到纸质词典精校等级。
+
+## 3. 为什么“可商用”不等于“可以不再复核”
+
+- **许可层面**：原创内容采用可商用许可，作者自用不受限制；第三方成分各自保留许可。
+- **事实层面**：15,000 词仍为 `auto_assisted_unreviewed`，312 个高阶词为 `curated_overrides_unreviewed`；音标为词典参考或规则生成。许可是“授权”，不是“内容准确率保证”。
+- **发布层面**：面向用户时保留 `review_status`、`ipa_source` 与“自动辅助/参考分级”说明；按 `review_queue.tsv` 与 G1–G4 定向队列做人工抽审，儿童内容优先。
+
+## 4. 第三方署名文本（可直接放入 About / 版权页）
 
 ```text
 Pronunciation data includes conversions from the CMU Pronouncing Dictionary
-(Carnegie Mellon University). Frequency features were computed at build time
-with wordfreq 3.1.1. A subset of IPA entries was generated at build time with
-the eSpeak NG phonemizer via piper-tts. Third-party components remain under
-their own licenses; no third-party source code or raw dictionary is bundled.
+(Carnegie Mellon University), build-time reference to the Misaki English
+pronunciation lexicon (Apache-2.0), and original CiJie morphological/rule
+transcriptions. Frequency features were computed at build time with
+wordfreq 3.1.1. External L2 age-of-acquisition norms are from Wang & Chen
+(2020), Frontiers in Psychology, 11, 554785 (CC BY 4.0). Third-party components
+remain under their own licenses; no third-party source code or raw dictionary
+is bundled.
 ```
 
 中文版：
 
 ```text
-本产品的音标部分包含由 CMU Pronouncing Dictionary（卡内基梅隆大学）转写的结果；
-词频特征在构建时使用 wordfreq 3.1.1 计算；部分音标在构建时由 piper-tts 内置的
-eSpeak NG 音素化器生成。第三方组件仍受其各自许可约束，本产品不分发其源代码或原始词典。
+本产品的音标部分包含由 CMU Pronouncing Dictionary（卡内基梅隆大学）转写的结果，
+构建时参考了 Misaki 英语发音词典（Apache-2.0），并使用词阶 CiJie 自研形态/规则转写。
+词频特征在构建时使用 wordfreq 3.1.1 计算。外部二语习得年龄常模来自
+Wang & Chen (2020), Frontiers in Psychology, 11, 554785（CC BY 4.0）。
+第三方组件仍受其各自许可约束，本产品不分发其源代码或原始词典/原始数据。
 ```
 
-## 4. 商业发布前检查清单
+## 5. 商业发布前检查清单
 
-- [ ] 保留本仓库版权声明与署名「词阶 CiJie · goodfineday」；
-- [ ] 在应用“关于/许可”页放置第 3 节第三方声明；
+- [ ] 保留版权声明与署名「词阶 CiJie · goodfineday」；
+- [ ] 在应用“关于/许可”页放置第 4 节第三方声明与 Wang & Chen (2020) 引用；
 - [ ] 确认未把教材单元标题、目录、课文、例句、角色名或词典释义放进产品；
 - [ ] 核心词表完成人工抽审，或明确标注“自动辅助/参考分级”；
-- [ ] 上线前让律师核对 CMUdict、wordfreq、eSpeak NG 当期许可原文；
+- [ ] 上线前让律师核对 CMUdict、Misaki、wordfreq、CC BY 4.0 当期许可原文；
 - [ ] 如使用用户自有词表，保留其来源与授权记录。
 
-## 5. 工程审计命令
+## 6. 工程审计命令
 
 ```powershell
 $env:PYTHONPATH = "src"
@@ -59,8 +77,8 @@ python -m cijie license-audit data/cijie_lexicon.tsv --json
 
 输出会列出 `ipa_source`、`review_status`、`grade_counts`、警告和第三方声明。它是工程自查，不构成法律意见。
 
-## 6. v1.15 新增内容与合成数据声明
+## 7. v1.16 新增声明
 
-- **原创核心内容种子**：`src/cijie/core_content.py`（157 个高频词中文释义与原创例句）与 `src/cijie/senses_phrases.py`（32 条多义项 + 30 条高频短语）由本项目独立撰写；导出文件为 `data/cijie_core_content.tsv`、`data/cijie_senses_phrases.tsv`。均适用 `CiJie-Original-Content-1.0`。
-- **AI 模拟预验证数据**：`reports/v1.15/ai_teacher_ratings.csv`、`ai_student_responses.csv`、`ai_validation.json` 为合成数据（`synthetic_ai_validation`、`external_validity=false`），不是真人教师/学生记录。它们可用于内部回归与流程自检，**不得**在宣传或论文中写成真实外部验证结果。
-- **商用建议**：面向低龄发布时，可在资料生成命令中同时使用 `--exclude-flagged` 与 `--exclude-espeak`；这降低风险但不替代对第三方条款的最终核对与人工审校。
+- **真实人类外部效标**：仅使用 Wang & Chen (2020) 的聚合统计，验证 CJI/GAI 与二语 AoA 的方向一致性；不是中国课程标准效度，也不是真人试测。原始 `Table_1.xlsx` 仅本地留档，不随仓库分发。
+- **AI 模拟预验证**：`reports/v1.15/ai_*.csv` 等仍为合成数据（`synthetic_ai_validation`、`external_validity=false`），不得宣传为真实教师/学生验证。
+- **G1–G4 定向复核队列**：`reports/v1.16/review_queue_g1_g4.tsv` 为人工抽审入口，不代表已完成人工复核。

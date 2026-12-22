@@ -34,6 +34,7 @@ from .benchmark import (
 )
 from .calibration import classify_with_boundaries, midpoint_boundaries
 from .corpus import build_frequency_table, write_frequency_tsv
+from .external_validation import write_external_validation_report
 from .feedback import write_feedback_report
 from .diagnostics import (
     ablation_analysis,
@@ -49,6 +50,7 @@ from .irr import cohen_kappa, icc_2_1, krippendorff_alpha
 from .lexicon import load_anchor_lexicon, validate_graded_lexicon, validate_lexicon_file
 from .materials import select_rows as select_material_rows
 from .materials import write_materials as write_material_files
+from .passages import build_passages
 from .provenance import audit_lexicon
 from .senses_phrases import content_seed_summary
 from .text_profile import load_lexicon_rows, profile_text
@@ -1203,6 +1205,56 @@ def cmd_ai_validation(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_external_validation(args: argparse.Namespace) -> int:
+    try:
+        report = write_external_validation_report(
+            args.aoa_xlsx,
+            args.lexicon,
+            args.out,
+            seed=args.seed,
+            n_boot=args.bootstrap,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        print("真实人类外部效标验证（Wang & Chen 2020, CC BY 4.0）")
+        print(f"  匹配 {report['n_matched']}/{report['n_source_words']} 词（{report['match_rate'] * 100:.1f}%）")
+        print(f"  L2 AoA vs CJI Spearman={report['spearman_l2aoa_vs_cji']}，"
+              f"95% CI={report['spearman_l2aoa_vs_cji_ci95']}")
+        print(f"  L2 AoA vs GAI Spearman={report['spearman_l2aoa_vs_gai']}")
+        print(f"  方向自检：AoA vs 熟悉度={report['sanity_check_spearman_aoa_vs_familiarity']}（应为负）")
+        print(f"  输出目录：{args.out}")
+    return 0
+
+
+def cmd_make_passages(args: argparse.Namespace) -> int:
+    try:
+        manifest = build_passages(
+            args.out,
+            args.lexicon,
+            grade_band=args.grade,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(manifest, ensure_ascii=False, indent=2))
+    else:
+        print("原创分级短文 / 对话 / 听力脚本")
+        for item in manifest["items"]:
+            s = item["stats"]
+            print(
+                f"  [{item['grade_band']}] {item['kind']}：{item['title']} | "
+                f"{s['word_tokens']} 词 | 词库覆盖 {s['lexicon_coverage'] * 100:.1f}% | "
+                f"平均 CJI {s['mean_cji_covered']}"
+            )
+        print(f"  共 {manifest['n_texts']} 篇；输出目录：{args.out}")
+    return 0
+
+
 def cmd_feedback_report(args: argparse.Namespace) -> int:
     try:
         lex_rows = load_lexicon_rows(args.lexicon) if args.lexicon else None
@@ -1416,6 +1468,22 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--students-per-band", type=int, default=30)
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_ai_validation)
+
+    p = sub.add_parser("external-validation", help="用 Wang & Chen (2020) 真实人类 L2 AoA 常模做外部效标验证")
+    p.add_argument("--aoa-xlsx", required=True, help="自行从 PMC 下载的 Table_1.xlsx 路径")
+    p.add_argument("--lexicon", default="data/cijie_lexicon.tsv", help="词库 TSV")
+    p.add_argument("--out", default="reports/v1.16", help="输出目录")
+    p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--bootstrap", type=int, default=2000)
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_external_validation)
+
+    p = sub.add_parser("make-passages", help="生成原创分级短文、对话与听力脚本及其统计清单")
+    p.add_argument("--out", default="reports/v1.16/passages", help="输出目录")
+    p.add_argument("--lexicon", default="data/cijie_lexicon.tsv", help="词库 TSV")
+    p.add_argument("--grade", help="仅生成指定学段（G1–G6）")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_make_passages)
 
     p = sub.add_parser("feedback-report", help="把匿名作答日志拟合成词项校准报告（不复制原始日志）")
     p.add_argument("--input", required=True, help="匿名作答 CSV/TSV：participant_id,item_id,correct")

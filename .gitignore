@@ -16,6 +16,9 @@ out/
 *.local.csv
 *.local.tsv
 
+# 第三方外部效标原始数据：仅本地验证使用，不再分发（仓库只保留聚合报告与署名）
+reports/v1.16/external_data/
+
 # 编辑器与系统文件
 .vscode/
 .idea/

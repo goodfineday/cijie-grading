@@ -1,0 +1,34 @@
+{
+  "file": "data\\cijie_lexicon.tsv",
+  "ok": true,
+  "n_rows": 15312,
+  "stage_counts": {
+    "S1": 288,
+    "S4": 2439,
+    "S3": 4902,
+    "S6": 3873,
+    "S5": 1869,
+    "S2": 1941
+  },
+  "grade_counts": {
+    "G1": 400,
+    "G6": 3500,
+    "G5": 2400,
+    "G7": 5312,
+    "G4": 1800,
+    "G3": 1100,
+    "G2": 800
+  },
+  "confidence_counts": {
+    "中": 15000,
+    "高": 312
+  },
+  "review_counts": {
+    "auto_assisted_unreviewed": 15000,
+    "curated_overrides_unreviewed": 312
+  },
+  "errors": [],
+  "warnings": [
+    "各阶样本数不均衡：{'S1': 288, 'S4': 2439, 'S3': 4902, 'S6': 3873, 'S5': 1869, 'S2': 1941}"
+  ]
+}

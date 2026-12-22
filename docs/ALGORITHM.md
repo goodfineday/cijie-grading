@@ -353,7 +353,17 @@ GAI=100\left(0.60\cdot\frac{CJI}{100}+0.40(1-\text{ease})\right)
 
 1. **GAI-1.1**：在 GAI 排序前加入 `content_flag`（`maturity.py`）：medium/high 暴力、成瘾、成人、严重疾病词默认后置，不删除；教师可在自有产品覆盖。
 2. **词形还原**（`lemmatize.py`）：轻量不规则表 + 规则候选，用于文本画像、主题匹配与 `lemma_id` 字段；不是完整形态学分析器。
-3. **内容种子 layer**：`core_content.py`（157 个高频词原创中文释义+例句）、`senses_phrases.py`（32 条多义项 + 30 条短语）；`materials.py` 自动填充并标注覆盖数，未覆盖不编造。
-4. **主题层扩充**：22 个主题 + 屈折/派生/复合词启发式，覆盖 2,194/15,312 词；仍是种子式主题标签，不是完整语义分类。
+3. **内容种子 layer**：`core_content.py` + `core_content_g1.py`（501 条原创中文释义+例句，G1 400/400 全覆盖）、`senses_phrases.py`（32 条多义项 + 30 条短语）；`materials.py` 自动填充并标注覆盖数，未覆盖不编造。
+4. **主题层扩充**：v1.16 扩到 41 个主题 + 屈折/派生/复合词启发式，覆盖 4,140/15,312 词（27.04%）；仍是种子式主题标签，不是完整语义分类。
 5. **AI 模拟预验证**（`ai_validation.py`，AI-VALIDATION-1.0）：合成教师盲评与合成学生 Rasch；明确标注 `synthetic_ai_validation`、`external_validity=false`，只作内部回归与流程自检，详见 [`AI_VALIDATION.md`](AI_VALIDATION.md)。
 6. **匿名作答数据闭环**（`feedback.py`，CJI-FEEDBACK-1.0）：最小字段 `participant_id,item_id,correct`，拒绝疑似手机号/邮箱 ID，拟合 Rasch 并输出去标识化汇总；详见 [`DATA_LOOP.md`](DATA_LOOP.md)。
+
+## 15. v1.16 增量层：真实外部效标、自研 G2P 与原创分级文本
+
+核心 CGF-1.4 六维公式与冻结边界不变；v1.16 收口“诚实边界”：
+
+1. **外部效标层**（`external_validation.py`，EXT-AOA-1.0）：用 Wang & Chen (2020) 中国英语学习者 L2 AoA 常模（CC BY 4.0）计算与 CJI/GAI 的 Spearman、Bootstrap 区间与阶段均值；属于真实人类方向性效标，不是课程效度。
+2. **构建期 G2P 桥**（`g2p.py`）：优先 Misaki gold/silver 词典，其次本项目拼写变体/词缀/复合规则与手写例外表；不再依赖 eSpeak，输出 `misaki_lexicon_ipa`、`cijie_morph_ipa`、`cijie_rule_ipa`。
+3. **原创分级文本层**（`passages.py`，CGM-PASSAGES-1.0）：G1–G6 共 18 篇原创短文/对话/听力脚本，含理解题、词数、词库覆盖率与平均 CJI；不对应任何教材单元。
+4. **原创核心内容扩展**：G1 400/400 词原创中文释义与例句全覆盖（501 条）；主题扩至 41 个，覆盖 27.04%。
+5. **复核队列**：新增 G1–G4 定向人工复核队列，仍不表示人工复核已完成。

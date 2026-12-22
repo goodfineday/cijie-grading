@@ -2,6 +2,30 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.16.0] — 2026-12-22
+
+### 新增
+
+- **真实人类外部效标验证**：新增 `src/cijie/external_validation.py` 与 CLI `external-validation`；采用 Wang & Chen (2020) 中国英语学习者 L2 习得年龄/熟悉度常模（CC BY 4.0，1,835 词），仅输出聚合统计、不分发原始数据。匹配 1,714 词（93.4%）；L2 AoA 与 CJI Spearman 0.4859（95% CI 0.4479–0.5210），与 GAI 0.4921；AoA 与熟悉度 −0.8249 方向自检通过。报告明确这是方向性效标，不是课程效度。
+- **自研 G2P 替代 eSpeak**：新增 `src/cijie/g2p.py`，构建期优先读取 Misaki 英语 gold/silver 词典（Apache-2.0），拼写变体/词缀/复合词与少量例外由本项目规则生成；词库 IPA 来源为 CMU 14,208、Misaki 1,054、本项目规则 50（43 形态 + 7 手写），**eSpeak 清零**，IPA 仍 100%。
+- **G1 原创释义与例句全覆盖**：新增 `src/cijie/core_content_g1.py`（344 词原创中文释义 + 原创例句），合计 501 条原创核心内容，G1 400/400 全覆盖；`data/cijie_core_content.tsv` 同步。
+- **原创分级短文/对话/听力脚本**：新增 `src/cijie/passages.py` 与 CLI `make-passages`；18 篇 G1–G6 原创文本（6 短文 + 6 对话 + 6 听力脚本），含原文、原创理解题/参考答案、词数、词库覆盖率与平均 CJI；不对应任何教材单元或课文。
+- **主题覆盖扩展**：`themes.py` 扩至 41 个主题并增强派生/复合词启发式；词库主题覆盖 4,140/15,312（27.04%），并调整 `education` 优先级修复主题吸附。
+- **G1–G4 定向复核队列**：`scripts/make_lexicon_review_queue.py` 新增 `--grade-bands`，生成 `reports/v1.16/review_queue_g1_g4.tsv`。
+- **来源台账更新**：`provenance.py`、`docs/PROVENANCE.md`、`docs/LEXICON.md`、`docs/COPYRIGHT.md`、`docs/MATERIALS.md`、`docs/ALGORITHM.md` 同步为 Misaki/自研 G2P 与 CC BY 4.0 署名；新增 `docs/EXTERNAL_VALIDATION.md`。
+
+### 实测变化
+
+- 词库 15,312 词；阶段 S1 288 / S2 1,941 / S3 4,902 / S4 2,439 / S5 1,869 / S6 3,873；平均 CJI 58.92；GAI 均值 59.51。
+- 主题：general 11,172 + 41 个主题 4,140；原创核心 501 条（G1 400/400）；原创文本 18 篇。
+- IPA 100%（CMU 14,208 + Misaki 1,054 + 本项目 50）；词性 95.13%、语域 49.83%、具象度 95.01%。
+
+### 已知边界
+
+- 外部效标只验证与 L2 AoA 的方向一致性，不是中国课程标准效度、不是独立教师盲评，也不是真实学生试测；仍需按 `docs/VALIDATION_PROTOCOL.md` 做真人验证。
+- 音标已去 eSpeak，但 Misaki 参考与自研规则仍是机器/规则预标注，未逐词人工听审。
+- 501 条原创释义/例句覆盖 G1 全部与部分高频词，G2–G7 其余词不编造释义；主题覆盖 27.04%，仍是种子启发式；18 篇原创文本是样库而非无限生成器；G1–G4 队列不等于人工复核已完成。
+
 ## [1.15.0] — 2026-12-22
 
 ### 新增

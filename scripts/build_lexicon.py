@@ -10,7 +10,8 @@
 依赖（仅构建时需要）：
     wordfreq==3.1.1  （F 维度 zipf）
     eng-to-ipa       （基于 CMUdict 生成 IPA 标注）
-    piper-tts        （可选：内置 eSpeak NG，为 CMUdict 未收录词生成 IPA；缺失时回退词缀合成）
+    misaki==0.7.4    （可选：Apache-2.0 英语发音词典，为 CMUdict 未收录词提供 IPA 参考）
+    未命中词典的词由 cijie.g2p 的原创拼写变体、词缀组合与手写规则补齐，不再依赖 eSpeak。
 """
 
 from __future__ import annotations
@@ -28,7 +29,6 @@ from cijie import __algorithm_version__
 from cijie.autolabel import auto_annotate
 from cijie.grade_alignment import enrich_rows as enrich_grade_rows
 from cijie.grade_alignment import grade_summary
-from cijie.phonology import normalize_espeak_ipa
 from cijie.provenance import CONTENT_LICENSE
 from cijie.semantics_extra import CURATED_WORDS
 from cijie.scoring import analyze, estimate_uncertainty
@@ -112,9 +112,9 @@ def build_lexicon(
     warnings.filterwarnings("ignore")
 
     # 第一遍：先建立 CMUdict/eng-to-ipa 的可信 IPA 表。
-    # 对 CMUdict 未收录的词，优先使用 piper-tts 内置 eSpeak NG 生成 IPA（标注为
-    # espeak_ng_ipa）；若 eSpeak 不可用或输出异常，再回退到保守词缀合成
-    # （affix_composed_approx）。两类来源都在 ipa_source 中显式区分，绝不冒充 CMU。
+    # 对 CMUdict 未收录的词，优先使用 Misaki（Apache-2.0）英语词典及本项目
+# 词素组合规则生成 IPA（misaki_lexicon_ipa / cijie_morph_ipa / cijie_rule_ipa）；
+# 不再使用 eSpeak NG。若仍不可用，再回退到保守词缀合成。
     cmu_ipa: dict[str, str] = {}
     for word in words:
         try:
@@ -176,28 +176,11 @@ def build_lexicon(
             cmu_variant[word] = (variant, cmu_ipa[variant])
             break
 
-    espeak = None
-    try:
-        from piper_tts.phonemize_espeak import EspeakPhonemizer
+    from cijie.g2p import generate_ipa, load_ipa_lexicon
 
-        espeak = EspeakPhonemizer()
-    except Exception:
-        espeak = None
+    g2p_lexicon = load_ipa_lexicon()
 
-    IPA_ALLOWED_RE = re.compile(r"[a-zA-Zʤʧəɪɛæʊɑɔˈˌŋθðʃʒ]+")
-
-    def espeak_ipa(word: str) -> str:
-        if espeak is None:
-            return ""
-        try:
-            phonemes = espeak.phonemize("en-us", word)
-        except Exception:
-            return ""
-        raw = "".join("".join(clause) for clause in phonemes).strip()
-        text = normalize_espeak_ipa(raw)
-        if not text or not IPA_ALLOWED_RE.fullmatch(text):
-            return ""
-        return text
+    IPA_ALLOWED_RE = re.compile(r"[a-zʤʧəɪɛæʊɑɔˈˌŋθðʃʒɜ]+")
 
     affix_rules: list[tuple[str, str]] = [
         ("ability", "əˈbɪləti"),
@@ -237,7 +220,7 @@ def build_lexicon(
     confidence_counts: Counter = Counter()
     ipa_available = 0
     ipa_variant = 0
-    ipa_espeak = 0
+    ipa_misaki = 0
     ipa_composed = 0
     pos_available = 0
     register_available = 0
@@ -256,8 +239,7 @@ def build_lexicon(
             ipa = cmu_variant[word][1]
             ipa_source = "cmudict_spelling_variant"
         else:
-            ipa = espeak_ipa(word)
-            ipa_source = "espeak_ng_ipa" if ipa else ""
+            ipa, ipa_source = generate_ipa(word, g2p_lexicon)
             if not ipa:
                 ipa = compose_ipa(word)
                 ipa_source = "affix_composed_approx" if ipa else ""
@@ -265,8 +247,12 @@ def build_lexicon(
             ipa_available += 1
         if ipa_source == "cmudict_spelling_variant":
             ipa_variant += 1
-        if ipa_source == "espeak_ng_ipa":
-            ipa_espeak += 1
+        if ipa_source in {
+            "misaki_lexicon_ipa",
+            "cijie_morph_ipa",
+            "cijie_rule_ipa",
+        }:
+            ipa_misaki += 1
         if ipa_source == "affix_composed_approx":
             ipa_composed += 1
         auto = auto_annotate(word, zipf)
@@ -342,7 +328,9 @@ def build_lexicon(
         "ipa_coverage": round(ipa_available / n, 4) if n else 0.0,
         "ipa_cmudict_count": sum(1 for r in rows if r["ipa_source"] == "cmudict_ipa"),
         "ipa_cmudict_spelling_variant_count": ipa_variant,
-        "ipa_espeak_count": ipa_espeak,
+        "ipa_misaki_count": sum(1 for r in rows if r["ipa_source"] == "misaki_lexicon_ipa"),
+        "ipa_cijie_morph_count": sum(1 for r in rows if r["ipa_source"] == "cijie_morph_ipa"),
+        "ipa_cijie_rule_count": sum(1 for r in rows if r["ipa_source"] == "cijie_rule_ipa"),
         "ipa_affix_composed_count": ipa_composed,
         "pos_coverage": round(pos_available / n, 4) if n else 0.0,
         "register_coverage": round(register_available / n, 4) if n else 0.0,
@@ -356,7 +344,7 @@ def build_lexicon(
         "cji_max": round(max(cji_values), 1) if cji_values else None,
         "evidence_ratio_mean": round(sum(evidence_values) / n, 4) if n else None,
         "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
-        "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use piper-tts bundled eSpeak NG phonemizer and are marked espeak_ng_ipa; affix_composed_approx is only a fallback. See docs/LEXICON.md",
+        "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use Misaki English lexicon (Apache-2.0, build-time only) marked misaki_lexicon_ipa, with project-owned spelling-variant/compound rules (cijie_morph_ipa) and a small hand-written fallback table (cijie_rule_ipa); no eSpeak dependency. See docs/LEXICON.md",
         "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
         "grade_framework": g_summary["framework"],
         "grade_counts": g_summary["grade_counts"],

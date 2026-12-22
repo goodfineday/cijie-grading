@@ -30,11 +30,18 @@ SOURCE_LEDGER = [
         "commercial_use": "verify_current_terms_and_retain_acknowledgment",
     },
     {
-        "id": "espeak_ng_ipa",
-        "used_in": "cijie_lexicon.tsv ipa where ipa_source == espeak_ng_ipa",
-        "origin": "piper-tts bundled eSpeak NG phonemizer (build time only)",
-        "license": "eSpeak NG tool license (GPLv3-family); generated IPA strings are factual phonetic output; tool/code not redistributed",
-        "commercial_use": "retain notice_and_confirm_output_use_with_counsel",
+        "id": "misaki_lexicon_ipa",
+        "used_in": "cijie_lexicon.tsv ipa where ipa_source == misaki_lexicon_ipa",
+        "origin": "Misaki English gold/silver pronunciation lexicon (Apache-2.0), consulted at build time only; raw lexicon not redistributed",
+        "license": "Apache-2.0; generated IPA strings are factual phonetic output",
+        "commercial_use": "allowed_subject_to_upstream_terms_and_notice",
+    },
+    {
+        "id": "cijie_morph_rule_ipa",
+        "used_in": "cijie_lexicon.tsv ipa where ipa_source in (cijie_morph_ipa, cijie_rule_ipa)",
+        "origin": "本项目原创拼写变体、词缀组合、复合词与少量手写标准 IPA 规则",
+        "license": CONTENT_LICENSE,
+        "commercial_use": "allowed_with_attribution",
     },
     {
         "id": "wordfreq_zipf",
@@ -52,14 +59,28 @@ SOURCE_LEDGER = [
     },
     {
         "id": "original_core_content",
-        "used_in": "src/cijie/core_content.py, src/cijie/senses_phrases.py, generated materials",
-        "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例",
+        "used_in": "src/cijie/core_content.py, src/cijie/core_content_g1.py, src/cijie/senses_phrases.py, generated materials",
+        "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例；G1 400 词释义与例句全部覆盖",
         "license": CONTENT_LICENSE,
         "commercial_use": "allowed_with_attribution",
     },
     {
+        "id": "original_passages",
+        "used_in": "src/cijie/passages.py, reports/v1.16/passages/**",
+        "origin": "本项目独立创作的 G1–G6 分级短文、对话与听力脚本，不对应任何教材单元或课文",
+        "license": CONTENT_LICENSE,
+        "commercial_use": "allowed_with_attribution",
+    },
+    {
+        "id": "external_l2aoa_norm",
+        "used_in": "reports/v1.16/external_aoa_validation.json (aggregate statistics only)",
+        "origin": "Wang & Chen (2020), Frontiers in Psychology 11:554785, DOI 10.3389/fpsyg.2020.554785, CC BY 4.0",
+        "license": "CC BY 4.0; raw supplementary data not redistributed in this repository",
+        "commercial_use": "allowed_with_attribution",
+    },
+    {
         "id": "ai_simulated_validation",
-        "used_in": "reports/v1.15/ai_*.csv, ai_validation.json",
+        "used_in": "reports/v1.15/ai_*.csv, reports/v1.15/ai_validation.json",
         "origin": "本项目代码生成的合成 AI 评分者与合成学生作答",
         "license": CONTENT_LICENSE,
         "commercial_use": "allowed_as_internal_prevalidation_only_not_human_evidence",
@@ -68,8 +89,9 @@ SOURCE_LEDGER = [
 
 THIRD_PARTY_NOTICES = [
     "CMU Pronouncing Dictionary (Carnegie Mellon University) — IPA conversion source; raw dictionary not redistributed.",
+    "Misaki English pronunciation lexicon (Apache-2.0) — build-time IPA reference for a subset of entries; raw lexicon not redistributed.",
     "wordfreq 3.1.1 — numeric zipf feature only; package not redistributed.",
-    "eSpeak NG via piper-tts — build-time phonemizer for a subset of IPA entries; tool not redistributed.",
+    "Wang & Chen (2020), Frontiers in Psychology, 11, 554785, DOI 10.3389/fpsyg.2020.554785 — L2 AoA/familiarity norm, CC BY 4.0; aggregate validation statistics only, raw data not redistributed.",
 ]
 
 

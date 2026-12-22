@@ -35,11 +35,16 @@
     - `materials.py`：CGM-1.0 词卡、练习纸、答案页与 manifest 生成及质检模板；
     - `provenance.py`：来源台账、许可与发布前审计。
 12. **v1.15 增量原创内容**：
-    - `core_content.py`：157 个高频词的原创中文释义与原创英文例句；
+    - `core_content.py`：高频词的原创中文释义与原创英文例句；
     - `senses_phrases.py`：32 条原创多义项切分与 30 条原创短语示例；
     - `lemmatize.py`、`maturity.py`、`themes.py` 的原创规则与种子词表；
     - `ai_validation.py`：合成 AI 教师盲评与学生 Rasch 预验证模型（合成数据，非真人证据）；
     - `feedback.py`：匿名作答日志到 Rasch 词项校准的原创数据闭环代码。
+13. **v1.16 增量原创内容**：
+    - `core_content_g1.py`：G1 344 词原创中文释义与原创例句，使 G1 400/400 全覆盖（合计 501 条）；
+    - `passages.py`：18 篇 G1–G6 原创短文、对话与听力脚本（独立场景、原创理解题，不对应任何教材）；
+    - `g2p.py`：原创拼写变体、词缀组合、复合词与手写 IPA 规则；
+    - `external_validation.py`：对 Wang & Chen (2020) 聚合统计的验证代码（原始数据不再分发）。
 
 ## 3. 明确排除的第三方内容
 
@@ -58,7 +63,9 @@
 |---|---|---|
 | `wordfreq`（可选安装） | 批量模式 `--use-wordfreq` 与词库构建时读取英文词频 zipf 值 | 本仓库不分发其代码或数据，仅在用户本地环境运行时调用；请以 `wordfreq` 仓库当期许可声明为准，商业使用前自行核实其上游数据许可 |
 | CMU Pronouncing Dictionary（经 `eng-to-ipa`，仅词库构建时使用） | 为 `cijie_lexicon.tsv` 生成 IPA 转写 `ipa` 与 `ipa_source=cmudict_ipa` | 本仓库不分发 CMUdict 原始文件，只保存生成的 IPA 事实转写并致谢 Carnegie Mellon University；构建工具 `eng-to-ipa` 不随包分发。商业分发前请复核 CMUdict 当期许可 |
-| eSpeak NG（经 `piper-tts`，仅词库构建时使用） | 为 1,104 个 CMU 未收录词生成 `ipa_source=espeak_ng_ipa` | 本仓库不分发 eSpeak NG 代码或语音数据，仅保存音素串；eSpeak NG 为 GPL 系工具，商业发布前请复核工具输出条款并优先人工听审/替换高风险词 |
+| Misaki 英语发音词典（仅词库构建时读取） | 为 1,054 个 CMU 未收录词提供 `ipa_source=misaki_lexicon_ipa` 参考 | 上游为 Apache-2.0；本仓库不分发原始词典，只保存生成的音素串；商用前复核当期条款并保留 NOTICE |
+| 本项目规则 G2P | 为 50 个词生成 `cijie_morph_ipa` / `cijie_rule_ipa` | 规则代码与输出均为本项目原创（`CiJie-Original-Content-1.0`）；仍建议人工抽审 |
+| Wang & Chen (2020) L2 AoA 常模 | 外部效标验证（聚合统计） | 论文/补充数据为 CC BY 4.0；仓库不分发原始 `Table_1.xlsx`，保留完整引用与署名 |
 | 用户自有语料 | `cijie corpus` 估计词频 | 由用户自行确保语料来源合法（自著文本、授权文本或已进入公有领域的作品） |
 
 > 完整来源矩阵、第三方署名文本与商业发布检查清单见 `docs/PROVENANCE.md`。

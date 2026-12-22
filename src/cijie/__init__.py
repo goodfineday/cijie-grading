@@ -5,7 +5,7 @@
 新增层用于把词库转为面向中国学生的分级词表与原创学习资料。
 """
 
-__version__ = "1.15.0"
+__version__ = "1.16.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.1"
 

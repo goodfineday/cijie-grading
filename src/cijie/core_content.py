@@ -176,6 +176,21 @@ CORE_ENTRIES += [
     {"word": "winter", "meaning_zh": "冬天", "example_original": "Winter mornings are dark and quiet.", "grade_band": "G1"},
 ]
 
+from .core_content_g1 import G1_ENTRIES
+
+_existing_words = {e["word"] for e in CORE_ENTRIES}
+for _w, _meaning, _example in G1_ENTRIES:
+    if _w not in _existing_words:
+        CORE_ENTRIES.append(
+            {
+                "word": _w,
+                "meaning_zh": _meaning,
+                "example_original": _example,
+                "grade_band": "G1",
+            }
+        )
+        _existing_words.add(_w)
+
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 
 

@@ -9,11 +9,13 @@ from collections import Counter
 from pathlib import Path
 
 VOWELS = set("aeiouæɛɪəɑɔʊ")
-ALLOWED_CHARS = set("abcdefghijklmnopqrstuvwxyzʤʧəɪɛæʊɑɔˈˌŋθðʃʒ")
+ALLOWED_CHARS = set("abcdefghijklmnopqrstuvwxyzʤʧəɪɛæʊɑɔɜˈˌŋθðʃʒ")
 ALLOWED_SOURCES = {
     "cmudict_ipa",
     "cmudict_spelling_variant",
-    "espeak_ng_ipa",
+    "misaki_lexicon_ipa",
+    "cijie_morph_ipa",
+    "cijie_rule_ipa",
     "affix_composed_approx",
 }
 

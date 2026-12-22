@@ -117,9 +117,11 @@ _RAW: Dict[str, str] = {
         museum monument
     """,
     "education": """
-        school college university student teacher class lesson course subject study
-        learn teach exam test grade degree knowledge skill homework library campus
-        education training
+        education educate educational teaching knowledge skill curriculum syllabus
+        pedagogy instruction literacy numeracy assessment evaluation progress achievement
+        degree diploma certificate scholarship graduate graduation tutor tutoring
+        professor faculty dean lecture seminar research academic thesis dissertation
+        learner learning training
     """,
     "law": """
         law legal court judge lawyer police crime rule right duty justice fair trial
@@ -154,6 +156,198 @@ _RAW: Dict[str, str] = {
     """,
 }
 
+# v1.16 扩展：新增 12 个主题，并为既有主题补充词根与高频搭配，提升核心词覆盖。
+# 这些仍是学习主题标签（用于选词/资料生成），不是官方语义分类或教材单元。
+_RAW.update({
+    "agriculture": """
+        farm farmer farming agriculture agricultural crop harvest seed soil plow plough
+        sow grow growth livestock cattle poultry irrigation fertilizer pesticide tractor
+        barn orchard greenhouse grain wheat corn rice field rural cultivation cultivate
+        pasture hay dairy breed breeding herd flock harvest seasonal organic
+    """,
+    "military": """
+        army navy military soldier troop war warfare battle fight combat weapon gun rifle
+        missile bomb tank artillery fleet captain general officer commander strategy tactic
+        defense defence attack enemy ally truce peace treaty veteran guard patrol siege
+        invade invasion conquer conquest surrender retreat recruit recruitment drill
+    """,
+    "politics": """
+        government govern governance politics political president election vote voter
+        parliament congress senate policy minister mayor citizen state nation republic
+        democracy campaign reform party leader leadership authority official administration
+        constitution law legislation legislate representative delegate council municipal
+        federal local public opinion protest demonstration diplomacy ambassador
+    """,
+    "religion": """
+        god godly religion religious faith belief believe prayer pray church temple mosque
+        priest bishop pastor monk nun worship sacred ritual ceremony sermon soul spirit
+        holy divine heaven hell sin bless blessing bible scripture gospel angel saint
+        pilgrim pilgrimage meditation spiritual theology theological secular
+    """,
+    "philosophy": """
+        philosophy philosopher logic logical ethics ethical moral morality truth reality
+        existence existential knowledge reason reasoning rational mind consciousness
+        metaphysics epistemology ontology dialectic paradox dilemma principle axiom
+        skepticism skepticism empiricism rationalism idealism materialism absurd virtue
+        wisdom wise justice free freedom liberty determinism causation perception
+    """,
+    "psychology": """
+        psychology psychological cognition cognitive emotion emotional behavior behaviour
+        personality memory perception motivation motive intelligence stress anxiety depression
+        therapy therapist counseling mental mindset attitude impulse instinct subconscious
+        unconscious conscious awareness attention focus habit phobia trauma resilience
+        empathy sympathy self-esteem confidence temperament mood feeling sensation
+    """,
+    "literature": """
+        literature literary novel poem poetry poet author writer story fiction narrative
+        character plot theme metaphor symbol symbolism prose essay drama tragedy comedy
+        verse rhyme rhythm stanza chapter preface epilogue manuscript publish publisher
+        edition editor critic criticism review classic romantic realism fantasy mystery
+        biography autobiography memoir legend myth fable folklore tale narrator
+    """,
+    "housing": """
+        house housing apartment flat room kitchen bedroom bathroom roof wall floor door
+        window furniture bed table chair sofa couch desk shelf cupboard cabinet drawer
+        rent tenant landlord lease mortgage property estate residence resident dwell
+        dwelling shelter accommodation backyard yard garage basement attic balcony
+        corridor hallway stairs elevator lift ceiling carpet curtain
+    """,
+    "tools": """
+        tool hammer screwdriver wrench spanner saw knife scissors drill nail screw bolt
+        nut rope ladder machine device instrument equipment apparatus gadget lever pulley
+        blade axe axe shovel spade bucket basket rope chain clamp glue tape measure
+        ruler pliers vice blade engine motor pump pipe wire cable
+    """,
+    "materials": """
+        material metal steel iron gold silver copper bronze brass alloy wood wooden
+        plastic rubber glass glassy paper cloth fabric leather stone rock concrete cement
+        brick clay sand gravel marble granite ceramic porcelain cotton wool silk nylon
+        polyester aluminum aluminium titanium fiber fibre synthetic compound substance
+    """,
+    "weather": """
+        weather climate temperature temperature rain rainy snow snowy wind windy storm
+        stormy cloud cloudy sun sunny sunlight fog foggy thunder lightning humidity humid
+        forecast precipitation drought flood breeze hurricane tornado cyclone monsoon
+        seasonal season frost hail ice icy heatwave rainbow sky atmosphere
+    """,
+    "economy": """
+        economy economic economics finance financial bank banking market trade trading
+        currency money cash capital wealth income revenue tax taxation budget investment
+        invest profit loss debt loan credit mortgage inflation recession depression growth
+        output productivity industry industrial manufacture factory commerce commercial
+        supply demand price cost value exchange export import tariff subsidy stock share
+    """,
+    "architecture": """
+        architecture architect building structure construction construct design blueprint
+        foundation pillar column beam arch dome tower castle palace temple church mosque
+        museum stadium bridge tunnel dam monument statue skyscraper apartment cathedral
+        fortress mansion villa cabin cottage hall chamber corridor facade courtyard
+    """,
+})
+
+_RAW["school"] += """
+    teach teaching educate education educational learner learning knowledge skill
+    assignment lecture seminar curriculum syllabus enrollment graduate graduation degree
+    diploma certificate scholarship tutor tutoring professor faculty dean campus dormitory
+    dorm laboratory lab essay thesis dissertation research academic score mark pass fail
+    revise revision review quiz assessment evaluate evaluation progress achievement
+""".strip()
+_RAW["education"] += """
+    teaching educate educational learner learning knowledge skill assignment lecture
+    seminar curriculum syllabus enrollment graduate graduation degree diploma certificate
+    scholarship tutor tutoring professor faculty dean research academic assessment
+    evaluate evaluation progress achievement literacy numeracy pedagogy instruction
+""".strip()
+_RAW["work"] += """
+    employ employment employer employee worker staff personnel colleague coworker manager
+    management supervisor director executive assistant secretary clerk accountant engineer
+    technician mechanic operator labor labour shift career profession professional occupation
+    vocational resign resignation retire retirement dismiss dismissal hire recruit recruitment
+    interview resume salary wage bonus pension benefit workplace office factory workshop
+""".strip()
+_RAW["business"] += """
+    enterprise corporation corporate entrepreneur entrepreneurship startup venture stakeholder
+    shareholder partner partnership merger acquisition subsidiary brand branding marketing
+    advertise advertisement promotion retail wholesale invoice receipt audit accounting
+    asset liability equity revenue expenditure transaction negotiate negotiation deal dealer
+    commerce commercial industry industrial manufacture manufacturer supplier distributor
+    consumer consumption demand supply logistics warehouse inventory export import tariff
+""".strip()
+_RAW["science"] += """
+    scientific scientist research researcher experiment experimental laboratory hypothesis
+    theory theoretical evidence data analyze analysis observe observation measurement measure
+    method methodology model variable constant control sample specimen microscope telescope
+    biology biological chemistry chemical physics physical astronomy geology ecology genetics
+    genome molecule molecular atom atomic particle electron proton neutron nucleus energy
+    gravity magnetic magnetism electricity electric circuit voltage current radiation
+""".strip()
+_RAW["society"] += """
+    social society societal community communitarian public private citizen citizenship
+    civil civilian civic urban suburban rural population demographic culture cultural
+    tradition traditional custom norm value moral ethics inequality equality equity poverty
+    welfare charity volunteer nonprofit organization institution class status mobility
+    diversity inclusion migration immigrant refugee minority majority integration
+""".strip()
+_RAW["history"] += """
+    historic historical ancient medieval modern contemporary century millennium era epoch
+    period dynasty empire kingdom monarchy republic revolution revolt rebellion reform
+    independence colonization colony colonial exploration discover discovery expedition
+    pioneer migration settlement civilization heritage relic artifact archaeology
+    historian archive document manuscript chronology timeline
+""".strip()
+_RAW["health"] += """
+    health healthy healthcare illness disease disorder sickness symptom pain ache fever
+    infection virus bacteria germ immunity immune vaccine vaccination medicine medication
+    drug pharmacy prescription pill dose treatment therapy therapist surgery operation
+    hospital clinic ward doctor physician surgeon nurse patient diagnosis diagnose recovery
+    rehabilitation nutrition nutritious diet dietary vitamin mineral protein calorie
+""".strip()
+_RAW["technology"] += """
+    technological technical technology engineer engineering invention invent innovate
+    innovation device gadget apparatus mechanism machine automated automation robot robotics
+    digital electronic electronics circuit chip hardware software program programming code
+    algorithm data database network internet online offline website webpage browser server
+    cloud platform application app interface user username password security cybersecurity
+    encryption firewall backup storage memory processor CPU screen display keyboard mouse
+    printer scanner camera sensor satellite wireless signal bandwidth
+""".strip()
+_RAW["emotions"] += """
+    emotional sentiment mood temperament feeling affection passion compassion sympathy empathy
+    anxiety anxious fear afraid terror horror panic worry worried stress stressed relief
+    comfort discomfort joy joyful delight pleasure happy happiness sad sadness sorrow grief
+    angry anger rage furious frustrated frustration annoyed irritation jealous jealousy envy
+    pride proud shame guilty guilt embarrassed embarrassment lonely loneliness hope hopeful
+    despair courage brave encourage encouragement confidence confident shy nervous calm
+""".strip()
+_RAW["travel"] += """
+    travel traveler tourist tourism journey trip tour voyage excursion destination itinerary
+    passport visa baggage luggage suitcase backpack reservation booking ticket fare route
+    direction map navigation navigate transport transportation vehicle automobile car bus
+    coach train railway rail subway metro taxi cab bicycle bike motorcycle ferry ship cruise
+    airplane flight airport runway terminal station platform hotel motel hostel resort
+    accommodation sightseeing attraction landmark monument museum guide escort depart departure
+""".strip()
+_RAW["food"] += """
+    food meal dish cuisine recipe ingredient flavor flavour taste delicious tasty nutrition
+    nutritious diet dieting restaurant cafe cafeteria canteen menu order waiter waitress
+    chef kitchen cook cooking bake baking boil boiling fry frying roast grilling steam
+    breakfast lunch dinner supper snack dessert appetizer soup salad sandwich burger pizza
+    pasta noodle rice grain bread loaf toast butter cheese milk yogurt cream egg meat beef
+""".strip()
+_RAW["body"] += """
+    body human anatomy organ tissue cell skin bone skeleton muscle joint nerve blood artery
+    vein brain heart lung stomach liver kidney intestine digestive respiratory circulatory
+    head face forehead eye eyebrow eyelid ear nose nostril mouth lip tooth teeth tongue chin
+    cheek jaw neck throat shoulder arm elbow wrist hand palm finger thumb nail chest back
+    waist hip leg thigh knee calf ankle foot heel toe posture gesture expression
+""".strip()
+_RAW["arts"] += """
+    art artist artistic craft craftwork design designer paint painter painting draw drawing
+    sketch outline portrait sculpture statue pottery ceramic gallery museum exhibition exhibit
+    display collection canvas brush palette color colour shade tone texture pattern motif
+    aesthetic aesthetics style composition perspective proportion form shape visual performing
+""".strip()
+
 THEME_WORDS: Dict[str, FrozenSet[str]] = {
     theme: frozenset(text.split()) for theme, text in _RAW.items()
 }
@@ -179,10 +373,21 @@ def _inflection_bases(word: str) -> list[str]:
         if len(base) > 2 and base[-1] == base[-2]:
             out.append(base[:-1])
         out.append(base + "e")
-    for suffix in ("er", "or", "ist", "ian", "ness", "ment", "ly"):
+    for suffix in (
+        "er", "or", "ist", "ian", "ness", "ment", "ly", "al", "ial", "ic", "ical",
+        "ically", "ity", "ize", "ise", "ization", "isation", "ive", "ous", "ful",
+        "less", "ship", "hood", "dom", "ance", "ence", "ant", "ent", "ary", "ory",
+        "ate", "ify", "fy", "en", "ish", "ward", "wise", "like", "ism",
+    ):
         if len(word) > len(suffix) + 2 and word.endswith(suffix):
-            out.append(word[: -len(suffix)])
-    return [b for b in out if b and b != word]
+            base = word[: -len(suffix)]
+            out.append(base)
+            if base.endswith("i"):
+                out.append(base[:-1] + "y")
+            if len(base) > 2 and base[-1] == base[-2]:
+                out.append(base[:-1])
+            out.append(base + "e")
+    return [b for b in dict.fromkeys(out) if b and b != word]
 
 
 def theme_for_word(word: str) -> str:
@@ -194,13 +399,14 @@ def theme_for_word(word: str) -> str:
     w = (word or "").strip().lower()
     if not w:
         return "general"
-    for theme, words in THEME_WORDS.items():
-        if w in words:
+    # 先直接、再一层词形/派生还原；仍无命中再试复合词包含关系。
+    bases = list(dict.fromkeys([w] + _inflection_bases(w)))
+    # education 先于 school，避免“教育研究/课程论”类词全部被 general school 吸走；
+    # 通用校园词（school/teacher/class 等）不在 education 种子中，仍归 school。
+    ordered_themes = ["education"] + [t for t in THEME_WORDS if t != "education"]
+    for theme in ordered_themes:
+        if any(b in THEME_WORDS[theme] for b in bases):
             return theme
-    for base in _inflection_bases(w):
-        for theme, words in THEME_WORDS.items():
-            if base in words:
-                return theme
     # 复合词：先看后缀（football→ball），再看前缀（schoolbag→school）。
     if len(w) >= 6:
         for mode in ("suffix", "prefix"):

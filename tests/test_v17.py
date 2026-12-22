@@ -47,25 +47,31 @@ class TestV17(unittest.TestCase):
         allowed = {
             "cmudict_ipa",
             "cmudict_spelling_variant",
-            "espeak_ng_ipa",
+            "misaki_lexicon_ipa",
+            "cijie_morph_ipa",
+            "cijie_rule_ipa",
             "affix_composed_approx",
         }
         self.assertTrue(all(r["ipa_source"] in allowed for r in self.rows))
         for r in self.rows:
             self.assertTrue(r["ipa"].strip(), r["word"])
             self.assertTrue(r["ipa_source"], r["word"])
-        espeak = sum(1 for r in self.rows if r["ipa_source"] == "espeak_ng_ipa")
+        misaki = sum(1 for r in self.rows if r["ipa_source"] == "misaki_lexicon_ipa")
         variant = sum(
             1 for r in self.rows if r["ipa_source"] == "cmudict_spelling_variant"
         )
-        composed = sum(
-            1 for r in self.rows if r["ipa_source"] == "affix_composed_approx"
+        cijie_rule = sum(
+            1
+            for r in self.rows
+            if r["ipa_source"] in {"cijie_morph_ipa", "cijie_rule_ipa"}
         )
-        self.assertGreaterEqual(espeak, 1000)
-        self.assertLessEqual(espeak, 1200)
+        self.assertGreaterEqual(misaki, 1000)
+        self.assertLessEqual(misaki, 1100)
         self.assertGreaterEqual(variant, 30)
         self.assertLessEqual(variant, 60)
-        self.assertLessEqual(composed, 5)
+        self.assertGreaterEqual(cijie_rule, 40)
+        self.assertLessEqual(cijie_rule, 60)
+        self.assertFalse(any(r["ipa_source"] == "espeak_ng_ipa" for r in self.rows))
 
     def test_ipa_audit_has_no_structural_errors(self):
         result = audit(ROOT / "data" / "cijie_lexicon.tsv")
