@@ -170,7 +170,7 @@ class TestCliAndProvenance(unittest.TestCase):
             code, out, _ = run_cli("grade-map", "--input", str(inp), "--out", str(aligned), "--summary", str(summary), "--json")
             self.assertEqual(code, 0)
             data = json.loads(out)
-            self.assertEqual(data["framework"], "GAI-1.0")
+            self.assertEqual(data["framework"], "GAI-1.1")
             self.assertEqual(data["n_words"], 2)
             code, _, _ = run_cli("make-materials", "--input", str(aligned), "--out", str(Path(td) / "mat"), "--band", "G1", "--limit", "2", "--json")
             self.assertEqual(code, 0)

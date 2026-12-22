@@ -2,6 +2,25 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.15.0] — 2026-12-22
+
+### 新增
+
+- **框架 CiJie-2.1**：CGF-1.4 保持冻结；GAI-1.1、CGM-1.1 与 AI 模拟预验证层；包版本 1.15.0。
+- **AI 模拟教师盲评与学生试测**：新增 `src/cijie/ai_validation.py` 与 CLI `ai-validation`；350 词 × 3 位合成评分者（α 0.8371、ICC 0.8908、相邻学段命中 96.6%），210 名合成学生 × 42 题 Rasch（收敛，与 CJI 排序相关 0.9511）。报告明确 `synthetic_ai_validation`、`external_validity=false`；不是真人外部效度。
+- **词形还原与文本画像增强**：新增 `src/cijie/lemmatize.py`；`profile-text` 可把 `likes/running/children/went` 映射回词库原形，并输出 `lemmatized_tokens` / `n_lemmatized_tokens`。
+- **内容安全默认**：新增 `src/cijie/maturity.py`；GAI-1.1 在排序时将 `content_flag=medium/high` 的词后置（32 high + 18 medium），不删除。
+- **原创内容种子**：新增 `src/cijie/core_content.py`（157 个高频词中文释义+原创例句）与 `src/cijie/senses_phrases.py`（32 条多义项 + 30 条短语）；导出 `data/cijie_core_content.tsv`、`data/cijie_senses_phrases.tsv`。`materials.py` 自动填入原创释义/例句并记录覆盖数。
+- **资料过滤**：`make-materials` 新增 `--exclude-flagged`、`--exclude-espeak`；`word_list.tsv` 新增 `lemma_id`、`content_flag`、`meaning_zh`、`example_original`、`sense_count` 列。
+- **主题扩充**：`themes.py` 扩到 22 个主题，并加屈折/派生/复合词启发式；词库主题覆盖 216 → 2,194 词（14.3%）。
+- **匿名作答数据闭环**：新增 `src/cijie/feedback.py` 与 CLI `feedback-report`；校验 `participant_id,item_id,correct`，拒绝疑似手机号/邮箱 ID，拟合 Rasch 并输出 `feedback_report.json` / `item_calibration.tsv`，不复制原始日志。
+- **词库新增列**：`content_flag`、`lemma_id`；`data/cijie_lexicon.tsv` 与包内副本同步。
+- **文档与测试**：新增 `docs/AI_VALIDATION.md`、`docs/DATA_LOOP.md`；新增 `tests/test_v20.py`；156 项测试通过。
+
+### 已知边界
+
+- AI 教师/学生均为合成数据，不能替代真人外部验证；核心内容种子仅 157 词，主题覆盖 14.3%，自动短文/对话/听力脚本仍未生成；eSpeak 音标仍需商用前核对。
+
 ## [1.14.0] — 2026-12-22
 
 ### 新增

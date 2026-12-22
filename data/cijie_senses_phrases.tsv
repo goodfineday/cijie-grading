@@ -1,0 +1,63 @@
+﻿type	id	text	pos	meaning_zh	example_original	grade_band
+sense	bank.1	bank	noun	银行	The bank opens at nine in the morning.	G1
+sense	bank.2	bank	noun	河岸	We sat on the bank and watched the boats.	G2
+sense	light.1	light	noun	光；光线	Morning light filled the room.	G1
+sense	light.2	light	adj	轻的；不重的	This box is light enough to carry alone.	G1
+sense	book.1	book	noun	书；书本	I borrowed a book about birds.	G1
+sense	book.2	book	verb	预订	Please book a table for six tonight.	G3
+sense	right.1	right	adj	正确的	Your first answer is right.	G1
+sense	right.2	right	noun	右边	Turn right at the small bridge.	G1
+sense	left.1	left	noun	左边	The library is on the left.	G1
+sense	left.2	left	verb	离开（leave 的过去式）	She left her umbrella on the bus.	G2
+sense	watch.1	watch	verb	观看；注视	We watch the birds from the window.	G1
+sense	watch.2	watch	noun	手表	My watch is five minutes fast.	G2
+sense	play.1	play	verb	玩；参加比赛	They play basketball after school.	G1
+sense	play.2	play	noun	戏剧；剧本	Our class prepared a short play.	G3
+sense	set.1	set	verb	放置；设定	Please set the cups on the table.	G2
+sense	set.2	set	noun	一套；一组	He bought a set of coloured pencils.	G3
+sense	kind.1	kind	adj	友善的；体贴的	It was kind of her to wait for us.	G1
+sense	kind.2	kind	noun	种类	What kind of music do you like?	G2
+sense	fine.1	fine	adj	很好的；健康的	I feel fine after a good sleep.	G2
+sense	fine.2	fine	noun	罚款	There is a fine for parking here.	G4
+sense	mean.1	mean	verb	意思是；意味着	What does this word mean in Chinese?	G2
+sense	mean.2	mean	adj	刻薄的；不友善的	It is mean to laugh at someone's mistake.	G3
+sense	park.1	park	noun	公园	We had a picnic in the park.	G1
+sense	park.2	park	verb	停放（车辆）	You can park your bike behind the shop.	G2
+sense	train.1	train	noun	火车	The train leaves at seven thirty.	G1
+sense	train.2	train	verb	训练；培养	She trains her dog to sit quietly.	G3
+sense	change.1	change	verb	改变；更换	The wind changed direction in the afternoon.	G1
+sense	change.2	change	noun	零钱；变化	Keep the change, please.	G2
+sense	order.1	order	noun	顺序；命令	Put the pictures in the right order.	G2
+sense	order.2	order	verb	点（餐）；订购	We ordered two bowls of noodles.	G2
+sense	class.1	class	noun	班级；课	Our class has twenty-eight students.	G1
+sense	class.2	class	noun	类别；等级	This ticket is for first-class travel.	G4
+phrase		get up	phrase	起床	I get up at six on school days.	G1
+phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
+phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
+phrase		take care of	phrase	照顾；处理	She takes care of the plants by the window.	G2
+phrase		pick up	phrase	捡起；接（人）	I will pick you up at the station.	G2
+phrase		put on	phrase	穿上；戴上	Put on your coat before you go out.	G1
+phrase		turn off	phrase	关掉（电器、灯）	Please turn off the light when you leave.	G2
+phrase		turn on	phrase	打开（电器、灯）	Turn on the radio if you like.	G1
+phrase		look for	phrase	寻找	We are looking for a quiet place to read.	G2
+phrase		find out	phrase	查明；发现	Let's find out when the museum closes.	G3
+phrase		come back	phrase	回来	He will come back before dinner.	G1
+phrase		get on	phrase	上车；相处	We got on the bus near the park.	G2
+phrase		get off	phrase	下车	Get off at the second stop.	G2
+phrase		wake up	phrase	醒来；叫醒	The bird's song woke me up early.	G1
+phrase		hurry up	phrase	赶快；快点	Hurry up, or we will miss the bus.	G1
+phrase		give up	phrase	放弃	Don't give up after one wrong answer.	G2
+phrase		look out	phrase	小心；留神	Look out! The floor is wet.	G2
+phrase		come in	phrase	进来	Come in and close the door, please.	G1
+phrase		sit down	phrase	坐下	Sit down and tell me what happened.	G1
+phrase		stand up	phrase	站起来	Please stand up when your name is called.	G1
+phrase		write down	phrase	写下；记下	Write down the new words in your notebook.	G2
+phrase		talk about	phrase	谈论	They talked about their favourite books.	G2
+phrase		think about	phrase	考虑；思考	Think about it before you answer.	G2
+phrase		look at	phrase	看；注视	Look at the clouds over the mountain.	G1
+phrase		listen to	phrase	听	I listen to the news while making breakfast.	G1
+phrase		wait for	phrase	等待	They wait for the rain to stop.	G1
+phrase		ask for	phrase	请求；要求	She asked for a glass of water.	G2
+phrase		look forward to	phrase	期待	We look forward to seeing you again.	G3
+phrase		at last	phrase	终于；最后	At last, the bus came around the corner.	G2
+phrase		in front of	phrase	在……前面	A tall tree stands in front of the house.	G1

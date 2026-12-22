@@ -1,0 +1,43 @@
+{
+  "framework": "GAI-1.1",
+  "n_words": 15312,
+  "default_quotas": {
+    "G1": 400,
+    "G2": 800,
+    "G3": 1100,
+    "G4": 1800,
+    "G5": 2400,
+    "G6": 3500,
+    "G7": 5312
+  },
+  "grade_counts": {
+    "G1": 400,
+    "G2": 800,
+    "G3": 1100,
+    "G4": 1800,
+    "G5": 2400,
+    "G6": 3500,
+    "G7": 5312
+  },
+  "cumulative_counts": {
+    "G1": 400,
+    "G2": 1200,
+    "G3": 2300,
+    "G4": 4100,
+    "G5": 6500,
+    "G6": 10000,
+    "G7": 15312
+  },
+  "gai_mean": 59.51,
+  "gai_min": 17.2,
+  "gai_max": 89.2,
+  "content_flags": {
+    "none": 15262,
+    "medium": 18,
+    "high": 32
+  },
+  "note": "G1–G7 是原创学段配额建议，不是任何官方课标或教材的官方对应；需用教师评定与学生数据校准。",
+  "package_version": "1.15.0",
+  "input": "data\\cijie_lexicon.tsv",
+  "output": "data\\cijie_lexicon_v115.tsv"
+}

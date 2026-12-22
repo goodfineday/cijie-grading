@@ -13,9 +13,11 @@ from dataclasses import dataclass
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
 from .l2_profile import zh_l2_load
+from .lemmatize import lemma_form
+from .maturity import sensitivity_flag
 from .themes import theme_for_word
 
-FRAMEWORK = "GAI-1.0"
+FRAMEWORK = "GAI-1.1"
 
 
 @dataclass(frozen=True)
@@ -159,7 +161,8 @@ def _quota_values(quotas: Optional[Any], n: int) -> List[int]:
 def assign_grade_bands(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None) -> List[Dict[str, Any]]:
     """按 GAI 升序和配额把词条分配到 G1–G7（保留输入顺序返回）。
 
-    排序规则：GAI 升序 → zipf 降序 → 单词升序，保证完全确定性。
+    排序规则：内容敏感性（high/medium 后置）→ GAI 升序 → zipf 降序 → 单词升序。
+    高敏感词不会被删除，只是默认不进入低龄学段；教师可在自有产品中覆盖。
     """
     work = [dict(r) for r in rows]
     if not work:
@@ -168,10 +171,13 @@ def assign_grade_bands(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] 
     for r in work:
         if "gai" not in r or str(r.get("gai", "")).strip() == "":
             r["gai"] = f"{compute_gai(r)['gai']:.1f}"
+        if not r.get("content_flag"):
+            r["content_flag"] = sensitivity_flag(str(r.get("word", "")))
     values = _quota_values(quotas, n)
     order = sorted(
         range(n),
         key=lambda i: (
+            1 if str(work[i].get("content_flag", "none")) in ("high", "medium") else 0,
             float(work[i].get("gai", 0.0)),
             -(_float(work[i].get("zipf"), 0.0) or 0.0),
             str(work[i].get("word", "")).lower(),
@@ -222,6 +228,8 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
         l2 = zh_l2_load(str(r.get("ipa", "")), word)
         r["l2_zh_load"] = f"{float(l2['zh_load']):.1f}"
         r["theme"] = theme_for_word(word)
+        r["content_flag"] = sensitivity_flag(word)
+        r["lemma_id"] = lemma_form(word)
         enriched.append(r)
     return assign_grade_bands(enriched, quotas=quotas)
 
@@ -250,6 +258,10 @@ def grade_summary(rows: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
         "gai_mean": round(sum(gai_values) / len(gai_values), 2) if gai_values else None,
         "gai_min": round(min(gai_values), 1) if gai_values else None,
         "gai_max": round(max(gai_values), 1) if gai_values else None,
+        "content_flags": {
+            k: sum(1 for r in rows if str(r.get("content_flag", "none")) == k)
+            for k in ("none", "medium", "high")
+        },
         "note": "G1–G7 是原创学段配额建议，不是任何官方课标或教材的官方对应；需用教师评定与学生数据校准。",
     }
 

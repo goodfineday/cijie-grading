@@ -1,17 +1,22 @@
 """词阶 CiJie · 六维六阶词汇难度分级算法。
 
-整体框架 CiJie-2.0 = 核心测量层 CGF-1.4 + 学段对齐层 GAI-1.0 +
-学习资料生成层 CGM-1.0。核心六维公式保持冻结；新增层用于把词库转为
-面向中国学生的分级词表与原创学习资料。
+整体框架 CiJie-2.1 = 核心测量层 CGF-1.4 + 学段对齐层 GAI-1.1 +
+学习资料生成层 CGM-1.1 + AI 模拟预验证层。核心六维公式保持冻结；
+新增层用于把词库转为面向中国学生的分级词表与原创学习资料。
 """
 
-__version__ = "1.14.0"
+__version__ = "1.15.0"
 __algorithm_version__ = "CGF-1.4"
-__framework_version__ = "CiJie-2.0"
+__framework_version__ = "CiJie-2.1"
 
+from .ai_validation import run_ai_validation
+from .core_content import CORE_ENTRIES, core_for_word
+from .feedback import analyze_feedback, write_feedback_report
 from .grade_alignment import compute_gai, enrich_rows, grade_summary
+from .lemmatize import candidate_lemmas, lemma_form
 from .materials import generate_word_cards, generate_worksheet, validate_materials, write_materials
 from .provenance import CONTENT_LICENSE, audit_lexicon
+from .senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES, phrase_for_text, senses_for_word
 from .scoring import (
     Weights,
     analyze,
@@ -43,4 +48,15 @@ __all__ = [
     "write_materials",
     "audit_lexicon",
     "profile_text",
+    "run_ai_validation",
+    "analyze_feedback",
+    "write_feedback_report",
+    "CORE_ENTRIES",
+    "core_for_word",
+    "candidate_lemmas",
+    "lemma_form",
+    "SENSE_ENTRIES",
+    "PHRASE_ENTRIES",
+    "senses_for_word",
+    "phrase_for_text",
 ]

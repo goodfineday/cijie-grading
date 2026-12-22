@@ -24,6 +24,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from . import __algorithm_version__, __version__
+from .ai_validation import run_ai_validation
 from .benchmark import (
     evaluate_anchor,
     evaluate_autolabel,
@@ -33,6 +34,7 @@ from .benchmark import (
 )
 from .calibration import classify_with_boundaries, midpoint_boundaries
 from .corpus import build_frequency_table, write_frequency_tsv
+from .feedback import write_feedback_report
 from .diagnostics import (
     ablation_analysis,
     dimension_correlations,
@@ -48,6 +50,7 @@ from .lexicon import load_anchor_lexicon, validate_graded_lexicon, validate_lexi
 from .materials import select_rows as select_material_rows
 from .materials import write_materials as write_material_files
 from .provenance import audit_lexicon
+from .senses_phrases import content_seed_summary
 from .text_profile import load_lexicon_rows, profile_text
 from .profiles import PROFILES, get_profile, profile_names
 from .reliability import calibrate_reliability
@@ -1040,6 +1043,7 @@ def cmd_grade_map(args: argparse.Namespace) -> int:
     extra = [
         "gai", "gai_ease", "gai_missing", "grade_band", "grade_band_zh",
         "grade_band_en", "grade_span", "grade_rank", "l2_zh_load", "theme",
+        "content_flag", "lemma_id",
     ]
     fieldnames = existing + [c for c in extra if c not in existing]
     out_path = Path(args.out)
@@ -1077,6 +1081,8 @@ def cmd_make_materials(args: argparse.Namespace) -> int:
             theme=args.theme,
             words=words,
             limit=args.limit,
+            exclude_flagged=bool(getattr(args, "exclude_flagged", False)),
+            exclude_espeak=bool(getattr(args, "exclude_espeak", False)),
         )
         if not selected:
             print("错误：没有匹配的词条，请检查 --band / --theme / --words / --input", file=sys.stderr)
@@ -1132,6 +1138,8 @@ def cmd_profile_text(args: argparse.Namespace) -> int:
             print("  未登录词：" + ", ".join(result["unknown_words"][:20]))
         if result["new_words"]:
             print("  相对已学边界的新词：" + ", ".join(result["new_words"][:20]))
+        if result.get("n_lemmatized_tokens"):
+            print(f"  词形还原命中：{result['n_lemmatized_tokens']} 组")
     if args.out:
         Path(args.out).parent.mkdir(parents=True, exist_ok=True)
         Path(args.out).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -1154,6 +1162,69 @@ def cmd_license_audit(args: argparse.Namespace) -> int:
         for e in report.get("errors", []):
             print("  [错误] " + e)
         print("  说明：" + report.get("note", ""))
+    return 0 if report.get("ok") else 1
+
+
+def cmd_ai_validation(args: argparse.Namespace) -> int:
+    try:
+        rows = load_lexicon_rows(args.input)
+        if not rows:
+            print("错误：输入词库为空", file=sys.stderr)
+            return 2
+        report = run_ai_validation(
+            rows,
+            args.out,
+            seed=args.seed,
+            n_words=args.words,
+            n_raters=args.raters,
+            items_per_band=args.items_per_band,
+            students_per_band=args.students_per_band,
+        )
+        report["content_seed"] = content_seed_summary(rows)
+        out = Path(args.out)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "ai_validation.json").write_text(
+            json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        t = report["teacher_blind_rating"]
+        s = report["student_pilot"]
+        print("AI 模拟内部预验证（synthetic_ai_validation；不是真人外部效度）")
+        print(f"  AI 教师盲评：{t['n_words']} 词 × {t['n_raters']} 位；alpha={t['krippendorff_alpha_ordinal']}，"
+              f"ICC={t['icc_2_1']}，相邻学段命中率={t['consensus_adjacent_accuracy'] * 100:.1f}%")
+        print(f"  AI 学生试测：{s['n_students']} 人 × {s['n_items']} 题；Rasch 收敛={s['converged']}，"
+              f"与 CJI 排序相关={s['spearman_rasch_b_vs_cji']}")
+        print(f"  输出目录：{args.out}")
+    return 0
+
+
+def cmd_feedback_report(args: argparse.Namespace) -> int:
+    try:
+        lex_rows = load_lexicon_rows(args.lexicon) if args.lexicon else None
+        report = write_feedback_report(args.input, args.out, lexicon_rows=lex_rows)
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        print("匿名作答日志数据闭环报告")
+        if not report.get("ok"):
+            print("  未通过：字段/匿名化校验失败")
+            for e in report.get("validation", {}).get("errors", []):
+                print("  [错误] " + e)
+            return 1
+        print(f"  参与者 {report['n_participants']} 人，词项 {report['n_items']} 个，"
+              f"已拟合 {report['n_fitted_items']} 个；收敛={report['converged']}")
+        print(f"  Rasch 难度与 CJI 排序相关={report['spearman_rasch_vs_cji']}")
+        print(f"  输出目录：{args.out}")
+        for w in report.get("validation", {}).get("warnings", []):
+            print("  [提示] " + w)
     return 0 if report.get("ok") else 1
 
 
@@ -1315,6 +1386,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--words", help="逗号分隔的指定词表（覆盖 --band/--theme 排序）")
     p.add_argument("--limit", type=int, default=12, help="最多选词数（默认 12）")
     p.add_argument("--title", help="资料标题（可选）")
+    p.add_argument("--exclude-flagged", action="store_true", help="排除 medium/high 内容敏感性词")
+    p.add_argument("--exclude-espeak", action="store_true", help="排除 eSpeak 机器音标来源（仅保留 CMUdict）")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_make_materials)
 
@@ -1332,6 +1405,24 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("path", nargs="?", default="data/cijie_lexicon.tsv")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_license_audit)
+
+    p = sub.add_parser("ai-validation", help="AI 模拟教师盲评与学生小样本试测（内部预验证）")
+    p.add_argument("--input", default="data/cijie_lexicon.tsv", help="已分级词库 TSV")
+    p.add_argument("--out", default="reports/v1.15", help="输出目录")
+    p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--words", type=int, default=350, help="教师盲评抽样词数（默认 350）")
+    p.add_argument("--raters", type=int, default=3, help="AI 模拟评分者数（至少 2）")
+    p.add_argument("--items-per-band", type=int, default=6)
+    p.add_argument("--students-per-band", type=int, default=30)
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_ai_validation)
+
+    p = sub.add_parser("feedback-report", help="把匿名作答日志拟合成词项校准报告（不复制原始日志）")
+    p.add_argument("--input", required=True, help="匿名作答 CSV/TSV：participant_id,item_id,correct")
+    p.add_argument("--out", required=True, help="输出目录")
+    p.add_argument("--lexicon", help="可选：词库 TSV，用于比较 Rasch 难度与 CJI")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_feedback_report)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)

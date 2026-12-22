@@ -34,6 +34,12 @@
     - `text_profile.py`：文本级阶段覆盖与新词画像；
     - `materials.py`：CGM-1.0 词卡、练习纸、答案页与 manifest 生成及质检模板；
     - `provenance.py`：来源台账、许可与发布前审计。
+12. **v1.15 增量原创内容**：
+    - `core_content.py`：157 个高频词的原创中文释义与原创英文例句；
+    - `senses_phrases.py`：32 条原创多义项切分与 30 条原创短语示例；
+    - `lemmatize.py`、`maturity.py`、`themes.py` 的原创规则与种子词表；
+    - `ai_validation.py`：合成 AI 教师盲评与学生 Rasch 预验证模型（合成数据，非真人证据）；
+    - `feedback.py`：匿名作答日志到 Rasch 词项校准的原创数据闭环代码。
 
 ## 3. 明确排除的第三方内容
 

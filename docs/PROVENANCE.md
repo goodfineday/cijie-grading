@@ -58,3 +58,9 @@ python -m cijie license-audit data/cijie_lexicon.tsv --json
 ```
 
 输出会列出 `ipa_source`、`review_status`、`grade_counts`、警告和第三方声明。它是工程自查，不构成法律意见。
+
+## 6. v1.15 新增内容与合成数据声明
+
+- **原创核心内容种子**：`src/cijie/core_content.py`（157 个高频词中文释义与原创例句）与 `src/cijie/senses_phrases.py`（32 条多义项 + 30 条高频短语）由本项目独立撰写；导出文件为 `data/cijie_core_content.tsv`、`data/cijie_senses_phrases.tsv`。均适用 `CiJie-Original-Content-1.0`。
+- **AI 模拟预验证数据**：`reports/v1.15/ai_teacher_ratings.csv`、`ai_student_responses.csv`、`ai_validation.json` 为合成数据（`synthetic_ai_validation`、`external_validity=false`），不是真人教师/学生记录。它们可用于内部回归与流程自检，**不得**在宣传或论文中写成真实外部验证结果。
+- **商用建议**：面向低龄发布时，可在资料生成命令中同时使用 `--exclude-flagged` 与 `--exclude-espeak`；这降低风险但不替代对第三方条款的最终核对与人工审校。

@@ -1,0 +1,13 @@
+﻿word	ipa	ipa_source	pos	register	concreteness	opacity	zipf	stage_code	stage_name_zh	cji	gai	grade_band	grade_band_zh	gai_ease	l2_zh_load	theme	lemma_id	content_flag	meaning_zh	example_original	sense_count	confidence	evidence_ratio	review_status	source
+cat	kæt	cmudict_ipa	noun	everyday	4		4.78	S1	萌发阶	29.0	29.1	G1	小学低段	0.7082	14.0	animals	cat	none	猫	The cat sleeps under the wooden chair.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+dog	dɔg	cmudict_ipa	noun	everyday	4		5.10	S1	萌发阶	26.6	26.5	G1	小学低段	0.7370	8.0	animals	dog	none	狗	Our dog waits by the garden gate.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+apple	ˈæpəl	cmudict_ipa	noun	everyday	4		4.76	S2	具象阶	32.3	32.1	G2	小学中段	0.6824	14.0	food	apple	none	苹果	I put a red apple in my lunch box.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+book	bʊk	cmudict_ipa	noun	everyday	4		5.43	S1	萌发阶	25.8	25.3	G1	小学低段	0.7547	8.0	school	book	none	书；书本	This book has a map of the stars.	2	中	0.7878	auto_assisted_unreviewed	original_curated_v1
+red	rɛd	cmudict_ipa	adj	everyday	3		5.32	S2	具象阶	30.4	30.4	G2	小学中段	0.6968	16.0	general	red	none	红色的；红色	She wore a red scarf in winter.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+blue	blu	cmudict_ipa	adj	everyday	3		5.13	S2	具象阶	32.7	32.9	G2	小学中段	0.6677	10.0	general	blue	none	蓝色的；蓝色	The sky is deep blue today.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+water	ˈwɔtər	cmudict_ipa	noun	everyday	4		5.52	S1	萌发阶	26.9	26.1	G1	小学低段	0.7508	16.0	food	water	none	水	Please bring a bottle of water to the park.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+family	ˈfæməli	cmudict_ipa	noun	everyday	2		5.66	S2	具象阶	37.2	36.3	G3	小学高段	0.6514	6.0	family	family	none	家庭；家人	My family plays cards on rainy evenings.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+friend	frɛnd	cmudict_ipa	noun	everyday	4		5.37	S1	萌发阶	28.6	28.1	G1	小学低段	0.7253	26.0	general	friend	none	朋友	A good friend listens before giving advice.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+school	skul	cmudict_ipa	noun	everyday	4		5.71	S1	萌发阶	28.6	26.9	G1	小学低段	0.7559	18.0	school	school	none	学校	Our school has a small garden behind it.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+happy	ˈhæpi	cmudict_ipa	adj	everyday	3		5.35	S2	具象阶	33.4	33.0	G2	小学中段	0.6755	6.0	emotions	happy	none	快乐的；高兴的	I feel happy when my friends arrive.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+rain	reɪn	cmudict_ipa	noun	everyday	4		4.71	S2	具象阶	30.5	30.7	G2	小学中段	0.6899	16.0	nature	rain	none	雨；下雨	The rain tapped softly on the window.		中	0.7878	auto_assisted_unreviewed	original_curated_v1

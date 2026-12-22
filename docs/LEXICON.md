@@ -73,18 +73,22 @@
 | `profile` | `balanced` |
 | `source` | `original_curated_v1` |
 | `review_status` | `auto_assisted_unreviewed`（15,000 词）或 `curated_overrides_unreviewed`（312 个高阶词，AI 辅助整理但未人工复核） |
-| `gai` / `gai_ease` / `gai_missing` | GAI-1.0 学段适配指数（0–100）、可教性代理值、缺失输入字段 |
+| `gai` / `gai_ease` / `gai_missing` | GAI-1.1 学段适配指数（0–100）、可教性代理值、缺失输入字段 |
 | `grade_band` / `grade_band_zh` / `grade_band_en` / `grade_span` | 原创默认配额 G1–G7 学段建议（不是官方课标对应） |
-| `grade_rank` | 按 GAI 升序、zipf 降序、单词升序得到的全库排名 |
+| `grade_rank` | 按「内容敏感性后置 → GAI 升序 → zipf 降序 → 单词升序」得到的全库排名 |
 | `l2_zh_load` | 中文母语者英语发音/拼写迁移负荷（0–100，辅助列，不进入 CJI） |
-| `theme` | 原创轻量主题标签；未命中为 `general` |
+| `theme` | 原创主题标签（22 个主题种子 + 屈折/复合启发式）；未命中为 `general` |
+| `content_flag` | `none` / `medium` / `high` 内容敏感性标记；medium/high 默认后置，不删除 |
+| `lemma_id` | 轻量词形还原后的词元（如 `children→child`、`running→run`） |
 
-## 3. 覆盖率与分布（v1.14，300 次抽样 MC；构建报告）
+## 3. 覆盖率与分布（v1.15，300 次抽样 MC；构建报告）
 
 - 词数：**15,312**（基础 3,036 + 增补 12,276；跨文件重复候选 10,817 条已由脚本去除，重复候选不计入词库）
-- 学段分布（GAI-1.0 默认配额）：G1 400、G2 800、G3 1,100、G4 1,800、G5 2,400、G6 3,500、G7 5,312
+- 学段分布（GAI-1.1 默认配额）：G1 400、G2 800、G3 1,100、G4 1,800、G5 2,400、G6 3,500、G7 5,312
 - GAI 范围：17.2–89.2（均值 59.51）；中文母语迁移负荷均值 26.49
-- 主题标签：general 15,096 + 12 个原创主题词集共 216 词（轻量标签，非完整分类）
+- 内容敏感性：none 15,262、medium 18、high 32（默认后置到较高学段，不删除）
+- 主题标签：general 13,118 + 22 个原创主题种子/启发式共 2,194 词（14.3%，非完整分类）
+- 原创内容种子：157 个核心词中文释义/例句、32 条多义项、30 条短语；独立存放于 `data/cijie_core_content.tsv` 与 `data/cijie_senses_phrases.tsv`，不改变主词库的自动标注状态。
 - IPA 覆盖：**100.00%**（CMUdict 直接 14,171 词 + 英式拼写归一化复用 CMU 37 词 + eSpeak NG 1,104 词；词缀近似回退 0 词）
 - 词性覆盖：**95.13%**（原创常见词白名单 + 补充/修正词性表 + 形态规则；746 个词仍弃权）
 - 自动语域覆盖：**49.83%**（保守弃权 + 312 个高阶词归类 formal/academic）

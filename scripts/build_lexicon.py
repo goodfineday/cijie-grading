@@ -32,6 +32,7 @@ from cijie.phonology import normalize_espeak_ipa
 from cijie.provenance import CONTENT_LICENSE
 from cijie.semantics_extra import CURATED_WORDS
 from cijie.scoring import analyze, estimate_uncertainty
+from cijie.senses_phrases import content_seed_summary
 from cijie.themes import theme_counts
 
 COLUMNS = [
@@ -67,6 +68,8 @@ COLUMNS = [
     "grade_rank",
     "l2_zh_load",
     "theme",
+    "content_flag",
+    "lemma_id",
 ]
 
 
@@ -363,6 +366,8 @@ def build_lexicon(
         "gai_max": g_summary["gai_max"],
         "l2_zh_load_mean": round(sum(l2_values) / len(l2_values), 2) if l2_values else None,
         "theme_counts": theme_counts([r["word"] for r in rows]),
+        "content_flags": g_summary.get("content_flags"),
+        "core_content": content_seed_summary(rows),
         "grade_quota_note": "G1–G7 为原创默认学段配额建议，不是任何官方课标或教材的官方对应；可用 grade-map --quotas 自定义。",
         "data_license": f"{CONTENT_LICENSE} (original word list, annotations, templates; commercial use permitted with attribution; third-party components remain under their own terms)",
     }

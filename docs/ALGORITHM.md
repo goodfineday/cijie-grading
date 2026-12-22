@@ -301,9 +301,9 @@ CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚�
 
 ## 12. 版本与复现
 
-- 算法版本号：`CGF-1.4`；整体框架版本：`CiJie-2.0`；包版本：`1.14.0`；可选词频依赖固定为 `wordfreq==3.1.1`（Apache-2.0）。
+- 算法版本号：`CGF-1.4`；整体框架版本：`CiJie-2.1`；包版本：`1.15.0`；可选词频依赖固定为 `wordfreq==3.1.1`（Apache-2.0）。
 - 复现关键结果：
-  - `python -m unittest discover -s tests`（110 项测试）
+  - `python -m unittest discover -s tests`（156 项测试）
   - `PYTHONPATH=src python scripts/check_baseline.py`（CI 基线校验）
   - `python -m cijie benchmark`（150 锚点手动/完整）
   - `python -m cijie benchmark --auto`（自动标注模式）
@@ -346,3 +346,14 @@ GAI=100\left(0.60\cdot\frac{CJI}{100}+0.40(1-\text{ease})\right)
 - G1–G7 配额、GAI 权重与 `l2_zh_load` 是透明专家启发式，尚未用真实教师/学生数据校准；
 - 学习资料模板解决的是「版权洁净、可审计、可扩展的生成管线」，不是替代教师审校；
 - 因此对外应表述为「参考学段建议 / 原创教学内容生成工具」，不得宣称官方教材同步或已获得外部效度认证。
+
+## 14. CiJie-2.1 增量层（v1.15）
+
+核心 CGF-1.4 六维公式与冻结边界不变；v1.15 增强「可教性、内容安全、内部预验证与数据闭环」：
+
+1. **GAI-1.1**：在 GAI 排序前加入 `content_flag`（`maturity.py`）：medium/high 暴力、成瘾、成人、严重疾病词默认后置，不删除；教师可在自有产品覆盖。
+2. **词形还原**（`lemmatize.py`）：轻量不规则表 + 规则候选，用于文本画像、主题匹配与 `lemma_id` 字段；不是完整形态学分析器。
+3. **内容种子 layer**：`core_content.py`（157 个高频词原创中文释义+例句）、`senses_phrases.py`（32 条多义项 + 30 条短语）；`materials.py` 自动填充并标注覆盖数，未覆盖不编造。
+4. **主题层扩充**：22 个主题 + 屈折/派生/复合词启发式，覆盖 2,194/15,312 词；仍是种子式主题标签，不是完整语义分类。
+5. **AI 模拟预验证**（`ai_validation.py`，AI-VALIDATION-1.0）：合成教师盲评与合成学生 Rasch；明确标注 `synthetic_ai_validation`、`external_validity=false`，只作内部回归与流程自检，详见 [`AI_VALIDATION.md`](AI_VALIDATION.md)。
+6. **匿名作答数据闭环**（`feedback.py`，CJI-FEEDBACK-1.0）：最小字段 `participant_id,item_id,correct`，拒绝疑似手机号/邮箱 ID，拟合 Rasch 并输出去标识化汇总；详见 [`DATA_LOOP.md`](DATA_LOOP.md)。

@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "file": "data\\cijie_lexicon.tsv",
+  "n_rows": 15312,
+  "fieldnames": [
+    "word",
+    "ipa",
+    "ipa_source",
+    "pos",
+    "register",
+    "concreteness",
+    "opacity",
+    "zipf",
+    "stage_code",
+    "stage_name_zh",
+    "stage_name_en",
+    "cji",
+    "cji_low",
+    "cji_high",
+    "stage_probability",
+    "probability_model",
+    "confidence",
+    "evidence_ratio",
+    "auto_annotated",
+    "profile",
+    "source",
+    "review_status",
+    "gai",
+    "gai_ease",
+    "gai_missing",
+    "grade_band",
+    "grade_band_zh",
+    "grade_band_en",
+    "grade_span",
+    "grade_rank",
+    "l2_zh_load",
+    "theme",
+    "content_flag",
+    "lemma_id"
+  ],
+  "ipa_sources": {
+    "cmudict_ipa": 14171,
+    "cmudict_spelling_variant": 37,
+    "espeak_ng_ipa": 1104
+  },
+  "review_status": {
+    "auto_assisted_unreviewed": 15000,
+    "curated_overrides_unreviewed": 312
+  },
+  "stage_counts": {
+    "S1": 288,
+    "S2": 1941,
+    "S3": 4903,
+    "S4": 2438,
+    "S5": 1871,
+    "S6": 3871
+  },
+  "grade_counts": {
+    "G1": 400,
+    "G2": 800,
+    "G3": 1100,
+    "G4": 1800,
+    "G5": 2400,
+    "G6": 3500,
+    "G7": 5312
+  },
+  "content_license": "CiJie-Original-Content-1.0",
+  "code_license": "MIT",
+  "commercial_use": "permitted_for_original_content_with_attribution; third-party components remain under their own terms",
+  "third_party_notices": [
+    "CMU Pronouncing Dictionary (Carnegie Mellon University) — IPA conversion source; raw dictionary not redistributed.",
+    "wordfreq 3.1.1 — numeric zipf feature only; package not redistributed.",
+    "eSpeak NG via piper-tts — build-time phonemizer for a subset of IPA entries; tool not redistributed."
+  ],
+  "source_ledger": [
+    {
+      "id": "original_selection",
+      "used_in": "data/lexicon_src/**, data/cijie_lexicon.tsv (word, stage, CJI, GAI, annotations)",
+      "origin": "本项目原创选词、规则、标注与计算",
+      "license": "CiJie-Original-Content-1.0",
+      "commercial_use": "allowed_with_attribution"
+    },
+    {
+      "id": "cmudict_ipa",
+      "used_in": "cijie_lexicon.tsv ipa where ipa_source in (cmudict_ipa, cmudict_spelling_variant)",
+      "origin": "CMU Pronouncing Dictionary via eng-to-ipa build-time conversion",
+      "license": "CMUdict BSD-style notice; raw dictionary not redistributed",
+      "commercial_use": "verify_current_terms_and_retain_acknowledgment"
+    },
+    {
+      "id": "espeak_ng_ipa",
+      "used_in": "cijie_lexicon.tsv ipa where ipa_source == espeak_ng_ipa",
+      "origin": "piper-tts bundled eSpeak NG phonemizer (build time only)",
+      "license": "eSpeak NG tool license (GPLv3-family); generated IPA strings are factual phonetic output; tool/code not redistributed",
+      "commercial_use": "retain notice_and_confirm_output_use_with_counsel"
+    },
+    {
+      "id": "wordfreq_zipf",
+      "used_in": "cijie_lexicon.tsv zipf",
+      "origin": "wordfreq==3.1.1 numeric frequency feature (build time only; package/data not redistributed)",
+      "license": "Apache-2.0 upstream terms; verify at release",
+      "commercial_use": "allowed_subject_to_upstream_terms"
+    },
+    {
+      "id": "user_supplied",
+      "used_in": "cijie batch / grade-map / profile-text inputs",
+      "origin": "user-provided data; algorithm performs computation only",
+      "license": "user must ensure input rights",
+      "commercial_use": "depends_on_user_input_rights"
+    },
+    {
+      "id": "original_core_content",
+      "used_in": "src/cijie/core_content.py, src/cijie/senses_phrases.py, generated materials",
+      "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例",
+      "license": "CiJie-Original-Content-1.0",
+      "commercial_use": "allowed_with_attribution"
+    },
+    {
+      "id": "ai_simulated_validation",
+      "used_in": "reports/v1.15/ai_*.csv, ai_validation.json",
+      "origin": "本项目代码生成的合成 AI 评分者与合成学生作答",
+      "license": "CiJie-Original-Content-1.0",
+      "commercial_use": "allowed_as_internal_prevalidation_only_not_human_evidence"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "1104 个 espeak_ng_ipa 音标为机器 G2P，未逐词人工听审",
+    "15312 个词条仍为未复核状态（auto_assisted_unreviewed / curated_overrides_unreviewed）"
+  ],
+  "note": "这是工程审计，不构成法律意见；正式商业发布前请核对第三方许可原文并保留署名。"
+}

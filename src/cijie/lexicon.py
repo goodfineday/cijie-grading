@@ -290,6 +290,12 @@ def validate_graded_lexicon(path: str) -> Dict[str, object]:
                     errors.append(f"第 {i} 行 {col} 越界：{val}")
             except ValueError:
                 errors.append(f"第 {i} 行 {col} 不是数字")
+        flag = (row.get("content_flag") or "").strip().lower()
+        if flag and flag not in {"none", "medium", "high"}:
+            errors.append(f"第 {i} 行 content_flag 非法：{flag!r}")
+        lemma = (row.get("lemma_id") or "").strip().lower()
+        if lemma and not all(ch.isalpha() or ch in "' -" for ch in lemma):
+            errors.append(f"第 {i} 行 lemma_id 含非法字符：{lemma!r}")
     return {
         "file": str(file_path),
         "ok": not errors,

@@ -15,10 +15,12 @@ from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence
 
 from . import __version__
+from .core_content import core_for_word
 from .grade_alignment import GRADE_BY_CODE
 from .phonology import score_phonology_ipa
+from .senses_phrases import senses_for_word
 
-FRAMEWORK = "CGM-1.0"
+FRAMEWORK = "CGM-1.1"
 WORD_LIST_COLUMNS = [
     "word",
     "ipa",
@@ -37,6 +39,11 @@ WORD_LIST_COLUMNS = [
     "gai_ease",
     "l2_zh_load",
     "theme",
+    "lemma_id",
+    "content_flag",
+    "meaning_zh",
+    "example_original",
+    "sense_count",
     "confidence",
     "evidence_ratio",
     "review_status",
@@ -60,6 +67,8 @@ def select_rows(
     theme: Optional[str] = None,
     min_gai: Optional[float] = None,
     max_gai: Optional[float] = None,
+    exclude_flagged: bool = False,
+    exclude_espeak: bool = False,
 ) -> List[Dict[str, Any]]:
     """按学段、主题、词表和 GAI 范围选词；结果按 GAI 升序、词频降序、单词升序。"""
     work: List[Dict[str, Any]] = [dict(r) for r in rows if r.get("word")]
@@ -75,6 +84,10 @@ def select_rows(
         work = [r for r in work if _num(r.get("gai"), _num(r.get("cji"))) >= min_gai]
     if max_gai is not None:
         work = [r for r in work if _num(r.get("gai"), _num(r.get("cji"))) <= max_gai]
+    if exclude_flagged:
+        work = [r for r in work if str(r.get("content_flag", "none")).strip().lower() not in ("high", "medium")]
+    if exclude_espeak:
+        work = [r for r in work if "espeak" not in str(r.get("ipa_source", "")).lower()]
     if words:
         wanted = [w.strip().lower() for w in words if w.strip()]
         by_word = {str(r["word"]).strip().lower(): r for r in work}
@@ -117,7 +130,7 @@ def generate_word_cards(rows: Sequence[Mapping[str, Any]], title: str) -> str:
         f"# {title}",
         "",
         "> 词卡由词阶 CiJie 原创模板生成；音标、分级与提示来自可审计的词库字段。",
-        "> 中文释义请由使用者按合法来源补充；本页面不复制词典或教材释义。",
+        "> 中文释义与例句仅使用本项目原创种子库或调用者提供的合法内容；未覆盖词不编造释义，请按合法来源补充。",
         "",
     ]
     for i, r in enumerate(rows, start=1):
@@ -144,8 +157,16 @@ def generate_word_cards(rows: Sequence[Mapping[str, Any]], title: str) -> str:
             lines.append(f"- 主题：{r.get('theme')}")
         if r.get("meaning_zh"):
             lines.append(f"- 中文释义：{r.get('meaning_zh')}")
+        if r.get("lemma_id") and str(r.get("lemma_id")).lower() != word.lower():
+            lines.append(f"- 词元：{r.get('lemma_id')}")
         if r.get("l2_zh_load"):
             lines.append(f"- 中文母语迁移负荷：{r.get('l2_zh_load')}/100")
+        if r.get("content_flag") in ("medium", "high"):
+            lines.append(f"- 内容提示：{r.get('content_flag')}（已默认后置到较高学段）")
+        if r.get("example_original"):
+            lines.append(f"- 原创例句：{r.get('example_original')}")
+        if r.get("sense_count") and str(r.get("sense_count")).isdigit() and int(r["sense_count"]) > 1:
+            lines.append(f"- 多义词条：{r.get('sense_count')} 个义项（见独立义项表）")
         lines.append(f"- 学习提示：{_zh_tip(r)}")
         lines.append("- 复习任务：朗读 3 遍 → 遮住音标拼写 → 用该词写一句原创英文句子。")
         if r.get("review_status"):
@@ -176,9 +197,17 @@ def generate_worksheet(rows: Sequence[Mapping[str, Any]], title: str) -> str:
     lines += ["", "## 四、原创造句", "", "用下列单词各写一句英文句子（不得抄写现成课文或例句）：", ""]
     for i, r in enumerate(rows, start=1):
         lines += [f"{i}. **{r.get('word', '')}**", "   ____________________________________________________________"]
+    examples = [(str(r.get("word", "")), str(r.get("example_original", "")).strip()) for r in rows if r.get("example_original")]
+    if examples:
+        lines += ["", "## 五、读原创例句，再仿写", "", "先读例句，再换一个场景写自己的句子：", ""]
+        for w, ex in examples:
+            lines += [f"- **{w}**：{ex}", "  - 我的句子：________________________________________________"]
+        check_no = "六"
+    else:
+        check_no = "五"
     lines += [
         "",
-        "## 五、自我检查",
+        f"## {check_no}、自我检查",
         "",
         "- [ ] 我能独立读出每个单词。",
         "- [ ] 我能根据音标写出单词。",
@@ -214,6 +243,21 @@ def write_materials(
 ) -> Dict[str, Any]:
     if not rows:
         raise ValueError("没有可用的词条，无法生成学习资料")
+    # 用原创种子层补齐释义/例句；不覆盖调用者已提供的合法内容。
+    prepared: List[Dict[str, Any]] = []
+    for raw in rows:
+        r = dict(raw)
+        word = str(r.get("word", "")).strip().lower()
+        seed = core_for_word(word)
+        if seed:
+            if not str(r.get("meaning_zh", "")).strip():
+                r["meaning_zh"] = seed["meaning_zh"]
+            if not str(r.get("example_original", "")).strip():
+                r["example_original"] = seed["example_original"]
+        n_senses = len(senses_for_word(word))
+        r["sense_count"] = str(n_senses) if n_senses > 1 else ""
+        prepared.append(r)
+    rows = prepared
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     band_label = ""
@@ -244,6 +288,9 @@ def write_materials(
         "band": band.strip().upper() if band else None,
         "theme": theme.strip().lower() if theme else None,
         "n_words": len(rows),
+        "n_core_glossed": sum(1 for r in rows if str(r.get("meaning_zh", "")).strip()),
+        "n_original_examples": sum(1 for r in rows if str(r.get("example_original", "")).strip()),
+        "n_polysemous": sum(1 for r in rows if str(r.get("sense_count", "")).isdigit() and int(r["sense_count"]) > 1),
         "words": [str(r.get("word", "")) for r in rows],
         "files": ["word_list.tsv", "word_cards.md", "worksheet.md", "answer_key.md"],
         "originality": "所有标题、中文指令、词卡排版、练习模板与提示均为本项目原创；未复制教材、词典或第三方例句。",

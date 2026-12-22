@@ -1,0 +1,11 @@
+﻿word	ipa	ipa_source	pos	register	concreteness	opacity	zipf	stage_code	stage_name_zh	cji	gai	grade_band	grade_band_zh	gai_ease	l2_zh_load	theme	lemma_id	content_flag	meaning_zh	example_original	sense_count	confidence	evidence_ratio	review_status	source
+wild	waɪld	cmudict_ipa	noun	everyday	4		4.80	S2	具象阶	30.5	30.4	G2	小学中段	0.6980	18.0	animals	wild	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+bear	bɛr	cmudict_ipa	noun	everyday	4		4.71	S2	具象阶	30.5	30.7	G2	小学中段	0.6899	16.0	animals	bear	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+farm	fɑrm	cmudict_ipa	noun	everyday	4		4.75	S2	具象阶	30.9	30.8	G2	小学中段	0.6935	26.0	animals	farm	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+fox	fɑks	cmudict_ipa	noun	everyday	4		4.66	S2	具象阶	31.1	30.8	G2	小学中段	0.6974	18.0	animals	fox	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+horse	hɔrs	cmudict_ipa	noun	everyday	4		4.76	S2	具象阶	31.7	31.7	G2	小学中段	0.6824	26.0	animals	horse	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+bird	bərd	cmudict_ipa	noun	everyday	4		4.63	S2	具象阶	31.8	31.8	G2	小学中段	0.6827	26.0	animals	bird	none	鸟	A small bird sings on the windowsill.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+pet	pɛt	cmudict_ipa	noun	everyday	4		4.45	S2	具象阶	31.6	31.8	G2	小学中段	0.6785	8.0	animals	pet	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+animal	ˈænəməl	cmudict_ipa	noun	everyday	4		4.81	S2	具象阶	34.0	33.4	G2	小学中段	0.6749	14.0	animals	animal	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+being	biɪŋ	cmudict_ipa	aux	everyday	1.5		5.95	S2	具象阶	35.8	33.7	G2	小学中段	0.6945	8.0	animals	be	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+million	ˈmɪljən	cmudict_ipa	num	everyday			5.33	S2	具象阶	34.4	33.7	G2	小学中段	0.6747	18.0	animals	million	none				中	0.7188	auto_assisted_unreviewed	original_curated_v1

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cijie-grading"
-version = "1.14.0"
-description = "词阶 CiJie：六维六阶词汇难度分级算法（含 GAI 学段对齐、中文迁移负荷、原创学习资料生成与 15,312 词原创分级词库）"
+version = "1.15.0"
+description = "词阶 CiJie：六维六阶词汇难度分级算法（含 GAI-1.1 学段对齐、中文迁移负荷、原创内容种子、AI 模拟预验证、匿名数据闭环与 15,312 词原创分级词库）"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }

@@ -50,6 +50,20 @@ SOURCE_LEDGER = [
         "license": "user must ensure input rights",
         "commercial_use": "depends_on_user_input_rights",
     },
+    {
+        "id": "original_core_content",
+        "used_in": "src/cijie/core_content.py, src/cijie/senses_phrases.py, generated materials",
+        "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例",
+        "license": CONTENT_LICENSE,
+        "commercial_use": "allowed_with_attribution",
+    },
+    {
+        "id": "ai_simulated_validation",
+        "used_in": "reports/v1.15/ai_*.csv, ai_validation.json",
+        "origin": "本项目代码生成的合成 AI 评分者与合成学生作答",
+        "license": CONTENT_LICENSE,
+        "commercial_use": "allowed_as_internal_prevalidation_only_not_human_evidence",
+    },
 ]
 
 THIRD_PARTY_NOTICES = [

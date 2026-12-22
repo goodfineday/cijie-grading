@@ -18,6 +18,7 @@ import re
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence
 
+from .lemmatize import candidate_lemmas
 from .stages import STAGES
 
 _TOKEN_RE = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)?")
@@ -40,6 +41,9 @@ def _lookup_token(token: str, lexicon: Mapping[str, Mapping[str, str]]) -> Optio
         return lexicon[token]
     if token.endswith("'s") and token[:-2] in lexicon:
         return lexicon[token[:-2]]
+    for cand in candidate_lemmas(token):
+        if cand in lexicon:
+            return lexicon[cand]
     return None
 
 
@@ -66,6 +70,8 @@ def profile_text(
     new_words: List[str] = []
     seen_new = set()
     seen_unknown = set()
+    lemmatized: List[Dict[str, str]] = []
+    seen_lemma_pairs = set()
 
     known_band_level = _GRADE_ORDER.get((known_band or "").strip().upper())
     known_stage_level = _STAGE_ORDER.get((known_stage or "").strip().upper())
@@ -83,6 +89,10 @@ def profile_text(
             continue
         known += 1
         matched_tokens.append(row)
+        base_word = str(row.get("word", "")).strip().lower()
+        if base_word and tok != base_word and (tok, base_word) not in seen_lemma_pairs:
+            seen_lemma_pairs.add((tok, base_word))
+            lemmatized.append({"form": tok, "lemma": base_word})
         stage = str(row.get("stage_code", "")).strip().upper()
         if stage in stage_counts:
             stage_counts[stage] += 1
@@ -98,9 +108,11 @@ def profile_text(
             is_new = _GRADE_ORDER[band] > known_band_level
         elif known_stage_level is not None and stage in _STAGE_ORDER:
             is_new = _STAGE_ORDER[stage] > known_stage_level
-        if is_new and tok not in seen_new:
-            seen_new.add(tok)
-            new_words.append(tok)
+        if is_new:
+            key = base_word or tok
+            if key not in seen_new:
+                seen_new.add(key)
+                new_words.append(key)
 
     n_tokens = len(tokens)
     n_unique = len(set(tokens))
@@ -133,9 +145,11 @@ def profile_text(
         "grade_counts": grade_counts,
         "grade_share": grade_share,
         "unknown_words": sorted(unknown),
+        "lemmatized_tokens": lemmatized[:40],
+        "n_lemmatized_tokens": len(lemmatized),
         "known_band": known_band,
         "known_stage": known_stage,
         "new_words": sorted(new_words),
         "new_word_token_ratio": round(len(new_words) / n_unique, 4) if n_unique else 0.0,
-        "note": "基于内置词表的词级画像；未登录词和词形变化会影响覆盖率，不能替代人工审读。",
+        "note": "基于内置词表的词级画像，含轻量词形还原；未登录词和句法复杂度仍会影响判断，不能替代人工审读。",
     }
