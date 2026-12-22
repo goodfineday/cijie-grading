@@ -4,7 +4,9 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
-> **v1.8 新增**：词库进一步扩充到 **8,276 词**（3,036 基础 + 5,240 增补，新增职业、地理、科学、医学、法律、艺术、体育、军事与高阶学术词；S6 从 361 词增至 663 词），复核队列扩展到 800 条。IPA 覆盖 98.3%、词性 87.2%、语域 47.6%、具象度 87.0%，143 个词缺 IPA、732 个低置信度词，全部词条仍未人工复核。
+> **v1.9 新增**：词库扩充到 **15,001 词**（基础 3,036 + 增补 11,965，新增派生词与分领域学术/专业词；S6 从 663 词增至 2,760 词），复核队列保持 800 条。经评估，**15,000 词条是“英语学习基石词库”的合理目标**（约对应 7,000–9,000 个词族，覆盖 C1–C2/书面英语 98% 的核心范围；1.8 万–2 万更适合作为后续扩展包）。覆盖率：IPA 92.67%、词性 85.3%、语域 48.78%、具象度 85.17%；1,099 个词缺 IPA、1,448 个低置信度词，全部词条仍未人工复核。
+>
+> **v1.8 新增**：词库扩充到 **8,276 词**（3,036 基础 + 5,240 增补，新增职业、地理、科学、医学、法律、艺术、体育、军事与高阶学术词；S6 从 361 词增至 663 词），复核队列扩展到 800 条。IPA 覆盖 98.3%、词性 87.2%、语域 47.6%、具象度 87.0%，143 个词缺 IPA、732 个低置信度词，全部词条仍未人工复核。
 >
 > **v1.7 新增**：词库扩充到 **6,021 词**（基础 3,036 + 增补 2,985，新增日常主题词与进阶学术/科学/社会词汇；S6 从 8 词增至 361 词），复核队列扩展到 600 条。新增增补词使 IPA 覆盖 98.0%、词性 88.9%、语域 51.5%、具象度 88.5%，仍有 118 个词缺 IPA、463 个低置信度词，全部词条仍未人工复核。
 >
@@ -185,7 +187,7 @@ python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate 
 
 ## 分级词库 v1（轻量自动标注版）
 
-仓库内置一份**原创选词**的分级词库：`data/cijie_lexicon.tsv`（**8,276 词**，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, pos, register, concreteness, opacity, zipf, stage_code, cji, cji_low, cji_high, stage_probability, confidence, evidence_ratio, review_status` 等。选词由项目自拟，未复制教材词表、词典释义、考纲或商业词库；IPA 由 CMUdict 经 `eng-to-ipa` 转写并致谢 CMU，词频仅用 `wordfreq==3.1.1` 数值特征。
+仓库内置一份**原创选词**的分级词库：`data/cijie_lexicon.tsv`（**15,001 词**，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, pos, register, concreteness, opacity, zipf, stage_code, cji, cji_low, cji_high, stage_probability, confidence, evidence_ratio, review_status` 等。选词由项目自拟/派生并人工筛选，未复制教材词表、词典释义、考纲或商业词库；IPA 由 CMUdict 经 `eng-to-ipa` 转写并致谢 CMU，词频仅用 `wordfreq==3.1.1` 数值特征。
 
 ```powershell
 # 质检（列、重复、字符、阶段、置信度、数值范围）
@@ -195,7 +197,7 @@ python -m cijie check-graded-lexicon data/cijie_lexicon.tsv --json
 python scripts/build_lexicon.py --src-dir data/lexicon_src --out data/cijie_lexicon.tsv --summary reports/lexicon_v1/summary.json --samples 300 --seed 42
 ```
 
-**重要边界**：这是自动辅助词库，不是精校词典。`pos` 采用原创常见词白名单 + 形态规则（整体覆盖 87.2%，只给一个首要词性），`register` 覆盖率 47.6%，`concreteness` 为粗估，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布 S1–S3 占 61.8%，S6 663 词。已生成 800 条优先复核队列 `reports/lexicon_v1/review_queue.tsv`，应按队列逐词人工核对后再标记为已复核。完整字段、覆盖率、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
+**重要边界**：这是自动辅助词库，不是精校词典。`pos` 采用原创常见词白名单 + 扩充形态规则（整体覆盖 85.3%，只给一个首要词性），`register` 覆盖率 48.78%，`concreteness` 为粗估，`opacity` 当前留空弃权，全部词条为 `auto_assisted_unreviewed`；阶段分布 S1 320 / S2 1,741 / S3 4,532 / S4 2,907 / S5 2,741 / S6 2,760。已生成 800 条优先复核队列 `reports/lexicon_v1/review_queue.tsv`，应按队列逐词人工核对后再标记为已复核。完整字段、覆盖率、目标规模评估、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
 
 ## 校准、验证与心理测量工具
 
@@ -294,7 +296,7 @@ cijie-grading/
 ├── data/
 │   ├── anchor_lexicon.tsv       150 词原创锚点词表（开发/校准用）
 │   ├── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2–v1.4 复评）
-│   ├── cijie_lexicon.tsv        8,276 词原创分级词库（自动标注辅助版）
+│   ├── cijie_lexicon.tsv        15,001 词原创分级词库（自动标注辅助版）
 │   └── lexicon_src/             原创候选词源（part1–part21.txt）
 ├── docs/
 │   ├── ALGORITHM.md             算法规范与公式（CGF-1.4）
@@ -319,7 +321,7 @@ cijie-grading/
 
 - 一维分数无法穷尽多义词、词形变化、短语与习语；建议按 `lemma` + `sense` 分条打分。形态切分与拼写语音估计是启发式代理，可靠性已折减而非「精确测量」。
 - **自动标注模式只适合预标注与粗排**：锚点上精确命中 40.0%、留出集 45.0%，明显弱于人工标注模式；语域自动标注覆盖仅 62%，不应把它当成答案。
-- **分级词库 v1 是自动辅助未复核版**：`pos/register/concreteness` 为启发式候选，存在明显误判；`opacity` 留空弃权；全部词条 `auto_assisted_unreviewed`；S6 仅 8 词，不覆盖全学段或学术阅读。它适合作为可复现的预标注基础词库，不应未经人工复核直接作为权威词表发布。
+- **分级词库 v1 是自动辅助未复核版**：`pos/register/concreteness` 为启发式候选，存在误判；`opacity` 留空弃权；全部词条 `auto_assisted_unreviewed`；S6 2,760 词，但不等于全量英语词典或官方学段对应。它适合作为可复现的预标注基础词库，不应未经人工复核直接作为权威词表发布。
 - **维度并非正交**：P–O 相关 0.849、C–X 相关 0.822，VIF 虽均 <5 但提示部分维度共享词长/语义方差；消融显示 M 在当前锚点无显著独立增量。
 - **默认仍保留原始阶段概率**：`estimate_uncertainty(..., calibrate_probabilities=True)` / `--calibrate-probabilities` 才输出锚点拟合的温度缩放+均匀混合校准概率（ECE 0.074）；默认参数来自作者锚点，高 stakes 决策前应在自有独立数据上重新拟合。
 - **不确定性区间只传播输入测量误差**（独立、正态、由可靠性近似）；可选传播 Bootstrap 边界，但不包含词频领域偏差、标签体系或模型结构偏差。

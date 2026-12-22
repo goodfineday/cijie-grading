@@ -54,7 +54,12 @@ ADJ_LY_EXCEPTIONS = frozenset(
 NOUN_SUFFIXES = (
     "ology", "graphy", "ability", "ibility", "ization", "isation", "ation", "ition",
     "sion", "tion", "ment", "ness", "ity", "ance", "ence", "ship", "hood", "ism",
-    "ist", "dom", "ure",
+    "ist", "dom", "ure", "logy", "nomy", "metry", "scopy", "ics", "sis", "ium",
+    "age", "cy", "ty", "eer", "ling", "let", "ette", "itude", "ancy", "ency",
+    "acy", "nym", "gram", "graph", "meter", "phone", "scope", "pod", "drome",
+    "naut", "crat", "craft", "field", "line", "port", "way", "house", "room",
+    "ground", "land", "scape", "wood", "berry", "fish", "bird", "worm", "flower",
+    "tree", "weed", "stone", "book", "mark", "print", "fall", "ware",
 )
 ADJ_SUFFIXES = (
     "ically", "ical", "ious", "eous", "ative", "able", "ible", "less", "ful", "ous",
