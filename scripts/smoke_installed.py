@@ -22,7 +22,7 @@ def main() -> int:
             return 1
         data = json.loads(proc.stdout)
         assert data["n"] == 150, data.get("n")
-        assert data["algorithm_version"] == "CGF-1.3", data.get("algorithm_version")
+        assert data["algorithm_version"] == "CGF-1.4", data.get("algorithm_version")
 
         proc = subprocess.run(
             ["cijie", "simulate", "--reps", "2", "--persons", "30", "--items", "6", "--json"],

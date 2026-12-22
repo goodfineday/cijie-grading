@@ -119,7 +119,7 @@ def calibrate_reliability(
     c_sum = summarize(c_pairs)
     x_sum = summarize(x_pairs)
     result: Dict[str, Any] = {
-        "algorithm_version": "CGF-1.3",
+        "algorithm_version": "CGF-1.4",
         "lexicon": lexicon_path,
         "n_rows": len(rows),
         "wordfreq_used": use_wordfreq,

@@ -56,6 +56,55 @@ def median(values: Sequence[float]) -> float:
     return (xs[mid - 1] + xs[mid]) / 2.0
 
 
+# 在 150 词原创锚点上用 5 折折外温度缩放 + 均匀混合拟合得到的保守默认参数。
+# 5 折选出温度 2.0–2.5、均匀混合 0.15–0.20；这里取更保守的 (2.0, 0.15)。
+# 该参数只应是“默认校正”，正式应用仍应在自有合法标注数据上重新拟合。
+PROBABILITY_CALIBRATION = {
+    "temperature": 2.0,
+    "uniform_mix": 0.15,
+    "method": "temperature_scaling_plus_uniform_mixing",
+    "fit_source": "150-word anchor lexicon, 5-fold out-of-fold (CGF-1.3)",
+    "raw_reference": {
+        "multiclass_brier": 0.3932,
+        "log_loss": 3.7265,
+        "top_label_ece": 0.1947,
+        "top_label_accuracy": 0.7933,
+    },
+    "calibrated_reference": {
+        "multiclass_brier": 0.3558,
+        "log_loss": 0.7657,
+        "top_label_ece": 0.0799,
+        "top_label_accuracy": 0.7933,
+    },
+    "caveat": "默认参数来自作者锚点，仅作过度自信校正；用于高 stakes 决策前须在自有独立数据上重新拟合。",
+}
+
+
+def transform_stage_probabilities(
+    probs: Mapping[str, float],
+    *,
+    temperature: float = PROBABILITY_CALIBRATION["temperature"],
+    uniform_mix: float = PROBABILITY_CALIBRATION["uniform_mix"],
+) -> Dict[str, float]:
+    """对六阶概率做温度缩放 + 均匀混合；只改置信度，不改排序。"""
+    if temperature <= 0:
+        raise ValueError("temperature 必须大于 0")
+    if not (0.0 <= uniform_mix <= 1.0):
+        raise ValueError("uniform_mix 必须在 [0,1] 内")
+    vec = [max(0.0, float(probs.get(f"S{k}", 0.0))) for k in range(1, 7)]
+    total = sum(vec)
+    if total <= 0:
+        raise ValueError("阶段概率之和必须大于 0")
+    vec = [v / total for v in vec]
+    if abs(temperature - 1.0) > 1e-12:
+        vec = [p ** (1.0 / temperature) for p in vec]
+        s = sum(vec)
+        vec = [p / s for p in vec]
+    if uniform_mix > 0:
+        vec = [(1.0 - uniform_mix) * p + uniform_mix / 6.0 for p in vec]
+    return {f"S{k}": round(vec[k - 1], 8) for k in range(1, 7)}
+
+
 def midpoint_boundaries(
     scores_by_stage: Mapping[int, Sequence[float]],
 ) -> List[float]:

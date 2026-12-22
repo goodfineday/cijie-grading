@@ -1,0 +1,282 @@
+{
+  "method": "sequential_monte_carlo_variance_decomposition",
+  "seed": 42,
+  "n_samples": 2000,
+  "words": {
+    "cat": {
+      "cji": 11.6,
+      "stage_code": "S1",
+      "evidence_ratio": 0.1848,
+      "attribution": {
+        "method": "sequential_monte_carlo_variance_decomposition",
+        "n_samples": 2000,
+        "seed": 42,
+        "weight_sd": 0.15,
+        "lambda_sd": 0.15,
+        "scenarios": {
+          "input_only": {
+            "mean": 17.28,
+            "low": 11.6,
+            "high": 32.7,
+            "std": 6.156,
+            "variance": 37.895
+          },
+          "input_plus_model": {
+            "mean": 17.36,
+            "low": 6.3,
+            "high": 34.2,
+            "std": 7.136,
+            "variance": 50.9186
+          }
+        },
+        "model_stage_probability": {
+          "S1": 0.934,
+          "S2": 0.0635,
+          "S3": 0.002,
+          "S4": 0.0005
+        },
+        "boundary": {
+          "frozen_stage": "S1",
+          "boundary_stage_instability": 0.0,
+          "bootstrap_boundary_n": 0,
+          "note": "边界误差只改变离散阶段判定，不计入连续 CJI 方差；该值为原阶段被 bootstrap 边界翻转的比例。"
+        },
+        "variance_share": {
+          "input_measurement": 0.7442,
+          "weights_and_lambda": 0.2558
+        },
+        "note": "顺序方差分解；用于判断主导不确定性来源，不是唯一因果份额。"
+      }
+    },
+    "garden": {
+      "cji": 31.8,
+      "stage_code": "S2",
+      "evidence_ratio": 0.1848,
+      "attribution": {
+        "method": "sequential_monte_carlo_variance_decomposition",
+        "n_samples": 2000,
+        "seed": 42,
+        "weight_sd": 0.15,
+        "lambda_sd": 0.15,
+        "scenarios": {
+          "input_only": {
+            "mean": 35.09,
+            "low": 26.2,
+            "high": 53.0,
+            "std": 7.334,
+            "variance": 53.7867
+          },
+          "input_plus_model": {
+            "mean": 35.05,
+            "low": 23.7,
+            "high": 52.5,
+            "std": 7.44,
+            "variance": 55.3549
+          }
+        },
+        "model_stage_probability": {
+          "S1": 0.2465,
+          "S2": 0.5855,
+          "S3": 0.1575,
+          "S4": 0.01,
+          "S5": 0.0005
+        },
+        "boundary": {
+          "frozen_stage": "S2",
+          "boundary_stage_instability": 0.0,
+          "bootstrap_boundary_n": 0,
+          "note": "边界误差只改变离散阶段判定，不计入连续 CJI 方差；该值为原阶段被 bootstrap 边界翻转的比例。"
+        },
+        "variance_share": {
+          "input_measurement": 0.9717,
+          "weights_and_lambda": 0.0283
+        },
+        "note": "顺序方差分解；用于判断主导不确定性来源，不是唯一因果份额。"
+      }
+    },
+    "library": {
+      "cji": 41.4,
+      "stage_code": "S2",
+      "evidence_ratio": 0.1848,
+      "attribution": {
+        "method": "sequential_monte_carlo_variance_decomposition",
+        "n_samples": 2000,
+        "seed": 42,
+        "weight_sd": 0.15,
+        "lambda_sd": 0.15,
+        "scenarios": {
+          "input_only": {
+            "mean": 43.93,
+            "low": 32.8,
+            "high": 62.1,
+            "std": 7.46,
+            "variance": 55.6445
+          },
+          "input_plus_model": {
+            "mean": 43.89,
+            "low": 31.2,
+            "high": 61.3,
+            "std": 7.604,
+            "variance": 57.8256
+          }
+        },
+        "model_stage_probability": {
+          "S1": 0.012,
+          "S2": 0.4255,
+          "S3": 0.4865,
+          "S4": 0.065,
+          "S5": 0.0105,
+          "S6": 0.0005
+        },
+        "boundary": {
+          "frozen_stage": "S2",
+          "boundary_stage_instability": 0.0,
+          "bootstrap_boundary_n": 0,
+          "note": "边界误差只改变离散阶段判定，不计入连续 CJI 方差；该值为原阶段被 bootstrap 边界翻转的比例。"
+        },
+        "variance_share": {
+          "input_measurement": 0.9623,
+          "weights_and_lambda": 0.0377
+        },
+        "note": "顺序方差分解；用于判断主导不确定性来源，不是唯一因果份额。"
+      }
+    },
+    "community": {
+      "cji": 63.0,
+      "stage_code": "S4",
+      "evidence_ratio": 0.1848,
+      "attribution": {
+        "method": "sequential_monte_carlo_variance_decomposition",
+        "n_samples": 2000,
+        "seed": 42,
+        "weight_sd": 0.15,
+        "lambda_sd": 0.15,
+        "scenarios": {
+          "input_only": {
+            "mean": 63.53,
+            "low": 51.2,
+            "high": 77.9,
+            "std": 6.803,
+            "variance": 46.28
+          },
+          "input_plus_model": {
+            "mean": 63.54,
+            "low": 48.6,
+            "high": 78.1,
+            "std": 7.255,
+            "variance": 52.6374
+          }
+        },
+        "model_stage_probability": {
+          "S2": 0.0025,
+          "S3": 0.144,
+          "S4": 0.405,
+          "S5": 0.348,
+          "S6": 0.1005
+        },
+        "boundary": {
+          "frozen_stage": "S4",
+          "boundary_stage_instability": 0.0,
+          "bootstrap_boundary_n": 0,
+          "note": "边界误差只改变离散阶段判定，不计入连续 CJI 方差；该值为原阶段被 bootstrap 边界翻转的比例。"
+        },
+        "variance_share": {
+          "input_measurement": 0.8792,
+          "weights_and_lambda": 0.1208
+        },
+        "note": "顺序方差分解；用于判断主导不确定性来源，不是唯一因果份额。"
+      }
+    },
+    "hypothesis": {
+      "cji": 65.8,
+      "stage_code": "S5",
+      "evidence_ratio": 0.1848,
+      "attribution": {
+        "method": "sequential_monte_carlo_variance_decomposition",
+        "n_samples": 2000,
+        "seed": 42,
+        "weight_sd": 0.15,
+        "lambda_sd": 0.15,
+        "scenarios": {
+          "input_only": {
+            "mean": 67.3,
+            "low": 55.1,
+            "high": 80.1,
+            "std": 6.387,
+            "variance": 40.7983
+          },
+          "input_plus_model": {
+            "mean": 67.3,
+            "low": 53.2,
+            "high": 80.6,
+            "std": 7.05,
+            "variance": 49.6985
+          }
+        },
+        "model_stage_probability": {
+          "S3": 0.061,
+          "S4": 0.286,
+          "S5": 0.426,
+          "S6": 0.227
+        },
+        "boundary": {
+          "frozen_stage": "S5",
+          "boundary_stage_instability": 0.0,
+          "bootstrap_boundary_n": 0,
+          "note": "边界误差只改变离散阶段判定，不计入连续 CJI 方差；该值为原阶段被 bootstrap 边界翻转的比例。"
+        },
+        "variance_share": {
+          "input_measurement": 0.8209,
+          "weights_and_lambda": 0.1791
+        },
+        "note": "顺序方差分解；用于判断主导不确定性来源，不是唯一因果份额。"
+      }
+    },
+    "ambiguous": {
+      "cji": 57.3,
+      "stage_code": "S4",
+      "evidence_ratio": 0.1848,
+      "attribution": {
+        "method": "sequential_monte_carlo_variance_decomposition",
+        "n_samples": 2000,
+        "seed": 42,
+        "weight_sd": 0.15,
+        "lambda_sd": 0.15,
+        "scenarios": {
+          "input_only": {
+            "mean": 57.94,
+            "low": 46.5,
+            "high": 72.3,
+            "std": 6.568,
+            "variance": 43.1448
+          },
+          "input_plus_model": {
+            "mean": 57.97,
+            "low": 43.7,
+            "high": 71.6,
+            "std": 7.077,
+            "variance": 50.0814
+          }
+        },
+        "model_stage_probability": {
+          "S2": 0.012,
+          "S3": 0.3685,
+          "S4": 0.464,
+          "S5": 0.1345,
+          "S6": 0.021
+        },
+        "boundary": {
+          "frozen_stage": "S4",
+          "boundary_stage_instability": 0.0,
+          "bootstrap_boundary_n": 0,
+          "note": "边界误差只改变离散阶段判定，不计入连续 CJI 方差；该值为原阶段被 bootstrap 边界翻转的比例。"
+        },
+        "variance_share": {
+          "input_measurement": 0.8615,
+          "weights_and_lambda": 0.1385
+        },
+        "note": "顺序方差分解；用于判断主导不确定性来源，不是唯一因果份额。"
+      }
+    }
+  }
+}

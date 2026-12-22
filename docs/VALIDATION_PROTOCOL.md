@@ -12,6 +12,7 @@
 | 群体公平性 | Mantel–Haenszel DIF（按总分分层，0.5 校正，ETS A/B/C） | `cijie dif responses.csv`；`cijie.psychometrics.mantel_haenszel_dif` |
 | 成对难度比较 | Bradley–Terry + 配对 Bootstrap 置信区间 | `cijie.calibration.bradley_terry_bootstrap_ci` |
 | 模型/权重对照 | 嵌套交叉验证、配对 Bootstrap 比较 | `cijie validate --nested`；`cijie.validation.nested_cross_validate / paired_bootstrap_comparison` |
+| 盲评表与预注册 | 匿名评分表生成、协调者映射表、预注册模板 | `python scripts/make_rating_sheets.py`；`docs/EXTERNAL_VALIDATION_KIT.md`；`docs/PREREGISTRATION_TEMPLATE.md` |
 
 ---
 

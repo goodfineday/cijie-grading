@@ -1,4 +1,4 @@
-# 词阶 CiJie 算法规范（CGF-1.3）
+# 词阶 CiJie 算法规范（CGF-1.4）
 
 > CiJie Grading Framework v1.3 · 六维六阶词汇难度分级算法
 > 本文档与代码实现一一对应（`src/cijie/`），所有公式均可在单元测试中复核。
@@ -212,9 +212,11 @@ B=\max_{k\in\mathcal{A}} s(d_k,q_k),\qquad
 - 固定权重、\(\lambda\) 与收缩瓶颈公式，重新计算 CJI，得到样本分布；
 - 输出 `mean / low / high`（默认 2.5% 与 97.5% 分位）、`stage_probability`（各阶概率）、`median_stage`、`method = "monte_carlo_reliability_sensitivity"`、`boundary_model`、`assumption`、`n_samples`、`seed`。
 - v1.3 可选参数 `boundary_samples`：传入 `validation.bootstrap_boundary_samples(...)[\"samples\"]` 后，每次 MC 抽样随机取一组由锚点阶段内重抽样得到的边界，把边界估计不确定性传播到 `stage_probability`；`boundary_model` 会明确标注为 `bootstrap_samples(n=...)`。
-- `diagnostics.cross_validated_probability_calibration` 提供温度缩放 + 均匀混合的折外概率校准：原始锚点概率过度自信（Brier 0.393 / ECE 0.195 / log loss 3.73），校准后为 Brier 0.356 / ECE 0.080 / log loss 0.77；**默认 `stage_probability` 仍是未校准的 MC 敏感性概率**。
+- `diagnostics.cross_validated_probability_calibration` 提供温度缩放 + 均匀混合的折外概率校准：原始锚点概率过度自信（Brier 0.393 / ECE 0.195 / log loss 3.73），校准后为 Brier 0.356 / ECE 0.080 / log loss 0.77。
+- v1.4 产品化开关：`estimate_uncertainty(..., calibrate_probabilities=True)`（CLI：`score/batch --calibrate-probabilities`）会用 `calibration.PROBABILITY_CALIBRATION`（锚点默认温度 2.0、均匀混合 0.15）转换概率，输出 `probability_model="temperature_uniform_calibrated"`、`probability_calibration` 元数据，并保留 `stage_probability_raw`。**默认 `calibrate_probabilities=False`，仍保留原始 MC 敏感性概率**；默认校准参数来自作者锚点，高 stakes 决策前应在独立数据上重新拟合。
+- v1.4 `diagnostics.uncertainty_attribution(result, ...)`（CLI：`score --decompose-uncertainty`）顺序分解 CJI 方差：输入测量误差 vs 权重/λ 扰动（默认 lognormal SD 0.15、λ SD 0.15）；边界误差不影响连续 CJI，单独报告 bootstrap 边界下阶段翻转率。该分解依赖扰动先验，用于识别主导来源而非唯一因果份额。
 
-**假设与边界**：这是「测量误差独立、正态、由可靠性系数近似」的一阶误差传播，不包含词频领域偏差、标签体系偏差、权重/\(\lambda\) 或模型结构不确定性（Bootstrap 边界仅覆盖边界抽样波动）；`n_samples < 100` 会报错。它回答的是「在当前可靠性与输入不变时，分数本身的抽样波动有多大」，不是「真实认知难度的置信区间」。
+**假设与边界**：这是「测量误差独立、正态、由可靠性系数近似」的一阶误差传播，不包含词频领域偏差、标签体系偏差或模型结构不确定性；权重/λ、边界不确定性仅在显式启用对应选项时纳入；`n_samples < 100` 会报错。它回答的是「在当前可靠性与输入不变时，分数本身的抽样波动有多大」，不是「真实认知难度的置信区间」。
 
 ## 5. 学习画像
 
@@ -259,6 +261,7 @@ CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚�
 4. **开发集验证**：分层 5 折交叉验证（每折只用训练折重拟合边界）+ Bootstrap 置信区间 + 消融/模式对比。
 5. **嵌套交叉验证与重复验证**：`python -m cijie validate --nested --repeats 5` 在每个外层训练折内重新学习维度权重、选择 \(\lambda\) 并拟合边界，冻结的测试折只评一次，并与「先验权重 + 固定 \(\lambda=0.25\)，仅重拟合边界」对照；配对 Bootstrap（1000 次）比较两条流水线：Δ精确 −5.3 pp，95% CI [−13.0, +1.3]、p=0.172；5 次重复嵌套：嵌套 76.1%±1.5% vs 对照 77.1%±0.8%。在 150 词规模上「每折重学权重」的方差增益不足以超过先验权重，保留先验权重是诚实且更稳的选择。
 6. **维度诊断与概率校准（v1.3）**：`python -m cijie diagnostics` 输出六维相关矩阵、VIF、逐维删除的配对 Bootstrap 消融与阶段概率 Brier/log loss/ECE；`python -m cijie simulate` 用合成数据自检 Rasch/DIF/BT/IRR 工具行为。诊断显示 P/O/M 无显著独立增量、原始阶段概率过度自信，这些局限在文档中如实披露。
+6b. **影子结构实验、公平性与不确定性归因（v1.4）**：`diagnostics` 增加 `model_variants`（去 M、P/O 合并、四维核心、去 P、去 O 与完整六维同边界对照，不修改默认模型）与 `subgroup_fairness`（按阶段/词长/词频段分组，n≥5 的组计算差距）；`score --decompose-uncertainty` 顺序分解输入误差与权重/λ 方差并单独报告边界翻转率。
 7. **留出集复评**：60 词 `data/holdout_lexicon.tsv` 在 v1.1 冻结后首次评估，v1.2/v1.3 作为复评报告，不据此调参；其数字不是预注册试验。
 8. **外部验证协议**：独立评分者一致性（Krippendorff α / 加权 κ / ICC(2,1)）、真实学习者 Rasch 效标、DIF 公平性方案见 [`VALIDATION_PROTOCOL.md`](VALIDATION_PROTOCOL.md)；当前尚无真实外部数据，工具与协议先行。
 
@@ -269,7 +272,7 @@ CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚�
 - **Mantel–Haenszel DIF**（`psychometrics.mantel_haenszel_dif`，CLI `cijie dif`）：按除本题外的总分分层，0.5 零格校正，输出每题参照/焦点比值比、\(\delta_{\mathrm{MH}}=-2.35\ln\alpha\) 与 ETS A/B/C 分类；\(\alpha>1\)（\(\delta<0\)）表示控制总分后参照组更易通过，即该题对焦点组更难。
 - **Bradley–Terry**（`calibration.fit_bradley_terry` / `bradley_terry_bootstrap_ci`）：成对比较「哪个词更难」，MM 迭代估计相对强度；Bootstrap 给出每个词能力的 95% CI 与标准误。
 - **评分者一致性**（`irr.py`）：Krippendorff's α（nominal/ordinal/interval，允许缺失）、Cohen's κ（nominal/linear/quadratic，配对删除缺失）、ICC(2,1)（双向随机绝对一致，complete-case 并报告剔除行数）。当前 `icc_2_1` 不含 p 值与 CI。
-- **验证协议**：`docs/VALIDATION_PROTOCOL.md` 给出独立评分者、学习者 Rasch 与 DIF 的采样、盲评、验收阈值、伦理与预注册方案；**在真实数据收集前，不把工具存在等同于效度已被验证**。
+- **验证协议**：`docs/VALIDATION_PROTOCOL.md` 给出独立评分者、学习者 Rasch 与 DIF 的采样、盲评、验收阈值、伦理与预注册方案；`docs/EXTERNAL_VALIDATION_KIT.md` 与 `scripts/make_rating_sheets.py` 提供匿名评分表、导入格式与预注册模板；**在真实数据收集前，不把工具存在等同于效度已被验证**。
 
 ## 10. 与常见方案的差异
 
@@ -291,26 +294,29 @@ CJI 为左闭右开区间映射；边界见 `stages.py`，由 150 词开发锚�
 6. **画像权重尚未实证**：`receptive / productive` 是专家先验，不是学习者在真实听读/说写任务中的表现数据拟合结果。
 7. **没有年龄习得顺序（AoA）等发展性数据**：本算法衡量的是词汇**认知-语言难度**，不等于「第几册会学到」。
 8. **维度非正交与增量差异（v1.3 诊断）**：P–O 相关 0.849、C–X 相关 0.822；消融显示 F/C/X 有显著独立增量，P/O/M 在当前锚点上不显著（M Δ=0.0 pp, p=1.000）。六维是可解释测量模型，不是六个正交因子。
-9. **阶段概率默认未校准（v1.3 诊断）**：原始 MC 概率过度自信（ECE 0.195），折外温度缩放+均匀混合后 ECE 降至 0.080；用于决策门槛前需重新拟合校准器。
+9. **阶段概率默认仍为原始 MC**：原始概率过度自信（ECE 0.195），折外温度缩放+均匀混合后 ECE 降至 0.074；v1.4 提供 `--calibrate-probabilities` 开关，但默认仍输出原始值并保留 `stage_probability_raw`，高 stakes 决策前应在独立数据上重新拟合校准器。
+9b. **影子模型只提示方向，不替换默认模型（v1.4）**：去 M 五维在锚点上与完整六维同分（78.7%、ρ 0.968），P/O 合并 78.0%，但这是冻结边界下的探索性影子实验，且锚点样本小，不能据此删除维度；默认六维保持不变。
+9c. **分组公平性差距需谨慎解读（v1.4）**：锚点上阶段精确命中差距 28.0 pp、词长 25.8 pp、词频段（n≥5）10.8 pp；组内样本仍小，差距用于提示潜在偏差，需要外部大样本复核。
 10. **嵌套 CV 的诚实结论**：当前 150 词规模下重学权重的嵌套精确率（76.0%）不优于固定先验权重对照（78.0%）；配对 Bootstrap Δ CI [−13.0, +1.3] pp、p=0.172；默认权重保持不变，待更大外部样本再评估数据驱动权重。
 
 ## 12. 版本与复现
 
-- 算法版本号：`CGF-1.3`；包版本：`1.3.0`；可选词频依赖固定为 `wordfreq==3.1.1`（Apache-2.0）。
+- 算法版本号：`CGF-1.4`；包版本：`1.4.0`；可选词频依赖固定为 `wordfreq==3.1.1`（Apache-2.0）。
 - 复现关键结果：
-  - `python -m unittest discover -s tests`（104 项测试）
+  - `python -m unittest discover -s tests`（110 项测试）
   - `PYTHONPATH=src python scripts/check_baseline.py`（CI 基线校验）
   - `python -m cijie benchmark`（150 锚点手动/完整）
   - `python -m cijie benchmark --auto`（自动标注模式）
   - `python -m cijie benchmark --data data/holdout_lexicon.tsv --auto`（留出集复评）
   - `python -m cijie autolabel-eval`（自动标注器评估）
   - `python -m cijie calibrate-reliability`（经验可靠性校准，v1.3）
-  - `python -m cijie diagnostics`（维度相关/VIF/消融/概率校准，v1.3）
-  - `python -m cijie simulate --reps 20 --persons 80 --items 12`（统计工具自证，v1.3）
+  - `python -m cijie diagnostics`（维度相关/VIF/消融/概率校准/影子模型/公平性）
+  - `python -m cijie simulate --reps 20 --persons 80 --items 12`（统计工具自证）
+  - `python scripts/make_rating_sheets.py --input data/anchor_lexicon.tsv --out reports/external_kit`（外部盲评工具包）
   - `python -m cijie validate`（分层 CV + Bootstrap）
   - `python -m cijie validate --nested --repeats 5`（嵌套 CV + 重复验证，需 wordfreq）
   - `python -m cijie fit-weights data/anchor_lexicon.tsv --use-wordfreq`（岭回归对照）
   - `python -m cijie check-lexicon data/anchor_lexicon.tsv`（词表数据校验）
   - `python -m cijie irr ratings.csv` / `python -m cijie dif responses.csv`（外部数据工具）
-  - `python -m cijie score ambiguous --interval`（每词不确定性区间）
+  - `python -m cijie score ambiguous --interval --calibrate-probabilities --decompose-uncertainty`（校准概率与不确定性分解）
 - 修改权重、可靠性、阈值、特征规则或锚点数据时，须同步更新本文档、`CALIBRATION.md` 与测试；留出集不得用于调参。

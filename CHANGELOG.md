@@ -2,6 +2,32 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.4.0] — 2026-12-22
+
+### 新增
+
+- **概率校准产品化**：`calibration.PROBABILITY_CALIBRATION`（锚点默认温度 2.0、均匀混合 0.15）与 `transform_stage_probabilities`；`estimate_uncertainty(..., calibrate_probabilities=True)` / `analyze_with_uncertainty(..., calibrate_probabilities=True)` 输出校准后 `stage_probability`、`probability_model="temperature_uniform_calibrated"`、`probability_calibration`，并保留 `stage_probability_raw`。CLI `score/batch --calibrate-probabilities`；批量新增 `stage_probability_raw`、`probability_model` 两列。默认仍保留原始 MC 概率。
+- **影子结构实验**：`diagnostics.model_variant_analysis` 与 CLI `diagnostics` 的 `model_variants`，在同一冻结边界下对比完整六维、去 M 五维、P/O 合并、四维核心、去 P、去 O；含配对 Bootstrap CI/p。锚点：去 M 78.7%（ρ 0.968，Δ CI [−2.0,+2.0]pp）、P/O 合并 78.0%、四维核心 78.0%，不自动替换默认模型。
+- **不确定性来源分解**：`diagnostics.uncertainty_attribution` 与 `score --decompose-uncertainty`，顺序分解 CJI 方差为输入测量误差 vs 权重/λ，并单独报告 bootstrap 边界下阶段翻转率；示例 `cat` 输入 74.4% / 权重λ 25.6%。
+- **分组诊断与公平性**：`diagnostics.subgroup_diagnostics` 与 CLI `diagnostics` 的 `subgroup_fairness`，按阶段、词长、词频段分组（可选 mode）；最大差距仅统计 n≥5 的组。锚点：阶段 28.0pp、词长 25.8pp、词频段 10.8pp。
+- **外部验证工具包**：`scripts/make_rating_sheets.py` 生成匿名评分表与协调者 `blind_key.csv`；`docs/EXTERNAL_VALIDATION_KIT.md`、`docs/PREREGISTRATION_TEMPLATE.md`、`examples/ratings_template.csv`、`examples/rasch_responses_template.csv`；`reports/v1.4/external_kit/` 为 150 词 3 评分者示例。
+- **发布与工程元数据**：`CITATION.cff`、`CONTRIBUTING.md`、`pyproject.toml` 描述更新；`tests/test_v14.py` 新增 6 项测试，全套 104 → **110 项**；`reports/v1.4/` 新增诊断报告与 v1.4 评估报告。
+
+### 变更/修复
+
+- 算法版本 `CGF-1.3` → `CGF-1.4`；包版本 `1.3.0` → `1.4.0`；`reliability` / `simulation` 报告版本字段同步更新。
+- `diagnostics.temperature_uniform_transform` 委托给 `calibration.transform_stage_probabilities`，避免概率变换逻辑双份实现。
+- `score/batch` 保持未启用开关时的原始 MC 概率语义；启用校准不会改变 top-1 排序。
+- 文档更新：`README.md`、`docs/ALGORITHM.md`、`docs/CALIBRATION.md`、`docs/VALIDATION_PROTOCOL.md`、`CHANGELOG.md`。
+
+### 已知局限（v1.4 仍需诚实披露）
+
+- 尚无独立评分者与真实学习者数据；影子模型与公平性差距均为 150 词作者锚点上的探索性结果，不能据此删维或宣称无偏。
+- 默认校准参数（2.0 / 0.15）拟合自作者锚点；高 stakes 决策前需在独立数据上重新拟合。
+- 分组差距（尤其 S4、5–6 字母与 ≥5 词频段）提示潜在难度偏差，需要外部大样本预分层复核。
+- 不确定性分解依赖权重/λ 扰动先验（SD 0.15），是顺序方差分解而非唯一因果份额。
+- GitHub 发布尚未完成：本机凭据管理器中的令牌请求 `api.github.com/user` 返回 401（已失效），且 `github.com:443` 连接超时；v1.4.0 已本地提交并打标签，待用户更新有效 PAT 后推送、创建仓库与 Release（Zenodo DOI 需 GitHub 仓库启用后才可申请）。
+
 ## [1.3.0] — 2026-12-22
 
 ### 新增

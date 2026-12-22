@@ -1,4 +1,4 @@
-"""维度权重、证据可靠性折减、六维聚合与解释输出（CGF-1.3）。"""
+"""维度权重、证据可靠性折减、六维聚合与解释输出（CGF-1.4）。"""
 
 from __future__ import annotations
 
@@ -8,13 +8,14 @@ from dataclasses import dataclass, asdict
 from typing import Any, Dict, Iterable, Mapping, Optional
 
 from .autolabel import auto_annotate as _auto_annotate
+from .calibration import PROBABILITY_CALIBRATION, transform_stage_probabilities
 from .morphology import score_morphology
 from .orthography import score_orthography
 from .phonology import score_phonology
 from .profiles import DEFAULT_PROFILE, get_profile
 from .stages import STAGES, stage_for
 
-ALGORITHM_VERSION = "CGF-1.3"
+ALGORITHM_VERSION = "CGF-1.4"
 
 DIMENSION_ORDER = ("F", "P", "O", "M", "C", "X")
 
@@ -530,6 +531,7 @@ def estimate_uncertainty(
     n_samples: int = 2000,
     seed: int = 42,
     boundary_samples: Optional[Iterable[Iterable[float]]] = None,
+    calibrate_probabilities: bool = False,
 ) -> Dict[str, Any]:
     """基于测量可靠性的 Monte Carlo 不确定性估计（敏感性分析，不是频率学派置信区间）。
 
@@ -539,6 +541,10 @@ def estimate_uncertainty(
 
     boundary_samples 可选：传入 `validation.bootstrap_boundary_samples(...)["samples"]`
     时，每个 Monte Carlo 抽样随机使用一组 bootstrap 边界，把边界估计不确定性也计入阶段概率。
+
+    calibrate_probabilities：默认 False，保留原始 Monte Carlo 敏感性概率；设为 True 时，
+    对六阶概率额外应用锚点拟合的温度缩放 + 均匀混合（见 calibration.PROBABILITY_CALIBRATION），
+    并在结果中同时保留 `stage_probability_raw` 与校准参数。校准只改置信度，不改排序。
     """
     if n_samples < 100:
         raise ValueError("n_samples 至少为 100")
@@ -609,7 +615,7 @@ def estimate_uncertainty(
         for code, count in stage_counts.items()
         if count > 0
     }
-    return {
+    out: Dict[str, Any] = {
         "method": "monte_carlo_reliability_sensitivity",
         "assumption": (
             "sigma_k = 0.5*sqrt(1-q_k), truncated normal on [0,1]; fixed weights/lambda"
@@ -625,7 +631,25 @@ def estimate_uncertainty(
         "high": round(qtl(0.975), 2),
         "stage_probability": stage_prob,
         "median_stage": stage_for(qtl(0.5), boundaries=boundaries).code,
+        "probability_model": "raw_monte_carlo_sensitivity",
     }
+    if calibrate_probabilities:
+        calibrated = transform_stage_probabilities(
+            stage_prob,
+            temperature=PROBABILITY_CALIBRATION["temperature"],
+            uniform_mix=PROBABILITY_CALIBRATION["uniform_mix"],
+        )
+        out["stage_probability_raw"] = stage_prob
+        out["stage_probability"] = calibrated
+        out["probability_model"] = "temperature_uniform_calibrated"
+        out["probability_calibration"] = {
+            "method": PROBABILITY_CALIBRATION["method"],
+            "temperature": PROBABILITY_CALIBRATION["temperature"],
+            "uniform_mix": PROBABILITY_CALIBRATION["uniform_mix"],
+            "fit_source": PROBABILITY_CALIBRATION["fit_source"],
+            "caveat": PROBABILITY_CALIBRATION["caveat"],
+        }
+    return out
 
 
 def analyze_with_uncertainty(
@@ -634,11 +658,16 @@ def analyze_with_uncertainty(
     n_samples: int = 2000,
     seed: int = 42,
     boundary_samples: Optional[Iterable[Iterable[float]]] = None,
+    calibrate_probabilities: bool = False,
     **kwargs: Any,
 ) -> Dict[str, Any]:
     result = analyze(word, **kwargs)
     result["uncertainty"] = estimate_uncertainty(
-        result, n_samples=n_samples, seed=seed, boundary_samples=boundary_samples
+        result,
+        n_samples=n_samples,
+        seed=seed,
+        boundary_samples=boundary_samples,
+        calibrate_probabilities=calibrate_probabilities,
     )
     return result
 
@@ -690,10 +719,16 @@ def format_explanation(result: Mapping[str, Any]) -> str:
     if result.get("uncertainty"):
         u = result["uncertainty"]
         probs = "，".join(f"{k}:{v * 100:.0f}%" for k, v in u["stage_probability"].items())
+        model = u.get("probability_model", "raw_monte_carlo_sensitivity")
         lines.append(
             f"不确定性（Monte Carlo 敏感性，{u['n_samples']} 次）："
-            f"CJI 约 [{u['low']:.1f}, {u['high']:.1f}]；阶别概率 {probs}"
+            f"CJI 约 [{u['low']:.1f}, {u['high']:.1f}]；阶别概率（{model}）{probs}"
         )
+        if "stage_probability_raw" in u:
+            raw = "，".join(
+                f"{k}:{v * 100:.0f}%" for k, v in u["stage_probability_raw"].items()
+            )
+            lines.append(f"  原始未校准阶别概率：{raw}")
     if result.get("notes"):
         lines.append("")
         lines.append("提示：")

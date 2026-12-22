@@ -1,0 +1,58 @@
+{
+  "algorithm_version": "CGF-1.4",
+  "seed": 42,
+  "rasch": {
+    "scenario": "rasch_1pl_recovery",
+    "n_persons": 80,
+    "n_items": 12,
+    "n_reps": 20,
+    "seed": 42,
+    "converged_reps": 20,
+    "mean_difficulty_rho": 0.9699,
+    "mean_difficulty_rmse": 0.2908,
+    "ci95_coverage": 0.9583,
+    "mean_item_infit": 1.0003,
+    "mean_item_separation_reliability": 0.9367
+  },
+  "dif_null": {
+    "scenario": "mantel_haenszel_dif",
+    "n_per_group": 120,
+    "n_items": 8,
+    "dif_size_logit": 0.0,
+    "n_reps": 20,
+    "seed": 43,
+    "false_or_true_positive_rate_any_C": 0.025,
+    "target_item_C_rate": 0.0
+  },
+  "dif_signal": {
+    "scenario": "mantel_haenszel_dif",
+    "n_per_group": 120,
+    "n_items": 8,
+    "dif_size_logit": 1.2,
+    "n_reps": 20,
+    "seed": 44,
+    "false_or_true_positive_rate_any_C": 0.1313,
+    "target_item_C_rate": 1.0
+  },
+  "bt": {
+    "scenario": "bradley_terry_bootstrap_ci",
+    "n_items": 6,
+    "n_reps_per_pair": 40,
+    "n_boot": 80,
+    "n_reps": 10,
+    "seed": 45,
+    "ci95_coverage": 1.0,
+    "ability_rmse": 0.1324
+  },
+  "irr": {
+    "scenario": "irr_ordinal_icc",
+    "n_units": 40,
+    "n_raters": 4,
+    "noise_sd": 0.8,
+    "n_reps": 20,
+    "seed": 46,
+    "mean_icc_2_1": 0.8186,
+    "mean_krippendorff_alpha_ordinal": 0.8082,
+    "note": "仅验证统计量在已知噪声下的行为与稳定性，不代表真实评分者信度。"
+  }
+}

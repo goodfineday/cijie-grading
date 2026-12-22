@@ -33,7 +33,14 @@ from .benchmark import (
 )
 from .calibration import classify_with_boundaries, midpoint_boundaries
 from .corpus import build_frequency_table, write_frequency_tsv
-from .diagnostics import ablation_analysis, dimension_correlations, probability_calibration_from_lexicon
+from .diagnostics import (
+    ablation_analysis,
+    dimension_correlations,
+    model_variant_analysis,
+    probability_calibration_from_lexicon,
+    subgroup_diagnostics,
+    uncertainty_attribution,
+)
 from .irr import cohen_kappa, icc_2_1, krippendorff_alpha
 from .lexicon import load_anchor_lexicon, validate_lexicon_file
 from .profiles import PROFILES, get_profile, profile_names
@@ -178,10 +185,18 @@ def cmd_score(args: argparse.Namespace) -> int:
     try:
         if args.interval:
             result = analyze_with_uncertainty(
-                args.word, n_samples=args.samples, seed=42, **common
+                args.word,
+                n_samples=args.samples,
+                seed=42,
+                calibrate_probabilities=bool(args.calibrate_probabilities),
+                **common,
             )
         else:
             result = analyze(args.word, **common)
+        if args.decompose_uncertainty:
+            result["uncertainty_decomposition"] = uncertainty_attribution(
+                result, n_samples=args.samples, seed=42
+            )
     except ValueError as exc:
         print(f"错误：{exc}", file=sys.stderr)
         return 2
@@ -189,6 +204,13 @@ def cmd_score(args: argparse.Namespace) -> int:
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:
         print(format_explanation(result))
+        if result.get("uncertainty_decomposition"):
+            ud = result["uncertainty_decomposition"]
+            shares = ud["variance_share"]
+            print(
+                "不确定性来源："
+                + "，".join(f"{k}={v * 100:.1f}%" for k, v in shares.items())
+            )
     return 0
 
 
@@ -223,6 +245,8 @@ def cmd_batch(args: argparse.Namespace) -> int:
         "cji_low",
         "cji_high",
         "stage_probability",
+        "stage_probability_raw",
+        "probability_model",
         "lemma",
         "sense",
         *[f"score_{k}" for k in DIMENSION_ORDER],
@@ -262,7 +286,10 @@ def cmd_batch(args: argparse.Namespace) -> int:
             out["sense"] = result.get("sense") or ""
             if args.interval:
                 result["uncertainty"] = estimate_uncertainty(
-                    result, n_samples=args.samples, seed=42
+                    result,
+                    n_samples=args.samples,
+                    seed=42,
+                    calibrate_probabilities=bool(args.calibrate_probabilities),
                 )
                 u = result["uncertainty"]
                 out["cji_low"] = u["low"]
@@ -270,6 +297,11 @@ def cmd_batch(args: argparse.Namespace) -> int:
                 out["stage_probability"] = ",".join(
                     f"{k}:{v:.2f}" for k, v in u["stage_probability"].items()
                 )
+                out["probability_model"] = u.get("probability_model", "raw_monte_carlo_sensitivity")
+                if "stage_probability_raw" in u:
+                    out["stage_probability_raw"] = ",".join(
+                        f"{k}:{v:.2f}" for k, v in u["stage_probability_raw"].items()
+                    )
             for k in DIMENSION_ORDER:
                 d = result["dimensions"][k]
                 out[f"score_{k}"] = d["score"] if d["available"] else ""
@@ -811,6 +843,10 @@ def _diagnostic_records(data_path: Optional[str], use_wordfreq: bool) -> list:
             {
                 "word": e.word,
                 "expect_level": int(e.expect_stage[1]),
+                "pred_level": int(res["stage"]["level"]),
+                "cji": float(res["cji"]),
+                "length": len(e.word),
+                "zipf": kwargs.get("zipf"),
                 "dim_scores": {k: res["dimensions"][k]["score"] for k in DIMENSION_ORDER},
                 "reliability": {k: res["dimensions"][k]["reliability"] for k in DIMENSION_ORDER},
             }
@@ -831,6 +867,10 @@ def cmd_diagnostics(args: argparse.Namespace) -> int:
             "wordfreq_used": use_wf,
             "dimension_structure": dimension_correlations(recs),
             "ablation": ablation_analysis(recs, n_boot=args.bootstrap, seed=args.seed),
+            "model_variants": model_variant_analysis(
+                recs, n_boot=args.bootstrap, seed=args.seed
+            ),
+            "subgroup_fairness": subgroup_diagnostics(recs),
         }
         if not args.no_probability:
             out["stage_probability_calibration"] = probability_calibration_from_lexicon(
@@ -859,6 +899,25 @@ def cmd_diagnostics(args: argparse.Namespace) -> int:
                 f"  去掉 {d}：精确={dm['exact_accuracy'] * 100:.1f}%（Δ={item['delta_exact_full_minus_dropped'] * 100:+.1f}pp，"
                 f"95%CI [{item['exact_diff_ci'][0] * 100:+.1f}, {item['exact_diff_ci'][1] * 100:+.1f}]，p={item['exact_p_two_sided']:.3f}）"
             )
+        print("  影子结构实验（冻结边界不变）：")
+        for name, item in out["model_variants"]["variants"].items():
+            m = item["metrics"]
+            ci = item.get("exact_diff_ci")
+            ci_txt = (
+                f"，Δ精确 95%CI [{ci[0] * 100:+.1f}, {ci[1] * 100:+.1f}]"
+                if ci
+                else ""
+            )
+            print(
+                f"    {name}：精确={m['exact_accuracy'] * 100:.1f}%，相邻={m['adjacent_accuracy'] * 100:.1f}%，"
+                f"ρ={m['spearman_rho']:.3f}{ci_txt}"
+            )
+        sf = out["subgroup_fairness"]
+        gap_txt = "，".join(
+            f"{k}={v * 100:.1f}pp" if v is not None else f"{k}=NA"
+            for k, v in sf["exact_accuracy_gap"].items()
+        )
+        print(f"  分组公平性差距（精确命中）：{gap_txt}")
         if "stage_probability_calibration" in out:
             pc = out["stage_probability_calibration"]
             print(
@@ -934,7 +993,7 @@ def cmd_demo(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="cijie",
-        description="词阶 CiJie · 六维六阶词汇难度分级算法（CGF-1.3）",
+        description="词阶 CiJie · 六维六阶词汇难度分级算法（CGF-1.4）",
     )
     parser.add_argument(
         "--version", action="version", version=f"cijie {__version__} ({__algorithm_version__})"
@@ -946,6 +1005,8 @@ def build_parser() -> argparse.ArgumentParser:
     _add_annotation_args(p)
     p.add_argument("--auto-annotate", action="store_true", help="缺失标注用自动标注器补齐（低可靠性）")
     p.add_argument("--interval", action="store_true", help="附带 Monte Carlo 不确定性区间与阶别概率")
+    p.add_argument("--calibrate-probabilities", action="store_true", help="对阶别概率应用默认温度缩放+均匀混合校准（保留原始概率字段）")
+    p.add_argument("--decompose-uncertainty", action="store_true", help="输出输入测量误差与权重/λ 的方差来源分解")
     p.add_argument("--samples", type=int, default=2000, help="不确定性抽样次数（默认 2000，至少 100）")
     p.add_argument("--lemma", help="词元（可选，原样回显，用于多义/多词性分词条管理）")
     p.add_argument("--sense", help="义项编号或说明（可选，原样回显）")
@@ -959,6 +1020,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--use-wordfreq", action="store_true", help="用 wordfreq 自动补充 zipf")
     p.add_argument("--auto-annotate", action="store_true", help="缺失标注用自动标注器补齐")
     p.add_argument("--interval", action="store_true", help="输出 Monte Carlo 不确定性区间与阶别概率")
+    p.add_argument("--calibrate-probabilities", action="store_true", help="对阶别概率应用默认温度缩放+均匀混合校准")
     p.add_argument("--samples", type=int, default=1000, help="不确定性抽样次数（默认 1000）")
     _add_profile_arg(p)
     p.add_argument("--encoding", default="utf-8-sig")

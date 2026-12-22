@@ -1,0 +1,1015 @@
+{
+  "algorithm_version": "CGF-1.4",
+  "n": 150,
+  "wordfreq_used": true,
+  "dimension_structure": {
+    "n_complete": 150,
+    "dimensions": [
+      "F",
+      "P",
+      "O",
+      "M",
+      "C",
+      "X"
+    ],
+    "spearman": {
+      "F": {
+        "F": 1.0,
+        "P": 0.3912,
+        "O": 0.3376,
+        "M": 0.3962,
+        "C": 0.3733,
+        "X": 0.5462
+      },
+      "P": {
+        "F": 0.3912,
+        "P": 1.0,
+        "O": 0.849,
+        "M": 0.6521,
+        "C": 0.7132,
+        "X": 0.6578
+      },
+      "O": {
+        "F": 0.3376,
+        "P": 0.849,
+        "O": 1.0,
+        "M": 0.5963,
+        "C": 0.7266,
+        "X": 0.6011
+      },
+      "M": {
+        "F": 0.3962,
+        "P": 0.6521,
+        "O": 0.5963,
+        "M": 1.0,
+        "C": 0.5685,
+        "X": 0.5817
+      },
+      "C": {
+        "F": 0.3733,
+        "P": 0.7132,
+        "O": 0.7266,
+        "M": 0.5685,
+        "C": 1.0,
+        "X": 0.8221
+      },
+      "X": {
+        "F": 0.5462,
+        "P": 0.6578,
+        "O": 0.6011,
+        "M": 0.5817,
+        "C": 0.8221,
+        "X": 1.0
+      }
+    },
+    "pearson": {
+      "F": {
+        "F": 1.0,
+        "P": 0.4111,
+        "O": 0.3679,
+        "M": 0.4023,
+        "C": 0.3294,
+        "X": 0.634
+      },
+      "P": {
+        "F": 0.4111,
+        "P": 1.0,
+        "O": 0.8619,
+        "M": 0.6088,
+        "C": 0.7154,
+        "X": 0.615
+      },
+      "O": {
+        "F": 0.3679,
+        "P": 0.8619,
+        "O": 1.0,
+        "M": 0.5873,
+        "C": 0.7237,
+        "X": 0.5739
+      },
+      "M": {
+        "F": 0.4023,
+        "P": 0.6088,
+        "O": 0.5873,
+        "M": 1.0,
+        "C": 0.5142,
+        "X": 0.5235
+      },
+      "C": {
+        "F": 0.3294,
+        "P": 0.7154,
+        "O": 0.7237,
+        "M": 0.5142,
+        "C": 1.0,
+        "X": 0.7606
+      },
+      "X": {
+        "F": 0.634,
+        "P": 0.615,
+        "O": 0.5739,
+        "M": 0.5235,
+        "C": 0.7606,
+        "X": 1.0
+      }
+    },
+    "vif": {
+      "F": 1.9686,
+      "P": 4.48,
+      "O": 4.4173,
+      "M": 1.7355,
+      "C": 3.9437,
+      "X": 3.9965
+    },
+    "note": "VIF>5 提示该维度与其他维度高度共线；相关矩阵用于检查各维是否真正可区分。缺少词频时 F 不参与相关结构诊断。"
+  },
+  "ablation": {
+    "n": 150,
+    "full": {
+      "n": 150,
+      "exact_correct": 118,
+      "exact_accuracy": 0.7866666666666666,
+      "adjacent_correct": 149,
+      "adjacent_accuracy": 0.9933333333333333,
+      "confusion": {
+        "1": {
+          "1": 22,
+          "3": 1,
+          "2": 2
+        },
+        "2": {
+          "2": 19,
+          "1": 6
+        },
+        "3": {
+          "2": 2,
+          "3": 20,
+          "4": 3
+        },
+        "4": {
+          "4": 16,
+          "3": 3,
+          "5": 6
+        },
+        "5": {
+          "5": 18,
+          "4": 2,
+          "6": 5
+        },
+        "6": {
+          "6": 23,
+          "5": 2
+        }
+      },
+      "spearman_rho": 0.9666
+    },
+    "ablation": {
+      "F": {
+        "dropped_metrics": {
+          "n": 150,
+          "exact_correct": 100,
+          "exact_accuracy": 0.6666666666666666,
+          "adjacent_correct": 150,
+          "adjacent_accuracy": 1.0,
+          "confusion": {
+            "1": {
+              "1": 24,
+              "2": 1
+            },
+            "2": {
+              "1": 16,
+              "2": 9
+            },
+            "3": {
+              "2": 4,
+              "3": 18,
+              "4": 3
+            },
+            "4": {
+              "4": 14,
+              "5": 9,
+              "3": 2
+            },
+            "5": {
+              "6": 11,
+              "5": 12,
+              "4": 2
+            },
+            "6": {
+              "6": 23,
+              "5": 2
+            }
+          },
+          "spearman_rho": 0.96
+        },
+        "delta_exact_full_minus_dropped": 0.12,
+        "exact_diff_ci": [
+          0.0632,
+          0.1933
+        ],
+        "exact_p_two_sided": 0.0,
+        "delta_spearman_full_minus_dropped": 0.0067,
+        "spearman_diff_ci": [
+          -0.0007,
+          0.0151
+        ],
+        "spearman_p_two_sided": 0.0667
+      },
+      "P": {
+        "dropped_metrics": {
+          "n": 150,
+          "exact_correct": 115,
+          "exact_accuracy": 0.7666666666666667,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 21,
+              "3": 1,
+              "2": 3
+            },
+            "2": {
+              "2": 19,
+              "1": 6
+            },
+            "3": {
+              "2": 2,
+              "3": 19,
+              "4": 4
+            },
+            "4": {
+              "4": 16,
+              "3": 3,
+              "5": 6
+            },
+            "5": {
+              "5": 16,
+              "6": 7,
+              "4": 2
+            },
+            "6": {
+              "6": 24,
+              "5": 1
+            }
+          },
+          "spearman_rho": 0.9672
+        },
+        "delta_exact_full_minus_dropped": 0.02,
+        "exact_diff_ci": [
+          -0.0133,
+          0.0533
+        ],
+        "exact_p_two_sided": 0.3,
+        "delta_spearman_full_minus_dropped": -0.0006,
+        "spearman_diff_ci": [
+          -0.0049,
+          0.0036
+        ],
+        "spearman_p_two_sided": 0.7533
+      },
+      "O": {
+        "dropped_metrics": {
+          "n": 150,
+          "exact_correct": 115,
+          "exact_accuracy": 0.7666666666666667,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 22,
+              "3": 1,
+              "2": 2
+            },
+            "2": {
+              "2": 15,
+              "1": 10
+            },
+            "3": {
+              "2": 5,
+              "3": 20
+            },
+            "4": {
+              "4": 20,
+              "3": 4,
+              "5": 1
+            },
+            "5": {
+              "5": 17,
+              "4": 3,
+              "6": 5
+            },
+            "6": {
+              "6": 21,
+              "5": 4
+            }
+          },
+          "spearman_rho": 0.9633
+        },
+        "delta_exact_full_minus_dropped": 0.02,
+        "exact_diff_ci": [
+          -0.0333,
+          0.0733
+        ],
+        "exact_p_two_sided": 0.54,
+        "delta_spearman_full_minus_dropped": 0.0033,
+        "spearman_diff_ci": [
+          -0.0055,
+          0.0135
+        ],
+        "spearman_p_two_sided": 0.44
+      },
+      "M": {
+        "dropped_metrics": {
+          "n": 150,
+          "exact_correct": 118,
+          "exact_accuracy": 0.7866666666666666,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 22,
+              "3": 1,
+              "2": 2
+            },
+            "2": {
+              "2": 20,
+              "1": 5
+            },
+            "3": {
+              "2": 2,
+              "3": 20,
+              "4": 3
+            },
+            "4": {
+              "4": 16,
+              "3": 3,
+              "5": 6
+            },
+            "5": {
+              "5": 17,
+              "4": 2,
+              "6": 6
+            },
+            "6": {
+              "6": 23,
+              "5": 2
+            }
+          },
+          "spearman_rho": 0.9678
+        },
+        "delta_exact_full_minus_dropped": 0.0,
+        "exact_diff_ci": [
+          -0.02,
+          0.02
+        ],
+        "exact_p_two_sided": 1.0,
+        "delta_spearman_full_minus_dropped": -0.0011,
+        "spearman_diff_ci": [
+          -0.0036,
+          0.0009
+        ],
+        "spearman_p_two_sided": 0.22
+      },
+      "C": {
+        "dropped_metrics": {
+          "n": 150,
+          "exact_correct": 68,
+          "exact_accuracy": 0.4533333333333333,
+          "adjacent_correct": 129,
+          "adjacent_accuracy": 0.86,
+          "confusion": {
+            "1": {
+              "1": 20,
+              "2": 5
+            },
+            "2": {
+              "2": 21,
+              "1": 3,
+              "3": 1
+            },
+            "3": {
+              "2": 13,
+              "3": 12
+            },
+            "4": {
+              "4": 6,
+              "3": 16,
+              "2": 3
+            },
+            "5": {
+              "4": 10,
+              "3": 8,
+              "5": 5,
+              "2": 1,
+              "6": 1
+            },
+            "6": {
+              "5": 12,
+              "4": 7,
+              "3": 2,
+              "6": 4
+            }
+          },
+          "spearman_rho": 0.9327
+        },
+        "delta_exact_full_minus_dropped": 0.3333,
+        "exact_diff_ci": [
+          0.2,
+          0.4435
+        ],
+        "exact_p_two_sided": 0.0,
+        "delta_spearman_full_minus_dropped": 0.0339,
+        "spearman_diff_ci": [
+          0.0116,
+          0.0562
+        ],
+        "spearman_p_two_sided": 0.0133
+      },
+      "X": {
+        "dropped_metrics": {
+          "n": 150,
+          "exact_correct": 87,
+          "exact_accuracy": 0.58,
+          "adjacent_correct": 141,
+          "adjacent_accuracy": 0.94,
+          "confusion": {
+            "1": {
+              "1": 12,
+              "2": 12,
+              "3": 1
+            },
+            "2": {
+              "2": 17,
+              "1": 1,
+              "3": 7
+            },
+            "3": {
+              "2": 1,
+              "3": 9,
+              "4": 13,
+              "5": 2
+            },
+            "4": {
+              "5": 10,
+              "6": 6,
+              "4": 9
+            },
+            "5": {
+              "5": 16,
+              "6": 5,
+              "4": 4
+            },
+            "6": {
+              "6": 24,
+              "5": 1
+            }
+          },
+          "spearman_rho": 0.9326
+        },
+        "delta_exact_full_minus_dropped": 0.2067,
+        "exact_diff_ci": [
+          0.1232,
+          0.2968
+        ],
+        "exact_p_two_sided": 0.0,
+        "delta_spearman_full_minus_dropped": 0.034,
+        "spearman_diff_ci": [
+          0.0161,
+          0.0618
+        ],
+        "spearman_p_two_sided": 0.0
+      }
+    }
+  },
+  "model_variants": {
+    "n": 150,
+    "baseline_variant": "full_6d",
+    "note": "影子实验；冻结边界不变，不自动替换默认模型。变体差异应视为探索性证据。",
+    "variants": {
+      "full_6d": {
+        "metrics": {
+          "n": 150,
+          "exact_correct": 118,
+          "exact_accuracy": 0.7866666666666666,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 22,
+              "3": 1,
+              "2": 2
+            },
+            "2": {
+              "2": 19,
+              "1": 6
+            },
+            "3": {
+              "2": 2,
+              "3": 20,
+              "4": 3
+            },
+            "4": {
+              "4": 16,
+              "3": 3,
+              "5": 6
+            },
+            "5": {
+              "5": 18,
+              "4": 2,
+              "6": 5
+            },
+            "6": {
+              "6": 23,
+              "5": 2
+            }
+          },
+          "spearman_rho": 0.9666
+        },
+        "delta_exact_vs_full": 0.0,
+        "delta_spearman_vs_full": 0.0
+      },
+      "core_5d_no_M": {
+        "metrics": {
+          "n": 150,
+          "exact_correct": 118,
+          "exact_accuracy": 0.7866666666666666,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 22,
+              "3": 1,
+              "2": 2
+            },
+            "2": {
+              "2": 20,
+              "1": 5
+            },
+            "3": {
+              "2": 2,
+              "3": 20,
+              "4": 3
+            },
+            "4": {
+              "4": 16,
+              "3": 3,
+              "5": 6
+            },
+            "5": {
+              "5": 17,
+              "4": 2,
+              "6": 6
+            },
+            "6": {
+              "6": 23,
+              "5": 2
+            }
+          },
+          "spearman_rho": 0.9678
+        },
+        "delta_exact_vs_full": 0.0,
+        "delta_spearman_vs_full": 0.0011,
+        "exact_diff_ci": [
+          -0.02,
+          0.02
+        ],
+        "exact_p_two_sided": 1.0,
+        "spearman_diff_ci": [
+          -0.0036,
+          0.0009
+        ],
+        "spearman_p_two_sided": 0.22
+      },
+      "merged_PO": {
+        "metrics": {
+          "n": 150,
+          "exact_correct": 117,
+          "exact_accuracy": 0.78,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 23,
+              "3": 1,
+              "2": 1
+            },
+            "2": {
+              "2": 17,
+              "1": 8
+            },
+            "3": {
+              "2": 3,
+              "3": 19,
+              "4": 3
+            },
+            "4": {
+              "4": 17,
+              "3": 3,
+              "5": 5
+            },
+            "5": {
+              "5": 18,
+              "4": 2,
+              "6": 5
+            },
+            "6": {
+              "6": 23,
+              "5": 2
+            }
+          },
+          "spearman_rho": 0.9652
+        },
+        "delta_exact_vs_full": -0.0067,
+        "delta_spearman_vs_full": -0.0014,
+        "exact_diff_ci": [
+          -0.0235,
+          0.0333
+        ],
+        "exact_p_two_sided": 0.7533,
+        "spearman_diff_ci": [
+          -0.0014,
+          0.0044
+        ],
+        "spearman_p_two_sided": 0.3533
+      },
+      "core_4d_no_M_merged_PO": {
+        "metrics": {
+          "n": 150,
+          "exact_correct": 117,
+          "exact_accuracy": 0.78,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 22,
+              "3": 1,
+              "2": 2
+            },
+            "2": {
+              "2": 19,
+              "1": 6
+            },
+            "3": {
+              "2": 3,
+              "3": 19,
+              "4": 3
+            },
+            "4": {
+              "4": 18,
+              "3": 3,
+              "5": 4
+            },
+            "5": {
+              "5": 17,
+              "4": 2,
+              "6": 6
+            },
+            "6": {
+              "6": 22,
+              "5": 3
+            }
+          },
+          "spearman_rho": 0.9659
+        },
+        "delta_exact_vs_full": -0.0067,
+        "delta_spearman_vs_full": -0.0008,
+        "exact_diff_ci": [
+          -0.0333,
+          0.0467
+        ],
+        "exact_p_two_sided": 0.8133,
+        "spearman_diff_ci": [
+          -0.0026,
+          0.0043
+        ],
+        "spearman_p_two_sided": 0.76
+      },
+      "no_P": {
+        "metrics": {
+          "n": 150,
+          "exact_correct": 115,
+          "exact_accuracy": 0.7666666666666667,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 21,
+              "3": 1,
+              "2": 3
+            },
+            "2": {
+              "2": 19,
+              "1": 6
+            },
+            "3": {
+              "2": 2,
+              "3": 19,
+              "4": 4
+            },
+            "4": {
+              "4": 16,
+              "3": 3,
+              "5": 6
+            },
+            "5": {
+              "5": 16,
+              "6": 7,
+              "4": 2
+            },
+            "6": {
+              "6": 24,
+              "5": 1
+            }
+          },
+          "spearman_rho": 0.9672
+        },
+        "delta_exact_vs_full": -0.02,
+        "delta_spearman_vs_full": 0.0006,
+        "exact_diff_ci": [
+          -0.0133,
+          0.0533
+        ],
+        "exact_p_two_sided": 0.3,
+        "spearman_diff_ci": [
+          -0.0049,
+          0.0036
+        ],
+        "spearman_p_two_sided": 0.7533
+      },
+      "no_O": {
+        "metrics": {
+          "n": 150,
+          "exact_correct": 115,
+          "exact_accuracy": 0.7666666666666667,
+          "adjacent_correct": 149,
+          "adjacent_accuracy": 0.9933333333333333,
+          "confusion": {
+            "1": {
+              "1": 22,
+              "3": 1,
+              "2": 2
+            },
+            "2": {
+              "2": 15,
+              "1": 10
+            },
+            "3": {
+              "2": 5,
+              "3": 20
+            },
+            "4": {
+              "4": 20,
+              "3": 4,
+              "5": 1
+            },
+            "5": {
+              "5": 17,
+              "4": 3,
+              "6": 5
+            },
+            "6": {
+              "6": 21,
+              "5": 4
+            }
+          },
+          "spearman_rho": 0.9633
+        },
+        "delta_exact_vs_full": -0.02,
+        "delta_spearman_vs_full": -0.0033,
+        "exact_diff_ci": [
+          -0.0333,
+          0.0733
+        ],
+        "exact_p_two_sided": 0.54,
+        "spearman_diff_ci": [
+          -0.0055,
+          0.0135
+        ],
+        "spearman_p_two_sided": 0.44
+      }
+    }
+  },
+  "subgroup_fairness": {
+    "n": 150,
+    "groups": {
+      "stage": {
+        "S1": {
+          "n": 25,
+          "exact_accuracy": 0.88,
+          "adjacent_accuracy": 0.96,
+          "mae_stages": 0.16
+        },
+        "S2": {
+          "n": 25,
+          "exact_accuracy": 0.76,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.24
+        },
+        "S3": {
+          "n": 25,
+          "exact_accuracy": 0.8,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.2
+        },
+        "S4": {
+          "n": 25,
+          "exact_accuracy": 0.64,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.36
+        },
+        "S5": {
+          "n": 25,
+          "exact_accuracy": 0.72,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.28
+        },
+        "S6": {
+          "n": 25,
+          "exact_accuracy": 0.92,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.08
+        }
+      },
+      "word_length": {
+        "1-4": {
+          "n": 19,
+          "exact_accuracy": 0.9474,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.0526
+        },
+        "5-6": {
+          "n": 29,
+          "exact_accuracy": 0.6897,
+          "adjacent_accuracy": 0.9655,
+          "mae_stages": 0.3448
+        },
+        "7-8": {
+          "n": 47,
+          "exact_accuracy": 0.8936,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.1064
+        },
+        "9+": {
+          "n": 55,
+          "exact_accuracy": 0.6909,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.3091
+        }
+      },
+      "zipf_band": {
+        "3-4": {
+          "n": 26,
+          "exact_accuracy": 0.8462,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.1538
+        },
+        "4-5": {
+          "n": 81,
+          "exact_accuracy": 0.7901,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.2099
+        },
+        "<3": {
+          "n": 1,
+          "exact_accuracy": 1.0,
+          "adjacent_accuracy": 1.0,
+          "mae_stages": 0.0
+        },
+        ">=5": {
+          "n": 42,
+          "exact_accuracy": 0.7381,
+          "adjacent_accuracy": 0.9762,
+          "mae_stages": 0.2857
+        }
+      }
+    },
+    "exact_accuracy_gap": {
+      "stage": 0.28,
+      "word_length": 0.2577,
+      "zipf_band": 0.1081,
+      "mode": null
+    },
+    "note": "分组样本较小时差异不稳定；across-group 差距仅使用 n≥5 的组，只用于发现潜在偏差，不是显著性或因果结论。"
+  },
+  "stage_probability_calibration": {
+    "n": 150,
+    "multiclass_brier": 0.393,
+    "log_loss": 3.7313,
+    "top_label_ece": 0.1903,
+    "top_label_accuracy": 0.7867,
+    "n_bins": 5,
+    "bins": [
+      {
+        "bin": 2,
+        "n": 2,
+        "mean_confidence": 0.5466,
+        "accuracy": 0.5
+      },
+      {
+        "bin": 3,
+        "n": 7,
+        "mean_confidence": 0.706,
+        "accuracy": 0.8571
+      },
+      {
+        "bin": 4,
+        "n": 141,
+        "mean_confidence": 0.9815,
+        "accuracy": 0.7872
+      }
+    ],
+    "note": "Brier/ECE 越接近 0 越好；ECE 衡量置信度与正确率是否匹配，而非只看准确率。 另提供 5 折温度缩放+均匀混合后的折外校准结果（calibrated_oof）。",
+    "raw": {
+      "n": 150,
+      "multiclass_brier": 0.393,
+      "log_loss": 3.7313,
+      "top_label_ece": 0.1903,
+      "top_label_accuracy": 0.7867,
+      "n_bins": 5,
+      "bins": [
+        {
+          "bin": 2,
+          "n": 2,
+          "mean_confidence": 0.5466,
+          "accuracy": 0.5
+        },
+        {
+          "bin": 3,
+          "n": 7,
+          "mean_confidence": 0.706,
+          "accuracy": 0.8571
+        },
+        {
+          "bin": 4,
+          "n": 141,
+          "mean_confidence": 0.9815,
+          "accuracy": 0.7872
+        }
+      ],
+      "note": "Brier/ECE 越接近 0 越好；ECE 衡量置信度与正确率是否匹配，而非只看准确率。"
+    },
+    "k": 5,
+    "seed": 42,
+    "method": "cross_validated_temperature_plus_uniform_mix",
+    "folds": [
+      {
+        "fold": 1,
+        "n_test": 30,
+        "temperature": 2.0,
+        "uniform_mix": 0.2
+      },
+      {
+        "fold": 2,
+        "n_test": 30,
+        "temperature": 2.0,
+        "uniform_mix": 0.15
+      },
+      {
+        "fold": 3,
+        "n_test": 30,
+        "temperature": 2.5,
+        "uniform_mix": 0.15
+      },
+      {
+        "fold": 4,
+        "n_test": 30,
+        "temperature": 2.5,
+        "uniform_mix": 0.15
+      },
+      {
+        "fold": 5,
+        "n_test": 30,
+        "temperature": 2.5,
+        "uniform_mix": 0.15
+      }
+    ],
+    "calibrated_oof": {
+      "n": 150,
+      "multiclass_brier": 0.3554,
+      "log_loss": 0.7659,
+      "top_label_ece": 0.0737,
+      "top_label_accuracy": 0.7867,
+      "n_bins": 5,
+      "bins": [
+        {
+          "bin": 2,
+          "n": 13,
+          "mean_confidence": 0.5358,
+          "accuracy": 0.6154
+        },
+        {
+          "bin": 3,
+          "n": 35,
+          "mean_confidence": 0.6931,
+          "accuracy": 0.8
+        },
+        {
+          "bin": 4,
+          "n": 102,
+          "mean_confidence": 0.8656,
+          "accuracy": 0.8039
+        }
+      ],
+      "note": "Brier/ECE 越接近 0 越好；ECE 衡量置信度与正确率是否匹配，而非只看准确率。"
+    }
+  }
+}

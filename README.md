@@ -1,8 +1,10 @@
 # 词阶 CiJie · 六维六阶词汇难度分级算法
 
-**CiJie Grading Framework（CGF-1.3）** 是一套独立原创的英文词汇难度分级算法：输入单词（可选附带音标、词频、词性、语域、具象度），输出 0–100 的**词阶指数 CJI**、六阶认知阶段（S1–S6）、可逐项审计的六维分解，以及可选的每词不确定性区间与双轴画像。
+**CiJie Grading Framework（CGF-1.4）** 是一套独立原创的英文词汇难度分级算法：输入单词（可选附带音标、词频、词性、语域、具象度），输出 0–100 的**词阶指数 CJI**、六阶认知阶段（S1–S6）、可逐项审计的六维分解，以及可选的每词不确定性区间、校准后阶别概率与双轴画像。
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
+
+> **v1.4 升级要点**：阶别概率校准产品化（`score/batch --calibrate-probabilities`，默认仍保留原始 MC 概率并同时输出 `stage_probability_raw`）；新增影子结构实验（去 M 五维、P/O 合并、四维核心均与完整六维在同一冻结边界下对比，不自动改默认模型）；新增不确定性来源分解（输入测量误差 vs 权重/λ，边界翻转率单独报告）；新增分组公平性诊断（阶段/词长/词频段）；新增外部验证工具包（匿名评分表生成、预注册模板、Rasch/IRR 导入样例）；补充 `CITATION.cff` / `CONTRIBUTING.md`，110 项测试与 v1.4 诊断报告。
 
 > **v1.3 升级要点**：用 150 词锚点经验校准代理测量可靠性（P 拼写 0.76、C 自动 0.46、X 自动 0.47，M 仍保守 0.40）；自动语域改为**保守弃权规则**（覆盖 62%、覆盖内准确率 69.9%，不再硬猜 100%）；不确定性支持传播 Bootstrap 边界；嵌套 CV 增配对 Bootstrap 与重复验证；新增维度相关/VIF/消融显著性诊断、阶段概率折外校准（Brier .393→.356、ECE .195→.080）、Rasch/DIF/BT/IRR 的蒙特卡洛自证；词表数据随包内置（异地 `cijie benchmark` 可用）；104 项测试与 v1.3 全量报告。
 
@@ -51,7 +53,8 @@ B=\max_{k\in\mathcal{A}}\left[0.5+q_k\,(d_k-0.5)\right],\qquad
 **附加输出**：
 
 - `axes`：形式负荷（P/O/M）/ 意义负荷（C/X）与差值；零标注时意义轴为 `None`。
-- `uncertainty`（可选 `--interval`）：Monte Carlo 误差传播，给定 `low / high / stage_probability / median_stage`；默认 2000 次、seed=42，`n_samples < 100` 报错。
+- `uncertainty`（可选 `--interval`）：Monte Carlo 误差传播，给定 `low / high / stage_probability / median_stage`；默认 2000 次、seed=42，`n_samples < 100` 报错。加 `--calibrate-probabilities` 时 `stage_probability` 为温度缩放+均匀混合校准值（锚点默认温度 2.0、均匀混合 0.15），同时保留 `stage_probability_raw` 与 `probability_model`。
+- `uncertainty_decomposition`（`score --decompose-uncertainty`）：把连续 CJI 方差顺序分解为输入测量误差与权重/λ 两项；边界误差不影响连续 CJI，单独报告 bootstrap 边界下阶段翻转率。
 - `lemma` / `sense`：可选回显，便于多义词按义项、词形按词元管理。
 
 ### 学习画像（专家先验，尚未经真实任务验证）
@@ -66,7 +69,7 @@ B=\max_{k\in\mathcal{A}}\left[0.5+q_k\,(d_k-0.5)\right],\qquad
 
 完整公式、规则边界与设计论证见 [`docs/ALGORITHM.md`](docs/ALGORITHM.md)。
 
-## 实测表现（全部可由 `python -m cijie` 复现，原始 JSON 在 `reports/v1.3/`）
+## 实测表现（全部可由 `python -m cijie` 复现，历史原始 JSON 在 `reports/v1.3/`，v1.4 诊断在 `reports/v1.4/`）
 
 ### 开发集：150 词原创锚点（权重与边界在此确定）
 
@@ -84,7 +87,10 @@ B=\max_{k\in\mathcal{A}}\left[0.5+q_k\,(d_k-0.5)\right],\qquad
 - **不确定性示例**（*ambiguous* 完整六维）：CJI 74.6，95% 区间 **[74.1, 75.9]**，S6 概率 1.0；v1.3 可用 `boundary_samples` 把 Bootstrap 边界抽样纳入阶段概率；区间传播输入测量误差，不含标签体系/模型结构偏差。
 - **自动标注器**（150 词）：词性覆盖 80.0%、覆盖内准确率 70.0%；语域（保守弃权）覆盖 62.0%、覆盖内准确率 69.9%；具象度 MAE 1.03、ρ 0.64——只作低可靠性预标注（C 0.46、X 子字段合成）。
 - **维度诊断**（150 锚点，`diagnostics`）：VIF 全部 <5（P 4.48、O 4.42、C 3.94、X 4.00）；逐一删除维度后，F/C/X 的精确命中下降显著（分别 Δ +12.0 / +33.3 / +20.7 pp，配对 Bootstrap p<0.001），P/O/M 不显著（M Δ 0.0 pp，p=1.000）——诚实表明 M 在当前锚点上缺少可检出独立增量，P/O 与词长拼写复杂度高度相关。
-- **阶段概率校准**（5 折折外，`diagnostics.json`）：原始 MC 概率 Brier 0.393 / ECE 0.195 / log loss 3.73，校准后 **Brier 0.356 / ECE 0.080 / log loss 0.77**；原始概率系统性过度自信，若用于置信度门槛决策应先校准。
+- **阶段概率校准**（5 折折外，`diagnostics.json`）：原始 MC 概率 Brier 0.393 / ECE 0.190 / log loss 3.73，校准后 **Brier 0.355 / ECE 0.074 / log loss 0.77**；原始概率系统性过度自信。v1.4 已提供生产开关 `--calibrate-probabilities`，默认仍保留原始 MC 概率，便于审计。
+- **影子结构实验**（v1.4，`reports/v1.4/diagnostics.json`）：去 M 的五维 `core_5d_no_M` 精确 78.7%、ρ 0.968（与完整六维 Δ 95% CI [−2.0, +2.0] pp）；P/O 合并为 78.0%、ρ 0.965（CI [−2.4, +3.3] pp）；四维核心 78.0%。结果提示 M 在当前锚点缺少独立增量、P/O 高度重叠，但仅为冻结边界下的影子实验，**不自动替换默认六维模型**。
+- **分组公平性**（v1.4，150 锚点）：精确命中差距为阶段 28.0 pp（S4 64.0% 最低、S6 92.0% 最高）、词长 25.8 pp（5–6 字母 69.0% vs 1–4 字母 94.7%）、词频段 10.8 pp（仅统计 n≥5 的组，≥5 段 73.8% 最低）；组内样本仍偏小，差距用于暴露潜在偏差，不是因果结论。
+- **不确定性来源**（v1.4，示例词 `cat`，2000 抽样，权重/λ 扰动 SD 0.15）：CJI 方差约 **74.4% 来自输入测量误差、25.6% 来自权重/λ**（顺序分解）；边界误差不影响连续 CJI，单独以阶段翻转率报告。
 - **统计工具自证**（`simulate`，合成数据）：Rasch 难度恢复 ρ=0.970、SE 95% 覆盖率 95.8%、分离信度 0.937；MH DIF 零效应误报 2.5%、1.2 logit 信号目标题检出率 100%；BT 能力 RMSE=0.132；IRR ICC(2,1)=0.819——只验证实现与区间行为，不代表真实效度。
 - **岭回归对照**（150 锚点，ridge=0.1）：原始系数 F 3.23、P 0.80、O 0.82、M −0.23、C 1.42、X 3.24；留一 ρ=0.963、R²=0.934。负的 M 系数与消融结果一致。
 
@@ -110,7 +116,7 @@ $env:PYTHONPATH = "src"
 
 # 1) 单词语法解释（零标注基线）与不确定性区间
 python -m cijie score cat
-python -m cijie score ambiguous --ipa "æmˈbɪɡjuəs" --pos adj --register formal --concreteness 1 --zipf 3.57 --interval
+python -m cijie score ambiguous --ipa "æmˈbɪɡjuəs" --pos adj --register formal --concreteness 1 --zipf 3.57 --interval --calibrate-probabilities --decompose-uncertainty
 
 # 2) 带完整证据打分（含画像切换、自动标注、词元/义项回显）
 python -m cijie score ambiguous --auto-annotate --zipf 3.57 --profile productive
@@ -126,12 +132,13 @@ python -m cijie validate
 python -m cijie validate --data data/holdout_lexicon.tsv
 python -m cijie validate --nested --repeats 5 --bootstrap 1000
 
-# 5) v1.3 可靠性校准 / 维度诊断 / 统计工具自检
+# 5) v1.3/v1.4 可靠性校准 / 维度诊断 / 统计工具自检
 python -m cijie calibrate-reliability
 python -m cijie diagnostics
 python -m cijie simulate --reps 20 --persons 80 --items 12
 
-# 6) 词表数据校验、演示与全部 104 项单元测试
+# 6) 外部验证工具包与词表校验、演示
+python scripts/make_rating_sheets.py --input data/anchor_lexicon.tsv --out reports/external_kit --raters 3 --seed 42
 python -m cijie check-lexicon data/anchor_lexicon.tsv
 python -m cijie demo
 python -m unittest discover -s tests
@@ -153,13 +160,13 @@ cijie score cat
 # 仅有单词的清单：零标注基线（置信度「低」，适合初筛/排序）
 python -m cijie batch words.txt --out scored.csv
 
-# 有词频但没有任何标注：自动标注器补齐（低可靠性）+ wordfreq；附不确定性区间
-python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate --interval --samples 500
+# 有词频但没有任何标注：自动标注器补齐（低可靠性）+ wordfreq；附校准后不确定性区间
+python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate --interval --calibrate-probabilities --samples 500
 ```
 
 输出在原始列后追加：
 
-`cji, stage_code, stage_name_zh, profile, evidence_ratio, confidence, auto_annotated, cji_low, cji_high, stage_probability, lemma, sense, score_F, score_P, score_O, score_M, score_C, score_X, error`。其中 `cji_low / cji_high / stage_probability` 仅在 `--interval` 时填充，`lemma / sense` 回显输入列（未提供则为空）。
+`cji, stage_code, stage_name_zh, profile, evidence_ratio, confidence, auto_annotated, cji_low, cji_high, stage_probability, stage_probability_raw, probability_model, lemma, sense, score_F, score_P, score_O, score_M, score_C, score_X, error`。其中 `cji_low / cji_high / stage_probability*` 仅在 `--interval` 时填充；启用 `--calibrate-probabilities` 时 `stage_probability` 为校准值、`stage_probability_raw` 为原始 MC 值，未启用时 `probability_model=raw_monte_carlo_sensitivity`。
 
 **没有标注数据怎么办？**
 
@@ -215,9 +222,12 @@ print(res["evidence_ratio"], res["confidence"])     # 0.964 高
 print(res["aggregation"]["bottleneck_dimension"])   # C
 print(res["axes"])                                  # 形式/意义负荷与差值
 
-full = analyze_with_uncertainty("cat", n_samples=1000, seed=42)
+full = analyze_with_uncertainty(
+    "cat", n_samples=1000, seed=42, calibrate_probabilities=True
+)
 print(full["uncertainty"]["low"], full["uncertainty"]["high"])
-print(full["uncertainty"]["stage_probability"])     # 各阶概率
+print(full["uncertainty"]["stage_probability"])       # 校准后各阶概率
+print(full["uncertainty"]["stage_probability_raw"])   # 原始 MC 概率
 ```
 
 ## 仓库结构
@@ -228,8 +238,12 @@ cijie-grading/
 ├── LICENSE                      MIT（代码）
 ├── LICENSE-DOCS.md              CC BY-NC-SA 4.0（文档/锚点数据）
 ├── CHANGELOG.md                 版本记录
+├── CITATION.cff                 引用元数据
+├── CONTRIBUTING.md              贡献与版权规范
 ├── pyproject.toml               打包与 cijie 命令行入口；freq 可选依赖固定 wordfreq==3.1.1
 ├── scripts/check_baseline.py    CI 冻结指标回归断言
+├── scripts/make_rating_sheets.py 外部盲评评分表生成器
+├── reports/v1.4/                v1.4 诊断、外部工具包与复现报告
 ├── reports/v1.3/                v1.3 全量评估 JSON（基准/验证/诊断/模拟/可靠性）
 ├── reports/v1.2/                v1.2 历史评估 JSON（可复现对照）
 ├── src/cijie/
@@ -243,25 +257,27 @@ cijie-grading/
 │   ├── lexicon.py               词表加载与结构校验
 │   ├── corpus.py                自有语料词频（zipf）估计
 │   ├── irr.py                   评分者一致性（Krippendorff α / Cohen κ / ICC）
-│   ├── calibration.py           Spearman / 阈值校准 / Bradley–Terry（含 Bootstrap CI）
+│   ├── calibration.py           Spearman / 阈值校准 / Bradley–Terry / 概率校准变换
 │   ├── validation.py            分层 K 折 / 嵌套 CV / 重复嵌套 / Bootstrap / 配对 Bootstrap
 │   ├── psychometrics.py         岭回归 / Rasch 1PL（SE、MNSQ、分离信度）/ MH DIF
 │   ├── reliability.py           v1.3 经验可靠性校准
-│   ├── diagnostics.py           v1.3 维度相关/VIF/消融增量/概率校准
+│   ├── diagnostics.py           v1.3/v1.4 维度诊断、消融、概率校准、影子模型、公平性、不确定性归因
 │   ├── simulation.py            v1.3 Rasch/DIF/BT/IRR 蒙特卡洛自检
 │   ├── benchmark.py             锚点基准与自动标注器评估
 │   ├── data/                    随包内置的锚点/留出词表（与仓库 data/ 同步）
 │   └── cli.py                   命令行工具
 ├── data/
 │   ├── anchor_lexicon.tsv       150 词原创锚点词表（开发/校准用）
-│   └── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2/v1.3 复评）
+│   └── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2/v1.3/v1.4 复评）
 ├── docs/
-│   ├── ALGORITHM.md             算法规范与公式（CGF-1.3）
+│   ├── ALGORITHM.md             算法规范与公式（CGF-1.4）
 │   ├── CALIBRATION.md           校准、验证结果与误差分析
 │   ├── VALIDATION_PROTOCOL.md   外部评分者/学习者/DIF 验证协议
+│   ├── EXTERNAL_VALIDATION_KIT.md 外部盲评/Rasch 导入工具包说明
+│   ├── PREREGISTRATION_TEMPLATE.md 外部验证预注册模板
 │   └── COPYRIGHT.md             版权与合规白皮书
-├── examples/                    原创示例文本、示例词表
-├── tests/                       104 项单元测试（纯标准库）
+├── examples/                    原创示例文本、示例词表、评分/Rasch 模板
+├── tests/                       110 项单元测试（纯标准库）
 └── .github/workflows/ci.yml     GitHub Actions（3.9/3.11/3.13：测试、基线、嵌套 CV、打包）
 ```
 
@@ -276,7 +292,7 @@ cijie-grading/
 - 一维分数无法穷尽多义词、词形变化、短语与习语；建议按 `lemma` + `sense` 分条打分。形态切分与拼写语音估计是启发式代理，可靠性已折减而非「精确测量」。
 - **自动标注模式只适合预标注与粗排**：锚点上精确命中 40.0%、留出集 45.0%，明显弱于人工标注模式；语域自动标注覆盖仅 62%，不应把它当成答案。
 - **维度并非正交**：P–O 相关 0.849、C–X 相关 0.822，VIF 虽均 <5 但提示部分维度共享词长/语义方差；消融显示 M 在当前锚点无显著独立增量。
-- **阶段概率尚未默认校准**：原始 Monte Carlo 概率系统性过度自信（ECE 0.195），`diagnostics` 提供折外温度缩放+均匀混合校准（ECE 0.080），用于决策前应按自有数据重新拟合。
+- **默认仍保留原始阶段概率**：`estimate_uncertainty(..., calibrate_probabilities=True)` / `--calibrate-probabilities` 才输出锚点拟合的温度缩放+均匀混合校准概率（ECE 0.074）；默认参数来自作者锚点，高 stakes 决策前应在自有独立数据上重新拟合。
 - **不确定性区间只传播输入测量误差**（独立、正态、由可靠性近似）；可选传播 Bootstrap 边界，但不包含词频领域偏差、标签体系或模型结构偏差。
 - **嵌套 CV 显示重学权重在小样本上不如先验权重**（76.0% vs 78.0%）；默认权重未改动。
 - 词频随语料领域变化；`wordfreq` 为第三方开源数据源（Apache-2.0），固定 `==3.1.1`，不随本仓库分发。
@@ -287,9 +303,10 @@ cijie-grading/
 
 ```bibtex
 @software{cijie2026,
-  title  = {词阶 CiJie: 六维六阶词汇难度分级算法 (CGF-1.3)},
+  title  = {词阶 CiJie: 六维六阶词汇难度分级算法 (CGF-1.4)},
   author = {goodfineday},
   year   = {2026},
+  version = {1.4.0},
   url    = {https://github.com/goodfineday/cijie-grading}
 }
 ```

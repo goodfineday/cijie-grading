@@ -6,7 +6,11 @@ import math
 import random
 from typing import Any, Callable, Dict, List, Mapping, Optional, Sequence
 
-from .calibration import spearman
+from .calibration import (
+    PROBABILITY_CALIBRATION,
+    spearman,
+    transform_stage_probabilities,
+)
 from .psychometrics import fit_ridge_regression
 from .scoring import DEFAULT_LAMBDA, RELIABILITY, DIMENSION_ORDER, Weights, analyze, shrunk_score
 from .stages import Stage, stage_by_code, stage_for
@@ -214,22 +218,13 @@ def _prob_vector(probs: Mapping[str, float]) -> List[float]:
 def temperature_uniform_transform(
     probs: Mapping[str, float],
     *,
-    temperature: float = 1.0,
-    uniform_mix: float = 0.0,
+    temperature: float = PROBABILITY_CALIBRATION["temperature"],
+    uniform_mix: float = PROBABILITY_CALIBRATION["uniform_mix"],
 ) -> Dict[str, float]:
-    """对阶段概率做温度缩放 + 均匀混合（两者都只使用概率向量，不偷看标签）。"""
-    if temperature <= 0:
-        raise ValueError("temperature 必须大于 0")
-    if not (0.0 <= uniform_mix <= 1.0):
-        raise ValueError("uniform_mix 必须在 [0,1] 内")
-    vec = _prob_vector(probs)
-    if abs(temperature - 1.0) > 1e-12:
-        vec = [p ** (1.0 / temperature) for p in vec]
-        s = sum(vec)
-        vec = [p / s for p in vec]
-    if uniform_mix > 0:
-        vec = [(1.0 - uniform_mix) * p + uniform_mix / 6.0 for p in vec]
-    return {f"S{k}": round(vec[k - 1], 8) for k in range(1, 7)}
+    """对阶段概率做温度缩放 + 均匀混合（兼容旧入口，实际实现见 calibration）。"""
+    return transform_stage_probabilities(
+        probs, temperature=temperature, uniform_mix=uniform_mix
+    )
 
 
 def _log_loss_of_pairs(pairs: Sequence[Mapping[str, Any]], eps: float = 1e-12) -> float:
@@ -425,4 +420,366 @@ def probability_calibration_from_lexicon(
         **{k: v for k, v in cv.items() if k != "calibrated_oof"},
         "calibrated_oof": cv["calibrated_oof"],
         "note": raw["note"] + " 另提供 5 折温度缩放+均匀混合后的折外校准结果（calibrated_oof）。",
+    }
+
+
+def _cji_variant(
+    dim_scores: Mapping[str, Optional[float]],
+    reliability: Mapping[str, float],
+    variant: str,
+    *,
+    lam: float = DEFAULT_LAMBDA,
+) -> float:
+    """按影子模型定义重算 CJI（不改变默认模型，用于结构对比实验）。"""
+    specs = {
+        "full_6d": (frozenset(), False),
+        "core_5d_no_M": (frozenset({"M"}), False),
+        "merged_PO": (frozenset({"O"}), True),
+        "core_4d_no_M_merged_PO": (frozenset({"M", "O"}), True),
+        "no_P": (frozenset({"P"}), False),
+        "no_O": (frozenset({"O"}), False),
+    }
+    if variant not in specs:
+        raise ValueError(f"未知模型变体：{variant}")
+    drop, merge_po = specs[variant]
+    wmap = Weights().as_dict()
+    scores: Dict[str, float] = {}
+    qmap: Dict[str, float] = {}
+    if merge_po:
+        p = dim_scores.get("P")
+        o = dim_scores.get("O")
+        if p is not None and o is not None:
+            scores["P"] = (float(p) + float(o)) / 2.0
+            qmap["P"] = (
+                float(reliability.get("P", 1.0)) + float(reliability.get("O", 1.0))
+            ) / 2.0
+        elif p is not None:
+            scores["P"] = float(p)
+            qmap["P"] = float(reliability.get("P", 1.0))
+        elif o is not None:
+            scores["P"] = float(o)
+            qmap["P"] = float(reliability.get("O", 1.0))
+        wmap["P"] = wmap["P"] + wmap["O"]
+    for d in DIMENSION_ORDER:
+        if merge_po and d in {"P", "O"}:
+            continue
+        if d in drop:
+            continue
+        s = dim_scores.get(d)
+        if s is None:
+            continue
+        scores[d] = float(s)
+        qmap[d] = float(reliability.get(d, 1.0))
+    if len(scores) < 2:
+        raise ValueError("变体可用维度不足 2 个")
+    num = sum(wmap[d] * qmap[d] * scores[d] for d in scores)
+    den = sum(wmap[d] * qmap[d] for d in scores)
+    mean_score = num / den
+    bottleneck = max(shrunk_score(scores[d], qmap[d]) for d in scores)
+    return round(100.0 * ((1.0 - lam) * mean_score + lam * bottleneck), 1)
+
+
+def model_variant_analysis(
+    records: Sequence[Mapping[str, Any]],
+    *,
+    n_boot: int = 200,
+    seed: int = 42,
+) -> Dict[str, Any]:
+    """影子结构实验：去 M、P/O 合并、去 P、去 O 与完整六维在同一冻结边界下对比。
+
+    这是诊断性影子模型，不修改默认 CGF 权重或边界；所有差异需在独立数据上复核。
+    """
+    from .stages import BOUNDARIES
+
+    if not records:
+        raise ValueError("records 为空")
+    levels = [int(r["expect_level"]) for r in records]
+    variants = [
+        "full_6d",
+        "core_5d_no_M",
+        "merged_PO",
+        "core_4d_no_M_merged_PO",
+        "no_P",
+        "no_O",
+    ]
+    scores_by_variant: Dict[str, List[float]] = {
+        v: [_cji_variant(r["dim_scores"], r["reliability"], v) for r in records]
+        for v in variants
+    }
+    full_scores = scores_by_variant["full_6d"]
+    full_metrics = classification_metrics(levels, full_scores, BOUNDARIES)
+    out: Dict[str, Any] = {
+        "n": len(records),
+        "baseline_variant": "full_6d",
+        "note": "影子实验；冻结边界不变，不自动替换默认模型。变体差异应视为探索性证据。",
+        "variants": {},
+    }
+    for variant in variants:
+        scores = scores_by_variant[variant]
+        metrics = classification_metrics(levels, scores, BOUNDARIES)
+        item: Dict[str, Any] = {
+            "metrics": {
+                **metrics,
+                "spearman_rho": round(spearman(levels, scores), 4),
+            },
+            "delta_exact_vs_full": round(
+                metrics["exact_accuracy"] - full_metrics["exact_accuracy"], 4
+            ),
+            "delta_spearman_vs_full": round(
+                spearman(levels, scores) - spearman(levels, full_scores), 4
+            ),
+        }
+        if variant != "full_6d":
+            cmp_exact = paired_bootstrap_comparison(
+                levels, full_scores, scores, BOUNDARIES, n_boot=n_boot, seed=seed
+            )["exact_accuracy"]
+            cmp_spearman = paired_bootstrap_comparison(
+                levels, full_scores, scores, BOUNDARIES, n_boot=n_boot, seed=seed
+            )["spearman"]
+            item["exact_diff_ci"] = [
+                round(-cmp_exact["diff_high"], 4),
+                round(-cmp_exact["diff_low"], 4),
+            ]
+            item["exact_p_two_sided"] = cmp_exact["p_two_sided"]
+            item["spearman_diff_ci"] = [
+                round(-cmp_spearman["diff_high"], 4),
+                round(-cmp_spearman["diff_low"], 4),
+            ]
+            item["spearman_p_two_sided"] = cmp_spearman["p_two_sided"]
+        out["variants"][variant] = item
+    return out
+
+
+def _group_metrics(records: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
+    if not records:
+        return {"n": 0}
+    n = len(records)
+    exact = sum(int(int(r["pred_level"]) == int(r["expect_level"])) for r in records) / n
+    adjacent = (
+        sum(
+            int(abs(int(r["pred_level"]) - int(r["expect_level"])) <= 1)
+            for r in records
+        )
+        / n
+    )
+    mae = (
+        sum(
+            abs(int(r["pred_level"]) - int(r["expect_level"])) for r in records
+        )
+        / n
+    )
+    return {
+        "n": n,
+        "exact_accuracy": round(exact, 4),
+        "adjacent_accuracy": round(adjacent, 4),
+        "mae_stages": round(mae, 4),
+    }
+
+
+def subgroup_diagnostics(records: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
+    """按阶段、词长、词频段（及可选评分模式）检查分组准确率与公平性差距。
+
+    records 需含 expect_level、pred_level；可选 word / length、zipf、mode。
+    """
+    if not records:
+        raise ValueError("records 为空")
+    rows = []
+    for r in records:
+        word = str(r.get("word", ""))
+        length = int(r["length"]) if r.get("length") is not None else len(word)
+        rows.append({**r, "_length": length})
+    groups: Dict[str, Dict[str, Dict[str, Any]]] = {}
+    by_stage: Dict[str, List[Mapping[str, Any]]] = {}
+    by_length: Dict[str, List[Mapping[str, Any]]] = {}
+    by_zipf: Dict[str, List[Mapping[str, Any]]] = {}
+    by_mode: Dict[str, List[Mapping[str, Any]]] = {}
+    for r in rows:
+        by_stage.setdefault(f"S{int(r['expect_level'])}", []).append(r)
+        L = int(r["_length"])
+        lb = "1-4" if L <= 4 else "5-6" if L <= 6 else "7-8" if L <= 8 else "9+"
+        by_length.setdefault(lb, []).append(r)
+        z = r.get("zipf")
+        if z is None:
+            zb = "missing"
+        else:
+            zf = float(z)
+            zb = "<3" if zf < 3 else "3-4" if zf < 4 else "4-5" if zf < 5 else ">=5"
+        by_zipf.setdefault(zb, []).append(r)
+        if r.get("mode") is not None:
+            by_mode.setdefault(str(r["mode"]), []).append(r)
+    for key, bucket in (
+        ("stage", by_stage),
+        ("word_length", by_length),
+        ("zipf_band", by_zipf),
+        ("mode", by_mode),
+    ):
+        if bucket:
+            groups[key] = {
+                name: _group_metrics(items) for name, items in sorted(bucket.items())
+            }
+
+    def _gap(section: Optional[Dict[str, Dict[str, Any]]]) -> Optional[float]:
+        if not section:
+            return None
+        # 小组（n<5）不参与最大差距计算，避免单个样本制造“公平性差距”假象。
+        vals = [
+            v["exact_accuracy"]
+            for v in section.values()
+            if v.get("n", 0) >= 5
+        ]
+        return round(max(vals) - min(vals), 4) if vals else None
+
+    gaps = {
+        "stage": _gap(groups.get("stage")),
+        "word_length": _gap(groups.get("word_length")),
+        "zipf_band": _gap(groups.get("zipf_band")),
+        "mode": _gap(groups.get("mode")),
+    }
+    return {
+        "n": len(rows),
+        "groups": groups,
+        "exact_accuracy_gap": gaps,
+        "note": "分组样本较小时差异不稳定；across-group 差距仅使用 n≥5 的组，只用于发现潜在偏差，不是显著性或因果结论。",
+    }
+
+
+def uncertainty_attribution(
+    result: Mapping[str, Any],
+    *,
+    n_samples: int = 2000,
+    seed: int = 42,
+    weight_sd: float = 0.15,
+    lambda_sd: float = 0.15,
+    boundary_samples: Optional[Sequence[Sequence[float]]] = None,
+) -> Dict[str, Any]:
+    """把 CJI 不确定性顺序分解为输入测量误差、权重/λ、边界与交互项。
+
+    顺序方差分解（非唯一 Shapley 分解）：三个组件分别相对“仅输入误差”的方差增量计算，
+    剩余归入交互项；数值用于识别主导来源，不应解释为精确因果份额。
+    """
+    from .stages import BOUNDARIES, STAGES, stage_for
+
+    if n_samples < 100:
+        raise ValueError("n_samples 至少为 100")
+    dims = result["dimensions"]
+    base_lam = float(result["aggregation"]["lambda"])
+    keys: Dict[str, Dict[str, float]] = {}
+    for k in DIMENSION_ORDER:
+        d = dims[k]
+        if not d["available"]:
+            continue
+        q = float(d["reliability"])
+        eff = float(d["effective_weight"])
+        if eff <= 0:
+            continue
+        keys[k] = {
+            "score": float(d["score"]),
+            "q": q,
+            "eff": eff,
+            "sigma": 0.5 * math.sqrt(max(0.0, 1.0 - q)),
+        }
+    if len(keys) < 2:
+        raise ValueError("可用维度不足 2 个，无法分解不确定性")
+    b_list: Optional[List[Sequence[float]]] = None
+    if boundary_samples is not None:
+        b_list = [tuple(float(x) for x in b) for b in boundary_samples]
+        if not b_list or any(len(b) != 5 or list(b) != sorted(b) for b in b_list):
+            raise ValueError("boundary_samples 需为非空且每组 5 个升序数值")
+
+    def simulate(
+        *,
+        perturb_model: bool,
+        scenario_seed: int,
+    ) -> List[float]:
+        rng = random.Random(scenario_seed)
+        out = []
+        for _ in range(n_samples):
+            a_sum = 0.0
+            b_max = -1.0
+            factors = {
+                k: (
+                    min(4.0, max(0.25, math.exp(rng.gauss(0.0, weight_sd))))
+                    if perturb_model
+                    else 1.0
+                )
+                for k in keys
+            }
+            eff_total = sum(v["eff"] * factors[k] for k, v in keys.items())
+            lam = (
+                min(1.0, max(0.0, rng.gauss(base_lam, lambda_sd)))
+                if perturb_model
+                else base_lam
+            )
+            for k, v in keys.items():
+                d = v["score"]
+                if v["sigma"] > 0:
+                    d = min(1.0, max(0.0, d + rng.gauss(0.0, v["sigma"])))
+                a_sum += v["eff"] * factors[k] * d
+                shrunk = shrunk_score(d, v["q"])
+                if shrunk > b_max:
+                    b_max = shrunk
+            a = a_sum / eff_total
+            cji = round(100.0 * ((1.0 - lam) * a + lam * b_max), 1)
+            out.append(cji)
+        return out
+
+    def stats(samples: Sequence[float]) -> Dict[str, Any]:
+        vals = sorted(samples)
+        n = len(vals)
+        mean = sum(vals) / n
+        var = sum((x - mean) ** 2 for x in vals) / max(1, n - 1)
+        return {
+            "mean": round(mean, 2),
+            "low": round(vals[int(0.025 * (n - 1))], 2),
+            "high": round(vals[int(0.975 * (n - 1))], 2),
+            "std": round(math.sqrt(var), 3),
+            "variance": round(var, 4),
+        }
+
+    inp = simulate(perturb_model=False, scenario_seed=seed)
+    with_m = simulate(perturb_model=True, scenario_seed=seed)
+    s_inp, s_m = stats(inp), stats(with_m)
+    v_inp = s_inp["variance"]
+    v_m = max(0.0, s_m["variance"] - v_inp)
+    total = v_inp + v_m
+    shares = {
+        "input_measurement": round(v_inp / total, 4) if total > 0 else 0.0,
+        "weights_and_lambda": round(v_m / total, 4) if total > 0 else 0.0,
+    }
+    # 边界只影响离散阶段判定，不影响连续 CJI 方差；单独报告阶段翻转率。
+    frozen_stage = stage_for(float(result["cji"]), boundaries=BOUNDARIES).code
+    disagreements = 0
+    boundary_trials = 0
+    if b_list:
+        for bnd in b_list:
+            boundary_trials += 1
+            if stage_for(float(result["cji"]), boundaries=bnd).code != frozen_stage:
+                disagreements += 1
+    stage_boundary_instability = round(
+        disagreements / boundary_trials, 4
+    ) if boundary_trials else 0.0
+    stage_probs = {st.code: 0 for st in STAGES}
+    for cji in with_m:
+        stage_probs[stage_for(cji, boundaries=BOUNDARIES).code] += 1
+    return {
+        "method": "sequential_monte_carlo_variance_decomposition",
+        "n_samples": n_samples,
+        "seed": seed,
+        "weight_sd": weight_sd,
+        "lambda_sd": lambda_sd,
+        "scenarios": {
+            "input_only": s_inp,
+            "input_plus_model": s_m,
+        },
+        "model_stage_probability": {
+            k: round(v / n_samples, 4) for k, v in stage_probs.items() if v > 0
+        },
+        "boundary": {
+            "frozen_stage": frozen_stage,
+            "boundary_stage_instability": stage_boundary_instability,
+            "bootstrap_boundary_n": len(b_list) if b_list else 0,
+            "note": "边界误差只改变离散阶段判定，不计入连续 CJI 方差；该值为原阶段被 bootstrap 边界翻转的比例。",
+        },
+        "variance_share": shares,
+        "note": "顺序方差分解；用于判断主导不确定性来源，不是唯一因果份额。",
     }

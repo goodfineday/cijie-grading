@@ -87,7 +87,7 @@ class TestV13(unittest.TestCase):
 
     def test_reliability_calibration_reports_empirical_estimates(self):
         out = calibrate_reliability()
-        self.assertEqual(out["algorithm_version"], "CGF-1.3")
+        self.assertEqual(out["algorithm_version"], "CGF-1.4")
         est = out["estimates"]
         self.assertEqual(est["P_spelling"]["n"], 150)
         self.assertGreater(est["P_spelling"]["estimate"], 0.5)
@@ -138,7 +138,7 @@ class TestV13(unittest.TestCase):
 
     def test_simulation_suite_known_truth(self):
         out = run_simulation_suite(reps=2, rasch_persons=30, rasch_items=6, seed=11)
-        self.assertEqual(out["algorithm_version"], "CGF-1.3")
+        self.assertEqual(out["algorithm_version"], "CGF-1.4")
         self.assertEqual(out["rasch"]["n_reps"], 2)
         self.assertGreaterEqual(out["rasch"]["converged_reps"], 1)
         self.assertIsNotNone(out["rasch"]["mean_difficulty_rho"])

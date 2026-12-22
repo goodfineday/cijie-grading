@@ -244,7 +244,7 @@ def run_simulation_suite(
     *, reps: int = 10, rasch_persons: int = 60, rasch_items: int = 10, seed: int = 42
 ) -> Dict[str, Any]:
     return {
-        "algorithm_version": "CGF-1.3",
+        "algorithm_version": "CGF-1.4",
         "seed": seed,
         "rasch": simulate_rasch_recovery(
             n_persons=rasch_persons, n_items=rasch_items, n_reps=reps, seed=seed

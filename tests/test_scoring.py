@@ -17,7 +17,7 @@ from cijie.stages import BOUNDARIES, STAGES, stage_for
 class TestScoring(unittest.TestCase):
     def test_baseline_structure(self):
         r = analyze("cat")
-        self.assertEqual(r["algorithm_version"], "CGF-1.3")
+        self.assertEqual(r["algorithm_version"], "CGF-1.4")
         self.assertEqual(r["profile"], "balanced")
         self.assertTrue(0 <= r["cji"] <= 100)
         self.assertEqual(r["stage"]["code"], "S1")

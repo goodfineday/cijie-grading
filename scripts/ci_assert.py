@@ -26,12 +26,15 @@ def main() -> int:
         assert len(ds["vif"]) >= 5, ds["vif"]
         assert all(v >= 1.0 for v in ds["vif"].values()), ds["vif"]
         assert d["ablation"]["full"]["exact_accuracy"] >= 0.70, d["ablation"]["full"]
+        assert "core_5d_no_M" in d["model_variants"]["variants"]
+        assert "subgroup_fairness" in d
+        assert d["model_variants"]["variants"]["full_6d"]["metrics"]["exact_accuracy"] >= 0.70
         pc = d["stage_probability_calibration"]
         assert "calibrated_oof" in pc
         assert pc["calibrated_oof"]["top_label_ece"] <= 0.15, pc["calibrated_oof"]
         print("diagnostics OK:", d["ablation"]["full"])
     elif kind == "simulation":
-        assert d["algorithm_version"] == "CGF-1.3"
+        assert d["algorithm_version"] == "CGF-1.4"
         assert d["rasch"]["converged_reps"] == d["rasch"]["n_reps"]
         assert d["rasch"]["mean_difficulty_rho"] >= 0.85, d["rasch"]
         assert d["dif_null"]["target_item_C_rate"] <= 0.10, d["dif_null"]
