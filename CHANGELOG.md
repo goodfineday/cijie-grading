@@ -2,6 +2,32 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.13.0] — 2026-12-22
+
+### 新增与修复
+
+- **eSpeak 音标归一化修复**：`normalize_espeak_ipa()` 移入 `cijie.phonology` 并修复成音节辅音（`n̩/l̩/m̩` → `ən/əl/əm`）、喉塞音 `ʔ` 在成音节鼻音前还原为 `t`、`ɜ/ɚ` 保留 r 色彩等规则；如 *glutton* `glˈətən`、*rumba* `rˈəmbə`、*capybara* `kˌæpɪbˈɑrə`。1,104 个 `espeak_ng_ipa` 全部重新生成，结构审计仍为 0 缺失/0 非法字符/0 无元音。
+- **高阶词语义标注层**：新增 `src/cijie/semantics_extra.py`，为 `part35/36` 的 312 个高阶词逐词整理具象度与语义不透明性（concreteness 1.5–3.5；opacity 0.45–0.85），并新增 `guess_opacity()`；`autolabel.auto_annotate()` 返回 `curated` 字段集合，使这些 curated 字段按 annotation 证据计，不再被当作低可靠性启发式。
+- **X 维度缺失分项归一化**：`compute_X()` 不再把缺失的 opacity 当作 0 占位，而是只对实际提供的 register/pos/opacity 按权重归一化；修正了“未测量被误当成低难度”的模型偏差。基线自动模式随之改善：anchor auto ρ 0.8188→0.8387、holdout auto ρ 0.8547→0.8611。
+- **词性补正**：修正 high-level *stalwart* → adj，以及复查发现的 *crumbly* → adj、*gosling* → noun、*ablate* → verb、*forecourt* → noun。
+- **透明度**：词库新增 `review_status=curated_overrides_unreviewed`（312 词）与 `auto_assisted_unreviewed`（15,000 词）；新增 `opacity_coverage`、`curated_override_words` 摘要字段。
+- **自动验收升级**：新增 `tests/test_v18.py`，断言 eSpeak 归一化、审计结构、312 个 curated 词、X 缺失分项归一化、高阶检查集 ≥99% 达标与 ≥94% S5/S6。
+
+### 实测变化
+
+- 词库 15,312 词；阶段分布 S1 288 / S2 1,941 / S3 4,903 / S4 2,438 / S5 1,871 / S6 3,871。
+- 覆盖率：IPA 100.00%、词性 95.13%、语域 49.83%、具象度 95.01%、不透明性 2.04%（312 个高阶词）；平均 CJI 58.92。
+- 高阶检查集：119/119 覆盖，105→118 达标（**99.16%**），S5/S6 占比 **94.96%**，平均 CJI 71.4；仅 *pariah* 62.8（S4）低于 S5。
+- 熟词僻义/搭配检查集：50/50 覆盖，100% 不超过 S3，平均 CJI 30.59。
+- 词库质检：0 错误、1 条警告（阶段分布不均衡）；133 项测试全部通过，基线检查全部通过（anchor auto ρ 0.8387、holdout auto ρ 0.8611）。
+
+### 已知局限（诚实保留）
+
+- 1,104 个 `espeak_ng_ipa` 与 37 个拼写变体音标仍是机器/规则生成，未逐词由母语者人工听审；本次修复了已知归一化缺陷，但不宣称达到词典级精校。
+- curated 语义层只覆盖 312 个高阶词，其余 15,000 词仍以启发式为主；`register` 仍有约一半词保守弃权，`opacity` 仅在 312 个高阶词上提供。312 个 curated 词也只是 AI 辅助未复核（`curated_overrides_unreviewed`）。
+- *pariah* 仍低于 S5 最低线（62.8 vs 64.8）；其词义偏“社会弃民/outcast”，在模型中是具体与抽象特征边界词，保留原值而不为达标强行改分。
+- 词频仅来自 `wordfreq==3.1.1` 通用语料，学术语域词在通用语料中的频率可能被低估；模型边界仍是作者体系内的校准。
+
 ## [1.12.0] — 2026-12-22
 
 ### 新增与修复

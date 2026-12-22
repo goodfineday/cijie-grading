@@ -216,5 +216,8 @@ POS_OVERRIDES: dict[str, str] = {
     "wanton": "adj", "watershed": "noun", "arcane": "adj", "daunting": "adj",
     "exhort": "verb", "fecund": "adj", "florid": "adj", "inveterate": "adj",
     "rhapsody": "noun", "torrid": "adj", "reprobate": "noun",
+    # v1.13: reviewed primary POS corrections
+    "stalwart": "adj", "crumbly": "adj", "gosling": "noun",
+    "ablate": "verb", "forecourt": "noun",
 }
 EXTRA_POS.update(POS_OVERRIDES)

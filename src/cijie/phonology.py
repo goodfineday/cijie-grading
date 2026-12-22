@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass, field
 from typing import Dict, List, Tuple
 
@@ -172,6 +173,36 @@ def score_phonology_ipa(ipa: str) -> PhonologyResult:
             "stress_shift": round(p_stress, 6),
         },
     )
+
+
+def normalize_espeak_ipa(ipa_text: str) -> str:
+    """把 piper-tts 内置 eSpeak NG 的 en-us 音素输出规范到词库的 CMU 风格。
+
+    关键修复（v1.13）：
+    - 保留成音节辅音（n̩/l̩/m̩）为 ə+n/l/m，避免 glutton 变成 glˈən；
+    - 喉塞音 ʔ 在成音节鼻音前还原为 t（button/glutton → ...tən）；
+    - 保留 ɜ/ɚ 的 r 色彩，ɹ→r、ɾ→t、ɡ→g，去掉 ʲ/ː/ˑ 与句末重音；
+    - ʌ→ə、ɐ→ə 与 CMU/eng-to-ipa 的记法保持一致。
+    """
+    if not ipa_text:
+        return ""
+    s = unicodedata.normalize("NFC", ipa_text)
+    s = s.replace("ɡ", "g").replace("ɹ", "r").replace("ɾ", "t")
+    for a, b in (
+        ("n̩", "ən"), ("l̩", "əl"), ("m̩", "əm"),
+        ("ŋ̩", "əŋ"), ("r̩", "ər"),
+    ):
+        s = s.replace(a, b)
+    # eSpeak 用 ʔ 表示舌尖闪音/喉塞；成音节鼻音前应还原为 t。
+    s = re.sub(r"ʔ(?=ə)", "t", s).replace("ʔ", "")
+    for a, b in (
+        ("ᵻ", "ɪ"), ("ɜ", "ər"), ("ɚ", "ər"), ("ɝ", "ər"),
+        ("ɐ", "ə"), ("ʌ", "ə"), ("ʲ", ""), ("ː", ""), ("ˑ", ""),
+        ("dʒ", "ʤ"), ("tʃ", "ʧ"), ("rr", "r"),
+    ):
+        s = s.replace(a, b)
+    s = re.sub(r"\s+", "", s)
+    return re.sub(r"[ˈˌ]+$", "", s)
 
 
 def estimate_syllables(letters: str) -> int:

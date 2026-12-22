@@ -230,22 +230,30 @@ def compute_X(
         return None
     if o is not None and not (0.0 <= o <= 1.0):
         raise ValueError(f"语义不透明性 opacity 必须在 0~1 之间：{opacity}")
-    r_use = 0.5 if r is None else r
-    p_use = 0.4 if p is None else p
-    o_use = 0.0 if o is None else o
-    score = clip01(0.60 * r_use + 0.25 * p_use + 0.15 * o_use)
+    # 只对实际提供的分项按权重归一化；缺失分项不再用“最容易的 0”占位，
+    # 避免把“未测量”误当成“低难度证据”。
+    parts = []
+    if r is not None:
+        parts.append((0.60, r))
+    if p is not None:
+        parts.append((0.25, p))
+    if o is not None:
+        parts.append((0.15, o))
+    den = sum(w for w, _ in parts)
+    score = clip01(sum(w * v for w, v in parts) / den)
     return {
         "score": round(score, 6),
         "source": "annotation" if source == "annotation" else "auto",
         "detail": {
-            "register": r_use,
-            "pos": p_use,
-            "opacity": o_use,
+            "register": r,
+            "pos": p,
+            "opacity": o,
             "provided": {
                 "register": r is not None,
                 "pos": p is not None,
                 "opacity": o is not None,
             },
+            "normalized_weight": round(den, 4),
         },
     }
 
@@ -315,15 +323,22 @@ def analyze(
     auto_flags = {"pos": False, "register": False, "concreteness": False}
     if auto_annotate:
         auto = _auto_annotate(word, zipf)
+        curated = getattr(auto, "curated", frozenset())
         if _canonical(pos) is None and auto.pos:
             pos = auto.pos
-            auto_flags["pos"] = True
+            auto_flags["pos"] = "pos" not in curated
         if _canonical(register) is None and auto.register:
             register = auto.register
-            auto_flags["register"] = True
+            auto_flags["register"] = "register" not in curated
         if concreteness is None and auto.concreteness is not None:
             concreteness = auto.concreteness
-            auto_flags["concreteness"] = True
+            auto_flags["concreteness"] = "concreteness" not in curated
+        if opacity is None and getattr(auto, "opacity", None) is not None:
+            opacity = auto.opacity
+            if "opacity" not in curated:
+                # 目前只提供 curated opacity；保留扩展位，未来若接入启发式
+                # opacity 需要在此增加独立可靠性标记。
+                pass
 
     o_res = score_orthography(word)
     p_res = score_phonology(word, ipa)

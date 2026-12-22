@@ -60,7 +60,9 @@ class TestV16(unittest.TestCase):
         self.assertGreaterEqual(len(rows), 15000)
         pos_covered = sum(1 for r in rows if r["pos"].strip()) / len(rows)
         self.assertGreaterEqual(pos_covered, 0.85)
-        self.assertTrue(all(r["review_status"] == "auto_assisted_unreviewed" for r in rows))
+        statuses = {r["review_status"] for r in rows}
+        self.assertTrue(statuses <= {"auto_assisted_unreviewed", "curated_overrides_unreviewed"})
+        self.assertEqual(sum(r["review_status"] == "curated_overrides_unreviewed" for r in rows), 312)
 
     def test_review_queue_artifact(self):
         path = ROOT / "reports" / "lexicon_v1" / "review_queue.tsv"

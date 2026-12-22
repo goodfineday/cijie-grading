@@ -17,6 +17,7 @@ from typing import Dict, Optional
 from .pos_lexicon import CURATED_POS
 from .pos_extra import EXTRA_POS
 from .register_extra import REGISTER_OVERRIDES
+from .semantics_extra import CONCRETENESS_OVERRIDES, CURATED_WORDS, OPACITY_OVERRIDES
 
 FUNCTION_WORDS: Dict[str, str] = {}
 _FUNC_GROUPS = {
@@ -94,6 +95,8 @@ class AutoAnnotation:
     pos: Optional[str]
     register: Optional[str]
     concreteness: Optional[float]
+    opacity: Optional[float] = None
+    curated: frozenset[str] = frozenset()
     method: str = "cijie-heuristic-v3-curated-core"
 
 
@@ -195,6 +198,8 @@ def guess_concreteness(
     w = re.sub(r"[^a-z]", "", word.lower())
     if not w:
         return None
+    if w in CONCRETENESS_OVERRIDES:
+        return float(CONCRETENESS_OVERRIDES[w])
     pos = pos or guess_pos(w)
     if pos in ("art", "prep", "conj", "pron", "det", "aux", "modal"):
         return 1.5
@@ -221,11 +226,34 @@ def guess_concreteness(
     return None
 
 
+def guess_opacity(word: str) -> Optional[float]:
+    """高阶词语义不透明性标注（0 透明 ~ 1 不可推）；其余词保守弃权。"""
+    w = re.sub(r"[^a-z]", "", word.lower())
+    if w in OPACITY_OVERRIDES:
+        return float(OPACITY_OVERRIDES[w])
+    return None
+
+
 def auto_annotate(word: str, zipf: Optional[float] = None) -> AutoAnnotation:
-    """一次性给出词性、语域与具象度的自动候选。"""
+    """一次性给出词性、语域、具象度与（高阶词）不透明性的候选。
+
+    curated 返回由人工规则/词表直接给定的字段集合；调用方据此把这些字段
+    视为 annotation 证据，而不是低可靠性启发式。未列入的字段仍按启发式折减。
+    """
+    w = re.sub(r"[^a-z]", "", word.lower())
     pos = guess_pos(word)
     register = guess_register(word, zipf)
     concreteness = guess_concreteness(word, pos, zipf)
+    opacity = guess_opacity(word)
+    curated = frozenset(
+        f for f, ok in (
+            ("pos", pos is not None),
+            ("register", register is not None),
+            ("concreteness", concreteness is not None),
+            ("opacity", opacity is not None),
+        ) if ok and w in CURATED_WORDS
+    )
     return AutoAnnotation(
-        word=word, pos=pos, register=register, concreteness=concreteness
+        word=word, pos=pos, register=register, concreteness=concreteness,
+        opacity=opacity, curated=curated,
     )

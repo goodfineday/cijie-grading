@@ -26,6 +26,8 @@ from pathlib import Path
 
 from cijie import __algorithm_version__
 from cijie.autolabel import auto_annotate
+from cijie.phonology import normalize_espeak_ipa
+from cijie.semantics_extra import CURATED_WORDS
 from cijie.scoring import analyze, estimate_uncertainty
 
 COLUMNS = [
@@ -167,30 +169,6 @@ def build_lexicon(
 
     IPA_ALLOWED_RE = re.compile(r"[a-zA-Zʤʧəɪɛæʊɑɔˈˌŋθðʃʒ]+")
 
-    def normalize_espeak(ipa_text: str) -> str:
-        s = unicodedata.normalize("NFC", ipa_text)
-        for a, b in (
-            ("ʲ", ""),
-            ("̩", ""),
-            ("ᵻ", "ɪ"),
-            ("ɜ", "ər"),
-            ("ɹ", "r"),
-            ("ɾ", "t"),
-            ("ɐ", "ə"),
-            ("ɚ", "ər"),
-            ("ɝ", "ər"),
-            ("ɡ", "g"),
-            ("ː", ""),
-            ("ˑ", ""),
-            ("ʔ", ""),
-            ("dʒ", "ʤ"),
-            ("tʃ", "ʧ"),
-            ("rr", "r"),
-            ("ʌ", "ə"),
-        ):
-            s = s.replace(a, b)
-        return re.sub(r"[ˈˌ]+$", "", s)
-
     def espeak_ipa(word: str) -> str:
         if espeak is None:
             return ""
@@ -198,8 +176,8 @@ def build_lexicon(
             phonemes = espeak.phonemize("en-us", word)
         except Exception:
             return ""
-        text = " ".join("".join(clause) for clause in phonemes).strip()
-        text = normalize_espeak(text)
+        raw = "".join("".join(clause) for clause in phonemes).strip()
+        text = normalize_espeak_ipa(raw)
         if not text or not IPA_ALLOWED_RE.fullmatch(text):
             return ""
         return text
@@ -247,6 +225,7 @@ def build_lexicon(
     pos_available = 0
     register_available = 0
     concreteness_available = 0
+    opacity_available = 0
     cji_values: list[float] = []
     evidence_values: list[float] = []
 
@@ -277,12 +256,15 @@ def build_lexicon(
         pos = auto.pos or ""
         register = auto.register or ""
         concreteness = "" if auto.concreteness is None else f"{float(auto.concreteness):g}"
+        opacity = "" if auto.opacity is None else f"{float(auto.opacity):g}"
         if pos:
             pos_available += 1
         if register:
             register_available += 1
         if concreteness:
             concreteness_available += 1
+        if opacity:
+            opacity_available += 1
 
         res = analyze(word, ipa=ipa or None, zipf=zipf, auto_annotate=True)
         unc = estimate_uncertainty(
@@ -304,7 +286,7 @@ def build_lexicon(
                 "pos": pos,
                 "register": register,
                 "concreteness": concreteness,
-                "opacity": "",
+                "opacity": opacity,
                 "zipf": f"{zipf:.2f}",
                 "stage_code": stage["code"],
                 "stage_name_zh": stage["name_zh"],
@@ -323,7 +305,11 @@ def build_lexicon(
                 ),
                 "profile": res["profile"],
                 "source": "original_curated_v1",
-                "review_status": "auto_assisted_unreviewed",
+                "review_status": (
+                    "curated_overrides_unreviewed"
+                    if word in CURATED_WORDS
+                    else "auto_assisted_unreviewed"
+                ),
             }
         )
 
@@ -341,6 +327,8 @@ def build_lexicon(
         "pos_coverage": round(pos_available / n, 4) if n else 0.0,
         "register_coverage": round(register_available / n, 4) if n else 0.0,
         "concreteness_coverage": round(concreteness_available / n, 4) if n else 0.0,
+        "opacity_coverage": round(opacity_available / n, 4) if n else 0.0,
+        "curated_override_words": sum(1 for w in words if w in CURATED_WORDS),
         "stage_counts": {k: stage_counts[k] for k in sorted(stage_counts)},
         "confidence_counts": dict(confidence_counts),
         "cji_mean": round(sum(cji_values) / n, 2) if n else None,
@@ -349,7 +337,7 @@ def build_lexicon(
         "evidence_ratio_mean": round(sum(evidence_values) / n, 4) if n else None,
         "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
         "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use piper-tts bundled eSpeak NG phonemizer and are marked espeak_ng_ipa; affix_composed_approx is only a fallback. See docs/LEXICON.md",
-        "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; opacity left blank (abstained)",
+        "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
         "data_license": "CC-BY-NC-SA-4.0 (word list and generated annotation); commercial use requires written permission",
     }
     return rows, summary
