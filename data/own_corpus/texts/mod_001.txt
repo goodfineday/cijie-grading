@@ -1,0 +1,3 @@
+A Search Engine Sorts the Web
+
+Modern search begins long before a user presses enter. A crawler visits each addressable page, stores a compact copy, and traces clickable links to discover new documents. An indexation pipeline then records where terms appear and how often they are updated. When someone types a phrase, an autocomplete list guesses the rest, while a spelling checker may silently autocorrect a typo. The rising number of false stories has made teams think carefully about disinformation and cybercrime. Security engineers rely on cryptography to protect accounts, and they design a scalable architecture so that a sudden flow of visitors does not slow the service down. The work is algorithmic, yet editorial judgment still decides which results feel useful.

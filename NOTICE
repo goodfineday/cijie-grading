@@ -8,9 +8,13 @@ Copyright (c) 2026 goodfineday (词阶 CiJie)
   使用与改编，须保留署名与声明；禁止搬用教材/词典/第三方题库内容作为衍生输入）。
 
 一、默认词库的词频与内容（完全自有计算）
-- zipf 列：CiJie-Original-Frequency-1.0。由本项目自写脚本统计 Project Gutenberg
+- zipf 列：CiJie-Original-Frequency-1.1。由本项目自写脚本统计 Project Gutenberg
   版权到期英文文本（977 本，文本原件未随仓库/发行包分发）与本项目原创语料得到；
   未使用 wordfreq 或任何第三方频率表，不包含第三方频率数据。
+- 原创语料：data/own_corpus/texts/ 共 35 篇（12 篇原创短文 + 23 篇原创现代说明文，
+  约 4,240 词），均为本项目独立撰写；词频逐词证据层级见 frequency_evidence /
+  zipf_confidence 列（corpus_measured / supplemental_corpus /
+  morphological_backoff / missing）。
 - word、CJI/GAI/学段/主题等标注、原创中文释义与英文例句、义项/短语、短文脚本：
   均为本项目独立撰写或计算（CiJie-Original-Content-1.0）。
 

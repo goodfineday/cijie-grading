@@ -1,0 +1,3 @@
+Materials That Carry a Load
+
+Composite structures combine layers so that each layer performs a distinct job. A biopolymer may form a thin film, while a copolymer adds flexibility to a rigid plastic. A piezoelectric actuator bends when a voltage is applied, and a laminate sheet spreads stress across a wider area. A bilayer membrane can separate two liquids, and a microstructure controls how cracks travel. Engineers use a microfiber mat to filter dust, a thermally stable coating to protect a turbine, and a lightweight alloy to reduce fuel use. Before construction, a sample is tested for stiffness, fatigue and water uptake. A material that looks strong in a laboratory may fail outdoors unless its environment is included in the design.

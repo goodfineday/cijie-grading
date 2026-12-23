@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 ALLOWED_LICENSES = {"ORIGINAL", "PUBLIC-DOMAIN", "CC0-1.0", "CC-BY-4.0"}
-ALLOWED_SOURCE_TYPES = {"original", "public_domain", "licensed"}
+ALLOWED_SOURCE_TYPES = {"original", "original_modern_supplement", "public_domain", "licensed"}
 FORBIDDEN_SOURCE_TYPES = {"textbook", "dictionary", "exam", "scrape", "unknown"}
 WORD_RE = re.compile(r"[A-Za-z]+(?:'[A-Za-z]+)?")
 

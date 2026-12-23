@@ -1,0 +1,142 @@
+{
+  "framework": "OwnFrequencyAdoption-1.1",
+  "release": "v1.32.0",
+  "decision": "retained_own_frequency_default_with_modern_supplement_and_evidence_tiers",
+  "frequency": {
+    "name": "CiJie-Original-Frequency-1.1",
+    "license": "CiJie-Original-Content-1.0",
+    "uses_wordfreq": false,
+    "uses_third_party_frequency_table": false,
+    "profile_file": "data/own_corpus/own_frequency_profile.tsv",
+    "sources_file": "data/own_corpus/own_pd_sources_v129.tsv",
+    "kids_ids_file": "data/own_corpus/own_pd_kids_ids_v129.txt",
+    "modern_manifest": "data/own_corpus/manifest.tsv (source_type=original_modern_supplement)",
+    "zipf_source_column": {
+      "fallback_1": 262,
+      "own_modern_supplement": 222,
+      "own_morph_backoff": 526,
+      "own_profile": 14743
+    },
+    "frequency_evidence_column": {
+      "corpus_measured": 14743,
+      "missing": 262,
+      "morphological_backoff": 526,
+      "supplemental_corpus": 222
+    },
+    "zipf_confidence_column": {
+      "high": 14743,
+      "low": 526,
+      "medium": 222,
+      "none": 262
+    },
+    "resolved_since_v131": 748,
+    "fallback_words": 262,
+    "fallback_by_grade": {
+      "G6": 60,
+      "G7": 202
+    },
+    "fallback_zipf": 1.0,
+    "lexicon_root_equals_package": true,
+    "lexicon_columns": 60
+  },
+  "lexicon": {
+    "n_words": 15753,
+    "grade_counts": {
+      "G1": 400,
+      "G2": 273,
+      "G3": 1802,
+      "G4": 1773,
+      "G5": 2453,
+      "G6": 3461,
+      "G7": 5591
+    },
+    "cji": {
+      "min": 16.7,
+      "p25": 47.9,
+      "median": 58.6,
+      "mean": 59.82,
+      "p75": 72.8,
+      "max": 92.8
+    },
+    "gai": {
+      "min": 16.7,
+      "median": 60.4,
+      "max": 91.1
+    },
+    "gai_margin": {
+      "median": 2.6,
+      "lt_1": 3002,
+      "lt_2": 6033,
+      "note": "gai_margin 为 GAI 到最近 LEVEL_CUTS 切点的绝对距离；越小表示学段边界越敏感。"
+    },
+    "ipa_sources": {
+      "cmudict_ipa": 14609,
+      "misaki_lexicon_ipa": 1055,
+      "cijie_morph_ipa": 43,
+      "cmudict_spelling_variant": 37,
+      "cijie_rule_ipa": 9
+    },
+    "review_status": {
+      "auto_assisted_unreviewed": 15441,
+      "curated_overrides_unreviewed": 312
+    }
+  },
+  "core_content": {
+    "n_entries": 8855,
+    "core_in_lexicon": 8855,
+    "total_coverage_ratio": 0.5621,
+    "by_current_band": {
+      "G1": 400,
+      "G2": 273,
+      "G3": 1780,
+      "G4": 1680,
+      "G5": 2151,
+      "G6": 1524,
+      "G7": 1047
+    },
+    "coverage_by_current_band": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 0.9878,
+      "G4": 0.9475,
+      "G5": 0.8769,
+      "G6": 0.4403,
+      "G7": 0.1873
+    },
+    "v1_32_added": 420,
+    "note": "v1.32 新增 420 条原创释义/例句（G5 200 / G6 120 / G7 100），选自各学段高频但缺内容的词；未覆盖词仍不编造释义。"
+  },
+  "senses_phrases": {
+    "sense_rows": 236,
+    "phrase_rows": 309,
+    "sense_word_count": 118,
+    "sense_word_coverage_ratio": 0.0075,
+    "multi_pos_words": 105,
+    "multi_pos_with_senses": 105,
+    "multi_pos_coverage_ratio": 1.0,
+    "v1_32_added_senses": 104,
+    "v1_32_added_phrases": 109
+  },
+  "license_audit": {
+    "notice_present": true,
+    "notice_path": "NOTICE (repo root and src/cijie/NOTICE in package)",
+    "zipf_sources": {
+      "fallback_1": 262,
+      "own_modern_supplement": 222,
+      "own_morph_backoff": 526,
+      "own_profile": 14743
+    }
+  },
+  "known_limitations": [
+    "262 个词仍无自有语料覆盖，保留 fallback_1（zipf=1.0）并标记 frequency_evidence=missing / zipf_confidence=none；不伪装成实测词频。",
+    "526 个词使用形态回退弱先验（zipf_confidence=low），只适合作为排序占位，不应与实测词频等价使用。",
+    "222 个词仅由 23 篇、约 2,835 词元的原创现代补充语料覆盖（zipf_confidence=medium），现代语域证据仍不构成平衡通用语料。",
+    "公版语料时代偏差仍在（florid/pariah/reprobate/stalwart/surfeit 已补现代用法但未做全局回归重校准）。",
+    "外部效标仍仅一个（Wang & Chen 2020 L2 AoA，CC BY 4.0）；全部验证为 AI 模拟，无真人教师/学生数据。",
+    "核心原创内容覆盖 56.21%（G5 90.76%、G6 45.22%、G7 17.96%）；义项 236 条/118 词，短语 309 条，仍为种子扩展层。",
+    "IPA 仍主要来自 CMUdict 与 Misaki 转换结果，非本项目原创；已补 NOTICE 与发行包携带，但未自建全量 G2P。",
+    "review_status 仍以 auto_assisted_unreviewed 为主；v1.32 只产出风险分层队列与 AI 预审，不把 AI 预审判定为真人复核。",
+    "未做律师复核、软著或商标登记；GitHub 对不可达旧对象可能有缓存、无法由用户侧物理清除。"
+  ],
+  "rationale": "保持 CGF-1.4 冻结；v1.32 先修复证据链与工程自洽：移除 CI 的 wordfreq 依赖、为词频证据增加分级字段、补 23 篇原创现代语料与保守形态回退、新增 420 条核心释义/例句与 104 条义项/109 条短语、增加 gai_margin 与数据契约导出。"
+}

@@ -1,14 +1,14 @@
 {
-  "n_entries": 8435,
-  "n_unique": 8435,
+  "n_entries": 8855,
+  "n_unique": 8855,
   "grade_counts": {
     "G1": 400,
     "G3": 1780,
     "G4": 1680,
     "G2": 273,
-    "G5": 1951,
-    "G6": 1404,
-    "G7": 947
+    "G5": 2151,
+    "G6": 1524,
+    "G7": 1047
   },
   "issue_counts": {},
   "issues": [],
@@ -495,6 +495,11 @@
     },
     {
       "word": "cigarette",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "intercourse",
       "type": "flagged_headword_in_core",
       "detail": "high"
     }

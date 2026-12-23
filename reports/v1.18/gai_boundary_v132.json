@@ -1,0 +1,237 @@
+{
+  "framework": "GAIBoundarySensitivity-1.0",
+  "n_words": 15753,
+  "level_cuts": [
+    32.0,
+    37.0,
+    43.5,
+    50.0,
+    57.0,
+    68.0
+  ],
+  "margin": {
+    "min": 0.0,
+    "p25": 1.2,
+    "median": 2.6,
+    "max": 23.1,
+    "lt_1": 3002,
+    "lt_2": 6033,
+    "lt_3": 8825,
+    "lt_1_by_band": {
+      "G1": 106,
+      "G2": 89,
+      "G3": 564,
+      "G4": 566,
+      "G5": 649,
+      "G6": 656,
+      "G7": 372
+    }
+  },
+  "cut_shift_level_changes": [
+    {
+      "cut": 32.0,
+      "delta_-2": 240,
+      "delta_-1": 126,
+      "delta_+1": 159,
+      "delta_+2": 339
+    },
+    {
+      "cut": 37.0,
+      "delta_-2": 343,
+      "delta_-1": 157,
+      "delta_+1": 142,
+      "delta_+2": 271
+    },
+    {
+      "cut": 43.5,
+      "delta_-2": 390,
+      "delta_-1": 186,
+      "delta_+1": 297,
+      "delta_+2": 598
+    },
+    {
+      "cut": 50.0,
+      "delta_-2": 607,
+      "delta_-1": 329,
+      "delta_+1": 327,
+      "delta_+2": 691
+    },
+    {
+      "cut": 57.0,
+      "delta_-2": 702,
+      "delta_-1": 361,
+      "delta_+1": 358,
+      "delta_+2": 703
+    },
+    {
+      "cut": 68.0,
+      "delta_-2": 647,
+      "delta_-1": 316,
+      "delta_+1": 372,
+      "delta_+2": 656
+    }
+  ],
+  "closest_words": [
+    {
+      "word": "abashed",
+      "gai": 57.0,
+      "margin": 0.0,
+      "grade_band": "G6",
+      "level": "L6",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "affirm",
+      "gai": 50.0,
+      "margin": 0.0,
+      "grade_band": "G5",
+      "level": "L5",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "album",
+      "gai": 50.0,
+      "margin": 0.0,
+      "grade_band": "G5",
+      "level": "L5",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "animal",
+      "gai": 32.0,
+      "margin": 0.0,
+      "grade_band": "G2",
+      "level": "L2",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "armada",
+      "gai": 57.0,
+      "margin": 0.0,
+      "grade_band": "G6",
+      "level": "L6",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "asian",
+      "gai": 57.0,
+      "margin": 0.0,
+      "grade_band": "G6",
+      "level": "L6",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "atlas",
+      "gai": 50.0,
+      "margin": 0.0,
+      "grade_band": "G5",
+      "level": "L5",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "badly",
+      "gai": 43.5,
+      "margin": 0.0,
+      "grade_band": "G4",
+      "level": "L4",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "baroque",
+      "gai": 68.0,
+      "margin": 0.0,
+      "grade_band": "G7",
+      "level": "L7",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "barrel",
+      "gai": 37.0,
+      "margin": 0.0,
+      "grade_band": "G3",
+      "level": "L3",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "bean",
+      "gai": 43.5,
+      "margin": 0.0,
+      "grade_band": "G1",
+      "level": "L4",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "bearing",
+      "gai": 43.5,
+      "margin": 0.0,
+      "grade_band": "G4",
+      "level": "L4",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "benefit",
+      "gai": 37.0,
+      "margin": 0.0,
+      "grade_band": "G3",
+      "level": "L3",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "bluebell",
+      "gai": 57.0,
+      "margin": 0.0,
+      "grade_band": "G6",
+      "level": "L6",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "bramble",
+      "gai": 50.0,
+      "margin": 0.0,
+      "grade_band": "G5",
+      "level": "L5",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "card",
+      "gai": 32.0,
+      "margin": 0.0,
+      "grade_band": "G1",
+      "level": "L2",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "cardiac",
+      "gai": 68.0,
+      "margin": 0.0,
+      "grade_band": "G7",
+      "level": "L7",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "cargo",
+      "gai": 43.5,
+      "margin": 0.0,
+      "grade_band": "G4",
+      "level": "L4",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "caster",
+      "gai": 57.0,
+      "margin": 0.0,
+      "grade_band": "G6",
+      "level": "L6",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "catch",
+      "gai": 37.0,
+      "margin": 0.0,
+      "grade_band": "G3",
+      "level": "L3",
+      "zipf_source": "own_profile"
+    }
+  ],
+  "note": "只移动单个 LEVEL_CUTS 切点 ±1/±2 分统计绝对 L1–L7 层变化；G1/G2 儿童池与内容地板不受该测试影响。边界词应带不确定性阅读，不应当作硬性诊断结论。"
+}

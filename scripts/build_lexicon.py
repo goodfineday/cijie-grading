@@ -53,6 +53,8 @@ COLUMNS = [
     "opacity",
     "zipf",
     "zipf_source",
+    "frequency_evidence",
+    "zipf_confidence",
     "stage_code",
     "stage_name_zh",
     "stage_name_en",
@@ -70,6 +72,7 @@ COLUMNS = [
     "gai",
     "gai_ease",
     "gai_missing",
+    "gai_margin",
     "grade_band",
     "grade_band_zh",
     "grade_band_en",
@@ -126,10 +129,10 @@ def load_candidates(src_dir: Path) -> tuple[list[str], int]:
     return words, duplicates
 
 
-def _load_zipf_map(path: Path | None) -> dict[str, float]:
+def _load_zipf_map(path: Path | None) -> dict[str, tuple[float, str]]:
     if path is None:
         return {}
-    out: dict[str, float] = {}
+    out: dict[str, tuple[float, str]] = {}
     with path.open("r", encoding="utf-8-sig", newline="") as fh:
         sample = fh.read(2048)
         fh.seek(0)
@@ -137,9 +140,17 @@ def _load_zipf_map(path: Path | None) -> dict[str, float]:
         for row in csv.DictReader(fh, delimiter=delim):
             w = str(row.get("word", "")).strip().lower()
             z = row.get("zipf", "")
+            src = str(row.get("source", "") or "own_profile").strip() or "own_profile"
             if w and str(z).strip() != "":
-                out[w] = float(z)
+                out[w] = (float(z), src)
     return out
+
+
+def _zipf_entry(value) -> tuple[float, str]:
+    """兼容 dict[str, float] 与 dict[str, (zipf, source)] 两种输入。"""
+    if isinstance(value, tuple) and len(value) == 2:
+        return float(value[0]), str(value[1])
+    return float(value), "own_profile"
 
 
 def build_lexicon(
@@ -147,7 +158,7 @@ def build_lexicon(
     *,
     samples: int,
     seed: int,
-    zipf_map: dict[str, float] | None = None,
+    zipf_map: dict[str, float] | dict[str, tuple[float, str]] | None = None,
     zipf_fallback: float = 1.0,
     zipf_source_label: str = "",
 ) -> tuple[list[dict[str, str]], dict]:
@@ -287,7 +298,30 @@ def build_lexicon(
     evidence_values: list[float] = []
 
     for word in words:
-        zipf = float(zipf_map[word]) if word in zipf_map else zipf_frequency(word, "en")
+        if word in zipf_map:
+            zipf, raw_src = _zipf_entry(zipf_map[word])
+            norm_src = {
+                "own_pd": "own_profile",
+                "own_corpus": "own_profile",
+                "own_profile": "own_profile",
+                "own_modern_supplement": "own_modern_supplement",
+                "own_morph_backoff": "own_morph_backoff",
+            }.get(raw_src, raw_src)
+            zipf_source = norm_src
+            if norm_src == "own_modern_supplement":
+                frequency_evidence = "supplemental_corpus"
+                zipf_confidence = "medium"
+            elif norm_src == "own_morph_backoff":
+                frequency_evidence = "morphological_backoff"
+                zipf_confidence = "low"
+            else:
+                frequency_evidence = "corpus_measured"
+                zipf_confidence = "high"
+        else:
+            zipf = float(zipf_fallback)
+            zipf_source = f"fallback_{float(zipf_fallback):g}"
+            frequency_evidence = "missing"
+            zipf_confidence = "none"
         ipa_source = ""
         if word in MANUAL_IPA_OVERRIDES:
             ipa = MANUAL_IPA_OVERRIDES[word]
@@ -354,9 +388,9 @@ def build_lexicon(
                 "concreteness": concreteness,
                 "opacity": opacity,
                 "zipf": f"{zipf:.2f}",
-                "zipf_source": (
-                    "own_profile" if word in zipf_map else f"fallback_{float(zipf_fallback):g}"
-                ),
+                "zipf_source": zipf_source,
+                "frequency_evidence": frequency_evidence,
+                "zipf_confidence": zipf_confidence,
                 "stage_code": stage["code"],
                 "stage_name_zh": stage["name_zh"],
                 "stage_name_en": stage["name_en"],
@@ -426,6 +460,18 @@ def build_lexicon(
         ),
         "zipf_fallback": (float(zipf_fallback) if zipf_map else None),
         "zipf_map_covered": (sum(1 for w in words if w in zipf_map) if zipf_map else None),
+        "zipf_source_counts": {
+            k: sum(1 for r in rows if r["zipf_source"] == k)
+            for k in sorted({str(r["zipf_source"]) for r in rows})
+        },
+        "frequency_evidence_counts": {
+            k: sum(1 for r in rows if r["frequency_evidence"] == k)
+            for k in ("corpus_measured", "supplemental_corpus", "morphological_backoff", "missing")
+        },
+        "zipf_confidence_counts": {
+            k: sum(1 for r in rows if r["zipf_confidence"] == k)
+            for k in ("high", "medium", "low", "none")
+        },
         "grade_framework": g_summary["framework"],
         "grade_counts": g_summary["grade_counts"],
         "cumulative_grade_counts": g_summary["cumulative_counts"],
@@ -466,7 +512,7 @@ def main() -> int:
     ap.add_argument("--zipf-fallback", type=float, default=1.0, help="--zipf-map 未覆盖词的保守回退 zipf（默认 1.0）")
     ap.add_argument(
         "--zipf-source-label",
-        default="CiJie-Original-Frequency-1.0 (Project Gutenberg public-domain texts, children-weighted + CiJie original corpus; self-computed; no third-party frequency data)",
+        default="CiJie-Original-Frequency-1.1 (Project Gutenberg public-domain texts, children-weighted + CiJie original corpus; self-computed; no third-party frequency data)",
         help="写入 summary 的 zipf 来源说明",
     )
     args = ap.parse_args()

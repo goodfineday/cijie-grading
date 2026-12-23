@@ -1,32 +1,27 @@
-"""CI 基线回归检查：冻结指标不得显著回退。
+"""CI 基线回归检查（v1.32 起完全使用自有词频画像，不依赖 wordfreq）。
 
 用法（仓库根目录）：
     PYTHONPATH=src python scripts/check_baseline.py
 
-阈值设在 v1.4 实测值之下留出安全边际，但足以拦截：
+阈值基于 v1.31 自有词频实测值留出安全边际，拦截：
   - 权重/规则/聚合被误改导致排序或精确率大幅下降
   - 自动标注器（保守弃权规则）或留出集表现异常退化
   - 锚点/留出词表被破坏（重复、越界、阶段缺失）
+  - 默认路径意外回退到第三方词频（wordfreq）
 
-需要安装固定版本的 wordfreq（pyproject 的 freq 可选依赖）。
+本脚本刻意不导入 wordfreq；若环境中未安装 wordfreq，仍应全部通过。
 """
 
 from __future__ import annotations
 
+import os
 import sys
 
-from cijie.benchmark import (
-    evaluate_anchor,
-    evaluate_autolabel,
-    wordfreq_available,
-    wordfreq_version,
-)
+from cijie.benchmark import evaluate_anchor, evaluate_autolabel
 from cijie.lexicon import validate_lexicon_file
 
 
 def _find_lexicon(name: str) -> str:
-    import os
-
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     return os.path.join(root, "data", name)
 
@@ -49,11 +44,16 @@ class Checker:
 
 
 def main() -> int:
-    if not wordfreq_available():
-        print("ERROR: check_baseline.py 需要 wordfreq==3.1.1（pip install -e '.[freq]'）")
-        return 2
-    print(f"wordfreq version: {wordfreq_version()}")
     c = Checker()
+
+    # 默认路径必须使用项目自有词频，而不是第三方词频库。
+    probe = evaluate_anchor(_find_lexicon("anchor_lexicon.tsv"), use_wordfreq=None, auto_annotate=False)
+    c.check(
+        "frequency/default_is_own_profile",
+        probe["frequency_source"] == "cijie-original-frequency-1.1",
+        str(probe["frequency_source"]),
+    )
+    c.check("frequency/wordfreq_not_used", probe["wordfreq_used"] is False, str(probe["wordfreq_used"]))
 
     for name, expected in (("anchor_lexicon.tsv", 150), ("holdout_lexicon.tsv", 60)):
         path = _find_lexicon(name)
@@ -65,34 +65,26 @@ def main() -> int:
         )
 
     manual = evaluate_anchor(
-        _find_lexicon("anchor_lexicon.tsv"), use_wordfreq=True, auto_annotate=False
+        _find_lexicon("anchor_lexicon.tsv"), use_wordfreq=None, auto_annotate=False
     )
-    c.at_least("anchor/manual/rho", manual["spearman_rho"], 0.96)
-    c.at_least("anchor/manual/exact", manual["exact_accuracy"], 0.75)
-    c.at_least("anchor/manual/adjacent", manual["adjacent_accuracy"], 0.97)
+    c.at_least("anchor/manual/rho", manual["spearman_rho"], 0.95)
+    c.at_least("anchor/manual/exact", manual["exact_accuracy"], 0.70)
+    c.at_least("anchor/manual/adjacent", manual["adjacent_accuracy"], 0.98)
     c.check(
         "anchor/manual/stage_means_strictly_increasing",
         manual["stage_means_strictly_increasing"],
         str(manual["stage_means_strictly_increasing"]),
     )
-    c.check("anchor/manual/version", manual["wordfreq_version"] == "3.1.1", str(manual["wordfreq_version"]))
-
-    no_freq = evaluate_anchor(
-        _find_lexicon("anchor_lexicon.tsv"), use_wordfreq=False, auto_annotate=False
-    )
-    c.at_least("anchor/no_wordfreq/rho", no_freq["spearman_rho"], 0.95)
-    c.at_least("anchor/no_wordfreq/exact", no_freq["exact_accuracy"], 0.63)
-    c.at_least("anchor/no_wordfreq/adjacent", no_freq["adjacent_accuracy"], 0.97)
 
     auto = evaluate_anchor(
-        _find_lexicon("anchor_lexicon.tsv"), use_wordfreq=True, auto_annotate=True
+        _find_lexicon("anchor_lexicon.tsv"), use_wordfreq=None, auto_annotate=True
     )
-    c.at_least("anchor/auto/rho", auto["spearman_rho"], 0.78)
-    c.at_least("anchor/auto/exact", auto["exact_accuracy"], 0.35)
-    c.at_least("anchor/auto/adjacent", auto["adjacent_accuracy"], 0.74)
+    c.at_least("anchor/auto/rho", auto["spearman_rho"], 0.82)
+    c.at_least("anchor/auto/exact", auto["exact_accuracy"], 0.45)
+    c.at_least("anchor/auto/adjacent", auto["adjacent_accuracy"], 0.80)
 
     hold = evaluate_anchor(
-        _find_lexicon("holdout_lexicon.tsv"), use_wordfreq=True, auto_annotate=False
+        _find_lexicon("holdout_lexicon.tsv"), use_wordfreq=None, auto_annotate=False
     )
     c.at_least("holdout/manual/rho", hold["spearman_rho"], 0.94)
     c.at_least("holdout/manual/exact", hold["exact_accuracy"], 0.58)
@@ -104,23 +96,23 @@ def main() -> int:
     )
 
     hold_auto = evaluate_anchor(
-        _find_lexicon("holdout_lexicon.tsv"), use_wordfreq=True, auto_annotate=True
+        _find_lexicon("holdout_lexicon.tsv"), use_wordfreq=None, auto_annotate=True
     )
     c.at_least("holdout/auto/rho", hold_auto["spearman_rho"], 0.82)
-    c.at_least("holdout/auto/exact", hold_auto["exact_accuracy"], 0.39)
-    c.at_least("holdout/auto/adjacent", hold_auto["adjacent_accuracy"], 0.82)
+    c.at_least("holdout/auto/exact", hold_auto["exact_accuracy"], 0.45)
+    c.at_least("holdout/auto/adjacent", hold_auto["adjacent_accuracy"], 0.85)
 
-    lbl = evaluate_autolabel(_find_lexicon("anchor_lexicon.tsv"), use_wordfreq=True)
-    c.at_least("autolabel/pos_coverage", lbl["pos"]["coverage"], 0.75)
-    c.at_least("autolabel/pos_accuracy", lbl["pos"]["accuracy"], 0.65)
+    lbl = evaluate_autolabel(_find_lexicon("anchor_lexicon.tsv"), use_wordfreq=None)
+    c.at_least("autolabel/pos_coverage", lbl["pos"]["coverage"], 0.90)
+    c.at_least("autolabel/pos_accuracy", lbl["pos"]["accuracy"], 0.85)
     c.at_least("autolabel/register_coverage", lbl["register"]["coverage"], 0.55)
-    c.at_least("autolabel/register_accuracy", lbl["register"]["accuracy"], 0.62)
+    c.at_least("autolabel/register_accuracy", lbl["register"]["accuracy"], 0.65)
     c.at_most("autolabel/concreteness_mae", lbl["concreteness"]["mae"], 1.15)
 
     if c.failures:
         print(f"\n基线检查失败：{len(c.failures)} 项 → {', '.join(c.failures)}")
         return 1
-    print("\n全部基线检查通过。")
+    print("\n全部基线检查通过（自有词频路径，无 wordfreq）。")
     return 0
 
 

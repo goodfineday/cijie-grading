@@ -18,9 +18,9 @@ import corpus_manifest_audit  # noqa: E402
 
 class V126Test(unittest.TestCase):
     def test_version_and_core(self) -> None:
-        self.assertEqual(cijie.__version__, "1.31.0")
+        self.assertEqual(cijie.__version__, "1.32.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
-        self.assertEqual(len(CORE_ENTRIES), 8435)
+        self.assertEqual(len(CORE_ENTRIES), 8855)
         for w in ("aggregate", "optimization", "validation"):
             self.assertIn(w, CORE_BY_WORD)
 
@@ -29,11 +29,11 @@ class V126Test(unittest.TestCase):
         texts = ROOT / "data/own_corpus/texts"
         audit = corpus_manifest_audit.audit_manifest(manifest, texts)
         self.assertTrue(audit["eligible"])
-        self.assertEqual(audit["n_docs"], 12)
-        self.assertGreaterEqual(audit["total_words"], 1200)
+        self.assertEqual(audit["n_docs"], 35)
+        self.assertGreaterEqual(audit["total_words"], 4200)
         got, docs = build_own_corpus_zipf.collect_texts(True, manifest, texts)
-        self.assertEqual(docs, 12)
-        self.assertGreaterEqual(len(got), 12)
+        self.assertEqual(docs, 35)
+        self.assertGreaterEqual(len(got), 35)
 
     def test_pilot_is_synthetic(self) -> None:
         p = ROOT / "reports/v1.18/human_study_pilot_v126.json"
@@ -48,8 +48,8 @@ class V126Test(unittest.TestCase):
 
     def test_corpus_report(self) -> None:
         r = json.loads((ROOT / "reports/v1.18/own_corpus_zipf_report.json").read_text(encoding="utf-8"))
-        self.assertEqual(r["manifest_docs_included"], 12)
-        self.assertGreaterEqual(r["total_tokens"], 68000)
+        self.assertEqual(r["manifest_docs_included"], 35)
+        self.assertGreaterEqual(r["total_tokens"], 80000)
         gate = json.loads((ROOT / "reports/v1.18/own_corpus_gate.json").read_text(encoding="utf-8"))
         self.assertFalse(gate["passed"])
 

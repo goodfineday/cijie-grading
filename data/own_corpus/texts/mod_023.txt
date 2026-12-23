@@ -1,0 +1,3 @@
+The Quiet Infrastructure of a City
+
+Most of a city's essential work happens out of sight. Water moves through buried mains, storm drains and a treatment plant; power passes through transformers and a substation; internet traffic crosses a fibre backbone. When a road is rebuilt, workers also replace a corroded pipe before the pavement closes. A sensor on a bridge reports vibration, and an engineer checks a weld for fatigue. A bus route may seem simple, yet timetables, depots, drivers and ticketing must fit together. A park helps cool a neighbourhood, and a row of trees absorbs noise from a nearby motorway. A well-run city is not a collection of isolated projects; it is a habit of maintenance, clear data and patient coordination.

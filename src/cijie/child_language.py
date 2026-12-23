@@ -184,6 +184,9 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
     flag = str(row.get("content_flag", "none")).strip().lower() or "none"
     concreteness = _f(row, "concreteness", 3.0)
     zipf = _f(row, "zipf", 3.0)
+    # v1.32：词频证据不充分（形态回退/缺失）时，不凭弱先验把词推入低龄儿童池。
+    evidence = str(row.get("frequency_evidence", "")).strip().lower()
+    freq_reliable = evidence in ("", "corpus_measured", "supplemental_corpus")
 
     reasons = []
     if flag in {"high", "medium"}:
@@ -205,10 +208,10 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
     elif core:
         tier = 1
         reasons.append("child_core")
-    elif themed and concreteness >= 3.5 and zipf >= 3.6:
+    elif themed and concreteness >= 3.5 and zipf >= 3.6 and freq_reliable:
         tier = 2
         reasons.append("child_theme")
-    elif (not adult_theme) and concreteness >= 4.0 and zipf >= 4.2 and len(word) <= 7:
+    elif (not adult_theme) and concreteness >= 4.0 and zipf >= 4.2 and len(word) <= 7 and freq_reliable:
         tier = 3
         reasons.append("concrete_high_freq")
     else:

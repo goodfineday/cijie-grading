@@ -1,11 +1,11 @@
 {
-  "n_texts": 8361,
-  "manifest_docs_included": 12,
-  "total_tokens": 68920,
-  "n_types": 10526,
+  "n_texts": 9055,
+  "manifest_docs_included": 35,
+  "total_tokens": 80726,
+  "n_types": 11789,
   "lexicon_words": 15753,
-  "lexicon_covered": 8391,
-  "lexicon_coverage_ratio": 0.5327,
+  "lexicon_covered": 9260,
+  "lexicon_coverage_ratio": 0.5878,
   "by_grade": {
     "G1": {
       "total": 400,
@@ -13,34 +13,34 @@
       "coverage_ratio": 1.0
     },
     "G2": {
-      "total": 292,
-      "covered": 292,
+      "total": 273,
+      "covered": 273,
       "coverage_ratio": 1.0
     },
     "G3": {
-      "total": 1864,
-      "covered": 1864,
-      "coverage_ratio": 1.0
+      "total": 1783,
+      "covered": 1780,
+      "coverage_ratio": 0.9983
     },
     "G4": {
-      "total": 1864,
-      "covered": 1864,
-      "coverage_ratio": 1.0
+      "total": 1728,
+      "covered": 1686,
+      "coverage_ratio": 0.9757
     },
     "G5": {
-      "total": 2773,
-      "covered": 2772,
-      "coverage_ratio": 0.9996
+      "total": 2370,
+      "covered": 2146,
+      "coverage_ratio": 0.9055
     },
     "G6": {
-      "total": 3431,
-      "covered": 617,
-      "coverage_ratio": 0.1798
+      "total": 3370,
+      "covered": 1622,
+      "coverage_ratio": 0.4813
     },
     "G7": {
-      "total": 5129,
-      "covered": 582,
-      "coverage_ratio": 0.1135
+      "total": 5829,
+      "covered": 1353,
+      "coverage_ratio": 0.2321
     }
   },
   "outputs": {

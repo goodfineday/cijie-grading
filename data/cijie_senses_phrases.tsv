@@ -131,6 +131,110 @@ sense	duck.1	duck	noun	鸭子	A yellow duck followed its mother across the pond.
 sense	duck.2	duck	verb	躲避；低头躲开	He had to duck when the ball flew past his head.	G4
 sense	bow.1	bow	verb	鞠躬	The performers bow together at the end of the show.	G3
 sense	bow.2	bow	noun	蝴蝶结	She tied a blue bow in her hair before the party.	G3
+sense	address.1	address	noun	地址；住址	Please write your address clearly on the envelope.	G2
+sense	address.2	address	verb	处理；向……发表讲话	The team met to address the problem before it grew worse.	G4
+sense	answer.1	answer	noun	答案；回答	I checked my answer before handing in the sheet.	G3
+sense	answer.2	answer	verb	回答；回应	Please answer the phone if it rings.	G2
+sense	attack.1	attack	verb	攻击；抨击	The dog barked at the stranger but did not attack.	G4
+sense	attack.2	attack	noun	攻击；发作	He had a sudden attack of coughing in the hall.	G4
+sense	bad.1	bad	adj	坏的；不好的	The storm caused bad damage to the roof.	G1
+sense	bad.2	bad	noun	坏处；坏事	There is some bad in every careless choice.	G1
+sense	bar.1	bar	noun	酒吧；长条	They stopped for a cold drink at a small bar.	G3
+sense	bar.2	bar	verb	阻挡；禁止	A fallen tree barred the path to the river.	G3
+sense	battle.1	battle	noun	战斗；斗争	The story describes a long battle for clean water.	G4
+sense	battle.2	battle	verb	与……斗争；奋斗	Farmers battled the dry weather for weeks.	G4
+sense	beer.1	beer	noun	啤酒	The café serves cold beer beside the river.	G5
+sense	beer.2	beer	noun	一杯啤酒	He ordered a beer and sat by the window.	G5
+sense	best.1	best	adj	最好的	This is the best route to the village in winter.	G3
+sense	best.2	best	adv	最好地；最合适地	She performs best when she has time to prepare.	G3
+sense	better.1	better	adj	更好的	A better plan would save both time and paper.	G3
+sense	better.2	better	adv	更好地	The second group worked better after a short rest.	G3
+sense	clean.1	clean	adj	干净的	Please use a clean cup for the tea.	G1
+sense	clean.2	clean	verb	打扫；弄干净	We clean the classroom every Friday.	G1
+sense	contract.1	contract	noun	合同；契约	Read the contract before you sign your name.	G4
+sense	contract.2	contract	verb	收缩；缩小	Metal tends to contract as it cools.	G4
+sense	court.1	court	noun	法庭；球场	The small court behind the school is used for basketball.	G3
+sense	court.2	court	verb	招致；设法获得	A careless remark may court unnecessary trouble.	G4
+sense	credit.1	credit	noun	信用；学分；赞扬	She earned credit for the extra work she did.	G3
+sense	credit.2	credit	verb	把……归功于	The team credited their coach for the improvement.	G4
+sense	dance.1	dance	verb	跳舞	The children dance to the music in the hall.	G1
+sense	dance.2	dance	noun	舞蹈；舞会	The school dance begins at seven.	G1
+sense	decrease.1	decrease	verb	减少；降低	The number of cars will decrease if buses are frequent.	G6
+sense	decrease.2	decrease	noun	减少；下降	There was a clear decrease in wasted water.	G6
+sense	design.1	design	noun	设计；图案	The bridge design uses simple, strong lines.	G2
+sense	design.2	design	verb	设计；构思	The class will design a new playground game.	G2
+sense	dream.1	dream	noun	梦；梦想	Her dream is to build a small library.	G3
+sense	dream.2	dream	verb	做梦；梦想	I often dream of travelling by train.	G3
+sense	drink.1	drink	verb	喝；饮	Drink some water after the long run.	G1
+sense	drink.2	drink	noun	饮料；一杯	He bought a cold drink at the station.	G1
+sense	email.1	email	noun	电子邮件	I sent an email to confirm the meeting.	G4
+sense	email.2	email	verb	发电子邮件	Please email the file before noon.	G4
+sense	fire.1	fire	noun	火；火灾	The campers built a small fire near the tents.	G2
+sense	fire.2	fire	verb	开火；射击	The soldiers were ordered not to fire across the river.	G2
+sense	focus.1	focus	verb	集中（注意力）；聚焦	Try to focus on one task at a time.	G5
+sense	focus.2	focus	noun	焦点；中心	The focus of the lesson was water safety.	G5
+sense	full.1	full	adj	满的；充满的	The basket is full of fresh apples.	G3
+sense	full.2	full	adj	吃饱的；完整的	After lunch, everyone felt full and sleepy.	G3
+sense	good.1	good	adj	好的；优良的	A good map is useful in the mountains.	G1
+sense	good.2	good	noun	好处；善	The new garden has brought good to the whole street.	G1
+sense	help.1	help	verb	帮助；协助	Please help the younger children cross the road.	G1
+sense	help.2	help	noun	帮助；援助	We asked the teacher for help with the project.	G1
+sense	increase.1	increase	verb	增加；提高	The town plans to increase the number of bike lanes.	G5
+sense	increase.2	increase	noun	增加；增长	There was a sharp increase in visitors this spring.	G5
+sense	long.1	long	adj	长的；长时间的	The long bridge crosses the wide river.	G1
+sense	long.2	long	verb	渴望；盼望	The children long for the first snow of winter.	G3
+sense	love.1	love	verb	爱；喜欢	I love reading stories about the sea.	G1
+sense	love.2	love	noun	爱；热爱	Her love of music began at an early age.	G1
+sense	low.1	low	adj	低的；矮的	A low wall separates the garden from the road.	G1
+sense	low.2	low	adv	低地；低声地	The plane flew low over the fields.	G1
+sense	new.1	new	adj	新的；崭新的	She wore a new coat to the ceremony.	G1
+sense	new.2	new	adj	不熟悉的；初次接触的	The new pupil was new to the town and to the school.	G1
+sense	object.1	object	noun	物体；对象	A small metal object lay under the bench.	G3
+sense	object.2	object	verb	反对；不赞成	Several parents object to the late starting time.	G3
+sense	old.1	old	adj	年老的；年长的	The old man walks slowly along the river.	G1
+sense	old.2	old	adj	旧的；古老的	They repaired the old wooden bridge last summer.	G1
+sense	paper.1	paper	noun	纸；纸张	Write the answer on a clean sheet of paper.	G1
+sense	paper.2	paper	verb	贴壁纸；用纸包	They plan to paper the bedroom wall this weekend.	G1
+sense	permit.1	permit	noun	许可证；通行证	You need a permit to camp in the forest.	G3
+sense	permit.2	permit	verb	允许；准许	The rules do not permit swimming after dark.	G3
+sense	phone.1	phone	noun	电话；手机	My phone rang during the meeting.	G4
+sense	phone.2	phone	verb	打电话	Please phone your parents when you arrive.	G4
+sense	plan.1	plan	noun	计划；方案	Our plan is to leave before sunrise.	G3
+sense	plan.2	plan	verb	计划；打算	They plan to plant trees along the path.	G3
+sense	produce.1	produce	verb	生产；制造；产生	The farm produces enough vegetables for the village.	G3
+sense	produce.2	produce	noun	农产品；新鲜果蔬	The market sells local produce on Saturday mornings.	G3
+sense	progress.1	progress	noun	进步；进展	The class made steady progress in reading.	G3
+sense	progress.2	progress	verb	前进；取得进展	The repair work progressed slowly through the rain.	G3
+sense	project.1	project	noun	项目；工程；课题	Our science project looks at clean water.	G3
+sense	project.2	project	verb	预计；投射	The map projects the path of the new railway.	G3
+sense	question.1	question	noun	问题；疑问	The pupil asked a thoughtful question.	G4
+sense	question.2	question	verb	询问；质疑	Officers might question the witness again.	G4
+sense	read.1	read	verb	阅读；读懂	I read a few pages before bed each night.	G1
+sense	read.2	read	noun	读物；值得一读的书	The short novel is a good read for rainy days.	G1
+sense	short.1	short	adj	短的；矮的	A short path leads from the gate to the porch.	G1
+sense	short.2	short	adj	不足的；短缺的	We are short of chairs for the evening class.	G1
+sense	sing.1	sing	verb	唱歌	The children sing together at the morning assembly.	G1
+sense	sing.2	sing	verb	（鸟）鸣叫；发出悦耳声	Birds sing in the trees behind our house.	G1
+sense	study.1	study	noun	学习；研究	Her study of local birds began with a simple notebook.	G2
+sense	study.2	study	verb	学习；研究	We study English four times a week.	G2
+sense	subject.1	subject	noun	科目；主题	Science is my favourite subject at school.	G3
+sense	subject.2	subject	adj	易受……影响的；受……支配的	The old bridge is subject to closure in strong winds.	G3
+sense	swim.1	swim	verb	游泳	The children swim in the pool every Sunday.	G1
+sense	swim.2	swim	noun	游泳；一次游泳	Let's go for a swim before lunch.	G1
+sense	talk.1	talk	verb	谈话；交谈	We need to talk about the class trip.	G1
+sense	talk.2	talk	noun	谈话；演讲	The doctor gave a short talk on healthy sleep.	G1
+sense	test.1	test	noun	测验；检查	We have a spelling test on Friday.	G3
+sense	test.2	test	verb	测试；检验	The engineer tested the bridge with heavy loads.	G3
+sense	walk.1	walk	verb	走路；步行	We walk to school when the weather is fine.	G1
+sense	walk.2	walk	noun	散步；步行	The grandparents take a walk after dinner.	G1
+sense	work.1	work	verb	工作；运转	My uncle works in a small repair shop.	G2
+sense	work.2	work	noun	工作；作品	Her work on the garden won a prize.	G2
+sense	worse.1	worse	adj	更差的；更坏的	The road grew worse after the heavy rain.	G3
+sense	worse.2	worse	adv	更差地；更糟地	He felt worse than he had the day before.	G3
+sense	worst.1	worst	adj	最差的；最坏的	That was the worst storm in ten years.	G3
+sense	worst.2	worst	adv	最差地；最糟地	Of the three plans, this one worked worst.	G3
+sense	write.1	write	verb	写；书写	Please write your name at the top of the page.	G1
+sense	write.2	write	verb	写作；报道	She plans to write about the old market.	G1
 phrase		get up	phrase	起床	I get up at six on school days.	G1
 phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
@@ -331,3 +435,112 @@ phrase		set off	phrase	出发；使爆炸	We set off at dawn to reach the top be
 phrase		give in	phrase	让步；屈服	He would not give in, even after three failed tries.	G4
 phrase		leave out	phrase	遗漏；不包括	Do not leave out the last question on the page.	G3
 phrase		live on	phrase	继续存在；以……为食	The old songs still live on in the village.	G4
+phrase		bring back	phrase	带回；使回忆起	Please bring back the books before Monday.	G3
+phrase		bring down	phrase	降低；使倒下	A little rain helped bring down the dust.	G4
+phrase		bring in	phrase	引入；赚得；带入	The school will bring in new bikes for the safety class.	G4
+phrase		bring out	phrase	拿出；出版；使显现	The teacher brought out a map of the river.	G3
+phrase		call back	phrase	回电话；召回	I will call back after dinner.	G3
+phrase		call for	phrase	需要；要求	The long journey calls for a good night's sleep.	G4
+phrase		call in	phrase	请来；召集	The family called in a mechanic to fix the pump.	G4
+phrase		call on	phrase	号召；拜访；请（某人）发言	The teacher called on the shy pupil by name.	G4
+phrase		care for	phrase	照顾；喜欢	She cares for the plants while her neighbour is away.	G3
+phrase		carry away	phrase	带走；使失去自制	The river can carry away small branches in a storm.	G4
+phrase		carry through	phrase	坚持完成；贯彻	The team carried through the plan despite the cold.	G4
+phrase		come apart	phrase	散开；破裂	The old basket began to come apart at the edge.	G3
+phrase		come down	phrase	下来；下降	The temperature came down after sunset.	G2
+phrase		come off	phrase	脱落；成功	The label came off in the warm water.	G3
+phrase		come over	phrase	过来；突然感到	Could you come over and help with the table?	G2
+phrase		come round	phrase	转向；恢复；来拜访	The wind came round from the north before noon.	G4
+phrase		come through	phrase	安然度过；传出	The small hospital came through the storm without damage.	G4
+phrase		come to	phrase	总计；苏醒；到达	The bill came to twenty pounds.	G3
+phrase		cut back	phrase	削减；减少	The farm cut back on water use during the drought.	G4
+phrase		cut in	phrase	插嘴；插队	Please do not cut in while someone is speaking.	G4
+phrase		cut out	phrase	剪下；删去；适合	The children cut out paper stars for the window.	G3
+phrase		cut up	phrase	切碎；使伤心	Cut up the apples before adding them to the bowl.	G3
+phrase		die down	phrase	逐渐减弱	The noise from the street died down after midnight.	G4
+phrase		do away with	phrase	废除；去掉	The town will do away with the old paper form.	G5
+phrase		do up	phrase	修理；装饰；扣好	They plan to do up the old shed this summer.	G4
+phrase		draw back	phrase	后退；撤回	The cat drew back when the door swung open.	G4
+phrase		draw on	phrase	利用；依靠	The speaker drew on her own school memories.	G5
+phrase		drive off	phrase	赶走；驱车离开	The dog barked loudly to drive off the fox.	G4
+phrase		drop off	phrase	放下；减少；睡着	I will drop off your umbrella on my way home.	G3
+phrase		drop out	phrase	退出；辍学	Two players had to drop out because of illness.	G4
+phrase		fall apart	phrase	散架；崩溃	The cheap box fell apart in the rain.	G4
+phrase		fall down	phrase	跌倒；倒塌	A large branch fell down during the storm.	G3
+phrase		fall for	phrase	爱上；上当	Do not fall for a story that has no evidence.	G4
+phrase		fall out	phrase	争吵；脱落	The two friends fell out over a small game.	G4
+phrase		feel like	phrase	想要；感觉像	I feel like walking along the river today.	G3
+phrase		fill up	phrase	装满；填满	Please fill up the bottle before we leave.	G3
+phrase		get across	phrase	使被理解；穿过	The guide got the safety rule across with a simple drawing.	G4
+phrase		get away	phrase	离开；逃脱	The small bird got away before the cat reached it.	G3
+phrase		get down	phrase	下来；蹲下；记下	Get down from the wall before it starts to rain.	G3
+phrase		get into	phrase	进入；陷入；养成	The bus got into the station ten minutes late.	G3
+phrase		get out	phrase	出去；取出；泄露	We got out of the car to check the map.	G3
+phrase		get through	phrase	通过；完成；接通	She got through the final test with a high score.	G4
+phrase		give away	phrase	赠送；泄露	The family gave away old books to the school.	G4
+phrase		give back	phrase	归还；使恢复	Please give back the key when you finish.	G3
+phrase		give off	phrase	发出（气味、热量等）	The wet leaves gave off a strong, earthy smell.	G4
+phrase		give out	phrase	分发；耗尽；停止运转	Volunteers gave out water at the finish line.	G4
+phrase		go ahead	phrase	继续；开始；请便	Go ahead and read your answer aloud.	G3
+phrase		go away	phrase	离开；消失	The headache went away after a short sleep.	G2
+phrase		go back	phrase	回去；追溯	We had to go back for the forgotten key.	G2
+phrase		go by	phrase	经过；依照；流逝	We should go by the safety rules on the boat.	G4
+phrase		go down	phrase	下降；下沉；被记住	The sun went down behind the hill.	G2
+phrase		go off	phrase	（警报）响起；爆炸；离开	The alarm went off during the cooking lesson.	G4
+phrase		go out	phrase	出去；熄灭	The lights went out for a few seconds.	G2
+phrase		go up	phrase	上升；上去	Prices went up after the dry season.	G3
+phrase		grow into	phrase	长大成为；逐渐变得	The tiny club grew into a large group of volunteers.	G4
+phrase		grow out of	phrase	长大而不再穿；由……发展而来	The children quickly grow out of their winter coats.	G4
+phrase		hand back	phrase	归还；交还	The teacher handed back the tests on Friday.	G3
+phrase		hand down	phrase	传给后代；宣布	The family handed down a small wooden clock.	G4
+phrase		hand over	phrase	移交；交出	The guide handed over the tickets at the gate.	G4
+phrase		hang up	phrase	挂断电话；挂起	Please hang up the coat behind the door.	G3
+phrase		hold back	phrase	阻止；抑制；隐瞒	A fallen branch held back the water for an hour.	G4
+phrase		hold down	phrase	按下；保住（工作）	Hold down the paper while the wind blows.	G4
+phrase		hold onto	phrase	紧紧抓住；保留	Please hold onto the rail as you climb.	G3
+phrase		keep off	phrase	避开；不接近	Please keep off the new grass.	G3
+phrase		keep out	phrase	留在外面；禁止进入	The sign tells visitors to keep out of the workshop.	G3
+phrase		keep to	phrase	遵守；坚持（路线等）	Try to keep to the marked path in the forest.	G4
+phrase		let down	phrase	使失望；放下	I promised to come and I will not let you down.	G4
+phrase		let in	phrase	让……进来；放水	Please open the window and let in some fresh air.	G3
+phrase		let out	phrase	放出；发出（声音）；泄露	The farmer let out the chickens at dawn.	G4
+phrase		look back	phrase	回顾；回头看	When I look back, I see how much I learned.	G3
+phrase		look down on	phrase	看不起	We should not look down on any kind of honest work.	G4
+phrase		look over	phrase	检查；浏览	Look over your answers before you hand in the paper.	G3
+phrase		make out	phrase	看清；理解；填写	In the fog, I could not make out the sign.	G4
+phrase		move in	phrase	搬进；迁入	A new family will move in next week.	G3
+phrase		move out	phrase	搬出；迁出	They had to move out before the repairs began.	G3
+phrase		pass on	phrase	传递；转交；去世	Please pass on the message to your teacher.	G4
+phrase		pay back	phrase	偿还；报复	He worked all summer to pay back the loan.	G4
+phrase		pay off	phrase	还清；取得成功	All the extra practice paid off in the final match.	G4
+phrase		pick out	phrase	挑选；辨认出	She picked out a book about desert plants.	G3
+phrase		pull down	phrase	拆毁；拉下	The old shed was pulled down to make room for a garden.	G4
+phrase		pull off	phrase	脱下；成功完成	The team pulled off a surprising win.	G4
+phrase		pull through	phrase	渡过难关；康复	With good care, the sick calf pulled through.	G5
+phrase		push back	phrase	推迟；推回	The meeting was pushed back to Thursday.	G4
+phrase		put down	phrase	放下；写下；镇压	Put down the heavy box and take a rest.	G3
+phrase		put forward	phrase	提出（建议、观点）	She put forward a simple plan to save water.	G4
+phrase		put up	phrase	举起；张贴；搭建；提供住宿	They put up a tent beside the lake.	G3
+phrase		run away	phrase	逃跑；离开	The rabbit ran away when it heard us.	G2
+phrase		run over	phrase	碾过；溢出；快速复习	The soup ran over and made a mess on the stove.	G4
+phrase		see off	phrase	为……送行	We went to the station to see off our cousin.	G4
+phrase		send for	phrase	派人去请；叫来	The farmer sent for the doctor when the horse fell ill.	G4
+phrase		set about	phrase	开始做；着手	The class set about cleaning the river bank.	G4
+phrase		settle down	phrase	安静下来；定居	The children settled down to read after lunch.	G3
+phrase		shut down	phrase	关闭；停业	The old factory shut down last year.	G4
+phrase		stand by	phrase	支持；站在旁边；待命	Her friends stood by her during the difficult week.	G4
+phrase		stand for	phrase	代表；象征；容忍	The red star on the map stands for the first aid post.	G4
+phrase		take after	phrase	（长相或性格）像（长辈）	The girl takes after her mother in both looks and humour.	G4
+phrase		take apart	phrase	拆开；剖析	He took apart the old radio to see what was broken.	G4
+phrase		take in	phrase	吸收；理解；收留	The plants take in water through their roots.	G4
+phrase		take on	phrase	承担；呈现；雇用	She agreed to take on the job of class treasurer.	G4
+phrase		take out	phrase	取出；带出去	Please take out the rubbish before dinner.	G2
+phrase		tear down	phrase	拆毁；撕下	Workers tore down the unsafe wall by the road.	G4
+phrase		think over	phrase	仔细考虑	Think over the offer before you decide.	G4
+phrase		throw away	phrase	扔掉；浪费	Do not throw away the glass jar; we can reuse it.	G3
+phrase		turn around	phrase	转身；好转	She turned around when she heard her name.	G3
+phrase		turn back	phrase	折返；往回走	The hikers had to turn back because of the storm.	G4
+phrase		turn over	phrase	翻转；移交	Turn over the page and read the next question.	G3
+phrase		use up	phrase	用完；耗尽	We used up all the paper during the project.	G4
+phrase		watch out	phrase	当心；留神	Watch out for icy steps near the door.	G3
+phrase		wear out	phrase	穿破；使疲惫	These shoes wear out quickly on rough roads.	G4

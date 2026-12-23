@@ -1,9 +1,9 @@
 {
   "framework": "CorpusManifestAudit-1.0",
   "manifest": "data\\own_corpus\\manifest.tsv",
-  "n_docs": 12,
-  "n_eligible": 12,
-  "total_words": 1405,
+  "n_docs": 35,
+  "n_eligible": 35,
+  "total_words": 4240,
   "issues": [],
   "eligible": true,
   "allowed_licenses": [
@@ -15,6 +15,7 @@
   "allowed_source_types": [
     "licensed",
     "original",
+    "original_modern_supplement",
     "public_domain"
   ],
   "note": "清单审计通过只说明该批文本许可与哈希可核；是否达到替换门槛仍由 own_corpus_gate.py 判定。"

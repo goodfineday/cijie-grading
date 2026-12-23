@@ -379,6 +379,7 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
         r["gai"] = f"{info['gai']:.1f}"
         r["gai_ease"] = f"{info['ease']:.4f}"
         r["gai_missing"] = ",".join(info["missing"])
+        r["gai_margin"] = f"{min(abs(float(info['gai']) - cut) for cut in LEVEL_CUTS):.1f}"
         l2 = zh_l2_load(str(r.get("ipa", "")), word)
         r["l2_zh_load"] = f"{float(l2['zh_load']):.1f}"
         theme = theme_for_word(word)
@@ -478,6 +479,12 @@ def grade_summary(rows: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
         "gai_mean": round(sum(gai_values) / len(gai_values), 2) if gai_values else None,
         "gai_min": round(min(gai_values), 1) if gai_values else None,
         "gai_max": round(max(gai_values), 1) if gai_values else None,
+        "gai_margin_lt_2": sum(
+            1 for r in rows if _float(r.get("gai_margin"), 99.0) is not None and float(r.get("gai_margin") or 99.0) < 2.0
+        ),
+        "gai_margin_lt_1": sum(
+            1 for r in rows if _float(r.get("gai_margin"), 99.0) is not None and float(r.get("gai_margin") or 99.0) < 1.0
+        ),
         "content_flags": {
             k: sum(1 for r in rows if str(r.get("content_flag", "none")) == k)
             for k in ("none", "medium", "high")

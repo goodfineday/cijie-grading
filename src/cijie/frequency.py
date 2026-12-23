@@ -1,4 +1,4 @@
-"""自有词频访问层（CiJie-Original-Frequency-1.0）。
+"""自有词频访问层（CiJie-Original-Frequency-1.1）。
 
 v1.30 起，默认词库的 ``zipf`` 来自本项目自建词频画像
 （``data/own_corpus/own_frequency_profile.tsv``：Project Gutenberg 公版文本 +
@@ -14,7 +14,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Callable, Dict, Optional
 
-OWN_FREQUENCY_PROFILE = "CiJie-Original-Frequency-1.0"
+OWN_FREQUENCY_PROFILE = "CiJie-Original-Frequency-1.1"
 
 
 def _default_lexicon_path() -> Path:

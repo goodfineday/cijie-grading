@@ -1,0 +1,3 @@
+Inside the Computer Chip
+
+A computer chip contains millions of tiny switches connected by fine metal lines. The microprocessor fetches instructions, while a coprocessor speeds up a specific task such as image processing or cryptography. A multiplexer selects one signal from several inputs, and a microprocessor's clock keeps every stage in rhythm. When a sensor sends data, a transponder can return a coded reply, and a downlink carries measurements from a remote station. An inverter, a kind of amplifier, drives a small motor; a brushless design avoids friction from brushes. Engineers test each chip for heat, power use and signal noise. A clever circuit is not enough if manufacturing tolerances make it unreliable, so teams build redundancy into critical paths.

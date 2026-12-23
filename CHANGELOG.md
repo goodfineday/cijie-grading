@@ -2,6 +2,21 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.32.0] — 2026-12-23
+
+### 证据分层、现代原创语料、内容扩容、GAI 余量与数据契约
+
+- **CI 与基线自洽**：`.github/workflows/ci.yml` 删除 `wordfreq==3.1.1` 安装步骤，新增 clean-env 断言（未安装 wordfreq）；`scripts/check_baseline.py` 重写为自有词频路径（不再 import wordfreq），全部 24 项基线通过；CI 审计脚本切到 `audit_own_default_v132.py`。
+- **自有词频 1.1**：新增 23 篇原创现代说明文（`data/own_corpus/texts/mod_001..023.txt`，约 2,835 词元）并写入 manifest；`scripts/build_frequency_profile_v132.py` 以公版聚合计数 + 现代原创语料为实测，另做保守形态回退；覆盖率 14,743→**15,491/15,753**，原 1,010 回退降至 **262 missing**（G6 60 / G7 202）。词库新增 `frequency_evidence` 与 `zipf_confidence` 两列（57→**60 列**）：`corpus_measured 14,743 / supplemental_corpus 222 / morphological_backoff 526 / missing 262`，对应 `high/medium/low/none`。
+- **儿童池防弱先验误入**：重建时发现形态回退把 `goatfish/costar/motherboard` 等推入 G2，已在 `child_language.py` 规定非实测/补充词频不得用于 tier 2/3 儿童池准入；G2 恢复为 273 词且 G1/G2 原创内容 100%。
+- **GAI 边界诊断**：`grade_alignment.py` 新增 `gai_margin` 列与 `gai_margin_lt_1/lt_2` 统计；`scripts/analyze_gai_boundary_v132.py` 量化 ±1/±2 分切点敏感性（6,033 词在 ±2 内、3,002 词在 ±1 内）。
+- **回退敏感性**：`scripts/fallback_sensitivity_v132.py` 固定 IPA/标注只变 zipf：`morphological_backoff` 526 词中 268 词（50.95%）阶段相对 `zipf=1.0` 改变，中位 |ΔCJI| 11.55、最大 26.1；`supplemental_corpus` 222 词最大 |ΔCJI| 0.5；`fallback_1` 不变。明确 low-confidence 不是实测频率。
+- **原创内容扩容**：新增 `core_content_v132.py` 420 条（G5 200 / G6 120 / G7 100）→ 核心内容 **8,855 条**（总覆盖 56.21%；G5 87.69%、G6 44.03%、G7 18.73%）；新增 `senses_phrases_v132.py` 104 条义项 + 109 条短语 → 义项 **236 条**（118 词）、短语 **309 条**；105 个多词性词全部 ≥2 义项。`audit_core_content.py` 0 问题，`export_core_content.py` 重导出。
+- **审校队列与 AI 预审**：`scripts/review_queue_v132.py` 输出 15,753 词 P0–P3 风险分层队列（P0 内容敏感 93 + 低阶 4,221；P1 1,001；P2 484；P3 9,954）与规则化 AI 预审（8,855 条 0 标记，明确 synthetic，不修改 `review_status`）。
+- **数据契约**：`scripts/export_data_contract_v132.py` 生成 `dist_data/cijie-1.32.0/`（`lexicon.jsonl`、`core_content.jsonl`、`senses_phrases.jsonl`、`schema.json`、`manifest.json`、`NOTICE`），`schema_version=cijie-data-contract-1.0`、`lexicon_version=1.32.0`，manifest 记录行数与 SHA-256。
+- **版本与测试**：版本升至 1.32.0；新增 `tests/test_v35.py`（7 项），历史测试更新当前数据断言但保留 `own_default_v130/v131` 历史快照断言；全量 **242 项测试通过**。
+- **诚实边界**：526 个形态回退是弱先验；262 个 missing 仍占位；23 篇现代语料仍小；6,033 词 GAI 在边界 ±2 分内；G6/G7 原创内容仍低；G3 缺 22、G4 缺 93、G5 缺 302、G6 缺 1,937、G7 缺 4,544；义项仅 118 词、短语 309；IPA 仍为 CMUdict/Misaki 转换（NOTICE 已声明）；外部效标仅 1 个；AI 模拟非真人；未做律师复核/软著/商标；GitHub 旧不可达对象缓存不能保证物理清零。
+
 ## [1.31.0] — 2026-12-23
 
 ### 完全自有版权的合规收口：NOTICE、逐词词频来源、学段迁移、内容扩充与历史清理

@@ -25,3 +25,4 @@ reports/v1.16/external_data/
 .DS_Store
 Thumbs.db
 desktop.ini
+dist_data/
