@@ -1,0 +1,301 @@
+item_id,grade_band,word,meaning_zh,example_original,semantic_r1,semantic_r2,collocation_r1,collocation_r2,grammar_r1,grammar_r2,grade_fit_r1,grade_fit_r2,neutrality_r1,neutrality_r2,ip_safety_r1,ip_safety_r2
+item_001,G1,old,旧的；年老的,An old clock hangs in the hall.,5,5,4,4,5,5,5,5,5,5,4,4
+item_002,G1,ant,蚂蚁,A tiny ant climbs up the tree.,1,2,3,3,2,2,2,2,3,3,3,3
+item_003,G1,whale,鲸,A whale swims far out at sea.,3,3,2,2,2,2,3,3,3,3,3,3
+item_004,G1,doll,洋娃娃,She puts a red dress on her doll.,3,3,2,3,2,3,3,4,3,3,3,3
+item_005,G1,octopus,章鱼,An octopus has eight long arms.,4,3,4,3,5,5,4,4,4,5,5,4
+item_006,G1,fat,胖的；脂肪,The cat is fat and lazy.,4,4,3,3,4,4,3,4,4,4,4,4
+item_007,G1,large,大的,A large map hangs beside the classroom door.,3,3,4,4,4,3,4,4,4,4,5,5
+item_008,G1,sister,姐妹,My sister paints bright flowers on old boxes.,4,3,3,4,4,4,4,4,4,4,3,3
+item_009,G1,son,儿子,Their son plays the trumpet in the school band.,3,3,4,3,3,2,3,3,3,3,3,3
+item_010,G1,skirt,裙子,Her skirt has small flowers.,4,4,4,4,5,4,4,4,5,5,4,4
+item_011,G1,twenty,二十,Twenty children sit in the hall.,4,4,4,3,3,3,4,4,3,3,5,4
+item_012,G1,fine,好的；晴朗的,I feel fine after a short rest.,5,5,5,5,4,5,5,5,4,4,5,4
+item_013,G1,boat,小船,A wooden boat rested on the lake.,4,4,4,5,4,4,4,4,4,4,4,4
+item_014,G1,book,书；书本,This book has a map of the stars.,4,3,3,3,3,3,3,3,3,3,4,3
+item_015,G1,jeans,牛仔裤,These blue jeans are too long.,5,4,4,4,4,3,4,4,4,4,4,4
+item_016,G1,apple,苹果,I put a red apple in my lunch box.,2,2,2,1,2,2,3,3,3,3,3,2
+item_017,G1,open,打开；开放的,Please open the window for some fresh air.,4,3,5,5,5,4,5,5,5,5,4,5
+item_018,G1,eat,吃,Eat some fruit before you go outside.,3,3,4,4,3,3,3,3,2,2,3,2
+item_019,G1,ten,十,Ten small lanterns hung along the garden path.,3,2,3,2,3,3,3,2,3,3,3,3
+item_020,G1,tiny,极小的,A tiny bird sits on the wire.,5,4,4,4,5,5,4,4,5,5,5,5
+item_021,G1,spoon,勺子,Eat the soup with a spoon.,3,3,4,4,4,4,4,4,4,4,5,5
+item_022,G1,say,说；表达,Please say your name clearly for the recording.,5,5,4,3,4,4,4,4,4,4,4,4
+item_023,G1,room,房间；空间,There is enough room for one more chair.,3,3,3,3,3,3,3,3,3,3,3,3
+item_024,G1,duck,鸭子,A yellow duck swims in the pond.,4,4,5,5,5,5,4,4,4,4,5,4
+item_025,G1,picture,图画；照片,A picture of the sea hangs by the door.,4,4,4,3,4,4,4,4,4,4,4,4
+item_026,G1,potato,土豆,A potato grows under the ground.,3,3,4,3,4,3,3,3,3,3,4,4
+item_027,G1,noon,中午,The sun is high at noon.,3,3,3,3,3,3,3,3,3,4,4,3
+item_028,G1,hello,你好,Hello! Welcome to our class.,4,3,4,4,4,4,4,4,4,4,4,4
+item_029,G1,turtle,乌龟,A turtle walks slowly on the sand.,2,2,3,3,3,3,3,2,3,3,3,2
+item_030,G1,moon,月亮,A thin moon hung above the trees.,4,4,5,5,4,4,4,4,4,4,4,4
+item_031,G1,carrot,胡萝卜,The rabbit eats a sweet carrot.,4,4,4,4,5,5,4,4,4,4,5,4
+item_032,G1,talk,谈话；演讲,We had a long talk about our favorite books.,5,5,5,4,4,4,5,5,5,5,4,5
+item_033,G1,morning,早晨；上午,I drink tea every morning.,4,4,4,4,4,4,5,4,4,4,4,4
+item_034,G1,scarf,围巾,A red scarf keeps my neck warm.,3,3,3,3,3,3,3,3,4,3,3,3
+item_035,G1,year,年；年份,This year we planted three young trees.,4,4,4,4,4,3,4,4,4,4,4,4
+item_036,G1,coat,外套,Put on your coat before you go out.,2,2,2,2,2,2,3,2,2,2,3,3
+item_037,G1,pig,猪,The pig rolls in the soft mud.,3,2,3,3,3,3,3,3,3,3,2,3
+item_038,G1,finger,手指,She points at the map with one finger.,4,4,5,5,5,4,5,4,5,5,5,5
+item_039,G1,owl,猫头鹰,An owl looks out from the tree.,5,5,5,4,4,4,5,4,4,4,4,5
+item_040,G1,home,家；住所,"After the trip, home felt warm and safe.",3,3,3,3,4,4,3,3,4,4,4,3
+item_041,G1,star,星星；明星,One star was visible above the roof.,5,5,4,5,4,4,4,4,4,4,4,4
+item_042,G1,street,街道,Our street is full of birds in the early morning.,3,2,3,3,2,2,2,3,3,3,2,3
+item_043,G2,update,更新,The app will update tonight.,3,3,3,3,3,3,3,3,4,4,3,3
+item_044,G2,beach,海滩,We collected smooth stones along the beach.,4,3,4,4,4,4,4,4,4,4,5,4
+item_045,G2,dry,干的；干燥的,Hang the towel outside until it is dry.,3,3,3,3,3,3,3,3,3,3,3,2
+item_046,G2,boil,煮沸,Boil the eggs for five minutes.,5,5,3,3,3,3,4,4,3,4,4,4
+item_047,G2,lift,举起；电梯,He can lift the heavy bag.,3,4,3,3,4,4,4,3,4,4,4,4
+item_048,G2,pork,猪肉,The dumplings are filled with pork and cabbage.,2,2,3,3,4,3,3,3,3,3,4,4
+item_049,G2,photo,照片,She took a photo of the sunset over the river.,3,3,4,4,4,4,3,2,4,3,4,4
+item_050,G2,couch,长沙发,The dog jumped onto the couch.,4,3,4,4,5,5,5,5,5,5,5,5
+item_051,G2,design,设计；图案,The kite has a bright design on its tail.,4,4,4,4,3,3,4,4,4,4,4,4
+item_052,G2,cook,烹饪；厨师,My father can cook delicious noodles.,4,3,3,3,3,3,2,3,4,4,3,3
+item_053,G2,rock,岩石；石头；摇滚,A smooth rock skipped across the water.,5,5,3,3,4,4,4,3,3,3,4,4
+item_054,G2,september,九月,A new term starts in September.,3,4,3,3,4,4,4,4,5,5,4,4
+item_055,G2,act,行动；行为；表演,One small act of kindness changed her morning.,3,2,2,2,2,2,3,3,3,3,3,3
+item_056,G2,champion,冠军,She became the champion of the swimming race.,4,4,4,4,5,5,5,5,5,5,5,5
+item_057,G2,triangle,三角形,A triangle has three sides.,3,3,4,4,4,3,4,3,3,3,4,4
+item_058,G2,lunch,午餐,We eat lunch at noon.,3,3,3,2,2,3,3,3,3,3,3,3
+item_059,G2,strawberry,草莓,She put a strawberry on her cake.,4,3,4,4,4,4,5,4,5,5,4,4
+item_060,G2,watermelon,西瓜,We shared a sweet watermelon after lunch.,2,3,2,3,3,2,3,3,3,3,3,3
+item_061,G2,post,邮寄；帖子；柱子,Please post the letter before noon.,4,4,4,4,4,4,4,4,4,4,4,5
+item_062,G2,cheerful,快乐的；开朗的,Our teacher greets us with a cheerful smile.,4,4,4,4,3,4,4,4,4,4,3,4
+item_063,G2,finish,完成,Please finish your drawing before lunch.,4,4,4,4,4,5,4,4,5,4,4,4
+item_064,G2,designer,设计师,The designer drew a new pair of shoes.,3,3,4,4,4,3,3,4,4,4,4,4
+item_065,G2,supper,晚饭,We had bread and milk for supper.,5,5,4,5,4,5,4,4,5,5,5,5
+item_066,G2,dancer,舞者,The dancer moved across the stage lightly.,3,3,3,3,4,3,3,3,4,4,3,4
+item_067,G2,selfish,自私的,It is selfish to keep all the toys.,3,3,2,3,2,2,3,3,3,2,3,3
+item_068,G2,outline,轮廓；提纲,Draw the outline of the mountain first.,4,4,4,5,5,5,5,4,4,5,4,4
+item_069,G2,ballet,芭蕾舞,My sister learns ballet on Saturday afternoons.,3,3,4,4,3,3,4,4,3,3,3,3
+item_070,G2,sell,卖；出售,They sell fresh fruit at the corner.,3,3,2,2,3,3,3,2,4,3,4,3
+item_071,G2,fifty,五十,Fifty students joined the school walk.,2,2,3,3,4,4,3,3,3,3,3,3
+item_072,G2,hour,小时,The train leaves in half an hour.,2,2,3,3,3,2,2,3,2,2,3,3
+item_073,G2,little,小的,A little cat sat by the door.,4,4,4,4,5,5,4,4,5,5,5,5
+item_074,G2,stay,停留；保持,We will stay at my aunt's house.,3,2,3,3,3,3,3,3,3,2,3,3
+item_075,G2,surplus,剩余的；盈余,The shop sold its surplus fruit at a low price.,3,3,2,2,3,3,3,3,2,2,3,3
+item_076,G2,menu,菜单,The waiter gave us a menu.,3,3,4,4,3,4,3,2,4,3,4,4
+item_077,G2,leaf,叶子,A yellow leaf fell from the tree.,3,3,3,4,3,3,3,2,4,4,3,4
+item_078,G2,flood,洪水,The heavy rain caused a flood in the valley.,4,3,4,4,3,3,4,4,4,4,4,4
+item_079,G2,letter,信；字母,She wrote a letter to her grandmother.,3,2,3,2,3,3,3,3,3,3,4,3
+item_080,G2,angle,角；角度,Draw a right angle with your ruler.,3,3,3,3,4,4,4,4,4,3,4,3
+item_081,G2,choose,选择,Choose one topic for your short talk.,2,2,3,3,2,2,3,3,3,3,3,2
+item_082,G2,grow,生长；种植,These flowers grow quickly in spring.,4,3,3,3,4,4,3,3,4,3,3,3
+item_083,G2,tone,语气；音调,She spoke in a calm tone.,3,2,2,2,3,3,2,3,2,3,3,3
+item_084,G2,match,比赛；火柴；匹配,The tennis match lasted almost two hours.,3,3,4,3,4,4,4,3,4,4,4,4
+item_085,G3,canal,运河,A boat moved along the canal.,4,3,2,2,3,3,3,3,3,3,4,3
+item_086,G3,marked,显著的；标记的,There is a marked change in the weather.,5,5,4,4,4,4,5,4,5,4,4,4
+item_087,G3,grave,坟墓；严重的,The old grave stands under a tree.,3,3,3,3,3,3,2,2,3,3,3,3
+item_088,G3,width,宽度,Measure the width of the desk.,4,4,4,4,5,5,4,4,5,5,5,5
+item_089,G3,broken,坏掉的；破碎的,The blue cup is broken.,4,4,4,4,4,4,4,4,4,4,4,4
+item_090,G3,also,也；而且,"She likes apples, and I also like them.",4,4,4,4,4,4,4,4,4,4,4,4
+item_091,G3,jail,监狱,The sheriff led the thief to the small jail.,5,5,5,4,5,5,4,4,5,4,5,5
+item_092,G3,simply,简单地；仅仅,She simply forgot her umbrella.,4,4,4,4,5,5,5,4,4,4,4,4
+item_093,G3,chinese,中文；中国的,Chinese is my favourite subject.,4,4,5,4,4,4,5,5,5,4,5,5
+item_094,G3,title,标题；称号,"The title of the story is ""The Lost Key.""",3,2,3,2,2,2,3,3,3,2,3,3
+item_095,G3,mind,头脑；介意,A quiet walk can clear your mind.,4,3,4,4,3,3,3,3,4,4,4,4
+item_096,G3,task,任务,Our first task is to sort the colored paper.,3,3,3,4,4,3,3,3,4,3,4,4
+item_097,G3,dye,染料；染色,She used red dye on the cloth.,4,3,4,3,3,3,3,3,3,3,4,4
+item_098,G3,notion,概念；想法,I have a notion that it will rain.,4,3,3,3,4,4,3,3,3,4,4,4
+item_099,G3,pump,泵；打气,The pump brings water to the field.,4,4,3,2,4,4,4,4,3,3,4,4
+item_100,G3,wheel,轮子,The bike wheel is flat.,3,3,3,3,4,3,3,4,3,2,4,3
+item_101,G3,spoke,说（speak 的过去式）,She spoke to us kindly.,4,5,4,5,5,5,4,4,5,4,5,5
+item_102,G3,reform,改革,The school will reform its lunch rules.,3,3,4,3,4,5,5,4,4,4,4,4
+item_103,G3,lens,镜头；透镜,Clean the camera lens.,4,4,3,3,3,4,4,3,4,4,4,4
+item_104,G3,ranch,牧场,The ranch has many horses.,3,3,3,3,3,3,2,2,3,3,3,3
+item_105,G3,ion,离子,An ion has an electric charge.,4,4,4,4,4,4,4,3,5,5,5,5
+item_106,G3,job,工作；职业,He found a job near the river.,3,3,3,3,3,3,3,3,3,3,3,3
+item_107,G3,sore,疼痛的,My legs are sore after the run.,4,4,3,3,4,3,4,3,4,4,4,4
+item_108,G3,award,奖项；奖品,The team won an award for its clean-up project.,3,3,2,2,2,2,3,3,3,3,3,3
+item_109,G3,realm,领域；王国,The realm of stars is vast.,4,3,3,4,4,4,4,4,3,4,4,4
+item_110,G3,nap,小睡,The baby takes a nap at noon.,4,4,4,4,3,3,4,4,4,4,4,3
+item_111,G3,more,更多；更,Would you like some more soup?,4,4,4,4,4,4,3,3,4,4,3,4
+item_112,G3,sudden,突然的,The sudden rain stopped the game.,3,3,3,2,3,3,3,3,3,2,3,3
+item_113,G3,sour,酸的,The lemon tastes sour.,4,3,2,2,3,3,3,3,4,3,3,3
+item_114,G3,shock,震惊；电击,The news gave us a shock.,3,3,3,2,3,3,3,2,3,2,3,3
+item_115,G3,lab,实验室,We did the test in the lab.,3,3,3,3,3,3,3,3,3,3,4,3
+item_116,G3,bass,低音；鲈鱼,He plays the bass guitar.,3,3,4,3,4,3,4,4,4,4,4,3
+item_117,G3,bored,无聊的,The children looked bored.,4,3,3,3,4,4,3,4,4,3,4,4
+item_118,G3,extreme,极端的；极大的,The desert has extreme heat.,4,4,4,4,4,4,5,5,4,4,5,4
+item_119,G3,hood,兜帽；罩,She put up her hood.,5,5,4,4,4,4,4,4,4,4,5,5
+item_120,G3,account,账户；描述,I opened a bank account with my mother.,4,3,4,4,4,4,5,4,4,4,5,5
+item_121,G3,men,男人们,Two men repaired the road outside our school.,4,4,4,4,5,4,4,4,5,5,4,5
+item_122,G3,flip,翻转,Flip the card to see the answer.,3,2,3,3,4,4,4,4,3,3,3,3
+item_123,G3,method,方法,This is a simple method for saving water.,2,3,4,3,4,4,4,4,5,4,5,4
+item_124,G3,palm,手掌；棕榈树,A small bird sat on her palm.,3,3,3,3,3,3,4,4,3,3,3,3
+item_125,G3,woman,女人,A woman in a green coat opened the door.,3,3,4,4,4,4,4,3,4,4,4,4
+item_126,G3,lack,缺乏,The plants died from a lack of water.,4,4,3,4,3,3,4,4,4,3,4,4
+item_127,G4,freedom,自由,The bird enjoys its freedom in the sky.,4,3,3,3,4,3,4,3,4,4,3,3
+item_128,G4,fusion,融合,The music is a fusion of jazz and folk.,4,3,4,3,4,4,3,3,5,5,4,4
+item_129,G4,tempo,节奏,The music slowed its tempo.,3,3,2,2,3,3,2,2,2,3,2,3
+item_130,G4,stiff,僵硬的,My neck felt stiff after the trip.,4,4,3,3,3,3,4,3,4,3,4,4
+item_131,G4,stew,炖菜,The stew smells wonderful.,3,3,4,4,5,4,4,4,4,4,5,4
+item_132,G4,bleak,荒凉的；阴冷的,The beach looked bleak in winter.,4,3,3,3,3,3,3,3,3,4,3,3
+item_133,G4,wig,假发,The actor wore a gray wig.,2,3,3,3,3,3,3,3,3,3,3,3
+item_134,G4,hustle,忙碌；催促,The market is full of hustle.,3,3,2,1,2,2,3,3,2,2,3,3
+item_135,G4,bulletin,公告,The school posted a bulletin.,2,2,2,2,3,3,3,3,3,4,3,3
+item_136,G4,cite,引用,Please cite the source in your report.,4,4,4,4,3,4,5,5,5,5,5,5
+item_137,G4,stun,使震惊,The news can stun anyone.,5,5,3,3,4,4,4,3,4,4,4,3
+item_138,G4,mineral,矿物,Salt is a common mineral.,4,4,4,4,4,4,3,4,4,5,5,4
+item_139,G4,matte,哑光的,The photo has a matte finish.,4,5,4,4,4,4,4,4,4,4,5,4
+item_140,G4,hatch,孵化,The eggs will hatch in spring.,3,2,3,3,2,2,4,3,4,4,3,3
+item_141,G4,ginger,姜,Add a little ginger to the soup.,4,4,4,3,4,4,4,4,4,4,5,5
+item_142,G4,curt,简短的,His curt reply sounded rude.,2,2,3,3,4,4,3,3,3,3,3,3
+item_143,G4,saloon,酒吧；大厅,The old saloon is now a cafe.,3,3,4,3,3,3,3,3,3,3,3,3
+item_144,G4,chord,和弦,The song starts with a simple chord.,4,3,4,4,4,4,3,3,5,4,5,5
+item_145,G4,blogger,博主,The blogger writes about books.,4,3,3,3,4,4,4,3,3,3,3,3
+item_146,G4,throne,王座,The old king sat on the throne.,4,3,4,4,4,5,5,5,4,4,5,5
+item_147,G4,insane,疯狂的；极端的,The idea sounds insane but fun.,3,3,2,2,3,3,2,2,3,2,3,2
+item_148,G4,garner,获得,The film helped garner awards.,3,4,3,3,4,4,3,3,4,4,4,4
+item_149,G4,butcher,屠夫,The butcher cut the meat.,4,4,4,4,4,4,4,4,5,4,4,3
+item_150,G4,puzzle,谜题,We solved the puzzle together.,5,4,5,5,5,4,5,4,5,5,4,4
+item_151,G4,groove,凹槽,A groove runs along the board.,5,4,4,4,4,4,4,4,4,3,4,4
+item_152,G4,comrade,同志；伙伴,He greeted an old comrade.,4,3,4,3,5,4,4,3,5,4,4,4
+item_153,G4,monarch,君主,The monarch visited the town.,3,2,2,2,3,2,3,3,2,2,3,2
+item_154,G4,orphan,孤儿,The story follows a young orphan.,2,2,3,3,3,3,3,3,2,3,3,3
+item_155,G4,thrill,兴奋；使激动,The race gave me a thrill.,3,3,3,3,3,3,4,4,4,4,3,4
+item_156,G4,apex,顶点,The bird sat at the apex of the roof.,2,1,3,2,3,3,3,3,3,2,4,4
+item_157,G4,erase,擦除,Erase the wrong answer.,4,4,3,3,4,4,4,4,3,4,4,4
+item_158,G4,hamlet,小村庄,A small hamlet lies beyond the hill.,4,4,4,4,4,4,4,4,3,4,4,4
+item_159,G4,pitcher,投手；水壶,The pitcher threw a fast ball.,3,3,3,3,4,3,2,2,4,4,3,3
+item_160,G4,syrup,糖浆,She poured syrup on the pancakes.,4,4,4,4,4,4,4,5,5,5,4,5
+item_161,G4,mustard,芥末,He spread mustard on the bread.,2,2,3,3,4,3,2,2,3,3,3,4
+item_162,G4,elk,麋鹿,An elk stood at the edge of the woods.,3,3,3,3,4,4,3,3,4,4,4,4
+item_163,G4,pore,孔,A pore lets air pass through skin.,4,4,5,5,5,5,5,4,4,4,4,4
+item_164,G4,moat,护城河,A moat surrounds the old castle.,5,4,5,5,4,4,4,4,5,5,5,5
+item_165,G4,abyss,深渊,The boat floated over the dark abyss.,2,3,4,3,2,2,3,3,4,3,3,3
+item_166,G4,falcon,猎隼,A falcon flew over the ridge.,4,3,4,4,4,3,3,4,4,4,4,5
+item_167,G4,altitude,海拔；高度,The village sits at a high altitude.,3,3,3,3,3,3,3,3,3,3,4,3
+item_168,G4,stool,凳子,He sat on a wooden stool.,3,3,3,3,3,3,4,3,3,3,4,4
+item_169,G5,tendency,倾向,He has a tendency to hurry.,3,3,4,4,4,4,3,4,5,5,4,3
+item_170,G5,firmly,坚定地,He firmly held the rope.,4,4,4,4,4,4,4,4,4,3,5,4
+item_171,G5,frequent,频繁的,Frequent review improves memory.,4,4,3,3,4,3,3,3,3,3,4,4
+item_172,G5,reptile,爬行动物,A lizard is a small reptile.,4,4,4,4,4,4,4,4,4,4,4,4
+item_173,G5,confess,承认,He chose to confess his mistake.,3,3,3,4,3,3,3,3,3,3,4,4
+item_174,G5,propel,推进,The small motor can propel the boat upstream.,4,3,4,4,3,3,3,3,3,3,3,3
+item_175,G5,reliable,可靠的,He is a reliable teammate.,3,3,3,3,3,3,2,3,3,3,3,3
+item_176,G5,proceed,继续进行,Please proceed to the hall.,3,3,3,2,2,2,3,3,3,3,3,3
+item_177,G5,devout,虔诚的,The devout visitor bowed at the gate.,3,3,3,3,4,3,3,3,4,3,3,3
+item_178,G5,withdraw,撤回；取款,He chose to withdraw the claim.,3,3,3,3,3,2,3,3,3,3,4,4
+item_179,G5,abundant,丰富的,The hills have abundant water.,3,3,3,3,3,3,4,3,3,4,3,3
+item_180,G5,unfold,展开,The map began to unfold across the table.,4,4,4,4,4,4,4,4,4,4,3,4
+item_181,G5,devour,吞食；如饥似渴地读,The students devour every new science magazine.,4,4,4,4,4,4,4,4,4,4,4,4
+item_182,G5,undergo,经历,The town will undergo a change.,4,4,3,3,5,5,4,4,4,4,4,4
+item_183,G5,tragedy,悲剧,The play ends in tragedy.,3,3,3,3,3,3,4,4,5,5,4,3
+item_184,G5,mariner,水手,A mariner watched the stars for direction.,3,3,4,4,4,4,3,3,5,5,4,4
+item_185,G5,ester,酯,The lab produced a sweet-smelling ester.,3,3,3,3,3,3,4,3,4,3,3,3
+item_186,G5,basketball,篮球,They play basketball after school.,2,2,2,2,3,3,3,3,3,3,3,3
+item_187,G5,naughty,淘气的,The naughty cat stole a sock.,3,3,3,3,3,4,3,4,4,4,3,3
+item_188,G5,shaker,摇瓶；振动器,He used a salt shaker at dinner.,3,3,3,4,3,3,3,3,3,3,3,3
+item_189,G5,feminine,女性的,The room has a soft feminine touch.,3,3,3,4,4,5,3,3,5,5,4,4
+item_190,G5,inline,内置的；在线的,The manual shows an inline diagram.,3,3,3,3,3,3,3,3,4,3,3,3
+item_191,G5,bulky,笨重的,The bulky box barely fit through the door.,4,4,3,3,4,4,4,4,3,4,3,3
+item_192,G5,gathering,聚会,A family gathering is planned.,3,3,3,2,3,3,3,3,3,4,4,4
+item_193,G5,tasty,美味的,The soup smells tasty.,4,4,4,4,4,4,5,4,4,4,5,5
+item_194,G5,biology,生物学,Biology studies living things.,2,2,1,2,2,3,2,2,3,3,3,3
+item_195,G5,eggplant,茄子,She roasted eggplant with garlic.,4,4,4,4,5,4,4,4,5,4,5,4
+item_196,G5,bleed,流血,A small cut can bleed a little.,4,4,4,4,4,4,4,4,4,4,4,4
+item_197,G5,activity,活动,Reading is a quiet activity.,3,3,3,3,4,3,3,3,4,4,3,3
+item_198,G5,deport,驱逐出境,The court may deport the visitor after the hearing.,4,4,3,3,3,3,4,4,3,3,3,3
+item_199,G5,sublime,崇高的；绝妙的,The view from the ridge was sublime.,4,4,3,3,3,3,4,3,4,4,5,4
+item_200,G5,therefore,因此,"The road was closed; therefore, we walked.",4,3,3,3,4,3,3,3,3,4,4,4
+item_201,G5,racist,种族主义的,The school teaches students not to be racist.,4,4,4,4,4,4,3,3,4,4,4,3
+item_202,G5,prelude,前奏；序幕,A soft prelude opened the concert.,3,3,4,3,3,3,4,4,4,3,4,4
+item_203,G5,ivory,象牙,The museum displays an ivory carving.,4,4,4,4,5,5,4,4,4,4,4,4
+item_204,G5,fatty,脂肪多的,The doctor warned about fatty meals.,3,4,3,3,3,3,3,3,4,4,4,4
+item_205,G5,toggle,切换,Press the key to toggle between two views.,4,3,4,4,4,5,4,4,4,4,4,4
+item_206,G5,nurture,培养；养育,Good teachers nurture curious minds.,3,3,3,3,3,4,4,4,4,4,4,4
+item_207,G5,dossier,档案,The lawyer reviewed the thick dossier.,3,2,3,3,4,4,2,3,4,3,4,4
+item_208,G5,tension,紧张,The room was full of tension.,4,4,4,4,4,4,4,4,4,4,4,4
+item_209,G5,cherish,珍视,I cherish the letters my grandfather wrote.,4,4,5,4,5,5,5,4,5,5,5,5
+item_210,G5,cavalry,骑兵,The museum shows a cavalry flag.,3,2,2,2,3,2,3,3,2,3,3,3
+item_211,G6,translation,翻译,The translation keeps the original rhythm.,3,3,5,4,4,4,4,3,5,4,4,4
+item_212,G6,educational,教育的,The game has a simple educational purpose.,3,2,3,2,3,3,2,2,3,3,3,3
+item_213,G6,representation,代表；表现,The chart gives a clear representation of the data.,3,3,4,3,3,3,2,2,4,3,3,3
+item_214,G6,reputation,声誉,The bakery has a reputation for fresh bread.,5,4,4,4,4,4,3,3,3,3,4,4
+item_215,G6,hilarious,非常滑稽的,The mime's act was hilarious and gentle.,4,4,3,3,3,3,3,3,4,3,4,4
+item_216,G6,investigate,调查,The team will investigate the sudden power loss.,1,2,2,3,3,2,2,2,2,2,3,3
+item_217,G6,terrorist,恐怖分子,The police stopped a terrorist plot before it began.,3,3,3,3,2,3,3,3,3,3,3,4
+item_218,G6,differently,不同地,Each student approached the problem differently.,5,4,4,4,4,4,4,4,4,4,4,5
+item_219,G6,competitive,竞争的,The market is competitive but fair.,4,4,4,3,4,4,3,3,3,4,4,4
+item_220,G6,spiritual,精神的,The song expresses a deep spiritual feeling.,3,3,3,3,4,3,3,2,4,4,4,3
+item_221,G6,controversial,有争议的,The controversial statue sparked a long debate.,3,2,3,3,3,4,2,1,3,2,3,3
+item_222,G6,distributed,分布的,The map shows how rainfall is distributed.,3,4,3,4,3,3,3,3,3,3,4,4
+item_223,G6,expression,表达；表情,Her calm expression hid her surprise.,3,3,3,2,3,2,2,2,2,2,3,2
+item_224,G6,regulation,规定,The new regulation limits noise after dark.,2,1,2,2,2,2,2,1,3,2,3,3
+item_225,G6,impressive,令人印象深刻的,The choir gave an impressive performance.,4,4,3,3,3,4,3,3,3,3,3,3
+item_226,G6,originally,最初,The hall was originally a train station.,3,3,2,2,3,3,2,2,3,3,3,2
+item_227,G6,delicious,美味的,The soup tasted delicious after the cold walk.,4,4,3,4,4,4,3,3,4,3,4,3
+item_228,G6,incredible,难以置信的,The view from the top was incredible.,2,2,3,3,2,3,2,2,3,3,3,3
+item_229,G6,appreciate,欣赏；感激,I appreciate your patience during the review.,4,3,3,3,3,3,3,3,3,3,4,4
+item_230,G6,partnership,伙伴关系,The school formed a partnership with a museum.,4,4,4,4,5,5,4,4,4,4,4,4
+item_231,G6,ridiculous,荒谬的,The price seemed ridiculous for a simple cup.,4,4,4,3,3,3,3,3,3,3,4,3
+item_232,G6,definition,定义,The dictionary gives a clear definition.,3,3,4,4,5,4,3,3,3,3,4,4
+item_233,G6,constitution,宪法；构成,The class studied how a constitution limits power.,3,2,3,4,3,3,3,3,3,3,4,3
+item_234,G6,industrial,工业的,The city began as an industrial center.,3,3,4,3,3,3,3,2,3,3,3,3
+item_235,G6,associate,联系；同事,People associate this scent with summer.,5,5,3,4,4,4,4,5,3,4,4,4
+item_236,G6,impression,印象,The quiet street left a lasting impression.,3,3,3,3,3,3,2,2,3,3,4,4
+item_237,G6,establishment,建立；机构,The establishment of the park took ten years.,3,3,4,4,3,3,3,3,3,3,4,3
+item_238,G6,communication,交流；通信,Clear communication prevents many mistakes.,3,3,3,3,3,3,3,3,3,3,4,4
+item_239,G6,consumption,消费；消耗,Water consumption drops when taps are fixed.,4,4,4,4,5,5,4,4,4,4,5,4
+item_240,G6,efficiency,效率,Better insulation improves energy efficiency.,3,3,3,4,3,3,3,3,5,5,4,4
+item_241,G6,regularly,定期地,Volunteers regularly check the trail markers.,5,5,4,4,5,4,4,4,5,4,4,4
+item_242,G6,architecture,建筑；架构,The city is known for its stone architecture.,2,3,3,3,3,3,2,3,3,2,3,2
+item_243,G6,construction,建设；施工,The construction of the bridge ends in May.,4,3,4,4,4,4,4,3,4,5,5,4
+item_244,G6,approximately,大约,The walk takes approximately forty minutes.,3,3,2,2,3,3,3,3,3,4,4,4
+item_245,G6,destination,目的地,The island is a popular destination in summer.,3,3,3,3,3,3,3,3,4,4,3,3
+item_246,G6,specifically,具体地,The manual specifically warns against overloading the plug.,3,3,4,3,3,4,3,3,3,3,4,3
+item_247,G6,opposition,反对；对立,The plan met little opposition from residents.,4,4,3,4,4,5,3,3,5,4,4,4
+item_248,G6,nevertheless,尽管如此,"The task was difficult; nevertheless, they completed it.",3,3,3,3,3,3,2,2,3,3,3,3
+item_249,G6,celebration,庆祝,The festival ended with a quiet celebration.,3,3,4,3,3,3,3,2,3,4,4,4
+item_250,G6,representative,代表,A student representative joined the meeting.,3,3,3,3,4,4,3,3,3,3,3,3
+item_251,G6,automatic,自动的,The gate has an automatic closing system.,4,4,3,4,4,3,3,3,3,3,4,4
+item_252,G6,distribution,分布；分配,The map shows the distribution of rainfall.,4,5,4,4,4,4,4,4,5,4,4,4
+item_253,G7,thoroughly,彻底地,Wash the vegetables thoroughly before cooking.,4,4,4,3,4,4,3,3,4,4,4,4
+item_254,G7,temporarily,暂时地,The road is temporarily closed for repairs.,4,4,4,3,4,4,3,4,4,4,5,4
+item_255,G7,convenience,便利,Online booking adds convenience for families.,2,2,2,2,3,3,2,2,3,3,2,3
+item_256,G7,preservation,保护,The trust works on the preservation of old trees.,3,3,5,5,4,4,4,4,5,5,4,4
+item_257,G7,importantly,重要的是,"More importantly, the plan must be affordable.",3,3,3,3,4,3,3,3,3,3,4,4
+item_258,G7,aggression,攻击性,The coach warned against verbal aggression.,5,5,5,5,4,4,5,4,4,5,5,5
+item_259,G7,inevitable,不可避免的,Some change is inevitable in any growing city.,5,4,4,4,4,4,3,3,4,4,4,4
+item_260,G7,satisfaction,满意,The survey measures student satisfaction.,3,3,3,3,4,3,3,3,4,3,4,3
+item_261,G7,sincerely,真诚地,She apologized sincerely for the delay.,4,4,4,3,4,4,4,4,4,3,5,5
+item_262,G7,certification,认证,The forest received certification for careful management.,2,2,3,3,4,4,3,3,4,4,3,3
+item_263,G7,theoretical,理论的,The lesson balances theoretical and practical work.,4,4,4,4,4,3,4,4,4,4,4,4
+item_264,G7,horizontal,水平的,A horizontal line divides the chart.,3,3,3,3,3,3,3,3,2,2,3,2
+item_265,G7,significance,意义；重要性,The discovery has great significance for historians.,5,5,4,4,5,5,4,4,4,5,5,5
+item_266,G7,progression,进展,A clear progression appears across the three levels.,3,3,4,3,4,4,3,3,4,4,3,3
+item_267,G7,conviction,信念；定罪,She spoke with deep conviction about education.,3,3,3,3,3,3,3,2,2,2,3,3
+item_268,G7,unbelievable,难以置信的,The speed of the train was unbelievable.,3,3,3,3,2,3,2,2,4,3,3,3
+item_269,G7,permanently,永久地,The trail is permanently closed after the landslide.,4,3,3,3,3,3,2,2,3,3,3,4
+item_270,G7,correspondent,记者；通信者,A foreign correspondent reported from the port.,3,3,4,3,3,4,3,3,4,3,3,3
+item_271,G7,continually,不断地,The staff continually review safety rules.,4,4,4,4,5,5,4,4,4,4,4,4
+item_272,G7,prestigious,有声望的,The prestigious award honors young scientists.,2,2,3,2,3,2,3,3,3,3,2,3
+item_273,G7,technological,技术的,Technological change reshapes the workplace.,4,4,3,3,3,3,2,2,3,3,4,3
+item_274,G7,attachment,附件；依恋,Please open the attachment before the meeting.,2,2,3,3,3,3,3,3,4,4,3,2
+item_275,G7,excitement,兴奋,The children watched the launch with excitement.,4,4,4,4,4,4,4,3,3,3,5,4
+item_276,G7,confidential,机密的,All survey answers remain confidential.,4,4,2,3,3,4,3,3,4,4,4,4
+item_277,G7,distracted,分心的,He felt distracted by the constant noise.,3,3,3,3,3,3,3,3,4,3,4,4
+item_278,G7,acceptance,接受,Her idea gained acceptance after the trial.,2,3,3,2,3,3,3,3,4,4,3,3
+item_279,G7,installation,安装；装置,The installation of the new lights took a day.,4,4,4,4,5,4,4,4,5,5,5,5
+item_280,G7,coordinator,协调员,The coordinator scheduled the school visits.,3,2,2,2,3,3,2,2,3,3,3,3
+item_281,G7,invitation,邀请,The invitation lists the time and place.,3,2,3,3,3,3,2,3,3,3,3,3
+item_282,G7,determination,决心,His determination carried him through the project.,3,3,3,3,3,3,2,2,3,2,3,3
+item_283,G7,injection,注射,The nurse prepared a small injection.,3,3,2,2,3,3,3,2,3,3,3,3
+item_284,G7,frustration,挫折,The delay caused visible frustration.,4,4,4,4,4,4,4,4,4,5,4,4
+item_285,G7,governance,治理,Good governance requires clear records.,3,2,3,3,3,3,3,2,2,2,2,2
+item_286,G7,credibility,可信度,The source's credibility depends on evidence.,5,5,5,5,5,5,4,4,4,4,5,5
+item_287,G7,meditation,冥想,Daily meditation helped him focus.,3,3,3,2,3,3,2,2,2,3,4,3
+item_288,G7,threatening,威胁的,Dark clouds looked threatening over the bay.,4,5,3,3,4,4,3,3,4,4,4,4
+item_289,G7,merchandise,商品,The shop returns damaged merchandise.,4,4,3,3,4,5,3,3,5,5,4,5
+item_290,G7,traditionally,传统上,The village traditionally celebrates the harvest.,3,2,2,3,4,3,2,1,3,3,3,4
+item_291,G7,wilderness,荒野,The wilderness park protects rare birds.,2,2,2,2,3,2,2,2,3,3,3,3
+item_292,G7,politically,政治上,The issue is politically sensitive but important.,4,4,5,5,4,4,4,3,4,4,5,4
+item_293,G7,reportedly,据报道,The site was reportedly closed for repairs.,3,3,3,3,3,4,3,3,3,3,3,3
+item_294,G7,identification,识别；身份证明,The guide requires identification before entry.,4,4,3,3,4,4,4,3,4,4,4,4
+item_295,G5,reference,参考；提及,The book is a useful reference for teachers.,4,4,3,4,4,3,4,4,4,4,4,4
+item_296,G4,detect,察觉；发现,The sensor can detect smoke in the hall.,5,4,4,3,4,4,5,5,5,5,5,4
+item_297,G5,enclave,飞地；聚居区,The quiet enclave lies inside the busy city.,3,3,3,3,2,3,2,2,3,3,2,2
+item_298,G5,taunt,嘲弄,The boys began to taunt the new student.,3,3,3,3,4,3,4,3,3,3,4,4
+item_299,G5,temperature,温度,The temperature dropped after sunset.,5,4,3,4,5,5,4,4,5,5,5,4
+item_300,G5,stutter,结巴,He began to stutter when he felt nervous.,3,2,3,3,4,3,4,3,3,3,4,3

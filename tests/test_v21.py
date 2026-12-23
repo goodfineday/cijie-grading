@@ -27,7 +27,7 @@ class TestCoreContentV116(unittest.TestCase):
         self.assertEqual(len(g1), 400)
         missing = sorted(w for w in g1 if core_for_word(w) is None)
         self.assertEqual(missing, [])
-        self.assertEqual(len(CORE_ENTRIES), 6435)
+        self.assertEqual(len(CORE_ENTRIES), 7240)
         g2 = {r["word"] for r in rows if r["grade_band"] == "G2"}
         self.assertGreaterEqual(len(g2), 250)
         self.assertEqual(sorted(w for w in g2 if core_for_word(w) is None), [])
@@ -160,3 +160,4 @@ class TestExternalCriterionV116(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

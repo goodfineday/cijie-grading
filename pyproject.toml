@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cijie-grading"
-version = "1.23.0"
-description = "词阶 CiJie：六维六阶词汇难度分级算法（GAI-1.2 学段对齐、儿童适龄语义场、绝对难度层、内容敏感最低学段地板、原创分级短文/对话/听力脚本、6,435 条原创核心释义/例句、112 条义项、180 条短语、15,753 词原创分级词库）"
+version = "1.24.0"
+description = "词阶 CiJie：六维六阶词汇难度分级算法（GAI-1.2 学段对齐、儿童适龄语义场、绝对难度层、内容敏感最低学段地板、原创分级短文/对话/听力脚本、7,240 条原创核心释义/例句、112 条义项、180 条短语、15,753 词原创分级词库）"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -32,4 +32,5 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 cijie = ["data/*.tsv"]
+
 

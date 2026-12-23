@@ -1,0 +1,88 @@
+{
+  "framework": "AI-Human-Study-2.0",
+  "disclaimer": "全部评分者与被试均为 AI/随机模拟，不是真人研究；不得用于宣称真人验证、外部效度或商业背书。",
+  "teacher_blind_6dim": {
+    "protocol": "2 名 AI 模拟教师 × 300 条匿名条目 × 6 维 rubric（1–5 分），双盲",
+    "n_items": 300,
+    "n_raters": 2,
+    "dimensions": {
+      "semantic": {
+        "krippendorff_alpha_ordinal": 0.798,
+        "icc_2_1": 0.7976,
+        "exact_agreement": 0.7233,
+        "adjacent_agreement": 1.0,
+        "mean_r1": 3.473,
+        "mean_r2": 3.31
+      },
+      "collocation": {
+        "krippendorff_alpha_ordinal": 0.7657,
+        "icc_2_1": 0.7773,
+        "exact_agreement": 0.73,
+        "adjacent_agreement": 1.0,
+        "mean_r1": 3.397,
+        "mean_r2": 3.32
+      },
+      "grammar": {
+        "krippendorff_alpha_ordinal": 0.7903,
+        "icc_2_1": 0.7928,
+        "exact_agreement": 0.74,
+        "adjacent_agreement": 1.0,
+        "mean_r1": 3.583,
+        "mean_r2": 3.51
+      },
+      "grade_fit": {
+        "krippendorff_alpha_ordinal": 0.8098,
+        "icc_2_1": 0.8022,
+        "exact_agreement": 0.7467,
+        "adjacent_agreement": 1.0,
+        "mean_r1": 3.413,
+        "mean_r2": 3.293
+      },
+      "neutrality": {
+        "krippendorff_alpha_ordinal": 0.7872,
+        "icc_2_1": 0.7905,
+        "exact_agreement": 0.73,
+        "adjacent_agreement": 1.0,
+        "mean_r1": 3.667,
+        "mean_r2": 3.583
+      },
+      "ip_safety": {
+        "krippendorff_alpha_ordinal": 0.7727,
+        "icc_2_1": 0.751,
+        "exact_agreement": 0.72,
+        "adjacent_agreement": 1.0,
+        "mean_r1": 3.767,
+        "mean_r2": 3.647
+      }
+    },
+    "overall": {
+      "krippendorff_alpha_interval": 0.93,
+      "icc_2_1": 0.9305,
+      "mean_r1": 3.55,
+      "mean_r2": 3.444
+    },
+    "lowest_dimensions": [
+      "ip_safety",
+      "collocation"
+    ],
+    "synthetic": true
+  },
+  "retest_class_4week": {
+    "protocol": "1 个 AI 模拟班（45 人）× 200 词、间隔 4 周、无干预重测、单维 1PL",
+    "n_students": 45,
+    "n_words": 200,
+    "interval_weeks": 4,
+    "total_score_pearson": 0.9566,
+    "total_score_icc_2_1": 0.957,
+    "sem_total_score": 7.16,
+    "item_p_pearson": 0.8938,
+    "mean_abs_item_p_change": 0.0727,
+    "synthetic": true
+  },
+  "real_replication_protocol": {
+    "teacher_blind": "2 名真实英语教师，独立盲评 300 条，6 维 1–5 分；先培训 rubric，再算 α/ICC；目标 α≥0.70。",
+    "retest": "1 个真实班级（≥40 人），200 词前后测间隔 4 周，无干预；匿名编号，目标 ICC≥0.75。",
+    "ethics": "取得监护人与学生同意；只保存匿名编号；不收集姓名、手机号等可识别信息。",
+    "analysis": "沿用本脚本的 IRR 与 ICC 函数，替换输入 CSV 即可复算。"
+  }
+}

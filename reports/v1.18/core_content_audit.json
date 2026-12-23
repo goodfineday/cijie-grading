@@ -1,14 +1,14 @@
 {
-  "n_entries": 6435,
-  "n_unique": 6435,
+  "n_entries": 7240,
+  "n_unique": 7240,
   "grade_counts": {
     "G1": 400,
     "G3": 1864,
     "G2": 292,
     "G4": 1864,
-    "G5": 1665,
-    "G6": 200,
-    "G7": 150
+    "G5": 2220,
+    "G6": 300,
+    "G7": 300
   },
   "issue_counts": {},
   "issues": [],
@@ -467,6 +467,16 @@
       "word": "terrorist",
       "type": "flagged_headword_in_core",
       "detail": "high"
+    },
+    {
+      "word": "gambler",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "illegally",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
     }
   ],
   "ok": true,

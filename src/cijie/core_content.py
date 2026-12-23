@@ -207,6 +207,11 @@ from .core_content_g5_v123b import CORE_G5_V123B_ENTRIES
 from .core_content_g5_v123c import CORE_G5_V123C_ENTRIES
 from .core_content_g6_v123a import CORE_G6_V123A_ENTRIES
 from .core_content_g7_v123a import CORE_G7_V123A_ENTRIES
+from .core_content_g5_v124a import CORE_G5_V124A_ENTRIES
+from .core_content_g5_v124b import CORE_G5_V124B_ENTRIES
+from .core_content_g5_v124c import CORE_G5_V124C_ENTRIES
+from .core_content_g6_v124a import CORE_G6_V124A_ENTRIES
+from .core_content_g7_v124a import CORE_G7_V124A_ENTRIES
 from .core_content_v119 import CORE_V119_ENTRIES
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
@@ -325,6 +330,9 @@ for _entries, _grade in (
     (CORE_G5_V123A_ENTRIES, "G5"), (CORE_G5_V123B_ENTRIES, "G5"),
     (CORE_G5_V123C_ENTRIES, "G5"), (CORE_G6_V123A_ENTRIES, "G6"),
     (CORE_G7_V123A_ENTRIES, "G7"),
+    (CORE_G5_V124A_ENTRIES, "G5"), (CORE_G5_V124B_ENTRIES, "G5"),
+    (CORE_G5_V124C_ENTRIES, "G5"), (CORE_G6_V124A_ENTRIES, "G6"),
+    (CORE_G7_V124A_ENTRIES, "G7"),
 ):
     for _w, _meaning, _example in _entries:
         if _w not in _existing_words:

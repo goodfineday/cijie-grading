@@ -109,3 +109,11 @@ python -m cijie license-audit data/cijie_lexicon.tsv --json
 - **AI 模拟真人验证**：`reports/v1.18/ai_human_sim_v123.json` 的教师盲评、4 周重测、2PL、MH-DIF 全部为合成数据（`synthetic=true`），不是真人研究，不得用于对外宣称真人验证。
 - **IP 材料包**：`docs/IP_FILING_PACK_v1.23.md` 仅准备软著/商标/律师复核清单，**未提交、未注册、未审核**。
 
+
+## 11. v1.24 新增声明
+
+- **原创内容 7,240 条**：新增 G5 555 条（G5 2,220/2,773，80.06%）、G6 100 条（G6 300/3,431，8.74%）、G7 150 条（G7 300/5,129，5.85%）；`audit_core_content.py` 7,240 条 0 问题。G6/G7 仍为稀疏覆盖（各 300 条），未宣称覆盖完成。
+- **AI 模拟真人研究 v2**：`reports/v1.18/ai_human_study_v124.json` 的六维盲评与班级重测全部为合成数据（`synthetic=true`），不是真人研究；报告同时给出真人复现协议。
+- **自有语料更新**：用 7,240 条原创内容重建为 59,771 词次、9,357 词形、覆盖词库 47.38%；`scripts/own_corpus_gate.py` 检查 `passed=false`，主词库 `zipf` 仍沿用原来源，wordfreq 数据许可待复核。
+- **算法冻结**：CGF-1.4 继续为正式算法；CGF-1.5 仍为影子研究工具，未切换。
+- **IP 状态**：软著、商标、律师复核均未提交；`docs/IP_FILING_PACK_v1.23.md` 可沿用并更新版本号，不构成法律意见。

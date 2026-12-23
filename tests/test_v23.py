@@ -20,7 +20,7 @@ def _lexicon_rows():
 
 class V120Test(unittest.TestCase):
     def test_core_entries_extended_to_1595(self):
-        self.assertEqual(len(CORE_ENTRIES), 6435)
+        self.assertEqual(len(CORE_ENTRIES), 7240)
 
     def test_g1_g2_full_core_coverage(self):
         rows = _lexicon_rows()
@@ -55,3 +55,4 @@ class V120Test(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

@@ -1,0 +1,37 @@
+{
+  "framework": "OwnCorpusGate-1.0",
+  "thresholds": {
+    "total_tokens": 10000000,
+    "n_types": 100000,
+    "lexicon_coverage_ratio": 0.95
+  },
+  "minimum_usable": {
+    "total_tokens": 1000000,
+    "n_types": 30000,
+    "lexicon_coverage_ratio": 0.8
+  },
+  "checks": {
+    "total_tokens": {
+      "value": 59771,
+      "target": 10000000,
+      "ok": false,
+      "gap": 9940229.0
+    },
+    "n_types": {
+      "value": 9357,
+      "target": 100000,
+      "ok": false,
+      "gap": 90643.0
+    },
+    "lexicon_coverage_ratio": {
+      "value": 0.4738,
+      "target": 0.95,
+      "ok": false,
+      "gap": 0.48
+    }
+  },
+  "passed": false,
+  "minimum_usable_met": false,
+  "can_replace_external_frequency": false,
+  "decision": "继续保留外部频率并标注来源；自有语料仅作研究/对照，不得宣称完全脱离外部数据"
+}
