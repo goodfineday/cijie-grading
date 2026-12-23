@@ -20,7 +20,7 @@
 | 审计 | `own_default_v131.json`、`core_content_audit.json`、`license_audit_v131.json` |
 | 测试 | **235 项全部通过**（新增 `tests/test_v34.py` 7 项，旧测试同步版本/规模断言） |
 | 发行包 | `dist/cijie_grading-1.31.0-py3-none-any.whl`（1,671,092 B）、`dist/cijie_grading-1.31.0.tar.gz`（1,653,396 B） |
-| GitHub | `main` 新 tip `a5c7736890c596025a65cde26082210f5b939486`；29 个原 tag + v1.31.0 已重建指向重写后提交；旧 Release（<v1.30）40 个资产已下架；v1.31.0 Release ID `494709835`，2 个资产已上传 |
+| GitHub | `main` 最终 tip `c1f696c131b13cd1e1228ea38a4d4452dea1449a`（42 个代码/数据提交重建 tip `a5c7736890…` + 文档收尾提交）；29 个原 tag + v1.31.0 已重建指向重写后提交；旧 Release（<v1.30）40 个资产已下架；v1.31.0 Release ID `494709835`，2 个资产已上传 |
 
 ## 历史清理（详见 `docs/HISTORY_PURGE_v1.31.md`）
 

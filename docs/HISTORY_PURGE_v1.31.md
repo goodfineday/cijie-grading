@@ -11,7 +11,7 @@
    清空 `refs/original`、过期 reflog 并 `git gc --prune=now --aggressive` 后，本地对象库只剩 **1 个** `data/cijie_lexicon.tsv` blob（当前 15,753 词干净版，57 列含 `zipf_source`），`.git` 体积由 29.6 MB 降到 5.5 MB。
 3. **恢复干净数据**：在重写后的末尾补一个提交，只加入当前干净词库 `data/cijie_lexicon.tsv` 与 `src/cijie/data/cijie_lexicon.tsv`（SHA-256 相同）。因此 v1.31.0 及以后提交包含干净词库，v1.30 及更早 tag 只保留代码与文档、**不含任何词库数据 blob**。
 4. **推送与远端重写**：本地 `git push --force` 被网络重置，改用 GitHub Git Data API 逐提交上传树对象（blob 按内容 SHA 复用）。
-   - 远端 `main` 新 tip：`a5c7736890c596025a65cde26082210f5b939486`（42 个提交；文件树 532 个文件，与本地一致）。
+   - 远端 `main` 重写后干净树 tip：`a5c7736890c596025a65cde26082210f5b939486`（42 个提交；文件树 532 个文件，与本地一致）；文档收尾提交后最终 tip 为 `c1f696c131b13cd1e1228ea38a4d4452dea1449a`。
    - 本地 HEAD：`fdb8100239e8d89b27562bd437548f407f9b7925`（与远端 tip 内容树相同，提交 SHA 因 API 重建而不同；本地 `origin/main` 与远端不同步时以 GitHub 为准）。
    - 29 个本地 tag + v1.31.0 tag 共 **30 个标签**已重建并指向重写后的提交；v1.30.0 及更早 tag 的树不含词库 blob。
 5. **旧 Release 资产**：删除 **< v1.30.0 的 20 个 Release 的 40 个资产**（v1.27–v1.29 旧 wheel/tar.gz 均含旧词库；更早版本同理），保留 Release 记录；仅保留：
