@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.22.0] — 2026-12-23
+
+### 词族口径、G4 全量原创、G5 高频、元数据补强与效度诊断
+
+- **词条/词族结构层**：新增 `src/cijie/entry_structure.py` 与词库列 `entry_type / word_family_id / family_method / family_size`；15,753 个词条归并为 13,482 个保守词族（base 13,200 / derived 2,324 / inflected 139 / proper_name 85 / abbreviation 5）；`lemma` 链接由 31 扩至 160。
+- **原创内容扩至 5,424 条（+2,124）**：新增 `core_content_g4_v122a–e.py`（G4 剩余 1,324 条，G4 1,864/1,864 全覆盖）与 `core_content_g5_v122a–d.py`（G5 高频 800 条，G5 1,004/2,773，36.2%）。`audit_core_content.py` 5,424 条 0 问题。G6/G7 仍无原创释义，未宣称全库覆盖。
+- **可审计元数据**：新增 `src/cijie/metadata_v122.py`，输出 `register_est/register_method/register_conf`、`themes/theme_method`、`opacity_est/opacity_method`；`register_est` 与 `opacity_est` 覆盖 100%，top 5,000 的 `themes` 非 general 39.0%；估计值不进入 CGF-1.4 校准，不覆盖原 `register/opacity`。
+- **效度与算法诊断**：新增 `scripts/validity_v122.py`、`docs/ALGORITHM_DIAGNOSTICS_v1.22.md`；诊断锚点 150 词：VIF <5，P–O 0.849、C–X 0.822；消融 C −0.333 / X −0.207 / F −0.120，M 无增量；原始概率 ECE 0.180 → 校准 0.074；CJI vs zipf −0.666；外部 L2 AoA n=1,743，Spearman ≈0.47，G4/G5 轻微倒挂 0.12 年。
+- **许可与边界**：新增 `docs/IP_AND_LICENSING_v1.22.md`、`docs/CEFR_CSE_CROSSWALK.md`、`docs/CONTENT_PROVENANCE_LOG.md`；修正 wordfreq 许可表述（代码 Apache-2.0，数据含 CC BY-SA 4.0 来源）；`build_lexicon.py` 新增 `--zipf-map` 支持自有语料词频。
+- **测试与验证**：195 项通过；`tests/test_v25.py` 覆盖词族、元数据、G4/G5 覆盖与版本；AI 模拟教师盲评 α=0.8457 / ICC=0.8828 / 相邻命中 97.14%，儿童适龄 4.524 / 97.11%，Rasch vs CJI 0.9485（合成预验证，不是真人数据）。
+
 ## [1.21.0] — 2026-12-23
 
 ### 词性根治、G3 全量内容、义项/短语与屈折词族

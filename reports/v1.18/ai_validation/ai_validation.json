@@ -127,10 +127,10 @@
     "ai_validation.json"
   ],
   "content_seed": {
-    "core_entries": 3300,
-    "core_in_lexicon": 3300,
+    "core_entries": 5424,
+    "core_in_lexicon": 5424,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.2095,
+    "coverage_ratio": 0.3443,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
     "sense_entries": 112,
     "phrase_entries": 180

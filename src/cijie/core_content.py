@@ -193,6 +193,15 @@ from .core_content_g4_v121b import CORE_G4_V121B_ENTRIES
 from .core_content_g5_v121 import CORE_G5_V121_ENTRIES
 from .core_content_g5_v121b import CORE_G5_V121B_ENTRIES
 from .core_content_g2_v121 import CORE_G2_V121_ENTRIES
+from .core_content_g4_v122a import CORE_G4_V122A_ENTRIES
+from .core_content_g4_v122b import CORE_G4_V122B_ENTRIES
+from .core_content_g4_v122c import CORE_G4_V122C_ENTRIES
+from .core_content_g4_v122d import CORE_G4_V122D_ENTRIES
+from .core_content_g4_v122e import CORE_G4_V122E_ENTRIES
+from .core_content_g5_v122a import CORE_G5_V122A_ENTRIES
+from .core_content_g5_v122b import CORE_G5_V122B_ENTRIES
+from .core_content_g5_v122c import CORE_G5_V122C_ENTRIES
+from .core_content_g5_v122d import CORE_G5_V122D_ENTRIES
 from .core_content_v119 import CORE_V119_ENTRIES
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
@@ -276,6 +285,39 @@ for _entries in (
             _existing_words.add(_w)
 
 for _entries, _grade in ((CORE_G2_V121_ENTRIES, "G2"), (CORE_G4_V121_ENTRIES, "G4"), (CORE_G4_V121B_ENTRIES, "G4"), (CORE_G5_V121_ENTRIES, "G5"), (CORE_G5_V121B_ENTRIES, "G5")):
+    for _w, _meaning, _example in _entries:
+        if _w not in _existing_words:
+            CORE_ENTRIES.append(
+                {
+                    "word": _w,
+                    "meaning_zh": _meaning,
+                    "example_original": _example,
+                    "grade_band": _grade,
+                }
+            )
+            _existing_words.add(_w)
+
+for _entries, _grade in (
+    (CORE_G4_V122A_ENTRIES, "G4"), (CORE_G4_V122B_ENTRIES, "G4"),
+    (CORE_G4_V122C_ENTRIES, "G4"), (CORE_G4_V122D_ENTRIES, "G4"),
+    (CORE_G4_V122E_ENTRIES, "G4"),
+):
+    for _w, _meaning, _example in _entries:
+        if _w not in _existing_words:
+            CORE_ENTRIES.append(
+                {
+                    "word": _w,
+                    "meaning_zh": _meaning,
+                    "example_original": _example,
+                    "grade_band": _grade,
+                }
+            )
+            _existing_words.add(_w)
+
+for _entries, _grade in (
+    (CORE_G5_V122A_ENTRIES, "G5"), (CORE_G5_V122B_ENTRIES, "G5"),
+    (CORE_G5_V122C_ENTRIES, "G5"), (CORE_G5_V122D_ENTRIES, "G5"),
+):
     for _w, _meaning, _example in _entries:
         if _w not in _existing_words:
             CORE_ENTRIES.append(

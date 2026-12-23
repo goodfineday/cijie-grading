@@ -28,6 +28,8 @@ from pathlib import Path
 from cijie import __algorithm_version__
 from cijie.autolabel import auto_annotate
 from cijie.grade_alignment import enrich_rows as enrich_grade_rows
+from cijie.entry_structure import structure_summary
+from cijie.metadata_v122 import metadata_summary
 from cijie.grade_alignment import grade_summary
 from cijie.provenance import CONTENT_LICENSE
 from cijie.semantics_extra import CURATED_WORDS
@@ -87,6 +89,17 @@ COLUMNS = [
     "child_tier",
     "child_score",
     "child_reasons",
+    "entry_type",
+    "word_family_id",
+    "family_method",
+    "family_size",
+    "register_est",
+    "register_method",
+    "register_conf",
+    "themes",
+    "theme_method",
+    "opacity_est",
+    "opacity_method",
 ]
 
 
@@ -112,16 +125,37 @@ def load_candidates(src_dir: Path) -> tuple[list[str], int]:
     return words, duplicates
 
 
+def _load_zipf_map(path: Path | None) -> dict[str, float]:
+    if path is None:
+        return {}
+    out: dict[str, float] = {}
+    with path.open("r", encoding="utf-8-sig", newline="") as fh:
+        sample = fh.read(2048)
+        fh.seek(0)
+        delim = "\t" if "\t" in sample.splitlines()[0] else ","
+        for row in csv.DictReader(fh, delimiter=delim):
+            w = str(row.get("word", "")).strip().lower()
+            z = row.get("zipf", "")
+            if w and str(z).strip() != "":
+                out[w] = float(z)
+    return out
+
+
 def build_lexicon(
     words: list[str],
     *,
     samples: int,
     seed: int,
+    zipf_map: dict[str, float] | None = None,
 ) -> tuple[list[dict[str, str]], dict]:
+    zipf_map = zipf_map or {}
     try:
         from wordfreq import zipf_frequency
     except Exception as exc:  # pragma: no cover
-        raise RuntimeError("构建词库需要 wordfreq==3.1.1") from exc
+        if not zipf_map:
+            raise RuntimeError("构建词库需要 wordfreq==3.1.1，或通过 --zipf-map 提供自有语料词频") from exc
+        def zipf_frequency(_w: str, _lang: str = "en") -> float:
+            return 0.0
     try:
         import eng_to_ipa
     except Exception as exc:  # pragma: no cover
@@ -247,7 +281,7 @@ def build_lexicon(
     evidence_values: list[float] = []
 
     for word in words:
-        zipf = float(zipf_frequency(word, "en"))
+        zipf = float(zipf_map.get(word, zipf_frequency(word, "en")))
         ipa_source = ""
         if word in MANUAL_IPA_OVERRIDES:
             ipa = MANUAL_IPA_OVERRIDES[word]
@@ -377,6 +411,11 @@ def build_lexicon(
         "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
         "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use Misaki English lexicon (Apache-2.0, build-time only) marked misaki_lexicon_ipa, with project-owned spelling-variant/compound rules (cijie_morph_ipa) and a small hand-written fallback table (cijie_rule_ipa); no eSpeak dependency. See docs/LEXICON.md",
         "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
+        "zipf_source": (
+            "own_corpus_zipf_map (CSV/TSV: word,zipf)"
+            if zipf_map
+            else "wordfreq 3.1.1 derived estimate; wordfreq code is Apache-2.0 but its bundled data includes CC BY-SA 4.0 sources, so commercial distribution should either complete a license review or pass --zipf-map with own-corpus frequencies"
+        ),
         "grade_framework": g_summary["framework"],
         "grade_counts": g_summary["grade_counts"],
         "cumulative_grade_counts": g_summary["cumulative_counts"],
@@ -387,6 +426,8 @@ def build_lexicon(
         "child_bands_eligible": sum(1 for r in rows if str(r.get("child_eligible")) == "1" and str(r.get("child_tier")) in {"0", "1", "2"}),
         "pos_secondary_filled": sum(1 for r in rows if str(r.get("pos_secondary", "")).strip()),
         "lemma_linked": sum(1 for r in rows if str(r.get("lemma", "")) and str(r.get("lemma")) != str(r.get("word"))),
+        "entry_structure": structure_summary(rows),
+        "metadata_v122": metadata_summary(rows),
         "gai_mean": g_summary["gai_mean"],
         "gai_min": g_summary["gai_min"],
         "gai_max": g_summary["gai_max"],
@@ -407,10 +448,12 @@ def main() -> int:
     ap.add_argument("--summary", default="reports/lexicon_v1/summary.json")
     ap.add_argument("--samples", type=int, default=300)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--zipf-map", default="", help="可选自有语料词频表 CSV/TSV（列：word,zipf）；提供后不再调用 wordfreq 数值")
     args = ap.parse_args()
 
     words, duplicates = load_candidates(Path(args.src_dir))
-    rows, summary = build_lexicon(words, samples=args.samples, seed=args.seed)
+    zmap = _load_zipf_map(Path(args.zipf_map)) if args.zipf_map else {}
+    rows, summary = build_lexicon(words, samples=args.samples, seed=args.seed, zipf_map=zmap)
     summary["duplicates_removed"] = duplicates
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)

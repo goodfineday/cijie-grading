@@ -1,0 +1,63 @@
+{
+  "algorithm_version": "CGF-1.4",
+  "lexicon": null,
+  "n_rows": 150,
+  "wordfreq_used": true,
+  "method": "squared_pearson_correlation_against_author_manual_reference",
+  "estimates": {
+    "P_spelling": {
+      "estimate": 0.762,
+      "pearson_r": 0.8729,
+      "mae": 0.0643,
+      "n": 150
+    },
+    "C_auto": {
+      "estimate": 0.47,
+      "pearson_r": 0.6855,
+      "mae": 0.2625,
+      "n": 150
+    },
+    "X_auto": {
+      "estimate": 0.4798,
+      "pearson_r": 0.6926,
+      "mae": 0.1359,
+      "n": 150
+    },
+    "M_heuristic": {
+      "estimate": 0.4,
+      "method": "prior_no_independent_criterion",
+      "n": 0
+    },
+    "pos_auto": {
+      "estimate": 1.0,
+      "coverage": 1.0,
+      "accuracy": 1.0,
+      "correct": 150,
+      "covered": 150
+    },
+    "register_auto": {
+      "estimate": 0.7053,
+      "coverage": 0.6333,
+      "accuracy": 0.7053,
+      "correct": 67,
+      "covered": 95
+    },
+    "concreteness_auto": {
+      "mae": 1.05,
+      "n": 150
+    }
+  },
+  "current_constants": {
+    "P_spelling": 0.76,
+    "C_auto": 0.46,
+    "X_auto": 0.47,
+    "M_heuristic": 0.4,
+    "pos_auto": 0.7,
+    "register_auto": 0.69
+  },
+  "notes": [
+    "参照标签由同一作者编写，r² 属于作者体系内的经验代理，不是独立评分者信度。",
+    "M 形态启发式缺少独立参照，保留先验 0.40；不得把未估计的数值伪造成估计值。",
+    "自动语域采用保守弃权规则，覆盖率下降换取覆盖内准确率提升。"
+  ]
+}

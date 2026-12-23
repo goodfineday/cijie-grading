@@ -102,7 +102,37 @@
   "child_pool_eligible": 1305,
   "child_bands_eligible": 692,
   "pos_secondary_filled": 100,
-  "lemma_linked": 31,
+  "lemma_linked": 160,
+  "entry_structure": {
+    "n_entries": 15753,
+    "n_word_families": 13482,
+    "n_multi_entry_families": 1760,
+    "mean_entries_per_family": 1.168,
+    "max_family_size": 7,
+    "entry_type_counts": {
+      "base": 13200,
+      "derived": 2324,
+      "inflected": 139,
+      "proper_name": 85,
+      "abbreviation": 5
+    },
+    "note": "词族归并只含可确认的屈折与保守派生；未识别派生词各自成族，因此词族数仍偏保守。"
+  },
+  "metadata_v122": {
+    "n_words": 15753,
+    "n_top5000": 5000,
+    "register_coverage": 0.4971,
+    "register_top5000_coverage": 0.5966,
+    "register_est_coverage": 1.0,
+    "register_est_top5000_coverage": 1.0,
+    "opacity_coverage": 0.0198,
+    "opacity_top5000_coverage": 0.0002,
+    "opacity_est_coverage": 1.0,
+    "opacity_est_top5000_coverage": 1.0,
+    "theme_non_general": 0.2747,
+    "themes_non_general": 0.2838,
+    "themes_top5000_non_general": 0.39
+  },
   "gai_mean": 59.12,
   "gai_min": 17.2,
   "gai_max": 89.2,
@@ -157,15 +187,17 @@
     "high": 43
   },
   "core_content": {
-    "core_entries": 3300,
-    "core_in_lexicon": 3300,
+    "core_entries": 5424,
+    "core_in_lexicon": 5424,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.2095,
+    "coverage_ratio": 0.3443,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
     "sense_entries": 112,
     "phrase_entries": 180
   },
   "grade_quota_note": "G1–G7 为原创学段适配带（G1/G2 儿童池 + L1–L7 绝对 GAI 层 + 内容敏感最低学段地板），不是任何官方课标或教材的官方对应；可用 school-presets 导出累计上限。",
   "data_license": "CiJie-Original-Content-1.0 (original word list, annotations, templates; commercial use permitted with attribution; third-party components remain under their own terms)",
-  "duplicates_removed": 10817
+  "duplicates_removed": 10817,
+  "zipf_source": "wordfreq 3.1.1 derived estimate; wordfreq code is Apache-2.0 but its bundled data includes CC BY-SA 4.0 sources, so commercial distribution should either complete a license review or pass --zipf-map with own-corpus frequencies",
+  "v122_note": "v1.22 adds entry_type/word_family_id/family_method/family_size and register_est/register_method/register_conf/themes/theme_method/opacity_est/opacity_method; estimates do not enter CGF-1.4 calibration."
 }

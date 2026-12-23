@@ -1,6 +1,6 @@
-# 分级词库 v1（轻量自动标注版，v1.21）
+# 分级词库 v1（轻量自动标注版，v1.22）
 
-**状态：15,753 词**（历史基础 3,036 + 多轮增补；v1.18 补入 `cent/eraser/glasses/grandma/noodles/rainy/snowy/windy`，并重建儿童适龄学段与全库词性修正；v1.19 补齐 773 个词性空值、扩展高/中敏感词；v1.20 修复 140 余个 `-y/-ent/-ant/-ing` 词性误标并扩写原创释义/例句；v1.21 追加 122 个词性修正、`pos_secondary` 扩至 100、原创释义/例句扩至 3,300 条、义项 112 条、短语 180 条，并新增屈折词族层），覆盖日常主题、学术、科学、医学、法律、艺术、职业、地理、技术、进阶动词/形容词/名词等；内置原创常见词词性白名单、G1 全量词性复核层、v1.18 词性纠错/多词性/lemma 映射、v1.19 G7 补充表、v1.20–v1.21 形态误标修复、GAI-1.2 学段对齐（G1–G7 + L1–L7 绝对层 + 儿童池 + 学段预设）、中文母语迁移负荷、41 个主题标签与 **3,300 条原创释义/例句（G1/G2/G3 全覆盖，G4 29.0%，G5 7.4%）**。词库仍是**自动辅助预标注版**，尚未逐词人工复核；请把它当作「可复现、可审计、版权清晰的预标注基础词库」，不是人工词典或官方大纲词表。
+**状态：15,753 词条 / 13,482 个保守词族**（历史基础 3,036 + 多轮增补；v1.18 补入基础词并重建儿童适龄学段；v1.19 补齐词性空值、扩展高/中敏感词；v1.20 修复形态误标并扩写原创释义；v1.21 追加 122 词性修正、`pos_secondary` 100、原创释义/例句 3,300、义项 112、短语 180、屈折词族层；v1.22 新增 `entry_type/word_family_id/family_*` 词族结构、`register_est/themes/opacity_est` 元数据，G4 原创内容补至 100%、G5 补高频 800 条，核心原创释义/例句达 5,424 条），覆盖日常主题、学术、科学、医学、法律、艺术、职业、地理、技术、进阶动词/形容词/名词等；内置 G1 全量词性复核层、v1.18–v1.21 纠错层、GAI-1.2 学段对齐（G1–G7 + L1–L7 绝对层 + 儿童池 + 学段预设）、中文母语迁移负荷、42 个主题标签与 **5,424 条原创释义/例句（G1/G2/G3/G4 全覆盖，G5 36.2%）**。词库仍是**自动辅助预标注版**，尚未逐词人工复核；请把它当作「可复现、可审计、版权清晰的预标注基础词库」，不是人工词典或官方大纲词表。
 
 ## 0. 目标规模：为什么是 1.5 万
 
@@ -27,7 +27,8 @@
 | `reports/lexicon_v1/review_queue.tsv` | 800 条优先人工复核队列 |
 | `reports/v1.17/review_queue_g1_g4.tsv` | G1–G4 定向人工复核队列（600 条） |
 | `reports/v1.18/deep_audit.json` | 最新深度审计（v1.19 重建后重跑）：词性空值 0、G1 核心覆盖/词性一致、lemma_id、不规则词形、高频还原覆盖率、多主重音披露 |
-| `src/cijie/core_content.py`、`core_content_g1.py`、`core_content_g1_plus.py`、`core_content_v119.py`、`core_content_g3_v119.py`、`core_content_g3_v120.py`、`core_content_g4_v120.py`、`core_content_g3_v121*.py`、`core_content_g4_v121*.py`、`core_content_g5_v121*.py` | 3,300 条原创中文释义与原创例句（G1/G2/G3 全覆盖，G4 540 条、G5 204 条） |
+| `src/cijie/core_content.py`、`core_content_g1.py`、`core_content_g1_plus.py`、`core_content_v119.py`、`core_content_g3_v119.py`、`core_content_g3_v120.py`、`core_content_g4_v120.py`、`core_content_g3_v121*.py`、`core_content_g4_v121*.py`、`core_content_g5_v121*.py`、`core_content_g4_v122*.py`、`core_content_g5_v122*.py` | 5,424 条原创中文释义与原创例句（G1 400、G2 292、G3 1,864、G4 1,864、G5 1,004）；G1–G4 全覆盖 |
+| `src/cijie/entry_structure.py`、`metadata_v122.py` | 词条/词族结构层（`entry_type`、`word_family_id`、`lemma`）与可审计元数据估计（`register_est`、`themes`、`opacity_est`） |
 | `src/cijie/senses_v121.py`、`phrases_v121.py`、`word_family.py` | 义项扩至 112 条、短语扩至 180 条；屈折词族规则 + 例外表（名词复数、动词三单/分词/过去式、形容词比较级/最高级） |
 | `src/cijie/passages.py` | 18 篇 G1–G6 原创短文、对话与听力脚本 |
 | `src/cijie/g2p.py` | 构建期 G2P 桥：Misaki 参考 + 本项目形态/拼写变体/例外规则 |
@@ -63,20 +64,27 @@
 | `content_flag` | `none` / `medium` / `high` 内容敏感性标记；medium/high 默认后置，不删除 |
 | `lemma_id` | 词条自身的标识（v1.17 起等于 `word`，不再盲目词干化；文本分析用 `lemmatize` 做候选还原） |
 | `syllable_count` / `phoneme_count` | v1.17 新增：由 IPA 计算的音节数与音素数 |
+| `entry_type` | v1.22 新增：`base` / `derived` / `inflected` / `proper_name` / `abbreviation` |
+| `word_family_id` / `family_method` / `family_size` | v1.22 新增：保守词族 ID（通常为词根/基础词）、归并方法、同族词条数 |
+| `lemma` | v1.22 扩展：高置信 lemma 映射（160 词），与 `lemma_id` 区分 |
+| `register_est` / `register_method` / `register_conf` | v1.22 新增：语域估计值、方法、置信度；原 `register` 仍为保守/curated 证据 |
+| `themes` / `theme_method` | v1.22 新增：多标签主题（分号分隔，含词族根主题）与来源方法；原 `theme` 保留为主标签 |
+| `opacity_est` / `opacity_method` | v1.22 新增：形态启发式不透明性估计（0–1）与方法；原 `opacity` 仍仅 312 个 curated 高阶词 |
 
-## 3. 覆盖率与分布（v1.21）
+## 3. 覆盖率与分布（v1.22）
 
-- 词数：**15,753**；阶段分布：S1 180 / S2 2,179 / S3 5,132 / S4 2,494 / S5 2,255 / S6 3,513；平均 CJI 58.42（范围 17.0–90.1）。
+- 词条：**15,753**；保守词族：**13,482**（平均 1.168 条/族；base 13,200 / derived 2,324 / inflected 139 / proper_name 85 / abbreviation 5）。阶段分布：S1 180 / S2 2,179 / S3 5,132 / S4 2,494 / S5 2,255 / S6 3,513；平均 CJI 58.42（范围 17.0–90.1）。
 - 学段分布（GAI-1.2）：G1 400、G2 292、G3 1,864、G4 1,864、G5 2,773、G6 3,431、G7 5,129；绝对层 L1 456 / L2 939 / L3 1,043 / L4 1,981 / L5 2,763 / L6 3,439 / L7 5,132。
 - 内容敏感性：none 15,660、medium 50、high 43。
 - IPA 覆盖：**100.00%**，来源分布：CMU 14,646（14,609 + 37）、Misaki 1,055、本项目规则 52（43 形态 + 9 手写例外）；eSpeak 0。
-- 词性覆盖 **100.00%**（空值 0）；`pos_secondary` 100 词（人工映射 + 原创义项证据）；语域覆盖 49.71%；具象度覆盖 99.71%；不透明性覆盖 1.98%（312 高阶词）。
-- 主题：general 11,425 + 41 个原创主题共 4,328 词（27.47%）（种子 + 屈折/派生/复合启发式 + 事实性名称精确覆盖，非完整语义分类）。
-- 原创核心内容：**3,300 条**原创中文释义与例句；G1 400/400、G2 292/292、G3 1,864/1,864（100%）全覆盖，G4 540/1,864（29.0%）、G5 204/2,773（7.4%），G6–G7 暂未覆盖；另有 **112 条多义项与 180 条短语**。
-- 屈折词族：`word_family.py` 提供规则 + 例外表的词形生成；**派生词族（decide→decision）未自动编造**，留待人工核校词典层。
+- 词性覆盖 **100.00%**（空值 0）；`pos_secondary` 100 词；语域 curated 覆盖 49.71%，`register_est` 100%；具象度覆盖 99.71%；不透明性 curated 覆盖 1.98%，`opacity_est` 100%。
+- 主题：主标签 general 11,425 + 42 个主题共 4,328 词（27.47%）；多标签 `themes` 非 general 28.38%，top 5,000 为 39.0%。
+- 原创核心内容：**5,424 条**原创中文释义与例句；G1 400/400、G2 292/292、G3 1,864/1,864、**G4 1,864/1,864（100%）**、G5 1,004/2,773（36.2%，含 Zipf 高频 800 条）；G6–G7 暂未覆盖；另有 **112 条多义项与 180 条短语**。
+- 屈折词族：`word_family.py` 提供规则 + 例外表的词形生成；v1.22 的 `word_family_id` 只做保守屈折/可确认派生，**未识别派生词各自成族**，因此 13,482 是偏保守的上限口径。
 - 原创短文/对话/听力脚本：18 篇 G1–G6 文本，另附词数、词库覆盖率、平均 CJI 与理解题；见 `reports/v1.17/passages/`。
-- 复核状态：15,441 `auto_assisted_unreviewed` + 312 `curated_overrides_unreviewed`，尚无全库 `manual_reviewed`；G1–G3 原创释义与例句全覆盖，G7 773 词及 v1.20–v1.21 修正词为单一主词性模拟核校。
-- 深度审计（`reports/v1.18/deep_audit.json`）：词性空值 0、无重复词、无非法字符、不规则词形探针 0 失败、无 IPA/音节/音素数空值；`pos_review` 已知探针 0 失败；115 个词存在 CMU 多主重音标注（已披露，未强行改写）。
+- 复核状态：15,441 `auto_assisted_unreviewed` + 312 `curated_overrides_unreviewed`，尚无全库 `manual_reviewed`；G1–G4 原创释义全覆盖，G7 773 词及 v1.20–v1.21 修正词为单一主词性模拟核校。
+- 深度审计（`reports/v1.18/deep_audit.json`）：词性空值 0、无重复词、无非法字符、不规则词形探针 0 失败、无 IPA/音节/音素数空值；115 个词存在 CMU 多主重音标注（已披露，未强行改写）。
+- 许可提示：`zipf` 由 wordfreq 3.1.1 计算；其代码 Apache-2.0，但数据文件可含 CC BY-SA 4.0 来源。商发前请按 `docs/IP_AND_LICENSING_v1.22.md` 复核，或用 `--zipf-map` 以自有语料重算。
 
 ## 4. 构建与校验
 

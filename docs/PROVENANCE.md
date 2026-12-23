@@ -1,4 +1,4 @@
-# 词阶 CiJie 来源台账与商业合规说明（v1.17）
+# 词阶 CiJie 来源台账与商业合规说明（v1.22）
 
 > 结论先行：**算法、选词、标注、学段配额、原创释义/例句/短文/对话/听力脚本归作者所有，采用可商用的 CiJie Original Content License 1.0；代码为 MIT。商业小程序可以使用。** 但这不构成法律意见：第三方词典/词频/外部常模仍受各自许可约束，未人工复核的自动标注也仍是“预标注”。
 
@@ -90,3 +90,13 @@ python -m cijie license-audit data/cijie_lexicon.tsv --json
 - **人工核定层**：`pos_core_g1.py`（G1 全量词性复核）与 `pos_supplement.py`（补词/低置信词显式词性）是本项目独立整理的语言事实层，不来自任何商业词表。
 - **音标人工例外**：`cod`（/kɑd/）与 `tv`（/ˌtiˈvi/）是构建期对 CMU 异常读法的手工校正，属于通用发音事实；其余 IPA 来源与许可不变。
 - **许可链事实**：本仓库未使用 GPL/AGPL/NC/SA 等 copyleft 或非商业限制的代码/数据；第三方原始词典与 `Table_1.xlsx` 均不再分发；第三方署名保留。该事实不构成“绝对零法律风险”的法律保证，正式商发前仍需按本文件清单做许可复核。
+
+## 9. v1.22 新增声明
+
+- **词条/词族口径**：15,753 是词条（entry）数，不是词族数；`entry_type`（base/derived/inflected/proper_name/abbreviation）、`word_family_id`、`family_method`、`family_size` 已写入词库。当前保守词族归并得到 13,482 个词族（平均 1.168 条/族），未识别派生词各自成族，因此该数是**上限估计**（真实词族数可能更少），不是官方词根统计。
+- **G4 原创内容 100%**：G4 1,864/1,864 全覆盖；G5 补到 1,004/2,773（36.2%，含 Zipf 高频前 800 条缺口）；核心原创释义/例句合计 5,424 条，`audit_core_content.py` 0 问题。G6/G7 仍无原创释义/例句，不能说“全库原创释义完成”。
+- **元数据估计**：新增 `register_est`（100%）、`opacity_est`（100%）、`themes` 多标签（非 general 28.38%，top 5,000 39.0%）；这些是**规则估计值**，不进入 CGF-1.4 校准，不冒充人工标注。
+- **wordfreq 许可修正**：实测 wordfreq 3.1.1 代码为 Apache-2.0，但其 METADATA 明确说明数据文件可含 CC BY-SA 4.0 来源（Wikipedia、Leeds Internet Corpus、ParaCrawl、OpenSubtitles、SUBTLEX 等）。因此本项目此前“wordfreq 仅 Apache-2.0”的表述不够完整。当前 `zipf` 是构建期派生数值；商发前应完成许可复核，或使用 `python -m cijie corpus` + `scripts/build_lexicon.py --zipf-map <word,zipf表>` 以自有语料重算。仓库仍不分发 wordfreq 源码或语料。
+- **CEFR/CSE**：新增 `docs/CEFR_CSE_CROSSWALK.md`，仅为原创描述性参考，不是官方对标，不得使用“官方同步/专套教材/专八全覆盖/零法律风险”等话术。
+- **AI 内容证据链**：新增 `docs/CONTENT_PROVENANCE_LOG.md`；AI 辅助起草 + 作者筛选 + 自动审计，不宣称全人工撰写。
+- **算法诊断**：新增 `docs/ALGORITHM_DIAGNOSTICS_v1.22.md` 与 `scripts/validity_v122.py`；披露 P–O 0.849、C–X 0.822 共线、M 维度消融无增量、原始概率 ECE 0.180→校准 0.074、L2 AoA G4/G5 轻微倒挂 0.12 年。

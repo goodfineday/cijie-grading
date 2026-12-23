@@ -1,0 +1,172 @@
+{
+  "framework": "EXT-AOA-1.0",
+  "evidence_type": "human_external_criterion_l2_aoa",
+  "is_real_human_data": true,
+  "direct_human_difficulty_rating": false,
+  "official_curriculum_alignment": false,
+  "source": {
+    "authors": "Wang, J., & Chen, B.",
+    "year": 2020,
+    "title": "A Database of Chinese-English Bilingual Speakers: Ratings of the Age of Acquisition and Familiarity",
+    "journal": "Frontiers in Psychology",
+    "volume": "11",
+    "article": "554785",
+    "doi": "10.3389/fpsyg.2020.554785",
+    "dataset_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7530938/",
+    "article_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.554785/full",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification_notice": "仅计算聚合统计；未修改原始评分，未在仓库中再分发原始表格。"
+  },
+  "n_source_words": 1835,
+  "n_lexicon_words": 15753,
+  "n_matched": 1743,
+  "match_rate": 0.9499,
+  "spearman_l2aoa_vs_cji": 0.4678,
+  "spearman_l2aoa_vs_cji_ci95": [
+    0.4277,
+    0.5053
+  ],
+  "p_value_l2aoa_vs_cji_approx": 6.525839407959011e-85,
+  "spearman_l2aoa_vs_gai": 0.4742,
+  "spearman_l2aoa_vs_gai_ci95": [
+    0.4344,
+    0.5115
+  ],
+  "p_value_l2aoa_vs_gai_approx": 3.5793628655007045e-87,
+  "sanity_check_spearman_aoa_vs_familiarity": -0.8243,
+  "sanity_check_n_familiarity": 1743,
+  "sanity_check_spearman_aoa_vs_word_length": 0.367,
+  "aoa_quartiles": [
+    {
+      "label": "Q1_earliest",
+      "n": 435,
+      "aoa_range": [
+        9.55,
+        12.68
+      ],
+      "aoa_mean": 11.78,
+      "cji_mean": 36.82,
+      "gai_mean": 36.79
+    },
+    {
+      "label": "Q2",
+      "n": 435,
+      "aoa_range": [
+        12.68,
+        13.73
+      ],
+      "aoa_mean": 13.24,
+      "cji_mean": 41.13,
+      "gai_mean": 41.27
+    },
+    {
+      "label": "Q3",
+      "n": 435,
+      "aoa_range": [
+        13.73,
+        14.55
+      ],
+      "aoa_mean": 14.13,
+      "cji_mean": 45.45,
+      "gai_mean": 45.72
+    },
+    {
+      "label": "Q4_latest",
+      "n": 438,
+      "aoa_range": [
+        14.55,
+        17.0
+      ],
+      "aoa_mean": 15.11,
+      "cji_mean": 49.99,
+      "gai_mean": 50.26
+    }
+  ],
+  "stage_aoa_summary": {
+    "S1": {
+      "n": 108,
+      "mean": 12.03,
+      "cji_mean": 27.18
+    },
+    "S2": {
+      "n": 835,
+      "mean": 13.22,
+      "cji_mean": 35.6
+    },
+    "S3": {
+      "n": 547,
+      "mean": 14.0,
+      "cji_mean": 47.85
+    },
+    "S4": {
+      "n": 113,
+      "mean": 14.32,
+      "cji_mean": 60.51
+    },
+    "S5": {
+      "n": 98,
+      "mean": 14.37,
+      "cji_mean": 68.23
+    },
+    "S6": {
+      "n": 42,
+      "mean": 14.74,
+      "cji_mean": 76.55
+    }
+  },
+  "grade_aoa_summary": {
+    "G1": {
+      "n": 231,
+      "mean": 11.75,
+      "gai_mean": 35.03
+    },
+    "G2": {
+      "n": 152,
+      "mean": 12.81,
+      "gai_mean": 38.28
+    },
+    "G3": {
+      "n": 661,
+      "mean": 13.59,
+      "gai_mean": 35.96
+    },
+    "G4": {
+      "n": 238,
+      "mean": 14.24,
+      "gai_mean": 45.64
+    },
+    "G5": {
+      "n": 216,
+      "mean": 14.12,
+      "gai_mean": 52.42
+    },
+    "G6": {
+      "n": 165,
+      "mean": 14.51,
+      "gai_mean": 61.86
+    },
+    "G7": {
+      "n": 80,
+      "mean": 14.62,
+      "gai_mean": 72.25
+    }
+  },
+  "stage_means_strictly_increasing": true,
+  "grade_means_strictly_increasing": false,
+  "interpretation": "L2 AoA 越高表示中国英语学习者越晚习得该词。CJI/GAI 与 L2 AoA 呈中等正相关，且分学段均值总体随学段后移上升，说明算法排序与真实二语习得顺序方向一致；但相关不是 1.0，说明词频、形态与语音等六维信息不等同于习得年龄，仍有独立信息。",
+  "limitations": [
+    "L2 AoA 是主观习得年龄评分，不是课程难度或考试难度直接测量。",
+    "常模仅 1835 词，匹配 1743 词；L2 AoA 集中在约 9.6–17.0 岁，存在明显范围限制，会压低相关；相邻阶段均值可能出现小幅波动（本版 stage_means_strictly_increasing=True，grade_means_strictly_increasing=False），不声称严格单调。",
+    "该证据支持外部效标方向，不等于 G1–G7 学段配额已经过中国课标或教材校准。",
+    "仍需真实教师盲评、真实学生作答与课程效度研究；AI 模拟结果只作内部预验证。"
+  ],
+  "aggregation_only": true,
+  "raw_data_redistributed": false,
+  "created_with": "cjie.external_validation",
+  "source_file": {
+    "name": "Table_1.xlsx",
+    "sha256": "58692123001f2b29c332afc10a1ad9b9b9d87e8fd6a54e8ec2dc7c944e08445f",
+    "redistributed": false
+  }
+}

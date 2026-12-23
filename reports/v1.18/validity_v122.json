@@ -1,0 +1,111 @@
+{
+  "n_entries": 15753,
+  "n_word_families": 13482,
+  "mean_entries_per_family": 1.168,
+  "max_family_size": 7,
+  "entry_type_counts": {
+    "base": 13200,
+    "derived": 2324,
+    "inflected": 139,
+    "proper_name": 85,
+    "abbreviation": 5
+  },
+  "grade_coverage": {
+    "G1": {
+      "core": 400,
+      "total": 400,
+      "ratio": 1.0
+    },
+    "G2": {
+      "core": 292,
+      "total": 292,
+      "ratio": 1.0
+    },
+    "G3": {
+      "core": 1864,
+      "total": 1864,
+      "ratio": 1.0
+    },
+    "G4": {
+      "core": 1864,
+      "total": 1864,
+      "ratio": 1.0
+    },
+    "G5": {
+      "core": 1004,
+      "total": 2773,
+      "ratio": 0.3621
+    },
+    "G6": {
+      "core": 0,
+      "total": 3431,
+      "ratio": 0.0
+    },
+    "G7": {
+      "core": 0,
+      "total": 5129,
+      "ratio": 0.0
+    }
+  },
+  "core_total": 5424,
+  "core_coverage_ratio": 0.3443,
+  "correlations": {
+    "cji_vs_zipf_spearman": -0.6658,
+    "cji_vs_zipf_pearson": -0.6749,
+    "gai_vs_zipf_spearman": -0.7044,
+    "cji_vs_gai_spearman": 0.9957,
+    "note": "F 维度使用 zipf 且权重 0.30；CJI 与 zipf 的高相关是设计性共线，不应解释为独立效度。GAI 进一步纳入 easy 项，与 zipf 相关更高。"
+  },
+  "metadata": {
+    "register_curated": 0.4971,
+    "register_estimate_all": 1.0,
+    "theme_primary_non_general": 0.2747,
+    "themes_multilabel_non_general": 0.2838,
+    "themes_top5000_non_general": 0.39,
+    "opacity_curated": 0.0198,
+    "opacity_estimate_all": 1.0,
+    "top5000_register_est": 1.0,
+    "top5000_opacity_est": 1.0
+  },
+  "external_aoa": {
+    "n_matched": 1743,
+    "grade_means_strictly_increasing": false,
+    "grade_aoa_summary": {
+      "G1": {
+        "n": 231,
+        "mean": 11.75,
+        "gai_mean": 35.03
+      },
+      "G2": {
+        "n": 152,
+        "mean": 12.81,
+        "gai_mean": 38.28
+      },
+      "G3": {
+        "n": 661,
+        "mean": 13.59,
+        "gai_mean": 35.96
+      },
+      "G4": {
+        "n": 238,
+        "mean": 14.24,
+        "gai_mean": 45.64
+      },
+      "G5": {
+        "n": 216,
+        "mean": 14.12,
+        "gai_mean": 52.42
+      },
+      "G6": {
+        "n": 165,
+        "mean": 14.51,
+        "gai_mean": 61.86
+      },
+      "G7": {
+        "n": 80,
+        "mean": 14.62,
+        "gai_mean": 72.25
+      }
+    }
+  }
+}

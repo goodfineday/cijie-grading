@@ -1,0 +1,177 @@
+{
+  "ok": true,
+  "file": "data\\cijie_lexicon.tsv",
+  "n_rows": 15753,
+  "fieldnames": [
+    "word",
+    "ipa",
+    "ipa_source",
+    "pos",
+    "register",
+    "concreteness",
+    "opacity",
+    "zipf",
+    "stage_code",
+    "stage_name_zh",
+    "stage_name_en",
+    "cji",
+    "cji_low",
+    "cji_high",
+    "stage_probability",
+    "probability_model",
+    "confidence",
+    "evidence_ratio",
+    "auto_annotated",
+    "profile",
+    "source",
+    "review_status",
+    "gai",
+    "gai_ease",
+    "gai_missing",
+    "grade_band",
+    "grade_band_zh",
+    "grade_band_en",
+    "grade_span",
+    "grade_rank",
+    "l2_zh_load",
+    "theme",
+    "content_flag",
+    "lemma_id",
+    "syllable_count",
+    "phoneme_count",
+    "level",
+    "level_label_zh",
+    "level_label_en",
+    "lemma",
+    "pos_secondary",
+    "child_eligible",
+    "child_tier",
+    "child_score",
+    "child_reasons",
+    "entry_type",
+    "word_family_id",
+    "family_method",
+    "family_size",
+    "register_est",
+    "register_method",
+    "register_conf",
+    "themes",
+    "theme_method",
+    "opacity_est",
+    "opacity_method"
+  ],
+  "ipa_sources": {
+    "cijie_morph_ipa": 43,
+    "cijie_rule_ipa": 9,
+    "cmudict_ipa": 14609,
+    "cmudict_spelling_variant": 37,
+    "misaki_lexicon_ipa": 1055
+  },
+  "review_status": {
+    "auto_assisted_unreviewed": 15441,
+    "curated_overrides_unreviewed": 312
+  },
+  "stage_counts": {
+    "S1": 180,
+    "S2": 2179,
+    "S3": 5132,
+    "S4": 2494,
+    "S5": 2255,
+    "S6": 3513
+  },
+  "grade_counts": {
+    "G1": 400,
+    "G2": 292,
+    "G3": 1864,
+    "G4": 1864,
+    "G5": 2773,
+    "G6": 3431,
+    "G7": 5129
+  },
+  "content_license": "CiJie-Original-Content-1.0",
+  "code_license": "MIT",
+  "commercial_use": "permitted_for_original_content_with_attribution; third-party components remain under their own terms",
+  "third_party_notices": [
+    "CMU Pronouncing Dictionary (Carnegie Mellon University) — IPA conversion source; raw dictionary not redistributed.",
+    "Misaki English pronunciation lexicon (Apache-2.0) — build-time IPA reference for a subset of entries; raw lexicon not redistributed.",
+    "wordfreq 3.1.1 — numeric zipf feature only; package not redistributed.",
+    "Wang & Chen (2020), Frontiers in Psychology, 11, 554785, DOI 10.3389/fpsyg.2020.554785 — L2 AoA/familiarity norm, CC BY 4.0; aggregate validation statistics only, raw data not redistributed."
+  ],
+  "source_ledger": [
+    {
+      "id": "original_selection",
+      "used_in": "data/lexicon_src/** (part1–part38), data/cijie_lexicon.tsv (word, stage, CJI, GAI, annotations)",
+      "origin": "本项目原创选词、规则、标注与计算",
+      "license": "CiJie-Original-Content-1.0",
+      "commercial_use": "allowed_with_attribution"
+    },
+    {
+      "id": "cmudict_ipa",
+      "used_in": "cijie_lexicon.tsv ipa where ipa_source in (cmudict_ipa, cmudict_spelling_variant)",
+      "origin": "CMU Pronouncing Dictionary via eng-to-ipa build-time conversion",
+      "license": "CMUdict BSD-style notice; raw dictionary not redistributed",
+      "commercial_use": "verify_current_terms_and_retain_acknowledgment"
+    },
+    {
+      "id": "misaki_lexicon_ipa",
+      "used_in": "cijie_lexicon.tsv ipa where ipa_source == misaki_lexicon_ipa",
+      "origin": "Misaki English gold/silver pronunciation lexicon (Apache-2.0), consulted at build time only; raw lexicon not redistributed",
+      "license": "Apache-2.0; generated IPA strings are factual phonetic output",
+      "commercial_use": "allowed_subject_to_upstream_terms_and_notice"
+    },
+    {
+      "id": "cijie_morph_rule_ipa",
+      "used_in": "cijie_lexicon.tsv ipa where ipa_source in (cijie_morph_ipa, cijie_rule_ipa)",
+      "origin": "本项目原创拼写变体、词缀组合、复合词与少量手写标准 IPA 规则",
+      "license": "CiJie-Original-Content-1.0",
+      "commercial_use": "allowed_with_attribution"
+    },
+    {
+      "id": "wordfreq_zipf",
+      "used_in": "cijie_lexicon.tsv zipf",
+      "origin": "wordfreq==3.1.1 numeric frequency feature (build time only; package/data not redistributed)",
+      "license": "Apache-2.0 upstream terms; verify at release",
+      "commercial_use": "allowed_subject_to_upstream_terms"
+    },
+    {
+      "id": "user_supplied",
+      "used_in": "cijie batch / grade-map / profile-text inputs",
+      "origin": "user-provided data; algorithm performs computation only",
+      "license": "user must ensure input rights",
+      "commercial_use": "depends_on_user_input_rights"
+    },
+    {
+      "id": "original_core_content",
+      "used_in": "src/cijie/core_content.py, src/cijie/core_content_g1.py, src/cijie/core_content_g1_plus.py, src/cijie/senses_phrases.py, generated materials",
+      "origin": "本项目独立撰写的种子释义、原创例句、多义项与短语示例；v1.18 共 1,100 条，G1 400 词与 G2 283 词的释义与例句全部覆盖，并持续扩充核心层",
+      "license": "CiJie-Original-Content-1.0",
+      "commercial_use": "allowed_with_attribution"
+    },
+    {
+      "id": "original_passages",
+      "used_in": "src/cijie/passages.py, reports/v1.17/passages/**",
+      "origin": "本项目独立创作的 G1–G6 分级短文、对话与听力脚本，不对应任何教材单元或课文",
+      "license": "CiJie-Original-Content-1.0",
+      "commercial_use": "allowed_with_attribution"
+    },
+    {
+      "id": "external_l2aoa_norm",
+      "used_in": "reports/v1.17/external_aoa_validation.json (aggregate statistics only)",
+      "origin": "Wang & Chen (2020), Frontiers in Psychology 11:554785, DOI 10.3389/fpsyg.2020.554785, CC BY 4.0",
+      "license": "CC BY 4.0; raw supplementary data not redistributed in this repository",
+      "commercial_use": "allowed_with_attribution"
+    },
+    {
+      "id": "ai_simulated_validation",
+      "used_in": "reports/v1.15/ai_*.csv, reports/v1.15/ai_validation.json",
+      "origin": "本项目代码生成的合成 AI 评分者与合成学生作答",
+      "license": "CiJie-Original-Content-1.0",
+      "commercial_use": "allowed_as_internal_prevalidation_only_not_human_evidence"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "15753 个词条仍为未复核状态（auto_assisted_unreviewed / curated_overrides_unreviewed）"
+  ],
+  "note": "这是工程审计，不构成法律意见；正式商业发布前请核对第三方许可原文并保留署名。"
+}

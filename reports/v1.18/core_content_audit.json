@@ -1,12 +1,12 @@
 {
-  "n_entries": 3300,
-  "n_unique": 3300,
+  "n_entries": 5424,
+  "n_unique": 5424,
   "grade_counts": {
     "G1": 400,
     "G3": 1864,
     "G2": 292,
-    "G4": 540,
-    "G5": 204
+    "G4": 1864,
+    "G5": 1004
   },
   "issue_counts": {},
   "issues": [],
@@ -338,6 +338,106 @@
     },
     {
       "word": "bomb",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "pistol",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "thief",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gamble",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "weapon",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "assault",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "naked",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "breast",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "pregnancy",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "slave",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "slavery",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "prisoner",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "tobacco",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "tobacco",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "rifle",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "deadly",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "cocaine",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "heroin",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "massacre",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "bomber",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "murderer",
       "type": "flagged_headword_in_core",
       "detail": "high"
     }

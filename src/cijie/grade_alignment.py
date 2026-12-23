@@ -21,8 +21,10 @@ from dataclasses import dataclass
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
 from .child_language import child_pool, child_suitability
+from .entry_structure import classify_lexicon
 from .l2_profile import zh_l2_load
 from .maturity import sensitivity_flag
+from .metadata_v122 import estimate_opacity, infer_register, infer_themes
 from .pos_review_v118 import LEMMA_OVERRIDES, POS_SECONDARY
 from .themes import theme_for_word
 
@@ -368,6 +370,7 @@ def assign_grade_bands(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] 
 def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None) -> List[Dict[str, Any]]:
     """为词库行补充 GAI、学段、稳定 level、儿童适龄信息、lemma 与多词性。"""
     all_words = {str(r.get("word", "")).strip().lower() for r in rows}
+    structure = classify_lexicon(rows)
     enriched: List[Dict[str, Any]] = []
     for source in rows:
         r = dict(source)
@@ -378,14 +381,30 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
         r["gai_missing"] = ",".join(info["missing"])
         l2 = zh_l2_load(str(r.get("ipa", "")), word)
         r["l2_zh_load"] = f"{float(l2['zh_load']):.1f}"
-        r["theme"] = theme_for_word(word)
+        theme = theme_for_word(word)
+        r["theme"] = theme
         r["content_flag"] = sensitivity_flag(word)
         # 词库中的每一行本身就是词元条目；lemma_id 保留稳定 ID。
         r["lemma_id"] = word
-        # 独立 lemma 字段：只使用高置信映射，且目标词必须在词库中，避免误词干化。
-        lemma = LEMMA_OVERRIDES.get(word, word)
+        s_info = structure.get(word) or {
+            "entry_type": "base", "lemma": word, "word_family_id": word,
+            "family_method": "base", "family_size": "1",
+        }
+        r["entry_type"] = s_info["entry_type"]
+        r["word_family_id"] = s_info["word_family_id"]
+        r["family_method"] = s_info["family_method"]
+        r["family_size"] = s_info["family_size"]
+        # 独立 lemma 字段：人工高置信映射优先；其次屈折标量还原；派生词 lemma 为自身。
+        lemma = LEMMA_OVERRIDES.get(word, s_info["lemma"])
         r["lemma"] = lemma if lemma in all_words else word
         r["pos_secondary"] = secondary_pos_for(word, str(r.get("pos", "")))
+        # v1.22 可审计元数据（估计列不并入 CGF-1.4 现有校准输入）
+        reg = infer_register(word, str(r.get("pos", "")), float(r.get("zipf", 0) or 0), theme, str(r.get("register", "")))
+        r.update(reg)
+        th = infer_themes(word, theme, s_info["word_family_id"])
+        r.update(th)
+        op = estimate_opacity(word, str(r.get("pos", "")), str(reg.get("register_est", "")))
+        r.update(op)
         child = child_suitability(r)
         r["child_eligible"] = "1" if child["eligible"] else "0"
         r["child_tier"] = str(child["tier"])
