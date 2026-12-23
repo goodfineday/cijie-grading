@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.31.0] — 2026-12-23
+
+### 完全自有版权的合规收口：NOTICE、逐词词频来源、学段迁移、内容扩充与历史清理
+
+- **NOTICE 与发行包**：新增仓库根目录 `NOTICE` 与 `src/cijie/NOTICE`（随 wheel/sdist 分发），集中声明代码 MIT、内容 `CiJie-Original-Content-1.0`、自有词频 `CiJie-Original-Frequency-1.0`、CMUdict BSD 风格致谢、Misaki Apache-2.0 与 Wang & Chen CC BY 4.0 聚合统计说明；`license-audit` 输出新增 `notice_present` 与 `zipf_sources`。
+- **逐词透明度**：词库新增 `zipf_source` 列（57 列）：`own_profile` 14,743 词 / `fallback_1` 1,010 词（G6 98 / G7 912），下游可明确区分“自有语料实测”与“保守回退 1.0”，不再黑箱。
+- **学段迁移**：新增 `scripts/grade_migration_v130.py` 与 `reports/v1.18/grade_migration_v129_to_v130.tsv`（5,176 词 old→new 学段对照，仅标签、不含旧词频数值），供旧资料/旧预设复核。
+- **原创内容扩容**：新增 G5 60 条 + G6 30 条 + G7 30 条 = **120 条原创释义/例句**（选自各学段高频缺内容词），核心内容 8,315→**8,435 条**；G5 覆盖 79.79%→**82.32%**、G6 40.77%→**41.66%**、G7 15.73%→**16.25%**，总覆盖 **53.55%**。义项 112→**132 条**（66 词）、短语 180→**200 条**。
+- **复现脚本**：`data/own_corpus/own_pd_kids_ids_v129.txt`（419 个儿童池编号）与 `scripts/download_pd_corpus_v131.py`（把公版文本下载到仓库外目录、可 `--verify-sha` 比对，不下发原文）入库，补齐词频画像复现链路。
+- **验证（全部 AI 模拟/内部，不是真人）**：锚点 ρ=0.9653、exact 0.7467、adjacent 0.9933（自有词频）；嵌套验证与 AI 模拟稳定性（教师 α 0.9378、ICC 0.9383；重测 ICC 0.9678）重跑并归档；学段预设按新词库重导出 5 套；G5/G7 资料样例包各 10 词质检通过。
+- **Git 历史清理**：重写历史移除 `data/cijie_lexicon.tsv`、`src/cijie/data/cijie_lexicon.tsv`、`data/cijie_lexicon_mit.tsv`、`data/external/frequencywords_en_zipf.tsv` 的旧 blob；旧 Release（< v1.30）资产下架，仅保留 v1.30+ 干净资产（详见 `docs/HISTORY_PURGE_v1.31.md`）。
+- **诚实边界**：1,010 个专业/现代词仍为回退值；公版语料时代偏差（5 个书面词落 S4）未消除；IPA 仍为 CMUdict/Misaki 转换结果（已补 NOTICE，但非自研全量 G2P）；外部效标仍只有一个；AI 模拟非真人；未做律师复核/软著/商标；GitHub 对已删除旧对象可能存在短期缓存，不能承诺“全网零残留”。
+
 ## [1.30.0] — 2026-12-23
 
 ### 默认词库切换为完全自有词频（CiJie-Original-Frequency-1.0），彻底摆脱 wordfreq

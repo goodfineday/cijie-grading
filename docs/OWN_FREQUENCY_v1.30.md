@@ -72,3 +72,7 @@ python -m cijie license-audit data\cijie_lexicon.tsv --json
 ```
 
 相关文件：`reports/v1.18/own_default_v130.json`、`reports/v1.18/own_pd_profile_v129.json`（v1.29 对照基线）、`reports/v1.18/own_pd_frequency_v129.json`、`reports/v1.18/RELEASE_REPORT_v1.30.0.md`、`docs/WORDFREQ_EXIT_PLAN_v1.27.md`、`docs/IP_AND_LICENSING_v1.22.md`。
+
+---
+
+> **状态（v1.31.0）**：默认词频仍为 CiJie-Original-Frequency-1.0；v1.31 已补逐词 zipf_source、NOTICE、公版语料复现脚本，并清理 Git 历史旧 blob。最新说明见 docs/COMPLIANCE_AND_CONTENT_v1.31.md。

@@ -111,6 +111,26 @@ sense	record.1	record	noun	记录；纪录	The runner set a new school record.	G
 sense	record.2	record	verb	记录；录制	Please record the weather for one week.	G3
 sense	sound.1	sound	noun	声音	A soft sound came from the garden.	G1
 sense	sound.2	sound	verb	听起来	The idea may sound good to everyone.	G2
+sense	bark.1	bark	noun	树皮	The bark of the old tree felt rough and warm.	G3
+sense	bark.2	bark	verb	（狗）叫	The little dog likes to bark at passing bicycles.	G3
+sense	bear.1	bear	noun	熊	A brown bear walked slowly along the riverbank.	G1
+sense	bear.2	bear	verb	承受；忍受	I cannot bear the noise from the street at night.	G2
+sense	match.1	match	noun	比赛	The match starts at four on the main field.	G2
+sense	match.2	match	noun	火柴	He struck one match to light the candle.	G3
+sense	spring.1	spring	noun	春天	In spring, the hills are covered with small flowers.	G2
+sense	spring.2	spring	noun	泉水	The villagers bring bottles to the spring for drinking water.	G4
+sense	fly.1	fly	verb	飞；飞行	We watched the birds fly over the lake at dusk.	G2
+sense	fly.2	fly	noun	苍蝇	A fly landed on the edge of my notebook.	G3
+sense	coach.1	coach	noun	教练	The coach told the players to drink enough water.	G3
+sense	coach.2	coach	noun	长途汽车	They took a coach from the city to the seaside town.	G4
+sense	tip.1	tip	noun	提示；建议	Here is a useful tip for remembering new words.	G3
+sense	tip.2	tip	noun	小费	We left a small tip for the driver on the table.	G4
+sense	fan.1	fan	noun	风扇；扇子	The fan on the desk kept the room cool.	G2
+sense	fan.2	fan	noun	粉丝；爱好者	She is a fan of old films about trains.	G3
+sense	duck.1	duck	noun	鸭子	A yellow duck followed its mother across the pond.	G1
+sense	duck.2	duck	verb	躲避；低头躲开	He had to duck when the ball flew past his head.	G4
+sense	bow.1	bow	verb	鞠躬	The performers bow together at the end of the show.	G3
+sense	bow.2	bow	noun	蝴蝶结	She tied a blue bow in her hair before the party.	G3
 phrase		get up	phrase	起床	I get up at six on school days.	G1
 phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
@@ -291,3 +311,23 @@ phrase		set out	phrase	出发；开始	We set out for the hills at dawn.	G4
 phrase		take up	phrase	占用；开始爱好	The new book will take up little space.	G4
 phrase		think of	phrase	想到；想起	Can you think of another example?	G2
 phrase		turn into	phrase	变成	The little seed can turn into a tall plant.	G3
+phrase		account for	phrase	解释；占（比例）	Can you account for the missing pages in the report?	G4
+phrase		break into	phrase	闯入；突然开始（笑等）	The whole class seemed to break into laughter at the same moment.	G4
+phrase		bring about	phrase	带来；引起	The new bridge will bring about shorter trips for farmers.	G4
+phrase		by heart	phrase	靠记忆；熟记	She learned the poem by heart before the festival.	G3
+phrase		catch up with	phrase	赶上；追上	Walk faster so we can catch up with the others.	G3
+phrase		come up with	phrase	想出；提出	Our group hopes to come up with a clever name for the garden.	G4
+phrase		cut off	phrase	切断；中断	The storm cut off the power for several hours.	G4
+phrase		do without	phrase	没有……也能应付	We can do without sugar in this recipe.	G4
+phrase		fall behind	phrase	落后；跟不上	He does not want to fall behind in the reading challenge.	G4
+phrase		get over	phrase	克服；从（疾病等）恢复	It took her a week to get over the bad cold.	G4
+phrase		go through	phrase	经历；仔细检查	We need to go through the list before we print it.	G4
+phrase		make up for	phrase	弥补	Extra practice can make up for the missed lessons.	G4
+phrase		pass down	phrase	传下来	The family likes to pass down songs from one generation to the next.	G4
+phrase		set aside	phrase	留出；搁置	Please set aside ten minutes to check your answers.	G4
+phrase		take over	phrase	接管；承担	The vice captain will take over while she is away.	G4
+phrase		look into	phrase	调查；研究	The librarian will look into the missing book report.	G4
+phrase		set off	phrase	出发；使爆炸	We set off at dawn to reach the top before noon.	G4
+phrase		give in	phrase	让步；屈服	He would not give in, even after three failed tries.	G4
+phrase		leave out	phrase	遗漏；不包括	Do not leave out the last question on the page.	G3
+phrase		live on	phrase	继续存在；以……为食	The old songs still live on in the village.	G4

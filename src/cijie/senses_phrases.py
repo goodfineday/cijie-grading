@@ -11,6 +11,7 @@ from .phrases_v120 import PHRASE_V120_ENTRIES
 from .phrases_v121 import PHRASE_V121_ENTRIES
 from .senses_v120 import SENSE_V120_ENTRIES
 from .senses_v121 import SENSE_V121_ENTRIES
+from .senses_phrases_v131 import SENSE_V131_ENTRIES, PHRASE_V131_ENTRIES
 
 SENSE_ENTRIES: List[Dict[str, str]] = [
     {"word": "bank", "sense_id": "bank.1", "pos": "noun", "meaning_zh": "银行", "example_original": "The bank opens at nine in the morning.", "grade_band": "G1"},
@@ -80,8 +81,8 @@ PHRASE_ENTRIES: List[Dict[str, str]] = [
     {"phrase": "in front of", "meaning_zh": "在……前面", "example_original": "A tall tree stands in front of the house.", "grade_band": "G1"},
 ]
 
-SENSE_ENTRIES = SENSE_ENTRIES + SENSE_V120_ENTRIES + SENSE_V121_ENTRIES
-PHRASE_ENTRIES = PHRASE_ENTRIES + PHRASE_V120_ENTRIES + PHRASE_V121_ENTRIES
+SENSE_ENTRIES = SENSE_ENTRIES + SENSE_V120_ENTRIES + SENSE_V121_ENTRIES + SENSE_V131_ENTRIES
+PHRASE_ENTRIES = PHRASE_ENTRIES + PHRASE_V120_ENTRIES + PHRASE_V121_ENTRIES + PHRASE_V131_ENTRIES
 
 SENSE_BY_ID: Dict[str, Dict[str, str]] = {e["sense_id"]: e for e in SENSE_ENTRIES}
 PHRASE_BY_TEXT: Dict[str, Dict[str, str]] = {e["phrase"]: e for e in PHRASE_ENTRIES}

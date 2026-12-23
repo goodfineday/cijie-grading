@@ -52,6 +52,7 @@ COLUMNS = [
     "concreteness",
     "opacity",
     "zipf",
+    "zipf_source",
     "stage_code",
     "stage_name_zh",
     "stage_name_en",
@@ -353,6 +354,9 @@ def build_lexicon(
                 "concreteness": concreteness,
                 "opacity": opacity,
                 "zipf": f"{zipf:.2f}",
+                "zipf_source": (
+                    "own_profile" if word in zipf_map else f"fallback_{float(zipf_fallback):g}"
+                ),
                 "stage_code": stage["code"],
                 "stage_name_zh": stage["name_zh"],
                 "stage_name_en": stage["name_en"],

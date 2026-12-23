@@ -225,6 +225,11 @@ from .core_content_g6_v126a import CORE_G6_V126A_ENTRIES
 from .core_content_g7_v126a import CORE_G7_V126A_ENTRIES
 from .core_content_g6_v127a import CORE_G6_V127A_ENTRIES
 from .core_content_g7_v127a import CORE_G7_V127A_ENTRIES
+from .core_content_v131 import (
+    CORE_G5_V131_ENTRIES,
+    CORE_G6_V131_ENTRIES,
+    CORE_G7_V131_ENTRIES,
+)
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
 for _w, _meaning, _example in list(G1_ENTRIES) + list(G1_PLUS_ENTRIES) + list(G1_V118_ENTRIES) + list(CORE_V118_ENTRIES):
@@ -351,6 +356,7 @@ for _entries, _grade in (
     (CORE_G7_V125A_ENTRIES, "G7"), (CORE_G7_V125B_ENTRIES, "G7"),
     (CORE_G6_V126A_ENTRIES, "G6"), (CORE_G7_V126A_ENTRIES, "G7"),
     (CORE_G6_V127A_ENTRIES, "G6"), (CORE_G7_V127A_ENTRIES, "G7"),
+    (CORE_G5_V131_ENTRIES, "G5"), (CORE_G6_V131_ENTRIES, "G6"), (CORE_G7_V131_ENTRIES, "G7"),
 ):
     for _w, _meaning, _example in _entries:
         if _w not in _existing_words:

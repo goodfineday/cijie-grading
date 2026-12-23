@@ -61,3 +61,7 @@ python scripts/build_lexicon.py \
 - 本路线仍**未摆脱默认词库中的 wordfreq 派生值**——只有显式切换到本 profile 才真正清零；默认词库的许可复核问题仍保留。
 - 未使用任何第三方词频表（FrequencyWords、wordfreq、SUBTLEX、COCA 等均未使用）。
 > **状态注（v1.30.0）**：v1.29 的“未切换默认”决定已被 v1.30.0 取代——默认词库已正式切换为干净自有词频画像，详见 `docs/OWN_FREQUENCY_v1.30.md`。本文保留 v1.29 评估时的历史数据与判断依据。
+
+---
+
+> **状态（v1.31.0）**：本文为 v1.29 历史记录（当时默认未切换）；v1.30 起自有词频画像已设为默认，v1.31 见 docs/COMPLIANCE_AND_CONTENT_v1.31.md。

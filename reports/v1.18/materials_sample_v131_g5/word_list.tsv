@@ -1,0 +1,11 @@
+﻿word	ipa	ipa_source	pos	register	concreteness	opacity	zipf	stage_code	stage_name_zh	cji	gai	grade_band	grade_band_zh	gai_ease	l2_zh_load	theme	lemma_id	content_flag	meaning_zh	example_original	sense_count	confidence	evidence_ratio	review_status	source
+curious	ˈkjʊriəs	cmudict_ipa	adj		2		4.91	S3	情境阶	49.8	50.0	G5	高中	0.4969	26.0	general	curious	none	好奇的	The child is curious about stars.		中	0.7900	auto_assisted_unreviewed	original_curated_v1
+reporter	rɪˈpɔrtər	cmudict_ipa	noun		4		3.85	S3	情境阶	50.0	50.0	G5	高中	0.4995	26.0	media	reporter	none	记者	The reporter asked a good question.		中	0.7900	auto_assisted_unreviewed	original_curated_v1
+unit	ˈjunɪt	cmudict_ipa	noun		2		3.81	S3	情境阶	46.3	50.0	G5	高中	0.4439	8.0	general	unit	none	单位；单元	A meter is a unit of length.		中	0.7900	auto_assisted_unreviewed	original_curated_v1
+primrose	ˈprɪmˌroʊz	cmudict_ipa	noun		4		3.61	S3	情境阶	48.5	50.0	G5	高中	0.4779	26.0	general	primrose	none	报春花	Primrose grows along the shady path.		中	0.7900	auto_assisted_unreviewed	original_curated_v1
+emerald	ˈɛmərrəld	cmudict_ipa	noun		4		3.60	S3	情境阶	49.2	50.0	G5	高中	0.4890	26.0	general	emerald	none	翡翠；翠绿色	The lake shone with an emerald glow.		中	0.7900	auto_assisted_unreviewed	original_curated_v1
+gem	ʤɛm	cmudict_ipa	noun		2		3.59	S3	情境阶	45.7	50.0	G5	高中	0.4361	8.0	general	gem	none	宝石	The ring holds a blue gem.		中	0.7900	auto_assisted_unreviewed	original_curated_v1
+bramble	ˈbræmbəl	cmudict_ipa	noun		4		3.48	S3	情境阶	48.6	50.0	G5	高中	0.4782	32.0	general	bramble	none				中	0.7900	auto_assisted_unreviewed	original_curated_v1
+isthmus	ˈɪsməs	cmudict_ipa	noun		4		3.48	S3	情境阶	48.6	50.0	G5	高中	0.4782	18.0	general	isthmus	none	地峡	A narrow isthmus joins the two islands.		中	0.7900	auto_assisted_unreviewed	original_curated_v1
+affirm	əˈfərm	cmudict_ipa	noun		4		3.43	S3	情境阶	49.1	50.0	G5	高中	0.4857	26.0	business	affirm	none	确认；肯定	The report will affirm the original finding.		中	0.7900	auto_assisted_unreviewed	original_curated_v1
+ponder	ˈpɑndər	cmudict_ipa	noun		4		3.40	S3	情境阶	48.9	50.0	G5	高中	0.4830	26.0	general	ponder	none	沉思	He sat by the river to ponder the choice.		中	0.7900	auto_assisted_unreviewed	original_curated_v1

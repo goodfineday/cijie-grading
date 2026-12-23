@@ -79,3 +79,7 @@ python scripts\clean_frequency_experiment_v127.py `
 - v1.30.0 起默认词库 `data/cijie_lexicon.tsv` 的 `zipf` 全部来自 CiJie-Original-Frequency-1.0，默认构建、benchmark、validate、diagnostics、calibrate-reliability 均不再导入或自动启用 wordfreq；`pyproject.toml` 移除 wordfreq 可选依赖。
 - 代价如实保留：外部 L2 AoA 0.4382（旧基线 0.4678）、5,176 词学段变化、1,010 词回退 zipf=1.0、5 个罕见书面高阶词落回 S4。
 - 剩余边界：IPA 仍基于 CMUdict（BSD 风格声明）与 Misaki（Apache-2.0）转换结果；Git 历史旧提交仍保留含 wordfreq 派生数值的历史词库，对外发布请以 v1.30.0+ tag/Release 为准。详见 `docs/OWN_FREQUENCY_v1.30.md`。
+
+---
+
+> **状态（v1.31.0）**：v1.30 已从默认构建/评测路径彻底移除 wordfreq；v1.31 已清理 Git 历史中的旧词库/MIT 派生 blob 并下架旧 Release 资产（docs/HISTORY_PURGE_v1.31.md）。

@@ -79,3 +79,7 @@ python scripts\evaluate_mit_profile_v128.py
 - MIT 是仓库声明的许可，不等于律师对“OpenSubtitles 上游数据”的最终意见；商发前仍应让律师扫一眼，但这比 CC BY-SA 的 wordfreq 清晰得多。
 - 不修改 CGF-1.4 算法版本，仅替换 F 维输入数据源；所有差异通过 profile 报告披露。
 - 不对外宣称“零风险/完全自有数据”；可说“词频改用 MIT 许可的 FrequencyWords profile，算法不变、效标已复核”。
+
+---
+
+> **状态（v1.31.0）**：本方案从未采用；v1.31 已把 MIT 派生词库 blob 从 Git 历史清除，旧 Release 资产已下架。

@@ -92,6 +92,7 @@ THIRD_PARTY_NOTICES = [
     "Misaki English pronunciation lexicon (Apache-2.0) — build-time IPA reference for a subset of entries; raw lexicon not redistributed.",
     "CiJie-Original-Frequency-1.0 — zipf column is computed by this project from public-domain Project Gutenberg texts (public domain in the US) plus CiJie original corpus; no third-party frequency table is used or redistributed.",
     "Wang & Chen (2020), Frontiers in Psychology, 11, 554785, DOI 10.3389/fpsyg.2020.554785 — L2 AoA/familiarity norm, CC BY 4.0; aggregate validation statistics only, raw data not redistributed.",
+    "完整版权声明见仓库根目录及发行包内的 NOTICE 文件。",
 ]
 
 
@@ -127,12 +128,17 @@ def audit_lexicon(path: str | Path) -> Dict[str, Any]:
         warnings.append(f"{unreviewed} 个词条仍为未复核状态（auto_assisted_unreviewed / curated_overrides_unreviewed）")
     if not rows:
         errors.append("词库为空")
+    zipf_sources = Counter((r.get("zipf_source") or "unspecified").strip() or "unspecified" for r in rows)
+    notice_path = Path(__file__).with_name("NOTICE")
     return {
         "ok": not errors,
         "file": str(file_path),
         "n_rows": len(rows),
         "fieldnames": fieldnames,
         "ipa_sources": dict(sorted(ipa_sources.items())),
+        "zipf_sources": dict(sorted(zipf_sources.items())),
+        "notice_present": notice_path.exists(),
+        "notice_path": str(notice_path),
         "review_status": dict(sorted(review.items())),
         "stage_counts": dict(sorted(stage.items())),
         "grade_counts": dict(sorted(bands.items())),

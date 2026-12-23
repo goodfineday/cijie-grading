@@ -4,7 +4,9 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
-> **v1.30 当前版本（默认词库已切换为完全自有词频 · 摆脱 wordfreq）**：`data/cijie_lexicon.tsv` 的 `zipf` 全部来自 **CiJie-Original-Frequency-1.0**（Project Gutenberg 公版文本 977 本 + 儿童题材加权 + 原创语料，自建词频画像；覆盖 93.59%，1,010 词回退 1.0）；默认构建/评测/诊断**不再导入或自动启用 wordfreq**，`pyproject.toml` 移除 wordfreq 依赖。核心原创内容扩至 **8,315 条**（G1/G2 100%，按新学段 G5 79.79%、G6 40.77%、G7 15.73%）。代价如实披露：外部 L2 AoA **0.4382**（旧基线 0.4678，Δ −0.0296）、5,176 词学段变化、5 个罕见高阶词落回 S4。音标仍来自 CMUdict/Misaki 转换（保留声明）。详见 `docs/OWN_FREQUENCY_v1.30.md` 与 `reports/v1.18/RELEASE_REPORT_v1.30.0.md`。版本 1.30.0，算法继续冻结 CGF-1.4。
+> **v1.31 当前版本（完全自有版权的合规与内容收口）**：新增 `NOTICE`（随发行包分发）与 `license-audit` NOTICE 检查；默认词库新增逐词 `zipf_source` 列（`own_profile` 14,743 / `fallback_1` 1,010）；新增 v1.29→v1.30 学段迁移对照表（5,176 词）；新增公版语料复现脚本与 419 个儿童池来源编号；原创核心释义/例句扩至 **8,435 条**（G5 82.32%、G6 41.66%、G7 16.25%，总 53.55%），义项 **132 条**、短语 **200 条**；重跑嵌套验证、AI 模拟稳定性（教师 ICC 0.9383、重测 ICC 0.9678，均为合成数据）、学段预设 5 套与 G5/G7 资料样例。同时重写 Git 历史清理旧词库/MIT 派生 blob，并下架旧 Release 资产。1,010 个专业/现代词仍为回退值，公版语料时代偏差、IPA 第三方转换来源、单一外部效标、无真人/无律师复核等边界如实保留。详见 `docs/COMPLIANCE_AND_CONTENT_v1.31.md` 与 `reports/v1.18/RELEASE_REPORT_v1.31.0.md`。版本 1.31.0，算法继续冻结 CGF-1.4。
+
+> **v1.30 历史（默认词库已切换为完全自有词频 · 摆脱 wordfreq）**：`data/cijie_lexicon.tsv` 的 `zipf` 全部来自 **CiJie-Original-Frequency-1.0**（Project Gutenberg 公版文本 977 本 + 儿童题材加权 + 原创语料，自建词频画像；覆盖 93.59%，1,010 词回退 1.0）；默认构建/评测/诊断**不再导入或自动启用 wordfreq**，`pyproject.toml` 移除 wordfreq 依赖。核心原创内容扩至 **8,315 条**（G1/G2 100%，按新学段 G5 79.79%、G6 40.77%、G7 15.73%）。代价如实披露：外部 L2 AoA **0.4382**（旧基线 0.4678，Δ −0.0296）、5,176 词学段变化、5 个罕见高阶词落回 S4。音标仍来自 CMUdict/Misaki 转换（保留声明）。详见 `docs/OWN_FREQUENCY_v1.30.md` 与 `reports/v1.18/RELEASE_REPORT_v1.30.0.md`。版本 1.30.0，算法继续冻结 CGF-1.4。
 
 > **v1.29 历史（自有公版词频 profile 候选）**：用 **Project Gutenberg 版权到期文本（977 本）+ 原创语料**自行统计词频，覆盖 93.59%、外部 L2 AoA 0.4382（默认 0.4678，Δ −0.0296）；因未达采用门槛，**默认词库不切换**，干净候选 `data/cijie_lexicon_pd.tsv` 入库，可用 `--zipf-map data/own_corpus/own_pd_zipf_v129.tsv` 显式采用（详见 `docs/OWN_PD_FREQUENCY_v1.29.md`）。同时新增词库分布审计、义项/短语缺口量化、G2/G6 资料样例包与 `tests/test_v32.py`。版本 1.29.0，算法继续冻结 CGF-1.4。
 

@@ -1,0 +1,38 @@
+{
+  "framework": "CGM-1.1",
+  "package_version": "1.31.0",
+  "title": "词阶 CiJie 学习资料 · G7 学术与专业拓展",
+  "band": "G7",
+  "theme": null,
+  "n_words": 10,
+  "n_core_glossed": 6,
+  "n_original_examples": 6,
+  "n_polysemous": 0,
+  "words": [
+    "picturesque",
+    "dictionary",
+    "identical",
+    "precision",
+    "falsehood",
+    "whiteness",
+    "righteous",
+    "fruitless",
+    "frequency",
+    "statistics"
+  ],
+  "files": [
+    "word_list.tsv",
+    "word_cards.md",
+    "worksheet.md",
+    "answer_key.md"
+  ],
+  "originality": "所有标题、中文指令、词卡排版、练习模板与提示均为本项目原创；未复制教材、词典或第三方例句。",
+  "source_license": "CiJie-Original-Content-1.0（作者保留版权，允许含商业用途的使用并须署名；第三方来源另见 docs/PROVENANCE.md）",
+  "review_notice": "词库仍为自动辅助/curated 未复核版；正式出版或商用前请按复核队列完成人工审校。",
+  "checks": {
+    "ok": true,
+    "errors": [],
+    "n_expected": 10,
+    "n_listed": 10
+  }
+}

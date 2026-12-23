@@ -1,0 +1,11 @@
+﻿word	ipa	ipa_source	pos	register	concreteness	opacity	zipf	stage_code	stage_name_zh	cji	gai	grade_band	grade_band_zh	gai_ease	l2_zh_load	theme	lemma_id	content_flag	meaning_zh	example_original	sense_count	confidence	evidence_ratio	review_status	source
+picturesque	ˈpɪkʧərəsk	cmudict_ipa	adj	academic	3		4.05	S5	概念阶	71.7	68.0	G7	学术与专业拓展	0.3760	37.0	general	picturesque	none	风景如画的	The train crossed a picturesque valley surrounded by low hills.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+dictionary	ˈdɪkʃəˌnɛri	cmudict_ipa	noun	academic	2		3.87	S5	概念阶	68.8	68.0	G7	学术与专业拓展	0.3318	29.0	general	dictionary	none	词典；字典	She checked the new word in a dictionary.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+identical	aɪˈdɛntɪkəl	cmudict_ipa	adj	academic	2		3.83	S5	概念阶	68.7	68.0	G7	学术与专业拓展	0.3302	29.0	general	identical	none	完全相同的	The two vases look almost identical.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+precision	priˈsɪʒən	cmudict_ipa	noun	academic	1.5		3.82	S5	概念阶	67.7	68.0	G7	学术与专业拓展	0.3143	49.0	general	precision	none	精确；精密	The watch is built with great precision.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+falsehood	ˈfælsˌhʊd	cmudict_ipa	noun	academic	1.5		3.79	S5	概念阶	67.5	68.0	G7	学术与专业拓展	0.3116	45.0	general	falsehood	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+whiteness	ˈwaɪtnəs	cmudict_ipa	noun	academic	1.5		3.72	S5	概念阶	67.1	68.0	G7	学术与专业拓展	0.3053	29.0	general	whiteness	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+righteous	ˈraɪʧəs	cmudict_ipa	adj	academic	2		3.65	S5	概念阶	67.6	68.0	G7	学术与专业拓展	0.3140	32.0	society	righteous	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+fruitless	ˈfrutləs	cmudict_ipa	adj	academic	2		3.64	S5	概念阶	67.5	68.0	G7	学术与专业拓展	0.3131	37.0	food	fruitless	none				中	0.7878	auto_assisted_unreviewed	original_curated_v1
+frequency	ˈfrikwənsi	cmudict_ipa	noun	academic	2		3.60	S5	概念阶	68.0	68.0	G7	学术与专业拓展	0.3195	29.0	general	frequency	none	频率	The radio has a clear frequency.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+statistics	stəˈtɪstɪks	cmudict_ipa	noun	academic	3		3.59	S5	概念阶	70.4	68.0	G7	学术与专业拓展	0.3566	29.0	general	statistics	none	统计数据	The statistics show a rise in reading.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
