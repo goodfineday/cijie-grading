@@ -17,6 +17,7 @@ from typing import Dict, Optional
 from .pos_core_g1 import CORE_G1_CONCRETENESS, CORE_G1_POS
 from .pos_lexicon import CURATED_POS
 from .pos_review_v118 import POS_FIXES
+from .pos_review_v120 import POS_FIXES_V120
 from .pos_supplement import EXPLICIT_WORD_POS
 from .pos_extra import EXTRA_POS
 from .pos_g7_curated import G7_POS
@@ -109,6 +110,8 @@ def guess_pos(word: str) -> Optional[str]:
     w = re.sub(r"[^a-z]", "", word.lower())
     if not w:
         return None
+    if w in POS_FIXES_V120:
+        return POS_FIXES_V120[w]
     if w in POS_FIXES:
         return POS_FIXES[w]
     if w in CORE_G1_POS:

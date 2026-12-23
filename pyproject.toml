@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cijie-grading"
-version = "1.19.0"
+version = "1.20.0"
 description = "词阶 CiJie：六维六阶词汇难度分级算法（GAI-1.2 学段对齐、儿童适龄语义场、绝对难度层、内容敏感最低学段地板、原创分级短文/对话/听力脚本、真实人类 L2 AoA 外部效标验证与 15,753 词原创分级词库）"
 readme = "README.md"
 requires-python = ">=3.9"

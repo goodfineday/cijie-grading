@@ -7,6 +7,9 @@ from __future__ import annotations
 
 from typing import Any, Dict, List, Mapping, Optional
 
+from .phrases_v120 import PHRASE_V120_ENTRIES
+from .senses_v120 import SENSE_V120_ENTRIES
+
 SENSE_ENTRIES: List[Dict[str, str]] = [
     {"word": "bank", "sense_id": "bank.1", "pos": "noun", "meaning_zh": "银行", "example_original": "The bank opens at nine in the morning.", "grade_band": "G1"},
     {"word": "bank", "sense_id": "bank.2", "pos": "noun", "meaning_zh": "河岸", "example_original": "We sat on the bank and watched the boats.", "grade_band": "G2"},
@@ -74,6 +77,9 @@ PHRASE_ENTRIES: List[Dict[str, str]] = [
     {"phrase": "at last", "meaning_zh": "终于；最后", "example_original": "At last, the bus came around the corner.", "grade_band": "G2"},
     {"phrase": "in front of", "meaning_zh": "在……前面", "example_original": "A tall tree stands in front of the house.", "grade_band": "G1"},
 ]
+
+SENSE_ENTRIES = SENSE_ENTRIES + SENSE_V120_ENTRIES
+PHRASE_ENTRIES = PHRASE_ENTRIES + PHRASE_V120_ENTRIES
 
 SENSE_BY_ID: Dict[str, Dict[str, str]] = {e["sense_id"]: e for e in SENSE_ENTRIES}
 PHRASE_BY_TEXT: Dict[str, Dict[str, str]] = {e["phrase"]: e for e in PHRASE_ENTRIES}

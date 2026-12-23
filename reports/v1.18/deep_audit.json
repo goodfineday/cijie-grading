@@ -24,13 +24,13 @@
     "level_counts": {
       "L1": 456,
       "L6": 3455,
-      "L5": 2734,
-      "L7": 5134,
-      "L4": 1985,
-      "L2": 934,
-      "L3": 1055
+      "L5": 2748,
+      "L7": 5136,
+      "L4": 1976,
+      "L2": 939,
+      "L3": 1043
     },
-    "child_eligible": 1297
+    "child_eligible": 1304
   },
   "metadata": {
     "pos_blank_count": 0,
@@ -186,8 +186,8 @@
       ]
     }
   },
-  "core_content_entries": 1234,
-  "core_content_in_lexicon": 1234,
+  "core_content_entries": 1595,
+  "core_content_in_lexicon": 1595,
   "status_counts": {
     "auto_assisted_unreviewed": 15441,
     "curated_overrides_unreviewed": 312

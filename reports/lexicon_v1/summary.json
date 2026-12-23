@@ -19,11 +19,11 @@
   "curated_override_words": 312,
   "stage_counts": {
     "S1": 180,
-    "S2": 2185,
-    "S3": 5108,
+    "S2": 2179,
+    "S3": 5114,
     "S4": 2510,
-    "S5": 2256,
-    "S6": 3514
+    "S5": 2257,
+    "S6": 3513
   },
   "confidence_counts": {
     "中": 15441,
@@ -39,30 +39,30 @@
   "grade_framework": "GAI-1.2",
   "grade_counts": {
     "G1": 400,
-    "G2": 290,
-    "G3": 1871,
-    "G4": 1870,
-    "G5": 2743,
+    "G2": 291,
+    "G3": 1864,
+    "G4": 1859,
+    "G5": 2758,
     "G6": 3448,
-    "G7": 5131
+    "G7": 5133
   },
   "cumulative_grade_counts": {
     "G1": 400,
-    "G2": 690,
-    "G3": 2561,
-    "G4": 4431,
-    "G5": 7174,
-    "G6": 10622,
+    "G2": 691,
+    "G3": 2555,
+    "G4": 4414,
+    "G5": 7172,
+    "G6": 10620,
     "G7": 15753
   },
   "level_counts": {
     "L1": 456,
-    "L2": 934,
-    "L3": 1055,
-    "L4": 1985,
-    "L5": 2734,
+    "L2": 939,
+    "L3": 1043,
+    "L4": 1976,
+    "L5": 2748,
     "L6": 3455,
-    "L7": 5134
+    "L7": 5136
   },
   "level_cuts": [
     32.0,
@@ -99,11 +99,11 @@
       "max_band": "G7"
     }
   },
-  "child_pool_eligible": 1297,
-  "child_bands_eligible": 690,
+  "child_pool_eligible": 1304,
+  "child_bands_eligible": 691,
   "pos_secondary_filled": 72,
   "lemma_linked": 31,
-  "gai_mean": 59.13,
+  "gai_mean": 59.14,
   "gai_min": 17.2,
   "gai_max": 89.2,
   "l2_zh_load_mean": 26.41,
@@ -157,10 +157,10 @@
     "high": 43
   },
   "core_content": {
-    "core_entries": 1234,
-    "core_in_lexicon": 1234,
+    "core_entries": 1595,
+    "core_in_lexicon": 1595,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.0783,
+    "coverage_ratio": 0.1013,
     "note": "种子层只覆盖部分高频词；未覆盖词不编造释义，可继续按同一格式扩充或由教师按合法来源补充。"
   },
   "grade_quota_note": "G1–G7 为原创学段适配带（G1/G2 儿童池 + L1–L7 绝对 GAI 层 + 内容敏感最低学段地板），不是任何官方课标或教材的官方对应；可用 school-presets 导出累计上限。",

@@ -8,22 +8,22 @@
     "n_words": 350,
     "n_raters": 3,
     "noise_sd": 3.5,
-    "krippendorff_alpha_ordinal": 0.8314,
-    "cohen_kappa_quadratic_first_two": 0.8967,
-    "icc_2_1": 0.8867,
-    "consensus_exact_accuracy": 0.4771,
-    "consensus_adjacent_accuracy": 0.9771,
-    "mean_absolute_stage_error": 0.546,
-    "spearman_mean_score_vs_cji": 0.9639,
+    "krippendorff_alpha_ordinal": 0.832,
+    "cohen_kappa_quadratic_first_two": 0.9048,
+    "icc_2_1": 0.8814,
+    "consensus_exact_accuracy": 0.44,
+    "consensus_adjacent_accuracy": 0.98,
+    "mean_absolute_stage_error": 0.58,
+    "spearman_mean_score_vs_cji": 0.9556,
     "note": "合成 AI 盲评者使用独立特征（不含 CJI/GAI）并加噪声；仅用于内部预验证。"
   },
   "child_appropriateness_review": {
-    "n_words": 690,
+    "n_words": 691,
     "n_raters": 3,
     "noise_sd": 0.25,
-    "mean_score": 4.535,
-    "acceptable_rate": 0.9725,
-    "borderline_or_low_count": 19,
+    "mean_score": 4.529,
+    "acceptable_rate": 0.9711,
+    "borderline_or_low_count": 20,
     "lowest_20": [
       {
         "word": "supermarket",
@@ -31,6 +31,14 @@
       },
       {
         "word": "station",
+        "score": 3.33
+      },
+      {
+        "word": "vegetable",
+        "score": 3.33
+      },
+      {
+        "word": "watermelon",
         "score": 3.33
       },
       {
@@ -90,20 +98,12 @@
         "score": 3.67
       },
       {
-        "word": "vegetable",
-        "score": 3.67
-      },
-      {
-        "word": "watermelon",
-        "score": 3.67
-      },
-      {
         "word": "work",
         "score": 3.67
       },
       {
-        "word": "ask",
-        "score": 4.0
+        "word": "you",
+        "score": 3.67
       }
     ],
     "note": "AI 模拟儿童适龄审查员（1–5 分，≥4 视为适龄），特征独立于 CJI/GAI/child_tier；分数集中在高分区，故只报告共识均分与复核排序，不把 α/ICC 当作信度证据；不是真人教师评审。"
@@ -113,11 +113,11 @@
     "n_students": 210,
     "n_fitted_items": 42,
     "converged": true,
-    "iterations": 11,
+    "iterations": 12,
     "dropped_items": [],
-    "rasch_vs_true_b_rmse": 0.1877,
-    "spearman_rasch_b_vs_cji": 0.9557,
-    "spearman_rasch_b_vs_true_b": 0.9863,
+    "rasch_vs_true_b_rmse": 0.1952,
+    "spearman_rasch_b_vs_cji": 0.9536,
+    "spearman_rasch_b_vs_true_b": 0.9904,
     "note": "合成学生按学段潜能力生成作答；仅用于内部预验证，不是真实学生常模。"
   },
   "files": [
@@ -127,12 +127,12 @@
     "ai_validation.json"
   ],
   "content_seed": {
-    "core_entries": 1234,
-    "core_in_lexicon": 1234,
+    "core_entries": 1595,
+    "core_in_lexicon": 1595,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.0783,
+    "coverage_ratio": 0.1013,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
-    "sense_entries": 32,
-    "phrase_entries": 30
+    "sense_entries": 52,
+    "phrase_entries": 80
   }
 }

@@ -1,12 +1,12 @@
 {
-  "n_entries": 1234,
-  "n_unique": 1234,
+  "n_entries": 1595,
+  "n_unique": 1595,
   "grade_counts": {
     "G1": 400,
-    "G3": 539,
-    "G2": 290,
-    "G4": 4,
-    "G5": 1
+    "G3": 760,
+    "G2": 291,
+    "G4": 140,
+    "G5": 4
   },
   "issue_counts": {},
   "issues": [],
@@ -28,6 +28,91 @@
     },
     {
       "word": "battle",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "war",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "war",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "fight",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "fight",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "hate",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "blood",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "blood",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gun",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "gun",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "fear",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gay",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "crime",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "criminal",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "injury",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "mad",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "illegal",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "smoke",
       "type": "flagged_headword_in_core",
       "detail": "medium"
     }

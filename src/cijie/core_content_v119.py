@@ -12,6 +12,7 @@ portrait\t肖像；画像\tShe painted a portrait of her grandmother.
 theatre\t剧院\tWe watched a puppet show at the theatre.
 watermelon\t西瓜\tWe shared a sweet watermelon after lunch.
 wildlife\t野生动物\tThe park protects local wildlife.
+tenant\t租户；房客\tThe tenant paid the rent on time.
 """
 
 

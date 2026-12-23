@@ -182,6 +182,8 @@ from .core_content_g1_v118 import G1_V118_ENTRIES
 from .core_content_v118 import CORE_V118_ENTRIES
 from .core_content_g2_v118 import CORE_G2_V118_ENTRIES
 from .core_content_g3_v119 import CORE_G3_V119_ENTRIES
+from .core_content_g3_v120 import CORE_G3_V120_ENTRIES
+from .core_content_g4_v120 import CORE_G4_V120_ENTRIES
 from .core_content_v119 import CORE_V119_ENTRIES
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
@@ -232,6 +234,19 @@ for _w, _meaning, _example in CORE_G3_V119_ENTRIES:
             }
         )
         _existing_words.add(_w)
+
+for _entries, _grade in ((CORE_G3_V120_ENTRIES, "G3"), (CORE_G4_V120_ENTRIES, "G4")):
+    for _w, _meaning, _example in _entries:
+        if _w not in _existing_words:
+            CORE_ENTRIES.append(
+                {
+                    "word": _w,
+                    "meaning_zh": _meaning,
+                    "example_original": _example,
+                    "grade_band": _grade,
+                }
+            )
+            _existing_words.add(_w)
 
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 

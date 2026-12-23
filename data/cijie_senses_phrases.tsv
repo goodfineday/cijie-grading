@@ -31,6 +31,26 @@ sense	order.1	order	noun	顺序；命令	Put the pictures in the right order.	G2
 sense	order.2	order	verb	点（餐）；订购	We ordered two bowls of noodles.	G2
 sense	class.1	class	noun	班级；课	Our class has twenty-eight students.	G1
 sense	class.2	class	noun	类别；等级	This ticket is for first-class travel.	G4
+sense	run.1	run	verb	跑；奔跑	The children run around the playground.	G1
+sense	run.2	run	verb	经营；管理	Her parents run a small bookshop.	G5
+sense	take.1	take	verb	拿；带走	Please take this box to the office.	G1
+sense	take.2	take	verb	乘坐	We take the bus to school every day.	G1
+sense	get.1	get	verb	得到；收到	I get a new book on my birthday.	G1
+sense	get.2	get	verb	到达	We get to the station at noon.	G2
+sense	make.1	make	verb	制作；做	We make paper flowers in art class.	G1
+sense	make.2	make	verb	使；让	The funny story can make us laugh.	G2
+sense	head.1	head	noun	头	She put a warm hat on her head.	G1
+sense	head.2	head	verb	朝……前进	We head toward the gate after lunch.	G3
+sense	hand.1	hand	noun	手	Wash your hand before you eat.	G1
+sense	hand.2	hand	verb	递给	Please hand me a pencil.	G2
+sense	face.1	face	noun	脸	A smile appeared on her face.	G1
+sense	face.2	face	verb	面对	We face a hard task together.	G3
+sense	point.1	point	noun	要点；点	The teacher wrote a point on the board.	G2
+sense	point.2	point	verb	指着；指向	He will point at the map.	G2
+sense	rest.1	rest	verb	休息	We rest under the tree after lunch.	G1
+sense	rest.2	rest	noun	其余部分	I read the rest of the story.	G3
+sense	matter.1	matter	noun	事情；问题	This is a small matter, not a big problem.	G2
+sense	matter.2	matter	verb	要紧；关系重大	It can matter that we arrive on time.	G3
 phrase		get up	phrase	起床	I get up at six on school days.	G1
 phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
@@ -61,3 +81,53 @@ phrase		ask for	phrase	请求；要求	She asked for a glass of water.	G2
 phrase		look forward to	phrase	期待	We look forward to seeing you again.	G3
 phrase		at last	phrase	终于；最后	At last, the bus came around the corner.	G2
 phrase		in front of	phrase	在……前面	A tall tree stands in front of the house.	G1
+phrase		break down	phrase	出故障；分解	The old bus may break down on the hill.	G3
+phrase		bring up	phrase	提出；养育	She will bring up a new idea at the meeting.	G3
+phrase		call off	phrase	取消	The school will call off the match because of rain.	G3
+phrase		carry on	phrase	继续	Please carry on with your reading.	G2
+phrase		carry out	phrase	执行；开展	The class will carry out a small survey.	G3
+phrase		check out	phrase	查看；结账离开	You can check out the new books here.	G2
+phrase		cheer up	phrase	振作起来；使高兴	The funny song helped cheer up the child.	G2
+phrase		clean up	phrase	清理；打扫	We clean up the classroom after art.	G2
+phrase		come across	phrase	偶然遇到；发现	I came across an old photo in the drawer.	G3
+phrase		come along	phrase	一起来；进展	Come along with us to the library.	G2
+phrase		come out	phrase	出来；出版	The sun will come out after the rain.	G2
+phrase		cut down	phrase	砍倒；减少	We should cut down on paper waste.	G3
+phrase		deal with	phrase	处理；应对	She knows how to deal with a busy day.	G3
+phrase		depend on	phrase	依靠；取决于	Plants depend on sunlight and water.	G3
+phrase		drop by	phrase	顺便拜访	Drop by my house after school.	G3
+phrase		end up	phrase	最终成为；最后到达	We may end up at the park.	G3
+phrase		figure out	phrase	弄明白；想出	Can you figure out this puzzle?	G3
+phrase		fill in	phrase	填写；填入	Please fill in your name and class.	G2
+phrase		focus on	phrase	专注于	Focus on one task at a time.	G3
+phrase		get along	phrase	相处；进展	The two new students get along well.	G3
+phrase		get back	phrase	回来；取回	We will get back before dark.	G2
+phrase		get ready	phrase	准备好	Please get ready for the trip.	G2
+phrase		go on	phrase	继续；发生	The show will go on after the break.	G2
+phrase		grow up	phrase	长大	She wants to grow up to be a teacher.	G2
+phrase		hand in	phrase	上交；提交	Hand in your notebook before lunch.	G2
+phrase		hang out	phrase	闲逛；一起玩	We hang out in the park on Sundays.	G3
+phrase		hold on	phrase	等一下；抓住	Hold on, I need my coat.	G2
+phrase		keep on	phrase	继续	Keep on trying until you succeed.	G2
+phrase		keep up	phrase	跟上；保持	Walk fast and keep up with me.	G3
+phrase		look up	phrase	查阅；向上看	Look up the new word in the book.	G2
+phrase		make sure	phrase	确保；查明	Make sure the door is closed.	G2
+phrase		make up	phrase	编造；组成；弥补	The children make up a funny story.	G3
+phrase		pass by	phrase	经过；路过	We pass by the bakery every morning.	G2
+phrase		pay attention to	phrase	注意	Please pay attention to the road signs.	G3
+phrase		point out	phrase	指出	The guide will point out the oldest tree.	G3
+phrase		put away	phrase	收好；放回原处	Put away your books after class.	G2
+phrase		put off	phrase	推迟	Do not put off your homework until tonight.	G3
+phrase		run out of	phrase	用完；耗尽	We run out of milk this morning.	G3
+phrase		set up	phrase	建立；搭起	They set up a tent near the lake.	G2
+phrase		show up	phrase	出现；露面	The guest will show up at noon.	G3
+phrase		switch on	phrase	打开（电器）	Switch on the light when you enter.	G2
+phrase		take off	phrase	脱下；起飞	The plane will take off at nine.	G2
+phrase		take part in	phrase	参加	Many students take part in the sports day.	G3
+phrase		take place	phrase	发生；举行	The concert will take place in the hall.	G3
+phrase		try on	phrase	试穿	You can try on the new shoes.	G2
+phrase		turn down	phrase	调低；拒绝	Please turn down the radio a little.	G3
+phrase		turn up	phrase	调高；出现	Turn up the volume so everyone can hear.	G3
+phrase		work out	phrase	解决；锻炼	We can work out the answer together.	G3
+phrase		wrap up	phrase	包好；结束	Please wrap up the gift in blue paper.	G3
+phrase		stay up late	phrase	熬夜	Do not stay up late before a test.	G3
