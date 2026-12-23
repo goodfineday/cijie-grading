@@ -27,7 +27,7 @@ def _lex(path: Path):
 
 class V132Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.33.0")
+        self.assertEqual(cijie.__version__, "1.34.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -43,7 +43,7 @@ class V132Test(unittest.TestCase):
         )
         self.assertEqual(
             Counter(r["frequency_evidence"] for r in rows),
-            {"corpus_measured": 14743, "supplemental_corpus": 222, "morphological_backoff": 526, "missing": 262},
+            {"corpus_measured": 14743, "supplemental_corpus": 526, "morphological_backoff": 484},
         )
         for r in rows:
             if r["frequency_evidence"] == "missing":
@@ -69,8 +69,8 @@ class V132Test(unittest.TestCase):
         self.assertEqual(counts["G1"], 400)
         self.assertEqual(counts["G2"], 273)
         self.assertEqual(counts["G5"], 2151)
-        self.assertEqual(counts["G6"], 1524)
-        self.assertEqual(counts["G7"], 1165)
+        self.assertEqual(counts["G6"], 1525)
+        self.assertEqual(counts["G7"], 1164)
         for w in ("vaguely", "parental", "cautious"):
             self.assertIn(w, CORE_BY_WORD)
             self.assertTrue(CORE_BY_WORD[w]["meaning_zh"])
@@ -90,12 +90,12 @@ class V132Test(unittest.TestCase):
         manifest = ROOT / "data" / "own_corpus" / "manifest.tsv"
         audit = corpus_manifest_audit.audit_manifest(manifest, ROOT / "data" / "own_corpus" / "texts")
         self.assertTrue(audit["eligible"])
-        self.assertEqual(audit["n_docs"], 35)
-        self.assertEqual(audit["n_eligible"], 35)
+        self.assertEqual(audit["n_docs"], 44)
+        self.assertEqual(audit["n_eligible"], 44)
         with manifest.open("r", encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh, delimiter="\t"))
         modern = [r for r in rows if r["source_type"] == "original_modern_supplement"]
-        self.assertEqual(len(modern), 23)
+        self.assertEqual(len(modern), 32)
         self.assertTrue(all(r["license"] == "ORIGINAL" for r in modern))
         self.assertTrue(all((ROOT / "data" / "own_corpus" / "texts" / r["file_path"]).is_file() for r in modern))
 
@@ -112,10 +112,10 @@ class V132Test(unittest.TestCase):
         self.assertIn("不是真人", rep["note"])
 
     def test_data_contract_export(self):
-        out = ROOT / "dist_data" / "cijie-1.33.0"
+        out = ROOT / "dist_data" / "cijie-1.34.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["schema_version"], "cijie-data-contract-1.1")
-        self.assertEqual(manifest["lexicon_version"], "1.33.0")
+        self.assertEqual(manifest["lexicon_version"], "1.34.0")
         self.assertEqual(manifest["counts"], {"lexicon": 15753, "lexicon_clean": 15753, "core_content": 8973, "senses_phrases": 545})
         for name, meta in manifest["files"].items():
             data = (out / name).read_bytes()

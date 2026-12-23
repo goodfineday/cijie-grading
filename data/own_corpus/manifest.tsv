@@ -1,4 +1,4 @@
-﻿doc_id	title	author	year	license	source_type	file_path	sha256	word_count
+doc_id	title	author	year	license	source_type	file_path	sha256	word_count
 orig_001	The Morning Market	CiJie Original	2026	ORIGINAL	original	orig_001.txt	19b7f3c55032aa67d9fc62d354463edc55f2e3ce10210e075f0fe2eefc225666	123
 orig_002	A Room for Quiet Reading	CiJie Original	2026	ORIGINAL	original	orig_002.txt	d023935bd07bd9e0a90a7f1b8a045a9af30454cf1067eef75a39ea4ff9c0aad7	121
 orig_003	Low Tide at the Rock Pool	CiJie Original	2026	ORIGINAL	original	orig_003.txt	2a4466e56ddae417418323c59a57d05801cc9d6af13484571bf48fd798174366	116
@@ -34,3 +34,12 @@ mod_020	The Language of Words	CiJie Original	2026	ORIGINAL	original_modern_suppl
 mod_021	Public Health in a Changing Climate	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_021.txt	73c2b2b1f8cb80bb600d9c3a79c04b04ca4ee09f43c953411236fdc6661ae270	118
 mod_022	Old Words in Modern Use	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_022.txt	291ddda859b67a44731144069caa3aef66755f07b50c11d3b9188dc8368edcc2	125
 mod_023	The Quiet Infrastructure of a City	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_023.txt	5a423b25c047312b6de015a0b09388e35527006b868a50336086739101c94c4a	124
+mod_024	A Field Guide to Cells and Living Systems	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_024.txt	89b3b7a54fab95786068aab78c6f32f58d958241056cdddd1156b18eed35a0d1	472
+mod_025	Notes from a Laboratory and an Observatory	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_025.txt	1f616b7d7a8fda5cb26990f6b2607badc1a1d4589773663082d9cbb9d882ee6f	414
+mod_026	How a Data Team Tests an Idea	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_026.txt	8139a0db3631dae05d38ae0301ff7886ac35df64d372665d21a88316916679dc	386
+mod_027	A Short Dictionary of Civic Life	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_027.txt	0cd27b182d3f0add59240f3b7b7863a993944ab11ed90fdea95514473555fa99	531
+mod_028	A Train Journey Between Kitchens	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_028.txt	7bcbfd5a2bd57bb786df5ed53f0ea68e5f0d80da050ba3c6548580d7a00c68d8	360
+mod_029	The Craft Behind a Small Concert	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_029.txt	400b98d32a9d47f03f408448bbdbac79e9045be4bf9bea644f5c75a555c62cdf	344
+mod_030	Small Machines, Long Journeys	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_030.txt	9cdb5fe6dc50767bfe1383d4b10557d9a043ee0254c2cb76a4c9768bf70bae11	410
+mod_031	A Notebook on Tools, Bodies and Learning	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_031.txt	626662b6a90d5b0d61c4932251c1c852d473ce2599ccb26e0161ee9f66ea273c	542
+mod_032	A Short Glossary for Health and Design	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_032.txt	d2958bcfd3760efc63d42364863e0a76a26af22ced89e00d2b4f297108f009c7	236

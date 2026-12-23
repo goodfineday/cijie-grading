@@ -1,10 +1,10 @@
-"""自有词频访问层（CiJie-Original-Frequency-1.2）。
+"""自有词频访问层（CiJie-Original-Frequency-1.3）。
 
 v1.30 起，默认词库的 ``zipf`` 来自本项目自建词频画像
 （``data/own_corpus/own_frequency_profile.tsv``：Project Gutenberg 公版文本 +
-儿童/校园题材加权 + 本项目原创语料，自写脚本计算）。本模块让库内评测/诊断
-工具默认读取随包词库的自有 ``zipf``，不再自动导入 ``wordfreq``。
-只有显式传入 ``use_wordfreq=True`` 时才走可选的 ``wordfreq`` 兼容路径。
+儿童/校园题材加权 + 44 篇本项目原创语料（约 7,935 词），自写脚本计算；
+现代语料独有词用经验贝叶斯收缩，形态回退词用 50% 收缩）。本模块让库内评测/诊断
+工具默认读取随包词库的自有 ``zipf``；wordfreq 兼容路径已在 v1.33 彻底移除。
 """
 
 from __future__ import annotations
@@ -14,7 +14,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Callable, Dict, Optional
 
-OWN_FREQUENCY_PROFILE = "CiJie-Original-Frequency-1.2"
+OWN_FREQUENCY_PROFILE = "CiJie-Original-Frequency-1.3"
 
 
 def _default_lexicon_path() -> Path:

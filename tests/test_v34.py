@@ -23,7 +23,7 @@ def _lex(path: Path):
 
 class V131Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.33.0")
+        self.assertEqual(cijie.__version__, "1.34.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_zipf_source_column_and_values(self):
@@ -37,10 +37,7 @@ class V131Test(unittest.TestCase):
             [(r["word"], r["zipf"], r["zipf_source"], r["cji"], r["grade_band"]) for r in pkg],
         )
         src = Counter(r["zipf_source"] for r in rows)
-        self.assertEqual(src, {"own_profile": 14743, "own_modern_supplement": 222, "own_morph_backoff": 526, "fallback_1": 262})
-        for r in rows:
-            if r["zipf_source"] == "fallback_1":
-                self.assertEqual(r["zipf"], "1.00")
+        self.assertEqual(src, {"own_profile": 14743, "own_modern_supplement": 526, "own_morph_backoff": 484})
         self.assertFalse(any("wordfreq" in k.lower() for k in rows[0]))
 
     def test_notice_file_and_audit(self):
@@ -50,20 +47,20 @@ class V131Test(unittest.TestCase):
         self.assertTrue(pkg_notice.exists())
         self.assertEqual(root_notice.read_bytes(), pkg_notice.read_bytes())
         text = root_notice.read_text(encoding="utf-8")
-        for needle in ("CiJie-Original-Content-1.0", "CiJie-Original-Frequency-1.2", "Carnegie Mellon", "Apache License", "CC BY 4.0"):
+        for needle in ("CiJie-Original-Content-1.0", "CiJie-Original-Frequency-1.3", "Carnegie Mellon", "Apache License", "CC BY 4.0"):
             self.assertIn(needle, text)
         audit = audit_lexicon(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertTrue(audit["ok"])
         self.assertTrue(audit["notice_present"])
-        self.assertEqual(audit["zipf_sources"], {"own_profile": 14743, "own_modern_supplement": 222, "own_morph_backoff": 526, "fallback_1": 262})
+        self.assertEqual(audit["zipf_sources"], {"own_profile": 14743, "own_modern_supplement": 526, "own_morph_backoff": 484})
 
     def test_core_content_v131_expansion(self):
         self.assertEqual(len(CORE_ENTRIES), 8973)
         self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 8973)
         counts = Counter(e["grade_band"] for e in CORE_ENTRIES)
         self.assertEqual(counts["G5"], 2151)
-        self.assertEqual(counts["G6"], 1524)
-        self.assertEqual(counts["G7"], 1165)
+        self.assertEqual(counts["G6"], 1525)
+        self.assertEqual(counts["G7"], 1164)
         for w, band in (("evidently", "G5"), ("accompany", "G6"), ("picturesque", "G7")):
             e = CORE_BY_WORD[w]
             self.assertEqual(e["grade_band"], band)

@@ -31,7 +31,7 @@ def _zipf_provider():
 def _resolve_zipf_provider(use_wordfreq: Optional[bool]):
     """解析词频来源。
 
-    None  → 默认使用随包词库的自有词频画像（CiJie-Original-Frequency-1.2）
+    None  → 默认使用随包词库的自有词频画像（CiJie-Original-Frequency-1.3）
     True  → 已移除，显式报错
     False → 不使用词频（无 F 维度）
     """

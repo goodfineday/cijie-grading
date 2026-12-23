@@ -29,8 +29,8 @@ class V125Test(unittest.TestCase):
         self.assertEqual(counts["G3"], 1780)
         self.assertEqual(counts["G4"], 1680)
         self.assertEqual(counts["G5"], 2151)
-        self.assertEqual(counts["G6"], 1524)
-        self.assertEqual(counts["G7"], 1165)
+        self.assertEqual(counts["G6"], 1525)
+        self.assertEqual(counts["G7"], 1164)
         self.assertIn("hurl", CORE_BY_WORD)
         self.assertIn("synthetic", CORE_BY_WORD)
         self.assertIn("irrigation", CORE_BY_WORD)
@@ -45,8 +45,8 @@ class V125Test(unittest.TestCase):
     def test_corpus_manifest_audit_valid_and_invalid(self) -> None:
         audit = json.loads((ROOT / "reports/v1.18/corpus_manifest_audit.json").read_text(encoding="utf-8"))
         self.assertTrue(audit["eligible"])
-        self.assertEqual(audit["n_docs"], 35)
-        self.assertEqual(audit["n_eligible"], 35)
+        self.assertEqual(audit["n_docs"], 44)
+        self.assertEqual(audit["n_eligible"], 44)
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             (root / "a.txt").write_text("The quiet river runs past the old mill.", encoding="utf-8")

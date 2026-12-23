@@ -1,0 +1,59 @@
+{
+  "comparison": "v1.33 frequency 1.2 -> v1.34 frequency 1.3",
+  "n_words": 15753,
+  "new_source_counts": {
+    "own_profile": 14743,
+    "own_modern_supplement": 526,
+    "own_morph_backoff": 484
+  },
+  "new_evidence_counts": {
+    "corpus_measured": 14743,
+    "supplemental_corpus": 526,
+    "morphological_backoff": 484
+  },
+  "old_missing_now_covered": 262,
+  "old_missing_now_supplemental": 262,
+  "old_morph_still_low": 484,
+  "old_morph_now_supplemental": 42,
+  "supplemental_total": 526,
+  "supplemental_zipf_range": [
+    3.26,
+    3.5
+  ],
+  "stage_changed_total": 319,
+  "stage_changed_ratio": 0.0203,
+  "mean_abs_cji_delta_all": 0.463,
+  "grade_moves_top12": [
+    [
+      "G7->G6",
+      128
+    ],
+    [
+      "G6->G5",
+      77
+    ],
+    [
+      "G7->G5",
+      30
+    ],
+    [
+      "G6->G4",
+      8
+    ]
+  ],
+  "new_grade_counts": {
+    "G3": 1783,
+    "G7": 5588,
+    "G6": 3488,
+    "G5": 2485,
+    "G4": 1736,
+    "G2": 273,
+    "G1": 400
+  },
+  "new_cji_mean": 59.63,
+  "notes": [
+    "v1.34 新增 9 篇原创现代说明文（44 篇总量，约 7,935 词），覆盖旧版 262 个 missing 词及 42 个形态回退词。",
+    "现代语料独有的词采用经验贝叶斯收缩（prior=2.0, k=10000），不再按混合总语料池压到 zipf<1。",
+    "仍有 484 个形态回退词（low）属于弱先验；零 missing 只是覆盖完整，不等于每个词都有大语料实测。"
+  ]
+}

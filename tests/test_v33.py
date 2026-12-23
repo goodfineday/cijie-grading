@@ -22,7 +22,7 @@ def _lex(path: Path):
 
 class V130Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.33.0")
+        self.assertEqual(cijie.__version__, "1.34.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_default_lexicon_uses_own_frequency(self):
@@ -38,12 +38,12 @@ class V130Test(unittest.TestCase):
             counts[r["grade_band"]] = counts.get(r["grade_band"], 0) + 1
         self.assertEqual(
             counts,
-            {"G1": 400, "G2": 273, "G3": 1783, "G4": 1728, "G5": 2378, "G6": 3445, "G7": 5746},
+            {"G1": 400, "G2": 273, "G3": 1783, "G4": 1736, "G5": 2485, "G6": 3488, "G7": 5588},
         )
         s = json.loads((ROOT / "reports" / "lexicon_v1" / "summary.json").read_text(encoding="utf-8"))
-        self.assertIn("CiJie-Original-Frequency-1.2", s["zipf_source"])
+        self.assertIn("CiJie-Original-Frequency-1.3", s["zipf_source"])
         self.assertNotIn("wordfreq", s["zipf_source"].lower())
-        self.assertEqual(s["zipf_map_covered"], 15491)
+        self.assertEqual(s["zipf_map_covered"], 15753)
         self.assertEqual(s["zipf_fallback"], 1.0)
         self.assertEqual(s["n_words"], 15753)
 

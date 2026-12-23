@@ -18,7 +18,7 @@ import corpus_manifest_audit  # noqa: E402
 
 class V126Test(unittest.TestCase):
     def test_version_and_core(self) -> None:
-        self.assertEqual(cijie.__version__, "1.33.0")
+        self.assertEqual(cijie.__version__, "1.34.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(len(CORE_ENTRIES), 8973)
         for w in ("aggregate", "optimization", "validation"):
@@ -29,11 +29,11 @@ class V126Test(unittest.TestCase):
         texts = ROOT / "data/own_corpus/texts"
         audit = corpus_manifest_audit.audit_manifest(manifest, texts)
         self.assertTrue(audit["eligible"])
-        self.assertEqual(audit["n_docs"], 35)
+        self.assertEqual(audit["n_docs"], 44)
         self.assertGreaterEqual(audit["total_words"], 4200)
         got, docs = build_own_corpus_zipf.collect_texts(True, manifest, texts)
-        self.assertEqual(docs, 35)
-        self.assertGreaterEqual(len(got), 35)
+        self.assertEqual(docs, 44)
+        self.assertGreaterEqual(len(got), 44)
 
     def test_pilot_is_synthetic(self) -> None:
         p = ROOT / "reports/v1.18/human_study_pilot_v126.json"
@@ -48,7 +48,7 @@ class V126Test(unittest.TestCase):
 
     def test_corpus_report(self) -> None:
         r = json.loads((ROOT / "reports/v1.18/own_corpus_zipf_report.json").read_text(encoding="utf-8"))
-        self.assertEqual(r["manifest_docs_included"], 35)
+        self.assertEqual(r["manifest_docs_included"], 35)  # 基础词频池 v1.29 快照（35 篇），现代 32 篇另走补充通道
         self.assertGreaterEqual(r["total_tokens"], 80000)
         gate = json.loads((ROOT / "reports/v1.18/own_corpus_gate.json").read_text(encoding="utf-8"))
         self.assertFalse(gate["passed"])

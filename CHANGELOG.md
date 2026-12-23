@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.34.0] — 2026-12-24
+
+### 零缺失词频 1.3、44 篇原创语料与全链路重估
+
+- **9 篇原创现代说明文**：新增 `data/own_corpus/texts/mod_024.txt … mod_032.txt`（覆盖生物、化学/物理、数据/统计、公民生活、饮食、音乐艺术、工具交通、身体学习、健康设计），精准覆盖 v1.33 全部 262 个 missing 词（0 个未覆盖）并覆盖 42 个形态回退词。manifest 扩至 **44 篇、7,935 词**，`corpus_manifest_audit.py`：n_docs=44 / n_eligible=44 / eligible=true。
+- **自有词频 1.3**：`scripts/build_frequency_profile_v134.py` 改为经验贝叶斯收缩——现代独有词不再被压到 zipf<1，而是 `MODERN_PRIOR_ZIPF=2.0`、`MODERN_SHRINK_K=10000.0`、`z=2.0+w·(zipf_modern−2.0)`（`w=N/(N+10000)`）。结果覆盖 **15,753/15,753=100%**：`own_profile 14,743 / own_modern_supplement 526 / own_morph_backoff 484`，`missing 0 / fallback_1 0`；补充词 zipf 3.26–3.50；框架标识 `CiJie-Original-Frequency-1.3`。
+- **重建双词库**：默认词库与 clean-room 词库均重新生成并同步进 `src/cijie/data/`。默认：CJI 均值 **59.63**；阶段 S1 205/S2 2,094/S3 4,730/S4 2,363/S5 2,439/S6 3,922；学段 **G1 400 / G2 273 / G3 1,783 / G4 1,736 / G5 2,485 / G6 3,488 / G7 5,588**。clean-room：CJI 均值 60.2；r=0.9992、MAD 0.693、阶段一致 94.64%、学段一致 96.96%。
+- **迁移与敏感性审计**：`frequency_migration_v134.json` 旧 262 missing 全部转实测，42 个旧 morph 转实测、484 仍 low；全库阶段变化 319（2.03%），主要 G7→G6 128、G6→G5 77。`fallback_sensitivity_v132.json`：supplemental 526 相对 1.0 阶段变化 55.13%（中位 |ΔCJI| 11.95），morph 484 为 29.34%（6.85）。`gai_boundary_v132.json`：±1 内 2,964、±2 内 5,990、±3 内 8,815；AI 编辑预审低确定（max p<0.8）5,610（35.61%）。
+- **核心内容同步**：8,973 条原创释义例句随新学段重算覆盖：G3 1,780/1,783、G4 1,680/1,736、G5 2,151/2,485、G6 1,525/3,488、G7 1,164/5,588，总 56.96%；`audit_core_content.py` 0 问题；义项 236 条、短语 309 条；AI 编辑预审核心 0 问题（synthetic，非真人）。
+- **契约与文档**：新增 `scripts/export_data_contract_v134.py`，导出 `dist_data/cijie-1.34.0/`（schema 仍 `cijie-data-contract-1.1`，lexicon_version 1.34.0）；`NOTICE`、`docs/LEXICON.md`、`docs/COMPLIANCE_AND_CONTENT_v1.34.md`、`docs/IP_REGISTRATION_PACK_v1.34.md`、`reports/v1.18/RELEASE_REPORT_v1.34.0.md` 同步；新增 `tests/test_v37.py`，全量 **257 项测试通过**（skipped 2）。
+- **诚实边界**：484 个 morph 回退仍是低置信弱先验；526 个 modern supplement 是短文本实测+收缩（中置信），不等同于大池实测；32 篇现代语料仍小；G6/G7 内容覆盖 43.72%/20.83% 仍低；GAI ±2 内 38.0%；高级词内控线 94.96%（below_min 6）略低于 95%；clean-room 精度略低；外部效标仍仅 1 个；AI 模拟非真人；未做律师正式意见/软著/商标；不能绝对保证“零法律风险”；默认版 IPA 仍来自 CMUdict/Misaki 转换（clean 版无 IPA）。
+
 ## [1.33.0] — 2026-12-23
 
 ### 双版本词库、彻底移除 wordfreq、词频收缩先验、GAI 软概率与学习计划

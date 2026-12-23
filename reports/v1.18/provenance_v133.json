@@ -5,7 +5,7 @@
     {
       "name": "default_zipf_sources",
       "ok": true,
-      "detail": "{'own_profile': 14743, 'fallback_1': 262, 'own_morph_backoff': 526, 'own_modern_supplement': 222}"
+      "detail": "{'own_profile': 14743, 'own_modern_supplement': 526, 'own_morph_backoff': 484}"
     },
     {
       "name": "default_ipa_sources_declared",
@@ -30,7 +30,7 @@
     {
       "name": "own_corpus_manifest_matches_files",
       "ok": true,
-      "detail": "manifest=35 files=35"
+      "detail": "manifest=44 files=44"
     },
     {
       "name": "no_wordfreq_runtime_import",

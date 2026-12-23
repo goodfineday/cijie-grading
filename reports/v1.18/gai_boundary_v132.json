@@ -14,16 +14,16 @@
     "p25": 1.2,
     "median": 2.6,
     "max": 23.1,
-    "lt_1": 2967,
-    "lt_2": 5950,
-    "lt_3": 8702,
+    "lt_1": 2964,
+    "lt_2": 5990,
+    "lt_3": 8815,
     "lt_1_by_band": {
       "G1": 106,
       "G2": 89,
       "G3": 558,
-      "G4": 548,
-      "G5": 632,
-      "G6": 655,
+      "G4": 555,
+      "G5": 648,
+      "G6": 629,
       "G7": 379
     }
   },
@@ -51,24 +51,24 @@
     },
     {
       "cut": 50.0,
-      "delta_-2": 587,
-      "delta_-1": 317,
-      "delta_+1": 316,
-      "delta_+2": 666
+      "delta_-2": 595,
+      "delta_-1": 324,
+      "delta_+1": 332,
+      "delta_+2": 702
     },
     {
       "cut": 57.0,
-      "delta_-2": 688,
+      "delta_-2": 693,
       "delta_-1": 353,
-      "delta_+1": 353,
-      "delta_+2": 684
+      "delta_+1": 355,
+      "delta_+2": 695
     },
     {
       "cut": 68.0,
-      "delta_-2": 649,
-      "delta_-1": 318,
+      "delta_-2": 620,
+      "delta_-1": 289,
       "delta_+1": 379,
-      "delta_+2": 670
+      "delta_+2": 678
     }
   ],
   "closest_words": [
@@ -127,6 +127,14 @@
       "grade_band": "G5",
       "level": "L5",
       "zipf_source": "own_profile"
+    },
+    {
+      "word": "auxin",
+      "gai": 50.0,
+      "margin": 0.0,
+      "grade_band": "G5",
+      "level": "L5",
+      "zipf_source": "own_modern_supplement"
     },
     {
       "word": "badly",
@@ -222,14 +230,6 @@
       "margin": 0.0,
       "grade_band": "G6",
       "level": "L6",
-      "zipf_source": "own_profile"
-    },
-    {
-      "word": "catch",
-      "gai": 37.0,
-      "margin": 0.0,
-      "grade_band": "G3",
-      "level": "L3",
       "zipf_source": "own_profile"
     }
   ],

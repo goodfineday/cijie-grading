@@ -20,70 +20,69 @@
   "stage_counts": {
     "S1": 205,
     "S2": 2094,
-    "S3": 4604,
-    "S4": 2292,
-    "S5": 2444,
-    "S6": 4114
+    "S3": 4730,
+    "S4": 2363,
+    "S5": 2439,
+    "S6": 3922
   },
   "confidence_counts": {
     "中": 15441,
     "高": 312
   },
-  "cji_mean": 60.09,
+  "cji_mean": 59.63,
   "cji_min": 16.7,
   "cji_max": 92.8,
   "evidence_ratio_mean": 0.7922,
   "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
   "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use Misaki English lexicon (Apache-2.0, build-time only) marked misaki_lexicon_ipa, with project-owned spelling-variant/compound rules (cijie_morph_ipa) and a small hand-written fallback table (cijie_rule_ipa); no eSpeak dependency. See docs/LEXICON.md",
   "annotation": "cijie autolabel heuristics (pos/register/concreteness) + own frequency profile (public-domain texts + original corpus, self-computed; no wordfreq); 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
-  "zipf_source": "CiJie-Original-Frequency-1.2 (Project Gutenberg public-domain texts, children-weighted + CiJie original corpus, 50% shrinkage for morphological backoff; self-computed; no third-party frequency data)",
+  "zipf_source": "CiJie-Original-Frequency-1.3 (Project Gutenberg public-domain aggregated counts + 44 CiJie original corpus texts; 50% shrinkage for morphological backoff, empirical-Bayes shrinkage for modern-only terms; self-computed; no third-party frequency data)",
   "zipf_fallback": 1.0,
-  "zipf_map_covered": 15491,
+  "zipf_map_covered": 15753,
   "zipf_source_counts": {
-    "fallback_1": 262,
-    "own_modern_supplement": 222,
-    "own_morph_backoff": 526,
+    "own_modern_supplement": 526,
+    "own_morph_backoff": 484,
     "own_profile": 14743
   },
   "frequency_evidence_counts": {
     "corpus_measured": 14743,
-    "supplemental_corpus": 222,
-    "morphological_backoff": 526,
-    "missing": 262
+    "supplemental_corpus": 526,
+    "morphological_backoff": 484,
+    "missing": 0
   },
   "zipf_confidence_counts": {
     "high": 14743,
-    "medium": 222,
-    "low": 526,
-    "none": 262
+    "medium": 526,
+    "low": 484,
+    "none": 0
   },
   "grade_framework": "GAI-1.2",
   "grade_counts": {
     "G1": 400,
     "G2": 273,
     "G3": 1783,
-    "G4": 1728,
-    "G5": 2378,
-    "G6": 3445,
-    "G7": 5746
+    "G4": 1736,
+    "G5": 2485,
+    "G6": 3488,
+    "G7": 5588
   },
   "cumulative_grade_counts": {
     "G1": 400,
     "G2": 673,
     "G3": 2456,
-    "G4": 4184,
-    "G5": 6562,
-    "G6": 10007,
+    "G4": 4192,
+    "G5": 6677,
+    "G6": 10165,
     "G7": 15753
   },
   "level_counts": {
     "L1": 520,
     "L2": 863,
     "L3": 951,
-    "L4": 1831,
-    "L5": 2379,
-    "L6": 3460,
-    "L7": 5749
+    "L4": 1839,
+    "L5": 2486,
+    "L6": 3503,
+    "L7": 5591
   },
   "level_cuts": [
     32.0,
@@ -154,7 +153,7 @@
     "themes_non_general": 0.2838,
     "themes_top5000_non_general": 0.3284
   },
-  "gai_mean": 60.73,
+  "gai_mean": 60.3,
   "gai_min": 16.7,
   "gai_max": 91.1,
   "l2_zh_load_mean": 26.41,
