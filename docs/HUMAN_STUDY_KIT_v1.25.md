@@ -62,3 +62,13 @@ python scripts\human_study_kit.py --out-dir reports\v1.18\human_study_kit
 | SEM | 3.66 |
 
 **这些是模拟演练值，不是真人研究结果**；输出文件已把 `is_real_data` 覆盖为 `false`、`synthetic_pilot` 设为 `true`。这次演练证明的是：模板 → 模拟填写 → 校验 → 统计 → 报告这条链路能跑通，等真实采集后把文件换成匿名真实 CSV 即可。
+
+## 5. v1.27 多评分者与 Bootstrap CI 演练（AI 模拟，非真人）
+
+- `human_study_real_analyze.py` 现在支持 **≥2 名评分者**（原实现硬性要求恰好 2 名），并新增 `--bootstrap N`：
+  - 教师：总分 α、ICC(2,1) 的百分位 95% CI；
+  - 学生：总分 Pearson、ICC(2,1)、SEM 的百分位 95% CI。
+- 新增 `scripts/human_study_pilot_v127.py`：3 名模拟评分者 × 300 条、45 名模拟学生 × 200 词 × 4 周、200 次 Bootstrap。
+  - 教师 ICC(2,1)=0.8928 [0.8743, 0.9058]；α=0.8915 [0.8727, 0.9049]。
+  - 学生 Pearson=0.9776 [0.9582, 0.9877]；ICC=0.9763 [0.9549, 0.9867]；SEM=5.62 [4.41, 7.03]。
+- 输出 `reports/v1.18/human_study_pilot_v127.json`，`synthetic_pilot=true / is_real_data=false`；**仍是模拟，不是真人研究**。

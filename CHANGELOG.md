@@ -2,6 +2,16 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.27.0] — 2026-12-23
+
+### wordfreq 退出实验、多评分者与 Bootstrap CI、G6/G7 主题包第二批
+
+- **wordfreq 退出实验（未采用）**：新增 `scripts/clean_frequency_experiment_v127.py`、`docs/WORDFREQ_EXIT_PLAN_v1.27.md`。自有语料 + 本地 6 本公有领域小说（共 782,016 词次、27,791 词形，文本未入库）替换 `zipf`：覆盖 69.95%，与原 CJI Spearman 0.9367，但**外部 L2 AoA 效标从 0.4678 降到 0.3532**，判定 `not_adopted`；主词库 `zipf` 未替换，仍披露 wordfreq 许可待复核。
+- **真人研究分析器升级**：`scripts/human_study_real_analyze.py` 支持 ≥2 名评分者，新增 `--bootstrap N` 百分位 95% CI（教师 α/ICC、学生 Pearson/ICC/SEM）。
+- **扩大模拟演练（非真人）**：新增 `scripts/human_study_pilot_v127.py`：3 名模拟评分者 × 300 条、45 名模拟学生 × 200 词 × 4 周、200 次 Bootstrap；教师 ICC 0.8928 [0.8743, 0.9058]，学生重测 ICC 0.9763 [0.9549, 0.9867]；输出 `synthetic_pilot=true / is_real_data=false`。
+- **G6/G7 主题包第二批**：新增 `core_content_g6_v127a.py`、`core_content_g7_v127a.py` 各 40 条；核心内容 8,233 → **8,313 条**，G6 560/3,431=16.32%、G7 560/5,129=10.92%、总覆盖 52.77%；审计 0 问题。
+- **测试与版本**：新增 `tests/test_v30.py`；全量 **213 项测试通过**；版本 1.27.0，算法继续冻结 CGF-1.4。
+
 ## [1.26.0] — 2026-12-23
 
 ### 原创语料包落地、真人工具箱演练、G6/G7 主题迷你包

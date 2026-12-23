@@ -1,14 +1,14 @@
 {
-  "n_entries": 8233,
-  "n_unique": 8233,
+  "n_entries": 8313,
+  "n_unique": 8313,
   "grade_counts": {
     "G1": 400,
     "G3": 1864,
     "G2": 292,
     "G4": 1864,
     "G5": 2773,
-    "G6": 520,
-    "G7": 520
+    "G6": 560,
+    "G7": 560
   },
   "issue_counts": {},
   "issues": [],

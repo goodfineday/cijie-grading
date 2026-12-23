@@ -1,0 +1,33 @@
+{
+  "framework": "CleanFrequencyExperiment-1.0",
+  "uses_wordfreq": false,
+  "public_domain_dir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gtest",
+  "corpus": {
+    "own_corpus_tokens": 68920,
+    "public_domain_files": 6,
+    "public_domain_tokens": 713096,
+    "total_tokens": 782016,
+    "n_types": 27791
+  },
+  "lexicon_coverage": {
+    "covered": 11020,
+    "total": 15753,
+    "ratio": 0.6995
+  },
+  "fallback_zipf": 2.0,
+  "consistency_vs_wordfreq_cji": {
+    "spearman": 0.9367,
+    "mean_abs_diff": 4.58,
+    "max_abs_diff": 22.6
+  },
+  "external_aoa": {
+    "available": true,
+    "n_matched": 1743,
+    "spearman_clean_cji_vs_l2aoa": 0.3532,
+    "baseline_spearman_wordfreq_cji_vs_l2aoa": 0.4678,
+    "mean_abs_cji_change": 3.97
+  },
+  "decision": "not_adopted",
+  "reason": "干净语料覆盖率不足，外部 L2 AoA 效标明显下降；替换会损害构念效度，主词库继续保留 wordfreq 频率并标注许可待复核。",
+  "note": "本报告只做敏感性实验，不修改 data/cijie_lexicon.tsv，也不构成法律意见。"
+}

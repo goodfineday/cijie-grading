@@ -36,3 +36,6 @@
 | 2026-12-23 | v1.26.0 | `core_content_g6_v126a.py`、`core_content_g7_v126a.py` | G6 20 条 + G7 20 条 | 作者定“科学/技术/社会议题”主题包 rubric，AI 起草；例句均为独立原创 | 自动审计 8,233 条 0 问题；G6/G7 各 520 条，仍稀疏 | 0 问题 |
 | 2026-12-23 | v1.26.0 | `build_original_corpus_pack_v126.py`、`data/own_corpus/texts/orig_001–012.txt` | 12 篇原创英文短文（1,405 词） | 本项目独立原创；题材为市场、阅览室、潮池、维修咖啡馆、夜车、种子图书馆、河流清洁、气象站、社区花园、天文社、自行车工坊、口述史 | 清单审计 12/12 通过（SHA-256、词数、许可、来源类型） | 合规，非外部文本 |
 | 2026-12-23 | v1.26.0 | `human_study_pilot_v126.py`、`human_study_pilot_v126.json` | AI 模拟试点数据 | 原创代码；模拟评分/重测数据确定性随机生成 | 真实分析函数校验通过；输出标记 `synthetic_pilot=true / is_real_data=false` | 非真人 |
+| 2026-12-23 | v1.27.0 | `core_content_g6_v127a.py`、`core_content_g7_v127a.py` | G6 40 条 + G7 40 条 | 作者定学科主题包 rubric，AI 起草；例句独立原创 | 自动审计 8,313 条 0 问题；G6/G7 各 560 条 | 0 问题 |
+| 2026-12-23 | v1.27.0 | `clean_frequency_experiment_v127.py`、`wordfreq_exit_plan` | 干净词频实验 | 自有语料 + 本地公有领域文本；文本未入库 | 外部 L2 AoA 0.3532 < 0.4678，判定不采用 | 未替换 wordfreq |
+| 2026-12-23 | v1.27.0 | `human_study_pilot_v127.py`、`human_study_real_analyze.py` | 模拟演练与 CI 工具 | 原创代码；模拟数据确定性生成 | 输出 `synthetic_pilot=true / is_real_data=false` | 非真人 |

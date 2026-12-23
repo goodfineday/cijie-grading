@@ -34,7 +34,19 @@ def pearson(a: List[float], b: List[float]) -> float:
     return round(float(np.corrcoef(x, y)[0, 1]), 4)
 
 
-def analyze_teacher(path: Path) -> Dict[str, Any]:
+def _ci(values: List[float]) -> List[float]:
+    if not values:
+        return []
+    arr = np.asarray(values, float)
+    return [round(float(np.percentile(arr, 2.5)), 4), round(float(np.percentile(arr, 97.5)), 4)]
+
+
+def _icc_value(matrix: List[List[float]]) -> float:
+    out = icc_2_1(matrix)
+    return float(out.get("icc_2_1", out.get("icc", 0.0)))
+
+
+def analyze_teacher(path: Path, n_boot: int = 0, seed: int = 20261227) -> Dict[str, Any]:
     with path.open("r", encoding="utf-8-sig", newline="") as fh:
         rows = list(csv.DictReader(fh, delimiter=","))
     if not rows:
@@ -62,8 +74,8 @@ def analyze_teacher(path: Path) -> Dict[str, Any]:
             vals[d] = v
         by_rater.setdefault(rid, {})[item] = vals
     raters = sorted(by_rater)
-    if len(raters) != 2:
-        raise ValueError(f"expected exactly 2 raters, got {len(raters)}")
+    if len(raters) < 2:
+        raise ValueError(f"expected at least 2 raters, got {len(raters)}")
     items = sorted(set.intersection(*(set(by_rater[r]) for r in raters)))
     if len(items) < 10:
         raise ValueError("need at least 10 common items")
@@ -72,29 +84,45 @@ def analyze_teacher(path: Path) -> Dict[str, Any]:
             raise ValueError(f"rater {rid} does not rate the same item set")
     dim_stats: Dict[str, Any] = {}
     for d in DIMENSIONS:
-        matrix = [[by_rater[raters[0]][it][d], by_rater[raters[1]][it][d]] for it in items]
+        matrix = [[by_rater[r][it][d] for r in raters] for it in items]
         alpha = krippendorff_alpha(matrix, level="ordinal")
         icc = icc_2_1(matrix)
         dim_stats[d] = {
             "krippendorff_alpha_ordinal": round(float(alpha.get("alpha", 0.0)), 4),
-            "icc_2_1": round(float(icc.get("icc_2_1", icc.get("icc", 0.0))), 4),
+            "icc_2_1": round(_icc_value(matrix), 4),
         }
-    overall = [[mean(by_rater[raters[0]][it].values()), mean(by_rater[raters[1]][it].values())] for it in items]
+    overall = [[mean(by_rater[r][it].values()) for r in raters] for it in items]
     oa = krippendorff_alpha(overall, level="interval")
-    oi = icc_2_1(overall)
-    return {
+    oi = _icc_value(overall)
+    res: Dict[str, Any] = {
         "n_items": len(items),
         "raters": raters,
         "dimensions": dim_stats,
         "overall": {
             "krippendorff_alpha_interval": round(float(oa.get("alpha", 0.0)), 4),
-            "icc_2_1": round(float(oi.get("icc_2_1", oi.get("icc", 0.0))), 4),
+            "icc_2_1": round(oi, 4),
         },
         "is_real_data": True,
     }
+    if n_boot and n_boot > 0:
+        rng = np.random.default_rng(seed)
+        a_vals, i_vals = [], []
+        n = len(items)
+        for _ in range(n_boot):
+            idx = rng.integers(0, n, n)
+            sample = [overall[i] for i in idx]
+            a_vals.append(float(krippendorff_alpha(sample, level="interval").get("alpha", 0.0)))
+            i_vals.append(_icc_value(sample))
+        res["bootstrap"] = {
+            "n_boot": n_boot,
+            "seed": seed,
+            "alpha_interval_ci95": _ci(a_vals),
+            "icc_2_1_ci95": _ci(i_vals),
+        }
+    return res
 
 
-def analyze_student(path: Path) -> Dict[str, Any]:
+def analyze_student(path: Path, n_boot: int = 0, seed: int = 20261227) -> Dict[str, Any]:
     with path.open("r", encoding="utf-8-sig", newline="") as fh:
         rows = list(csv.DictReader(fh, delimiter=","))
     if not rows:
@@ -126,13 +154,35 @@ def analyze_student(path: Path) -> Dict[str, Any]:
     iccv = float(icc.get("icc_2_1", icc.get("icc", 0.0)))
     sd = float(np.std(t0 + t1))
     sem = sd * math.sqrt(max(0.0, 1.0 - iccv))
-    return {
+    res: Dict[str, Any] = {
         "n_students": len(codes),
         "total_score_pearson": pearson(t0, t1),
         "total_score_icc_2_1": round(iccv, 4),
         "sem_total_score": round(sem, 2),
         "is_real_data": True,
     }
+    if n_boot and n_boot > 0:
+        rng = np.random.default_rng(seed)
+        r_vals, i_vals, sem_vals = [], [], []
+        n = len(codes)
+        for _ in range(n_boot):
+            idx = rng.integers(0, n, n)
+            a = [t0[i] for i in idx]
+            b = [t1[i] for i in idx]
+            r = pearson(a, b)
+            m = float(_icc_value([[x, y] for x, y in zip(a, b)]))
+            s = float(np.std(a + b)) * math.sqrt(max(0.0, 1.0 - m))
+            r_vals.append(r)
+            i_vals.append(m)
+            sem_vals.append(s)
+        res["bootstrap"] = {
+            "n_boot": n_boot,
+            "seed": seed,
+            "pearson_ci95": _ci(r_vals),
+            "icc_2_1_ci95": _ci(i_vals),
+            "sem_total_score_ci95": _ci(sem_vals),
+        }
+    return res
 
 
 def main() -> None:
@@ -140,12 +190,14 @@ def main() -> None:
     ap.add_argument("--teacher", type=Path, required=True)
     ap.add_argument("--student", type=Path, required=True)
     ap.add_argument("--out", type=Path, default=Path("reports/v1.18/human_study_real_result.json"))
+    ap.add_argument("--bootstrap", type=int, default=0, help="Bootstrap 次数；0 表示只算点估计")
+    ap.add_argument("--seed", type=int, default=20261227)
     args = ap.parse_args()
     result = {
-        "framework": "HumanStudyRealAnalyze-1.0",
-        "teacher": analyze_teacher(args.teacher),
-        "student": analyze_student(args.student),
-        "note": "真实数据结果仍应报告缺失/退出情况与 95% CI；本脚本只算点估计。",
+        "framework": "HumanStudyRealAnalyze-1.1",
+        "teacher": analyze_teacher(args.teacher, args.bootstrap, args.seed),
+        "student": analyze_student(args.student, args.bootstrap, args.seed),
+        "note": "真实数据结果仍应报告缺失/退出情况与 95% CI；bootstrap 为百分位区间，样本量小时应谨慎解释。",
     }
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

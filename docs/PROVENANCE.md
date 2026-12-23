@@ -132,3 +132,9 @@ python -m cijie license-audit data/cijie_lexicon.tsv --json
 - **原创语料包 12 篇**：`data/own_corpus/texts/orig_001–012.txt`（1,405 词，`ORIGINAL`）写入 `manifest.tsv`；清单审计 12/12 通过（SHA-256、词数、许可、来源类型），`eligible=true`。
 - **自有语料更新**：68,920 词次、10,526 词形、覆盖 8,391/15,753（53.27%）；`own_corpus_gate.py` 仍 `passed=false`，主词库 `zipf` 未替换。
 - **真人研究工具箱演练**：AI 模拟填写（非真人），输出 `synthetic_pilot=true / is_real_data=false`；真实研究仍未实施。
+
+## v1.27.0（2026-12-23）
+
+- **核心内容 8,313 条**：新增 G6/G7 主题包各 40 条（G6 560/3,431=16.32%、G7 560/5,129=10.92%），总覆盖 52.77%；审计 0 问题。
+- **wordfreq 退出实验**：自有语料 + 本地 6 本公有领域小说（文本未入库）替换 `zipf`，覆盖 69.95%，外部 L2 AoA 0.4678 → 0.3532，判定 `not_adopted`；主词库 `zipf` 未替换。详见 `docs/WORDFREQ_EXIT_PLAN_v1.27.md`。
+- **真人研究分析器**：支持 ≥2 评分者与 Bootstrap 95% CI；3 评分者 × 300 条、45 人 × 200 词模拟演练（非真人）。
