@@ -147,15 +147,20 @@ def build_lexicon(
     samples: int,
     seed: int,
     zipf_map: dict[str, float] | None = None,
+    zipf_fallback: float = 1.0,
+    zipf_source_label: str = "",
 ) -> tuple[list[dict[str, str]], dict]:
     zipf_map = zipf_map or {}
-    try:
-        from wordfreq import zipf_frequency
-    except Exception as exc:  # pragma: no cover
-        if not zipf_map:
-            raise RuntimeError("构建词库需要 wordfreq==3.1.1，或通过 --zipf-map 提供自有语料词频") from exc
+    if zipf_map:
+        # 提供自有/干净词频映射时完全不导入、不调用 wordfreq；
+        # 映射未覆盖的词使用保守回退值（默认 1.0），保证构建物不含 wordfreq 派生数值。
         def zipf_frequency(_w: str, _lang: str = "en") -> float:
-            return 0.0
+            return float(zipf_fallback)
+    else:
+        try:
+            from wordfreq import zipf_frequency
+        except Exception as exc:  # pragma: no cover
+            raise RuntimeError("构建词库需要 wordfreq==3.1.1，或通过 --zipf-map 提供自有语料词频") from exc
     try:
         import eng_to_ipa
     except Exception as exc:  # pragma: no cover
@@ -412,10 +417,12 @@ def build_lexicon(
         "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use Misaki English lexicon (Apache-2.0, build-time only) marked misaki_lexicon_ipa, with project-owned spelling-variant/compound rules (cijie_morph_ipa) and a small hand-written fallback table (cijie_rule_ipa); no eSpeak dependency. See docs/LEXICON.md",
         "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
         "zipf_source": (
-            "own_corpus_zipf_map (CSV/TSV: word,zipf)"
+            (zipf_source_label or "own_corpus_zipf_map (CSV/TSV: word,zipf)")
             if zipf_map
             else "wordfreq 3.1.1 derived estimate; wordfreq code is Apache-2.0 but its bundled data includes CC BY-SA 4.0 sources, so commercial distribution should either complete a license review or pass --zipf-map with own-corpus frequencies"
         ),
+        "zipf_fallback": (float(zipf_fallback) if zipf_map else None),
+        "zipf_map_covered": (sum(1 for w in words if w in zipf_map) if zipf_map else None),
         "grade_framework": g_summary["framework"],
         "grade_counts": g_summary["grade_counts"],
         "cumulative_grade_counts": g_summary["cumulative_counts"],
@@ -449,11 +456,13 @@ def main() -> int:
     ap.add_argument("--samples", type=int, default=300)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--zipf-map", default="", help="可选自有语料词频表 CSV/TSV（列：word,zipf）；提供后不再调用 wordfreq 数值")
+    ap.add_argument("--zipf-fallback", type=float, default=1.0, help="--zipf-map 未覆盖词的保守回退 zipf（默认 1.0）")
+    ap.add_argument("--zipf-source-label", default="", help="写入 summary 的 zipf 来源说明（提供 --zipf-map 时生效）")
     args = ap.parse_args()
 
     words, duplicates = load_candidates(Path(args.src_dir))
     zmap = _load_zipf_map(Path(args.zipf_map)) if args.zipf_map else {}
-    rows, summary = build_lexicon(words, samples=args.samples, seed=args.seed, zipf_map=zmap)
+    rows, summary = build_lexicon(words, samples=args.samples, seed=args.seed, zipf_map=zmap, zipf_fallback=args.zipf_fallback, zipf_source_label=args.zipf_source_label)
     summary["duplicates_removed"] = duplicates
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)

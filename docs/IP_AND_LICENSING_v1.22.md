@@ -108,3 +108,9 @@ AI 辅助生成内容的可版权性在不同法域仍有争议。本项目采�
 - 新增 MIT FrequencyWords 干净词频候选 profile：`data/cijie_lexicon_mit.tsv`，覆盖 99.87%，外部 L2 AoA 0.5214（默认 wordfreq 0.4678），CJI Spearman 0.9783。
 - 默认词库 `data/cijie_lexicon.tsv` 暂未切换；wordfreq 派生值仍在默认词库中，许可未清零。v1.29 完成核心内容学段迁移后默认切换。
 - MIT 为 FrequencyWords 仓库声明许可；OpenSubtitles 上游数据的最终意见仍建议律师确认。
+
+
+## v1.29.0 状态补充
+
+- 新增自有公版词频 profile（Project Gutenberg 公版文本 + 原创语料自行统计）：`data/own_corpus/own_pd_zipf_v129.tsv`、`data/cijie_lexicon_pd.tsv`，不使用任何第三方词频表。
+- 默认词库 `data/cijie_lexicon.tsv` 暂未切换（外部 L2 AoA 0.4382 vs 0.4678）；wordfreq 派生值仍在默认词库中，许可未清零；需要零第三方词频风险的发行可显式采用 `data/cijie_lexicon_pd.tsv`（仍需律师复核公版文本适用性）。

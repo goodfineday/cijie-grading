@@ -1,0 +1,29 @@
+{
+  "framework": "OwnPDSFrequency-1.0",
+  "uses_wordfreq": false,
+  "uses_third_party_frequency_table": false,
+  "sources": {
+    "public_domain": "Project Gutenberg (US) English texts; texts processed locally, not redistributed",
+    "n_pd_files": 977,
+    "pd_tokens": 32600713,
+    "pd_types": 181423,
+    "kids_dir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\cijie_pd_corpus\\kids",
+    "n_kids_files": 416,
+    "kids_tokens": 20414063,
+    "kids_weight": 12.0,
+    "own_corpus": "data/own_corpus/own_corpus_freq.tsv (ORIGINAL project texts)",
+    "own_tokens": 68920,
+    "own_types": 10526
+  },
+  "corpus": {
+    "total_tokens": 257867523,
+    "n_types": 218891
+  },
+  "lexicon_coverage": {
+    "covered": 14743,
+    "total": 15753,
+    "ratio": 0.9359
+  },
+  "zipf_formula": "log10(count/total*1e6)+3",
+  "note": "词频由本项目脚本从公有领域文本与原创语料自行统计；文本原件不入库，仅保留聚合计数与来源清单。"
+}

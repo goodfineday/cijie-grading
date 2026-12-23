@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 class V128Test(unittest.TestCase):
     def test_version(self) -> None:
-        self.assertEqual(cijie.__version__, "1.28.1")
+        self.assertEqual(cijie.__version__, "1.29.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_mit_profile_data_withdrawn(self) -> None:

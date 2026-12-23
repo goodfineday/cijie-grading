@@ -1,0 +1,11 @@
+﻿word	ipa	ipa_source	pos	register	concreteness	opacity	zipf	stage_code	stage_name_zh	cji	gai	grade_band	grade_band_zh	gai_ease	l2_zh_load	theme	lemma_id	content_flag	meaning_zh	example_original	sense_count	confidence	evidence_ratio	review_status	source
+air	ɛr	cmudict_ipa	noun	everyday	4		5.37	S1	萌发阶	24.8	24.4	G2	小学中段	0.7613	16.0	nature	air	none	空气；空中	Fresh air filled the room when we opened the window.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+line	laɪn	cmudict_ipa	noun	everyday	4		5.49	S1	萌发阶	25.2	24.7	G2	小学中段	0.7601	8.0	arts	line	none	线；队伍；台词	Draw a straight line under the date.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+act	ækt	cmudict_ipa	noun	everyday	4		5.30	S1	萌发阶	25.7	25.2	G2	小学中段	0.7550	24.0	arts	act	none	行动；行为；表演	One small act of kindness changed her morning.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+food	fud	cmudict_ipa	noun	everyday	4		5.40	S1	萌发阶	26.0	25.5	G2	小学中段	0.7520	8.0	food	food	none	食物	We packed enough food for the whole afternoon.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+fire	faɪər	cmudict_ipa	noun	everyday	4		5.30	S1	萌发阶	26.6	26.2	G2	小学中段	0.7430	16.0	nature	fire	none	火；火灾；解雇	We sat around the fire and sang songs.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+song	sɔŋ	cmudict_ipa	noun	everyday	4		5.26	S1	萌发阶	26.3	26.2	G2	小学中段	0.7394	8.0	arts	song	none	歌曲	This song makes me think of summer.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+wife	waɪf	cmudict_ipa	noun	everyday	4		5.23	S1	萌发阶	26.5	26.4	G2	小学中段	0.7367	8.0	family	wife	none	妻子	His wife is a doctor at the village clinic.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+date	deɪt	cmudict_ipa	noun	everyday	4		5.22	S1	萌发阶	26.6	26.5	G2	小学中段	0.7358	8.0	time	date	none	日期；约会；枣	Write today's date in the top corner.	2	中	0.7878	auto_assisted_unreviewed	original_curated_v1
+june	ʤun	cmudict_ipa	noun	everyday	4		5.21	S1	萌发阶	27.2	26.9	G2	小学中段	0.7349	8.0	time	june	none	六月	The summer holiday begins in late June.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+film	fɪlm	cmudict_ipa	noun	everyday	4		5.20	S1	萌发阶	27.4	27.1	G2	小学中段	0.7340	18.0	arts	film	none	电影；胶片	We watched a short film about life in the desert.	2	中	0.7878	auto_assisted_unreviewed	original_curated_v1

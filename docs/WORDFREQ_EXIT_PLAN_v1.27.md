@@ -66,3 +66,10 @@ python scripts\clean_frequency_experiment_v127.py `
 - **外部 L2 AoA 效标 0.5214（95% CI 0.4835–0.5589），高于 wordfreq 基线 0.4678**。
 - 已产出候选词库 `data/cijie_lexicon_mit.tsv` 与报告 `reports/v1.18/mit_frequency_profile_v128.json`，详见 `docs/MIT_FREQUENCY_PROFILE_v1.28.md`。
 - 暂未切换默认：3,549 词学段变化，核心内容 `grade_band` 与 G5 的 130 条缺口需在 v1.29 迁移；迁移后即可默认去掉 wordfreq。
+
+
+## 7. v1.29 更新：公用领域自建词频（零第三方词频表）
+
+- 通过 Project Gutenberg（977 本，含儿童/校园 416 本，儿童题材 ×12 加权）自行统计词频：2.58 亿加权词次、218,891 词形，覆盖词库 93.59%。
+- 外部 L2 AoA 0.4382（95% CI 0.3971–0.4765），默认 0.4678，Δ −0.0296；与默认 CJI Spearman 0.9271。
+- 因效标低于默认、且 5,176 词学段变动会降低核心内容学段覆盖，判定 `not_adopted`：默认词库不切换，干净候选 `data/cijie_lexicon_pd.tsv` 入库，可显式采用。详见 `docs/OWN_PD_FREQUENCY_v1.29.md`。

@@ -1,0 +1,120 @@
+{
+  "framework": "OwnPDProfile-1.0",
+  "source": {
+    "name": "Project Gutenberg public-domain texts + CiJie original corpus (own computation)",
+    "uses_wordfreq": false,
+    "uses_third_party_frequency_table": false
+  },
+  "vocabulary": {
+    "n_words": 15753,
+    "covered_by_corpus": 14743,
+    "coverage_ratio": 0.9359,
+    "fallback_zipf": 1.0,
+    "missing": [
+      "abattoir",
+      "abiotic",
+      "abrade",
+      "abscissa",
+      "absorbance",
+      "absurdist",
+      "acculturate",
+      "acculturation",
+      "acerbic",
+      "acidic",
+      "actuator",
+      "addictive",
+      "addressable",
+      "adenine",
+      "aerobic",
+      "affordability",
+      "aggrieve",
+      "albacore",
+      "albedo",
+      "algorithmic",
+      "aliquot",
+      "alkane",
+      "alkene",
+      "allergen",
+      "altarpiece",
+      "amperage",
+      "amylase",
+      "anaerobic",
+      "androgen",
+      "anesthesiologist",
+      "angelfish",
+      "angiogenesis",
+      "annulment",
+      "anthemic",
+      "antiaircraft",
+      "antibacterial",
+      "antibiotic",
+      "antibody",
+      "anticancer",
+      "anticoagulant"
+    ],
+    "n_missing": 1010
+  },
+  "zipf_consistency_vs_default": {
+    "spearman": 0.7195
+  },
+  "consistency_vs_default": {
+    "cji_spearman": 0.9271,
+    "mean_abs_diff": 4.628,
+    "max_abs_diff": 32.8,
+    "words_changing_grade_band": 5176
+  },
+  "external_aoa": {
+    "n_matched": 1743,
+    "default_spearman": 0.4678,
+    "pd_profile_spearman": 0.4382,
+    "pd_ci95": [
+      0.3971,
+      0.4765
+    ],
+    "delta": -0.0296
+  },
+  "grade_distribution": {
+    "default": {
+      "G1": 400,
+      "G2": 292,
+      "G3": 1864,
+      "G4": 1864,
+      "G5": 2773,
+      "G6": 3431,
+      "G7": 5129
+    },
+    "pd": {
+      "G1": 400,
+      "G2": 273,
+      "G3": 1783,
+      "G4": 1728,
+      "G5": 2370,
+      "G6": 3370,
+      "G7": 5829
+    }
+  },
+  "core_content_under_pd": {
+    "retag_coverage_by_band": {
+      "G1": 1.0,
+      "G2": 0.9927,
+      "G3": 0.9983,
+      "G4": 0.9722,
+      "G5": 0.7979,
+      "G6": 0.4077,
+      "G7": 0.1573
+    },
+    "total_core_entries": 8313,
+    "core_entries_by_old_band": {
+      "G1": 400,
+      "G2": 292,
+      "G3": 1864,
+      "G4": 1864,
+      "G5": 2773,
+      "G6": 560,
+      "G7": 560
+    }
+  },
+  "verdict": "not_adopted",
+  "recommendation": "自有公版词频覆盖 93.59%、外部 L2 AoA 0.4382（默认 0.4678，Δ -0.0296），未达到采用门槛（覆盖率≥95% 且效标不低于默认−0.01）；且学段变动 5176 词会改变核心内容学段覆盖，故默认词库不切换，保留为“零第三方许可风险”的干净备选 profile（可用 --zipf-map 显式采用）。",
+  "uses_wordfreq": false
+}

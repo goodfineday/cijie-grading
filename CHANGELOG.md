@@ -2,6 +2,16 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.29.0] — 2026-12-23
+
+### 自有公版词频 profile（Project Gutenberg + 原创语料，零第三方词频许可风险）
+
+- **数据**：版权到期公版英文文本 977 本（通用 561 + 儿童/校园 416），原始 3,260 万词次；儿童题材权重 ×12 后 2.58 亿加权词次、218,891 词形；文本原件不入库，仅保留聚合计数与来源清单。
+- **结果**：覆盖词库 **93.59%**（14,743/15,753）；外部 L2 AoA **0.4382**（95% CI 0.3971–0.4765，默认 0.4678，Δ −0.0296）；与默认 CJI Spearman 0.9271；5,176 词学段变化。
+- **决策**：未达采用门槛（覆盖率≥95% 且效标不低于默认−0.01），**默认词库不切换**；干净候选入库 `data/cijie_lexicon_pd.tsv`，可用 `--zipf-map` 显式采用。详见 `docs/OWN_PD_FREQUENCY_v1.29.md`。
+- **工程**：`scripts/build_lexicon.py` 支持 `--zipf-fallback` / `--zipf-source-label`，提供 `--zipf-map` 时不再导入 wordfreq；新增 `build_pd_corpus_frequency_v129.py`、`evaluate_pd_profile_v129.py`、`audit_lexicon_distribution_v129.py`。
+- **P1/P2 补齐**：词库分布审计（`lexicon_distribution_audit_v129.json`）；义项/短语缺口量化（292 条、义项覆盖 0.36%）；G2/G6 资料生成端到端样例包质检通过；新增 `tests/test_v32.py`。
+
 ## [1.28.1] — 2026-12-23
 
 ### 撤回 MIT FrequencyWords profile（不切换默认词库）

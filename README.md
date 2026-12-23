@@ -4,6 +4,8 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
+> **v1.29 新增（自有公版词频 profile）**：用 **Project Gutenberg 版权到期文本（977 本）+ 原创语料**自行统计词频，覆盖 93.59%、外部 L2 AoA 0.4382（默认 0.4678，Δ −0.0296）；因未达采用门槛，**默认词库不切换**，干净候选 `data/cijie_lexicon_pd.tsv` 入库，可用 `--zipf-map data/own_corpus/own_pd_zipf_v129.tsv` 显式采用（详见 `docs/OWN_PD_FREQUENCY_v1.29.md`）。同时新增词库分布审计、义项/短语缺口量化、G2/G6 资料样例包与 `tests/test_v32.py`。版本 1.29.0，算法继续冻结 CGF-1.4。
+
 > **v1.28 记录（已撤回，不采用）**：MIT FrequencyWords 干净词频 profile 经评估覆盖 99.87%、外部 L2 AoA 0.5214（高于默认 0.4678），但出于“不引入任何新增第三方许可风险”的决策，**v1.28.1 起不切换默认词库，并从仓库移出 MIT 派生数据**（`data/cijie_lexicon_mit.tsv`、`data/external/frequencywords_en_zipf.tsv`）；默认词库 `data/cijie_lexicon.tsv` 保持不变。评估代码与报告保留作审计记录，详见 `docs/DECISION_v1.28.1_MIT_PROFILE_NOT_ADOPTED.md`。版本 1.28.1，算法继续冻结 CGF-1.4。
 
 > **v1.27 历史（wordfreq 退出实验、多评分者 Bootstrap、G6/G7 主题包第二批）**：① 新增 `scripts/clean_frequency_experiment_v127.py` 与 `docs/WORDFREQ_EXIT_PLAN_v1.27.md`：用自有语料 + 本地 6 本公版小说（782,016 词次、27,791 词形，文本未入库）替换 wordfreq 做敏感性实验，覆盖 69.95%，外部 L2 AoA 从 0.4678 降到 **0.3532**，判定 **不采用**；主词库 `zipf` 未替换，wordfreq 许可仍待律师复核。② `human_study_real_analyze.py` 支持 ≥2 名评分者与 `--bootstrap` 95% CI；新增 3 评分者 × 300 条 + 45 人 × 200 词模拟演练（教师 ICC 0.8928 [0.8743, 0.9058]、重测 ICC 0.9763 [0.9549, 0.9867]；全部 `synthetic_pilot`，**非真人**）。③ G6/G7 主题包各 +40 条，核心原创内容 **8,313 条**（G6 560/3,431=16.32%、G7 560/5,129=10.92%、总 52.77%），审计 0 问题。④ **213 项测试通过**；版本 1.27.0，算法继续冻结 CGF-1.4。

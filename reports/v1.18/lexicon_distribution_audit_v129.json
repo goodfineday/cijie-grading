@@ -1,0 +1,128 @@
+{
+  "framework": "LexiconDistributionAudit-1.0",
+  "n_words": 15753,
+  "grade_counts": {
+    "G1": 400,
+    "G2": 292,
+    "G3": 1864,
+    "G4": 1864,
+    "G5": 2773,
+    "G6": 3431,
+    "G7": 5129
+  },
+  "grade_share": {
+    "G1": 0.0254,
+    "G2": 0.0185,
+    "G3": 0.1183,
+    "G4": 0.1183,
+    "G5": 0.176,
+    "G6": 0.2178,
+    "G7": 0.3256
+  },
+  "cji": {
+    "min": 17.0,
+    "p25": 47.4,
+    "median": 56.9,
+    "mean": 58.42,
+    "p75": 71.3,
+    "max": 90.1
+  },
+  "gai": {
+    "n": 15753,
+    "min": 17.2,
+    "median": 58.8,
+    "max": 89.2
+  },
+  "level_counts": {
+    "L1": 456,
+    "L2": 939,
+    "L3": 1043,
+    "L4": 1981,
+    "L5": 2763,
+    "L6": 3439,
+    "L7": 5132
+  },
+  "pos_top": {
+    "noun": 9464,
+    "adj": 3134,
+    "verb": 1975,
+    "adv": 940,
+    "prep": 63,
+    "pron": 49,
+    "num": 45,
+    "det": 23
+  },
+  "multi_pos_words": 100,
+  "word_families": 13482,
+  "child_pool_eligible": 1305,
+  "senses_phrases": {
+    "n_rows": 292,
+    "n_sense_rows": 112,
+    "n_sense_words": 56,
+    "sense_word_coverage_ratio": 0.0036,
+    "n_phrase_rows": 180,
+    "sense_words_by_band": {
+      "G1": 29,
+      "G2": 6,
+      "G3": 21
+    },
+    "multi_pos_words_missing_sense": {
+      "count": 52,
+      "sample": [
+        "address",
+        "answer",
+        "attack",
+        "bad",
+        "bar",
+        "battle",
+        "beer",
+        "best",
+        "better",
+        "clean",
+        "contract",
+        "court",
+        "credit",
+        "dance",
+        "decrease",
+        "design",
+        "dream",
+        "drink",
+        "email",
+        "fire",
+        "focus",
+        "full",
+        "good",
+        "help",
+        "increase",
+        "long",
+        "love",
+        "low",
+        "new",
+        "object"
+      ]
+    }
+  },
+  "core_content": {
+    "n_entries": 8313,
+    "total_coverage_ratio": 0.5277,
+    "by_band": {
+      "G1": 400,
+      "G2": 292,
+      "G3": 1864,
+      "G4": 1864,
+      "G5": 2773,
+      "G6": 560,
+      "G7": 560
+    },
+    "coverage_by_band": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 0.1632,
+      "G7": 0.1092
+    }
+  },
+  "note": "本报告只盘点自有词库的统计分布与自有内容覆盖；G1–G7 是原创学段适配带，不对应任何教材或官方课标。"
+}
