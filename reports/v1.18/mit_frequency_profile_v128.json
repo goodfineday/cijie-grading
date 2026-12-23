@@ -1,0 +1,90 @@
+{
+  "framework": "MITFrequencyProfile-1.0",
+  "source": {
+    "name": "FrequencyWords (Hermit Dave)",
+    "url": "https://github.com/hermitdave/FrequencyWords",
+    "file": "content/2018/en/en_full.txt",
+    "license": "MIT (repository license)",
+    "note": "词频表由 FrequencyWords 汇总；本项目仅派生 word,count,zipf 映射，未再分发原 20MB 文本。"
+  },
+  "vocabulary": {
+    "n_words": 15753,
+    "covered_by_source": 15733,
+    "coverage_ratio": 0.9987,
+    "fallback_zipf": 2.0,
+    "missing": [
+      "alkene",
+      "ascription",
+      "auxin",
+      "bilinear",
+      "bryophyte",
+      "digraph",
+      "ectotherm",
+      "emissivity",
+      "hydrogenate",
+      "intergroup",
+      "nominalism",
+      "nonzero",
+      "outgroup",
+      "premarket",
+      "republication",
+      "sedulous",
+      "subregion",
+      "trackage",
+      "transboundary",
+      "uptrend"
+    ]
+  },
+  "consistency_vs_default": {
+    "cji_spearman": 0.9783,
+    "mean_abs_diff": 2.844,
+    "max_abs_diff": 18.7,
+    "words_changing_grade_band": 3549
+  },
+  "external_aoa": {
+    "n_matched": 1743,
+    "default_spearman": 0.4678,
+    "mit_profile_spearman": 0.5214,
+    "mit_ci95": [
+      0.4835,
+      0.5589
+    ],
+    "delta": 0.0536
+  },
+  "grade_distribution": {
+    "default": {
+      "G1": 400,
+      "G2": 292,
+      "G3": 1864,
+      "G4": 1864,
+      "G5": 2773,
+      "G6": 3431,
+      "G7": 5129
+    },
+    "mit": {
+      "G1": 400,
+      "G2": 276,
+      "G3": 1483,
+      "G4": 1622,
+      "G5": 2620,
+      "G6": 3322,
+      "G7": 6030
+    }
+  },
+  "core_content_under_mit": {
+    "retag_coverage_by_band": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 0.9504,
+      "G6": 0.3414,
+      "G7": 0.1506
+    },
+    "total_core_entries": 8313,
+    "note": "按 MIT 学段重新归属后的覆盖；核心模块里的 grade_band 标签尚未迁移。"
+  },
+  "verdict": "candidate_ready_not_default",
+  "recommendation": "MIT profile 覆盖 99.87%、外部 L2 AoA 0.5214 高于默认 0.4678、CJI 排序 0.9783；但学段分布与核心内容标签需迁移，故先作为候选 profile，默认词库暂不改，待迁移完成即可彻底去掉 wordfreq。",
+  "uses_wordfreq": false
+}

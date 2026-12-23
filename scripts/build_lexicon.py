@@ -281,7 +281,7 @@ def build_lexicon(
     evidence_values: list[float] = []
 
     for word in words:
-        zipf = float(zipf_map.get(word, zipf_frequency(word, "en")))
+        zipf = float(zipf_map[word]) if word in zipf_map else zipf_frequency(word, "en")
         ipa_source = ""
         if word in MANUAL_IPA_OVERRIDES:
             ipa = MANUAL_IPA_OVERRIDES[word]

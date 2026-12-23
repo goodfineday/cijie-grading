@@ -58,3 +58,11 @@ python scripts\clean_frequency_experiment_v127.py `
 ```
 
 不提供 `--public-domain-dir` 时只用自有语料，覆盖与效标会更低——这本身就是“语料不足”的证据。
+## 6. v1.28 更新：找到更优路径（MIT FrequencyWords）
+
+用 MIT 许可的 FrequencyWords `en_full.txt` 替换 `zipf` 并完整重建词库，结果显著优于自有语料方案：
+
+- 覆盖 15,733/15,753 = **99.87%**；与原 CJI Spearman **0.9783**；平均绝对变化 2.84 分。
+- **外部 L2 AoA 效标 0.5214（95% CI 0.4835–0.5589），高于 wordfreq 基线 0.4678**。
+- 已产出候选词库 `data/cijie_lexicon_mit.tsv` 与报告 `reports/v1.18/mit_frequency_profile_v128.json`，详见 `docs/MIT_FREQUENCY_PROFILE_v1.28.md`。
+- 暂未切换默认：3,549 词学段变化，核心内容 `grade_band` 与 G5 的 130 条缺口需在 v1.29 迁移；迁移后即可默认去掉 wordfreq。

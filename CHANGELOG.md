@@ -2,6 +2,15 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.28.0] — 2026-12-23
+
+### MIT FrequencyWords 干净词频 profile（摆脱 wordfreq 的新路径）
+
+- **新发现**：用 MIT 许可的 FrequencyWords（166 万词形、7.35 亿词次）替换 wordfreq 派生 `zipf` 并完整重建 CGF-1.4 词库：覆盖 **99.87%**、与原 CJI Spearman **0.9783**、平均绝对变化 2.84 分；**外部 L2 AoA 效标从 0.4678 提升到 0.5214（95% CI 0.4835–0.5589）**——换干净数据后效标反而更好。
+- **新增交付物**：`data/external/frequencywords_en_zipf.tsv`、`data/cijie_lexicon_mit.tsv`、`reports/v1.18/lexicon_mit_summary.json`、`reports/v1.18/mit_frequency_profile_v128.json`、`scripts/build_mit_frequency_map_v128.py`、`scripts/evaluate_mit_profile_v128.py`、`docs/MIT_FREQUENCY_PROFILE_v1.28.md`。
+- **为何暂不切换默认**：3,549 个词学段变化，核心内容学段标签与 G5 130 条缺口需迁移；默认词库 `data/cijie_lexicon.tsv` 不变，MIT profile 作为候选 ready。
+- **测试与版本**：新增 `tests/test_v31.py`；全量 **216 项测试通过**；版本 1.28.0，算法继续冻结 CGF-1.4。
+
 ## [1.27.0] — 2026-12-23
 
 ### wordfreq 退出实验、多评分者与 Bootstrap CI、G6/G7 主题包第二批

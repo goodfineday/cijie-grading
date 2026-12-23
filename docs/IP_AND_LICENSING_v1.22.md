@@ -102,3 +102,9 @@ AI 辅助生成内容的可版权性在不同法域仍有争议。本项目采�
 - 原创核心内容 8,313 条（G6/G7 各 560）；自有语料 68,920 词次、覆盖 53.27%，清单 12 篇原创短文。
 - wordfreq 退出实验：干净语料替换后外部 L2 AoA 0.4678→0.3532，**不采用**；主词库 `zipf` 仍为 wordfreq 派生值，许可未清零。
 - 真人研究仍只有模板与 AI 模拟（v1.27 含 3 评分者与 Bootstrap CI），真人未实施；软著/商标/律师未提交。
+
+## v1.28.0 状态补充
+
+- 新增 MIT FrequencyWords 干净词频候选 profile：`data/cijie_lexicon_mit.tsv`，覆盖 99.87%，外部 L2 AoA 0.5214（默认 wordfreq 0.4678），CJI Spearman 0.9783。
+- 默认词库 `data/cijie_lexicon.tsv` 暂未切换；wordfreq 派生值仍在默认词库中，许可未清零。v1.29 完成核心内容学段迁移后默认切换。
+- MIT 为 FrequencyWords 仓库声明许可；OpenSubtitles 上游数据的最终意见仍建议律师确认。
