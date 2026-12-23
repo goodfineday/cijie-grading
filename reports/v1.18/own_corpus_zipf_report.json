@@ -1,10 +1,10 @@
 {
-  "n_texts": 7389,
-  "total_tokens": 59771,
-  "n_types": 9357,
+  "n_texts": 8344,
+  "total_tokens": 66796,
+  "n_types": 10444,
   "lexicon_words": 15753,
-  "lexicon_covered": 7463,
-  "lexicon_coverage_ratio": 0.4738,
+  "lexicon_covered": 8381,
+  "lexicon_coverage_ratio": 0.532,
   "by_grade": {
     "G1": {
       "total": 400,
@@ -28,18 +28,18 @@
     },
     "G5": {
       "total": 2773,
-      "covered": 2230,
-      "coverage_ratio": 0.8042
+      "covered": 2772,
+      "coverage_ratio": 0.9996
     },
     "G6": {
       "total": 3431,
-      "covered": 426,
-      "coverage_ratio": 0.1242
+      "covered": 609,
+      "coverage_ratio": 0.1775
     },
     "G7": {
       "total": 5129,
-      "covered": 387,
-      "coverage_ratio": 0.0755
+      "covered": 580,
+      "coverage_ratio": 0.1131
     }
   },
   "outputs": {

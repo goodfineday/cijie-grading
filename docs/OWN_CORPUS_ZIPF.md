@@ -1,4 +1,4 @@
-# 自有语料词频（zipf）管线说明（v1.24）
+# 自有语料词频（zipf）管线说明（v1.25）
 
 > 目标：为 `zipf` 列提供一条**不依赖 wordfreq 数值**的自有语料替代路径；同时诚实记录当前语料规模不足，不能立刻替换主词库。
 
@@ -24,26 +24,26 @@ python scripts/build_lexicon.py --zipf-map data/own_corpus/own_corpus_zipf_map.t
 
 对应脚本：`scripts/build_own_corpus_zipf.py`。
 
-## 2. 当前基线结果（v1.24）
+## 2. 当前基线结果（v1.25）
 
 | 指标 | 数值 |
 |---|---:|
 | 文本条数（例句、短文、文档段落） | 见报告 `n_texts` |
-| 总词次 | 59,771 |
-| 不同词形 | 9,357 |
-| 词库 15,753 条中被覆盖 | 7,463 |
-| 词库覆盖率 | **47.38%** |
+| 总词次 | 66,796 |
+| 不同词形 | 10,444 |
+| 词库 15,753 条中被覆盖 | 8,381 |
+| 词库覆盖率 | **53.20%** |
 
 分学段覆盖率见 `reports/v1.18/own_corpus_zipf_report.json`。
 
 ## 3. 为什么现在不能直接替换 wordfreq
 
-1. **规模不足**：5.98 万词次远低于通用语料（通常千万级以上）；低频学术词大量未出现。
+1. **规模不足**：6.68 万词次远低于通用语料（通常千万级以上）；低频学术词大量未出现。
 2. **领域偏差**：语料以教学例句、短文和项目文档为主，功能词与教学高频词被高估，专业词被低估。
 3. **zipf 绝对值不可比**：自有语料的 `count / total` 与通用语料分布不同，直接替换会改变 F 维度与全库 CJI。
-4. **覆盖率不足**：仅 47.38%，未覆盖词没有可信的自有频次。
+4. **覆盖率不足**：仅 53.20%，未覆盖词没有可信的自有频次。
 
-因此 v1.24 **没有**用自有语料重建主词库；`zipf` 列仍沿用原来的构建来源，并在 `docs/PROVENANCE.md` 中继续披露 wordfreq 数据许可的待复核状态。
+因此 v1.25 **没有**用自有语料重建主词库；`zipf` 列仍沿用原来的构建来源，并在 `docs/PROVENANCE.md` 中继续披露 wordfreq 数据许可的待复核状态。
 
 ## 4. 达到可替换门槛的建议
 
@@ -66,7 +66,7 @@ python scripts\build_own_corpus_zipf.py `
   --out-dir data\own_corpus `
   --report reports\v1.18\own_corpus_zipf_report.json
 ```
-## 6. 发布门槛脚本（v1.24）
+## 6. 发布门槛脚本（v1.25）
 
 `scripts/own_corpus_gate.py` 将第 4 节门槛固化为机器检查：
 
@@ -75,3 +75,7 @@ python scripts\own_corpus_gate.py --report reports\v1.18\own_corpus_zipf_report.
 ```
 
 当前输出：`passed=false`、`minimum_usable_met=false`，决策为“继续保留外部频率并标注来源；自有语料仅作研究/对照，不得宣称完全脱离外部数据”。只有 `passed=true` 才允许把主词库的频率来源切换为自有语料。
+
+## 7. 语料扩展包清单（v1.25）
+
+外部/授权文本进入语料前先登记 `data/own_corpus/manifest.tsv`，再用 `scripts/corpus_manifest_audit.py` 审核许可白名单、来源类型、SHA-256、词数与重复项。当前清单只有表头（0 篇，`eligible=false`），所以本版语料仍只来自项目原创内容。详见 `docs/CORPUS_PACK_PROTOCOL.md`。

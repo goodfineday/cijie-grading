@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.25.0] — 2026-12-23
+
+### G5 100%、G6/G7 各 500、语料清单审计、真人研究工具箱与多种子模拟
+
+- **原创内容扩至 8,193 条（+953）**：新增 `core_content_g5_v125a–d.py`（G5 553 条，G5 **2,773/2,773 = 100%**）、`core_content_g6_v125a–b.py`（G6 200 条，G6 **500/3,431 = 14.57%**）、`core_content_g7_v125a–b.py`（G7 200 条，G7 **500/5,129 = 9.75%**）；G1–G5 全部 100%，总覆盖率 **52.01%**。审计 8,193 条 0 问题；已导出 `data/cijie_core_content.tsv`。
+- **G6/G7 成本—收益评估**：新增 `docs/G6_G7_EXPANSION_EVAL_v1.25.md`；频率加权覆盖 G6 70.48%、G7 47.90%；剩余 G6 2,931 条、G7 4,629 条，暂以 500 条为阶段上限，不宣称全覆盖。
+- **语料扩展包协议**：新增 `scripts/corpus_manifest_audit.py`、`data/own_corpus/manifest.tsv`（仅表头）、`docs/CORPUS_PACK_PROTOCOL.md`；许可白名单 `ORIGINAL/PUBLIC-DOMAIN/CC0-1.0/CC-BY-4.0`，拒绝教材/词典/试题/不明抓取；逐篇校验 SHA-256 与词数。当前 0 篇，`eligible=false`。
+- **真人研究工具箱**：新增 `scripts/human_study_kit.py`、`scripts/human_study_real_analyze.py`、`docs/HUMAN_STUDY_KIT_v1.25.md`，并生成 `reports/v1.18/human_study_kit/`（300 条评分表、45 人重测模板、知情同意模板）；真实数据脚本会拒绝缺值、非法分值、评分者不足等。
+- **多种子模拟复核**：新增 `scripts/ai_human_study_v125.py`；5 个种子下教师总分 ICC 0.9304–0.9476、单维最低 ICC 0.7438–0.7897、重测总分 ICC 0.9600–0.9785、SEM 5.15–7.38；全部 `synthetic=true`，不是真人研究。
+- **自有语料**：重建为 66,796 词次、10,444 词形、覆盖 8,381/15,753（**53.20%**）；`own_corpus_gate.py` 仍 `passed=false`，主词库 `zipf` 未替换。
+- **许可复核**：新增 `docs/LICENSE_REVIEW_v1.25.md`（6 个律师问题、A/B/C 三条路线、对外表述红线）；许可状态未清零，不构成法律意见。
+- **测试与版本**：新增 `tests/test_v28.py`，全量 205 项测试通过；版本 1.25.0，算法版本保持 CGF-1.4。
+
 ## [1.24.0] — 2026-12-23
 
 ### G5 80% 覆盖、G6/G7 各 300 条、模拟真人研究 v2 与语料门槛

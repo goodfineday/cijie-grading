@@ -1,0 +1,126 @@
+{
+  "framework": "AI-Human-Study-3.0-multiseed",
+  "disclaimer": "全部为 AI/随机模拟（synthetic），不是真人研究；多种子仅检查管线稳定性，不构成效度证据。",
+  "n_runs": 5,
+  "runs": [
+    {
+      "seed": 20261225,
+      "teacher_overall": {
+        "krippendorff_alpha_interval": 0.9472,
+        "icc_2_1": 0.9476,
+        "mean_r1": 3.557,
+        "mean_r2": 3.459
+      },
+      "teacher_dim_icc_min": 0.7813,
+      "teacher_dim_icc_max": 0.8219,
+      "retest": {
+        "total_score_pearson": 0.9787,
+        "total_score_icc_2_1": 0.9785,
+        "sem_total_score": 5.15,
+        "item_p_pearson": 0.9145
+      }
+    },
+    {
+      "seed": 20261326,
+      "teacher_overall": {
+        "krippendorff_alpha_interval": 0.9297,
+        "icc_2_1": 0.9304,
+        "mean_r1": 3.578,
+        "mean_r2": 3.463
+      },
+      "teacher_dim_icc_min": 0.7438,
+      "teacher_dim_icc_max": 0.8059,
+      "retest": {
+        "total_score_pearson": 0.9726,
+        "total_score_icc_2_1": 0.9724,
+        "sem_total_score": 6.17,
+        "item_p_pearson": 0.8896
+      }
+    },
+    {
+      "seed": 20261427,
+      "teacher_overall": {
+        "krippendorff_alpha_interval": 0.9405,
+        "icc_2_1": 0.9409,
+        "mean_r1": 3.643,
+        "mean_r2": 3.545
+      },
+      "teacher_dim_icc_min": 0.776,
+      "teacher_dim_icc_max": 0.8234,
+      "retest": {
+        "total_score_pearson": 0.9653,
+        "total_score_icc_2_1": 0.964,
+        "sem_total_score": 6.34,
+        "item_p_pearson": 0.884
+      }
+    },
+    {
+      "seed": 20261528,
+      "teacher_overall": {
+        "krippendorff_alpha_interval": 0.9373,
+        "icc_2_1": 0.9378,
+        "mean_r1": 3.593,
+        "mean_r2": 3.492
+      },
+      "teacher_dim_icc_min": 0.7577,
+      "teacher_dim_icc_max": 0.8142,
+      "retest": {
+        "total_score_pearson": 0.9611,
+        "total_score_icc_2_1": 0.96,
+        "sem_total_score": 7.38,
+        "item_p_pearson": 0.9035
+      }
+    },
+    {
+      "seed": 20261629,
+      "teacher_overall": {
+        "krippendorff_alpha_interval": 0.9409,
+        "icc_2_1": 0.9413,
+        "mean_r1": 3.55,
+        "mean_r2": 3.447
+      },
+      "teacher_dim_icc_min": 0.7897,
+      "teacher_dim_icc_max": 0.8392,
+      "retest": {
+        "total_score_pearson": 0.9758,
+        "total_score_icc_2_1": 0.976,
+        "sem_total_score": 6.89,
+        "item_p_pearson": 0.8778
+      }
+    }
+  ],
+  "summary": {
+    "teacher_alpha": {
+      "min": 0.9297,
+      "max": 0.9472,
+      "mean": 0.9391
+    },
+    "teacher_icc": {
+      "min": 0.9304,
+      "max": 0.9476,
+      "mean": 0.9396
+    },
+    "teacher_dim_icc_min": {
+      "min": 0.7438,
+      "max": 0.7897,
+      "mean": 0.7697
+    },
+    "retest_total_icc": {
+      "min": 0.96,
+      "max": 0.9785,
+      "mean": 0.9702
+    },
+    "retest_item_p_r": {
+      "min": 0.8778,
+      "max": 0.9145,
+      "mean": 0.8939
+    },
+    "retest_sem": {
+      "min": 5.15,
+      "max": 7.38,
+      "mean": 6.386
+    }
+  },
+  "interpretation": "若各次模拟的 ICC/α 范围较窄，说明统计管线对随机种子不敏感；真人研究仍需按 v1.24 协议实际采集。",
+  "synthetic": true
+}

@@ -30,3 +30,6 @@
 | 2026-12-23 | v1.24.0 | `core_content_g5_v124a.py`–`c.py` | G5 555 条 | 作者定 rubric，AI 按统一 TSV 起草；词条取自项目 G5 频率缺口（跳过 1 个不雅词，用 `gondola` 替代） | 自动审计；修正 4 处词头/敏感词问题 | 0 问题 |
 | 2026-12-23 | v1.24.0 | `core_content_g6_v124a.py`、`core_content_g7_v124a.py` | G6 100 条 + G7 150 条 | 按 G6/G7 学术词 rubric 起草；G7 跳过 3 个敏感社会/政治词，用后续缺口词补足 | 自动审计；G6/G7 仍为稀疏覆盖 | 0 问题 |
 | 2026-12-23 | v1.24.0 | `ai_human_study_v124.py`、`own_corpus_gate.py`、`own_corpus` | 模拟研究/门槛/语料 | 原创代码；模拟数据确定性随机生成 | 测试与报告复核；全部标注 synthetic | 未采用外部替换/全合成 |
+| 2026-12-23 | v1.25.0 | `core_content_g5_v125a.py`–`d.py` | G5 553 条 | 作者定 rubric，AI 按统一 TSV 起草；补齐 G5 全部缺口 | 自动审计；修正 6 处词头/敏感词问题 | 0 问题 |
+| 2026-12-23 | v1.25.0 | `core_content_g6_v125a.py`–`b.py`、`core_content_g7_v125a.py`–`b.py` | G6 200 条 + G7 200 条 | 按 G6/G7 学术词 rubric 起草；跳过敏感社会/政治词 | 自动审计；G6/G7 各达 500 条，仍稀疏 | 0 问题 |
+| 2026-12-23 | v1.25.0 | `corpus_manifest_audit.py`、`human_study_kit.py`、`human_study_real_analyze.py`、`ai_human_study_v125.py` | 工具/模板/模拟数据 | 原创代码；模板与模拟数据确定性生成 | 测试与报告复核；模拟全部标注 synthetic | 清单 0 篇/非真人 |

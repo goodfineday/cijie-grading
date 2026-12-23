@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.24.0
+version: 1.25.0
 date-released: "2026-12-23"
 license: MIT
 authors:
@@ -23,7 +23,7 @@ abstract: >-
   (GAI-1.2) for Chinese learner stage suggestions with child-appropriateness pool,
   stable absolute levels, content-safety floors, a Chinese-L1 transfer load
   profile, lightweight lemmatization, text-level profiling, original
-  learning-material generation, 7,240 original core gloss/example entries,
+  learning-material generation, 8,193 original core gloss/example entries,
   AI-simulated internal pre-validation (not human external validity), an
   anonymous feedback-to-Rasch data loop, a commercial-friendly original-content
   license, real-human L2 age-of-acquisition external criterion validation
@@ -32,4 +32,5 @@ abstract: >-
   gloss/example coverage, G5 60.04%, G6/G7 pilot entries, 41 themes, a
   15,753-word original graded lexicon with deep-audit fixes, and 18 original
   graded passages/dialogues/listening scripts.
+
 

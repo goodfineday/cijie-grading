@@ -1,14 +1,14 @@
 {
-  "n_entries": 7240,
-  "n_unique": 7240,
+  "n_entries": 8193,
+  "n_unique": 8193,
   "grade_counts": {
     "G1": 400,
     "G3": 1864,
     "G2": 292,
     "G4": 1864,
-    "G5": 2220,
-    "G6": 300,
-    "G7": 300
+    "G5": 2773,
+    "G6": 500,
+    "G7": 500
   },
   "issue_counts": {},
   "issues": [],
@@ -477,6 +477,26 @@
       "word": "illegally",
       "type": "flagged_headword_in_core",
       "detail": "medium"
+    },
+    {
+      "word": "madder",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "addiction",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "cigarette",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "cigarette",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
     }
   ],
   "ok": true,

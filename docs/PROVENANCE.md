@@ -117,3 +117,11 @@ python -m cijie license-audit data/cijie_lexicon.tsv --json
 - **自有语料更新**：用 7,240 条原创内容重建为 59,771 词次、9,357 词形、覆盖词库 47.38%；`scripts/own_corpus_gate.py` 检查 `passed=false`，主词库 `zipf` 仍沿用原来源，wordfreq 数据许可待复核。
 - **算法冻结**：CGF-1.4 继续为正式算法；CGF-1.5 仍为影子研究工具，未切换。
 - **IP 状态**：软著、商标、律师复核均未提交；`docs/IP_FILING_PACK_v1.23.md` 可沿用并更新版本号，不构成法律意见。
+
+## 12. v1.25 新增声明
+
+- **原创内容 8,193 条**：新增 G5 553 条（G5 2,773/2,773，100%）、G6 200 条（G6 500/3,431，14.57%）、G7 200 条（G7 500/5,129，9.75%）；G1–G5 全部 100%，总覆盖率 52.01%；`audit_core_content.py` 8,193 条 0 问题。G6/G7 仍为稀疏覆盖，不宣称全覆盖。
+- **语料清单审计**：`scripts/corpus_manifest_audit.py` 仅放行 ORIGINAL/PUBLIC-DOMAIN/CC0-1.0/CC-BY-4.0，拒绝教材/词典/试题/不明抓取；当前 `data/own_corpus/manifest.tsv` 0 篇，`eligible=false`。
+- **自有语料更新**：66,796 词次、10,444 词形、覆盖 8,381/15,753（53.20%）；`own_corpus_gate.py` 仍 `passed=false`，主词库 `zipf` 未替换。
+- **多种子模拟**：`reports/v1.18/ai_human_study_v125.json` 全部 `synthetic=true`，不是真人研究；真人研究工具箱仅提供采集模板与分析脚本。
+- **许可与 IP**：`docs/LICENSE_REVIEW_v1.25.md` 为问题单，不构成法律意见；wordfreq 许可未清零；软著、商标、律师复核仍未提交。

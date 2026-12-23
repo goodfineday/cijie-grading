@@ -12,22 +12,22 @@
   },
   "checks": {
     "total_tokens": {
-      "value": 59771,
+      "value": 66796,
       "target": 10000000,
       "ok": false,
-      "gap": 9940229.0
+      "gap": 9933204.0
     },
     "n_types": {
-      "value": 9357,
+      "value": 10444,
       "target": 100000,
       "ok": false,
-      "gap": 90643.0
+      "gap": 89556.0
     },
     "lexicon_coverage_ratio": {
-      "value": 0.4738,
+      "value": 0.532,
       "target": 0.95,
       "ok": false,
-      "gap": 0.48
+      "gap": 0.42
     }
   },
   "passed": false,
