@@ -1,10 +1,11 @@
 {
-  "n_texts": 8344,
-  "total_tokens": 66796,
-  "n_types": 10444,
+  "n_texts": 8361,
+  "manifest_docs_included": 12,
+  "total_tokens": 68920,
+  "n_types": 10526,
   "lexicon_words": 15753,
-  "lexicon_covered": 8381,
-  "lexicon_coverage_ratio": 0.532,
+  "lexicon_covered": 8391,
+  "lexicon_coverage_ratio": 0.5327,
   "by_grade": {
     "G1": {
       "total": 400,
@@ -33,13 +34,13 @@
     },
     "G6": {
       "total": 3431,
-      "covered": 609,
-      "coverage_ratio": 0.1775
+      "covered": 617,
+      "coverage_ratio": 0.1798
     },
     "G7": {
       "total": 5129,
-      "covered": 580,
-      "coverage_ratio": 0.1131
+      "covered": 582,
+      "coverage_ratio": 0.1135
     }
   },
   "outputs": {

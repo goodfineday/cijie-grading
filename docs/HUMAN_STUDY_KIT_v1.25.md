@@ -44,3 +44,21 @@ python scripts\human_study_kit.py --out-dir reports\v1.18\human_study_kit
 3. 学生可随时退出，不影响成绩。
 4. 不得把 AI 模拟结果改个文件名当作真人数据提交或宣传。
 5. 真人结果需报告缺失与退出情况、95% CI；本工具箱只算点估计。
+## 4. v1.26 端到端演练（AI 模拟，非真人）
+
+新增 `scripts/human_study_pilot_v126.py`，用**与真人完全相同的 CSV 字段**生成模拟填写文件：
+
+- `reports/v1.18/human_study_kit/teacher_rating_pilot_synthetic.csv`：2 名模拟评分者 × 300 条 × 6 维。
+- `reports/v1.18/human_study_kit/student_retest_pilot_synthetic.csv`：45 名模拟学生 × 100 词 × 4 周。
+
+再调用 `human_study_real_analyze.py` 的 `analyze_teacher` / `analyze_student`（真实数据校验与统计函数），输出 `reports/v1.18/human_study_pilot_v126.json`：
+
+| 指标 | 演练值 |
+|---|---:|
+| 教师 Krippendorff α(interval) | 0.9021 |
+| 教师 ICC(2,1) | 0.9029 |
+| 学生总分 Pearson | 0.9627 |
+| 学生总分 ICC(2,1) | 0.9602 |
+| SEM | 3.66 |
+
+**这些是模拟演练值，不是真人研究结果**；输出文件已把 `is_real_data` 覆盖为 `false`、`synthetic_pilot` 设为 `true`。这次演练证明的是：模板 → 模拟填写 → 校验 → 统计 → 报告这条链路能跑通，等真实采集后把文件换成匿名真实 CSV 即可。

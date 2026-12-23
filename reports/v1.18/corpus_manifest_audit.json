@@ -1,11 +1,11 @@
 {
   "framework": "CorpusManifestAudit-1.0",
   "manifest": "data\\own_corpus\\manifest.tsv",
-  "n_docs": 0,
-  "n_eligible": 0,
-  "total_words": 0,
+  "n_docs": 12,
+  "n_eligible": 12,
+  "total_words": 1405,
   "issues": [],
-  "eligible": false,
+  "eligible": true,
   "allowed_licenses": [
     "CC-BY-4.0",
     "CC0-1.0",

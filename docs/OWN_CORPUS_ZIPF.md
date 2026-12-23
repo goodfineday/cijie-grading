@@ -24,21 +24,21 @@ python scripts/build_lexicon.py --zipf-map data/own_corpus/own_corpus_zipf_map.t
 
 对应脚本：`scripts/build_own_corpus_zipf.py`。
 
-## 2. 当前基线结果（v1.25）
+## 2. 当前基线结果（v1.26）
 
-| 指标 | 数值 |
-|---|---:|
-| 文本条数（例句、短文、文档段落） | 见报告 `n_texts` |
-| 总词次 | 66,796 |
-| 不同词形 | 10,444 |
-| 词库 15,753 条中被覆盖 | 8,381 |
-| 词库覆盖率 | **53.20%** |
+| 指标 | v1.25 | v1.26 |
+|---|---:|---:|
+| 总词次 | 66,796 | **68,920** |
+| 不同词形 | 10,444 | **10,526** |
+| 词库被覆盖 | 8,381 | **8,391** |
+| 词库覆盖率 | 53.20% | **53.27%** |
+| 清单纳入原创短文 | 0 篇 | **12 篇（1,405 词）** |
 
 分学段覆盖率见 `reports/v1.18/own_corpus_zipf_report.json`。
 
 ## 3. 为什么现在不能直接替换 wordfreq
 
-1. **规模不足**：6.68 万词次远低于通用语料（通常千万级以上）；低频学术词大量未出现。
+1. **规模不足**：6.89 万词次远低于通用语料（通常千万级以上）；低频学术词大量未出现。
 2. **领域偏差**：语料以教学例句、短文和项目文档为主，功能词与教学高频词被高估，专业词被低估。
 3. **zipf 绝对值不可比**：自有语料的 `count / total` 与通用语料分布不同，直接替换会改变 F 维度与全库 CJI。
 4. **覆盖率不足**：仅 53.20%，未覆盖词没有可信的自有频次。
@@ -76,6 +76,10 @@ python scripts\own_corpus_gate.py --report reports\v1.18\own_corpus_zipf_report.
 
 当前输出：`passed=false`、`minimum_usable_met=false`，决策为“继续保留外部频率并标注来源；自有语料仅作研究/对照，不得宣称完全脱离外部数据”。只有 `passed=true` 才允许把主词库的频率来源切换为自有语料。
 
-## 7. 语料扩展包清单（v1.25）
+## 7. 语料扩展包清单（v1.25 → v1.26 落地）
 
-外部/授权文本进入语料前先登记 `data/own_corpus/manifest.tsv`，再用 `scripts/corpus_manifest_audit.py` 审核许可白名单、来源类型、SHA-256、词数与重复项。当前清单只有表头（0 篇，`eligible=false`），所以本版语料仍只来自项目原创内容。详见 `docs/CORPUS_PACK_PROTOCOL.md`。
+外部/授权文本或原创文本进入语料前先登记 `data/own_corpus/manifest.tsv`，再用 `scripts/corpus_manifest_audit.py` 审核许可白名单、来源类型、SHA-256、词数与重复项。详见 `docs/CORPUS_PACK_PROTOCOL.md`。
+
+**v1.26 状态**：`data/own_corpus/texts/` 已落地 12 篇独立原创英文短文（1,405 词），`manifest.tsv` 12 条 `ORIGINAL` 记录；审计 `n_docs=12 / n_eligible=12 / issues=[] / eligible=true`。`build_own_corpus_zipf.py` 已支持 `--manifest` 与 `--text-root`，报告记录 `manifest_docs_included=12`。清单合规只说明这 12 篇可用，不等于达到替换门槛；`own_corpus_gate.py` 仍 `passed=false`，主词库 `zipf` 仍未替换。
+
+复现命令：`python scripts\build_original_corpus_pack_v126.py` → `python scripts\corpus_manifest_audit.py --out reports\v1.18\corpus_manifest_audit.json` → `python scripts\build_own_corpus_zipf.py --include-docs --report reports\v1.18\own_corpus_zipf_report.json` → `python scripts\own_corpus_gate.py --out reports\v1.18\own_corpus_gate.json`。

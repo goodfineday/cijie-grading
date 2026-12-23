@@ -125,3 +125,10 @@ python -m cijie license-audit data/cijie_lexicon.tsv --json
 - **自有语料更新**：66,796 词次、10,444 词形、覆盖 8,381/15,753（53.20%）；`own_corpus_gate.py` 仍 `passed=false`，主词库 `zipf` 未替换。
 - **多种子模拟**：`reports/v1.18/ai_human_study_v125.json` 全部 `synthetic=true`，不是真人研究；真人研究工具箱仅提供采集模板与分析脚本。
 - **许可与 IP**：`docs/LICENSE_REVIEW_v1.25.md` 为问题单，不构成法律意见；wordfreq 许可未清零；软著、商标、律师复核仍未提交。
+
+## v1.26.0（2026-12-23）
+
+- **原创内容 8,233 条**：新增 G6/G7 学科主题迷你包各 20 条（G6 520/3,431=15.16%、G7 520/5,129=10.14%），总覆盖率 52.26%；`audit_core_content.py` 8,233 条 0 问题。G6/G7 仍为稀疏覆盖。
+- **原创语料包 12 篇**：`data/own_corpus/texts/orig_001–012.txt`（1,405 词，`ORIGINAL`）写入 `manifest.tsv`；清单审计 12/12 通过（SHA-256、词数、许可、来源类型），`eligible=true`。
+- **自有语料更新**：68,920 词次、10,526 词形、覆盖 8,391/15,753（53.27%）；`own_corpus_gate.py` 仍 `passed=false`，主词库 `zipf` 未替换。
+- **真人研究工具箱演练**：AI 模拟填写（非真人），输出 `synthetic_pilot=true / is_real_data=false`；真实研究仍未实施。

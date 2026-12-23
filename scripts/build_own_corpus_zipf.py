@@ -28,7 +28,10 @@ from cijie.corpus import build_frequency_table, write_frequency_tsv
 from cijie.passages import TEXTS
 
 
-def collect_texts(include_docs: bool) -> List[str]:
+ALLOWED_MANIFEST_LICENSES = {"ORIGINAL", "PUBLIC-DOMAIN", "CC0-1.0", "CC-BY-4.0"}
+
+
+def collect_texts(include_docs: bool, manifest: Path | None = None, text_root: Path | None = None) -> tuple[List[str], int]:
     texts = [e.get("example_original", "") for e in CORE_ENTRIES if e.get("example_original")]
     for t in TEXTS:
         texts.append(str(t.get("title", "")))
@@ -44,7 +47,22 @@ def collect_texts(include_docs: bool) -> List[str]:
                     texts.append(p.read_text(encoding="utf-8"))
                 except OSError:
                     pass
-    return texts
+    manifest_docs = 0
+    if manifest and manifest.exists():
+        with manifest.open("r", encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.DictReader(fh, delimiter="\t"))
+        base = text_root if text_root else manifest.parent / "texts"
+        for row in rows:
+            lic = (row.get("license") or "").strip().upper()
+            rel = (row.get("file_path") or "").strip()
+            p = base / rel if rel else None
+            if lic in ALLOWED_MANIFEST_LICENSES and p and p.is_file():
+                try:
+                    texts.append(p.read_text(encoding="utf-8"))
+                    manifest_docs += 1
+                except OSError:
+                    pass
+    return texts, manifest_docs
 
 
 def main() -> None:
@@ -53,9 +71,11 @@ def main() -> None:
     ap.add_argument("--out-dir", type=Path, default=Path("data/own_corpus"))
     ap.add_argument("--report", type=Path, default=Path("reports/v1.18/own_corpus_zipf_report.json"))
     ap.add_argument("--include-docs", action="store_true", default=True)
+    ap.add_argument("--manifest", type=Path, default=Path("data/own_corpus/manifest.tsv"))
+    ap.add_argument("--text-root", type=Path, default=Path("data/own_corpus/texts"))
     args = ap.parse_args()
 
-    texts = collect_texts(args.include_docs)
+    texts, manifest_docs = collect_texts(args.include_docs, args.manifest, args.text_root)
     freq_rows = build_frequency_table(texts)
     args.out_dir.mkdir(parents=True, exist_ok=True)
     freq_path = args.out_dir / "own_corpus_freq.tsv"
@@ -91,6 +111,7 @@ def main() -> None:
 
     report = {
         "n_texts": len(texts),
+        "manifest_docs_included": manifest_docs,
         "total_tokens": total_tokens,
         "n_types": n_types,
         "lexicon_words": len(lex_rows),

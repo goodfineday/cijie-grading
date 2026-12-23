@@ -39,11 +39,12 @@ python scripts\corpus_manifest_audit.py `
 
 审计会逐行检查：许可白名单、来源类型、文件存在、SHA-256、词数、重复编号、重复文件哈希。任何一项失败，该文档不计入 `n_eligible`。
 
-## 3. 当前状态（v1.25）
+## 3. 当前状态（v1.26）
 
-- `manifest.tsv` 只有表头，0 篇外部/授权文档；`corpus_manifest_audit.json` 为 `eligible=false`。
-- 现有自有语料仍只来自项目原创例句 8,193 条、原创短文/对话 18 篇与项目文档：66,796 词次、10,444 词形、覆盖词库 8,381/15,753 = **53.20%**。
-- `own_corpus_gate.py` 门槛仍为 1,000 万词次 / 10 万词形 / 95% 覆盖，当前 **`passed=false`**。
+- `manifest.tsv` 现有 **12 篇原创英文短文**（`ORIGINAL`，1,405 词，位于 `data/own_corpus/texts/`）；`corpus_manifest_audit.json` 为 `n_docs=12 / n_eligible=12 / issues=[] / eligible=true`。
+- 项目自有语料（原创例句 8,233 条、原创短文/对话 18 篇、12 篇清单短文与项目文档）：**68,920 词次、10,526 词形、覆盖词库 8,391/15,753 = 53.27%**。
+- `build_own_corpus_zipf.py` 支持 `--manifest`、`--text-root`，只读许可白名单内且存在的文本，报告记录 `manifest_docs_included=12`。
+- `own_corpus_gate.py` 门槛仍为 1,000 万词次 / 10 万词形 / 95% 覆盖，当前 **`passed=false`**；主词库 `zipf` 未替换。
 
 ## 4. 合法扩容的现实路径
 

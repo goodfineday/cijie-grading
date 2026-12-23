@@ -33,3 +33,6 @@
 | 2026-12-23 | v1.25.0 | `core_content_g5_v125a.py`–`d.py` | G5 553 条 | 作者定 rubric，AI 按统一 TSV 起草；补齐 G5 全部缺口 | 自动审计；修正 6 处词头/敏感词问题 | 0 问题 |
 | 2026-12-23 | v1.25.0 | `core_content_g6_v125a.py`–`b.py`、`core_content_g7_v125a.py`–`b.py` | G6 200 条 + G7 200 条 | 按 G6/G7 学术词 rubric 起草；跳过敏感社会/政治词 | 自动审计；G6/G7 各达 500 条，仍稀疏 | 0 问题 |
 | 2026-12-23 | v1.25.0 | `corpus_manifest_audit.py`、`human_study_kit.py`、`human_study_real_analyze.py`、`ai_human_study_v125.py` | 工具/模板/模拟数据 | 原创代码；模板与模拟数据确定性生成 | 测试与报告复核；模拟全部标注 synthetic | 清单 0 篇/非真人 |
+| 2026-12-23 | v1.26.0 | `core_content_g6_v126a.py`、`core_content_g7_v126a.py` | G6 20 条 + G7 20 条 | 作者定“科学/技术/社会议题”主题包 rubric，AI 起草；例句均为独立原创 | 自动审计 8,233 条 0 问题；G6/G7 各 520 条，仍稀疏 | 0 问题 |
+| 2026-12-23 | v1.26.0 | `build_original_corpus_pack_v126.py`、`data/own_corpus/texts/orig_001–012.txt` | 12 篇原创英文短文（1,405 词） | 本项目独立原创；题材为市场、阅览室、潮池、维修咖啡馆、夜车、种子图书馆、河流清洁、气象站、社区花园、天文社、自行车工坊、口述史 | 清单审计 12/12 通过（SHA-256、词数、许可、来源类型） | 合规，非外部文本 |
+| 2026-12-23 | v1.26.0 | `human_study_pilot_v126.py`、`human_study_pilot_v126.json` | AI 模拟试点数据 | 原创代码；模拟评分/重测数据确定性随机生成 | 真实分析函数校验通过；输出标记 `synthetic_pilot=true / is_real_data=false` | 非真人 |

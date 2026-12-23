@@ -1,0 +1,57 @@
+{
+  "framework": "HumanStudyPilot-1.0",
+  "synthetic_pilot": true,
+  "is_real_data": false,
+  "disclaimer": "本文件由 AI 模拟填写，只用于验证真人研究工具箱的字段、校验与统计链路，不得作为真人研究结果。",
+  "teacher": {
+    "n_items": 300,
+    "raters": [
+      "R1",
+      "R2"
+    ],
+    "dimensions": {
+      "semantic": {
+        "krippendorff_alpha_ordinal": 0.6733,
+        "icc_2_1": 0.6502
+      },
+      "collocation": {
+        "krippendorff_alpha_ordinal": 0.6249,
+        "icc_2_1": 0.5969
+      },
+      "grammar": {
+        "krippendorff_alpha_ordinal": 0.6398,
+        "icc_2_1": 0.6145
+      },
+      "grade_fit": {
+        "krippendorff_alpha_ordinal": 0.6957,
+        "icc_2_1": 0.6802
+      },
+      "neutrality": {
+        "krippendorff_alpha_ordinal": 0.644,
+        "icc_2_1": 0.6312
+      },
+      "ip_safety": {
+        "krippendorff_alpha_ordinal": 0.6698,
+        "icc_2_1": 0.6459
+      }
+    },
+    "overall": {
+      "krippendorff_alpha_interval": 0.9021,
+      "icc_2_1": 0.9029
+    },
+    "is_real_data": false,
+    "synthetic_pilot": true
+  },
+  "student": {
+    "n_students": 45,
+    "total_score_pearson": 0.9627,
+    "total_score_icc_2_1": 0.9602,
+    "sem_total_score": 3.66,
+    "is_real_data": false,
+    "synthetic_pilot": true
+  },
+  "files": {
+    "teacher_filled_synthetic": "F:\\词汇分级\\reports\\v1.18\\human_study_kit\\teacher_rating_pilot_synthetic.csv",
+    "student_filled_synthetic": "F:\\词汇分级\\reports\\v1.18\\human_study_kit\\student_retest_pilot_synthetic.csv"
+  }
+}

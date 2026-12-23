@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.26.0] — 2026-12-23
+
+### 原创语料包落地、真人工具箱演练、G6/G7 主题迷你包
+
+- **原创语料扩展包 12 篇落地**：新增 `scripts/build_original_corpus_pack_v126.py` 与 `data/own_corpus/texts/orig_001–012.txt`（12 篇独立原创英文短文，1,405 词）；`data/own_corpus/manifest.tsv` 写入 12 条 `ORIGINAL` 记录；`corpus_manifest_audit.py` 导出 `n_docs=12 / n_eligible=12 / eligible=true / issues=[]`。`build_own_corpus_zipf.py` 支持 `--manifest` / `--text-root`，纳入合规清单文本并记录 `manifest_docs_included=12`。
+- **自有语料重建**：68,920 词次、10,526 词形、覆盖 8,391/15,753（**53.27%**）；`own_corpus_gate.py` 仍 `passed=false`、`minimum_usable_met=false`，主词库 `zipf` **未替换**。
+- **真人研究工具箱端到端演练**：新增 `scripts/human_study_pilot_v126.py`，按真人同样的 CSV 字段生成模拟填写文件（教师 R1/R2 六维评分、45 人×100 词 4 周重测），再调用 `human_study_real_analyze.py` 的真实校验/统计函数；输出 `reports/v1.18/human_study_pilot_v126.json` 明确标注 `synthetic_pilot=true / is_real_data=false`。教师 ICC(2,1)=0.9029、重测总分 ICC=0.9602、SEM=3.66 分为模拟演练值，**不是真人研究**。
+- **G6/G7 学科主题迷你包**：新增 `core_content_g6_v126a.py`、`core_content_g7_v126a.py` 各 20 条（科学/技术/社会议题）；核心内容由 8,193 扩至 **8,233 条**，G6 **520/3,431=15.16%**、G7 **520/5,129=10.14%**，总覆盖率 **52.26%**；审计 8,233 条 0 问题；已重新导出 `data/cijie_core_content.tsv`。
+- **测试与版本**：新增 `tests/test_v29.py`，同步 `CORE_ENTRIES` 断言为 8,233；全量 **209 项测试通过**；版本 1.26.0，算法继续冻结 **CGF-1.4**。
+- **诚实保留**：G6/G7 仍为稀疏覆盖；自有语料 6.89 万词次、距 1,000 万词次门槛极远；真人研究仍未实施（只有模板与模拟演练）；wordfreq 数据许可未清零；CGF-1.5 未采用；软著/商标/律师复核未提交；词库仍自动预标注。
+
 ## [1.25.0] — 2026-12-23
 
 ### G5 100%、G6/G7 各 500、语料清单审计、真人研究工具箱与多种子模拟
