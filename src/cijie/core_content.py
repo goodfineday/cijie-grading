@@ -364,6 +364,12 @@ for _entries, _grade in (
             )
             _existing_words.add(_w)
 
+# v1.30 补全：新进入 G2 的两名儿童适龄词（自有词频切换后）原创释义与例句
+CORE_ENTRIES += [
+    {"word": "fireside", "meaning_zh": "炉边；壁炉旁", "example_original": "We read a story by the fireside on winter nights.", "grade_band": "G2"},
+    {"word": "overcoat", "meaning_zh": "大衣；外套", "example_original": "He hung his warm overcoat behind the door.", "grade_band": "G2"},
+]
+
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 
 

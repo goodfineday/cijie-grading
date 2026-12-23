@@ -114,3 +114,9 @@ AI 辅助生成内容的可版权性在不同法域仍有争议。本项目采�
 
 - 新增自有公版词频 profile（Project Gutenberg 公版文本 + 原创语料自行统计）：`data/own_corpus/own_pd_zipf_v129.tsv`、`data/cijie_lexicon_pd.tsv`，不使用任何第三方词频表。
 - 默认词库 `data/cijie_lexicon.tsv` 暂未切换（外部 L2 AoA 0.4382 vs 0.4678）；wordfreq 派生值仍在默认词库中，许可未清零；需要零第三方词频风险的发行可显式采用 `data/cijie_lexicon_pd.tsv`（仍需律师复核公版文本适用性）。
+
+## v1.30.0 状态补充
+
+- 默认词库 `data/cijie_lexicon.tsv` 已切换为 CiJie-Original-Frequency-1.0（公版文本 + 原创语料自建词频）：`zipf` 不再含 wordfreq 派生值；`provenance.py` 来源台账用 `own_frequency_profile` 取代 `wordfreq_zipf`，第三方声明不再列 wordfreq。
+- 剩余第三方成分：IPA（CMUdict BSD 风格声明 + Misaki Apache-2.0 转换结果，商用保留声明）；外部效标 Wang & Chen (2020) CC BY 4.0 仅聚合统计出现在验证报告。核心内容 8,315 条全部原创。
+- 历史提交（≤v1.29.0）仍包含 wordfreq 派生数值的旧词库；当前 HEAD 与 v1.30.0+ Release 资产已全部替换。未取得律师意见，不宣称“零风险”；AI 模拟验证、无真人数据；软著/商标未提交。

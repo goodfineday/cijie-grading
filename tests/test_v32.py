@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 class V129Test(unittest.TestCase):
     def test_version(self) -> None:
-        self.assertEqual(cijie.__version__, "1.29.0")
+        self.assertEqual(cijie.__version__, "1.30.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_own_pd_frequency_files(self) -> None:
@@ -45,7 +45,7 @@ class V129Test(unittest.TestCase):
     def test_distribution_audit_and_samples(self) -> None:
         a = json.loads((ROOT / "reports/v1.18/lexicon_distribution_audit_v129.json").read_text(encoding="utf-8"))
         self.assertEqual(a["n_words"], 15753)
-        self.assertEqual(a["core_content"]["n_entries"], 8313)
+        self.assertEqual(a["core_content"]["n_entries"], 8313)  # v1.29 历史审计（v1.30 新增 2 条 G2 内容，见 test_v33）
         for band in ("g2", "g6"):
             d = ROOT / "reports/v1.18" / f"materials_sample_v129_{band}"
             self.assertTrue((d / "word_cards.md").exists())

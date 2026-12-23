@@ -7,6 +7,7 @@ from typing import Any, Dict, List, Optional
 
 from .autolabel import auto_annotate
 from .calibration import classify_with_boundaries, spearman
+from .frequency import OWN_FREQUENCY_PROFILE, own_zipf_provider
 from .lexicon import load_anchor_lexicon
 from .profiles import get_profile
 from .scoring import ALGORITHM_VERSION, analyze
@@ -42,6 +43,20 @@ def _zipf_provider():
     return lambda word: zipf_frequency(word, "en")
 
 
+def _resolve_zipf_provider(use_wordfreq: Optional[bool]):
+    """解析词频来源。
+
+    None  → 默认使用随包词库的自有词频画像（CiJie-Original-Frequency-1.0）
+    True  → 显式启用可选 wordfreq 兼容路径（未安装则报错）
+    False → 不使用词频（无 F 维度）
+    """
+    if use_wordfreq is None:
+        return own_zipf_provider(), OWN_FREQUENCY_PROFILE.lower()
+    if use_wordfreq:
+        return _zipf_provider(), "wordfreq"
+    return None, "none"
+
+
 def evaluate_anchor(
     lexicon_path: Optional[str] = None,
     use_wordfreq: Optional[bool] = None,
@@ -51,16 +66,14 @@ def evaluate_anchor(
     """在原创锚点词表上评估算法。
 
     use_wordfreq:
-        None  → 若环境已安装 wordfreq 则自动启用（补充 F 维度）
-        True  → 强制启用（未安装则报错）
+        None  → 默认使用随包词库的自有词频画像（不调用 wordfreq）
+        True  → 强制启用 wordfreq 兼容路径（未安装则报错）
         False → 不启用（无 F 维度）
     auto_annotate:
         False → 手动模式：使用词表中的人工 IPA 与人工标注（六维完整）
         True  → 自动模式：不读 IPA/人工标注，只用单词 + 可选词频 + 自动标注器
     """
-    if use_wordfreq is None:
-        use_wordfreq = wordfreq_available()
-    zipf_fn = _zipf_provider() if use_wordfreq else None
+    zipf_fn, frequency_source = _resolve_zipf_provider(use_wordfreq)
 
     entries = load_anchor_lexicon(lexicon_path)
     records: List[Dict[str, Any]] = []
@@ -140,8 +153,9 @@ def evaluate_anchor(
         "n": n,
         "mode": "auto" if auto_annotate else "manual",
         "profile": profile,
-        "wordfreq_used": bool(use_wordfreq),
-        "wordfreq_version": wordfreq_version() if use_wordfreq else None,
+        "frequency_source": frequency_source,
+        "wordfreq_used": frequency_source == "wordfreq",
+        "wordfreq_version": wordfreq_version() if frequency_source == "wordfreq" else None,
         "boundaries": boundaries,
         "mean_evidence_ratio": round(sum(r["evidence_ratio"] for r in records) / n, 4),
         "confidence_distribution": {
@@ -184,10 +198,11 @@ def evaluate_autolabel(
     lexicon_path: Optional[str] = None,
     use_wordfreq: Optional[bool] = None,
 ) -> Dict[str, Any]:
-    """在原创锚点上评估自动标注器三路的覆盖率与准确率。"""
-    if use_wordfreq is None:
-        use_wordfreq = wordfreq_available()
-    zipf_fn = _zipf_provider() if use_wordfreq else None
+    """在原创锚点上评估自动标注器三路的覆盖率与准确率。
+
+    ``use_wordfreq=None`` 默认使用随包词库的自有词频画像，不调用 wordfreq。
+    """
+    zipf_fn, frequency_source = _resolve_zipf_provider(use_wordfreq)
     entries = load_anchor_lexicon(lexicon_path)
     n = len(entries)
 
@@ -225,7 +240,8 @@ def evaluate_autolabel(
 
     result: Dict[str, Any] = {
         "n": n,
-        "wordfreq_used": bool(use_wordfreq),
+        "frequency_source": frequency_source,
+        "wordfreq_used": frequency_source == "wordfreq",
         "pos": {
             "coverage": round(pos_covered / n, 4),
             "accuracy": round(pos_correct / max(1, pos_covered), 4),
@@ -254,14 +270,14 @@ def format_report(result: Dict[str, Any]) -> str:
     mode_label = "自动标注模式（无 IPA/无人工标注）" if result.get("mode") == "auto" else "手动标注模式（六维完整）"
     lines.append(f"样本量：{result['n']} 词（原创人工锚点，每阶等量）　评估方式：{mode_label}")
     lines.append(f"画像：{result.get('profile', 'balanced')}")
-    lines.append(
-        "词频来源："
-        + (
-            f"wordfreq {result.get('wordfreq_version') or ''}（启用 F 维度）"
-            if result["wordfreq_used"]
-            else "未启用（无 F 维度）"
-        )
-    )
+    freq_src = result.get("frequency_source", "wordfreq" if result.get("wordfreq_used") else "none")
+    if freq_src == "wordfreq":
+        freq_label = f"wordfreq {result.get('wordfreq_version') or ''}（启用 F 维度）"
+    elif freq_src == "none":
+        freq_label = "未启用（无 F 维度）"
+    else:
+        freq_label = f"CiJie 自有词频画像（{freq_src}；启用 F 维度）"
+    lines.append("词频来源：" + freq_label)
     lines.append(
         f"冻结边界：{result['boundaries']}　平均证据充分度：{result['mean_evidence_ratio']:.2f}"
         f"　置信度分布：{result['confidence_distribution']}"
@@ -305,9 +321,13 @@ def format_autolabel_report(result: Dict[str, Any]) -> str:
     pos = result["pos"]
     reg = result["register"]
     conc = result["concreteness"]
+    freq_src = result.get("frequency_source", "wordfreq" if result.get("wordfreq_used") else "none")
+    freq_label = (
+        "wordfreq" if freq_src == "wordfreq" else ("未启用" if freq_src == "none" else "CiJie 自有词频画像")
+    )
     lines = [
         "词阶 CiJie · 自动标注器评估（原创锚点 150 词）",
-        f"词频辅助：{'wordfreq' if result['wordfreq_used'] else '未启用'}",
+        f"词频辅助：{freq_label}",
         f"词性：覆盖 {pos['coverage'] * 100:.1f}%，覆盖内准确率 {pos['accuracy'] * 100:.1f}%（{pos['correct']}/{pos['covered']}）",
         f"语域：覆盖 {reg['coverage'] * 100:.1f}%，覆盖内准确率 {reg['accuracy'] * 100:.1f}%（{reg['correct']}/{reg['covered']}）",
         f"具象度：覆盖 {conc['coverage'] * 100:.1f}%，MAE={conc['mae']}，ρ={conc['spearman_rho']}",

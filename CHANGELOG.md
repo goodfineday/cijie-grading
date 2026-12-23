@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.30.0] — 2026-12-23
+
+### 默认词库切换为完全自有词频（CiJie-Original-Frequency-1.0），彻底摆脱 wordfreq
+
+- **决策**：按「完全自己的、完全版权」目标，把 v1.29 的干净候选 profile 正式设为默认。默认词库 `data/cijie_lexicon.tsv` 与随包 `src/cijie/data/cijie_lexicon.tsv` 共 15,753 词，`zipf` 全部来自公版文本 + 原创语料自建词频（覆盖 93.59%，14,743 词；1,010 词回退 1.0）；与 v1.29 候选一致（SHA-256 `ACB34A95…`）。
+- **摆脱 wordfreq**：`scripts/build_lexicon.py` 默认 `--zipf-map data/own_corpus/own_frequency_profile.tsv`，删除 wordfreq 回退分支；新增 `src/cijie/frequency.py`，让 benchmark / autolabel-eval / validate --nested / diagnostics / calibrate-reliability 默认读取随包词库自有 zipf，不再因环境装有 wordfreq 而自动启用（仅显式 `use_wordfreq=True` 走兼容路径）；`pyproject.toml` 移除 `freq` 可选依赖；`provenance.py` 来源台账与第三方声明更新。
+- **学段与内容**：新学段分布 G1 400 / G2 273 / G3 1,783 / G4 1,728 / G5 2,370 / G6 3,370 / G7 5,829；核心原创内容新增 `fireside`、`overcoat` 2 条 G2 原创释义/例句 → **8,315 条**，G1/G2 100% 覆盖；按新学段覆盖 G3 99.83% / G4 97.22% / G5 79.79% / G6 40.77% / G7 15.73%（如实披露）。高阶检查集达标率 95.8%（5 个罕见书面词落回 S4）。
+- **效标（如实保留）**：外部 L2 AoA 0.4382（95% CI 0.3971–0.4765）vs v1.29 wordfreq 基线 0.4678（Δ −0.0296）；新旧 CJI Spearman 0.9271，5,176 词学段变化。
+- **审计与样例**：新增 `scripts/audit_own_default_v130.py` → `reports/v1.18/own_default_v130.json`；用新默认词库重生成 `reports/v1.18/materials_sample_v130_g2/`、`..._g6/` 样例包；新增 `docs/OWN_FREQUENCY_v1.30.md`、`reports/v1.18/RELEASE_REPORT_v1.30.0.md`、`tests/test_v33.py`；全量 **228 项测试通过**。
+- **诚实边界**：音标仍主要来自 CMUdict / Misaki 转换结果（保留第三方声明）；公版语料缺现代生活词；AI 模拟验证、无真人数据、未做律师复核/软著/商标；Git 历史旧提交仍含 v1.29 及更早的 wordfreq 派生词库，对外发布请以 v1.30.0+ tag/Release 为准。
+
 ## [1.29.0] — 2026-12-23
 
 ### 自有公版词频 profile（Project Gutenberg + 原创语料，零第三方词频许可风险）

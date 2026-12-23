@@ -1,7 +1,7 @@
 {
   "algorithm_version": "CGF-1.4",
   "n_words": 15753,
-  "samples": 120,
+  "samples": 300,
   "seed": 42,
   "ipa_coverage": 1.0,
   "syllable_count_mean": 2.64,
@@ -13,56 +13,59 @@
   "ipa_cijie_rule_count": 9,
   "ipa_affix_composed_count": 0,
   "pos_coverage": 1.0,
-  "register_coverage": 0.4971,
+  "register_coverage": 0.5034,
   "concreteness_coverage": 0.9971,
   "opacity_coverage": 0.0198,
   "curated_override_words": 312,
   "stage_counts": {
-    "S1": 180,
-    "S2": 2179,
-    "S3": 5132,
-    "S4": 2494,
-    "S5": 2255,
-    "S6": 3513
+    "S1": 205,
+    "S2": 2094,
+    "S3": 4593,
+    "S4": 2217,
+    "S5": 2398,
+    "S6": 4246
   },
   "confidence_counts": {
     "中": 15441,
     "高": 312
   },
-  "cji_mean": 58.42,
-  "cji_min": 17.0,
-  "cji_max": 90.1,
+  "cji_mean": 60.37,
+  "cji_min": 16.7,
+  "cji_max": 92.8,
   "evidence_ratio_mean": 0.7922,
   "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
   "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use Misaki English lexicon (Apache-2.0, build-time only) marked misaki_lexicon_ipa, with project-owned spelling-variant/compound rules (cijie_morph_ipa) and a small hand-written fallback table (cijie_rule_ipa); no eSpeak dependency. See docs/LEXICON.md",
-  "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
+  "annotation": "cijie autolabel heuristics (pos/register/concreteness) + own frequency profile (public-domain texts + original corpus, self-computed; no wordfreq); 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
+  "zipf_source": "CiJie-Original-Frequency-1.0 (Project Gutenberg public-domain texts, children-weighted + CiJie original corpus; self-computed; no third-party frequency data)",
+  "zipf_fallback": 1.0,
+  "zipf_map_covered": 14743,
   "grade_framework": "GAI-1.2",
   "grade_counts": {
     "G1": 400,
-    "G2": 292,
-    "G3": 1864,
-    "G4": 1864,
-    "G5": 2773,
-    "G6": 3431,
-    "G7": 5129
+    "G2": 273,
+    "G3": 1783,
+    "G4": 1728,
+    "G5": 2370,
+    "G6": 3370,
+    "G7": 5829
   },
   "cumulative_grade_counts": {
     "G1": 400,
-    "G2": 692,
-    "G3": 2556,
-    "G4": 4420,
-    "G5": 7193,
-    "G6": 10624,
+    "G2": 673,
+    "G3": 2456,
+    "G4": 4184,
+    "G5": 6554,
+    "G6": 9924,
     "G7": 15753
   },
   "level_counts": {
-    "L1": 456,
-    "L2": 939,
-    "L3": 1043,
-    "L4": 1981,
-    "L5": 2763,
-    "L6": 3439,
-    "L7": 5132
+    "L1": 520,
+    "L2": 863,
+    "L3": 951,
+    "L4": 1831,
+    "L5": 2371,
+    "L6": 3385,
+    "L7": 5832
   },
   "level_cuts": [
     32.0,
@@ -99,8 +102,8 @@
       "max_band": "G7"
     }
   },
-  "child_pool_eligible": 1305,
-  "child_bands_eligible": 692,
+  "child_pool_eligible": 1380,
+  "child_bands_eligible": 673,
   "pos_secondary_filled": 100,
   "lemma_linked": 160,
   "entry_structure": {
@@ -121,21 +124,21 @@
   "metadata_v122": {
     "n_words": 15753,
     "n_top5000": 5000,
-    "register_coverage": 0.4971,
-    "register_top5000_coverage": 0.5966,
+    "register_coverage": 0.5034,
+    "register_top5000_coverage": 0.5842,
     "register_est_coverage": 1.0,
     "register_est_top5000_coverage": 1.0,
     "opacity_coverage": 0.0198,
-    "opacity_top5000_coverage": 0.0002,
+    "opacity_top5000_coverage": 0.0012,
     "opacity_est_coverage": 1.0,
     "opacity_est_top5000_coverage": 1.0,
     "theme_non_general": 0.2747,
     "themes_non_general": 0.2838,
-    "themes_top5000_non_general": 0.39
+    "themes_top5000_non_general": 0.3284
   },
-  "gai_mean": 59.12,
-  "gai_min": 17.2,
-  "gai_max": 89.2,
+  "gai_mean": 60.94,
+  "gai_min": 16.7,
+  "gai_max": 91.1,
   "l2_zh_load_mean": 26.41,
   "theme_counts": {
     "general": 11425,
@@ -187,18 +190,15 @@
     "high": 43
   },
   "core_content": {
-    "core_entries": 6435,
-    "core_in_lexicon": 6435,
+    "core_entries": 8313,
+    "core_in_lexicon": 8313,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.4085,
+    "coverage_ratio": 0.5277,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
     "sense_entries": 112,
     "phrase_entries": 180
   },
   "grade_quota_note": "G1–G7 为原创学段适配带（G1/G2 儿童池 + L1–L7 绝对 GAI 层 + 内容敏感最低学段地板），不是任何官方课标或教材的官方对应；可用 school-presets 导出累计上限。",
   "data_license": "CiJie-Original-Content-1.0 (original word list, annotations, templates; commercial use permitted with attribution; third-party components remain under their own terms)",
-  "duplicates_removed": 10817,
-  "zipf_source": "wordfreq 3.1.1 derived estimate; wordfreq code is Apache-2.0 but its bundled data includes CC BY-SA 4.0 sources, so commercial distribution should either complete a license review or pass --zipf-map with own-corpus frequencies",
-  "v122_note": "v1.22 adds entry_type/word_family_id/family_method/family_size and register_est/register_method/register_conf/themes/theme_method/opacity_est/opacity_method; estimates do not enter CGF-1.4 calibration.",
-  "v123_note": "v1.23: G5 1665/2773 (60.04%), G6 200/3431, G7 150/5129; lexicon columns and CGF-1.4 scores unchanged."
+  "duplicates_removed": 10817
 }

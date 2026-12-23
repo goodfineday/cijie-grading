@@ -44,11 +44,11 @@ SOURCE_LEDGER = [
         "commercial_use": "allowed_with_attribution",
     },
     {
-        "id": "wordfreq_zipf",
-        "used_in": "cijie_lexicon.tsv zipf",
-        "origin": "wordfreq==3.1.1 numeric frequency feature (build time only; package/data not redistributed)",
-        "license": "Apache-2.0 upstream terms; verify at release",
-        "commercial_use": "allowed_subject_to_upstream_terms",
+        "id": "own_frequency_profile",
+        "used_in": "cijie_lexicon.tsv zipf (all rows; v1.30+ default)",
+        "origin": "CiJie-Original-Frequency-1.0：本项目自建词频画像（Project Gutenberg 公版英文文本 977 本 + 儿童/校园题材加权 + 本项目原创语料；自写分词/计数/zipf 转换脚本；文本与原始计数不随包再分发）",
+        "license": CONTENT_LICENSE,
+        "commercial_use": "allowed_with_attribution",
     },
     {
         "id": "user_supplied",
@@ -90,7 +90,7 @@ SOURCE_LEDGER = [
 THIRD_PARTY_NOTICES = [
     "CMU Pronouncing Dictionary (Carnegie Mellon University) — IPA conversion source; raw dictionary not redistributed.",
     "Misaki English pronunciation lexicon (Apache-2.0) — build-time IPA reference for a subset of entries; raw lexicon not redistributed.",
-    "wordfreq 3.1.1 — numeric zipf feature only; package not redistributed.",
+    "CiJie-Original-Frequency-1.0 — zipf column is computed by this project from public-domain Project Gutenberg texts (public domain in the US) plus CiJie original corpus; no third-party frequency table is used or redistributed.",
     "Wang & Chen (2020), Frontiers in Psychology, 11, 554785, DOI 10.3389/fpsyg.2020.554785 — L2 AoA/familiarity norm, CC BY 4.0; aggregate validation statistics only, raw data not redistributed.",
 ]
 

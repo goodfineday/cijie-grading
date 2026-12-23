@@ -17,15 +17,15 @@ import human_study_real_analyze as real  # noqa: E402
 
 class V127Test(unittest.TestCase):
     def test_version_and_core(self) -> None:
-        self.assertEqual(cijie.__version__, "1.29.0")
+        self.assertEqual(cijie.__version__, "1.30.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
-        self.assertEqual(len(CORE_ENTRIES), 8313)
+        self.assertEqual(len(CORE_ENTRIES), 8315)
         counts = {}
         for e in CORE_ENTRIES:
             counts[e["grade_band"]] = counts.get(e["grade_band"], 0) + 1
-        self.assertEqual(counts["G5"], 2773)
-        self.assertEqual(counts["G6"], 560)
-        self.assertEqual(counts["G7"], 560)
+        self.assertEqual(counts["G5"], 1891)
+        self.assertEqual(counts["G6"], 1374)
+        self.assertEqual(counts["G7"], 917)
         for w in ("enabling", "stressful", "alternatively", "incompetent"):
             self.assertIn(w, CORE_BY_WORD)
 

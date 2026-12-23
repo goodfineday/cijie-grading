@@ -73,3 +73,9 @@ python scripts\clean_frequency_experiment_v127.py `
 - 通过 Project Gutenberg（977 本，含儿童/校园 416 本，儿童题材 ×12 加权）自行统计词频：2.58 亿加权词次、218,891 词形，覆盖词库 93.59%。
 - 外部 L2 AoA 0.4382（95% CI 0.3971–0.4765），默认 0.4678，Δ −0.0296；与默认 CJI Spearman 0.9271。
 - 因效标低于默认、且 5,176 词学段变动会降低核心内容学段覆盖，判定 `not_adopted`：默认词库不切换，干净候选 `data/cijie_lexicon_pd.tsv` 入库，可显式采用。详见 `docs/OWN_PD_FREQUENCY_v1.29.md`。
+
+## 8. v1.30 更新：退出完成（默认词库已切换为自有词频）
+
+- v1.30.0 起默认词库 `data/cijie_lexicon.tsv` 的 `zipf` 全部来自 CiJie-Original-Frequency-1.0，默认构建、benchmark、validate、diagnostics、calibrate-reliability 均不再导入或自动启用 wordfreq；`pyproject.toml` 移除 wordfreq 可选依赖。
+- 代价如实保留：外部 L2 AoA 0.4382（旧基线 0.4678）、5,176 词学段变化、1,010 词回退 zipf=1.0、5 个罕见书面高阶词落回 S4。
+- 剩余边界：IPA 仍基于 CMUdict（BSD 风格声明）与 Misaki（Apache-2.0）转换结果；Git 历史旧提交仍保留含 wordfreq 派生数值的历史词库，对外发布请以 v1.30.0+ tag/Release 为准。详见 `docs/OWN_FREQUENCY_v1.30.md`。

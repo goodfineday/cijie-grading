@@ -1,0 +1,11 @@
+﻿word	ipa	ipa_source	pos	register	concreteness	opacity	zipf	stage_code	stage_name_zh	cji	gai	grade_band	grade_band_zh	gai_ease	l2_zh_load	theme	lemma_id	content_flag	meaning_zh	example_original	sense_count	confidence	evidence_ratio	review_status	source
+air	ɛr	cmudict_ipa	noun	everyday	4		5.52	S1	萌发阶	24.1	23.5	G2	小学中段	0.7748	16.0	nature	air	none	空气；空中	Fresh air filled the room when we opened the window.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+fire	faɪər	cmudict_ipa	noun	everyday	4		5.53	S1	萌发阶	25.7	24.9	G2	小学中段	0.7637	16.0	nature	fire	none	火；火灾；解雇	We sat around the fire and sang songs.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+hour	aʊər	cmudict_ipa	noun	everyday	4		5.45	S1	萌发阶	26.0	25.3	G2	小学中段	0.7565	16.0	time	hour	none	小时	The train leaves in half an hour.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+wife	waɪf	cmudict_ipa	noun	everyday	4		5.36	S1	萌发阶	25.7	25.5	G2	小学中段	0.7484	8.0	family	wife	none	妻子	His wife is a doctor at the village clinic.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+line	laɪn	cmudict_ipa	noun	everyday	4		5.30	S1	萌发阶	26.0	25.9	G2	小学中段	0.7430	8.0	arts	line	none	线；队伍；台词	Draw a straight line under the date.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+food	fud	cmudict_ipa	noun	everyday	4		5.31	S1	萌发阶	26.3	26.0	G2	小学中段	0.7439	8.0	food	food	none	食物	We packed enough food for the whole afternoon.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+act	ækt	cmudict_ipa	noun	everyday	4		5.11	S1	萌发阶	27.1	26.7	G2	小学中段	0.7379	24.0	arts	act	none	行动；行为；表演	One small act of kindness changed her morning.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+wall	wɔl	cmudict_ipa	noun	everyday	4		5.13	S1	萌发阶	27.7	27.5	G2	小学中段	0.7277	8.0	housing	wall	none	墙	A colorful map hangs on the wall.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+earth	ərθ	cmudict_ipa	noun	everyday	4		5.30	S1	萌发阶	28.2	27.7	G2	小学中段	0.7310	56.0	nature	earth	none	地球；泥土	The earth is home to millions of living things.		中	0.7878	auto_assisted_unreviewed	original_curated_v1
+tone	toʊn	cmudict_ipa	noun	everyday	4		5.07	S1	萌发阶	27.8	27.8	G2	小学中段	0.7223	8.0	arts	tone	none	语气；音调	She spoke in a calm tone.		中	0.7878	auto_assisted_unreviewed	original_curated_v1

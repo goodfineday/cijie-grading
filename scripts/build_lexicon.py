@@ -8,7 +8,7 @@
         --samples 300
 
 依赖（仅构建时需要）：
-    wordfreq==3.1.1  （F 维度 zipf）
+    data/own_corpus/own_frequency_profile.tsv （默认 F 维度 zipf：本项目自建公版+原创语料词频，默认即启用，不调用 wordfreq）
     eng-to-ipa       （基于 CMUdict 生成 IPA 标注）
     misaki==0.7.4    （可选：Apache-2.0 英语发音词典，为 CMUdict 未收录词提供 IPA 参考）
     未命中词典的词由 cijie.g2p 的原创拼写变体、词缀组合与手写规则补齐，不再依赖 eSpeak。
@@ -151,16 +151,16 @@ def build_lexicon(
     zipf_source_label: str = "",
 ) -> tuple[list[dict[str, str]], dict]:
     zipf_map = zipf_map or {}
-    if zipf_map:
-        # 提供自有/干净词频映射时完全不导入、不调用 wordfreq；
-        # 映射未覆盖的词使用保守回退值（默认 1.0），保证构建物不含 wordfreq 派生数值。
-        def zipf_frequency(_w: str, _lang: str = "en") -> float:
-            return float(zipf_fallback)
-    else:
-        try:
-            from wordfreq import zipf_frequency
-        except Exception as exc:  # pragma: no cover
-            raise RuntimeError("构建词库需要 wordfreq==3.1.1，或通过 --zipf-map 提供自有语料词频") from exc
+    if not zipf_map:
+        # v1.30 起默认构建只用自有词频画像；不再导入或回退到 wordfreq。
+        raise RuntimeError(
+            "构建词库必须提供自有词频表（默认 data/own_corpus/own_frequency_profile.tsv）；"
+            "本版本已移除 wordfreq 回退路径。"
+        )
+
+    # 映射未覆盖的词使用保守回退值（默认 1.0），保证构建物不含第三方派生数值。
+    def zipf_frequency(_w: str, _lang: str = "en") -> float:
+        return float(zipf_fallback)
     try:
         import eng_to_ipa
     except Exception as exc:  # pragma: no cover
@@ -415,11 +415,10 @@ def build_lexicon(
         "evidence_ratio_mean": round(sum(evidence_values) / n, 4) if n else None,
         "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
         "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use Misaki English lexicon (Apache-2.0, build-time only) marked misaki_lexicon_ipa, with project-owned spelling-variant/compound rules (cijie_morph_ipa) and a small hand-written fallback table (cijie_rule_ipa); no eSpeak dependency. See docs/LEXICON.md",
-        "annotation": "cijie autolabel heuristics (pos/register/concreteness) + wordfreq 3.1.1 for zipf; 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
+        "annotation": "cijie autolabel heuristics (pos/register/concreteness) + own frequency profile (public-domain texts + original corpus, self-computed; no wordfreq); 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
         "zipf_source": (
-            (zipf_source_label or "own_corpus_zipf_map (CSV/TSV: word,zipf)")
-            if zipf_map
-            else "wordfreq 3.1.1 derived estimate; wordfreq code is Apache-2.0 but its bundled data includes CC BY-SA 4.0 sources, so commercial distribution should either complete a license review or pass --zipf-map with own-corpus frequencies"
+            zipf_source_label
+            or "own_frequency_profile (Project Gutenberg public-domain texts, children-weighted, + CiJie original corpus; self-computed; texts not redistributed)"
         ),
         "zipf_fallback": (float(zipf_fallback) if zipf_map else None),
         "zipf_map_covered": (sum(1 for w in words if w in zipf_map) if zipf_map else None),
@@ -455,9 +454,17 @@ def main() -> int:
     ap.add_argument("--summary", default="reports/lexicon_v1/summary.json")
     ap.add_argument("--samples", type=int, default=300)
     ap.add_argument("--seed", type=int, default=42)
-    ap.add_argument("--zipf-map", default="", help="可选自有语料词频表 CSV/TSV（列：word,zipf）；提供后不再调用 wordfreq 数值")
+    ap.add_argument(
+        "--zipf-map",
+        default="data/own_corpus/own_frequency_profile.tsv",
+        help="自有语料词频表 CSV/TSV（列：word,zipf）；默认即用本项目自有词频画像，构建不依赖 wordfreq",
+    )
     ap.add_argument("--zipf-fallback", type=float, default=1.0, help="--zipf-map 未覆盖词的保守回退 zipf（默认 1.0）")
-    ap.add_argument("--zipf-source-label", default="", help="写入 summary 的 zipf 来源说明（提供 --zipf-map 时生效）")
+    ap.add_argument(
+        "--zipf-source-label",
+        default="CiJie-Original-Frequency-1.0 (Project Gutenberg public-domain texts, children-weighted + CiJie original corpus; self-computed; no third-party frequency data)",
+        help="写入 summary 的 zipf 来源说明",
+    )
     args = ap.parse_args()
 
     words, duplicates = load_candidates(Path(args.src_dir))

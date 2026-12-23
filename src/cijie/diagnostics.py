@@ -387,13 +387,16 @@ def evaluate_stage_probabilities(
 def probability_calibration_from_lexicon(
     lexicon_path: Optional[str] = None,
     *,
-    use_wordfreq: bool = True,
+    use_wordfreq: Optional[bool] = None,
     n_samples: int = 400,
     seed: int = 42,
     limit: Optional[int] = None,
 ) -> Dict[str, Any]:
-    """在带 expect_stage 的词表上逐词生成 stage_probability 并评估校准。"""
-    from .benchmark import _zipf_provider
+    """在带 expect_stage 的词表上逐词生成 stage_probability 并评估校准。
+
+    ``use_wordfreq=None`` 默认使用随包词库的自有词频画像；True 才显式启用 wordfreq。
+    """
+    from .benchmark import _resolve_zipf_provider
     from .lexicon import load_anchor_lexicon
     from .scoring import estimate_uncertainty
 
@@ -402,7 +405,7 @@ def probability_calibration_from_lexicon(
         rows = rows[: int(limit)]
         if limit < 0:
             raise ValueError("limit 不能为负")
-    zipf_fn = _zipf_provider() if use_wordfreq else None
+    zipf_fn, _source = _resolve_zipf_provider(use_wordfreq)
     pairs = []
     for row in rows:
         kwargs = row.to_kwargs()

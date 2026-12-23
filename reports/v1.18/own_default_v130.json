@@ -1,0 +1,109 @@
+{
+  "framework": "OwnFrequencyAdoption-1.0",
+  "release": "v1.30.0",
+  "decision": "adopted_as_default",
+  "frequency": {
+    "name": "CiJie-Original-Frequency-1.0",
+    "license": "CiJie-Original-Content-1.0",
+    "uses_wordfreq": false,
+    "uses_third_party_frequency_table": false,
+    "profile_file": "data/own_corpus/own_frequency_profile.tsv",
+    "sources_file": "data/own_corpus/own_pd_sources_v129.tsv",
+    "covered_words": 14743,
+    "coverage_ratio": 0.9359,
+    "missing_words": 1010,
+    "fallback_zipf": 1.0,
+    "words_with_fallback_zipf": 1593,
+    "lexicon_root_equals_package": true,
+    "lexicon_has_wordfreq_column": false
+  },
+  "lexicon": {
+    "n_words": 15753,
+    "grade_counts": {
+      "G1": 400,
+      "G2": 273,
+      "G3": 1783,
+      "G4": 1728,
+      "G5": 2370,
+      "G6": 3370,
+      "G7": 5829
+    },
+    "cji": {
+      "min": 16.7,
+      "p25": 48.0,
+      "median": 59.1,
+      "mean": 60.37,
+      "p75": 73.7,
+      "max": 92.8
+    },
+    "gai": {
+      "min": 16.7,
+      "median": 61.1,
+      "max": 91.1
+    },
+    "ipa_sources": {
+      "cmudict_ipa": 14609,
+      "misaki_lexicon_ipa": 1055,
+      "cijie_morph_ipa": 43,
+      "cmudict_spelling_variant": 37,
+      "cijie_rule_ipa": 9
+    }
+  },
+  "core_content": {
+    "n_entries": 8315,
+    "core_in_lexicon": 8315,
+    "total_coverage_ratio": 0.5278,
+    "by_current_band": {
+      "G1": 400,
+      "G2": 273,
+      "G3": 1780,
+      "G4": 1680,
+      "G5": 1891,
+      "G6": 1374,
+      "G7": 917
+    },
+    "coverage_by_current_band": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 0.9983,
+      "G4": 0.9722,
+      "G5": 0.7979,
+      "G6": 0.4077,
+      "G7": 0.1573
+    },
+    "note": "v1.29 的 100% G1–G5 覆盖基于旧 wordfreq 画像的学段；切换自有词频后学段边界变化，G5 及以上的覆盖相应变化，这是公开披露的代价。"
+  },
+  "senses_phrases": {
+    "sense_rows": 112,
+    "phrase_rows": 180,
+    "sense_word_count": 56,
+    "sense_word_coverage_ratio": 0.0036
+  },
+  "external_aoa": {
+    "n_matched": 1743,
+    "archived_wordfreq_baseline_spearman": 0.4678,
+    "own_frequency_spearman": 0.4382,
+    "own_frequency_ci95": [
+      0.3971,
+      0.4765
+    ],
+    "delta_vs_archived_baseline": -0.0296,
+    "note": "v1.29 评估时默认词库仍含 wordfreq 派生 zipf；归档 JSON 保存了两套画像的对照数值。v1.30 起默认已是自有词频画像。"
+  },
+  "consistency_vs_archived_wordfreq_baseline": {
+    "cji_spearman": 0.9271,
+    "mean_abs_diff": 4.628,
+    "max_abs_diff": 32.8,
+    "words_changing_grade_band": 5176
+  },
+  "rationale": "用户明确要求词频来源完全自有、不引入任何第三方频率数据许可风险。自有画像覆盖率 93.59%、外部 L2 AoA 0.4382（归档基线 0.4678，Δ −0.0296），效标与学段稳定性均低于旧基线；按“版权优先”目标切换为默认，并完整保留差异数据与局限说明。",
+  "known_limitations": [
+    "1,010 个词（多为 G6/G7 专业/现代词）未被公版语料覆盖，使用保守回退 zipf=1.0。",
+    "外部效标仅一个（Wang & Chen 2020 L2 AoA），自有画像效标 0.4382 < 旧基线 0.4678，属中等相关。",
+    "学段边界随词频画像变化：约 5,176 词学段改变；核心原创内容按新学段覆盖 G5=79.79%、G6=40.77%、G7=15.73%。",
+    "公版文学语料对部分罕见书面词（florid/pariah/reprobate/stalwart/surfeit）频率偏高，高阶检查集达标率由旧画像的 99.2% 降为 95.8%（5 词落回 S4），S5/S6 占比 84.9%。",
+    "义项/短语仅覆盖 56 个词（0.36% 的词），仍待扩充。",
+    "IPA 仍主要来自 CMUdict（BSD 风格许可）与 Misaki（Apache-2.0）转换结果，非本项目原创；商用请保留相应声明。",
+    "全部验证为 AI 模拟（synthetic），无真人教师/学生数据；未做律师复核、软著或商标登记。"
+  ]
+}

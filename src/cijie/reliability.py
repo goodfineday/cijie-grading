@@ -36,21 +36,26 @@ def _pearson(xs: Sequence[float], ys: Sequence[float]) -> Optional[float]:
     return cov / math.sqrt(vx * vy)
 
 
-def _zipf_provider(use_wordfreq: bool) -> Callable[[str], Optional[float]]:
-    if not use_wordfreq:
+def _zipf_provider(use_wordfreq: Optional[bool] = None) -> Callable[[str], Optional[float]]:
+    """None→随包词库自有词频画像；True→显式 wordfreq；False→无词频。"""
+    if use_wordfreq is False:
         return lambda _w: None
-    try:
-        from wordfreq import zipf_frequency  # type: ignore
+    if use_wordfreq is True:
+        try:
+            from wordfreq import zipf_frequency  # type: ignore
 
-        return lambda w: float(zipf_frequency(w, "en"))
-    except Exception:
-        return lambda _w: None
+            return lambda w: float(zipf_frequency(w, "en"))
+        except Exception:
+            return lambda _w: None
+    from .frequency import own_zipf_provider
+
+    return own_zipf_provider()
 
 
 def calibrate_reliability(
     lexicon_path: Optional[str] = None,
     *,
-    use_wordfreq: bool = True,
+    use_wordfreq: Optional[bool] = None,
 ) -> Dict[str, Any]:
     """在给定带人工标注的词表上重新估计可靠性系数（不修改代码常量）。"""
     from .lexicon import load_anchor_lexicon
@@ -122,7 +127,8 @@ def calibrate_reliability(
         "algorithm_version": "CGF-1.4",
         "lexicon": lexicon_path,
         "n_rows": len(rows),
-        "wordfreq_used": use_wordfreq,
+        "frequency_source": "wordfreq" if use_wordfreq is True else ("none" if use_wordfreq is False else "own_lexicon"),
+        "wordfreq_used": use_wordfreq is True,
         "method": "squared_pearson_correlation_against_author_manual_reference",
         "estimates": {
             "P_spelling": p_sum,

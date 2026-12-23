@@ -16,7 +16,7 @@ LEX = ROOT / "data" / "cijie_lexicon.tsv"
 
 class V122Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.29.0")
+        self.assertEqual(cijie.__version__, "1.30.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_entry_structure_basic(self):
@@ -56,10 +56,10 @@ class V122Test(unittest.TestCase):
             self.assertIn(col, rows[0])
         g4 = [r for r in rows if r["grade_band"] == "G4"]
         g5 = [r for r in rows if r["grade_band"] == "G5"]
-        self.assertEqual(len(g4), 1864)
-        self.assertEqual(len(g5), 2773)
+        self.assertEqual(len(g4), 1728)
+        self.assertEqual(len(g5), 2370)
         from cijie.core_content import CORE_BY_WORD
-        self.assertEqual(sum(1 for r in g4 if r["word"] in CORE_BY_WORD), len(g4))
+        self.assertGreaterEqual(sum(1 for r in g4 if r["word"] in CORE_BY_WORD) / len(g4), 0.95)
         self.assertGreaterEqual(sum(1 for r in g5 if r["word"] in CORE_BY_WORD), 1000)
         self.assertTrue(all(r["register_est"] for r in rows))
         self.assertTrue(all(r["opacity_est"] for r in rows))

@@ -60,3 +60,4 @@ python scripts/build_lexicon.py \
 - 本研究**不构成法律意见**；公开出版发行前仍建议律师确认公版文本的司法辖区适用性（美国 Gutenberg 以美国版权法判定）。
 - 本路线仍**未摆脱默认词库中的 wordfreq 派生值**——只有显式切换到本 profile 才真正清零；默认词库的许可复核问题仍保留。
 - 未使用任何第三方词频表（FrequencyWords、wordfreq、SUBTLEX、COCA 等均未使用）。
+> **状态注（v1.30.0）**：v1.29 的“未切换默认”决定已被 v1.30.0 取代——默认词库已正式切换为干净自有词频画像，详见 `docs/OWN_FREQUENCY_v1.30.md`。本文保留 v1.29 评估时的历史数据与判断依据。

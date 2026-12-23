@@ -419,6 +419,7 @@ def cmd_validate(args: argparse.Namespace) -> int:
     out = {
         "n": base["n"],
         "mode": base["mode"],
+        "frequency_source": base.get("frequency_source"),
         "wordfreq_used": base["wordfreq_used"],
         "in_sample": {
             "spearman_rho": base["spearman_rho"],
@@ -429,16 +430,23 @@ def cmd_validate(args: argparse.Namespace) -> int:
         "bootstrap": boot,
         "note": "交叉验证每折仅用训练折重拟合边界；bootstrap 使用当前冻结边界评估固定分数。",
     }
+    freq_src = base.get("frequency_source") or ("wordfreq" if base.get("wordfreq_used") else "none")
     if args.nested:
-        if not base["wordfreq_used"]:
-            print("错误：--nested 需要词频维度，请勿同时使用 --no-wordfreq 并确保已安装 wordfreq", file=sys.stderr)
+        if freq_src == "none":
+            print("错误：--nested 需要词频维度，请勿同时使用 --no-wordfreq", file=sys.stderr)
             return 2
         try:
-            zipf_fn = _get_wordfreq_fn()
+            if freq_src == "wordfreq":
+                zipf_fn = _get_wordfreq_fn()
+            else:
+                from .frequency import own_zipf_provider
+
+                zipf_fn = own_zipf_provider(args.data)
             entries = load_anchor_lexicon(args.data)
             recs = []
             for e in entries:
-                res = analyze(e.word, **e.to_kwargs(), zipf=zipf_fn(e.word))
+                _z = zipf_fn(e.word)
+                res = analyze(e.word, **e.to_kwargs(), zipf=1.0 if _z is None else _z)
                 recs.append(
                     {
                         "expect_level": int(e.expect_stage[1]),
@@ -475,7 +483,7 @@ def cmd_validate(args: argparse.Namespace) -> int:
         print("词阶 CiJie · 验证报告（分层 K 折 + Bootstrap）")
         print(
             f"样本量：{out['n']}　模式：{'自动' if out['mode'] == 'auto' else '手动'}　"
-            f"词频：{'wordfreq' if out['wordfreq_used'] else '未启用'}"
+            f"词频：{ {'wordfreq': 'wordfreq', 'none': '未启用'}.get(freq_src, 'CiJie 自有词频画像') }"
         )
         print(
             f"样本内：ρ={out['in_sample']['spearman_rho']:.3f}，"
@@ -837,7 +845,7 @@ def cmd_calibrate_reliability(args: argparse.Namespace) -> int:
     try:
         result = calibrate_reliability(
             args.data,
-            use_wordfreq=(False if args.no_wordfreq else True),
+            use_wordfreq=(False if args.no_wordfreq else None),
         )
     except Exception as exc:
         print(f"错误：{exc}", file=sys.stderr)
@@ -864,8 +872,10 @@ def cmd_calibrate_reliability(args: argparse.Namespace) -> int:
     return 0
 
 
-def _diagnostic_records(data_path: Optional[str], use_wordfreq: bool) -> list:
-    zipf_fn = _get_wordfreq_fn() if use_wordfreq else None
+def _diagnostic_records(data_path: Optional[str], use_wordfreq: Optional[bool]) -> list:
+    from .benchmark import _resolve_zipf_provider
+
+    zipf_fn, _source = _resolve_zipf_provider(use_wordfreq)
     entries = load_anchor_lexicon(data_path)
     recs = []
     for e in entries:
@@ -890,15 +900,19 @@ def _diagnostic_records(data_path: Optional[str], use_wordfreq: bool) -> list:
 
 def cmd_diagnostics(args: argparse.Namespace) -> int:
     try:
-        if not wordfreq_available() and not args.no_wordfreq:
-            print("错误：diagnostics 默认需要 wordfreq；如明确要无词频诊断请加 --no-wordfreq", file=sys.stderr)
-            return 2
-        use_wf = not args.no_wordfreq
-        recs = _diagnostic_records(args.data, use_wf)
+        use_flag: Optional[bool] = False if args.no_wordfreq else None
+        if getattr(args, "use_wordfreq", False) and not args.no_wordfreq:
+            if not wordfreq_available():
+                print("错误：指定了 --use-wordfreq，但当前环境未安装 wordfreq", file=sys.stderr)
+                return 2
+            use_flag = True
+        recs = _diagnostic_records(args.data, use_flag)
+        freq_src = "wordfreq" if use_flag is True else ("none" if use_flag is False else "own_lexicon")
         out = {
             "algorithm_version": __algorithm_version__,
             "n": len(recs),
-            "wordfreq_used": use_wf,
+            "frequency_source": freq_src,
+            "wordfreq_used": use_flag is True,
             "dimension_structure": dimension_correlations(recs),
             "ablation": ablation_analysis(recs, n_boot=args.bootstrap, seed=args.seed),
             "model_variants": model_variant_analysis(
@@ -909,7 +923,7 @@ def cmd_diagnostics(args: argparse.Namespace) -> int:
         if not args.no_probability:
             out["stage_probability_calibration"] = probability_calibration_from_lexicon(
                 args.data,
-                use_wordfreq=use_wf,
+                use_wordfreq=use_flag,
                 n_samples=args.prob_samples,
                 seed=args.seed,
                 limit=args.limit,
@@ -1395,6 +1409,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("diagnostics", help="六维结构、消融增量与阶段概率校准诊断")
     p.add_argument("--data", help="带人工标注的锚点词表（默认内置锚点词表）")
     p.add_argument("--no-wordfreq", action="store_true", help="不启用词频（诊断将偏离主配置）")
+    p.add_argument("--use-wordfreq", action="store_true", help="显式使用可选 wordfreq 兼容路径（默认用随包词库的自有词频画像）")
     p.add_argument("--no-probability", action="store_true", help="跳过阶段概率校准（节省时间）")
     p.add_argument("--prob-samples", type=int, default=300, help="概率校准的 Monte Carlo 抽样次数")
     p.add_argument("--bootstrap", type=int, default=200, help="消融配对 Bootstrap 次数")
