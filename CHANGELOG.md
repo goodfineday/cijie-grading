@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.23.0] — 2026-12-23
+
+### G5 60% 覆盖、G6/G7 试点、影子模型与模拟真人验证
+
+- **原创内容扩至 6,435 条（+1,011）**：新增 `core_content_g5_v123a–c.py`（G5 661 条，G5 1,665/2,773，**60.04%**）、`core_content_g6_v123a.py`（G6 200 条）、`core_content_g7_v123a.py`（G7 150 条）；G1–G4 保持 100%，总覆盖率 40.85%。`audit_core_content.py` 6,435 条 0 问题。
+- **CGF-1.5 影子评估**：新增 `src/cijie/scoring_v15.py` 与 `scripts/cgf15_shadow.py`，P/O 合并、M 移出总分、X 权重升至 0.37；全库与 CGF-1.4 Spearman 0.9840，但外部 L2 AoA 从 0.4680 降到 0.4224，**不切换正式算法**（CGF-1.4 继续冻结），详见 `docs/CGF_1.5_SHADOW.md`。
+- **自有语料词频基线**：新增 `scripts/build_own_corpus_zipf.py` 与 `data/own_corpus/`；53,522 词次、8,398 词形、覆盖词库 6,662/15,753（42.29%）。链路可用但规模不足，未替换主词库 wordfreq 数值，详见 `docs/OWN_CORPUS_ZIPF.md`。
+- **AI 模拟真人验证**：新增 `scripts/ai_human_sim_v123.py`；2 名 AI 模拟教师 × 300 条双盲（α 0.5319、ICC 0.5469、相邻一致 100%）、200 词 × 80 人 4 周重测（总分 ICC 0.9792）、1200 人 × 60 题 2PL（b 恢复 r 0.9844、RMSE 0.1601）与 MH-DIF（3/3 检出、0 假阳性）。全部标注 `synthetic`，不是真人研究。
+- **IP 登记材料包**：新增 `docs/IP_FILING_PACK_v1.23.md`（代码规模、软著材料、商标 9/41/42 类建议、律师复核问题单）；均未提交，不宣称已登记/已注册。
+- **测试与版本**：新增 `tests/test_v26.py`，全量 198 项测试通过；`CHANGELOG`、`README`、`docs/LEXICON.md`、`docs/PROVENANCE.md`、`docs/CONTENT_QUALITY_RUBRIC.md` 同步；版本 1.23.0，算法版本保持 CGF-1.4。
+
 ## [1.22.0] — 2026-12-23
 
 ### 词族口径、G4 全量原创、G5 高频、元数据补强与效度诊断

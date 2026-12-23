@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.22.0
+version: 1.23.0
 date-released: "2026-12-23"
 license: MIT
 authors:
@@ -19,17 +19,16 @@ abstract: >-
   six-stage English vocabulary difficulty grading algorithm with empirical
   reliability calibration, conservative autolabel abstention, shrunk-bottleneck
   aggregation, uncertainty estimation, probability calibration, diagnostics and
-  psychometric validation tools. CiJie-2.1 adds the Grade Alignment Index
+  psychometric validation tools. CiJie-2.2 adds the Grade Alignment Index
   (GAI-1.2) for Chinese learner stage suggestions with child-appropriateness pool,
-stable absolute levels, content-safety floors,
-  a Chinese-L1 transfer load profile, lightweight lemmatization, text-level
-  profiling, original learning-material generation, original core gloss/example
-  seeds, AI-simulated internal pre-validation (not human external validity),
-  an anonymous feedback-to-Rasch data loop, a commercial-friendly
-  original-content license, real-human L2 age-of-acquisition external criterion
-  validation (Wang & Chen, 2020, CC BY 4.0, aggregate statistics only),
-  build-time Misaki-referenced plus original-rule G2P without eSpeak,
-  full G1 original gloss/example coverage (678 original entries), 41 themes,
-  15,745-word original graded lexicon with deep-audit fixes (G1 POS review,
-  calendar/nationality/country facts, comparative/superlative lemmatization),
-  and 18 original graded passages/dialogues/listening scripts.
+  stable absolute levels, content-safety floors, a Chinese-L1 transfer load
+  profile, lightweight lemmatization, text-level profiling, original
+  learning-material generation, 6,435 original core gloss/example entries,
+  AI-simulated internal pre-validation (not human external validity), an
+  anonymous feedback-to-Rasch data loop, a commercial-friendly original-content
+  license, real-human L2 age-of-acquisition external criterion validation
+  (Wang & Chen, 2020, CC BY 4.0, aggregate statistics only), build-time
+  Misaki-referenced plus original-rule G2P without eSpeak, full G1–G4 original
+  gloss/example coverage, G5 60.04%, G6/G7 pilot entries, 41 themes, a
+  15,753-word original graded lexicon with deep-audit fixes, and 18 original
+  graded passages/dialogues/listening scripts.

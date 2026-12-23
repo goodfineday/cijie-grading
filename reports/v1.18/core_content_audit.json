@@ -1,12 +1,14 @@
 {
-  "n_entries": 5424,
-  "n_unique": 5424,
+  "n_entries": 6435,
+  "n_unique": 6435,
   "grade_counts": {
     "G1": 400,
     "G3": 1864,
     "G2": 292,
     "G4": 1864,
-    "G5": 1004
+    "G5": 1665,
+    "G6": 200,
+    "G7": 150
   },
   "issue_counts": {},
   "issues": [],
@@ -438,6 +440,31 @@
     },
     {
       "word": "murderer",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "overdose",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "smoker",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gunner",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "injure",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "terrorist",
       "type": "flagged_headword_in_core",
       "detail": "high"
     }

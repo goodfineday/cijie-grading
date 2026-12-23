@@ -1,0 +1,44 @@
+{
+  "framework": "AI-Human-Sim-1.0",
+  "disclaimer": "全部评分者与被试均为 AI/随机模拟，不是真人研究；不得用于宣称真人验证或外部效度。",
+  "teacher_blind": {
+    "protocol": "2 名 AI 模拟教师、300 条匿名条目、1–5 分整体质量、双盲",
+    "n_items": 300,
+    "n_raters": 2,
+    "krippendorff_alpha_ordinal": 0.5319,
+    "icc_2_1": 0.5469,
+    "exact_agreement": 0.7467,
+    "adjacent_agreement": 1.0,
+    "mean_rater1": 4.56,
+    "mean_rater2": 4.46,
+    "synthetic": true
+  },
+  "retest_4week": {
+    "protocol": "200 词 × 80 名 AI 模拟学生、间隔 4 周、无干预重测、单维 1PL 作答",
+    "n_words": 200,
+    "n_learners": 80,
+    "interval_weeks": 4,
+    "learner_total_pearson": 0.9811,
+    "learner_total_icc_2_1": 0.9792,
+    "item_p_pearson": 0.9391,
+    "mean_abs_item_p_change": 0.0551,
+    "synthetic": true
+  },
+  "twopl_and_dif": {
+    "protocol": "1200 名 AI 模拟学生 × 60 题、2PL 作答、3 题植入焦点组 +1.2 难度偏移、Mantel–Haenszel DIF",
+    "n_persons": 1200,
+    "n_items": 60,
+    "n_shifted_items": 3,
+    "estimated_a_vs_true_r": 0.9154,
+    "estimated_b_vs_true_r": 0.9844,
+    "b_rmse": 0.1601,
+    "a_rmse": 0.1192,
+    "iterations": 1200,
+    "dif_flagged_items": 3,
+    "dif_true_positive": 3,
+    "dif_false_positive": 0,
+    "dif_detection_rate": 1.0,
+    "dif_false_positive_rate": 0.0,
+    "synthetic": true
+  }
+}

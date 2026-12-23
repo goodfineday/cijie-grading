@@ -1,0 +1,55 @@
+{
+  "n_texts": 6581,
+  "total_tokens": 53522,
+  "n_types": 8398,
+  "lexicon_words": 15753,
+  "lexicon_covered": 6662,
+  "lexicon_coverage_ratio": 0.4229,
+  "by_grade": {
+    "G1": {
+      "total": 400,
+      "covered": 400,
+      "coverage_ratio": 1.0
+    },
+    "G2": {
+      "total": 292,
+      "covered": 292,
+      "coverage_ratio": 1.0
+    },
+    "G3": {
+      "total": 1864,
+      "covered": 1864,
+      "coverage_ratio": 1.0
+    },
+    "G4": {
+      "total": 1864,
+      "covered": 1864,
+      "coverage_ratio": 1.0
+    },
+    "G5": {
+      "total": 2773,
+      "covered": 1686,
+      "coverage_ratio": 0.608
+    },
+    "G6": {
+      "total": 3431,
+      "covered": 319,
+      "coverage_ratio": 0.093
+    },
+    "G7": {
+      "total": 5129,
+      "covered": 237,
+      "coverage_ratio": 0.0462
+    }
+  },
+  "outputs": {
+    "freq": "data\\own_corpus\\own_corpus_freq.tsv",
+    "map": "data\\own_corpus\\own_corpus_zipf_map.tsv"
+  },
+  "caveats": [
+    "语料来自项目原创例句、短文和文档，规模约数万词，远小于通用语料。",
+    "覆盖率不足时不能直接替换 wordfreq；需先扩充自有语料到百万级以上并复核分布。",
+    "自有语料偏向教学文本与项目文档，zipf 绝对值不可与通用语料直接比较。",
+    "该表可作为 build_lexicon.py --zipf-map 的输入，但默认不要覆盖主词库。"
+  ]
+}

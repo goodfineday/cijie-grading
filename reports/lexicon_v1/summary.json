@@ -187,10 +187,10 @@
     "high": 43
   },
   "core_content": {
-    "core_entries": 5424,
-    "core_in_lexicon": 5424,
+    "core_entries": 6435,
+    "core_in_lexicon": 6435,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.3443,
+    "coverage_ratio": 0.4085,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
     "sense_entries": 112,
     "phrase_entries": 180
@@ -199,5 +199,6 @@
   "data_license": "CiJie-Original-Content-1.0 (original word list, annotations, templates; commercial use permitted with attribution; third-party components remain under their own terms)",
   "duplicates_removed": 10817,
   "zipf_source": "wordfreq 3.1.1 derived estimate; wordfreq code is Apache-2.0 but its bundled data includes CC BY-SA 4.0 sources, so commercial distribution should either complete a license review or pass --zipf-map with own-corpus frequencies",
-  "v122_note": "v1.22 adds entry_type/word_family_id/family_method/family_size and register_est/register_method/register_conf/themes/theme_method/opacity_est/opacity_method; estimates do not enter CGF-1.4 calibration."
+  "v122_note": "v1.22 adds entry_type/word_family_id/family_method/family_size and register_est/register_method/register_conf/themes/theme_method/opacity_est/opacity_method; estimates do not enter CGF-1.4 calibration.",
+  "v123_note": "v1.23: G5 1665/2773 (60.04%), G6 200/3431, G7 150/5129; lexicon columns and CGF-1.4 scores unchanged."
 }

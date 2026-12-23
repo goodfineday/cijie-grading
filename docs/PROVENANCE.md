@@ -1,4 +1,4 @@
-# 词阶 CiJie 来源台账与商业合规说明（v1.22）
+# 词阶 CiJie 来源台账与商业合规说明（v1.23）
 
 > 结论先行：**算法、选词、标注、学段配额、原创释义/例句/短文/对话/听力脚本归作者所有，采用可商用的 CiJie Original Content License 1.0；代码为 MIT。商业小程序可以使用。** 但这不构成法律意见：第三方词典/词频/外部常模仍受各自许可约束，未人工复核的自动标注也仍是“预标注”。
 
@@ -100,3 +100,12 @@ python -m cijie license-audit data/cijie_lexicon.tsv --json
 - **CEFR/CSE**：新增 `docs/CEFR_CSE_CROSSWALK.md`，仅为原创描述性参考，不是官方对标，不得使用“官方同步/专套教材/专八全覆盖/零法律风险”等话术。
 - **AI 内容证据链**：新增 `docs/CONTENT_PROVENANCE_LOG.md`；AI 辅助起草 + 作者筛选 + 自动审计，不宣称全人工撰写。
 - **算法诊断**：新增 `docs/ALGORITHM_DIAGNOSTICS_v1.22.md` 与 `scripts/validity_v122.py`；披露 P–O 0.849、C–X 0.822 共线、M 维度消融无增量、原始概率 ECE 0.180→校准 0.074、L2 AoA G4/G5 轻微倒挂 0.12 年。
+
+## 10. v1.23 新增声明
+
+- **原创内容 6,435 条**：新增 G5 661 条（G5 1,665/2,773，60.04%）、G6 200 条（G6 200/3,431，5.83% 试点）、G7 150 条（G7 150/5,129，2.92% 试点）；`audit_core_content.py` 6,435 条 0 问题。G6/G7 仍是试点，未宣称覆盖完成。
+- **CGF-1.5 影子模型未采用**：`src/cijie/scoring_v15.py` 仅为研究工具；全库与 CGF-1.4 Spearman 0.9840，但外部 L2 AoA 效标由 0.4680 降至 0.4224，因此正式算法继续冻结为 CGF-1.4。
+- **自有语料词频基线**：`data/own_corpus/` 来自项目原创例句、短文与文档，共 53,522 词次、覆盖词库 42.29%；规模不足，未替换主词库 `zipf`，wordfreq 数据许可仍需复核或替换。
+- **AI 模拟真人验证**：`reports/v1.18/ai_human_sim_v123.json` 的教师盲评、4 周重测、2PL、MH-DIF 全部为合成数据（`synthetic=true`），不是真人研究，不得用于对外宣称真人验证。
+- **IP 材料包**：`docs/IP_FILING_PACK_v1.23.md` 仅准备软著/商标/律师复核清单，**未提交、未注册、未审核**。
+
