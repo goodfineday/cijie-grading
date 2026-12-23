@@ -19,6 +19,7 @@ from .pos_lexicon import CURATED_POS
 from .pos_review_v118 import POS_FIXES
 from .pos_supplement import EXPLICIT_WORD_POS
 from .pos_extra import EXTRA_POS
+from .pos_g7_curated import G7_POS
 from .register_extra import REGISTER_OVERRIDES
 from .semantics_extra import CONCRETENESS_OVERRIDES, CURATED_WORDS, OPACITY_OVERRIDES
 
@@ -120,6 +121,8 @@ def guess_pos(word: str) -> Optional[str]:
         return CURATED_POS[w]
     if w in EXTRA_POS:
         return EXTRA_POS[w]
+    if w in G7_POS:
+        return G7_POS[w]
     if w in ADJ_LY_EXCEPTIONS:
         return "adj"
     if w.endswith("ly") and len(w) > 4:

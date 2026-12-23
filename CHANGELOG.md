@@ -2,6 +2,16 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.19.0] — 2026-12-23
+
+### 边界补齐（词性、安全标记、原创释义）
+
+- **词性覆盖 100%**：新增 `src/cijie/pos_g7_curated.py`（773 词），为 G7 715 / G6 24 / G3 20 / G4 12 / G5 2 个原词性空值补单一主词性；`autolabel.py` 在 `EXTRA_POS` 后、形态后缀规则前应用。重建后 `pos_blank_count=0`、`pos_coverage=1.0`；受词性影响的自动具象度同步升至 99.71%。诚实边界：这 773 词是 AI 模拟人工核定的**单一主词性**，未覆盖次要词性。
+- **敏感词扩展**：`maturity.py` 新增 high（`champagne/holocaust/genocide/massacre/pornography/brothel/intercourse` 等）与 medium（`cannonade/chloroform/crucifixion/cutthroat/guillotine/molest/blunderbuss/concubine/nightshade` 等）；重建后内容标记 none 15,660 / medium 50 / high 43，新增词均按最低学段地板落位（如 `champagne/holocaust`→G6/high、`intercourse`→G7/high）。
+- **原创释义例句扩至 1,234 条**：新增 `core_content_v119.py`（7 条）与 `core_content_g3_v119.py`（120 条）；G1 400/400、G2 290/290 全覆盖，G3 覆盖 412→539/1,871（28.8%）。`scripts/audit_core_content.py` 1,234 条 0 问题。
+- **重建与验证**：词库 15,753 词；G1 400 / G2 290 / G3 1,871 / G4 1,870 / G5 2,743 / G6 3,448 / G7 5,131；L1 456 / L2 934 / L3 1,055 / L4 1,985 / L5 2,734 / L6 3,455 / L7 5,134。深度审计无重复/非法字符/不规则词形探针失败；181 项测试通过。
+- **仍诚实保留**：G3 原创释义 28.8%，G4–G7 近乎 0（缺词不编造）；register 49.71%；G7 单一主词性；AI 验证为合成预验证；外部效标为中等相关；不承诺绝对零法律风险。
+
 ## [1.18.1] — 2026-12-23
 
 ### 内容与验证收口

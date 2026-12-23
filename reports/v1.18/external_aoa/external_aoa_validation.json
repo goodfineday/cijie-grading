@@ -22,18 +22,18 @@
   "n_lexicon_words": 15753,
   "n_matched": 1743,
   "match_rate": 0.9499,
-  "spearman_l2aoa_vs_cji": 0.4666,
+  "spearman_l2aoa_vs_cji": 0.4675,
   "spearman_l2aoa_vs_cji_ci95": [
-    0.4268,
-    0.5041
+    0.4278,
+    0.5046
   ],
-  "p_value_l2aoa_vs_cji_approx": 1.8320928392513953e-84,
-  "spearman_l2aoa_vs_gai": 0.4734,
+  "p_value_l2aoa_vs_cji_approx": 8.813030402477423e-85,
+  "spearman_l2aoa_vs_gai": 0.4737,
   "spearman_l2aoa_vs_gai_ci95": [
-    0.4342,
-    0.5095
+    0.4348,
+    0.5098
   ],
-  "p_value_l2aoa_vs_gai_approx": 6.536471432963004e-87,
+  "p_value_l2aoa_vs_gai_approx": 5.09255140528569e-87,
   "sanity_check_spearman_aoa_vs_familiarity": -0.8243,
   "sanity_check_n_familiarity": 1743,
   "sanity_check_spearman_aoa_vs_word_length": 0.367,
@@ -46,8 +46,8 @@
         12.68
       ],
       "aoa_mean": 11.78,
-      "cji_mean": 36.93,
-      "gai_mean": 36.86
+      "cji_mean": 36.83,
+      "gai_mean": 36.79
     },
     {
       "label": "Q2",
@@ -57,8 +57,8 @@
         13.73
       ],
       "aoa_mean": 13.24,
-      "cji_mean": 41.23,
-      "gai_mean": 41.33
+      "cji_mean": 41.13,
+      "gai_mean": 41.26
     },
     {
       "label": "Q3",
@@ -68,8 +68,8 @@
         14.55
       ],
       "aoa_mean": 14.13,
-      "cji_mean": 45.58,
-      "gai_mean": 45.82
+      "cji_mean": 45.51,
+      "gai_mean": 45.76
     },
     {
       "label": "Q4_latest",
@@ -79,8 +79,8 @@
         17.0
       ],
       "aoa_mean": 15.11,
-      "cji_mean": 50.15,
-      "gai_mean": 50.36
+      "cji_mean": 49.98,
+      "gai_mean": 50.23
     }
   ],
   "stage_aoa_summary": {
@@ -97,34 +97,34 @@
     "S3": {
       "n": 538,
       "mean": 14.0,
-      "cji_mean": 47.89
+      "cji_mean": 47.88
     },
     "S4": {
-      "n": 111,
-      "mean": 14.31,
-      "cji_mean": 60.24
+      "n": 118,
+      "mean": 14.29,
+      "cji_mean": 60.41
     },
     "S5": {
-      "n": 90,
-      "mean": 14.48,
-      "cji_mean": 68.59
+      "n": 98,
+      "mean": 14.37,
+      "cji_mean": 68.29
     },
     "S6": {
-      "n": 57,
-      "mean": 14.45,
-      "cji_mean": 76.57
+      "n": 42,
+      "mean": 14.74,
+      "cji_mean": 76.56
     }
   },
   "grade_aoa_summary": {
     "G1": {
-      "n": 232,
+      "n": 231,
       "mean": 11.75,
-      "gai_mean": 35.13
+      "gai_mean": 35.05
     },
     "G2": {
-      "n": 148,
-      "mean": 12.82,
-      "gai_mean": 37.76
+      "n": 151,
+      "mean": 12.81,
+      "gai_mean": 38.1
     },
     "G3": {
       "n": 664,
@@ -133,31 +133,31 @@
     },
     "G4": {
       "n": 238,
-      "mean": 14.21,
-      "gai_mean": 45.78
+      "mean": 14.22,
+      "gai_mean": 45.76
     },
     "G5": {
-      "n": 212,
-      "mean": 14.15,
-      "gai_mean": 52.4
+      "n": 211,
+      "mean": 14.14,
+      "gai_mean": 52.41
     },
     "G6": {
-      "n": 154,
-      "mean": 14.52,
-      "gai_mean": 61.74
+      "n": 166,
+      "mean": 14.49,
+      "gai_mean": 61.84
     },
     "G7": {
-      "n": 95,
-      "mean": 14.51,
-      "gai_mean": 72.36
+      "n": 82,
+      "mean": 14.62,
+      "gai_mean": 72.16
     }
   },
-  "stage_means_strictly_increasing": false,
+  "stage_means_strictly_increasing": true,
   "grade_means_strictly_increasing": false,
   "interpretation": "L2 AoA 越高表示中国英语学习者越晚习得该词。CJI/GAI 与 L2 AoA 呈中等正相关，且分学段均值总体随学段后移上升，说明算法排序与真实二语习得顺序方向一致；但相关不是 1.0，说明词频、形态与语音等六维信息不等同于习得年龄，仍有独立信息。",
   "limitations": [
     "L2 AoA 是主观习得年龄评分，不是课程难度或考试难度直接测量。",
-    "常模仅 1835 词，匹配 1743 词；L2 AoA 集中在约 9.6–17.0 岁，存在明显范围限制，会压低相关；相邻阶段均值可能出现小幅波动（本版 stage_means_strictly_increasing=False，grade_means_strictly_increasing=False），不声称严格单调。",
+    "常模仅 1835 词，匹配 1743 词；L2 AoA 集中在约 9.6–17.0 岁，存在明显范围限制，会压低相关；相邻阶段均值可能出现小幅波动（本版 stage_means_strictly_increasing=True，grade_means_strictly_increasing=False），不声称严格单调。",
     "该证据支持外部效标方向，不等于 G1–G7 学段配额已经过中国课标或教材校准。",
     "仍需真实教师盲评、真实学生作答与课程效度研究；AI 模拟结果只作内部预验证。"
   ],

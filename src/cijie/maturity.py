@@ -19,20 +19,21 @@ from typing import FrozenSet, Set
 
 HIGH_SENSITIVITY_WORDS: FrozenSet[str] = frozenset(
     """
-    abuse alcohol assault beer bomb breast cancer cocaine cigarette condom dead
-    death die died drug drugs drunk god hell heroin kill killed killer killing
-    murder naked opium overdose porn prison prostitute rape rifle sex sexual
-    shoot shooting shot slave slavery smoking suicide terrorist tobacco violence
-    weapon wine
+    abuse alcohol assault beer bomb breast cancer champagne cocaine cigarette condom
+    dead death die died drug drugs drunk genocide god hell heroin holocaust
+    intercourse kill killed killer killing massacre murder naked opium overdose
+    porn pornography prison prostitute rape rifle sex sexual shoot shooting shot
+    slave slavery smoking suicide terrorist tobacco violence weapon wine brothel
     """.split()
 )
 
 MEDIUM_SENSITIVITY_WORDS: FrozenSet[str] = frozenset(
     """
-    addict addiction attack battle blood bloody casino crime criminal fear fight
-    gamble gambling gang gay gun hate illegal injure injury insane knife lesbian
-    mad murder pistol poison pregnant pregnancy riot shoot shot smoke thief threat
-    torture war wound
+    addict addiction attack battle blood bloody cannonade casino chloroform crime
+    criminal crucifixion cutthroat fear fight gamble gambling gang gay guillotine
+    gun hate illegal injure injury insane knife lesbian mad molest murder pistol
+    poison pregnant pregnancy riot shoot shot smoke thief threat torture war wound
+    blunderbuss concubine nightshade
     """.split()
 )
 

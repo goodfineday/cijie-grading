@@ -8,41 +8,29 @@
     "n_words": 350,
     "n_raters": 3,
     "noise_sd": 3.5,
-    "krippendorff_alpha_ordinal": 0.8324,
-    "cohen_kappa_quadratic_first_two": 0.8939,
-    "icc_2_1": 0.8765,
-    "consensus_exact_accuracy": 0.4229,
-    "consensus_adjacent_accuracy": 0.9629,
-    "mean_absolute_stage_error": 0.614,
-    "spearman_mean_score_vs_cji": 0.9537,
+    "krippendorff_alpha_ordinal": 0.8314,
+    "cohen_kappa_quadratic_first_two": 0.8967,
+    "icc_2_1": 0.8867,
+    "consensus_exact_accuracy": 0.4771,
+    "consensus_adjacent_accuracy": 0.9771,
+    "mean_absolute_stage_error": 0.546,
+    "spearman_mean_score_vs_cji": 0.9639,
     "note": "合成 AI 盲评者使用独立特征（不含 CJI/GAI）并加噪声；仅用于内部预验证。"
   },
   "child_appropriateness_review": {
-    "n_words": 683,
+    "n_words": 690,
     "n_raters": 3,
     "noise_sd": 0.25,
-    "mean_score": 4.522,
-    "acceptable_rate": 0.9663,
-    "borderline_or_low_count": 23,
+    "mean_score": 4.535,
+    "acceptable_rate": 0.9725,
+    "borderline_or_low_count": 19,
     "lowest_20": [
       {
         "word": "supermarket",
-        "score": 2.67
+        "score": 3.0
       },
       {
-        "word": "dangerous",
-        "score": 3.33
-      },
-      {
-        "word": "expensive",
-        "score": 3.33
-      },
-      {
-        "word": "important",
-        "score": 3.33
-      },
-      {
-        "word": "work",
+        "word": "station",
         "score": 3.33
       },
       {
@@ -50,19 +38,19 @@
         "score": 3.67
       },
       {
-        "word": "candy",
-        "score": 3.67
-      },
-      {
-        "word": "cheerful",
-        "score": 3.67
-      },
-      {
         "word": "classroom",
         "score": 3.67
       },
       {
-        "word": "evening",
+        "word": "dangerous",
+        "score": 3.67
+      },
+      {
+        "word": "eraser",
+        "score": 3.67
+      },
+      {
+        "word": "expensive",
         "score": 3.67
       },
       {
@@ -70,11 +58,23 @@
         "score": 3.67
       },
       {
-        "word": "grandfather",
+        "word": "goodbye",
         "score": 3.67
       },
       {
-        "word": "have",
+        "word": "grandmother",
+        "score": 3.67
+      },
+      {
+        "word": "hi",
+        "score": 3.67
+      },
+      {
+        "word": "important",
+        "score": 3.67
+      },
+      {
+        "word": "like",
         "score": 3.67
       },
       {
@@ -82,28 +82,28 @@
         "score": 3.67
       },
       {
-        "word": "playground",
-        "score": 3.67
-      },
-      {
-        "word": "push",
-        "score": 3.67
-      },
-      {
-        "word": "six",
-        "score": 3.67
-      },
-      {
-        "word": "sky",
-        "score": 3.67
-      },
-      {
-        "word": "station",
+        "word": "sing",
         "score": 3.67
       },
       {
         "word": "strawberry",
         "score": 3.67
+      },
+      {
+        "word": "vegetable",
+        "score": 3.67
+      },
+      {
+        "word": "watermelon",
+        "score": 3.67
+      },
+      {
+        "word": "work",
+        "score": 3.67
+      },
+      {
+        "word": "ask",
+        "score": 4.0
       }
     ],
     "note": "AI 模拟儿童适龄审查员（1–5 分，≥4 视为适龄），特征独立于 CJI/GAI/child_tier；分数集中在高分区，故只报告共识均分与复核排序，不把 α/ICC 当作信度证据；不是真人教师评审。"
@@ -115,9 +115,9 @@
     "converged": true,
     "iterations": 11,
     "dropped_items": [],
-    "rasch_vs_true_b_rmse": 0.1655,
-    "spearman_rasch_b_vs_cji": 0.9335,
-    "spearman_rasch_b_vs_true_b": 0.9807,
+    "rasch_vs_true_b_rmse": 0.1877,
+    "spearman_rasch_b_vs_cji": 0.9557,
+    "spearman_rasch_b_vs_true_b": 0.9863,
     "note": "合成学生按学段潜能力生成作答；仅用于内部预验证，不是真实学生常模。"
   },
   "files": [
@@ -127,10 +127,10 @@
     "ai_validation.json"
   ],
   "content_seed": {
-    "core_entries": 1100,
-    "core_in_lexicon": 1100,
+    "core_entries": 1234,
+    "core_in_lexicon": 1234,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.0698,
+    "coverage_ratio": 0.0783,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
     "sense_entries": 32,
     "phrase_entries": 30

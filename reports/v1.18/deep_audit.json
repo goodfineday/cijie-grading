@@ -23,51 +23,20 @@
   "levels": {
     "level_counts": {
       "L1": 456,
-      "L6": 3264,
-      "L5": 2735,
-      "L7": 5325,
-      "L4": 1983,
-      "L2": 933,
-      "L3": 1057
+      "L6": 3455,
+      "L5": 2734,
+      "L7": 5134,
+      "L4": 1985,
+      "L2": 934,
+      "L3": 1055
     },
-    "child_eligible": 1277
+    "child_eligible": 1297
   },
   "metadata": {
-    "pos_blank_count": 773,
-    "pos_blank_sample": [
-      "afterward",
-      "amateur",
-      "amongst",
-      "amphibian",
-      "analgesia",
-      "android",
-      "anesthesia",
-      "anticlimax",
-      "antifreeze",
-      "antisense",
-      "antitrust",
-      "antivirus",
-      "apocalypse",
-      "apostrophe",
-      "apparatus",
-      "appointee",
-      "apprehend",
-      "apprentice",
-      "arboretum",
-      "archetype",
-      "archipelago",
-      "architect",
-      "armadillo",
-      "armistice",
-      "arthritis",
-      "ascertain",
-      "asparagus",
-      "assault",
-      "attribute",
-      "aubergine"
-    ],
+    "pos_blank_count": 0,
+    "pos_blank_sample": [],
     "register_blank_count": 7922,
-    "concreteness_blank_count": 816,
+    "concreteness_blank_count": 45,
     "opacity_blank_count": 15441,
     "theme_blank_count": 0,
     "theme_general_count": 11425,
@@ -217,8 +186,8 @@
       ]
     }
   },
-  "core_content_entries": 1100,
-  "core_content_in_lexicon": 1100,
+  "core_content_entries": 1234,
+  "core_content_in_lexicon": 1234,
   "status_counts": {
     "auto_assisted_unreviewed": 15441,
     "curated_overrides_unreviewed": 312

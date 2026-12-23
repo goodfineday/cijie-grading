@@ -1,9 +1,12 @@
 {
-  "n_entries": 1100,
-  "n_unique": 1100,
+  "n_entries": 1234,
+  "n_unique": 1234,
   "grade_counts": {
-    "G1": 854,
-    "G2": 246
+    "G1": 400,
+    "G3": 539,
+    "G2": 290,
+    "G4": 4,
+    "G5": 1
   },
   "issue_counts": {},
   "issues": [],
