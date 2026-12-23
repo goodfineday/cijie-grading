@@ -2,6 +2,14 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.28.1] — 2026-12-23
+
+### 撤回 MIT FrequencyWords profile（不切换默认词库）
+
+- **决策**：不采用 MIT FrequencyWords 干净词频 profile；不引入任何新增第三方数据许可风险。默认词库 `data/cijie_lexicon.tsv` 保持不变。
+- **撤回内容**：从仓库移出 `data/cijie_lexicon_mit.tsv` 与 `data/external/frequencywords_en_zipf.tsv`；报告 verdict 改为 `not_adopted_license_concern_withdrawn`；`docs/MIT_FREQUENCY_PROFILE_v1.28.md` 加注“不采用”。
+- **保留内容**：评估脚本与评估报告作为审计记录；新增决策记录 `docs/DECISION_v1.28.1_MIT_PROFILE_NOT_ADOPTED.md`。
+
 ## [1.28.0] — 2026-12-23
 
 ### MIT FrequencyWords 干净词频 profile（摆脱 wordfreq 的新路径）

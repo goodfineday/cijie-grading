@@ -1,4 +1,10 @@
 # MIT 干净词频 Profile（v1.28）
+---
+
+> **状态更新（v1.28.1）**：本 profile **不采用**。项目方决策：不引入任何新增第三方数据许可风险，默认词库不切换，MIT 派生数据文件已从仓库移出；本文档仅作为评估与审计记录保留。见 `docs/DECISION_v1.28.1_MIT_PROFILE_NOT_ADOPTED.md`。
+
+---
+
 
 > 结论：**找到了一条比“继续扩自有语料”更快、而且效标更好的路线**：用 MIT 许可的 FrequencyWords 英文词频表替换 wordfreq，构建 CGF-1.4 的干净 profile。  
 > 本版先作为**候选 profile**入库，默认词库暂不切换；迁移核心内容学段标签后即可默认切换，彻底去掉 wordfreq 派生值。

@@ -84,7 +84,8 @@
     "total_core_entries": 8313,
     "note": "按 MIT 学段重新归属后的覆盖；核心模块里的 grade_band 标签尚未迁移。"
   },
-  "verdict": "candidate_ready_not_default",
+  "verdict": "not_adopted_license_concern_withdrawn",
   "recommendation": "MIT profile 覆盖 99.87%、外部 L2 AoA 0.5214 高于默认 0.4678、CJI 排序 0.9783；但学段分布与核心内容标签需迁移，故先作为候选 profile，默认词库暂不改，待迁移完成即可彻底去掉 wordfreq。",
-  "uses_wordfreq": false
+  "uses_wordfreq": false,
+  "decision": "v1.28.1: repo owner decided not to switch; MIT-derived profile data withdrawn from repository to avoid adding third-party license risk; default lexicon unchanged."
 }
