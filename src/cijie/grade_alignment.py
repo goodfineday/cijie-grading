@@ -26,6 +26,33 @@ from .maturity import sensitivity_flag
 from .pos_review_v118 import LEMMA_OVERRIDES, POS_SECONDARY
 from .themes import theme_for_word
 
+_SENSE_POS_MAP: Optional[Dict[str, List[str]]] = None
+
+
+def _sense_positions() -> Dict[str, List[str]]:
+    """从原创义项种子中收集多词性证据，供 pos_secondary 补全（只增不改主词性）。"""
+    global _SENSE_POS_MAP
+    if _SENSE_POS_MAP is None:
+        from .senses_phrases import SENSE_ENTRIES
+        m: Dict[str, List[str]] = {}
+        for e in SENSE_ENTRIES:
+            w, p = str(e.get("word", "")).lower(), str(e.get("pos", "")).lower()
+            if w and p and p not in m.setdefault(w, []):
+                m[w].append(p)
+        _SENSE_POS_MAP = m
+    return _SENSE_POS_MAP
+
+
+def secondary_pos_for(word: str, primary: str) -> str:
+    """优先使用人工映射；若缺省，则采用原创义项中与主词性不同的首个词性。"""
+    if word in POS_SECONDARY:
+        return POS_SECONDARY[word]
+    primary = (primary or "").strip().lower()
+    for p in _sense_positions().get(word, []):
+        if p and p != primary:
+            return p
+    return ""
+
 FRAMEWORK = "GAI-1.2"
 
 # 绝对 GAI 切点（L1–L7）。由 v1.17 的 15,745 词分位边界冻结而来，
@@ -358,7 +385,7 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
         # 独立 lemma 字段：只使用高置信映射，且目标词必须在词库中，避免误词干化。
         lemma = LEMMA_OVERRIDES.get(word, word)
         r["lemma"] = lemma if lemma in all_words else word
-        r["pos_secondary"] = POS_SECONDARY.get(word, "")
+        r["pos_secondary"] = secondary_pos_for(word, str(r.get("pos", "")))
         child = child_suitability(r)
         r["child_eligible"] = "1" if child["eligible"] else "0"
         r["child_tier"] = str(child["tier"])

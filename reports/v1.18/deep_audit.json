@@ -18,19 +18,19 @@
   "pos_review": {
     "known_probe_failures": [],
     "en_suffix_false_verbs": [],
-    "pos_secondary_filled": 72
+    "pos_secondary_filled": 100
   },
   "levels": {
     "level_counts": {
       "L1": 456,
-      "L6": 3455,
-      "L5": 2748,
-      "L7": 5136,
-      "L4": 1976,
+      "L6": 3439,
+      "L5": 2763,
+      "L7": 5132,
+      "L4": 1981,
       "L2": 939,
       "L3": 1043
     },
-    "child_eligible": 1304
+    "child_eligible": 1305
   },
   "metadata": {
     "pos_blank_count": 0,
@@ -186,8 +186,8 @@
       ]
     }
   },
-  "core_content_entries": 1595,
-  "core_content_in_lexicon": 1595,
+  "core_content_entries": 3300,
+  "core_content_in_lexicon": 3300,
   "status_counts": {
     "auto_assisted_unreviewed": 15441,
     "curated_overrides_unreviewed": 312

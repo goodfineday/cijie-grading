@@ -8,33 +8,45 @@
     "n_words": 350,
     "n_raters": 3,
     "noise_sd": 3.5,
-    "krippendorff_alpha_ordinal": 0.832,
-    "cohen_kappa_quadratic_first_two": 0.9048,
-    "icc_2_1": 0.8814,
-    "consensus_exact_accuracy": 0.44,
-    "consensus_adjacent_accuracy": 0.98,
-    "mean_absolute_stage_error": 0.58,
-    "spearman_mean_score_vs_cji": 0.9556,
+    "krippendorff_alpha_ordinal": 0.8457,
+    "cohen_kappa_quadratic_first_two": 0.9009,
+    "icc_2_1": 0.8828,
+    "consensus_exact_accuracy": 0.42,
+    "consensus_adjacent_accuracy": 0.9714,
+    "mean_absolute_stage_error": 0.609,
+    "spearman_mean_score_vs_cji": 0.9586,
     "note": "合成 AI 盲评者使用独立特征（不含 CJI/GAI）并加噪声；仅用于内部预验证。"
   },
   "child_appropriateness_review": {
-    "n_words": 691,
+    "n_words": 692,
     "n_raters": 3,
     "noise_sd": 0.25,
-    "mean_score": 4.529,
+    "mean_score": 4.524,
     "acceptable_rate": 0.9711,
     "borderline_or_low_count": 20,
     "lowest_20": [
       {
         "word": "supermarket",
+        "score": 2.67
+      },
+      {
+        "word": "dangerous",
         "score": 3.0
+      },
+      {
+        "word": "expensive",
+        "score": 3.33
+      },
+      {
+        "word": "important",
+        "score": 3.33
       },
       {
         "word": "station",
         "score": 3.33
       },
       {
-        "word": "vegetable",
+        "word": "strawberry",
         "score": 3.33
       },
       {
@@ -46,19 +58,15 @@
         "score": 3.67
       },
       {
-        "word": "classroom",
+        "word": "butterfly",
         "score": 3.67
       },
       {
-        "word": "dangerous",
+        "word": "cheerful",
         "score": 3.67
       },
       {
-        "word": "eraser",
-        "score": 3.67
-      },
-      {
-        "word": "expensive",
+        "word": "chocolate",
         "score": 3.67
       },
       {
@@ -66,23 +74,7 @@
         "score": 3.67
       },
       {
-        "word": "goodbye",
-        "score": 3.67
-      },
-      {
-        "word": "grandmother",
-        "score": 3.67
-      },
-      {
-        "word": "hi",
-        "score": 3.67
-      },
-      {
-        "word": "important",
-        "score": 3.67
-      },
-      {
-        "word": "like",
+        "word": "have",
         "score": 3.67
       },
       {
@@ -90,19 +82,27 @@
         "score": 3.67
       },
       {
-        "word": "sing",
+        "word": "playground",
         "score": 3.67
       },
       {
-        "word": "strawberry",
+        "word": "post",
         "score": 3.67
       },
       {
-        "word": "work",
+        "word": "snowy",
         "score": 3.67
       },
       {
-        "word": "you",
+        "word": "thirsty",
+        "score": 3.67
+      },
+      {
+        "word": "understand",
+        "score": 3.67
+      },
+      {
+        "word": "vegetable",
         "score": 3.67
       }
     ],
@@ -113,11 +113,11 @@
     "n_students": 210,
     "n_fitted_items": 42,
     "converged": true,
-    "iterations": 12,
+    "iterations": 11,
     "dropped_items": [],
-    "rasch_vs_true_b_rmse": 0.1952,
-    "spearman_rasch_b_vs_cji": 0.9536,
-    "spearman_rasch_b_vs_true_b": 0.9904,
+    "rasch_vs_true_b_rmse": 0.1761,
+    "spearman_rasch_b_vs_cji": 0.9485,
+    "spearman_rasch_b_vs_true_b": 0.9868,
     "note": "合成学生按学段潜能力生成作答；仅用于内部预验证，不是真实学生常模。"
   },
   "files": [
@@ -127,12 +127,12 @@
     "ai_validation.json"
   ],
   "content_seed": {
-    "core_entries": 1595,
-    "core_in_lexicon": 1595,
+    "core_entries": 3300,
+    "core_in_lexicon": 3300,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.1013,
+    "coverage_ratio": 0.2095,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
-    "sense_entries": 52,
-    "phrase_entries": 80
+    "sense_entries": 112,
+    "phrase_entries": 180
   }
 }

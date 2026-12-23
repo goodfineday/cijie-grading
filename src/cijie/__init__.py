@@ -4,10 +4,11 @@
 学习资料生成层 CGM-1.1 + AI 模拟预验证层。
 v1.18 为儿童适龄层、绝对难度层、全库词性/敏感词复核与学段预设版本；
 v1.19 补齐 G7 长难词单一主词性、扩展高/中敏感词、追加 G1/G2/G3 原创释义与例句；
-v1.20 修复 -y/-ent/-ant/-ing 词性误标，原创释义/例句扩至 1,595 条，义项 52 条、短语 80 条。
+v1.20 修复 -y/-ent/-ant/-ing 词性误标，原创释义/例句扩至 1,595 条，义项 52 条、短语 80 条；
+v1.21 追加 122 个词性修正，G3–G5 原创释义/例句扩至 3,300 条，义项 112 条、短语 180 条，新增屈折词族层。
 """
 
-__version__ = "1.20.0"
+__version__ = "1.21.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -28,6 +29,7 @@ from .scoring import (
 )
 from .stages import STAGES, stage_for
 from .text_profile import profile_text
+from .word_family import inflect_forms
 
 __all__ = [
     "__version__",
@@ -61,4 +63,5 @@ __all__ = [
     "PHRASE_ENTRIES",
     "senses_for_word",
     "phrase_for_text",
+    "inflect_forms",
 ]

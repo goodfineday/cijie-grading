@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.21.0] — 2026-12-23
+
+### 词性根治、G3 全量内容、义项/短语与屈折词族
+
+- **词性修正第二批（122 词）**：新增 `src/cijie/pos_review_v121.py`，修复 `-y/-ery/-ent/-ant/-ing` 形态规则把名词误判为形容词/动词的问题：`assembly/butterfly/jelly/scenery/sergeant/eggplant/component/prevent/represent/setting/funding/wrestling/offspring/rally/accent` 等；已接入 `autolabel.py` 并在重建后落库。`pos_blank_count=0`，词性覆盖 100%。
+- **原创核心内容扩至 3,300 条（+1,705）**：新增 `core_content_g3_v121a–d.py`（G3 剩余 1,104 词全部补齐）、`core_content_g4_v121.py`（300 条）、`core_content_g4_v121b.py`（100 条）、`core_content_g5_v121.py`（100 条）、`core_content_g5_v121b.py`（100 条）及 G2 `butterfly`。G1 400/400、G2 292/292、G3 1,864/1,864（100%）全覆盖；G4 540/1,864（29.0%）、G5 204/2,773（7.4%）；`audit_core_content.py` 3,300 条 0 问题。
+- **义项与短语扩展**：新增 `senses_v121.py`（30 词 × 2 义项，60 条）与 `phrases_v121.py`（100 条）；义项 52→**112 条**，短语 80→**180 条**；导出 `data/cijie_senses_phrases.tsv` 292 条。
+- **屈折词族层**：新增 `word_family.py`，以原创规则 + 常见例外表生成名词复数、动词三单/现在分词/过去式/过去分词、形容词比较级/最高级；只做可靠屈折，**不自动编造派生词族**。同步提供 `inflect_forms` 导出与测试。
+- **次要词性自动补全**：`grade_alignment.py` 在 `POS_SECONDARY` 缺省时采用原创义项中的异于主词性的首个词性，`pos_secondary` 72→**100** 词。
+- **重建与验证**：词库 15,753 词；G1 400 / G2 292 / G3 1,864 / G4 1,864 / G5 2,773 / G6 3,431 / G7 5,129；L1 456 / L2 939 / L3 1,043 / L4 1,981 / L5 2,763 / L6 3,439 / L7 5,132；191 项测试通过。
+- **AI 模拟与外部效标重跑**：教师盲评 α=0.8457 / ICC=0.8828 / 相邻命中 97.14%；儿童适龄均分 4.524、适龄率 97.11%；Rasch vs CJI 0.9485；真实 L2 AoA 外部效标 Spearman 0.4678（95% CI 0.4277–0.5053），GAI 0.4742。
+- **仍诚实保留**：G4 原创释义 29.0%、G5 7.4%、G6–G7 暂未覆盖；register 49.71%；theme 非 general 27.47%；派生词族未自动生成；语域/主题仍为启发式；AI 验证为合成预验证；外部效标为中等相关；不承诺绝对零法律风险。
+
 ## [1.20.0] — 2026-12-23
 
 ### 词性误标修复、原创内容与义项短语扩展

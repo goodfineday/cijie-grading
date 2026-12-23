@@ -22,18 +22,18 @@
   "n_lexicon_words": 15753,
   "n_matched": 1743,
   "match_rate": 0.9499,
-  "spearman_l2aoa_vs_cji": 0.4677,
+  "spearman_l2aoa_vs_cji": 0.4678,
   "spearman_l2aoa_vs_cji_ci95": [
-    0.4273,
+    0.4277,
     0.5053
   ],
-  "p_value_l2aoa_vs_cji_approx": 7.224539894702951e-85,
-  "spearman_l2aoa_vs_gai": 0.4739,
+  "p_value_l2aoa_vs_cji_approx": 6.525839407959011e-85,
+  "spearman_l2aoa_vs_gai": 0.4742,
   "spearman_l2aoa_vs_gai_ci95": [
-    0.4339,
-    0.5113
+    0.4344,
+    0.5115
   ],
-  "p_value_l2aoa_vs_gai_approx": 4.509511060145688e-87,
+  "p_value_l2aoa_vs_gai_approx": 3.5793628655007045e-87,
   "sanity_check_spearman_aoa_vs_familiarity": -0.8243,
   "sanity_check_n_familiarity": 1743,
   "sanity_check_spearman_aoa_vs_word_length": 0.367,
@@ -57,8 +57,8 @@
         13.73
       ],
       "aoa_mean": 13.24,
-      "cji_mean": 41.16,
-      "gai_mean": 41.29
+      "cji_mean": 41.13,
+      "gai_mean": 41.27
     },
     {
       "label": "Q3",
@@ -68,8 +68,8 @@
         14.55
       ],
       "aoa_mean": 14.13,
-      "cji_mean": 45.48,
-      "gai_mean": 45.74
+      "cji_mean": 45.45,
+      "gai_mean": 45.72
     },
     {
       "label": "Q4_latest",
@@ -80,7 +80,7 @@
       ],
       "aoa_mean": 15.11,
       "cji_mean": 49.99,
-      "gai_mean": 50.25
+      "gai_mean": 50.26
     }
   ],
   "stage_aoa_summary": {
@@ -95,24 +95,24 @@
       "cji_mean": 35.6
     },
     "S3": {
-      "n": 543,
+      "n": 547,
       "mean": 14.0,
-      "cji_mean": 47.82
+      "cji_mean": 47.85
     },
     "S4": {
-      "n": 117,
-      "mean": 14.3,
-      "cji_mean": 60.45
+      "n": 113,
+      "mean": 14.32,
+      "cji_mean": 60.51
     },
     "S5": {
       "n": 98,
       "mean": 14.37,
-      "cji_mean": 68.26
+      "cji_mean": 68.23
     },
     "S6": {
       "n": 42,
       "mean": 14.74,
-      "cji_mean": 76.56
+      "cji_mean": 76.55
     }
   },
   "grade_aoa_summary": {
@@ -122,9 +122,9 @@
       "gai_mean": 35.03
     },
     "G2": {
-      "n": 151,
+      "n": 152,
       "mean": 12.81,
-      "gai_mean": 38.1
+      "gai_mean": 38.28
     },
     "G3": {
       "n": 661,
@@ -134,22 +134,22 @@
     "G4": {
       "n": 238,
       "mean": 14.24,
-      "gai_mean": 45.66
+      "gai_mean": 45.64
     },
     "G5": {
-      "n": 214,
-      "mean": 14.13,
-      "gai_mean": 52.4
+      "n": 216,
+      "mean": 14.12,
+      "gai_mean": 52.42
     },
     "G6": {
-      "n": 166,
-      "mean": 14.49,
-      "gai_mean": 61.83
+      "n": 165,
+      "mean": 14.51,
+      "gai_mean": 61.86
     },
     "G7": {
-      "n": 82,
+      "n": 80,
       "mean": 14.62,
-      "gai_mean": 72.16
+      "gai_mean": 72.25
     }
   },
   "stage_means_strictly_increasing": true,

@@ -20,16 +20,16 @@
   "stage_counts": {
     "S1": 180,
     "S2": 2179,
-    "S3": 5114,
-    "S4": 2510,
-    "S5": 2257,
+    "S3": 5132,
+    "S4": 2494,
+    "S5": 2255,
     "S6": 3513
   },
   "confidence_counts": {
     "中": 15441,
     "高": 312
   },
-  "cji_mean": 58.44,
+  "cji_mean": 58.42,
   "cji_min": 17.0,
   "cji_max": 90.1,
   "evidence_ratio_mean": 0.7922,
@@ -39,30 +39,30 @@
   "grade_framework": "GAI-1.2",
   "grade_counts": {
     "G1": 400,
-    "G2": 291,
+    "G2": 292,
     "G3": 1864,
-    "G4": 1859,
-    "G5": 2758,
-    "G6": 3448,
-    "G7": 5133
+    "G4": 1864,
+    "G5": 2773,
+    "G6": 3431,
+    "G7": 5129
   },
   "cumulative_grade_counts": {
     "G1": 400,
-    "G2": 691,
-    "G3": 2555,
-    "G4": 4414,
-    "G5": 7172,
-    "G6": 10620,
+    "G2": 692,
+    "G3": 2556,
+    "G4": 4420,
+    "G5": 7193,
+    "G6": 10624,
     "G7": 15753
   },
   "level_counts": {
     "L1": 456,
     "L2": 939,
     "L3": 1043,
-    "L4": 1976,
-    "L5": 2748,
-    "L6": 3455,
-    "L7": 5136
+    "L4": 1981,
+    "L5": 2763,
+    "L6": 3439,
+    "L7": 5132
   },
   "level_cuts": [
     32.0,
@@ -99,11 +99,11 @@
       "max_band": "G7"
     }
   },
-  "child_pool_eligible": 1304,
-  "child_bands_eligible": 691,
-  "pos_secondary_filled": 72,
+  "child_pool_eligible": 1305,
+  "child_bands_eligible": 692,
+  "pos_secondary_filled": 100,
   "lemma_linked": 31,
-  "gai_mean": 59.14,
+  "gai_mean": 59.12,
   "gai_min": 17.2,
   "gai_max": 89.2,
   "l2_zh_load_mean": 26.41,
@@ -157,11 +157,13 @@
     "high": 43
   },
   "core_content": {
-    "core_entries": 1595,
-    "core_in_lexicon": 1595,
+    "core_entries": 3300,
+    "core_in_lexicon": 3300,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.1013,
-    "note": "种子层只覆盖部分高频词；未覆盖词不编造释义，可继续按同一格式扩充或由教师按合法来源补充。"
+    "coverage_ratio": 0.2095,
+    "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
+    "sense_entries": 112,
+    "phrase_entries": 180
   },
   "grade_quota_note": "G1–G7 为原创学段适配带（G1/G2 儿童池 + L1–L7 绝对 GAI 层 + 内容敏感最低学段地板），不是任何官方课标或教材的官方对应；可用 school-presets 导出累计上限。",
   "data_license": "CiJie-Original-Content-1.0 (original word list, annotations, templates; commercial use permitted with attribution; third-party components remain under their own terms)",

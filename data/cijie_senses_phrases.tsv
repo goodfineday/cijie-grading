@@ -51,6 +51,66 @@ sense	rest.1	rest	verb	休息	We rest under the tree after lunch.	G1
 sense	rest.2	rest	noun	其余部分	I read the rest of the story.	G3
 sense	matter.1	matter	noun	事情；问题	This is a small matter, not a big problem.	G2
 sense	matter.2	matter	verb	要紧；关系重大	It can matter that we arrive on time.	G3
+sense	present.1	present	noun	礼物；现在	She gave me a small present for my birthday.	G2
+sense	present.2	present	verb	呈现；介绍	The students present their ideas to the class.	G4
+sense	store.1	store	noun	商店	The store on the corner sells fresh bread.	G2
+sense	store.2	store	verb	储存	We store the winter coats in a large box.	G4
+sense	close.1	close	adj	近的；亲密的	The library is close to our school.	G2
+sense	close.2	close	verb	关闭	Please close the window before the rain.	G1
+sense	fair.1	fair	adj	公平的	The quiz has fair and clear rules.	G3
+sense	fair.2	fair	noun	集市；展销会	The book fair opens on Friday.	G3
+sense	last.1	last	adj	最后的	The last bus leaves at ten.	G1
+sense	last.2	last	verb	持续	The meeting will last one hour.	G3
+sense	case.1	case	noun	盒子；箱子	He kept his pencils in a small case.	G2
+sense	case.2	case	noun	情况；案件	In that case, we should leave earlier.	G4
+sense	date.1	date	noun	日期	We set a date for the class trip.	G2
+sense	date.2	date	noun	约会	They went on a date to the museum.	G4
+sense	free.1	free	adj	空闲的；免费的	Are you free this afternoon?	G1
+sense	free.2	free	verb	释放；使自由	The story tells how they free the trapped bird.	G4
+sense	open.1	open	adj	开着的；开放的	The door is open, so come in.	G1
+sense	open.2	open	verb	打开；开设	Please open your books to page ten.	G1
+sense	clear.1	clear	adj	清楚的；晴朗的	The sky is clear this morning.	G1
+sense	clear.2	clear	verb	清除；清理	We clear the table after dinner.	G2
+sense	hard.1	hard	adj	困难的；坚硬的	This puzzle is hard, but fun.	G1
+sense	hard.2	hard	adv	努力地；猛烈地	She studies hard for the test.	G2
+sense	fast.1	fast	adj	快的	The fast train reaches the city at noon.	G1
+sense	fast.2	fast	adv	快速地	The little bird can fly fast.	G1
+sense	early.1	early	adj	早的	We took an early bus to the park.	G1
+sense	early.2	early	adv	早早地	Please arrive early for the show.	G2
+sense	late.1	late	adj	迟的；晚的	He was late for class yesterday.	G1
+sense	late.2	late	adv	迟地；晚地	The bus came late after the storm.	G2
+sense	high.1	high	adj	高的	A high wall stands around the garden.	G1
+sense	high.2	high	adv	高高地	The kite flew high above the trees.	G2
+sense	deep.1	deep	adj	深的	The lake is deep and cold.	G2
+sense	deep.2	deep	adv	深深地	The roots grow deep into the soil.	G3
+sense	well.1	well	adv	好地；顺利地	She sings well in the school choir.	G1
+sense	well.2	well	adj	健康的	Grandpa feels well after a short rest.	G2
+sense	wrong.1	wrong	adj	错误的	The wrong answer is easy to fix.	G1
+sense	wrong.2	wrong	noun	错误；坏事	The story teaches right from wrong.	G3
+sense	own.1	own	adj	自己的	The house has its own small garden.	G2
+sense	own.2	own	verb	拥有	They own a small farm near the river.	G3
+sense	return.1	return	verb	返回	We return home before dark.	G2
+sense	return.2	return	verb	归还	Please return the books to the library.	G2
+sense	leave.1	leave	verb	离开；留下	We leave school at half past three.	G1
+sense	leave.2	leave	noun	休假	She is on leave this week.	G5
+sense	mind.1	mind	noun	头脑；想法	A new idea came into his mind.	G2
+sense	mind.2	mind	verb	介意；照看	Do you mind if I open the window?	G3
+sense	rock.1	rock	noun	岩石	A smooth rock lay beside the path.	G2
+sense	rock.2	rock	verb	摇动	The wind can rock the small boat.	G3
+sense	wave.1	wave	noun	波浪；挥手	A big wave rolled onto the beach.	G2
+sense	wave.2	wave	verb	挥手；挥动	She will wave to us from the bus.	G2
+sense	plant.1	plant	noun	植物；工厂	This plant needs water and light.	G1
+sense	plant.2	plant	verb	种植	We plant young trees every spring.	G2
+sense	water.1	water	noun	水	Please drink a glass of water.	G1
+sense	water.2	water	verb	浇水	We water the flowers after school.	G2
+sense	film.1	film	noun	电影；胶片	The film about birds starts at six.	G2
+sense	film.2	film	verb	拍摄	They film the river in the early morning.	G4
+sense	picture.1	picture	noun	照片；图画	A picture of the mountain hangs in the hall.	G1
+sense	picture.2	picture	verb	想象；描绘	Picture a quiet beach and a blue sky.	G4
+sense	record.1	record	noun	记录；纪录	The runner set a new school record.	G3
+sense	record.2	record	verb	记录；录制	Please record the weather for one week.	G3
+sense	sound.1	sound	noun	声音	A soft sound came from the garden.	G1
+sense	sound.2	sound	verb	听起来	The idea may sound good to everyone.	G2
 phrase		get up	phrase	起床	I get up at six on school days.	G1
 phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
@@ -131,3 +191,103 @@ phrase		turn up	phrase	调高；出现	Turn up the volume so everyone can hear.	
 phrase		work out	phrase	解决；锻炼	We can work out the answer together.	G3
 phrase		wrap up	phrase	包好；结束	Please wrap up the gift in blue paper.	G3
 phrase		stay up late	phrase	熬夜	Do not stay up late before a test.	G3
+phrase		a lot of	phrase	许多	We read a lot of books in summer.	G1
+phrase		a number of	phrase	若干；许多	A number of parents came to the show.	G4
+phrase		according to	phrase	根据	According to the map, the lake is near.	G3
+phrase		across from	phrase	在……对面	The bakery is across from the post office.	G2
+phrase		after all	phrase	毕竟	After all, practice makes the work easier.	G3
+phrase		again and again	phrase	一再；反复	She practiced the song again and again.	G2
+phrase		ahead of	phrase	在……前面；提前	The runner stayed ahead of the others.	G4
+phrase		all over	phrase	遍及；到处	Leaves lay all over the playground.	G2
+phrase		all right	phrase	可以；没问题	All right, we can meet at four.	G1
+phrase		along with	phrase	与……一起	She brought her brother along with her.	G3
+phrase		as soon as	phrase	一……就	Call me as soon as you arrive.	G3
+phrase		as usual	phrase	照常；像往常一样	He walked to school as usual.	G2
+phrase		at least	phrase	至少	Drink at least two cups of water.	G2
+phrase		at once	phrase	立刻；马上	Please come here at once.	G2
+phrase		at present	phrase	目前	At present, the library is being repaired.	G4
+phrase		away from	phrase	远离	Keep the medicine away from the fire.	G2
+phrase		back and forth	phrase	来回地	The dog ran back and forth along the fence.	G3
+phrase		because of	phrase	因为	The game stopped because of the rain.	G2
+phrase		before long	phrase	不久	Before long, the sun came out again.	G3
+phrase		by accident	phrase	偶然；意外地	We found the little shop by accident.	G3
+phrase		by the way	phrase	顺便说	By the way, your book is on the desk.	G2
+phrase		close to	phrase	接近；靠近	Our school is close to the park.	G1
+phrase		day by day	phrase	一天天地	The seeds grew day by day.	G2
+phrase		far from	phrase	远离；远非	The village is far from the busy city.	G2
+phrase		first of all	phrase	首先	First of all, read the question carefully.	G2
+phrase		for example	phrase	例如	Many birds, for example ducks, swim well.	G2
+phrase		for free	phrase	免费	Children can enter the museum for free.	G2
+phrase		from time to time	phrase	不时	We hear the bell from time to time.	G3
+phrase		in addition	phrase	此外	In addition, the room has a big window.	G4
+phrase		in case	phrase	以防；万一	Take a raincoat in case it rains.	G3
+phrase		in common	phrase	共同	The two friends have much in common.	G3
+phrase		in fact	phrase	事实上	In fact, the test was not hard.	G2
+phrase		in general	phrase	一般来说	In general, birds sing in the morning.	G3
+phrase		in order to	phrase	为了	She got up early in order to catch the bus.	G3
+phrase		in place of	phrase	代替	He used a pencil in place of a pen.	G4
+phrase		in public	phrase	公开地；当众	The class sang in public at the festival.	G3
+phrase		in return	phrase	作为回报	She helped me, and I gave her a book in return.	G4
+phrase		in short	phrase	简言之	In short, the plan is simple and safe.	G4
+phrase		in time	phrase	及时	We arrived in time for the first class.	G2
+phrase		in trouble	phrase	处于困境	The little boat was in trouble in the storm.	G3
+phrase		instead of	phrase	代替；而不是	Let's walk instead of taking the bus.	G2
+phrase		just now	phrase	刚才	She just now finished her drawing.	G2
+phrase		little by little	phrase	逐渐地	Little by little, the sky turned pink.	G2
+phrase		more and more	phrase	越来越多	More and more students join the reading club.	G2
+phrase		no longer	phrase	不再	The shop is no longer open at night.	G3
+phrase		no wonder	phrase	难怪	No wonder you are tired after the long walk.	G3
+phrase		of course	phrase	当然	Of course you can borrow my pen.	G1
+phrase		on average	phrase	平均	On average, we read two books a month.	G4
+phrase		on foot	phrase	步行	We go to school on foot.	G1
+phrase		on time	phrase	准时	The train arrived on time.	G2
+phrase		once again	phrase	再一次	Try once again and you will get it.	G2
+phrase		once in a while	phrase	偶尔	We eat noodles once in a while.	G3
+phrase		one another	phrase	互相	The classmates help one another.	G3
+phrase		out of	phrase	从……出来；缺乏	The cat jumped out of the box.	G1
+phrase		over and over	phrase	反复地	She read the poem over and over.	G3
+phrase		right away	phrase	立刻	Please answer right away if you can.	G2
+phrase		so far	phrase	到目前为止	So far, we have collected ten stamps.	G3
+phrase		sooner or later	phrase	迟早	Sooner or later, the truth will come out.	G4
+phrase		such as	phrase	例如；诸如	Fruits such as apples and pears grow here.	G3
+phrase		thanks to	phrase	多亏；由于	Thanks to your help, we finished early.	G2
+phrase		up and down	phrase	上上下下；来回	The kite moved up and down in the wind.	G2
+phrase		used to	phrase	过去常常	I used to walk to school with my brother.	G3
+phrase		with pleasure	phrase	乐意；高兴地	I will help you with pleasure.	G3
+phrase		without doubt	phrase	毫无疑问	Without doubt, she is the best singer here.	G4
+phrase		work on	phrase	从事；致力于	The class will work on a new project.	G3
+phrase		agree with	phrase	同意	I agree with your idea.	G2
+phrase		arrive at	phrase	到达	We arrive at the station at nine.	G2
+phrase		begin with	phrase	以……开始	Let's begin with a short warm-up song.	G2
+phrase		believe in	phrase	相信	You should believe in your own ability.	G3
+phrase		belong to	phrase	属于	These books belong to the school library.	G2
+phrase		care about	phrase	关心；在意	We care about the plants in our garden.	G2
+phrase		check in	phrase	登记；办理入住	Please check in at the front desk.	G3
+phrase		compare with	phrase	与……比较	We compare this picture with the first one.	G4
+phrase		concentrate on	phrase	专注于	Please concentrate on your reading.	G4
+phrase		connect with	phrase	与……连接	The bridge can connect the island with the town.	G4
+phrase		count on	phrase	依靠；指望	You can count on me for help.	G3
+phrase		dream of	phrase	梦想	Many children dream of flying a plane.	G2
+phrase		fill out	phrase	填写	Fill out this form and bring it back.	G4
+phrase		get in touch with	phrase	与……联系	Please get in touch with the teacher if you need help.	G4
+phrase		get rid of	phrase	摆脱；清除	We should get rid of the old boxes.	G4
+phrase		go over	phrase	复习；检查	Let's go over the notes before the quiz.	G3
+phrase		hand out	phrase	分发	The teacher will hand out the test papers.	G3
+phrase		hear from	phrase	收到……的消息	I hope to hear from you soon.	G3
+phrase		hold up	phrase	举起；支撑	Hold up the picture so everyone can see.	G3
+phrase		keep away from	phrase	远离	Please keep away from the deep water.	G3
+phrase		keep in mind	phrase	记住	Keep in mind that the shop closes at six.	G4
+phrase		laugh at	phrase	嘲笑	Do not laugh at someone's mistake.	G2
+phrase		lead to	phrase	导致；通向	This path can lead to the lake.	G3
+phrase		look around	phrase	环顾；四处看看	Let's look around the museum first.	G2
+phrase		look up to	phrase	尊敬	Younger students look up to their good helpers.	G4
+phrase		make friends with	phrase	与……交朋友	She wants to make friends with the new student.	G2
+phrase		move on	phrase	继续前进；转入	After the break, we move on to the next lesson.	G3
+phrase		pay for	phrase	为……付款	We pay for the tickets at the gate.	G2
+phrase		prepare for	phrase	为……做准备	The class will prepare for the sports day.	G3
+phrase		rely on	phrase	依靠	Farmers rely on rain and sun.	G4
+phrase		run into	phrase	偶然遇到	I run into my old teacher at the market.	G4
+phrase		set out	phrase	出发；开始	We set out for the hills at dawn.	G4
+phrase		take up	phrase	占用；开始爱好	The new book will take up little space.	G4
+phrase		think of	phrase	想到；想起	Can you think of another example?	G2
+phrase		turn into	phrase	变成	The little seed can turn into a tall plant.	G3
