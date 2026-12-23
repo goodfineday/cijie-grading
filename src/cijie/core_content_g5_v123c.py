@@ -131,7 +131,7 @@ cabaret	卡巴莱歌舞表演	They watched a cabaret show after dinner.
 catheter	导管	The nurse checked the catheter carefully.
 deceit	欺骗	The play exposes a web of deceit.
 enigma	谜	The empty letter remained an enigma.
-euphoria	 euphoria	The victory brought a brief euphoria.
+euphoria	欣快；陶醉；极度兴奋	The victory brought a brief euphoria.
 firewall	防火墙	The firewall blocks unsafe connections.
 hem	下摆；围住	She sewed a neat hem on the skirt.
 jargon	行话	The guide explained the technical jargon.

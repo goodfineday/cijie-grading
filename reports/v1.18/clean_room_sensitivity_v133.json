@@ -1,0 +1,65 @@
+{
+  "comparison": "default (CMU/Misaki IPA) vs clean-room (no third-party IPA, P=spelling-estimate)",
+  "n_words": 15753,
+  "pearson_r_cji": 0.9992,
+  "mean_cji_default": 60.09,
+  "mean_cji_clean": 60.67,
+  "mean_abs_delta_cji": 0.698,
+  "p50_abs_delta_cji": 0.6,
+  "p95_abs_delta_cji": 1.7,
+  "max_abs_delta_cji": 3.7,
+  "stage_agreement": 0.9464,
+  "grade_agreement": 0.9696,
+  "grade_moves_top10": [
+    [
+      "G5->G6",
+      140
+    ],
+    [
+      "G4->G5",
+      120
+    ],
+    [
+      "G6->G7",
+      116
+    ],
+    [
+      "G3->G4",
+      69
+    ],
+    [
+      "G7->G6",
+      12
+    ],
+    [
+      "G6->G5",
+      11
+    ],
+    [
+      "G5->G4",
+      9
+    ],
+    [
+      "G4->G3",
+      2
+    ]
+  ],
+  "clean_stage_counts": {
+    "S1": 165,
+    "S5": 2387,
+    "S4": 2395,
+    "S3": 4516,
+    "S6": 4296,
+    "S2": 1994
+  },
+  "clean_grade_counts": {
+    "G3": 1716,
+    "G7": 5850,
+    "G6": 3470,
+    "G5": 2360,
+    "G4": 1684,
+    "G2": 273,
+    "G1": 400
+  },
+  "caveat": "clean 版以拼写估计替代 IPA，P 维可靠性 r=0.76 低于音标版，仅用于对第三方音标零依赖的发行场景；默认版精度更高。"
+}

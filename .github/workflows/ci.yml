@@ -36,7 +36,9 @@ jobs:
         run: |
           python scripts/audit_own_default_v132.py
           python scripts/audit_core_content.py
-      - name: License audit (v1.32)
+          python scripts/verify_provenance_v133.py
+          python scripts/ai_editorial_review_v133.py
+      - name: License audit (v1.33)
         run: python -m cijie license-audit data/cijie_lexicon.tsv --json > license_audit.json
       - name: Nested cross-validation + repeated smoke check
         run: |

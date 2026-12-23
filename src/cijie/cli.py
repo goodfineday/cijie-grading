@@ -122,13 +122,7 @@ def _optional_str(value: Any) -> Optional[str]:
 
 
 def _get_wordfreq_fn():
-    try:
-        from wordfreq import zipf_frequency
-    except Exception as exc:  # pragma: no cover
-        raise RuntimeError(
-            "未检测到 wordfreq，无法使用 --use-wordfreq；可先执行 `pip install wordfreq`"
-        ) from exc
-    return lambda w: zipf_frequency(w, "en")
+    raise RuntimeError("v1.33 起已移除 wordfreq 兼容路径；请使用默认自有词频画像。")
 
 
 def _read_table(path: Path, encoding: str) -> Tuple[List[Dict[str, str]], List[str]]:

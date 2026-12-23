@@ -8,7 +8,7 @@ Copyright (c) 2026 goodfineday (词阶 CiJie)
   使用与改编，须保留署名与声明；禁止搬用教材/词典/第三方题库内容作为衍生输入）。
 
 一、默认词库的词频与内容（完全自有计算）
-- zipf 列：CiJie-Original-Frequency-1.1。由本项目自写脚本统计 Project Gutenberg
+- zipf 列：CiJie-Original-Frequency-1.2。由本项目自写脚本统计 Project Gutenberg
   版权到期英文文本（977 本，文本原件未随仓库/发行包分发）与本项目原创语料得到；
   未使用 wordfreq 或任何第三方频率表，不包含第三方频率数据。
 - 原创语料：data/own_corpus/texts/ 共 35 篇（12 篇原创短文 + 23 篇原创现代说明文，
@@ -17,6 +17,8 @@ Copyright (c) 2026 goodfineday (词阶 CiJie)
   morphological_backoff / missing）。
 - word、CJI/GAI/学段/主题等标注、原创中文释义与英文例句、义项/短语、短文脚本：
   均为本项目独立撰写或计算（CiJie-Original-Content-1.0）。
+
+补充（v1.33）：完全不含第三方音标字符串的 clean-room 词库见 data/cijie_lexicon_clean.tsv（ipa 为空，P 维使用本项目拼写估计）；另已彻底删除 wordfreq 兼容路径，源码不再包含 wordfreq 导入。
 
 二、音标（IPA）列转换来源
 - CMU Pronouncing Dictionary（via eng-to-ipa 构建期转换，来源字段 cmudict_ipa /

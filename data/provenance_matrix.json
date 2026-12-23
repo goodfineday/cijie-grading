@@ -1,0 +1,62 @@
+{
+  "schema": "cijie-provenance-matrix-1.0",
+  "version": "1.33.0",
+  "copyright_holder": "goodfineday (词阶 CiJie)",
+  "assets": [
+    {
+      "asset": "算法与软件代码",
+      "paths": ["src/", "scripts/", "tests/"],
+      "origin": "本项目独立开发",
+      "license": "MIT (LICENSE)",
+      "third_party_input": "无（运行时仅标准库与项目自有数据）"
+    },
+    {
+      "asset": "词库 CJI/GAI 评分与学段标注",
+      "paths": ["data/cijie_lexicon.tsv", "data/cijie_lexicon_clean.tsv"],
+      "origin": "本项目 CGF-1.4 / GAI-1.2 / 自有词频画像计算",
+      "license": "CiJie-Original-Content-1.0",
+      "third_party_input": "默认版 IPA 列由构建期工具从 CMUdict(BSD)/Misaki(Apache-2.0) 转换并已在 NOTICE 声明；clean 版不含任何第三方 IPA"
+    },
+    {
+      "asset": "自有词频画像",
+      "paths": ["data/own_corpus/own_frequency_profile.tsv"],
+      "origin": "项目自写脚本统计公版英文文本聚合计数（原件未分发）+ 35 篇原创语料",
+      "license": "CiJie-Original-Content-1.0",
+      "third_party_input": "无第三方词频表；不使用 wordfreq"
+    },
+    {
+      "asset": "原创语料文本",
+      "paths": ["data/own_corpus/texts/"],
+      "origin": "本项目独立撰写（12 篇早期原创 + 23 篇现代说明文）",
+      "license": "CiJie-Original-Content-1.0",
+      "third_party_input": "无"
+    },
+    {
+      "asset": "原创核心释义与英文例句",
+      "paths": ["data/cijie_core_content.tsv"],
+      "origin": "本项目独立撰写",
+      "license": "CiJie-Original-Content-1.0",
+      "third_party_input": "无"
+    },
+    {
+      "asset": "原创义项与短语",
+      "paths": ["data/cijie_senses_phrases.tsv"],
+      "origin": "本项目独立撰写",
+      "license": "CiJie-Original-Content-1.0",
+      "third_party_input": "无"
+    },
+    {
+      "asset": "文档与规范",
+      "paths": ["README.md", "docs/", "reports/"],
+      "origin": "本项目独立撰写",
+      "license": "CiJie-Original-Content-1.0",
+      "third_party_input": "外部学术效标 Wang & Chen (2020) 仅作统计引用，不复制其词表"
+    }
+  ],
+  "build_time_only_dependencies": [
+    {"name": "eng-to-ipa / CMUdict", "license": "BSD-style / CMUdict notice", "distribution": "仅转换后的 IPA 字符串进入默认词库，NOTICE 保留声明"},
+    {"name": "Misaki English lexicon", "license": "Apache-2.0", "distribution": "仅转换后的 IPA 字符串进入默认词库，原词典未分发"},
+    {"name": "clean-room 版", "license": "无第三方 IPA", "distribution": "data/cijie_lexicon_clean.tsv 的 ipa 列为空，P 维度使用拼写估计"}
+  ],
+  "prohibited_inputs": ["wordfreq", "教材词表/目录/课文", "第三方词典释义或例句", "MIT FrequencyWords"]
+}

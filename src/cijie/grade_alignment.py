@@ -17,6 +17,7 @@ v1.18 起：
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
@@ -226,6 +227,28 @@ def difficulty_level(gai: float) -> int:
         if gai < cut:
             return idx
     return 7
+
+
+def _normal_cdf(x: float) -> float:
+    return 0.5 * (1.0 + math.erf(x / math.sqrt(2.0)))
+
+
+def gai_level_posterior(gai: float, sigma: float = 2.0) -> Dict[str, float]:
+    """GAI 软归属：把点估计 GAI 视作带测量噪声 N(gai, sigma^2) 的连续量，
+    返回 L1–L7 各绝对难度层的概率（和为 1）。用于选词/组卷时表达边界不确定性，
+    不做“伪精确”的硬切段。默认 sigma=2.0 对应诊断报告中单切点 ±2 的边界带。
+    """
+    if sigma <= 0:
+        lv = difficulty_level(float(gai))
+        return {f"L{i}": (1.0 if i == lv else 0.0) for i in range(1, 8)}
+    cuts = [float("-inf"), *LEVEL_CUTS, float("inf")]
+    raw = [_normal_cdf((cuts[idx + 1] - gai) / sigma) - _normal_cdf((cuts[idx] - gai) / sigma) for idx in range(7)]
+    raw = [max(0.0, x) for x in raw]
+    total = sum(raw) or 1.0
+    probs = {f"L{idx + 1}": round(x / total, 6) for idx, x in enumerate(raw)}
+    # 消除舍入误差，保证非负且和为 1
+    probs["L7"] = round(max(0.0, 1.0 - sum(v for k, v in probs.items() if k != "L7")), 6)
+    return probs
 
 
 def content_band_floor(flag: str) -> int:

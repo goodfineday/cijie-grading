@@ -1,0 +1,209 @@
+{
+  "review_mode": "synthetic_ai_editorial_review_v1.33",
+  "human_review": false,
+  "modifies_review_status": false,
+  "core_checked": 8973,
+  "core_issues": 0,
+  "core_issue_samples": [],
+  "senses_phrases_checked": 545,
+  "senses_phrases_issues": 33,
+  "senses_phrases_issue_samples": [
+    {
+      "id": "get on",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "wake up",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "come across",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "bring out",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "come down",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "come off",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "come round",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "come through",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "come to",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "draw back",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "draw on",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "fall apart",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "fall down",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "fall out",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "get across",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "get away",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "get into",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "get out",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "get through",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "give away",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "give off",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "give out",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "go away",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "go down",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "go off",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "go out",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "go up",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "hold back",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "run away",
+      "flags": [
+        "word_not_in_example"
+      ]
+    },
+    {
+      "id": "run over",
+      "flags": [
+        "word_not_in_example"
+      ]
+    }
+  ],
+  "gai_posterior": {
+    "sigma": 2.0,
+    "n": 15753,
+    "mean_entropy_nats": 0.3422,
+    "p50_entropy_nats": 0.3899,
+    "low_certainty_lt_0_8": 5583,
+    "low_certainty_ratio": 0.3544,
+    "level_cuts": [
+      32.0,
+      37.0,
+      43.5,
+      50.0,
+      57.0,
+      68.0
+    ]
+  },
+  "caveat": "规则化 AI 预审只做形式与一致性检查，不能替代真人/教师逐条审读，也不构成任何官方审定。"
+}

@@ -135,15 +135,7 @@ def main() -> int:
     syllable_blank = [r["word"] for r in rows if not r.get("syllable_count", "").strip()]
     phoneme_blank = [r["word"] for r in rows if not r.get("phoneme_count", "").strip()]
 
-    frequency = {}
-    try:
-        from wordfreq import top_n_list  # type: ignore
-
-        top = top_n_list("en", 10000)
-        for limit in (5000, 10000):
-            frequency[f"top_{limit}"] = _coverage(lex, top, limit)
-    except Exception as exc:  # pragma: no cover
-        frequency = {"available": False, "error": str(exc)}
+    frequency = {"available": False, "error": "removed in v1.33: wordfreq compatibility path deleted"}
 
     report = {
         "schema": "CJ-DEEP-AUDIT-1.0",

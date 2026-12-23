@@ -1,0 +1,46 @@
+{
+  "version": "1.33.0",
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "default_zipf_sources",
+      "ok": true,
+      "detail": "{'own_profile': 14743, 'fallback_1': 262, 'own_morph_backoff': 526, 'own_modern_supplement': 222}"
+    },
+    {
+      "name": "default_ipa_sources_declared",
+      "ok": true,
+      "detail": "{'cmudict_ipa': 14609, 'misaki_lexicon_ipa': 1055, 'cijie_morph_ipa': 43, 'cmudict_spelling_variant': 37, 'cijie_rule_ipa': 9}"
+    },
+    {
+      "name": "default_ipa_coverage",
+      "ok": true,
+      "detail": "15753 rows"
+    },
+    {
+      "name": "clean_room_no_external_ipa",
+      "ok": true,
+      "detail": "15753 rows"
+    },
+    {
+      "name": "clean_room_same_wordset",
+      "ok": true,
+      "detail": "15753 vs 15753"
+    },
+    {
+      "name": "own_corpus_manifest_matches_files",
+      "ok": true,
+      "detail": "manifest=35 files=35"
+    },
+    {
+      "name": "no_wordfreq_runtime_import",
+      "ok": true,
+      "detail": "clean"
+    },
+    {
+      "name": "provenance_matrix_present",
+      "ok": true,
+      "detail": "F:\\词汇分级\\data\\provenance_matrix.json"
+    }
+  ]
+}

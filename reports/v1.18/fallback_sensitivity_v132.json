@@ -182,89 +182,89 @@
     },
     "own_morph_backoff": {
       "n": 526,
-      "median_abs_delta_cji": 11.55,
-      "max_abs_delta_cji": 26.1,
-      "stage_changed_vs_zipf_1": 268,
-      "stage_changed_ratio": 0.5095,
+      "median_abs_delta_cji": 6.8,
+      "max_abs_delta_cji": 15.4,
+      "stage_changed_vs_zipf_1": 154,
+      "stage_changed_ratio": 0.2928,
       "examples": [
         {
           "word": "absorbance",
-          "zipf": 2.72,
-          "cji_actual": 78.1,
+          "zipf": 1.86,
+          "cji_actual": 81.1,
           "cji_if_zipf_1": 87.0,
           "stage_actual": "S6",
           "stage_if_zipf_1": "S6"
         },
         {
           "word": "absurdist",
-          "zipf": 3.5,
-          "cji_actual": 74.8,
+          "zipf": 2.25,
+          "cji_actual": 78.9,
           "cji_if_zipf_1": 86.2,
           "stage_actual": "S6",
           "stage_if_zipf_1": "S6"
         },
         {
           "word": "acidic",
-          "zipf": 3.35,
-          "cji_actual": 59.5,
+          "zipf": 2.17,
+          "cji_actual": 65.5,
           "cji_if_zipf_1": 73.6,
-          "stage_actual": "S4",
+          "stage_actual": "S5",
           "stage_if_zipf_1": "S6"
         },
         {
           "word": "angelfish",
-          "zipf": 4.31,
-          "cji_actual": 50.8,
-          "cji_if_zipf_1": 69.3,
-          "stage_actual": "S3",
-          "stage_if_zipf_1": "S5"
+          "zipf": 2.66,
+          "cji_actual": 70.5,
+          "cji_if_zipf_1": 81.2,
+          "stage_actual": "S5",
+          "stage_if_zipf_1": "S6"
         },
         {
           "word": "antiaircraft",
-          "zipf": 2.98,
-          "cji_actual": 78.8,
+          "zipf": 1.99,
+          "cji_actual": 82.1,
           "cji_if_zipf_1": 85.4,
           "stage_actual": "S6",
           "stage_if_zipf_1": "S6"
         },
         {
           "word": "antifreeze",
-          "zipf": 3.26,
-          "cji_actual": 72.4,
+          "zipf": 2.13,
+          "cji_actual": 76.2,
           "cji_if_zipf_1": 82.7,
-          "stage_actual": "S5",
+          "stage_actual": "S6",
           "stage_if_zipf_1": "S6"
         },
         {
           "word": "antihero",
-          "zipf": 4.13,
-          "cji_actual": 45.9,
+          "zipf": 2.57,
+          "cji_actual": 55.5,
           "cji_if_zipf_1": 66.3,
           "stage_actual": "S3",
           "stage_if_zipf_1": "S5"
         },
         {
           "word": "antimatter",
-          "zipf": 4.99,
-          "cji_actual": 54.6,
-          "cji_if_zipf_1": 71.9,
-          "stage_actual": "S3",
-          "stage_if_zipf_1": "S5"
+          "zipf": 3.0,
+          "cji_actual": 73.2,
+          "cji_if_zipf_1": 83.9,
+          "stage_actual": "S6",
+          "stage_if_zipf_1": "S6"
         },
         {
           "word": "antisense",
-          "zipf": 4.67,
-          "cji_actual": 53.2,
-          "cji_if_zipf_1": 72.9,
-          "stage_actual": "S3",
+          "zipf": 2.83,
+          "cji_actual": 72.1,
+          "cji_if_zipf_1": 82.3,
+          "stage_actual": "S5",
           "stage_if_zipf_1": "S6"
         },
         {
           "word": "antitank",
-          "zipf": 3.66,
-          "cji_actual": 54.4,
+          "zipf": 2.33,
+          "cji_actual": 63.6,
           "cji_if_zipf_1": 72.8,
-          "stage_actual": "S3",
+          "stage_actual": "S4",
           "stage_if_zipf_1": "S6"
         }
       ]

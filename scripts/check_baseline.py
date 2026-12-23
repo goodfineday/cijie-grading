@@ -50,7 +50,7 @@ def main() -> int:
     probe = evaluate_anchor(_find_lexicon("anchor_lexicon.tsv"), use_wordfreq=None, auto_annotate=False)
     c.check(
         "frequency/default_is_own_profile",
-        probe["frequency_source"] == "cijie-original-frequency-1.1",
+        probe["frequency_source"] == "cijie-original-frequency-1.2",
         str(probe["frequency_source"]),
     )
     c.check("frequency/wordfreq_not_used", probe["wordfreq_used"] is False, str(probe["wordfreq_used"]))

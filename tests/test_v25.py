@@ -16,7 +16,7 @@ LEX = ROOT / "data" / "cijie_lexicon.tsv"
 
 class V122Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.32.0")
+        self.assertEqual(cijie.__version__, "1.33.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_entry_structure_basic(self):
@@ -56,8 +56,8 @@ class V122Test(unittest.TestCase):
             self.assertIn(col, rows[0])
         g4 = [r for r in rows if r["grade_band"] == "G4"]
         g5 = [r for r in rows if r["grade_band"] == "G5"]
-        self.assertEqual(len(g4), 1773)
-        self.assertEqual(len(g5), 2453)
+        self.assertEqual(len(g4), 1728)
+        self.assertEqual(len(g5), 2378)
         from cijie.core_content import CORE_BY_WORD
         self.assertGreaterEqual(sum(1 for r in g4 if r["word"] in CORE_BY_WORD) / len(g4), 0.94)  # v1.32 学段迁移后 94.75%
         self.assertGreaterEqual(sum(1 for r in g5 if r["word"] in CORE_BY_WORD), 2000)

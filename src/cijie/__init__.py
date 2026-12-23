@@ -13,14 +13,14 @@ v1.25 G5 补至 100%，G6/G7 各扩至 500 条，核心原创内容达 8,193 条
 v1.26 原创语料扩展包落地 12 篇原创短文（1,405 词，manifest 12/12 合规），真人研究工具箱完成 AI 模拟端到端演练，G6/G7 学科主题迷你包各 +20 条，核心原创内容达 8,233 条；v1.27 G6/G7 各再 +40 条，核心内容达 8,313 条；分析器支持 3+ 评分者与 Bootstrap CI，新增干净词频替换敏感性实验（未采用）；v1.28 新增 MIT FrequencyWords 干净词频 profile（覆盖 99.87%、外部 L2 AoA 0.5214），v1.30 起默认词频切换为自建公版+原创语料词频画像 CiJie-Original-Frequency-1.0，库内评测/构建不再依赖 wordfreq；v1.31 补 NOTICE 与发行包声明、逐词 zipf_source 透明列、学段迁移对照表、公版语料复现脚本，原创核心内容扩至 8,435 条、义项 132 条、短语 200 条；v1.32 将自有词频升级为 CiJie-Original-Frequency-1.1（新增 23 篇原创现代语料、保守形态回退与证据/置信分层字段 frequency_evidence、zipf_confidence），新增 GAI 边界余量 gai_margin，核心原创内容扩至 8,855 条、义项 236 条、短语 309 条，并新增风险分层审校队列与稳定数据契约导出。
 """
 
-__version__ = "1.32.0"
+__version__ = "1.33.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
 from .ai_validation import run_ai_validation
 from .core_content import CORE_ENTRIES, core_for_word
 from .feedback import analyze_feedback, write_feedback_report
-from .grade_alignment import compute_gai, enrich_rows, grade_summary
+from .grade_alignment import compute_gai, enrich_rows, gai_level_posterior, grade_summary
 from .lemmatize import candidate_lemmas, lemma_form
 from .materials import generate_word_cards, generate_worksheet, validate_materials, write_materials
 from .provenance import CONTENT_LICENSE, audit_lexicon
@@ -33,6 +33,7 @@ from .scoring import (
     score_word,
 )
 from .stages import STAGES, stage_for
+from .study_plan import build_study_plan, select_plan_words
 from .text_profile import profile_text
 from .word_family import inflect_forms
 
@@ -51,6 +52,9 @@ __all__ = [
     "compute_gai",
     "enrich_rows",
     "grade_summary",
+    "gai_level_posterior",
+    "build_study_plan",
+    "select_plan_words",
     "generate_word_cards",
     "generate_worksheet",
     "validate_materials",

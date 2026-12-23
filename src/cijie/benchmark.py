@@ -16,44 +16,29 @@ STAGE_CODES = ("S1", "S2", "S3", "S4", "S5", "S6")
 
 
 def wordfreq_available() -> bool:
-    try:
-        import wordfreq  # noqa: F401
-
-        return True
-    except Exception:
-        return False
+    # v1.33 起彻底移除 wordfreq 兼容路径，默认与唯一词频来源为自有画像。
+    return False
 
 
 def wordfreq_version() -> Optional[str]:
-    try:
-        from importlib import metadata
-
-        return metadata.version("wordfreq")
-    except Exception:
-        return None
+    return None
 
 
 def _zipf_provider():
-    try:
-        from wordfreq import zipf_frequency
-    except Exception as exc:  # pragma: no cover - 环境相关
-        raise RuntimeError(
-            "未安装 wordfreq。可运行 `pip install wordfreq`，或不加 --use-wordfreq 使用降级模式。"
-        ) from exc
-    return lambda word: zipf_frequency(word, "en")
+    raise RuntimeError("v1.33 起已移除 wordfreq 兼容路径；请使用默认自有词频画像。")
 
 
 def _resolve_zipf_provider(use_wordfreq: Optional[bool]):
     """解析词频来源。
 
-    None  → 默认使用随包词库的自有词频画像（CiJie-Original-Frequency-1.1）
-    True  → 显式启用可选 wordfreq 兼容路径（未安装则报错）
+    None  → 默认使用随包词库的自有词频画像（CiJie-Original-Frequency-1.2）
+    True  → 已移除，显式报错
     False → 不使用词频（无 F 维度）
     """
     if use_wordfreq is None:
         return own_zipf_provider(), OWN_FREQUENCY_PROFILE.lower()
     if use_wordfreq:
-        return _zipf_provider(), "wordfreq"
+        raise RuntimeError("v1.33 起已移除 wordfreq 兼容路径；请使用默认自有词频画像。")
     return None, "none"
 
 

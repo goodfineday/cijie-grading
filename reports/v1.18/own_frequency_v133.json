@@ -1,0 +1,284 @@
+{
+  "framework": "CiJie-Original-Frequency-1.2",
+  "uses_wordfreq": false,
+  "uses_third_party_frequency_table": false,
+  "base": {
+    "path": "data\\own_corpus\\own_pd_zipf_v129.tsv",
+    "tokens": 257867523,
+    "types": 218891
+  },
+  "modern_original_supplement": {
+    "docs": 23,
+    "tokens": 2835,
+    "types": 1353,
+    "license": "ORIGINAL（本项目独立撰写，见 data/own_corpus/manifest.tsv）"
+  },
+  "corpus": {
+    "total_tokens": 257870358,
+    "n_types": 219658
+  },
+  "lexicon": {
+    "total": 15753,
+    "covered": 15491,
+    "coverage_ratio": 0.9834,
+    "source_counts": {
+      "own_profile": 14743,
+      "own_morph_backoff": 526,
+      "own_modern_supplement": 222
+    },
+    "unresolved": 262
+  },
+  "morph_backoff": {
+    "shrinkage": 0.5,
+    "added": 526,
+    "rule_count": 116,
+    "samples": [
+      {
+        "word": "absorbance",
+        "base": "absorb",
+        "rule": "suffix:ance",
+        "zipf": 1.8592
+      },
+      {
+        "word": "absurdist",
+        "base": "absurd",
+        "rule": "suffix:ist",
+        "zipf": 2.2511
+      },
+      {
+        "word": "acidic",
+        "base": "acid",
+        "rule": "suffix:ic",
+        "zipf": 2.1739
+      },
+      {
+        "word": "angelfish",
+        "base": "fish",
+        "rule": "compound:angel+fish",
+        "zipf": 2.6566
+      },
+      {
+        "word": "antiaircraft",
+        "base": "aircraft",
+        "rule": "prefix:anti",
+        "zipf": 1.9908
+      },
+      {
+        "word": "antifreeze",
+        "base": "freeze",
+        "rule": "prefix:anti",
+        "zipf": 2.128
+      },
+      {
+        "word": "antihero",
+        "base": "hero",
+        "rule": "prefix:anti",
+        "zipf": 2.5657
+      },
+      {
+        "word": "antimatter",
+        "base": "matter",
+        "rule": "prefix:anti",
+        "zipf": 2.9969
+      },
+      {
+        "word": "antisense",
+        "base": "sense",
+        "rule": "prefix:anti",
+        "zipf": 2.8325
+      },
+      {
+        "word": "antitank",
+        "base": "tank",
+        "rule": "prefix:anti",
+        "zipf": 2.3311
+      },
+      {
+        "word": "arsonist",
+        "base": "arson",
+        "rule": "suffix:ist",
+        "zipf": 1.3654
+      },
+      {
+        "word": "aspirational",
+        "base": "aspiration",
+        "rule": "suffix:al",
+        "zipf": 1.7235
+      },
+      {
+        "word": "assistive",
+        "base": "assist",
+        "rule": "suffix:ive",
+        "zipf": 2.2753
+      },
+      {
+        "word": "automaker",
+        "base": "maker",
+        "rule": "prefix:auto",
+        "zipf": 2.3133
+      },
+      {
+        "word": "autonomously",
+        "base": "autonomous",
+        "rule": "suffix:ly",
+        "zipf": 1.2724
+      },
+      {
+        "word": "autoplay",
+        "base": "play",
+        "rule": "prefix:auto",
+        "zipf": 2.9365
+      },
+      {
+        "word": "biochemistry",
+        "base": "chemistry",
+        "rule": "prefix:bio",
+        "zipf": 2.0707
+      },
+      {
+        "word": "biofuel",
+        "base": "fuel",
+        "rule": "prefix:bio",
+        "zipf": 2.2378
+      },
+      {
+        "word": "bioreactor",
+        "base": "reactor",
+        "rule": "prefix:bio",
+        "zipf": 1.0
+      },
+      {
+        "word": "bipedal",
+        "base": "biped",
+        "rule": "suffix:al",
+        "zipf": 1.4643
+      },
+      {
+        "word": "blockage",
+        "base": "block",
+        "rule": "suffix:age",
+        "zipf": 2.3485
+      },
+      {
+        "word": "boilermaker",
+        "base": "maker",
+        "rule": "compound:boiler+maker",
+        "zipf": 2.2382
+      },
+      {
+        "word": "brainstorm",
+        "base": "storm",
+        "rule": "compound:brain+storm",
+        "zipf": 2.5926
+      },
+      {
+        "word": "broadband",
+        "base": "broad",
+        "rule": "compound:broad+band",
+        "zipf": 2.5894
+      },
+      {
+        "word": "brokenness",
+        "base": "broken",
+        "rule": "suffix:ness",
+        "zipf": 2.691
+      },
+      {
+        "word": "budgetary",
+        "base": "budget",
+        "rule": "suffix:ary",
+        "zipf": 1.6901
+      },
+      {
+        "word": "cancelation",
+        "base": "cancel",
+        "rule": "suffix:ation",
+        "zipf": 1.5855
+      },
+      {
+        "word": "carbonation",
+        "base": "carbon",
+        "rule": "suffix:ation",
+        "zipf": 1.9402
+      },
+      {
+        "word": "cardinality",
+        "base": "cardinal",
+        "rule": "suffix:ity",
+        "zipf": 2.0459
+      },
+      {
+        "word": "carpal",
+        "base": "carp",
+        "rule": "suffix:al",
+        "zipf": 1.6628
+      },
+      {
+        "word": "ceasefire",
+        "base": "fire",
+        "rule": "compound:cease+fire",
+        "zipf": 2.916
+      },
+      {
+        "word": "checkpoint",
+        "base": "point",
+        "rule": "compound:check+point",
+        "zipf": 2.8426
+      },
+      {
+        "word": "classless",
+        "base": "less",
+        "rule": "compound:class+less",
+        "zipf": 2.8602
+      },
+      {
+        "word": "coauthor",
+        "base": "author",
+        "rule": "prefix:co",
+        "zipf": 2.6029
+      },
+      {
+        "word": "coking",
+        "base": "king",
+        "rule": "prefix:co",
+        "zipf": 2.9569
+      },
+      {
+        "word": "collaboratively",
+        "base": "collaborative",
+        "rule": "suffix:ly",
+        "zipf": 1.0
+      },
+      {
+        "word": "collectible",
+        "base": "collect",
+        "rule": "suffix:ible",
+        "zipf": 2.1915
+      },
+      {
+        "word": "colonialist",
+        "base": "colonial",
+        "rule": "suffix:ist",
+        "zipf": 2.0396
+      },
+      {
+        "word": "compositional",
+        "base": "composition",
+        "rule": "suffix:al",
+        "zipf": 2.1179
+      },
+      {
+        "word": "conceptualize",
+        "base": "conceptual",
+        "rule": "suffix:ize",
+        "zipf": 1.0345
+      }
+    ],
+    "caveat": "形态回退仅用于填补词表外无实测证据的弱先验（zipf = 词基 zipf − 惩罚），不应当作实测词频或与 own_profile 等价使用。"
+  },
+  "caveats": [
+    "现代原创语料规模约 3 千词元，只补充现代语域证据，不构成平衡通用语料。",
+    "词频数值为项目自行统计；公版语料文本不入库，仅保留聚合计数与来源清单。",
+    "词库 Tier 证据字段（frequency_evidence / zipf_confidence）会区分 corpus_measured / supplemental_corpus / morphological_backoff / missing。"
+  ]
+}

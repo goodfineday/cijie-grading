@@ -41,12 +41,7 @@ def _zipf_provider(use_wordfreq: Optional[bool] = None) -> Callable[[str], Optio
     if use_wordfreq is False:
         return lambda _w: None
     if use_wordfreq is True:
-        try:
-            from wordfreq import zipf_frequency  # type: ignore
-
-            return lambda w: float(zipf_frequency(w, "en"))
-        except Exception:
-            return lambda _w: None
+        raise RuntimeError("v1.33 起已移除 wordfreq 兼容路径；请使用默认自有词频画像。")
     from .frequency import own_zipf_provider
 
     return own_zipf_provider()

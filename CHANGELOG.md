@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.33.0] — 2026-12-23
+
+### 双版本词库、彻底移除 wordfreq、词频收缩先验、GAI 软概率与学习计划
+
+- **clean-room 词库**：新增 `scripts/build_clean_lexicon_v133.py` 与 `data/cijie_lexicon_clean.tsv`（15,753 词，与默认版同词表；`ipa` 全空、`ipa_source=clean_room_none`，不含任何 CMU/Misaki 派生字符串）。CJI 相关 r=0.9992、平均绝对差 0.70、阶段一致率 94.64%、学段一致率 96.96%；P 维用拼写估计（可靠性 r=0.76），作为“零第三方音标依赖”发行版，默认版仍保留高精度 IPA。
+- **wordfreq 彻底移除**：`benchmark.py` / `cli.py` / `reliability.py` / `audit_lexicon_deep.py` 中可选 `wordfreq` 导入与兼容路径全部删除；显式请求会报错。`verify_provenance_v133.py` 断言源码无 wordfreq 运行时导入。
+- **词频 1.2（收缩先验）**：`build_frequency_profile_v133.py` 对 526 个形态回退词做 50% 收缩（`1 + 0.5×(raw−1)`）；相对回退 1.0 的阶段变化 50.95%→**29.28%**（154/526），中位 |ΔCJI| 11.55→**6.80**，最大 26.1→15.4。重建后学段：G1 400 / G2 273 / G3 1,783 / G4 1,728 / G5 2,378 / G6 3,445 / G7 5,746；CJI 均值 60.09。
+- **GAI 软概率**：`grade_alignment.gai_level_posterior(gai, sigma=2.0)` 输出 L1–L7 概率（非负、和为 1）；GAI 边界诊断更新：±2 内 5,950 词（37.8%）、±1 内 2,967 词（18.8%）；软概率低确定（max p<0.8）5,583 词（35.4%）。
+- **原创内容**：新增 `core_content_v133.py`（119 条）→ 核心释义例句 **8,973 条**（覆盖率 56.96%；G3 缺 3 / G4 缺 48 / G5 缺 227 / G6 缺 1,921 / G7 缺 4,581）；修正 `euphoria` 释义缺失；`audit_core_content.py` 0 问题，`ai_editorial_review_v133.py` 核心内容 0 问题（规则化 synthetic，非真人）。
+- **学习计划**：新增 `cijie.study_plan`（`build_study_plan` / `select_plan_words`）与 `export_study_plan_v133.py`，原创 1/3/7/14/30 天间隔排程；G5 30 天×20 示例计划 600 新词、1,900 次复习事件。
+- **治理与契约**：新增 `data/provenance_matrix.json`、`scripts/verify_provenance_v133.py`（8 项 PASS）、`docs/IP_REGISTRATION_PACK_v1.33.md`、`docs/COMPLIANCE_AND_CONTENT_v1.33.md`；数据契约升级 `cijie-data-contract-1.1`（新增 `lexicon_clean.jsonl` 与 `gai_level_posterior` 字段）；CI 增加来源与复审步骤；新增 `tests/test_v36.py`（8 项），全量 **250 项测试通过**。
+- **诚实边界**：526 个形态回退词仍是弱先验、262 个 missing 仍占位；现代原创语料仅 23 篇；核心内容 G6/G7 覆盖仍低；GAI 边界密集；clean-room 版精度略低；外部效标仅 1 个；AI 模拟非真人；未做律师复核/软著/商标；不能绝对保证“零法律风险”。
+
 ## [1.32.0] — 2026-12-23
 
 ### 证据分层、现代原创语料、内容扩容、GAI 余量与数据契约
