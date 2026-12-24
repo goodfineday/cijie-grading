@@ -81,8 +81,8 @@ SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
     "junior_core": {"label": "初中核心（累计约 1,800）", "target": 1800, "max_band": "G4", "exclude_flags": {"high", "medium"}},
     "senior_basic": {"label": "高中基础（累计约 3,000）", "target": 3000, "max_band": "G6", "exclude_flags": {"high"}},
     "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G6", "exclude_flags": {"high"}},
-    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G6", "exclude_flags": set()},
-    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "exclude_flags": set()},
+    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G6", "exclude_flags": {"high", "medium"}},
+    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "exclude_flags": {"high", "medium"}},
 }
 
 # v1.37 证据地板：仅在 53 篇原创现代语料中出现 1 次左右、经强收缩的补充词
@@ -403,10 +403,14 @@ def assign_grade_bands(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] 
         buckets[GRADE_BANDS[band_idx - 1].code].append(i)
     for code in ("G3", "G4", "G5", "G6", "G7"):
         items = buckets[code]
+        # v1.38：同一学段内按「先非敏感、再 level、再 GAI 从易到难」排序，
+        # 使 grade_rank=1 表示该学段内最应先学的词；同时把因内容地板被
+        # 强制留在地板带的敏感词排到同带末尾，避免学段预设优先选到它们。
         items.sort(
             key=lambda i: (
+                1 if str(work[i].get("content_flag", "none")).strip().lower() in ("high", "medium") else 0,
                 difficulty_level(_float(work[i].get("gai"), 100.0) or 100.0),
-                -float(work[i].get("gai", 100.0)),
+                float(work[i].get("gai", 100.0) or 100.0),
                 -(_float(work[i].get("zipf"), 0.0) or 0.0),
                 str(work[i].get("word", "")),
             )

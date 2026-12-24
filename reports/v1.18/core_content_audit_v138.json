@@ -1,0 +1,509 @@
+{
+  "n_entries": 9511,
+  "n_unique": 9511,
+  "grade_counts": {
+    "G1": 400,
+    "G2": 400,
+    "G3": 1689,
+    "G4": 1712,
+    "G5": 2360,
+    "G6": 1664,
+    "G7": 1286
+  },
+  "issue_counts": {},
+  "issues": [],
+  "review_notes": [
+    {
+      "word": "attack",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "beer",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "beer",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "battle",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "war",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "war",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "fight",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "fight",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "hate",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "blood",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "blood",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gun",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "gun",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "fear",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gay",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "crime",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "criminal",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "injury",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "mad",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "illegal",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "smoke",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "threat",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "pregnant",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gang",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "knife",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "insane",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "fighter",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "bloody",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "wound",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "casino",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "lesbian",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "torture",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "riot",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "poison",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "god",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "death",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "death",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "sex",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "sex",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "shot",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "dead",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "dead",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "hell",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "kill",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "kill",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "die",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "die",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "cancer",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "drug",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "drug",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "murder",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "murder",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "sexual",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "prison",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "prison",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "violence",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "violence",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "wine",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "wine",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "shoot",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "abuse",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "alcohol",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "alcohol",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "drunk",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "bomb",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "bomb",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "pistol",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "thief",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gamble",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "weapon",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "assault",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "naked",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "breast",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "pregnancy",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "slave",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "slavery",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "prisoner",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "tobacco",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "tobacco",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "rifle",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "deadly",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "cocaine",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "heroin",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "massacre",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "bomber",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "murderer",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "overdose",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "smoker",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "gunner",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "injure",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "terrorist",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "gambler",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "illegally",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "madder",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "addiction",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
+    },
+    {
+      "word": "cigarette",
+      "type": "headword_is_sensitive",
+      "detail": "例句仅提及词头本身，需按内容标记过滤"
+    },
+    {
+      "word": "cigarette",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "intercourse",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    }
+  ],
+  "ok": true,
+  "note": "检查词头出现、冠词搭配、敏感词示例、重复/空字段；flagged_headword_in_core 仅作提示，需按内容标记过滤；不替代真人语义审校。"
+}

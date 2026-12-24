@@ -1,0 +1,551 @@
+{
+  "framework": "CiJie Curriculum Alignment Report v1.38 (original alignment, not an official curriculum word list)",
+  "note": "累计目标是本项目原创可配置预设，用于近似对标中国英语学习常见阶段词汇量；不复制任何官方课标、教材目录或词表，也不宣称与课标完全一致。",
+  "grade_counts": {
+    "G3": 1689,
+    "G7": 5494,
+    "G6": 3699,
+    "G5": 2359,
+    "G4": 1712,
+    "G2": 400,
+    "G1": 400
+  },
+  "child_pool": {
+    "tier_counts": {
+      "3": 643,
+      "2": 281,
+      "0": 246,
+      "1": 273
+    },
+    "g1_plus_g2": 800
+  },
+  "presets": {
+    "primary_basic": {
+      "label": "小学基础（累计约 500）",
+      "target": 500,
+      "max_band": "G3",
+      "exclude_flags": [
+        "high",
+        "medium"
+      ],
+      "selected": 500,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 100
+      },
+      "content_flag_counts": {
+        "none": 500
+      },
+      "stage_counts": {
+        "S1": 92,
+        "S2": 307,
+        "S3": 83,
+        "S4": 12,
+        "S5": 6
+      },
+      "pos_top10": {
+        "noun": 296,
+        "verb": 86,
+        "adj": 85,
+        "num": 21,
+        "adv": 4,
+        "interj": 3,
+        "aux": 2,
+        "pron": 1,
+        "det": 1,
+        "modal": 1
+      },
+      "theme_top10": {
+        "general": 207,
+        "food": 43,
+        "animals": 33,
+        "time": 29,
+        "nature": 23,
+        "body": 23,
+        "school": 23,
+        "family": 18,
+        "clothing": 15,
+        "travel": 13
+      },
+      "core_covered": 500,
+      "core_coverage": 1.0,
+      "cji_mean": 36.14,
+      "gai_mean": 36.29,
+      "zipf_mean": 4.79
+    },
+    "primary_core": {
+      "label": "小学核心（累计约 800）",
+      "target": 800,
+      "max_band": "G3",
+      "exclude_flags": [
+        "high",
+        "medium"
+      ],
+      "selected": 800,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400
+      },
+      "content_flag_counts": {
+        "none": 800
+      },
+      "stage_counts": {
+        "S1": 120,
+        "S2": 475,
+        "S3": 176,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "pos_top10": {
+        "noun": 569,
+        "adj": 96,
+        "verb": 91,
+        "num": 22,
+        "prep": 7,
+        "adv": 6,
+        "interj": 3,
+        "aux": 2,
+        "det": 2,
+        "pron": 1
+      },
+      "theme_top10": {
+        "general": 286,
+        "food": 77,
+        "nature": 51,
+        "animals": 40,
+        "time": 37,
+        "arts": 34,
+        "sports": 32,
+        "body": 30,
+        "housing": 29,
+        "family": 24
+      },
+      "core_covered": 800,
+      "core_coverage": 1.0,
+      "cji_mean": 37.23,
+      "gai_mean": 37.36,
+      "zipf_mean": 4.66
+    },
+    "junior_basic": {
+      "label": "初中基础（累计约 1,600）",
+      "target": 1600,
+      "max_band": "G4",
+      "exclude_flags": [
+        "high",
+        "medium"
+      ],
+      "selected": 1600,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 800
+      },
+      "content_flag_counts": {
+        "none": 1600
+      },
+      "stage_counts": {
+        "S1": 195,
+        "S2": 1200,
+        "S3": 176,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "pos_top10": {
+        "noun": 1178,
+        "adj": 148,
+        "verb": 109,
+        "num": 27,
+        "prep": 27,
+        "adv": 26,
+        "pron": 24,
+        "det": 18,
+        "aux": 13,
+        "conj": 13
+      },
+      "theme_top10": {
+        "general": 907,
+        "food": 77,
+        "nature": 51,
+        "animals": 42,
+        "body": 40,
+        "time": 39,
+        "arts": 35,
+        "sports": 32,
+        "school": 32,
+        "housing": 30
+      },
+      "core_covered": 1600,
+      "core_coverage": 1.0,
+      "cji_mean": 35.14,
+      "gai_mean": 34.99,
+      "zipf_mean": 4.81
+    },
+    "junior_core": {
+      "label": "初中核心（累计约 1,800）",
+      "target": 1800,
+      "max_band": "G4",
+      "exclude_flags": [
+        "high",
+        "medium"
+      ],
+      "selected": 1800,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1000
+      },
+      "content_flag_counts": {
+        "none": 1800
+      },
+      "stage_counts": {
+        "S1": 195,
+        "S2": 1400,
+        "S3": 176,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "pos_top10": {
+        "noun": 1312,
+        "adj": 175,
+        "verb": 125,
+        "adv": 34,
+        "prep": 33,
+        "pron": 29,
+        "num": 28,
+        "det": 19,
+        "conj": 14,
+        "aux": 13
+      },
+      "theme_top10": {
+        "general": 1048,
+        "food": 78,
+        "nature": 52,
+        "animals": 42,
+        "body": 41,
+        "time": 40,
+        "arts": 36,
+        "school": 34,
+        "sports": 33,
+        "housing": 31
+      },
+      "core_covered": 1800,
+      "core_coverage": 1.0,
+      "cji_mean": 35.37,
+      "gai_mean": 35.23,
+      "zipf_mean": 4.8
+    },
+    "senior_basic": {
+      "label": "高中基础（累计约 3,000）",
+      "target": 3000,
+      "max_band": "G6",
+      "exclude_flags": [
+        "high"
+      ],
+      "selected": 3000,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1689,
+        "G4": 511
+      },
+      "content_flag_counts": {
+        "none": 3000
+      },
+      "stage_counts": {
+        "S1": 195,
+        "S2": 2063,
+        "S3": 713,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "pos_top10": {
+        "noun": 2202,
+        "adj": 276,
+        "verb": 250,
+        "adv": 78,
+        "prep": 50,
+        "pron": 41,
+        "num": 32,
+        "det": 23,
+        "conj": 16,
+        "aux": 13
+      },
+      "theme_top10": {
+        "general": 1951,
+        "food": 79,
+        "body": 61,
+        "nature": 54,
+        "school": 49,
+        "emotions": 49,
+        "geography": 45,
+        "animals": 44,
+        "travel": 44,
+        "time": 41
+      },
+      "core_covered": 3000,
+      "core_coverage": 1.0,
+      "cji_mean": 37.88,
+      "gai_mean": 38.17,
+      "zipf_mean": 4.59
+    },
+    "senior_core": {
+      "label": "高中核心（累计约 3,500）",
+      "target": 3500,
+      "max_band": "G6",
+      "exclude_flags": [
+        "high"
+      ],
+      "selected": 3500,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1689,
+        "G4": 1011
+      },
+      "content_flag_counts": {
+        "none": 3500
+      },
+      "stage_counts": {
+        "S1": 195,
+        "S2": 2063,
+        "S3": 1213,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "pos_top10": {
+        "noun": 2640,
+        "adj": 292,
+        "verb": 260,
+        "adv": 103,
+        "prep": 52,
+        "pron": 43,
+        "num": 37,
+        "det": 23,
+        "conj": 17,
+        "aux": 13
+      },
+      "theme_top10": {
+        "general": 2358,
+        "food": 80,
+        "body": 66,
+        "nature": 55,
+        "emotions": 55,
+        "school": 52,
+        "geography": 47,
+        "animals": 45,
+        "travel": 45,
+        "time": 41
+      },
+      "core_covered": 3500,
+      "core_coverage": 1.0,
+      "cji_mean": 38.94,
+      "gai_mean": 39.34,
+      "zipf_mean": 4.48
+    },
+    "cet4_core": {
+      "label": "CET4 核心（累计约 4,500）",
+      "target": 4500,
+      "max_band": "G6",
+      "exclude_flags": [
+        "high",
+        "medium"
+      ],
+      "selected": 4500,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1689,
+        "G4": 1685,
+        "G5": 326
+      },
+      "content_flag_counts": {
+        "none": 4500
+      },
+      "stage_counts": {
+        "S1": 195,
+        "S2": 2063,
+        "S3": 2213,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "pos_top10": {
+        "noun": 3481,
+        "adj": 387,
+        "verb": 291,
+        "adv": 122,
+        "prep": 54,
+        "pron": 49,
+        "num": 41,
+        "det": 23,
+        "conj": 19,
+        "aux": 13
+      },
+      "theme_top10": {
+        "general": 3193,
+        "food": 84,
+        "body": 77,
+        "emotions": 65,
+        "nature": 62,
+        "school": 57,
+        "geography": 53,
+        "travel": 50,
+        "arts": 47,
+        "time": 46
+      },
+      "core_covered": 4500,
+      "core_coverage": 1.0,
+      "cji_mean": 40.98,
+      "gai_mean": 41.56,
+      "zipf_mean": 4.3
+    },
+    "cet6_core": {
+      "label": "CET6 核心（累计约 6,000）",
+      "target": 6000,
+      "max_band": "G7",
+      "exclude_flags": [
+        "high",
+        "medium"
+      ],
+      "selected": 6000,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1689,
+        "G4": 1685,
+        "G5": 1826
+      },
+      "content_flag_counts": {
+        "none": 6000
+      },
+      "stage_counts": {
+        "S1": 195,
+        "S2": 2063,
+        "S3": 3702,
+        "S4": 25,
+        "S5": 9,
+        "S6": 6
+      },
+      "pos_top10": {
+        "noun": 4553,
+        "adj": 636,
+        "verb": 417,
+        "adv": 163,
+        "prep": 60,
+        "pron": 49,
+        "num": 42,
+        "det": 23,
+        "conj": 20,
+        "aux": 13
+      },
+      "theme_top10": {
+        "general": 4376,
+        "food": 93,
+        "body": 91,
+        "emotions": 77,
+        "nature": 71,
+        "travel": 69,
+        "school": 68,
+        "arts": 65,
+        "geography": 62,
+        "housing": 58
+      },
+      "core_covered": 6000,
+      "core_coverage": 1.0,
+      "cji_mean": 43.65,
+      "gai_mean": 44.48,
+      "zipf_mean": 4.1
+    }
+  },
+  "preset_order": [
+    "primary_basic",
+    "primary_core",
+    "junior_basic",
+    "junior_core",
+    "senior_basic",
+    "senior_core",
+    "cet4_core",
+    "cet6_core"
+  ],
+  "increments": {
+    "primary_basic->primary_core": {
+      "added": 300,
+      "added_cji_mean": 39.04,
+      "added_gai_mean": 39.14,
+      "added_core_coverage": 1.0
+    },
+    "primary_core->junior_basic": {
+      "added": 800,
+      "added_cji_mean": 33.04,
+      "added_gai_mean": 32.61,
+      "added_core_coverage": 1.0
+    },
+    "junior_basic->junior_core": {
+      "added": 200,
+      "added_cji_mean": 37.2,
+      "added_gai_mean": 37.18,
+      "added_core_coverage": 1.0
+    },
+    "junior_core->senior_basic": {
+      "added": 1200,
+      "added_cji_mean": 41.66,
+      "added_gai_mean": 42.57,
+      "added_core_coverage": 1.0
+    },
+    "senior_basic->senior_core": {
+      "added": 500,
+      "added_cji_mean": 45.26,
+      "added_gai_mean": 46.39,
+      "added_core_coverage": 1.0
+    },
+    "senior_core->cet4_core": {
+      "added": 1000,
+      "added_cji_mean": 48.12,
+      "added_gai_mean": 49.34,
+      "added_core_coverage": 1.0
+    },
+    "cet4_core->cet6_core": {
+      "added": 1500,
+      "added_cji_mean": 51.67,
+      "added_gai_mean": 53.24,
+      "added_core_coverage": 1.0
+    }
+  },
+  "checks": {
+    "all_selected_equal_target": true,
+    "difficulty_monotonic_nondecreasing": false,
+    "difficulty_monotonic_g3_to_g7": true,
+    "band_cji_means": {
+      "G1": 34.94,
+      "G2": 39.52,
+      "G3": 36.53,
+      "G4": 45.47,
+      "G5": 51.73,
+      "G6": 60.4,
+      "G7": 76.63
+    },
+    "non_monotonic_note": "G1→G2→G3 的均值梯度非严格递增：G3 吸收未进入儿童池的高频词/功能词（如 the、of、man 等），其均值低于 G2 的儿童池扩展词；这是儿童池保守策略的已知结构，不影响 G3–G7 的梯度。",
+    "core_coverage_by_band": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 0.4501,
+      "G7": 0.2341
+    },
+    "core_full_g1_to_g5": true,
+    "supplemental_in_g3_to_g5": 0,
+    "supplemental_words_exempt_child": [
+      "sunroom"
+    ],
+    "all_presets_core_100": true,
+    "all_presets_no_flagged": true
+  },
+  "ok": true
+}

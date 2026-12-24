@@ -2,7 +2,7 @@
   "review_mode": "synthetic_ai_editorial_review_v1.33",
   "human_review": false,
   "modifies_review_status": false,
-  "core_checked": 9292,
+  "core_checked": 9511,
   "core_issues": 0,
   "core_issue_samples": [],
   "senses_phrases_checked": 649,
@@ -192,10 +192,10 @@
   "gai_posterior": {
     "sigma": 2.0,
     "n": 15753,
-    "mean_entropy_nats": 0.3528,
+    "mean_entropy_nats": 0.3527,
     "p50_entropy_nats": 0.4065,
-    "low_certainty_lt_0_8": 5762,
-    "low_certainty_ratio": 0.3658,
+    "low_certainty_lt_0_8": 5754,
+    "low_certainty_ratio": 0.3653,
     "level_cuts": [
       32.0,
       37.0,

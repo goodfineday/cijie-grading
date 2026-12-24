@@ -2,6 +2,20 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.38.0] — 2026-12-24
+
+### G5 原创核心内容 100%、8 档预设核心覆盖 100%、同带由易到难与词性再修正
+
+- **G5 核心内容补齐 219 条**（`core_content_v138.py`）：为 219 个 G5 缺失词撰写原创中文释义与原创英文例句；核心内容合计 **9,511 条**（+219），**G1–G5 全部 100%**，总覆盖 60.38%；`audit_core_content.py` 0 问题，AI 编辑预审 9,511 条 0 问题。
+- **8 档预设全部实现核心内容 100%**：`primary_basic` 500、`primary_core` 800、`junior_basic` 1,600、`junior_core` 1,800、`senior_basic` 3,000、`senior_core` 3,500、`cet4_core` 4,500、`cet6_core` 6,000 全部达到目标词数，且每档 100% 有原创释义/例句。
+- **预设排序修正**：`assign_grade_bands()` 同带内改为「非敏感优先 → level → GAI 从易到难」，`grade_rank=1` 表示该带内最应先学的词；修复此前同带内按 GAI 从难到易截取的问题。`senior_core` 新增 G4 词由高 GAI 改为低 GAI（如 explain、laughter、damage、outfit），不再优先选 hovel 等生僻词。
+- **内容安全**：8 档预设全部排除 `high` / `medium` 内容标记词；`cet4_core` 与 `cet6_core` 的 `exclude_flags` 由空集改为 `{"high","medium"}`，预设输出 `content_flag_counts` 均为 `none`。
+- **词性再修正 15 个**（`pos_extra.py`）：accurate/adequate/delicate/desolate/desperate/fortunate/immediate/ultimate/intimate/moderate/dual/oral→adj，climate/frigate→noun，heal→verb；重建后迁移仅 6 词（climate/frigate/intimate G5→G4，heal/oral G4→G5，dual G4→G6）。
+- **学段分布**：G1 400 / G2 400 / G3 1,689 / G4 1,712 / **G5 2,359 / G6 3,699** / G7 5,494；CJI 均值 59.4，GAI 均值 60.02；clean-room CJI 均值 59.97，r=0.9991 / MAD 0.69 / 阶段一致 94.38% / 学段一致 96.95%。
+- **诊断刷新**：GAI 边界 ±1 3,054（19.39%）、±2 6,143（39.00%）、±3 8,969（56.94%）；低确定 5,754（36.53%）；provenance 8/8 PASS；G5 学习计划 30 天/每日 20 词 → 600 新词/1,900 复习事件。
+- **报告与数据契约**：`reports/v1.18/curriculum_alignment_v138.json`（ok=true）、`grade_migration_v137_to_v138.json`（changed_n=6）、`dist_data/cijie-1.38.0/`（lexicon 15,753 / clean 15,753 / core_content 9,511 / senses_phrases 649）；测试 **283 项通过**（skipped 2）。
+- **诚实边界**：G6/G7 核心内容仍为 45.01%/23.41%，未追求全量 100%；G1→G2→G3 的 CJI 均值梯度仍非严格递增（G3 吸收 the/of/man 等高频功能词）；`grade_rank` 同带由易到难是排序口径修正，未改动 CGF-1.4/GAI-1.2 公式与切点；词性修正为规则表 + 人工复核式判断，不是真人逐词标注；AI 模拟非真人；未做律师意见/软著/商标；不能绝对保证零法律风险；默认版 IPA 仍来自 CMUdict/Misaki（clean 版无 IPA）。
+
 ## [1.37.0] — 2026-12-24
 
 ### 学段证据地板、8 档课标量级预设、G1–G4 核心内容 100% 与词性修正

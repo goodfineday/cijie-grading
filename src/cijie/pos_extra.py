@@ -224,5 +224,10 @@ POS_OVERRIDES: dict[str, str] = {
     "furnish": "verb", "jeer": "verb",
     "abrade": "verb", "demote": "verb", "rehire": "verb", "resize": "verb",
     "retool": "verb", "costar": "noun", "prefab": "noun", "mynah": "noun",
+    # v1.38: 高频长词/后缀误判修正（-ate 默认动词、-al 默认名词等）
+    "accurate": "adj", "adequate": "adj", "climate": "noun", "delicate": "adj",
+    "desolate": "adj", "desperate": "adj", "fortunate": "adj", "frigate": "noun",
+    "immediate": "adj", "ultimate": "adj", "heal": "verb", "dual": "adj",
+    "oral": "adj", "intimate": "adj", "moderate": "adj",
 }
 EXTRA_POS.update(POS_OVERRIDES)

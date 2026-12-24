@@ -440,7 +440,6 @@
     "mesh",
     "possibly",
     "describe",
-    "intimate",
     "victor",
     "refer",
     "unity",
@@ -613,7 +612,8 @@
     "jersey",
     "device",
     "employee",
-    "dizzy"
+    "dizzy",
+    "knapsack"
   ],
   "schedule": [
     {
@@ -2413,7 +2413,6 @@
         "mesh",
         "possibly",
         "describe",
-        "intimate",
         "victor",
         "refer",
         "unity",
@@ -2426,7 +2425,8 @@
         "crusade",
         "cholera",
         "gunboat",
-        "indigo"
+        "indigo",
+        "pewter"
       ],
       "review": [
         "bladder",
@@ -2516,7 +2516,6 @@
     {
       "day": 23,
       "new": [
-        "pewter",
         "revere",
         "ledger",
         "weaver",
@@ -2535,7 +2534,8 @@
         "ceiling",
         "baggage",
         "factor",
-        "fling"
+        "fling",
+        "puppy"
       ],
       "review": [
         "apex",
@@ -2604,7 +2604,6 @@
         "mesh",
         "possibly",
         "describe",
-        "intimate",
         "victor",
         "refer",
         "unity",
@@ -2617,7 +2616,8 @@
         "crusade",
         "cholera",
         "gunboat",
-        "indigo"
+        "indigo",
+        "pewter"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2625,7 +2625,6 @@
     {
       "day": 24,
       "new": [
-        "puppy",
         "volley",
         "giddy",
         "particle",
@@ -2644,7 +2643,8 @@
         "locust",
         "wearer",
         "sprout",
-        "caper"
+        "caper",
+        "diver"
       ],
       "review": [
         "armchair",
@@ -2707,7 +2707,6 @@
         "wallow",
         "recur",
         "sedan",
-        "pewter",
         "revere",
         "ledger",
         "weaver",
@@ -2726,7 +2725,8 @@
         "ceiling",
         "baggage",
         "factor",
-        "fling"
+        "fling",
+        "puppy"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2734,7 +2734,6 @@
     {
       "day": 25,
       "new": [
-        "diver",
         "exam",
         "scoff",
         "ibis",
@@ -2753,7 +2752,8 @@
         "conjure",
         "cypress",
         "unwell",
-        "cornet"
+        "cornet",
+        "tripod"
       ],
       "review": [
         "loathe",
@@ -2802,7 +2802,6 @@
         "mesh",
         "possibly",
         "describe",
-        "intimate",
         "victor",
         "refer",
         "unity",
@@ -2816,7 +2815,7 @@
         "cholera",
         "gunboat",
         "indigo",
-        "puppy",
+        "pewter",
         "volley",
         "giddy",
         "particle",
@@ -2835,7 +2834,8 @@
         "locust",
         "wearer",
         "sprout",
-        "caper"
+        "caper",
+        "diver"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2843,7 +2843,6 @@
     {
       "day": 26,
       "new": [
-        "tripod",
         "biceps",
         "option",
         "stifle",
@@ -2862,7 +2861,8 @@
         "tendency",
         "engage",
         "package",
-        "malice"
+        "malice",
+        "drowsy"
       ],
       "review": [
         "rector",
@@ -2905,7 +2905,6 @@
         "scald",
         "spawn",
         "stoke",
-        "pewter",
         "revere",
         "ledger",
         "weaver",
@@ -2925,7 +2924,7 @@
         "baggage",
         "factor",
         "fling",
-        "diver",
+        "puppy",
         "exam",
         "scoff",
         "ibis",
@@ -2944,7 +2943,8 @@
         "conjure",
         "cypress",
         "unwell",
-        "cornet"
+        "cornet",
+        "tripod"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2952,7 +2952,6 @@
     {
       "day": 27,
       "new": [
-        "drowsy",
         "sticky",
         "essay",
         "repay",
@@ -2971,7 +2970,8 @@
         "canter",
         "quartz",
         "inborn",
-        "jumble"
+        "jumble",
+        "squirm"
       ],
       "review": [
         "yeast",
@@ -3014,7 +3014,6 @@
         "dewy",
         "resident",
         "nitrogen",
-        "puppy",
         "volley",
         "giddy",
         "particle",
@@ -3034,7 +3033,7 @@
         "wearer",
         "sprout",
         "caper",
-        "tripod",
+        "diver",
         "biceps",
         "option",
         "stifle",
@@ -3053,7 +3052,8 @@
         "tendency",
         "engage",
         "package",
-        "malice"
+        "malice",
+        "drowsy"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3061,7 +3061,6 @@
     {
       "day": 28,
       "new": [
-        "squirm",
         "alcove",
         "turnip",
         "billet",
@@ -3080,7 +3079,8 @@
         "medical",
         "indicate",
         "structure",
-        "click"
+        "click",
+        "occupant"
       ],
       "review": [
         "loiter",
@@ -3123,7 +3123,6 @@
         "wallow",
         "recur",
         "sedan",
-        "diver",
         "exam",
         "scoff",
         "ibis",
@@ -3143,7 +3142,7 @@
         "cypress",
         "unwell",
         "cornet",
-        "drowsy",
+        "tripod",
         "sticky",
         "essay",
         "repay",
@@ -3162,7 +3161,8 @@
         "canter",
         "quartz",
         "inborn",
-        "jumble"
+        "jumble",
+        "squirm"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3170,7 +3170,6 @@
     {
       "day": 29,
       "new": [
-        "occupant",
         "pry",
         "drunkard",
         "suitcase",
@@ -3189,7 +3188,8 @@
         "elapse",
         "marker",
         "poster",
-        "dazzle"
+        "dazzle",
+        "cuddle"
       ],
       "review": [
         "governor",
@@ -3218,7 +3218,6 @@
         "mesh",
         "possibly",
         "describe",
-        "intimate",
         "victor",
         "refer",
         "unity",
@@ -3232,7 +3231,7 @@
         "cholera",
         "gunboat",
         "indigo",
-        "tripod",
+        "pewter",
         "biceps",
         "option",
         "stifle",
@@ -3252,7 +3251,7 @@
         "engage",
         "package",
         "malice",
-        "squirm",
+        "drowsy",
         "alcove",
         "turnip",
         "billet",
@@ -3271,7 +3270,8 @@
         "medical",
         "indicate",
         "structure",
-        "click"
+        "click",
+        "occupant"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3279,7 +3279,6 @@
     {
       "day": 30,
       "new": [
-        "cuddle",
         "harass",
         "morale",
         "chili",
@@ -3298,7 +3297,8 @@
         "jersey",
         "device",
         "employee",
-        "dizzy"
+        "dizzy",
+        "knapsack"
       ],
       "review": [
         "chaste",
@@ -3321,7 +3321,6 @@
         "quarry",
         "nearby",
         "husky",
-        "pewter",
         "revere",
         "ledger",
         "weaver",
@@ -3341,7 +3340,7 @@
         "baggage",
         "factor",
         "fling",
-        "drowsy",
+        "puppy",
         "sticky",
         "essay",
         "repay",
@@ -3361,7 +3360,7 @@
         "quartz",
         "inborn",
         "jumble",
-        "occupant",
+        "squirm",
         "pry",
         "drunkard",
         "suitcase",
@@ -3380,7 +3379,8 @@
         "elapse",
         "marker",
         "poster",
-        "dazzle"
+        "dazzle",
+        "cuddle"
       ],
       "new_count": 20,
       "review_count": 80
