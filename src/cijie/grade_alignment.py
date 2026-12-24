@@ -73,16 +73,21 @@ LEVEL_LABELS = {
 
 # 学段导出预设（累计上限；不是官方课标，只是产品可配置预设）。
 # v1.37 起补充“基础档”量级（500 / 1,600 / 3,000），与“核心档”（800 / 1,800 / 3,500）
-# 一起覆盖中国英语学习常见累计词汇量区间；全部为原创可配置预设，不复制任何官方词表。
+# 一起覆盖中国英语学习常见累计词汇量区间；v1.39 新增高中必修 2,100、
+# 选择性必修 3,100、选修提高 4,200 三个课标量级参考档。全部为原创可配置预设，
+# 不复制任何官方词表；`reference` 仅说明所参考的公开累计词汇量量级。
 SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
-    "primary_basic": {"label": "小学基础（累计约 500）", "target": 500, "max_band": "G3", "exclude_flags": {"high", "medium"}},
-    "primary_core": {"label": "小学核心（累计约 800）", "target": 800, "max_band": "G3", "exclude_flags": {"high", "medium"}},
-    "junior_basic": {"label": "初中基础（累计约 1,600）", "target": 1600, "max_band": "G4", "exclude_flags": {"high", "medium"}},
-    "junior_core": {"label": "初中核心（累计约 1,800）", "target": 1800, "max_band": "G4", "exclude_flags": {"high", "medium"}},
-    "senior_basic": {"label": "高中基础（累计约 3,000）", "target": 3000, "max_band": "G6", "exclude_flags": {"high"}},
-    "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G6", "exclude_flags": {"high"}},
-    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G6", "exclude_flags": {"high", "medium"}},
-    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "exclude_flags": {"high", "medium"}},
+    "primary_basic": {"label": "小学基础（累计约 500）", "target": 500, "max_band": "G3", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级约 500 词量级"},
+    "primary_core": {"label": "小学核心（累计约 800）", "target": 800, "max_band": "G3", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级 + 100~300 拓展词量级"},
+    "junior_basic": {"label": "初中基础（累计约 1,600）", "target": 1600, "max_band": "G4", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级约 1,600 词量级"},
+    "junior_core": {"label": "初中核心（累计约 1,800）", "target": 1800, "max_band": "G4", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级+ 约 1,800 词量级"},
+    "senior_compulsory": {"label": "高中必修（累计约 2,100）", "target": 2100, "max_band": "G5", "exclude_flags": {"high", "medium"}, "reference": "高中课标必修累计约 2,100 词量级"},
+    "senior_basic": {"label": "高中基础（累计约 3,000）", "target": 3000, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "高中课标选择性必修下沿约 3,000 词量级"},
+    "senior_selective": {"label": "高中选择性必修（累计约 3,100）", "target": 3100, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "高中课标选择性必修累计约 3,100 词量级"},
+    "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "产品参考档：原高中核心预设（不对应课标原文）"},
+    "senior_elective": {"label": "高中选修提高（累计约 4,200）", "target": 4200, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "高中课标选修提高类累计约 4,000~4,200 词量级"},
+    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "CET4 备考常见参考约 4,500 词量级（非官方大纲）"},
+    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "exclude_flags": {"high", "medium"}, "reference": "CET6 备考常见参考约 6,000 词量级（非官方大纲）"},
 }
 
 # v1.37 证据地板：仅在 53 篇原创现代语料中出现 1 次左右、经强收缩的补充词
@@ -526,7 +531,7 @@ def grade_summary(rows: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
         "level_counts": level_counts,
         "level_cuts": list(LEVEL_CUTS),
         "school_presets": {
-            k: {"label": v["label"], "target": v["target"], "max_band": v["max_band"]}
+            k: {"label": v["label"], "target": v["target"], "max_band": v["max_band"], "reference": v.get("reference", "")}
             for k, v in SCHOOL_PRESETS.items()
         },
         "gai_mean": round(sum(gai_values) / len(gai_values), 2) if gai_values else None,

@@ -21,22 +21,22 @@ def read_tsv(p: Path):
 
 class V137Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.38.0")
+        self.assertEqual(cijie.__version__, "1.39.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_grade_bands_and_evidence_floor(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertEqual(
             Counter(r["grade_band"] for r in rows),
-            {"G1": 400, "G2": 400, "G3": 1689, "G4": 1712, "G5": 2359, "G6": 3699, "G7": 5494},
+            {"G1": 400, "G2": 400, "G3": 1630, "G4": 1758, "G5": 2365, "G6": 3701, "G7": 5499},
         )
         self.assertEqual(evidence_band_floor({"frequency_evidence": "supplemental_corpus"}), 6)
         self.assertEqual(evidence_band_floor({"frequency_evidence": "corpus_measured"}), 1)
         bad = [r["word"] for r in rows if r["frequency_evidence"] == "supplemental_corpus" and r["grade_band"] in ("G3", "G4", "G5")]
         self.assertEqual(bad, [])
-        # 唯一在 G1/G2 的补充词是儿童池豁免的 sunroom
+        # v1.39 起 G1/G2 只取显式儿童清单（不再使用自动主题猜测），因此没有补充词进入 G1/G2
         child_supp = [r["word"] for r in rows if r["frequency_evidence"] == "supplemental_corpus" and r["grade_band"] in ("G1", "G2")]
-        self.assertEqual(child_supp, ["sunroom"])
+        self.assertEqual(child_supp, [])
 
     def test_pos_corrections(self):
         rows = {r["word"]: r for r in read_tsv(ROOT / "data" / "cijie_lexicon.tsv")}
@@ -53,15 +53,15 @@ class V137Test(unittest.TestCase):
             words = [r["word"] for r in lex if r["grade_band"] == g]
             self.assertTrue(all(w in core_words for w in words), g)
         by_band = Counter(r["grade_band"] for r in core)
-        self.assertEqual(by_band["G3"], 1689)
-        self.assertEqual(by_band["G4"], 1712)
+        self.assertEqual(by_band["G3"], 1630)
+        self.assertEqual(by_band["G4"], 1758)
         for w in ("furnish", "gallant", "mallow", "aglow", "inquire", "wigwam"):
             self.assertIn(w, core_words)
 
     def test_curriculum_alignment_v137(self):
         rep = json.loads((ROOT / "reports" / "v1.18" / "curriculum_alignment_v137.json").read_text(encoding="utf-8"))
         self.assertTrue(rep["ok"])
-        self.assertEqual(len(SCHOOL_PRESETS), 8)
+        self.assertEqual(len(SCHOOL_PRESETS), 11)
         p = rep["presets"]
         self.assertEqual(p["primary_basic"]["selected"], 500)
         self.assertEqual(p["primary_basic"]["grade_counts"], {"G1": 400, "G2": 100})

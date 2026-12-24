@@ -20,7 +20,7 @@ from .pos_review_v118 import POS_FIXES
 from .pos_review_v120 import POS_FIXES_V120
 from .pos_review_v121 import POS_FIXES_V121
 from .pos_supplement import EXPLICIT_WORD_POS
-from .pos_extra import EXTRA_POS
+from .pos_extra import EXTRA_POS, POS_OVERRIDES
 from .pos_g7_curated import G7_POS
 from .register_extra import REGISTER_OVERRIDES
 from .semantics_extra import CONCRETENESS_OVERRIDES, CURATED_WORDS, OPACITY_OVERRIDES
@@ -111,6 +111,9 @@ def guess_pos(word: str) -> Optional[str]:
     w = re.sub(r"[^a-z]", "", word.lower())
     if not w:
         return None
+    # v1.39：人工式复核覆盖表具有最高优先级，避免被更早的旧词表（如 CURATED_POS）遮蔽
+    if w in POS_OVERRIDES:
+        return POS_OVERRIDES[w]
     if w in POS_FIXES_V121:
         return POS_FIXES_V121[w]
     if w in POS_FIXES_V120:

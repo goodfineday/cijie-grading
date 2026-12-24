@@ -22,7 +22,7 @@ def _lex(path: Path):
 
 class V130Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.38.0")
+        self.assertEqual(cijie.__version__, "1.39.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_default_lexicon_uses_own_frequency(self):
@@ -38,7 +38,7 @@ class V130Test(unittest.TestCase):
             counts[r["grade_band"]] = counts.get(r["grade_band"], 0) + 1
         self.assertEqual(
             counts,
-            {"G1": 400, "G2": 400, "G3": 1689, "G4": 1712, "G5": 2359, "G6": 3699, "G7": 5494},
+            {"G1": 400, "G2": 400, "G3": 1630, "G4": 1758, "G5": 2365, "G6": 3701, "G7": 5499},
         )
         s = json.loads((ROOT / "reports" / "lexicon_v1" / "summary.json").read_text(encoding="utf-8"))
         self.assertIn("CiJie-Original-Frequency-1.4", s["zipf_source"])
@@ -85,7 +85,7 @@ class V130Test(unittest.TestCase):
             for row in rows:
                 if row["grade_band"] == band:
                     self.assertIn(row["word"], CORE_BY_WORD, row["word"])
-        for w in ("fireside", "overcoat"):
+        for w in ("beach", "canteen"):
             e = CORE_BY_WORD[w]
             self.assertEqual(e["grade_band"], "G2")
             self.assertTrue(e["meaning_zh"])

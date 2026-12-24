@@ -18,6 +18,27 @@ from __future__ import annotations
 from typing import Any, Dict, Iterable, Mapping
 
 from .child_extension_v136 import GRADE34_EXTENSION
+from .child_extension_v139 import GRADE34_EXTENSION_V139
+
+# v1.39：小学启蒙/中段必须优先接触的高频功能词（冠词、代词、介词、连词、
+# 助动词、情态动词、疑问词与基础副词）。它们不是“难词”，此前因缺少具象度
+# 被儿童池排除而落入 G3，不符合儿童英语学习路径。这里作为独立 tier -1，
+# 优先进入 G1。清单为本项目按通用英语语法功能独立整理，不来自任何教材词表。
+EARLY_FUNCTION_WORDS = frozenset(
+    """
+    a an the
+    i me my you your he him his she her it its we us our they them their
+    this that these those who what which
+    some any many much more most all both each every other another no none
+    of to in on at for with from by as about into over under between behind
+    near up down out off through after before during without around
+    and but or so if because when while than then
+    be am is are was were been being do does did have has had can could will
+    would shall should may might must
+    not yes here there where why how very too also only just now again always
+    never often sometimes usually well
+    """.split()
+)
 
 # 第一层：低龄启蒙最核心的词（尽量覆盖儿童早期交流的高频概念）
 EARLY_CORE_WORDS = frozenset(
@@ -204,14 +225,20 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
     if pos not in _CHILD_POS:
         return {"eligible": False, "tier": 9, "score": -1.0, "reasons": [f"pos={pos or 'missing'}"]}
 
+    function = word in EARLY_FUNCTION_WORDS
     early = word in EARLY_CORE_WORDS
     core = word in CHILD_CORE_WORDS
-    ext = word in GRADE34_EXTENSION
+    ext = word in GRADE34_EXTENSION or word in GRADE34_EXTENSION_V139
     themed = theme in CHILD_THEMES
     adult_theme = theme in ADULT_THEMES
     abstractish = any(word.endswith(s) and len(word) - len(s) >= 3 for s in _ABSTRACT_SUFFIXES)
 
-    if early:
+    if function:
+        # v1.39：高频功能词独立最高优先层；儿童英语的第一步就是冠词、代词、
+        # 介词、连词与 be/do/have/can 等，不应因具象度低被推到 G3。
+        tier = -1
+        reasons.append("early_function_core")
+    elif early:
         tier = 0
         reasons.append("early_core")
     elif core:
@@ -222,9 +249,12 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
         # content_flag / 成人词 / 词性硬过滤约束。
         tier = 2
         reasons.append("grade34_curated_extension")
-    elif themed and concreteness >= 3.5 and zipf >= 3.6 and freq_reliable:
-        tier = 2
-        reasons.append("child_theme")
+    elif themed and concreteness >= 4.0 and zipf >= 4.5 and len(word) <= 8 and freq_reliable:
+        # v1.39：自动主题猜测降为 tier 3，不参与 G1/G2 选取。v1.38 及以前
+        # 它曾把 alight/ballad/breadth/boiler 等低频或主题误配词放进 G2；
+        # 现在 G1/G2 只取显式整理的儿童核心/扩展清单。
+        tier = 3
+        reasons.append("child_theme_diagnostic_only")
     elif (not adult_theme) and concreteness >= 4.0 and zipf >= 4.2 and len(word) <= 7 and freq_reliable:
         tier = 3
         reasons.append("concrete_high_freq")
@@ -237,7 +267,9 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
         }
 
     score = 0.0
-    if early:
+    if function:
+        score += 1.35
+    elif early:
         score += 1.0
     elif core:
         score += 0.65

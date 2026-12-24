@@ -192,10 +192,10 @@
   "gai_posterior": {
     "sigma": 2.0,
     "n": 15753,
-    "mean_entropy_nats": 0.3527,
+    "mean_entropy_nats": 0.3529,
     "p50_entropy_nats": 0.4065,
-    "low_certainty_lt_0_8": 5754,
-    "low_certainty_ratio": 0.3653,
+    "low_certainty_lt_0_8": 5760,
+    "low_certainty_ratio": 0.3656,
     "level_cuts": [
       32.0,
       37.0,

@@ -229,5 +229,16 @@ POS_OVERRIDES: dict[str, str] = {
     "desolate": "adj", "desperate": "adj", "fortunate": "adj", "frigate": "noun",
     "immediate": "adj", "ultimate": "adj", "heal": "verb", "dual": "adj",
     "oral": "adj", "intimate": "adj", "moderate": "adj",
+    # v1.39: 小学 G1/G2 高频词与学段边界词的明显词性误标修正
+    "bare": "adj", "blow": "verb", "boil": "verb", "brave": "adj",
+    "bright": "adj", "bye": "interj", "chocolate": "noun", "climb": "verb",
+    "cruel": "adj", "dirty": "adj", "dry": "adj", "hello": "interj",
+    "hide": "verb", "laugh": "verb", "loud": "adj", "only": "adv",
+    "paint": "verb", "play": "verb", "please": "interj", "polite": "adj",
+    "pretty": "adj", "quiet": "adj", "rough": "adj", "sharp": "adj",
+    "shine": "verb", "shout": "verb", "skate": "verb", "study": "verb",
+    "swim": "verb", "talk": "verb", "tall": "adj", "thirsty": "adj",
+    "wash": "verb", "watch": "verb",
+    "alight": "verb", "incline": "verb", "thence": "adv",
 }
 EXTRA_POS.update(POS_OVERRIDES)

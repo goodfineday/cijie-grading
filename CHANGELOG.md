@@ -2,6 +2,20 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.39.0] — 2026-12-24
+
+### 课标量级扩至 11 档、G1/G2 儿童适龄词库重排与低龄词性再修正
+
+- **新增原创「小学中段 3–4 年级」主题扩展词 229 个**（`src/cijie/child_extension_v139.py`）：覆盖食物、动物与自然、家居、学校、运动、艺术、衣物、社区、时间、日常等原创主题，全部 `content_flag=none`，全部通过 `child_suitability` 硬过滤，纳入儿童池 tier 2。
+- **新增 122 个高频功能词进入儿童池最优先层**（`child_language.py` 的 `EARLY_FUNCTION_WORDS`，tier -1）：`the / of / to / and / can / should / this / that …` 等高频功能词不再被推到 G3，而是优先进入 G1，使低龄词表更贴近真实英语启蒙与小学起始阶段的词类结构。
+- **关闭自动主题猜测进入低龄带**：`child_language.py` 中的自动主题猜测改为 `child_theme_diagnostic_only`（tier 3，仅诊断不参与 G1/G2 选词）；G1/G2 只取显式儿童清单与功能词。修复 v1.38 中 `alight / ballad / breadth / boiler` 等按主题规则误入 G2 的问题。
+- **学段分布（默认库）**：**G1 400 / G2 400 / G3 1,630 / G4 1,758 / G5 2,365 / G6 3,701 / G7 5,499**；CJI 均值 59.41，GAI 均值 60.03；clean-room CJI 均值 59.98，r=0.9991、MAD 0.69、阶段一致 94.40%、学段一致 96.93%。
+- **学段/课标量级预设扩至 11 档**（`grade_alignment.py` `SCHOOL_PRESETS`）：新增 `senior_compulsory` 2,100、`senior_selective` 3,100、`senior_elective` 4,200，并保留 `primary_basic` 500、`primary_core` 800、`junior_basic` 1,600、`junior_core` 1,800、`senior_basic` 3,000、`senior_core` 3,500、`cet4_core` 4,500、`cet6_core` 6,000；全部 11 档达到目标词数、核心内容覆盖 100%、内容标记全部 `none`。`reference` 字段仅标注已核实的课标量级参考（义教 2022 二级约 500 / 三级约 1,600 / 三级+约 1,800；高中 2017/2020 必修约 2,100 / 选择性必修约 3,100 / 选修提高约 4,200），不复制任何官方词表。
+- **词性再修正 37 个**（`pos_extra.py` 追加 34 个 G1/G2 高频词 + 3 个边界词 `alight / incline / thence`；`pos_core_g1.py` 末尾覆盖 `only→adv`、`talk / watch→verb`；`autolabel.py` 让 `POS_OVERRIDES` 最高优先）：修复 `only / talk / watch / play / please / study / bare / brave / bright / cruel / polite / pretty / quiet / rough / sharp / dry / boil / blow / climb / dirty / loud` 等明显误标，以及 `alight / thence / incline` 被标为 noun 的边界问题。
+- **诊断刷新**：`reports/v1.18/curriculum_alignment_v139.json`（ok=true，11 档全部达目标、核心 100%、无敏感标记；122 个功能词全部在 G1；G1/G2 自动主题猜测 0）；核心审计 9,511 条 0 问题；AI 编辑预审 core 0 问题；来源自检 8/8 PASS；GAI 边界 ±1 3,053 / ±2 6,142 / ±3 8,969，低确定 5,760（36.56%）；学习计划 G5 30 天/每日 20 → 600 新词/1,900 复习事件；迁移 436 词（2.77%），净变化 G3 −59、G4 +46、G5 +6、G6 +2、G7 +5。
+- **数据契约与测试**：`dist_data/cijie-1.39.0/`（lexicon 15,753 / clean 15,753 / core_content 9,511 / senses_phrases 649）；新增 `tests/test_v42.py` 8 项，**291 项测试通过**（skipped 2）。
+- **诚实边界**：G6/G7 核心内容仍为 45.04%/23.48%，未追求全量 100%；G1→G2→G3 的 CJI 均值梯度仍非严格递增（G2 37.40 > G3 36.96；中位数 G1 32.7 / G2 34.4 / G3 37.1 严格递增，G3→G7 严格递增）；11 档预设为原创可配置产品档，课标数字只作量级参考，不是官方词表；122 个功能词与 229 个扩展词为 AI 辅助整理 + AI 模拟审校，不是真人教师评定；未改 CGF-1.4 / GAI-1.2 公式与切点；AI 模拟非真人；未做律师正式意见/软著/商标；不能绝对保证零法律风险；默认版 IPA 仍来自 CMUdict/Misaki（clean 版无 IPA）。
+
 ## [1.38.0] — 2026-12-24
 
 ### G5 原创核心内容 100%、8 档预设核心覆盖 100%、同带由易到难与词性再修正

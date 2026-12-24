@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V136Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, '1.38.0')
+        self.assertEqual(cijie.__version__, '1.39.0')
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_g1_g2_balanced_and_child_pool_800(self):
@@ -33,7 +33,7 @@ class V136Test(unittest.TestCase):
         g12 = [r for r in rows if r['grade_band'] in ('G1', 'G2')]
         self.assertTrue(all(int(r['child_tier']) < 3 for r in g12))
         self.assertTrue(all(r['content_flag'] == 'none' for r in g12))
-        self.assertEqual(Counter(int(r['child_tier']) for r in g12), {0: 246, 1: 273, 2: 281})
+        self.assertEqual(Counter(int(r['child_tier']) for r in g12), {-1: 122, 0: 240, 1: 272, 2: 166})
         self.assertEqual(len({r['word'] for r in g12}), 800)
 
     def test_extension_curation_and_ai_teacher_review(self):
@@ -56,11 +56,11 @@ class V136Test(unittest.TestCase):
         by_band = Counter(r['grade_band'] for r in core)
         self.assertEqual(by_band['G1'], 400)
         self.assertEqual(by_band['G2'], 400)
-        self.assertEqual(by_band['G3'], 1689)
-        self.assertEqual(by_band['G4'], 1712)
-        self.assertEqual(by_band['G5'], 2359)
-        self.assertEqual(by_band['G6'], 1665)
-        self.assertEqual(by_band['G7'], 1286)
+        self.assertEqual(by_band['G3'], 1630)
+        self.assertEqual(by_band['G4'], 1758)
+        self.assertEqual(by_band['G5'], 2365)
+        self.assertEqual(by_band['G6'], 1667)
+        self.assertEqual(by_band['G7'], 1291)
         core_words = {r['word'] for r in core}
         g1 = [r['word'] for r in lex if r['grade_band'] == 'G1']
         g2 = [r['word'] for r in lex if r['grade_band'] == 'G2']

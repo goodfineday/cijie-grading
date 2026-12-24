@@ -21,14 +21,14 @@ def read_tsv(p: Path):
 
 class V138Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.38.0")
+        self.assertEqual(cijie.__version__, "1.39.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_grade_bands(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertEqual(
             Counter(r["grade_band"] for r in rows),
-            {"G1": 400, "G2": 400, "G3": 1689, "G4": 1712, "G5": 2359, "G6": 3699, "G7": 5494},
+            {"G1": 400, "G2": 400, "G3": 1630, "G4": 1758, "G5": 2365, "G6": 3701, "G7": 5499},
         )
 
     def test_core_g1_to_g5_full(self):
@@ -41,12 +41,12 @@ class V138Test(unittest.TestCase):
             words = [r["word"] for r in lex if r["grade_band"] == g]
             self.assertTrue(all(w in core_words for w in words), g)
         by_band = Counter(r["grade_band"] for r in core)
-        self.assertEqual(by_band["G5"], 2359)
+        self.assertEqual(by_band["G5"], 2365)
 
     def test_presets_core_full_and_content_safe(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         core = {r["word"] for r in read_tsv(ROOT / "data" / "cijie_core_content.tsv")}
-        self.assertEqual(len(SCHOOL_PRESETS), 8)
+        self.assertEqual(len(SCHOOL_PRESETS), 11)
         for key in SCHOOL_PRESETS:
             sel = select_school_preset(rows, key)
             self.assertEqual(len(sel), SCHOOL_PRESETS[key]["target"], key)
@@ -57,8 +57,8 @@ class V138Test(unittest.TestCase):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         sel = select_school_preset(rows, "senior_core")
         g4 = [r for r in sel if r["grade_band"] == "G4"]
-        self.assertEqual(len(g4), 1011)
-        self.assertLessEqual(max(float(r["gai"]) for r in g4), 47.5)
+        self.assertEqual(len(g4), 1070)
+        self.assertLessEqual(max(float(r["gai"]) for r in g4), 47.6)
         words = {r["word"] for r in sel}
         self.assertIn("explain", words)
         self.assertIn("damage", words)

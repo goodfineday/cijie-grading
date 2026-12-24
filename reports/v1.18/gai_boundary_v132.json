@@ -14,54 +14,54 @@
     "p25": 1.2,
     "median": 2.5,
     "max": 23.1,
-    "lt_1": 3054,
-    "lt_2": 6143,
+    "lt_1": 3053,
+    "lt_2": 6142,
     "lt_3": 8969,
     "lt_1_by_band": {
-      "G1": 105,
-      "G2": 129,
-      "G3": 524,
-      "G4": 541,
-      "G5": 623,
-      "G6": 739,
+      "G1": 89,
+      "G2": 108,
+      "G3": 540,
+      "G4": 557,
+      "G5": 625,
+      "G6": 741,
       "G7": 393
     }
   },
   "cut_shift_level_changes": [
     {
       "cut": 32.0,
-      "delta_-2": 239,
-      "delta_-1": 125,
-      "delta_+1": 159,
+      "delta_-2": 233,
+      "delta_-1": 124,
+      "delta_+1": 157,
       "delta_+2": 339
     },
     {
       "cut": 37.0,
-      "delta_-2": 340,
+      "delta_-2": 339,
       "delta_-1": 156,
-      "delta_+1": 142,
-      "delta_+2": 271
+      "delta_+1": 143,
+      "delta_+2": 276
     },
     {
       "cut": 43.5,
-      "delta_-2": 381,
-      "delta_-1": 180,
-      "delta_+1": 288,
-      "delta_+2": 583
+      "delta_-2": 380,
+      "delta_-1": 179,
+      "delta_+1": 289,
+      "delta_+2": 584
     },
     {
       "cut": 50.0,
       "delta_-2": 615,
       "delta_-1": 340,
       "delta_+1": 356,
-      "delta_+2": 741
+      "delta_+2": 742
     },
     {
       "cut": 57.0,
       "delta_-2": 698,
       "delta_-1": 358,
-      "delta_+1": 382,
-      "delta_+2": 745
+      "delta_+1": 383,
+      "delta_+2": 746
     },
     {
       "cut": 68.0,
@@ -100,7 +100,7 @@
       "word": "animal",
       "gai": 32.0,
       "margin": 0.0,
-      "grade_band": "G2",
+      "grade_band": "G3",
       "level": "L2",
       "zipf_source": "own_profile"
     },
@@ -156,7 +156,7 @@
       "word": "bean",
       "gai": 43.5,
       "margin": 0.0,
-      "grade_band": "G1",
+      "grade_band": "G2",
       "level": "L4",
       "zipf_source": "own_profile"
     },
@@ -185,6 +185,14 @@
       "zipf_source": "own_profile"
     },
     {
+      "word": "boil",
+      "gai": 50.0,
+      "margin": 0.0,
+      "grade_band": "G5",
+      "level": "L5",
+      "zipf_source": "own_profile"
+    },
+    {
       "word": "bramble",
       "gai": 50.0,
       "margin": 0.0,
@@ -204,7 +212,7 @@
       "word": "card",
       "gai": 32.0,
       "margin": 0.0,
-      "grade_band": "G1",
+      "grade_band": "G2",
       "level": "L2",
       "zipf_source": "own_profile"
     },
@@ -222,14 +230,6 @@
       "margin": 0.0,
       "grade_band": "G4",
       "level": "L4",
-      "zipf_source": "own_profile"
-    },
-    {
-      "word": "caster",
-      "gai": 57.0,
-      "margin": 0.0,
-      "grade_band": "G6",
-      "level": "L6",
       "zipf_source": "own_profile"
     }
   ],

@@ -153,3 +153,11 @@ CORE_G1_CONCRETENESS.update(
         "worth": 1.5,
     }
 )
+# v1.39: G1 高频词词性修正（原表词性按旧例句口径，按当前原创例句首义修正）
+CORE_G1_POS["only"] = "adv"
+CORE_G1_POS["talk"] = "verb"
+CORE_G1_POS["watch"] = "verb"
+
+CORE_G1_CONCRETENESS["only"] = 1.0
+CORE_G1_CONCRETENESS["talk"] = 2.5
+CORE_G1_CONCRETENESS["watch"] = 3.0
