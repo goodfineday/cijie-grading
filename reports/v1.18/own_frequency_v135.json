@@ -1,0 +1,48 @@
+{
+  "framework": "CiJie-Original-Frequency-1.4",
+  "modern_shrinkage": {
+    "prior_zipf": 2.0,
+    "k": 10000.0,
+    "weight": 0.4817,
+    "formula": "z = prior + w*(zipf_modern - prior); w = N_modern/(N_modern + k)"
+  },
+  "uses_wordfreq": false,
+  "uses_third_party_frequency_table": false,
+  "base": {
+    "path": "data\\own_corpus\\own_pd_zipf_v129.tsv",
+    "tokens": 257867523,
+    "types": 218891
+  },
+  "modern_original_supplement": {
+    "docs": 53,
+    "tokens": 9295,
+    "types": 3338,
+    "license": "ORIGINAL（本项目独立撰写，见 data/own_corpus/manifest.tsv）"
+  },
+  "corpus": {
+    "total_tokens": 257876818,
+    "n_types": 219939
+  },
+  "lexicon": {
+    "total": 15753,
+    "covered": 15753,
+    "coverage_ratio": 1.0,
+    "source_counts": {
+      "own_profile": 14743,
+      "own_modern_supplement": 1010
+    },
+    "unresolved": 0
+  },
+  "morph_backoff": {
+    "shrinkage": 0.5,
+    "added": 0,
+    "rule_count": 116,
+    "samples": [],
+    "caveat": "形态回退仅用于填补词表外无实测证据的弱先验（zipf = 词基 zipf − 惩罚），不应当作实测词频或与 own_profile 等价使用。"
+  },
+  "caveats": [
+    "现代原创语料共 53 篇、约 1 万词，只补充现代语域证据，不构成平衡通用语料；单次出现的补充词仅是“语料中可见 + 强收缩”，统计不确定性仍高。",
+    "词频数值为项目自行统计；公版语料文本不入库，仅保留聚合计数与来源清单。",
+    "词库 Tier 证据字段（frequency_evidence / zipf_confidence）会区分 corpus_measured / supplemental_corpus / morphological_backoff / missing。"
+  ]
+}

@@ -20,17 +20,17 @@ import corpus_manifest_audit  # noqa: E402
 
 class V125Test(unittest.TestCase):
     def test_core_content_total_and_full_g1_g5(self) -> None:
-        self.assertEqual(len(CORE_ENTRIES), 8973)
+        self.assertEqual(len(CORE_ENTRIES), 9236)
         counts = {}
         for e in CORE_ENTRIES:
             counts[e["grade_band"]] = counts.get(e["grade_band"], 0) + 1
         self.assertEqual(counts["G1"], 400)
-        self.assertEqual(counts["G2"], 273)
+        self.assertEqual(counts["G2"], 274)
         self.assertEqual(counts["G3"], 1780)
-        self.assertEqual(counts["G4"], 1680)
-        self.assertEqual(counts["G5"], 2151)
-        self.assertEqual(counts["G6"], 1525)
-        self.assertEqual(counts["G7"], 1164)
+        self.assertEqual(counts["G4"], 1681)
+        self.assertEqual(counts["G5"], 2150)
+        self.assertEqual(counts["G6"], 1664)
+        self.assertEqual(counts["G7"], 1287)
         self.assertIn("hurl", CORE_BY_WORD)
         self.assertIn("synthetic", CORE_BY_WORD)
         self.assertIn("irrigation", CORE_BY_WORD)
@@ -45,8 +45,8 @@ class V125Test(unittest.TestCase):
     def test_corpus_manifest_audit_valid_and_invalid(self) -> None:
         audit = json.loads((ROOT / "reports/v1.18/corpus_manifest_audit.json").read_text(encoding="utf-8"))
         self.assertTrue(audit["eligible"])
-        self.assertEqual(audit["n_docs"], 44)
-        self.assertEqual(audit["n_eligible"], 44)
+        self.assertEqual(audit["n_docs"], 65)
+        self.assertEqual(audit["n_eligible"], 65)
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             (root / "a.txt").write_text("The quiet river runs past the old mill.", encoding="utf-8")

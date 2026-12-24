@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V134Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, '1.34.0')
+        self.assertEqual(cijie.__version__, '1.35.0')
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_full_own_frequency_coverage(self):
@@ -30,21 +30,21 @@ class V134Test(unittest.TestCase):
         ev = Counter(r['frequency_evidence'] for r in rows)
         self.assertEqual(ev['missing'], 0)
         self.assertEqual(ev['corpus_measured'], 14743)
-        self.assertEqual(ev['supplemental_corpus'], 526)
-        self.assertEqual(ev['morphological_backoff'], 484)
+        self.assertEqual(ev['supplemental_corpus'], 1010)
+        self.assertNotIn('morphological_backoff', ev)
         supp = [float(r['zipf']) for r in rows if r['frequency_evidence'] == 'supplemental_corpus']
         self.assertGreaterEqual(min(supp), 3.2)
-        self.assertLessEqual(max(supp), 3.6)
-        self.assertEqual(Counter(r['grade_band'] for r in rows), {'G1': 400, 'G2': 273, 'G3': 1783, 'G4': 1736, 'G5': 2485, 'G6': 3488, 'G7': 5588})
+        self.assertLessEqual(max(supp), 3.8)
+        self.assertEqual(Counter(r['grade_band'] for r in rows), {'G1': 400, 'G2': 274, 'G3': 1783, 'G4': 1770, 'G5': 2493, 'G6': 3533, 'G7': 5500})
 
     def test_corpus_44_docs(self):
         manifest = read_tsv(ROOT / 'data' / 'own_corpus' / 'manifest.tsv')
-        self.assertEqual(len(manifest), 44)
-        self.assertEqual(sum(1 for r in manifest if r['source_type'] == 'original_modern_supplement'), 32)
+        self.assertEqual(len(manifest), 65)
+        self.assertEqual(sum(1 for r in manifest if r['source_type'] == 'original_modern_supplement'), 53)
         self.assertTrue(all(r['license'] == 'ORIGINAL' for r in manifest))
-        self.assertGreaterEqual(sum(int(r['word_count']) for r in manifest), 7900)
+        self.assertGreaterEqual(sum(int(r['word_count']) for r in manifest), 10500)
         audit = json.loads((ROOT / 'reports' / 'v1.18' / 'corpus_manifest_audit.json').read_text(encoding='utf-8'))
-        self.assertEqual(audit['n_docs'], 44)
+        self.assertEqual(audit['n_docs'], 65)
         self.assertTrue(audit['eligible'])
 
     def test_migration_report(self):
@@ -63,10 +63,10 @@ class V134Test(unittest.TestCase):
 
     def test_core_content_and_grades(self):
         core = read_tsv(ROOT / 'data' / 'cijie_core_content.tsv')
-        self.assertEqual(len(core), 8973)
+        self.assertEqual(len(core), 9236)
         by_band = Counter(r['grade_band'] for r in core)
-        self.assertEqual(by_band['G6'], 1525)
-        self.assertEqual(by_band['G7'], 1164)
+        self.assertEqual(by_band['G6'], 1664)
+        self.assertEqual(by_band['G7'], 1287)
 
     def test_data_contract_v134(self):
         out = ROOT / 'dist_data' / 'cijie-1.34.0'

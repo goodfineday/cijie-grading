@@ -2,11 +2,11 @@
   "review_mode": "synthetic_ai_editorial_review_v1.33",
   "human_review": false,
   "modifies_review_status": false,
-  "core_checked": 8973,
+  "core_checked": 9236,
   "core_issues": 0,
   "core_issue_samples": [],
-  "senses_phrases_checked": 545,
-  "senses_phrases_issues": 33,
+  "senses_phrases_checked": 649,
+  "senses_phrases_issues": 41,
   "senses_phrases_issue_samples": [
     {
       "id": "get on",
@@ -192,10 +192,10 @@
   "gai_posterior": {
     "sigma": 2.0,
     "n": 15753,
-    "mean_entropy_nats": 0.3463,
-    "p50_entropy_nats": 0.3971,
-    "low_certainty_lt_0_8": 5610,
-    "low_certainty_ratio": 0.3561,
+    "mean_entropy_nats": 0.3528,
+    "p50_entropy_nats": 0.4065,
+    "low_certainty_lt_0_8": 5763,
+    "low_certainty_ratio": 0.3658,
     "level_cuts": [
       32.0,
       37.0,

@@ -12,19 +12,19 @@
   "margin": {
     "min": 0.0,
     "p25": 1.2,
-    "median": 2.6,
+    "median": 2.5,
     "max": 23.1,
-    "lt_1": 2964,
-    "lt_2": 5990,
-    "lt_3": 8815,
+    "lt_1": 3061,
+    "lt_2": 6150,
+    "lt_3": 8972,
     "lt_1_by_band": {
       "G1": 106,
-      "G2": 89,
+      "G2": 90,
       "G3": 558,
-      "G4": 555,
-      "G5": 648,
-      "G6": 629,
-      "G7": 379
+      "G4": 576,
+      "G5": 682,
+      "G6": 656,
+      "G7": 393
     }
   },
   "cut_shift_level_changes": [
@@ -51,24 +51,24 @@
     },
     {
       "cut": 50.0,
-      "delta_-2": 595,
-      "delta_-1": 324,
-      "delta_+1": 332,
-      "delta_+2": 702
+      "delta_-2": 624,
+      "delta_-1": 349,
+      "delta_+1": 356,
+      "delta_+2": 741
     },
     {
       "cut": 57.0,
-      "delta_-2": 693,
-      "delta_-1": 353,
-      "delta_+1": 355,
-      "delta_+2": 695
+      "delta_-2": 702,
+      "delta_-1": 362,
+      "delta_+1": 375,
+      "delta_+2": 738
     },
     {
       "cut": 68.0,
-      "delta_-2": 620,
-      "delta_-1": 289,
-      "delta_+1": 379,
-      "delta_+2": 678
+      "delta_-2": 616,
+      "delta_-1": 300,
+      "delta_+1": 393,
+      "delta_+2": 724
     }
   ],
   "closest_words": [
@@ -127,14 +127,6 @@
       "grade_band": "G5",
       "level": "L5",
       "zipf_source": "own_profile"
-    },
-    {
-      "word": "auxin",
-      "gai": 50.0,
-      "margin": 0.0,
-      "grade_band": "G5",
-      "level": "L5",
-      "zipf_source": "own_modern_supplement"
     },
     {
       "word": "badly",
@@ -199,6 +191,14 @@
       "grade_band": "G5",
       "level": "L5",
       "zipf_source": "own_profile"
+    },
+    {
+      "word": "carcinogen",
+      "gai": 68.0,
+      "margin": 0.0,
+      "grade_band": "G7",
+      "level": "L7",
+      "zipf_source": "own_modern_supplement"
     },
     {
       "word": "card",

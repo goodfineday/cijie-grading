@@ -3,179 +3,90 @@
   "cohort_size": 1010,
   "by_source": {
     "own_modern_supplement": {
-      "n": 526,
-      "median_abs_delta_cji": 11.95,
-      "max_abs_delta_cji": 17.2,
-      "stage_changed_vs_zipf_1": 290,
-      "stage_changed_ratio": 0.5513,
+      "n": 1010,
+      "median_abs_delta_cji": 12.2,
+      "max_abs_delta_cji": 18.2,
+      "stage_changed_vs_zipf_1": 487,
+      "stage_changed_ratio": 0.4822,
       "examples": [
         {
           "word": "abattoir",
-          "zipf": 3.26,
-          "cji_actual": 49.8,
+          "zipf": 3.46,
+          "cji_actual": 48.4,
           "cji_if_zipf_1": 65.4,
           "stage_actual": "S3",
           "stage_if_zipf_1": "S5"
         },
         {
           "word": "abiotic",
-          "zipf": 3.38,
-          "cji_actual": 60.9,
+          "zipf": 3.61,
+          "cji_actual": 60.1,
           "cji_if_zipf_1": 75.1,
           "stage_actual": "S4",
           "stage_if_zipf_1": "S6"
         },
         {
           "word": "abrade",
-          "zipf": 3.26,
-          "cji_actual": 47.8,
+          "zipf": 3.46,
+          "cji_actual": 46.5,
           "cji_if_zipf_1": 63.4,
           "stage_actual": "S3",
           "stage_if_zipf_1": "S4"
         },
         {
           "word": "abscissa",
-          "zipf": 3.26,
-          "cji_actual": 50.4,
+          "zipf": 3.46,
+          "cji_actual": 49.0,
           "cji_if_zipf_1": 66.0,
           "stage_actual": "S3",
           "stage_if_zipf_1": "S5"
         },
         {
-          "word": "acculturate",
-          "zipf": 3.26,
-          "cji_actual": 78.2,
-          "cji_if_zipf_1": 87.3,
-          "stage_actual": "S6",
-          "stage_if_zipf_1": "S6"
-        },
-        {
-          "word": "acculturation",
-          "zipf": 3.26,
-          "cji_actual": 82.4,
-          "cji_if_zipf_1": 89.9,
-          "stage_actual": "S6",
-          "stage_if_zipf_1": "S6"
-        },
-        {
-          "word": "acerbic",
-          "zipf": 3.26,
-          "cji_actual": 61.1,
-          "cji_if_zipf_1": 74.9,
-          "stage_actual": "S4",
-          "stage_if_zipf_1": "S6"
-        },
-        {
-          "word": "actuator",
-          "zipf": 3.26,
-          "cji_actual": 58.4,
-          "cji_if_zipf_1": 72.1,
-          "stage_actual": "S4",
-          "stage_if_zipf_1": "S5"
-        },
-        {
-          "word": "addictive",
-          "zipf": 3.26,
-          "cji_actual": 74.6,
-          "cji_if_zipf_1": 86.1,
-          "stage_actual": "S6",
-          "stage_if_zipf_1": "S6"
-        },
-        {
-          "word": "addressable",
-          "zipf": 3.38,
-          "cji_actual": 79.0,
-          "cji_if_zipf_1": 88.4,
-          "stage_actual": "S6",
-          "stage_if_zipf_1": "S6"
-        }
-      ]
-    },
-    "own_morph_backoff": {
-      "n": 484,
-      "median_abs_delta_cji": 6.85,
-      "max_abs_delta_cji": 15.4,
-      "stage_changed_vs_zipf_1": 142,
-      "stage_changed_ratio": 0.2934,
-      "examples": [
-        {
           "word": "absorbance",
-          "zipf": 1.86,
-          "cji_actual": 81.1,
+          "zipf": 3.46,
+          "cji_actual": 75.7,
           "cji_if_zipf_1": 87.0,
           "stage_actual": "S6",
           "stage_if_zipf_1": "S6"
         },
         {
           "word": "absurdist",
-          "zipf": 2.25,
-          "cji_actual": 78.9,
+          "zipf": 3.46,
+          "cji_actual": 74.9,
           "cji_if_zipf_1": 86.2,
           "stage_actual": "S6",
           "stage_if_zipf_1": "S6"
         },
         {
-          "word": "acidic",
-          "zipf": 2.17,
-          "cji_actual": 65.5,
-          "cji_if_zipf_1": 73.6,
-          "stage_actual": "S5",
-          "stage_if_zipf_1": "S6"
-        },
-        {
-          "word": "angelfish",
-          "zipf": 2.66,
-          "cji_actual": 70.5,
-          "cji_if_zipf_1": 81.2,
-          "stage_actual": "S5",
-          "stage_if_zipf_1": "S6"
-        },
-        {
-          "word": "antiaircraft",
-          "zipf": 1.99,
-          "cji_actual": 82.1,
-          "cji_if_zipf_1": 85.4,
+          "word": "acculturate",
+          "zipf": 3.46,
+          "cji_actual": 77.6,
+          "cji_if_zipf_1": 87.3,
           "stage_actual": "S6",
           "stage_if_zipf_1": "S6"
         },
         {
-          "word": "antihero",
-          "zipf": 2.57,
-          "cji_actual": 55.5,
-          "cji_if_zipf_1": 66.3,
-          "stage_actual": "S3",
-          "stage_if_zipf_1": "S5"
-        },
-        {
-          "word": "antisense",
-          "zipf": 2.83,
-          "cji_actual": 72.1,
-          "cji_if_zipf_1": 82.3,
-          "stage_actual": "S5",
+          "word": "acculturation",
+          "zipf": 3.46,
+          "cji_actual": 81.7,
+          "cji_if_zipf_1": 89.9,
+          "stage_actual": "S6",
           "stage_if_zipf_1": "S6"
         },
         {
-          "word": "antitank",
-          "zipf": 2.33,
-          "cji_actual": 63.6,
-          "cji_if_zipf_1": 72.8,
+          "word": "acerbic",
+          "zipf": 3.46,
+          "cji_actual": 60.4,
+          "cji_if_zipf_1": 74.9,
           "stage_actual": "S4",
           "stage_if_zipf_1": "S6"
         },
         {
-          "word": "arsonist",
-          "zipf": 1.37,
-          "cji_actual": 70.3,
-          "cji_if_zipf_1": 72.9,
-          "stage_actual": "S5",
-          "stage_if_zipf_1": "S6"
-        },
-        {
-          "word": "aspirational",
-          "zipf": 1.72,
-          "cji_actual": 87.9,
-          "cji_if_zipf_1": 90.3,
-          "stage_actual": "S6",
+          "word": "acidic",
+          "zipf": 3.46,
+          "cji_actual": 59.2,
+          "cji_if_zipf_1": 73.6,
+          "stage_actual": "S4",
           "stage_if_zipf_1": "S6"
         }
       ]

@@ -235,6 +235,50 @@ sense	worst.1	worst	adj	最差的；最坏的	That was the worst storm in ten ye
 sense	worst.2	worst	adv	最差地；最糟地	Of the three plans, this one worked worst.	G3
 sense	write.1	write	verb	写；书写	Please write your name at the top of the page.	G1
 sense	write.2	write	verb	写作；报道	She plans to write about the old market.	G1
+sense	table.1	table	noun	桌子；表格	We spread the map across the kitchen table.	G1
+sense	table.2	table	verb	搁置（议案）；提出	The committee voted to table the proposal until spring.	G5
+sense	screen.1	screen	noun	屏幕；屏风	The screen showed a map of the night sky.	G2
+sense	screen.2	screen	verb	筛查；遮挡	Doctors screen young children for eye problems early.	G4
+sense	check.1	check	verb	检查；核对	Please check your answers before handing in the page.	G2
+sense	check.2	check	noun	检查；支票	The nurse did a quick check of the bandage.	G4
+sense	note.1	note	noun	笔记；便条	I left a note on the door for my sister.	G2
+sense	note.2	note	verb	注意；留意	Note the small change in the last line of the poem.	G4
+sense	line.1	line	noun	线；队列	A long line of visitors waited outside the hall.	G2
+sense	line.2	line	noun	台词；一行字	The actor forgot one line in the second scene.	G4
+sense	party.1	party	noun	聚会	We had a small party in the garden after the exam.	G1
+sense	party.2	party	noun	政党；一方	Both parties agreed to meet again next week.	G4
+sense	place.1	place	noun	地方；位置	This quiet place is perfect for reading.	G1
+sense	place.2	place	verb	放置；安置	Please place the boxes beside the door.	G1
+sense	show.1	show	verb	展示；表明	The chart shows how water travels through the soil.	G1
+sense	show.2	show	noun	演出；展览	The evening show begins at seven o'clock.	G2
+sense	turn.1	turn	verb	转动；转弯	Turn left after the small bridge.	G1
+sense	turn.2	turn	noun	轮到；转弯	It is your turn to choose the next game.	G2
+sense	break.1	break	verb	打破；折断	Be careful not to break the glass bowl.	G2
+sense	break.2	break	noun	休息；间歇	We took a short break after the second lesson.	G2
+sense	cover.1	cover	verb	覆盖；遮盖	A thin layer of snow will cover the roof tonight.	G3
+sense	cover.2	cover	noun	封面；盖子	The book has a blue cover with gold stars.	G3
+sense	drive.1	drive	verb	驾驶；驱动	My uncle can drive a small truck with care.	G1
+sense	drive.2	drive	noun	驱动力；车道	The new road has a wide drive for buses.	G4
+sense	field.1	field	noun	田野；场地	Cows rested in the green field beyond the fence.	G2
+sense	field.2	field	noun	领域；学科	She is an expert in the field of weather science.	G4
+sense	figure.1	figure	noun	数字；人物	The final figure on the page surprised the class.	G4
+sense	figure.2	figure	verb	弄明白；计算	We figure the trip will take about three hours.	G4
+sense	issue.1	issue	noun	问题；期号	The library keeps the latest issue of the magazine.	G4
+sense	issue.2	issue	verb	发布；发放	The office will issue new cards next Monday.	G5
+sense	key.1	key	noun	钥匙；关键	A small key opened the drawer beneath the desk.	G2
+sense	key.2	key	adj	关键的；主要的	Clean water is a key part of good health.	G4
+sense	press.1	press	verb	按；压	Press the green button to start the fan.	G3
+sense	press.2	press	noun	新闻界；出版社	The local press reported the school garden project.	G5
+sense	raise.1	raise	verb	举起；提高	Please raise your hand before asking a question.	G2
+sense	raise.2	raise	verb	筹集；抚养	The children worked to raise money for new books.	G4
+sense	state.1	state	noun	状态；州	The old bridge is in a safe state after repair.	G4
+sense	state.2	state	verb	陈述；说明	The letter should state your name and address clearly.	G5
+sense	guide.1	guide	noun	指南；向导	A park guide showed the children where to explore.	G3
+sense	guide.2	guide	verb	引导；指导	A teacher can guide you through the first tricky step.	G3
+sense	shape.1	shape	noun	形状；外形	The cloud had the shape of a swimming fish.	G2
+sense	shape.2	shape	verb	塑造；影响	Early habits shape the way we learn for years.	G4
+sense	treat.1	treat	verb	对待；治疗	The doctor can treat a small cut in a few minutes.	G4
+sense	treat.2	treat	noun	款待；乐事	A walk in the park was a real treat for the dog.	G4
 phrase		get up	phrase	起床	I get up at six on school days.	G1
 phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
@@ -544,3 +588,63 @@ phrase		turn over	phrase	翻转；移交	Turn over the page and read the next qu
 phrase		use up	phrase	用完；耗尽	We used up all the paper during the project.	G4
 phrase		watch out	phrase	当心；留神	Watch out for icy steps near the door.	G3
 phrase		wear out	phrase	穿破；使疲惫	These shoes wear out quickly on rough roads.	G4
+phrase		a bit	phrase	一点儿；稍微	The soup is a bit hot, so let it cool.	G2
+phrase		a couple of	phrase	几个；两个	A couple of birds sat on the wire.	G2
+phrase		a great deal	phrase	大量；非常	She learned a great deal from her first science project.	G4
+phrase		add up	phrase	加起来；合计	These small costs add up to more than we expected.	G4
+phrase		all at once	phrase	突然；同时	The wind rose all at once and the door banged shut.	G4
+phrase		all of a sudden	phrase	突然；忽然	All of a sudden the hall fell silent.	G3
+phrase		apart from	phrase	除……之外	Apart from the rain, our trip was perfect.	G4
+phrase		as a result	phrase	因此；结果	He practiced every day, and as a result he improved quickly.	G4
+phrase		as a rule	phrase	通常；一般来说	As a rule, the library closes at six on weekdays.	G4
+phrase		as far as	phrase	就……而言；直到	As far as I know, the shop opens at nine.	G4
+phrase		as long as	phrase	只要；长达	You can borrow the book as long as you return it on time.	G4
+phrase		at first	phrase	起初；开始时	At first the new teacher seemed strict, but she was kind.	G2
+phrase		at the same time	phrase	同时；与此同时	They laughed at the same time by pure chance.	G3
+phrase		be able to	phrase	能够；会	After a year of practice, he was able to swim a mile.	G2
+phrase		be about to	phrase	即将；正要	The train was about to leave when we reached the platform.	G4
+phrase		be aware of	phrase	意识到；知道	Be aware of the wet floor near the entrance.	G4
+phrase		be good at	phrase	擅长	She is good at explaining difficult ideas simply.	G1
+phrase		be interested in	phrase	对……感兴趣	The children are interested in how seeds grow.	G1
+phrase		be prepared for	phrase	为……做好准备	Take a raincoat so you are prepared for a shower.	G4
+phrase		be responsible for	phrase	对……负责	Each student is responsible for one small job.	G4
+phrase		break out	phrase	爆发；突然发生	A cheer broke out when the team scored.	G4
+phrase		build up	phrase	建立；增强；积累	Reading daily helps build up a stronger vocabulary.	G4
+phrase		clear up	phrase	放晴；清理	We hope the sky will clear up before the game.	G3
+phrase		die out	phrase	灭绝；消失	Some rare birds die out when their homes disappear.	G4
+phrase		divide into	phrase	分成；划分为	Please divide into four groups for the activity.	G4
+phrase		draw up	phrase	起草；拟定	The class will draw up a simple plan for the garden.	G4
+phrase		dress up	phrase	盛装打扮；装扮	The children dress up as story characters on Friday.	G2
+phrase		fix up	phrase	修理；整理	We fixed up the old bike and gave it to my cousin.	G4
+phrase		get along with	phrase	与……相处	She gets along with every new student in the class.	G3
+phrase		hang on	phrase	别挂断；坚持	Hang on a moment while I find the phone.	G4
+phrase		join in	phrase	参加；融入	Everyone was invited to join in the singing.	G3
+phrase		keep back	phrase	阻止；不靠近	The rope helped keep back the crowd.	G4
+phrase		knock down	phrase	撞倒；击倒	The storm managed to knock down a small tree.	G4
+phrase		leave behind	phrase	留下；落下	Be careful not to leave your bag behind.	G4
+phrase		mix up	phrase	混淆；调匀	I often mix up the two sisters' names.	G4
+phrase		object to	phrase	反对；不赞成	Some residents object to the plan for a noisy road.	G5
+phrase		put aside	phrase	把……放到一边；留出	She put aside some money for a future trip.	G4
+phrase		put out	phrase	扑灭；熄灭	The firefighters put out the fire in ten minutes.	G3
+phrase		put together	phrase	把……放在一起；组装	The club put together a short show for the visitors.	G3
+phrase		result in	phrase	导致；结果是	Heavy rain can result in a rise in the river.	G4
+phrase		ring up	phrase	打电话给	I will ring up my aunt after dinner.	G4
+phrase		save up	phrase	存钱；积攒	They saved up for a telescope for the whole year.	G3
+phrase		see through	phrase	看穿；识破	The clever child could see through the simple trick.	G5
+phrase		shut up	phrase	关好；闭嘴	He shut up the shop at nine and went home.	G4
+phrase		sit back	phrase	放松；歇一歇	After the long walk, we sat back and watched the clouds.	G4
+phrase		slow down	phrase	慢下来；减速	Slow down at the corner because children cross there.	G3
+phrase		sort out	phrase	整理；分类	It took an hour to sort out the books by subject.	G4
+phrase		speak up	phrase	大声说；直率表达	Please speak up so everyone at the back can hear.	G3
+phrase		stay up	phrase	熬夜；不睡	The children wanted to stay up and see the stars.	G3
+phrase		step in	phrase	介入；走进	A teacher stepped in to help solve the argument.	G4
+phrase		stick to	phrase	坚持；遵守	Stick to your plan and check your work slowly.	G4
+phrase		stop by	phrase	顺便拜访	We stopped by the farm to buy fresh eggs.	G4
+phrase		sum up	phrase	总结；概括	The last paragraph sums up the main idea of the text.	G5
+phrase		take turns	phrase	轮流	The students take turns reading each paragraph.	G2
+phrase		tell apart	phrase	区分；分辨	The twins wear matching coats, so it is hard to tell them apart.	G4
+phrase		tidy up	phrase	整理；收拾	Please tidy up the desks before you leave.	G2
+phrase		try out	phrase	试验；试用	The class tried out a new game for the rainy afternoon.	G4
+phrase		turn out	phrase	结果是；证明是	The experiment turned out to be simple and useful.	G4
+phrase		turn to	phrase	转向；求助于	When the lamp went out, she turned to her phone.	G4
+phrase		warm up	phrase	热身；变暖	We warm up for five minutes before the match.	G3

@@ -1,4 +1,4 @@
-doc_id	title	author	year	license	source_type	file_path	sha256	word_count
+﻿doc_id	title	author	year	license	source_type	file_path	sha256	word_count
 orig_001	The Morning Market	CiJie Original	2026	ORIGINAL	original	orig_001.txt	19b7f3c55032aa67d9fc62d354463edc55f2e3ce10210e075f0fe2eefc225666	123
 orig_002	A Room for Quiet Reading	CiJie Original	2026	ORIGINAL	original	orig_002.txt	d023935bd07bd9e0a90a7f1b8a045a9af30454cf1067eef75a39ea4ff9c0aad7	121
 orig_003	Low Tide at the Rock Pool	CiJie Original	2026	ORIGINAL	original	orig_003.txt	2a4466e56ddae417418323c59a57d05801cc9d6af13484571bf48fd798174366	116
@@ -43,3 +43,24 @@ mod_029	The Craft Behind a Small Concert	CiJie Original	2026	ORIGINAL	original_m
 mod_030	Small Machines, Long Journeys	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_030.txt	9cdb5fe6dc50767bfe1383d4b10557d9a043ee0254c2cb76a4c9768bf70bae11	410
 mod_031	A Notebook on Tools, Bodies and Learning	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_031.txt	626662b6a90d5b0d61c4932251c1c852d473ce2599ccb26e0161ee9f66ea273c	542
 mod_032	A Short Glossary for Health and Design	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_032.txt	d2958bcfd3760efc63d42364863e0a76a26af22ced89e00d2b4f297108f009c7	236
+mod_033	Notes from a Science and Industry Desk	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_033.txt	5f522013cb9479fcde2ebfc7a9f646c26032ad2a6b766946da6dbe8c05ebf8a9	193
+mod_034	A Notebook on Work, Culture and Public Debate	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_034.txt	243d2b56664e1e75bf108b25cf699cb8818c1f804c1b225fbbe249285e17d839	154
+mod_035	Notes on Change, Policy and Public Life	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_035.txt	744644ddd51b464504d0488dfd99f441f2b938d3cdf8e7e11d6c3e0740f956a9	151
+mod_036	A Field Guide to Sports, Media and Modern Life	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_036.txt	05c28e62b58b69460fca8fc2e09f3c89ae211852f8dd8f089fd4a7441516ce90	161
+mod_037	Notes from a Workshop on Food, Growth and Belief	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_037.txt	d27929b14fb17cc49a407f421fc591a3279aa82bad8af191a07180947ff1c1f4	158
+mod_038	Notes from a Clinic, a Factory and a Studio	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_038.txt	0dce846318a29b84728dc5105accad4a3142d92e3a2270455bb0b27b18b5a2dd	129
+mod_039	A Short Guide to Connection and Community	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_039.txt	3ff4319168737cfe22f71260b945d4b98a72096a3d6be212b32d2fdb05f57632	140
+mod_040	Notes on Medicine, Climate and the Middle Years	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_040.txt	33986cff9eb883fec0a773f563a41302be07d047d6f4244324be34b09216e704	130
+mod_041	A Notebook on Teams, Health and Public Services	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_041.txt	3358f3e9be1f1c0491158114e59f721ec8a8368c6d25391353b705ef524b3682	123
+mod_042	Notes on Everyday Choices and Open Inquiry	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_042.txt	08a9f510c705e462938af98f638864358e8d3e74fec19b520fa49499531660d3	123
+mod_043	Notes on Sports, Study and Self-Control	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_043.txt	de541b94e023a83b26e2dc966ae0b81bc86c5240c403ee4af43e370c2ad36934	143
+mod_044	A Notebook on Preparation and Public Notice	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_044.txt	719f2a7c0342d6bcfd58cef138f9d581d7a33e50c730a855728caa53d226a1f1	126
+mod_045	Notes from a Planning Office	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_045.txt	bc588753121ce2015740267f718b94b0b913fa73d310e1d690bf1a27e3fe529c	135
+mod_046	A Notebook on Repair, Memory and Renewal	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_046.txt	bd061bc88e8f5d3abce474511619cec27960d06495dd3064e1ca053adc48de57	135
+mod_047	Notes on Reuse, Racing and Recovery	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_047.txt	e4f0a5b48feee69b30051b3c74195c9f07c0a312fa1045c47840d199f82d4e72	132
+mod_048	Notes from Science Fiction and the Stadium	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_048.txt	8535b5845c0a58ef993f81c0c39dafca28dd3149d44bcc75f39b87cbe92f6a00	122
+mod_049	A Notebook on Records, Sport and Superlatives	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_049.txt	71d2bb8ed1ec5f7b758415a3c51d6275507f2bdba11cccea2ad9fbc16f3a5595	119
+mod_050	Notes on Health, Travel and New Neighborhoods	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_050.txt	30e970cb3aa5e24df1beb107d49bfd00e447bfd458dd71bfd601ac9a796cc905	121
+mod_051	A Notebook on Work, Style and Social Media	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_051.txt	21ab814640e5167473695a7a3065e2b44f249553f4caf800ac76a2e8d5a00f9e	129
+mod_052	Notes on Community, Sport and Public Trust	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_052.txt	eee1615cf685b23def4fe63fb9f01268d7b8be2f146e639af1a0d3b360a2efac	57
+mod_053	A Short Note on Words for a Better City	CiJie Original	2026	ORIGINAL	original_modern_supplement	mod_053.txt	0a5348394057f409b215c1ee4b74faa756845ceb3b53dfc332abda4f0f73fd4f	84

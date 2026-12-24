@@ -22,7 +22,7 @@ def read_tsv(p: Path):
 
 class V133Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.34.0")
+        self.assertEqual(cijie.__version__, "1.35.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_clean_room_lexicon(self):
@@ -46,9 +46,10 @@ class V133Test(unittest.TestCase):
     def test_frequency_shrinkage_applied(self):
         rows = {r["word"]: r for r in read_tsv(ROOT / "data" / "cijie_lexicon.tsv")}
         r = rows["absorbance"]
-        self.assertEqual(r["frequency_evidence"], "morphological_backoff")
-        self.assertEqual(r["zipf"], "1.86")
-        self.assertEqual(r["zipf_confidence"], "low")
+        # v1.35：absorbance 出现在原创现代语料中，由形态回退转为缩证实测补充词
+        self.assertEqual(r["frequency_evidence"], "supplemental_corpus")
+        self.assertEqual(r["zipf_confidence"], "medium")
+        self.assertFalse(any(x["frequency_evidence"] == "morphological_backoff" for x in rows.values()))
         self.assertEqual(len(rows), 15753)
 
     def test_study_plan(self):
@@ -73,13 +74,13 @@ class V133Test(unittest.TestCase):
 
     def test_new_content_and_review(self):
         core = read_tsv(ROOT / "data" / "cijie_core_content.tsv")
-        self.assertEqual(len(core), 8973)
-        self.assertEqual(len({r["word"] for r in core}), 8973)
+        self.assertEqual(len(core), 9236)
+        self.assertEqual(len({r["word"] for r in core}), 9236)
         words = {r["word"] for r in core}
         for w in ("overconfidence", "driverless", "midsection", "catastrophe", "foolishness"):
             self.assertIn(w, words)
         rep = json.loads((ROOT / "reports" / "v1.18" / "ai_editorial_review_v133.json").read_text(encoding="utf-8"))
-        self.assertEqual(rep["core_checked"], 8973)
+        self.assertEqual(rep["core_checked"], 9236)
         self.assertEqual(rep["core_issues"], 0)
         self.assertFalse(rep["human_review"])
 

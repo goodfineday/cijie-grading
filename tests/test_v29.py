@@ -18,9 +18,9 @@ import corpus_manifest_audit  # noqa: E402
 
 class V126Test(unittest.TestCase):
     def test_version_and_core(self) -> None:
-        self.assertEqual(cijie.__version__, "1.34.0")
+        self.assertEqual(cijie.__version__, "1.35.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
-        self.assertEqual(len(CORE_ENTRIES), 8973)
+        self.assertEqual(len(CORE_ENTRIES), 9236)
         for w in ("aggregate", "optimization", "validation"):
             self.assertIn(w, CORE_BY_WORD)
 
@@ -29,11 +29,11 @@ class V126Test(unittest.TestCase):
         texts = ROOT / "data/own_corpus/texts"
         audit = corpus_manifest_audit.audit_manifest(manifest, texts)
         self.assertTrue(audit["eligible"])
-        self.assertEqual(audit["n_docs"], 44)
+        self.assertEqual(audit["n_docs"], 65)
         self.assertGreaterEqual(audit["total_words"], 4200)
         got, docs = build_own_corpus_zipf.collect_texts(True, manifest, texts)
-        self.assertEqual(docs, 44)
-        self.assertGreaterEqual(len(got), 44)
+        self.assertEqual(docs, 65)
+        self.assertGreaterEqual(len(got), 65)
 
     def test_pilot_is_synthetic(self) -> None:
         p = ROOT / "reports/v1.18/human_study_pilot_v126.json"
