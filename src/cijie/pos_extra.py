@@ -240,5 +240,21 @@ POS_OVERRIDES: dict[str, str] = {
     "swim": "verb", "talk": "verb", "tall": "adj", "thirsty": "adj",
     "wash": "verb", "watch": "verb",
     "alight": "verb", "incline": "verb", "thence": "adv",
+    # v1.40: 高频动词/形容词被“短词默认名词/后缀”规则误标的系统性修正
+    # （G3–G5 及初中探针中反复出现的 admit/advise/manage/mention/reduce 等）
+    "admit": "verb", "advise": "verb", "afford": "verb", "assure": "verb",
+    "attend": "verb", "beg": "verb", "behold": "verb", "belong": "verb",
+    "bless": "verb", "bury": "verb", "chase": "verb", "depend": "verb",
+    "donate": "verb", "earn": "verb", "elect": "verb", "excite": "verb",
+    "greet": "verb", "inform": "verb", "injure": "verb", "insist": "verb",
+    "invite": "verb", "invent": "verb", "manage": "verb", "mention": "verb",
+    "reduce": "verb", "refuse": "verb", "relax": "verb", "remind": "verb",
+    "remove": "verb", "repair": "verb", "repeat": "verb", "reveal": "verb",
+    "revise": "verb", "select": "verb", "solve": "verb", "steal": "verb",
+    "suffer": "verb", "warn": "verb", "wrap": "verb",
+    "calm": "adj", "dead": "adj", "exact": "adj", "honest": "adj",
+    "loose": "adj", "mad": "adj", "narrow": "adj", "rapid": "adj",
+    "rude": "adj", "shy": "adj", "solid": "adj", "stupid": "adj",
+    "tight": "adj", "wise": "adj",
 }
 EXTRA_POS.update(POS_OVERRIDES)

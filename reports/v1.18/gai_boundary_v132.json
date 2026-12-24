@@ -15,14 +15,14 @@
     "median": 2.5,
     "max": 23.1,
     "lt_1": 3053,
-    "lt_2": 6142,
-    "lt_3": 8969,
+    "lt_2": 6132,
+    "lt_3": 8973,
     "lt_1_by_band": {
       "G1": 89,
-      "G2": 108,
-      "G3": 540,
-      "G4": 557,
-      "G5": 625,
+      "G2": 104,
+      "G3": 541,
+      "G4": 558,
+      "G5": 627,
       "G6": 741,
       "G7": 393
     }
@@ -30,36 +30,36 @@
   "cut_shift_level_changes": [
     {
       "cut": 32.0,
-      "delta_-2": 233,
-      "delta_-1": 124,
-      "delta_+1": 157,
-      "delta_+2": 339
+      "delta_-2": 231,
+      "delta_-1": 121,
+      "delta_+1": 154,
+      "delta_+2": 331
     },
     {
       "cut": 37.0,
-      "delta_-2": 339,
+      "delta_-2": 335,
       "delta_-1": 156,
-      "delta_+1": 143,
-      "delta_+2": 276
+      "delta_+1": 144,
+      "delta_+2": 277
     },
     {
       "cut": 43.5,
-      "delta_-2": 380,
-      "delta_-1": 179,
-      "delta_+1": 289,
-      "delta_+2": 584
+      "delta_-2": 383,
+      "delta_-1": 181,
+      "delta_+1": 290,
+      "delta_+2": 581
     },
     {
       "cut": 50.0,
-      "delta_-2": 615,
+      "delta_-2": 614,
       "delta_-1": 340,
-      "delta_+1": 356,
-      "delta_+2": 742
+      "delta_+1": 357,
+      "delta_+2": 745
     },
     {
       "cut": 57.0,
-      "delta_-2": 698,
-      "delta_-1": 358,
+      "delta_-2": 700,
+      "delta_-1": 359,
       "delta_+1": 383,
       "delta_+2": 746
     },
@@ -118,6 +118,14 @@
       "margin": 0.0,
       "grade_band": "G6",
       "level": "L6",
+      "zipf_source": "own_profile"
+    },
+    {
+      "word": "assure",
+      "gai": 43.5,
+      "margin": 0.0,
+      "grade_band": "G4",
+      "level": "L4",
       "zipf_source": "own_profile"
     },
     {
@@ -222,14 +230,6 @@
       "margin": 0.0,
       "grade_band": "G7",
       "level": "L7",
-      "zipf_source": "own_profile"
-    },
-    {
-      "word": "cargo",
-      "gai": 43.5,
-      "margin": 0.0,
-      "grade_band": "G4",
-      "level": "L4",
       "zipf_source": "own_profile"
     }
   ],

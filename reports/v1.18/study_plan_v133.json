@@ -239,6 +239,7 @@
     "rector",
     "liquor",
     "sincere",
+    "greet",
     "relish",
     "dandy",
     "latitude",
@@ -359,11 +360,13 @@
     "huff",
     "foal",
     "departure",
+    "advise",
     "contrast",
     "jealousy",
     "punish",
     "bored",
     "costly",
+    "solve",
     "cheery",
     "cling",
     "exposure",
@@ -478,6 +481,7 @@
     "fling",
     "puppy",
     "volley",
+    "wrap",
     "giddy",
     "particle",
     "courier",
@@ -501,7 +505,6 @@
     "scoff",
     "ibis",
     "absence",
-    "mention",
     "confined",
     "thorough",
     "naval",
@@ -610,10 +613,7 @@
     "warrior",
     "panic",
     "orderly",
-    "amazing",
-    "jersey",
-    "device",
-    "employee"
+    "amazing"
   ],
   "schedule": [
     {
@@ -1382,6 +1382,7 @@
         "rector",
         "liquor",
         "sincere",
+        "greet",
         "relish",
         "dandy",
         "latitude",
@@ -1395,8 +1396,7 @@
         "jailer",
         "herein",
         "tablet",
-        "mussel",
-        "tassel"
+        "mussel"
       ],
       "review": [
         "expand",
@@ -1466,6 +1466,7 @@
     {
       "day": 13,
       "new": [
+        "tassel",
         "meter",
         "easel",
         "yeast",
@@ -1484,8 +1485,7 @@
         "juniper",
         "shutter",
         "glamour",
-        "seaport",
-        "assign"
+        "seaport"
       ],
       "review": [
         "increase",
@@ -1533,6 +1533,7 @@
         "rector",
         "liquor",
         "sincere",
+        "greet",
         "relish",
         "dandy",
         "latitude",
@@ -1546,8 +1547,7 @@
         "jailer",
         "herein",
         "tablet",
-        "mussel",
-        "tassel"
+        "mussel"
       ],
       "new_count": 20,
       "review_count": 60
@@ -1555,6 +1555,7 @@
     {
       "day": 14,
       "new": [
+        "assign",
         "inmate",
         "broker",
         "loiter",
@@ -1573,8 +1574,7 @@
         "vial",
         "beginning",
         "terrible",
-        "mission",
-        "passion"
+        "mission"
       ],
       "review": [
         "ratio",
@@ -1617,6 +1617,7 @@
         "dressing",
         "relieved",
         "gratitude",
+        "tassel",
         "meter",
         "easel",
         "yeast",
@@ -1635,8 +1636,7 @@
         "juniper",
         "shutter",
         "glamour",
-        "seaport",
-        "assign"
+        "seaport"
       ],
       "new_count": 20,
       "review_count": 60
@@ -1644,6 +1644,7 @@
     {
       "day": 15,
       "new": [
+        "passion",
         "prepare",
         "newspaper",
         "governor",
@@ -1662,8 +1663,7 @@
         "surplus",
         "concord",
         "spinach",
-        "clamour",
-        "uterus"
+        "clamour"
       ],
       "review": [
         "curious",
@@ -1711,6 +1711,7 @@
         "rector",
         "liquor",
         "sincere",
+        "greet",
         "relish",
         "dandy",
         "latitude",
@@ -1725,7 +1726,7 @@
         "herein",
         "tablet",
         "mussel",
-        "tassel",
+        "assign",
         "inmate",
         "broker",
         "loiter",
@@ -1744,8 +1745,7 @@
         "vial",
         "beginning",
         "terrible",
-        "mission",
-        "passion"
+        "mission"
       ],
       "new_count": 20,
       "review_count": 80
@@ -1753,6 +1753,7 @@
     {
       "day": 16,
       "new": [
+        "uterus",
         "lotion",
         "peanut",
         "chaste",
@@ -1771,8 +1772,7 @@
         "mistaken",
         "telephone",
         "seventeen",
-        "remedy",
-        "tackle"
+        "remedy"
       ],
       "review": [
         "lab",
@@ -1815,6 +1815,7 @@
         "urgent",
         "chilly",
         "tutor",
+        "tassel",
         "meter",
         "easel",
         "yeast",
@@ -1834,7 +1835,7 @@
         "shutter",
         "glamour",
         "seaport",
-        "assign",
+        "passion",
         "prepare",
         "newspaper",
         "governor",
@@ -1853,8 +1854,7 @@
         "surplus",
         "concord",
         "spinach",
-        "clamour",
-        "uterus"
+        "clamour"
       ],
       "new_count": 20,
       "review_count": 80
@@ -1862,6 +1862,7 @@
     {
       "day": 17,
       "new": [
+        "tackle",
         "quarry",
         "nearby",
         "husky",
@@ -1880,8 +1881,7 @@
         "teapot",
         "cyber",
         "knell",
-        "clove",
-        "flake"
+        "clove"
       ],
       "review": [
         "pave",
@@ -1924,6 +1924,7 @@
         "retail",
         "blithe",
         "poodle",
+        "assign",
         "inmate",
         "broker",
         "loiter",
@@ -1943,7 +1944,7 @@
         "beginning",
         "terrible",
         "mission",
-        "passion",
+        "uterus",
         "lotion",
         "peanut",
         "chaste",
@@ -1962,8 +1963,7 @@
         "mistaken",
         "telephone",
         "seventeen",
-        "remedy",
-        "tackle"
+        "remedy"
       ],
       "new_count": 20,
       "review_count": 80
@@ -1971,26 +1971,26 @@
     {
       "day": 18,
       "new": [
+        "flake",
         "whelp",
         "sedge",
         "huff",
         "foal",
         "departure",
+        "advise",
         "contrast",
         "jealousy",
         "punish",
         "bored",
         "costly",
+        "solve",
         "cheery",
         "cling",
         "exposure",
         "swiss",
         "recourse",
         "aircraft",
-        "resource",
-        "pamphlet",
-        "referee",
-        "mineral"
+        "resource"
       ],
       "review": [
         "sloth",
@@ -2033,6 +2033,7 @@
         "dressing",
         "relieved",
         "gratitude",
+        "passion",
         "prepare",
         "newspaper",
         "governor",
@@ -2052,7 +2053,7 @@
         "concord",
         "spinach",
         "clamour",
-        "uterus",
+        "tackle",
         "quarry",
         "nearby",
         "husky",
@@ -2071,8 +2072,7 @@
         "teapot",
         "cyber",
         "knell",
-        "clove",
-        "flake"
+        "clove"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2080,6 +2080,9 @@
     {
       "day": 19,
       "new": [
+        "pamphlet",
+        "referee",
+        "mineral",
         "thinker",
         "prelude",
         "newborn",
@@ -2096,10 +2099,7 @@
         "cleave",
         "bison",
         "booze",
-        "ladle",
-        "metre",
-        "glean",
-        "merge"
+        "ladle"
       ],
       "review": [
         "expand",
@@ -2127,6 +2127,7 @@
         "rector",
         "liquor",
         "sincere",
+        "greet",
         "relish",
         "dandy",
         "latitude",
@@ -2141,7 +2142,7 @@
         "herein",
         "tablet",
         "mussel",
-        "tassel",
+        "uterus",
         "lotion",
         "peanut",
         "chaste",
@@ -2161,27 +2162,26 @@
         "telephone",
         "seventeen",
         "remedy",
-        "tackle",
+        "flake",
         "whelp",
         "sedge",
         "huff",
         "foal",
         "departure",
+        "advise",
         "contrast",
         "jealousy",
         "punish",
         "bored",
         "costly",
+        "solve",
         "cheery",
         "cling",
         "exposure",
         "swiss",
         "recourse",
         "aircraft",
-        "resource",
-        "pamphlet",
-        "referee",
-        "mineral"
+        "resource"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2189,6 +2189,9 @@
     {
       "day": 20,
       "new": [
+        "metre",
+        "glean",
+        "merge",
         "scald",
         "spawn",
         "stoke",
@@ -2205,10 +2208,7 @@
         "foliage",
         "survey",
         "prudent",
-        "entry",
-        "usage",
-        "mummy",
-        "downy"
+        "entry"
       ],
       "review": [
         "increase",
@@ -2231,6 +2231,7 @@
         "ferret",
         "nibble",
         "viola",
+        "tassel",
         "meter",
         "easel",
         "yeast",
@@ -2250,7 +2251,7 @@
         "shutter",
         "glamour",
         "seaport",
-        "assign",
+        "tackle",
         "quarry",
         "nearby",
         "husky",
@@ -2270,7 +2271,9 @@
         "cyber",
         "knell",
         "clove",
-        "flake",
+        "pamphlet",
+        "referee",
+        "mineral",
         "thinker",
         "prelude",
         "newborn",
@@ -2287,10 +2290,7 @@
         "cleave",
         "bison",
         "booze",
-        "ladle",
-        "metre",
-        "glean",
-        "merge"
+        "ladle"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2298,6 +2298,9 @@
     {
       "day": 21,
       "new": [
+        "usage",
+        "mummy",
+        "downy",
         "dewy",
         "resident",
         "nitrogen",
@@ -2314,10 +2317,7 @@
         "seller",
         "dynamo",
         "squash",
-        "almond",
-        "bandit",
-        "gopher",
-        "tinsel"
+        "almond"
       ],
       "review": [
         "ratio",
@@ -2340,6 +2340,7 @@
         "sentry",
         "sting",
         "pinafore",
+        "assign",
         "inmate",
         "broker",
         "loiter",
@@ -2359,17 +2360,19 @@
         "beginning",
         "terrible",
         "mission",
-        "passion",
+        "flake",
         "whelp",
         "sedge",
         "huff",
         "foal",
         "departure",
+        "advise",
         "contrast",
         "jealousy",
         "punish",
         "bored",
         "costly",
+        "solve",
         "cheery",
         "cling",
         "exposure",
@@ -2377,9 +2380,9 @@
         "recourse",
         "aircraft",
         "resource",
-        "pamphlet",
-        "referee",
-        "mineral",
+        "metre",
+        "glean",
+        "merge",
         "scald",
         "spawn",
         "stoke",
@@ -2396,10 +2399,7 @@
         "foliage",
         "survey",
         "prudent",
-        "entry",
-        "usage",
-        "mummy",
-        "downy"
+        "entry"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2407,6 +2407,9 @@
     {
       "day": 22,
       "new": [
+        "bandit",
+        "gopher",
+        "tinsel",
         "wallow",
         "recur",
         "sedan",
@@ -2423,10 +2426,7 @@
         "ferry",
         "molasses",
         "billiard",
-        "postman",
-        "smother",
-        "crusade",
-        "cholera"
+        "postman"
       ],
       "review": [
         "volcano",
@@ -2449,6 +2449,7 @@
         "bulge",
         "lunge",
         "fluke",
+        "passion",
         "prepare",
         "newspaper",
         "governor",
@@ -2468,7 +2469,9 @@
         "concord",
         "spinach",
         "clamour",
-        "uterus",
+        "pamphlet",
+        "referee",
+        "mineral",
         "thinker",
         "prelude",
         "newborn",
@@ -2486,9 +2489,9 @@
         "bison",
         "booze",
         "ladle",
-        "metre",
-        "glean",
-        "merge",
+        "usage",
+        "mummy",
+        "downy",
         "dewy",
         "resident",
         "nitrogen",
@@ -2505,10 +2508,7 @@
         "seller",
         "dynamo",
         "squash",
-        "almond",
-        "bandit",
-        "gopher",
-        "tinsel"
+        "almond"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2516,6 +2516,9 @@
     {
       "day": 23,
       "new": [
+        "smother",
+        "crusade",
+        "cholera",
         "gunboat",
         "indigo",
         "pewter",
@@ -2532,10 +2535,7 @@
         "advance",
         "wherever",
         "distinct",
-        "painting",
-        "assume",
-        "ceiling",
-        "baggage"
+        "painting"
       ],
       "review": [
         "lathe",
@@ -2558,6 +2558,7 @@
         "urgent",
         "chilly",
         "tutor",
+        "uterus",
         "lotion",
         "peanut",
         "chaste",
@@ -2577,7 +2578,9 @@
         "telephone",
         "seventeen",
         "remedy",
-        "tackle",
+        "metre",
+        "glean",
+        "merge",
         "scald",
         "spawn",
         "stoke",
@@ -2595,9 +2598,9 @@
         "survey",
         "prudent",
         "entry",
-        "usage",
-        "mummy",
-        "downy",
+        "bandit",
+        "gopher",
+        "tinsel",
         "wallow",
         "recur",
         "sedan",
@@ -2614,10 +2617,7 @@
         "ferry",
         "molasses",
         "billiard",
-        "postman",
-        "smother",
-        "crusade",
-        "cholera"
+        "postman"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2625,10 +2625,14 @@
     {
       "day": 24,
       "new": [
+        "assume",
+        "ceiling",
+        "baggage",
         "factor",
         "fling",
         "puppy",
         "volley",
+        "wrap",
         "giddy",
         "particle",
         "courier",
@@ -2640,11 +2644,7 @@
         "aurora",
         "satchel",
         "assail",
-        "vacuum",
-        "bedlam",
-        "header",
-        "locust",
-        "wearer"
+        "vacuum"
       ],
       "review": [
         "parry",
@@ -2667,6 +2667,7 @@
         "retail",
         "blithe",
         "poodle",
+        "tackle",
         "quarry",
         "nearby",
         "husky",
@@ -2686,7 +2687,9 @@
         "cyber",
         "knell",
         "clove",
-        "flake",
+        "usage",
+        "mummy",
+        "downy",
         "dewy",
         "resident",
         "nitrogen",
@@ -2704,9 +2707,9 @@
         "dynamo",
         "squash",
         "almond",
-        "bandit",
-        "gopher",
-        "tinsel",
+        "smother",
+        "crusade",
+        "cholera",
         "gunboat",
         "indigo",
         "pewter",
@@ -2723,10 +2726,7 @@
         "advance",
         "wherever",
         "distinct",
-        "painting",
-        "assume",
-        "ceiling",
-        "baggage"
+        "painting"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2734,6 +2734,10 @@
     {
       "day": 25,
       "new": [
+        "bedlam",
+        "header",
+        "locust",
+        "wearer",
         "sprout",
         "caper",
         "diver",
@@ -2741,7 +2745,6 @@
         "scoff",
         "ibis",
         "absence",
-        "mention",
         "confined",
         "thorough",
         "naval",
@@ -2750,10 +2753,7 @@
         "dreamy",
         "improper",
         "starfish",
-        "cracker",
-        "conjure",
-        "cypress",
-        "unwell"
+        "cracker"
       ],
       "review": [
         "sonnet",
@@ -2776,16 +2776,19 @@
         "dressing",
         "relieved",
         "gratitude",
+        "flake",
         "whelp",
         "sedge",
         "huff",
         "foal",
         "departure",
+        "advise",
         "contrast",
         "jealousy",
         "punish",
         "bored",
         "costly",
+        "solve",
         "cheery",
         "cling",
         "exposure",
@@ -2793,9 +2796,9 @@
         "recourse",
         "aircraft",
         "resource",
-        "pamphlet",
-        "referee",
-        "mineral",
+        "bandit",
+        "gopher",
+        "tinsel",
         "wallow",
         "recur",
         "sedan",
@@ -2813,13 +2816,14 @@
         "molasses",
         "billiard",
         "postman",
-        "smother",
-        "crusade",
-        "cholera",
+        "assume",
+        "ceiling",
+        "baggage",
         "factor",
         "fling",
         "puppy",
         "volley",
+        "wrap",
         "giddy",
         "particle",
         "courier",
@@ -2831,11 +2835,7 @@
         "aurora",
         "satchel",
         "assail",
-        "vacuum",
-        "bedlam",
-        "header",
-        "locust",
-        "wearer"
+        "vacuum"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2843,6 +2843,9 @@
     {
       "day": 26,
       "new": [
+        "conjure",
+        "cypress",
+        "unwell",
         "cornet",
         "tripod",
         "biceps",
@@ -2859,10 +2862,7 @@
         "gnat",
         "moreover",
         "portion",
-        "telegraph",
-        "tendency",
-        "engage",
-        "package"
+        "telegraph"
       ],
       "review": [
         "principle",
@@ -2870,6 +2870,7 @@
         "rector",
         "liquor",
         "sincere",
+        "greet",
         "relish",
         "dandy",
         "latitude",
@@ -2884,7 +2885,9 @@
         "herein",
         "tablet",
         "mussel",
-        "tassel",
+        "pamphlet",
+        "referee",
+        "mineral",
         "thinker",
         "prelude",
         "newborn",
@@ -2902,9 +2905,9 @@
         "bison",
         "booze",
         "ladle",
-        "metre",
-        "glean",
-        "merge",
+        "smother",
+        "crusade",
+        "cholera",
         "gunboat",
         "indigo",
         "pewter",
@@ -2922,9 +2925,10 @@
         "wherever",
         "distinct",
         "painting",
-        "assume",
-        "ceiling",
-        "baggage",
+        "bedlam",
+        "header",
+        "locust",
+        "wearer",
         "sprout",
         "caper",
         "diver",
@@ -2932,7 +2936,6 @@
         "scoff",
         "ibis",
         "absence",
-        "mention",
         "confined",
         "thorough",
         "naval",
@@ -2941,10 +2944,7 @@
         "dreamy",
         "improper",
         "starfish",
-        "cracker",
-        "conjure",
-        "cypress",
-        "unwell"
+        "cracker"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2952,6 +2952,9 @@
     {
       "day": 27,
       "new": [
+        "tendency",
+        "engage",
+        "package",
         "malice",
         "drowsy",
         "sticky",
@@ -2968,12 +2971,10 @@
         "sceptre",
         "transit",
         "unload",
-        "rebuff",
-        "canter",
-        "quartz",
-        "inborn"
+        "rebuff"
       ],
       "review": [
+        "tassel",
         "meter",
         "easel",
         "yeast",
@@ -2993,7 +2994,9 @@
         "shutter",
         "glamour",
         "seaport",
-        "assign",
+        "metre",
+        "glean",
+        "merge",
         "scald",
         "spawn",
         "stoke",
@@ -3011,13 +3014,14 @@
         "survey",
         "prudent",
         "entry",
-        "usage",
-        "mummy",
-        "downy",
+        "assume",
+        "ceiling",
+        "baggage",
         "factor",
         "fling",
         "puppy",
         "volley",
+        "wrap",
         "giddy",
         "particle",
         "courier",
@@ -3030,10 +3034,9 @@
         "satchel",
         "assail",
         "vacuum",
-        "bedlam",
-        "header",
-        "locust",
-        "wearer",
+        "conjure",
+        "cypress",
+        "unwell",
         "cornet",
         "tripod",
         "biceps",
@@ -3050,10 +3053,7 @@
         "gnat",
         "moreover",
         "portion",
-        "telegraph",
-        "tendency",
-        "engage",
-        "package"
+        "telegraph"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3061,6 +3061,9 @@
     {
       "day": 28,
       "new": [
+        "canter",
+        "quartz",
+        "inborn",
         "jumble",
         "squirm",
         "alcove",
@@ -3077,12 +3080,10 @@
         "noun",
         "direction",
         "patience",
-        "literature",
-        "medical",
-        "indicate",
-        "structure"
+        "literature"
       ],
       "review": [
+        "assign",
         "inmate",
         "broker",
         "loiter",
@@ -3102,7 +3103,9 @@
         "beginning",
         "terrible",
         "mission",
-        "passion",
+        "usage",
+        "mummy",
+        "downy",
         "dewy",
         "resident",
         "nitrogen",
@@ -3120,9 +3123,10 @@
         "dynamo",
         "squash",
         "almond",
-        "bandit",
-        "gopher",
-        "tinsel",
+        "bedlam",
+        "header",
+        "locust",
+        "wearer",
         "sprout",
         "caper",
         "diver",
@@ -3130,7 +3134,6 @@
         "scoff",
         "ibis",
         "absence",
-        "mention",
         "confined",
         "thorough",
         "naval",
@@ -3140,9 +3143,9 @@
         "improper",
         "starfish",
         "cracker",
-        "conjure",
-        "cypress",
-        "unwell",
+        "tendency",
+        "engage",
+        "package",
         "malice",
         "drowsy",
         "sticky",
@@ -3159,10 +3162,7 @@
         "sceptre",
         "transit",
         "unload",
-        "rebuff",
-        "canter",
-        "quartz",
-        "inborn"
+        "rebuff"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3170,6 +3170,9 @@
     {
       "day": 29,
       "new": [
+        "medical",
+        "indicate",
+        "structure",
         "click",
         "occupant",
         "pry",
@@ -3186,12 +3189,10 @@
         "rupture",
         "detest",
         "thorax",
-        "adhere",
-        "elapse",
-        "marker",
-        "poster"
+        "adhere"
       ],
       "review": [
+        "passion",
         "prepare",
         "newspaper",
         "governor",
@@ -3211,7 +3212,9 @@
         "concord",
         "spinach",
         "clamour",
-        "uterus",
+        "bandit",
+        "gopher",
+        "tinsel",
         "wallow",
         "recur",
         "sedan",
@@ -3229,9 +3232,9 @@
         "molasses",
         "billiard",
         "postman",
-        "smother",
-        "crusade",
-        "cholera",
+        "conjure",
+        "cypress",
+        "unwell",
         "cornet",
         "tripod",
         "biceps",
@@ -3249,9 +3252,9 @@
         "moreover",
         "portion",
         "telegraph",
-        "tendency",
-        "engage",
-        "package",
+        "canter",
+        "quartz",
+        "inborn",
         "jumble",
         "squirm",
         "alcove",
@@ -3268,10 +3271,7 @@
         "noun",
         "direction",
         "patience",
-        "literature",
-        "medical",
-        "indicate",
-        "structure"
+        "literature"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3279,6 +3279,9 @@
     {
       "day": 30,
       "new": [
+        "elapse",
+        "marker",
+        "poster",
         "dazzle",
         "cuddle",
         "harass",
@@ -3295,12 +3298,10 @@
         "warrior",
         "panic",
         "orderly",
-        "amazing",
-        "jersey",
-        "device",
-        "employee"
+        "amazing"
       ],
       "review": [
+        "uterus",
         "lotion",
         "peanut",
         "chaste",
@@ -3320,7 +3321,9 @@
         "telephone",
         "seventeen",
         "remedy",
-        "tackle",
+        "smother",
+        "crusade",
+        "cholera",
         "gunboat",
         "indigo",
         "pewter",
@@ -3338,9 +3341,9 @@
         "wherever",
         "distinct",
         "painting",
-        "assume",
-        "ceiling",
-        "baggage",
+        "tendency",
+        "engage",
+        "package",
         "malice",
         "drowsy",
         "sticky",
@@ -3358,9 +3361,9 @@
         "transit",
         "unload",
         "rebuff",
-        "canter",
-        "quartz",
-        "inborn",
+        "medical",
+        "indicate",
+        "structure",
         "click",
         "occupant",
         "pry",
@@ -3377,10 +3380,7 @@
         "rupture",
         "detest",
         "thorax",
-        "adhere",
-        "elapse",
-        "marker",
-        "poster"
+        "adhere"
       ],
       "new_count": 20,
       "review_count": 80

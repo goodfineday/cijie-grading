@@ -40,6 +40,15 @@ EARLY_FUNCTION_WORDS = frozenset(
     """.split()
 )
 
+# v1.40：基础语义集（数词/序数词/颜色/数字概念）。这些词在小学英语中出现早、
+# 使用频率高，但 v1.39 因缺少显式儿童清单而落在 G3–G5；本表只做“教学优先级”
+# 归属，不改变 CJI 的难度定义。清单为本项目按通用英语学习顺序独立整理。
+FOUNDATIONAL_SETS = frozenset(
+    """
+    zero first second third fourth fifth colour color number
+    """.split()
+)
+
 # 第一层：低龄启蒙最核心的词（尽量覆盖儿童早期交流的高频概念）
 EARLY_CORE_WORDS = frozenset(
     """
@@ -228,6 +237,7 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
     function = word in EARLY_FUNCTION_WORDS
     early = word in EARLY_CORE_WORDS
     core = word in CHILD_CORE_WORDS
+    foundational = word in FOUNDATIONAL_SETS
     ext = word in GRADE34_EXTENSION or word in GRADE34_EXTENSION_V139
     themed = theme in CHILD_THEMES
     adult_theme = theme in ADULT_THEMES
@@ -244,6 +254,11 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
     elif core:
         tier = 1
         reasons.append("child_core")
+    elif foundational:
+        # v1.40：基础语义集优先于一般 3–4 年级扩展词，但仍位于 tier 2，
+        # 不挤占 G1 的启蒙核心与功能词。
+        tier = 2
+        reasons.append("foundational_set")
     elif ext:
         # v1.36：原创 3–4 年级主题扩展词，仅补足儿童池；仍受上面的
         # content_flag / 成人词 / 词性硬过滤约束。
@@ -273,6 +288,8 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
         score += 1.0
     elif core:
         score += 0.65
+    elif foundational:
+        score += 0.90
     elif themed:
         score += 0.30
     else:

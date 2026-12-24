@@ -2,14 +2,14 @@
   "comparison": "default (CMU/Misaki IPA) vs clean-room (no third-party IPA, P=spelling-estimate)",
   "n_words": 15753,
   "pearson_r_cji": 0.9991,
-  "mean_cji_default": 59.41,
-  "mean_cji_clean": 59.98,
+  "mean_cji_default": 59.43,
+  "mean_cji_clean": 60.0,
   "mean_abs_delta_cji": 0.69,
   "p50_abs_delta_cji": 0.6,
   "p95_abs_delta_cji": 1.7,
   "max_abs_delta_cji": 3.7,
-  "stage_agreement": 0.944,
-  "grade_agreement": 0.9693,
+  "stage_agreement": 0.9439,
+  "grade_agreement": 0.9692,
   "grade_moves_top10": [
     [
       "G5->G6",
@@ -25,7 +25,7 @@
     ],
     [
       "G3->G4",
-      69
+      67
     ],
     [
       "G7->G6",
@@ -41,24 +41,32 @@
     ],
     [
       "G4->G3",
-      2
+      3
+    ],
+    [
+      "G3->G2",
+      1
+    ],
+    [
+      "G2->G3",
+      1
     ]
   ],
   "clean_stage_counts": {
-    "S1": 161,
+    "S1": 158,
     "S5": 2444,
-    "S4": 2447,
-    "S3": 4704,
+    "S4": 2448,
+    "S3": 4705,
     "S6": 4001,
-    "S2": 1996
+    "S2": 1997
   },
   "clean_grade_counts": {
     "G1": 400,
-    "G7": 5606,
-    "G6": 3720,
-    "G5": 2353,
-    "G4": 1711,
-    "G3": 1563,
+    "G7": 5607,
+    "G6": 3721,
+    "G5": 2365,
+    "G4": 1700,
+    "G3": 1560,
     "G2": 400
   },
   "caveat": "clean 版以拼写估计替代 IPA，P 维可靠性 r=0.76 低于音标版，仅用于对第三方音标零依赖的发行场景；默认版精度更高。"

@@ -23,7 +23,7 @@ def _lex(path: Path):
 
 class V131Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.39.0")
+        self.assertEqual(cijie.__version__, "1.40.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_zipf_source_column_and_values(self):
@@ -58,9 +58,9 @@ class V131Test(unittest.TestCase):
         self.assertEqual(len(CORE_ENTRIES), 9511)
         self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 9511)
         counts = Counter(e["grade_band"] for e in CORE_ENTRIES)
-        self.assertEqual(counts["G5"], 2365)
-        self.assertEqual(counts["G6"], 1667)
-        self.assertEqual(counts["G7"], 1291)
+        self.assertEqual(counts["G5"], 2377)
+        self.assertEqual(counts["G6"], 1668)
+        self.assertEqual(counts["G7"], 1292)
         for w, band in (("evidently", "G5"), ("accompany", "G6"), ("picturesque", "G7")):
             e = CORE_BY_WORD[w]
             self.assertEqual(e["grade_band"], band)

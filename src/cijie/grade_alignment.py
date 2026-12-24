@@ -77,18 +77,27 @@ LEVEL_LABELS = {
 # 选择性必修 3,100、选修提高 4,200 三个课标量级参考档。全部为原创可配置预设，
 # 不复制任何官方词表；`reference` 仅说明所参考的公开累计词汇量量级。
 SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
-    "primary_basic": {"label": "小学基础（累计约 500）", "target": 500, "max_band": "G3", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级约 500 词量级"},
-    "primary_core": {"label": "小学核心（累计约 800）", "target": 800, "max_band": "G3", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级 + 100~300 拓展词量级"},
-    "junior_basic": {"label": "初中基础（累计约 1,600）", "target": 1600, "max_band": "G4", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级约 1,600 词量级"},
-    "junior_core": {"label": "初中核心（累计约 1,800）", "target": 1800, "max_band": "G4", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级+ 约 1,800 词量级"},
-    "senior_compulsory": {"label": "高中必修（累计约 2,100）", "target": 2100, "max_band": "G5", "exclude_flags": {"high", "medium"}, "reference": "高中课标必修累计约 2,100 词量级"},
-    "senior_basic": {"label": "高中基础（累计约 3,000）", "target": 3000, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "高中课标选择性必修下沿约 3,000 词量级"},
-    "senior_selective": {"label": "高中选择性必修（累计约 3,100）", "target": 3100, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "高中课标选择性必修累计约 3,100 词量级"},
-    "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "产品参考档：原高中核心预设（不对应课标原文）"},
-    "senior_elective": {"label": "高中选修提高（累计约 4,200）", "target": 4200, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "高中课标选修提高类累计约 4,000~4,200 词量级"},
-    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G6", "exclude_flags": {"high", "medium"}, "reference": "CET4 备考常见参考约 4,500 词量级（非官方大纲）"},
-    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "exclude_flags": {"high", "medium"}, "reference": "CET6 备考常见参考约 6,000 词量级（非官方大纲）"},
+    # v1.40：selection_mode
+    # - child_first：G1/G2 儿童池按 grade_rank 截取（小学 500/800 档）；
+    # - curriculum_priority：锁定全部 G1+G2，再从 G3–G5 按
+    #   zipf − 0.012×GAI 的课程优先分补足（初高中及以上累计档）。
+    "primary_basic": {"label": "小学基础（累计约 500）", "target": 500, "max_band": "G2", "selection_mode": "child_first", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级约 500 词量级"},
+    "primary_core": {"label": "小学核心（累计约 800）", "target": 800, "max_band": "G2", "selection_mode": "child_first", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级 + 100~300 拓展词量级"},
+    "junior_basic": {"label": "初中基础（累计约 1,600）", "target": 1600, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级约 1,600 词量级"},
+    "junior_core": {"label": "初中核心（累计约 1,800）", "target": 1800, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级+ 约 1,800 词量级"},
+    "senior_compulsory": {"label": "高中必修（累计约 2,100）", "target": 2100, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "高中课标必修累计约 2,100 词量级"},
+    "senior_basic": {"label": "高中基础（累计约 3,000）", "target": 3000, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "高中课标选择性必修下沿约 3,000 词量级"},
+    "senior_selective": {"label": "高中选择性必修（累计约 3,100）", "target": 3100, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "高中课标选择性必修累计约 3,100 词量级"},
+    "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "产品参考档：原高中核心预设（不对应课标原文）"},
+    "senior_elective": {"label": "高中选修提高（累计约 4,200）", "target": 4200, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "高中课标选修提高类累计约 4,000~4,200 词量级"},
+    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "CET4 备考常见参考约 4,500 词量级（非官方大纲）"},
+    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "CET6 备考常见参考约 6,000 词量级（非官方大纲）"},
 }
+
+# v1.40 课程优先分：词频为主、难度轻微惩罚。系数 0.012 使 GAI 相差 50 分
+# 约等价于 zipf 相差 0.6（约 2 倍词频），避免把高频难词全部排除，也避免只按
+# 频率选入明显超纲的生僻专业词。
+CURRICULUM_PRIORITY_ALPHA = 0.012
 
 # v1.37 证据地板：仅在 53 篇原创现代语料中出现 1 次左右、经强收缩的补充词
 # （frequency_evidence=supplemental_corpus，zipf 3.46–3.75，medium 置信度）
@@ -473,11 +482,29 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
     return assign_grade_bands(enriched, quotas=quotas)
 
 
+def curriculum_priority(row: Mapping[str, Any]) -> float:
+    """v1.40 课程优先分：词频为主、GAI 轻微惩罚。
+
+    仅用于初高中累计预设从 G3–G5 中补足选词，不改变 G1–G7 难度带或 CJI/GAI。
+    """
+    zipf = _float(row.get("zipf"), 0.0) or 0.0
+    gai = _float(row.get("gai"), 100.0) or 100.0
+    return zipf - CURRICULUM_PRIORITY_ALPHA * gai
+
+
 def select_school_preset(
     rows: Sequence[Mapping[str, Any]],
     preset: str = "primary_core",
 ) -> List[Dict[str, Any]]:
-    """按学段预设的累计上限选词；不复制任何官方词表，只按本库顺序截取。"""
+    """按学段预设的累计上限选词（不复制任何官方词表）。
+
+    v1.40 两种选词模式：
+    - ``child_first``（小学 500/800）：按 G1→G2 的 ``grade_rank`` 截取，
+      保持儿童适龄词表的稳定性；
+    - ``curriculum_priority``（初中及以上）：锁定全部 G1+G2（800 词），
+      再从 G3–G5 非敏感词中按 ``zipf − 0.012×GAI`` 从高到低补足，
+      使“高频常用词”优先于“难度低但生僻”的词进入核心累计档。
+    """
     key = (preset or "").strip().lower()
     if key not in SCHOOL_PRESETS:
         raise KeyError(f"未知学段预设：{preset!r}（可选：{', '.join(SCHOOL_PRESETS)}）")
@@ -492,6 +519,28 @@ def select_school_preset(
         if order.get(str(r.get("grade_band", "")).strip().upper(), 99) <= max_idx
         and str(r.get("content_flag", "none")).strip().lower() not in exclude
     ]
+    mode = str(cfg.get("selection_mode", "child_first"))
+    if mode == "curriculum_priority":
+        locked = [r for r in eligible if str(r.get("grade_band", "")).strip().upper() in ("G1", "G2")]
+        locked.sort(
+            key=lambda r: (
+                order.get(str(r.get("grade_band", "")).strip().upper(), 99),
+                int(str(r.get("grade_rank", "999999")).strip()) if str(r.get("grade_rank", "")).strip().isdigit() else 999999,
+                float(r.get("gai", 100.0) or 100.0),
+                str(r.get("word", "")),
+            )
+        )
+        pool = [r for r in eligible if str(r.get("grade_band", "")).strip().upper() in ("G3", "G4", "G5")]
+        pool.sort(
+            key=lambda r: (
+                -curriculum_priority(r),
+                float(r.get("gai", 100.0) or 100.0),
+                -(_float(r.get("zipf"), 0.0) or 0.0),
+                str(r.get("word", "")),
+            )
+        )
+        need = max(0, target - len(locked))
+        return (locked + pool[:need])[:target]
     eligible.sort(
         key=lambda r: (
             order.get(str(r.get("grade_band", "")).strip().upper(), 99),
@@ -531,7 +580,7 @@ def grade_summary(rows: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
         "level_counts": level_counts,
         "level_cuts": list(LEVEL_CUTS),
         "school_presets": {
-            k: {"label": v["label"], "target": v["target"], "max_band": v["max_band"], "reference": v.get("reference", "")}
+            k: {"label": v["label"], "target": v["target"], "max_band": v["max_band"], "selection_mode": v.get("selection_mode", "child_first"), "reference": v.get("reference", "")}
             for k, v in SCHOOL_PRESETS.items()
         },
         "gai_mean": round(sum(gai_values) / len(gai_values), 2) if gai_values else None,

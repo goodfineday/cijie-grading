@@ -2,6 +2,21 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.40.0] — 2026-12-24
+
+### 基础语义集、课程优先选词、17 个原创话题索引与 K12 原创覆盖探针
+
+- **G1/G2 新增 9 个基础语义词**（`child_language.py` `FOUNDATIONAL_SETS`）：`zero / first / second / third / fourth / fifth / colour / color / number`，以 tier 2、`foundational_set` 原因进入 G2；G1 400 / G2 400 保持不变。小学原创探针 225 词中 **212 词（94.22%）** 进入 `primary_core` 800，比 v1.39 的 204/226 提升。
+- **初中及以上 8 档预设改为「课程优先」选词**（`grade_alignment.py` `select_school_preset`）：先锁定全部非敏感 G1+G2（800 词），再从 G3–G5 按 `zipf − 0.012×GAI` 从高到低补足目标；小学 500/800 仍按 G1→G2 `grade_rank` 截取。修复 v1.39 中 `junior_core` 只取 G3 前 1,000、`senior_core` 完全不含 G5 的结构性偏差；`junior_core` 现含 G3 825 / G4 105 / G5 70，`senior_core` 含 G3 1,591 / G4 627 / G5 482。
+- **11 档预设难度严格递增**：CJI 均值 34.56 → 35.58 → 36.69 → 37.03 → 37.49 → 39.29 → 39.46 → 40.22 → 41.42 → 41.86 → 43.81（均值与中位数均严格递增）；11 档全部达到目标词数、核心内容覆盖 100%、内容标记全部 `none`。
+- **词性再修正 53 个**（`pos_extra.py` 的 `POS_OVERRIDES`）：39 个高频动词（`admit / advise / afford / assure / attend / beg / behold / belong / bless / bury / chase / depend / donate / earn / elect / excite / greet / inform / injure / insist / invite / invent / manage / mention / reduce / refuse / relax / remind / remove / repair / repeat / reveal / revise / select / solve / steal / suffer / warn / wrap`）与 14 个高频形容词（`calm / dead / exact / honest / loose / mad / narrow / rapid / rude / shy / solid / stupid / tight / wise`）。
+- **新增 17 个原创课程话题多标签索引**（`curriculum_topics.py`、`scripts/build_topic_index_v140.py`、`data/cijie_word_topics.tsv`）：把现有 40 个细主题归并为自我与家庭、学校与学习、语言与传媒、饮食与健康、身体与运动、情感与品格、动物与植物、自然与天气、家居与生活、服饰与购物、出行与交通、时间与历法、科学·数学·技术、艺术与音乐、社会与职业、文化与历史、地理与场所；共 **4,589 条 word-topic、4,328 个词有标签（27.47%）**，支持多标签（如 `water → food_health + nature_weather`）。
+- **新增 4 套原创 K12 原创探针**（`curriculum_probes.py`，方向性自检，非官方词表）：primary 225（G1–G5 100%，`primary_core` 94.22%）；junior 153（G1–G5 88.89%，`junior_core` 53.59%）；senior common 212（G1–G5 85.85%，`senior_core` 78.77%）；senior advanced 231（G1–G5 57.58%，`cet6_core` 57.58%，作为超高中核心的诚实边界）。
+- **学段分布与双词库**：默认 **G1 400 / G2 400 / G3 1,624 / G4 1,750 / G5 2,377 / G6 3,702 / G7 5,500**；CJI 均值 59.43、GAI 均值 60.05；clean-room G1 400 / G2 400 / G3 1,560 / G4 1,700 / G5 2,365 / G6 3,721 / G7 5,607，CJI 均值 60.00；clean-room r=0.9991、MAD 0.69、阶段一致 94.39%、学段一致 96.92%。
+- **核心内容与诊断刷新**：核心释义/例句 9,511 条（G1–G5 100%，G6 45.06%、G7 23.49%）；将 `second` 例句改为 7 词，使规则化 AI 预审 0 标记；`audit_core_content.py` 0 问题；`ai_editorial_review_v133.py` core 0 问题；`verify_provenance_v133.py` 8/8 PASS；GAI 边界 ±1 3,053 / ±2 6,132 / ±3 8,973，低确定 5,749（36.49%）；学习计划 G5 30 天/每日 20 → 600 新词/1,900 复习事件。
+- **数据契约与测试**：`dist_data/cijie-1.40.0/`（lexicon 15,753 / clean 15,753 / core_content 9,511 / senses_phrases 649 / word_topics 4,589；`lexicon.jsonl` 每词新增 `topics` 字段）；新增 `tests/test_v43.py` 7 项，**298 项测试通过**（skipped 2）。
+- **诚实边界**：G6/G7 核心仍为 45.06%/23.49%；学段层 CJI 均值 G2 37.31 仍略高于 G3 37.02（中位数 G1 32.7 / G2 34.5 / G3 37.2 严格递增，G3→G7 严格递增）；话题索引仅覆盖 27.47% 词条，功能词与通用词无话题标签；四套探针是原创方向性自检，不能宣称官方课标覆盖率；`primary_core` 仍有 13 个基础词（teens/ordinals 与 pork）不在 800 内，处于 G3–G5；junior/senior 探针覆盖率中等，`senior_advanced` 仅 57.58% 进入 CET6 预设，高阶学术词多在 G6/G7；课标数字仅作量级参考；AI 模拟与规则预审非真人；未做律师正式意见/软著/商标；不能绝对保证零法律风险；默认版 IPA 仍来自 CMUdict/Misaki（clean 版无 IPA）。
+
 ## [1.39.0] — 2026-12-24
 
 ### 课标量级扩至 11 档、G1/G2 儿童适龄词库重排与低龄词性再修正

@@ -255,7 +255,7 @@ say\t说；表达\tPlease say your name clearly for the recording.
 scene\t场景；现场\tThe last scene of the play takes place at a train station.
 season\t季节\tAutumn is my favorite season because the air is cool.
 seat\t座位；使就座\tPlease take a seat near the window.
-second\t第二；秒\tShe finished the puzzle in less than a minute, then tried a second one.
+second\t第二；秒\tShe tried a second puzzle after lunch.
 see\t看见；明白\tWe can see the lighthouse from our window.
 self\t自我；本人\tA short rest helped him feel like his old self again.
 sense\t感觉；意义；判断\tShe had a strong sense that someone was following her.
