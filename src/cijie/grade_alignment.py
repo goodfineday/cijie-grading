@@ -71,14 +71,25 @@ LEVEL_LABELS = {
     7: ("L7", "专业层", "Specialized"),
 }
 
-# 学段导出预设（累计上限；不是官方课标，只是产品可配置预设）
+# 学段导出预设（累计上限；不是官方课标，只是产品可配置预设）。
+# v1.37 起补充“基础档”量级（500 / 1,600 / 3,000），与“核心档”（800 / 1,800 / 3,500）
+# 一起覆盖中国英语学习常见累计词汇量区间；全部为原创可配置预设，不复制任何官方词表。
 SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
+    "primary_basic": {"label": "小学基础（累计约 500）", "target": 500, "max_band": "G3", "exclude_flags": {"high", "medium"}},
     "primary_core": {"label": "小学核心（累计约 800）", "target": 800, "max_band": "G3", "exclude_flags": {"high", "medium"}},
+    "junior_basic": {"label": "初中基础（累计约 1,600）", "target": 1600, "max_band": "G4", "exclude_flags": {"high", "medium"}},
     "junior_core": {"label": "初中核心（累计约 1,800）", "target": 1800, "max_band": "G4", "exclude_flags": {"high", "medium"}},
+    "senior_basic": {"label": "高中基础（累计约 3,000）", "target": 3000, "max_band": "G6", "exclude_flags": {"high"}},
     "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G6", "exclude_flags": {"high"}},
     "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G6", "exclude_flags": set()},
     "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "exclude_flags": set()},
 }
+
+# v1.37 证据地板：仅在 53 篇原创现代语料中出现 1 次左右、经强收缩的补充词
+# （frequency_evidence=supplemental_corpus，zipf 3.46–3.75，medium 置信度）
+# 证据强度不足以进入小学/初中/高中学校学段，默认抬至 G6（大学基础）及以上。
+# 已经通过儿童池进入 G1/G2 的词不受此地板影响（儿童适龄性另有硬过滤）。
+SUPPLEMENTAL_GRADE_FLOOR = 6
 
 
 @dataclass(frozen=True)
@@ -261,6 +272,18 @@ def content_band_floor(flag: str) -> int:
     return 1
 
 
+def evidence_band_floor(row: Mapping[str, Any]) -> int:
+    """v1.37 词频证据地板：短文本单次出现的补充词最低进入 G6。
+
+    只影响 ``frequency_evidence == 'supplemental_corpus'`` 的词；它们的 zipf 是
+    在 53 篇原创现代语料上强收缩得到的 medium 证据，不应被解释为“适合初中/高中”。
+    G1/G2 儿童池由独立适龄硬过滤决定，不在此处重复约束。
+    """
+    if str(row.get("frequency_evidence", "")).strip().lower() == "supplemental_corpus":
+        return SUPPLEMENTAL_GRADE_FLOOR
+    return 1
+
+
 def _set_band(r: Dict[str, Any], code: str, rank: int) -> None:
     band = GRADE_BY_CODE[code]
     r["grade_band"] = band.code
@@ -375,6 +398,7 @@ def assign_grade_bands(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] 
         lvl = difficulty_level(_float(r.get("gai"), 50.0) or 50.0)
         band_idx = 3 if lvl <= 3 else lvl
         band_idx = max(band_idx, content_band_floor(str(r.get("content_flag", "none"))))
+        band_idx = max(band_idx, evidence_band_floor(r))
         band_idx = min(7, band_idx)
         buckets[GRADE_BANDS[band_idx - 1].code].append(i)
     for code in ("G3", "G4", "G5", "G6", "G7"):

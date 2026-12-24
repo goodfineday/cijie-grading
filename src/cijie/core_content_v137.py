@@ -1,0 +1,62 @@
+"""v1.37 原创 G3/G4 核心释义/例句补齐（51 个词）。
+
+目标：让小学高段（G3）与初中（G4）在 v1.37 学段校准后核心内容覆盖均达到 100%。
+全部中文释义与英文例句均由本项目独立撰写，未抄用任何教材、词典或第三方内容。
+"""
+
+CORE_G3_V137_ENTRIES = (
+    ("furnish", "为……配备家具；提供", "They plan to furnish the small room with a desk and a bright lamp."),
+    ("gallant", "英勇的；殷勤有礼的", "The gallant firefighter went back into the smoke to help the child."),
+    ("mallow", "锦葵（一种开花植物）", "A patch of mallow grew beside the old stone wall."),
+)
+
+CORE_G4_V137_ENTRIES = (
+    ("aglow", "发光的；洋溢着光彩的", "The hall was aglow with warm lantern light."),
+    ("angrily", "生气地；愤怒地", "He shut the door angrily after the argument."),
+    ("ardour", "热情；热忱", "She spoke about the project with real ardour."),
+    ("awfully", "非常；极其；糟糕地", "The path was awfully muddy after the storm."),
+    ("biplane", "双翼飞机", "An old biplane flew low over the fields."),
+    ("bleat", "咩咩叫；低声抱怨", "The lambs began to bleat when the farmer arrived."),
+    ("boldly", "大胆地；勇敢地", "She boldly asked the guest a difficult question."),
+    ("boyish", "男孩般的；孩子气的", "His boyish smile made everyone feel at ease."),
+    ("bravely", "勇敢地", "The team bravely continued the climb in the rain."),
+    ("calmly", "冷静地；平静地", "She calmly explained the rules to the new students."),
+    ("chiefly", "主要地；首要地", "The garden is chiefly known for its tall roses."),
+    ("chipmunk", "花栗鼠", "A chipmunk darted across the path and vanished."),
+    ("clatter", "发出咔哒声；嘈杂声", "The wooden blocks clatter onto the floor."),
+    ("cunning", "狡猾的；巧妙的", "The cunning fox waited quietly behind the fence."),
+    ("dreadful", "可怕的；糟糕的", "The old bridge looked dreadful in the storm."),
+    ("dreary", "沉闷的；阴郁的", "It was a dreary afternoon with cold rain."),
+    ("dusky", "昏暗的；微暗的", "We walked home through the dusky streets."),
+    ("eagerly", "急切地；渴望地", "The children eagerly opened the box of books."),
+    ("faintly", "微弱地；隐约地", "A bell rang faintly in the distance."),
+    ("fearful", "害怕的；令人担忧的", "The puppy was fearful of the loud vacuum cleaner."),
+    ("footman", "（旧时）男仆；侍从", "The footman opened the carriage door for the guests."),
+    ("gladly", "乐意地；高兴地", "I will gladly check your homework after lunch."),
+    ("gravely", "严肃地；严重地", "The doctor spoke gravely about the need for rest."),
+    ("grimly", "严峻地；冷酷地", "The coach grimly watched the final minutes of the match."),
+    ("hastily", "匆忙地；草率地", "She hastily packed her bag and ran to the station."),
+    ("hovel", "简陋小屋；棚屋", "The old hovel stood alone at the edge of the field."),
+    ("inquire", "询问；打听", "Please inquire at the front desk for the room number."),
+    ("jeer", "嘲笑；讥讽", "It is unkind to jeer at someone who is learning."),
+    ("larder", "食品储藏室", "The cook kept jars of jam in the cool larder."),
+    ("lightly", "轻轻地；少量地", "She tapped the window lightly to get my attention."),
+    ("loudly", "大声地；响亮地", "The referee blew the whistle loudly."),
+    ("manhood", "成年；男子气概", "The story follows a boy on his journey to manhood."),
+    ("muskrat", "麝鼠", "A muskrat swam along the bank of the pond."),
+    ("oriole", "黄鹂；拟黄鹂", "An oriole built its nest high in the tree."),
+    ("peddler", "小贩；沿街叫卖者", "A peddler sold warm roasted nuts near the gate."),
+    ("plainly", "清楚地；朴素地", "He plainly explained why the plan needed to change."),
+    ("proudly", "自豪地", "The students proudly showed their model bridge."),
+    ("remarked", "评论；说起", "She remarked that the garden looked lovely in spring."),
+    ("scarcely", "几乎不；勉强", "We had scarcely sat down when the bell rang."),
+    ("scow", "平底驳船", "A heavy scow carried coal down the river."),
+    ("softly", "轻柔地；轻声地", "The nurse closed the door softly."),
+    ("stamen", "雄蕊", "Each stamen holds pollen at its tip."),
+    ("stockade", "栅栏围寨；围桩", "The settlers built a wooden stockade around the camp."),
+    ("swiftly", "迅速地；敏捷地", "The fire crew swiftly cleared the fallen branches."),
+    ("thimble", "顶针；针箍", "Grandma wore a silver thimble while sewing."),
+    ("tightly", "紧紧地；牢固地", "He held the rope tightly with both hands."),
+    ("wigwam", "圆顶棚屋（北美原住民传统住宅）", "The children built a small wigwam from branches and cloth."),
+    ("wildly", "狂野地；剧烈地", "The flags waved wildly in the strong wind."),
+)

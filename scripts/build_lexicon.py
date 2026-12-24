@@ -512,7 +512,7 @@ def main() -> int:
     ap.add_argument("--zipf-fallback", type=float, default=1.0, help="--zipf-map 未覆盖词的保守回退 zipf（默认 1.0）")
     ap.add_argument(
         "--zipf-source-label",
-        default="CiJie-Original-Frequency-1.1 (Project Gutenberg public-domain texts, children-weighted + CiJie original corpus; self-computed; no third-party frequency data)",
+        default="CiJie-Original-Frequency-1.4 (Project Gutenberg public-domain texts, children-weighted + 65 original texts; self-computed; no third-party frequency data)",
         help="写入 summary 的 zipf 来源说明",
     )
     args = ap.parse_args()

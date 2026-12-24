@@ -18,6 +18,8 @@ Copyright (c) 2026 goodfineday (词阶 CiJie)
 - word、CJI/GAI/学段/主题等标注、原创中文释义与英文例句、义项/短语、短文脚本：
   均为本项目独立撰写或计算（CiJie-Original-Content-1.0）。
 
+补充（v1.37）：1,010 个短文本补充词（frequency_evidence=supplemental_corpus，zipf 3.46–3.75，medium）默认最低进入 G6；新增 8 档原创可配置学段量级预设（500/800/1,600/1,800/3,000/3,500/4,500/6,000）与 51 条原创核心释义/例句（core_content_v137.py，G1–G4 覆盖 100%）；修正 14 个词性误判。上述均为本项目独立撰写或计算，未复制任何官方课标词表、教材目录或第三方词典。
+
 补充（v1.36）：G1/G2 儿童池扩至 800 并均衡为 G1 400 / G2 400；其中 107 个小学中段 3–4 年级扩展词由本项目独立整理（child_extension_v136.py，原创主题分组，非教材/课标/词典词表），19 个星期/月份词由小写归一化修复纳入；AI 模拟教师预审记录见 reports/v1.18/ai_teacher_review_v136.json（非真人）。
 
 补充（v1.35）：默认词频升级为 Original-Frequency-1.4：15,753 词覆盖率达到 100%（corpus_measured 14,743 / supplemental_corpus 1,010 / morphological_backoff 0 / missing 0）；1,010 个现代补充词来自 53 篇原创现代说明文的计数，zipf 3.46–3.75 为带不确定性的经验贝叶斯收缩估计，多为单次出现，不等同于 2.5 亿 token 级混合总池的实测值。

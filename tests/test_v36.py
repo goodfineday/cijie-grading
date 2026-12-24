@@ -22,7 +22,7 @@ def read_tsv(p: Path):
 
 class V133Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.36.0")
+        self.assertEqual(cijie.__version__, "1.37.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_clean_room_lexicon(self):
@@ -74,13 +74,13 @@ class V133Test(unittest.TestCase):
 
     def test_new_content_and_review(self):
         core = read_tsv(ROOT / "data" / "cijie_core_content.tsv")
-        self.assertEqual(len(core), 9241)
-        self.assertEqual(len({r["word"] for r in core}), 9241)
+        self.assertEqual(len(core), 9292)
+        self.assertEqual(len({r["word"] for r in core}), 9292)
         words = {r["word"] for r in core}
         for w in ("overconfidence", "driverless", "midsection", "catastrophe", "foolishness"):
             self.assertIn(w, words)
         rep = json.loads((ROOT / "reports" / "v1.18" / "ai_editorial_review_v133.json").read_text(encoding="utf-8"))
-        self.assertEqual(rep["core_checked"], 9241)
+        self.assertEqual(rep["core_checked"], 9292)
         self.assertEqual(rep["core_issues"], 0)
         self.assertFalse(rep["human_review"])
 

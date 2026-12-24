@@ -1,0 +1,186 @@
+"""导出 v1.32 稳定数据契约（JSONL + manifest + JSON Schema），供小程序/资料管线使用。
+
+用法：
+    python scripts/export_data_contract_v132.py --out-dir dist_data/cijie-1.37.0
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import shutil
+from pathlib import Path
+from typing import Any, Dict, List
+
+from cijie.grade_alignment import gai_level_posterior
+
+ROOT = Path(__file__).resolve().parent.parent
+LEXICON_VERSION = "1.37.0"
+SCHEMA_VERSION = "cijie-data-contract-1.1"
+
+FLOAT_FIELDS = {"zipf", "cji", "cji_low", "cji_high", "gai", "gai_ease", "gai_margin", "l2_zh_load", "child_score"}
+INT_FIELDS = {"grade_rank", "syllable_count", "phoneme_count", "family_size"}
+BOOL_STR_FIELDS = {"child_eligible"}
+
+FIELD_DOC = {
+    "word": "lowercase English lemma entry",
+    "ipa": "IPA pronunciation string (source noted in ipa_source)",
+    "ipa_source": "cmudict_ipa | misaki_lexicon_ipa | cmudict_spelling_variant | cijie_morph_ipa | cijie_rule_ipa",
+    "pos": "primary part of speech",
+    "register": "register label or empty if unavailable",
+    "concreteness": "optional concreteness score",
+    "opacity": "optional opacity score",
+    "zipf": "frequency value on log10(count/total*1e6)+3 scale",
+    "zipf_source": "own_profile | own_modern_supplement | own_morph_backoff | fallback_1",
+    "frequency_evidence": "corpus_measured | supplemental_corpus | morphological_backoff | missing",
+    "zipf_confidence": "high | medium | low | none",
+    "cji": "CGF-1.4 difficulty score 0-100",
+    "gai": "grade alignment index",
+    "gai_margin": "absolute distance from GAI to nearest LEVEL_CUTS boundary",
+    "grade_band": "G1-G7 (own grade adaptation band, not official curriculum mapping)",
+    "review_status": "auto_assisted_unreviewed | curated_overrides_unreviewed; AI precheck is separate and never labeled human_reviewed",
+}
+
+
+def read_tsv(path: Path) -> List[Dict[str, str]]:
+    with path.open("r", encoding="utf-8-sig", newline="") as fh:
+        return list(csv.DictReader(fh, delimiter="\t"))
+
+
+def typed_row(row: Dict[str, str]) -> Dict[str, Any]:
+    out: Dict[str, Any] = {}
+    for k, v in row.items():
+        if v is None:
+            out[k] = None
+        elif k in FLOAT_FIELDS:
+            out[k] = float(v) if str(v).strip() else None
+        elif k in INT_FIELDS:
+            out[k] = int(float(v)) if str(v).strip() else None
+        else:
+            out[k] = v
+    return out
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / "cijie-1.37.0")
+    args = ap.parse_args()
+    out_dir = args.out_dir
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    lex = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
+    core = read_tsv(ROOT / "data" / "cijie_core_content.tsv")
+    sp = read_tsv(ROOT / "data" / "cijie_senses_phrases.tsv")
+    core_by_word = {r["word"]: r for r in core}
+
+    lex_path = out_dir / "lexicon.jsonl"
+    with lex_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for r in lex:
+            item = typed_row(r)
+            if item.get("gai") is not None:
+                item["gai_level_posterior"] = gai_level_posterior(item["gai"], 2.0)
+            c = core_by_word.get(r["word"])
+            item["content"] = {
+                "meaning_zh": c["meaning_zh"],
+                "example_original": c["example_original"],
+                "grade_band": c["grade_band"],
+            } if c else None
+            fh.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+    clean_lex = read_tsv(ROOT / "data" / "cijie_lexicon_clean.tsv")
+    clean_path = out_dir / "lexicon_clean.jsonl"
+    with clean_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for r in clean_lex:
+            item = typed_row(r)
+            if item.get("gai") is not None:
+                item["gai_level_posterior"] = gai_level_posterior(item["gai"], 2.0)
+            c = core_by_word.get(r["word"])
+            item["content"] = {
+                "meaning_zh": c["meaning_zh"],
+                "example_original": c["example_original"],
+                "grade_band": c["grade_band"],
+            } if c else None
+            fh.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+    core_path = out_dir / "core_content.jsonl"
+    with core_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for r in core:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+    sp_path = out_dir / "senses_phrases.jsonl"
+    with sp_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for r in sp:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+    schema = {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": f"cijie-lexicon-{LEXICON_VERSION}.schema.json",
+        "title": "CiJie lexicon entry",
+        "type": "object",
+        "required": ["word", "ipa", "pos", "zipf", "zipf_source", "frequency_evidence", "zipf_confidence", "cji", "gai", "gai_margin", "grade_band"],
+        "properties": {
+            "word": {"type": "string"},
+            "ipa": {"type": "string"},
+            "zipf": {"type": "number"},
+            "zipf_source": {"type": "string", "enum": ["own_profile", "own_modern_supplement", "own_morph_backoff", "fallback_1"]},
+            "frequency_evidence": {"type": "string", "enum": ["corpus_measured", "supplemental_corpus", "morphological_backoff", "missing"]},
+            "zipf_confidence": {"type": "string", "enum": ["high", "medium", "low", "none"]},
+            "cji": {"type": "number"},
+            "gai": {"type": "number"},
+            "gai_margin": {"type": "number"},
+            "grade_band": {"type": "string", "enum": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]},
+            "gai_level_posterior": {"type": "object", "description": "L1-L7 soft level probabilities at sigma=2.0"},
+            "content": {"type": ["object", "null"]},
+        },
+    }
+    schema_path = out_dir / "schema.json"
+    schema_path.write_text(json.dumps(schema, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    notice_src = ROOT / "NOTICE"
+    if notice_src.exists():
+        shutil.copy2(notice_src, out_dir / "NOTICE")
+
+    manifest = {
+        "schema_version": SCHEMA_VERSION,
+        "lexicon_version": LEXICON_VERSION,
+        "algorithm_version": "CGF-1.4",
+        "grade_framework": "GAI-1.2",
+        "generated_for": "CiJie mini-program / material pipeline data contract",
+        "counts": {
+            "lexicon": len(lex),
+            "lexicon_clean": len(clean_lex),
+            "core_content": len(core),
+            "senses_phrases": len(sp),
+        },
+        "files": {},
+        "fields": FIELD_DOC,
+        "source_and_license": {
+            "original_content_license": "CiJie content license (see NOTICE in repository root)",
+            "frequency": "self-computed own profile (Project Gutenberg public-domain aggregated counts + CiJie original corpus); no third-party frequency table",
+            "ipa": "CMUdict-derived and Misaki-derived entries remain under their own terms; see NOTICE",
+            "notice_included": notice_src.exists(),
+        },
+        "stability": "schema_version 仅在破坏性字段变更时递增；新增字段保持向后兼容。",
+    }
+    for p in (lex_path, clean_path, core_path, sp_path, schema_path):
+        manifest["files"][p.name] = {
+            "bytes": p.stat().st_size,
+            "sha256": sha256_file(p),
+        }
+    manifest_path = out_dir / "manifest.json"
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps({"out_dir": str(out_dir), "counts": manifest["counts"], "files": manifest["files"]}, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

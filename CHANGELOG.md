@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.37.0] — 2026-12-24
+
+### 学段证据地板、8 档课标量级预设、G1–G4 核心内容 100% 与词性修正
+
+- **补充词证据地板**：`grade_alignment.py` 新增 `evidence_band_floor()`；`frequency_evidence=supplemental_corpus` 的 1,010 个短文本强收缩词（zipf 3.46–3.75，medium）默认最低进入 **G6（大学基础）**，不再把 `quasar / zygote / gluon / alkene` 等 41 个词放进初中、124 个词放进高中；唯一儿童池豁免词为 `sunroom`（G2）。
+- **学段再校准**：G1 400 / G2 400 / G3 1,689 / **G4 1,712 / G5 2,360 / G6 3,698** / G7 5,494；迁移审计 `grade_migration_v136_to_v137.json`：15,753 词中 **171 词（1.09%）**变化（G4→G6 42、G5→G6 124、G4→G5 3、G3↔G4 各 1），净变化 G4 −45、G5 −121、G6 +166。
+- **8 档原创可配置学段量级预设**（`SCHOOL_PRESETS`，非官方课标词表）：`primary_basic` 500（G1 400+G2 100）、`primary_core` 800（G1 400+G2 400）、`junior_basic` 1,600、`junior_core` 1,800、`senior_basic` 3,000、`senior_core` 3,500、`cet4_core` 4,500、`cet6_core` 6,000；全部达到目标词数。
+- **原创核心内容补齐 51 条**（`core_content_v137.py`）：G3 3 条（furnish / gallant / mallow）+ G4 48 条（aglow、angrily、inquire、wigwam 等），合计 **9,292 条**；**G1 100% / G2 100% / G3 100% / G4 100%**，G5 90.72%、G6 45.00%、G7 23.41%，总覆盖 58.99%；`audit_core_content.py` 0 问题。
+- **词性修正 14 个**（`pos_extra.py`）：furnish→verb、cunning→adj、aglow→adj、bleat/clatter/jeer→verb，以及 abrade/demote/rehire/resize/retool→verb、costar/prefab/mynah→noun。
+- **报告与诊断**：`curriculum_alignment_v137.json`（8 档预设画像、词性/主题 Top10、相邻档新增词难度、G3–G7 难度梯度、G1–G4 核心 100%、补充词地板审计）；`gai_boundary_v132.json` ±1 3,058 / ±2 6,150 / ±3 8,972；AI 编辑预审核心 9,292 条 0 问题；provenance 8/8 PASS；clean-room r=0.9991、MAD 0.69、阶段一致 94.36%、学段一致 96.95%；G1 400/G2 400/G3 1,623/G4 1,668/G5 2,342/G6 3,719/G7 5,601。
+- **数据契约**：`dist_data/cijie-1.37.0/`（lexicon 15,753 / lexicon_clean 15,753 / core_content 9,292 / senses_phrases 649）；测试 275 项通过（skipped 2）。
+- **诚实边界**：补充词仍是短文本+强收缩的证据，抬至 G6 是保守默认，不等于其真实难度已被实测；v1.37 未重训 CGF/GAI 权重，仅加学段证据地板与 14 个词性修正；G1→G2→G3 的均值梯度非严格递增（G3 吸收 the/of/man 等高频功能词，G3 均值 36.53 低于 G2 39.52），G3–G7 梯度严格递增；G5–G7 核心内容覆盖仍为 90.72%/45.00%/23.41%；AI 模拟非真人；未做律师意见/软著/商标；不能绝对保证零法律风险；默认版 IPA 仍来自 CMUdict/Misaki（clean 版无 IPA）。
+
 ## [1.36.0] — 2026-12-24
 
 ### G1/G2 均衡 400/400、儿童池扩至 800、学段校准与课标阶段适配

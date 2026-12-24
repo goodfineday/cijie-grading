@@ -35,28 +35,28 @@
     "grade_counts": {
       "G1": 400,
       "G2": 400,
-      "G3": 1625,
-      "G4": 1713,
-      "G5": 2458,
-      "G6": 3556,
+      "G3": 1623,
+      "G4": 1668,
+      "G5": 2342,
+      "G6": 3719,
       "G7": 5601
     },
     "cumulative_counts": {
       "G1": 400,
       "G2": 800,
-      "G3": 2425,
-      "G4": 4138,
-      "G5": 6596,
+      "G3": 2423,
+      "G4": 4091,
+      "G5": 6433,
       "G6": 10152,
       "G7": 15753
     },
     "level_counts": {
       "L1": 477,
       "L2": 858,
-      "L3": 924,
-      "L4": 1829,
+      "L3": 925,
+      "L4": 1821,
       "L5": 2479,
-      "L6": 3576,
+      "L6": 3583,
       "L7": 5610
     },
     "level_cuts": [
@@ -68,15 +68,30 @@
       68.0
     ],
     "school_presets": {
+      "primary_basic": {
+        "label": "小学基础（累计约 500）",
+        "target": 500,
+        "max_band": "G3"
+      },
       "primary_core": {
         "label": "小学核心（累计约 800）",
         "target": 800,
         "max_band": "G3"
       },
+      "junior_basic": {
+        "label": "初中基础（累计约 1,600）",
+        "target": 1600,
+        "max_band": "G4"
+      },
       "junior_core": {
         "label": "初中核心（累计约 1,800）",
         "target": 1800,
         "max_band": "G4"
+      },
+      "senior_basic": {
+        "label": "高中基础（累计约 3,000）",
+        "target": 3000,
+        "max_band": "G6"
       },
       "senior_core": {
         "label": "高中核心（累计约 3,500）",
@@ -97,8 +112,8 @@
     "gai_mean": 60.36,
     "gai_min": 17.3,
     "gai_max": 91.2,
-    "gai_margin_lt_2": 6072,
-    "gai_margin_lt_1": 2968,
+    "gai_margin_lt_2": 6070,
+    "gai_margin_lt_1": 2966,
     "content_flags": {
       "none": 15660,
       "medium": 50,

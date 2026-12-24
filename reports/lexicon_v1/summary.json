@@ -36,7 +36,7 @@
   "word_selection": "original curated candidate lists (data/lexicon_src), not from textbooks/dictionaries/commercial word lists",
   "ipa_notice": "IPA from CMU Pronouncing Dictionary via eng-to-ipa (BSD-style; acknowledge Carnegie Mellon University) where available; British-to-American spelling variants recovered from CMU are marked cmudict_spelling_variant; remaining words use Misaki English lexicon (Apache-2.0, build-time only) marked misaki_lexicon_ipa, with project-owned spelling-variant/compound rules (cijie_morph_ipa) and a small hand-written fallback table (cijie_rule_ipa); no eSpeak dependency. See docs/LEXICON.md",
   "annotation": "cijie autolabel heuristics (pos/register/concreteness) + own frequency profile (public-domain texts + original corpus, self-computed; no wordfreq); 312 advanced words carry curated semantic overrides (concreteness/opacity) and curated POS/register, marked curated_overrides_unreviewed",
-  "zipf_source": "CiJie-Original-Frequency-1.4 (Project Gutenberg public-domain aggregated counts + 53 CiJie original corpus texts; empirical-Bayes shrinkage for modern-only terms, self-computed; no third-party frequency data)",
+  "zipf_source": "CiJie-Original-Frequency-1.4 (Project Gutenberg public-domain texts, children-weighted + 65 original texts; self-computed; no third-party frequency data)",
   "zipf_fallback": 1.0,
   "zipf_map_covered": 15753,
   "zipf_source_counts": {
@@ -60,17 +60,17 @@
     "G1": 400,
     "G2": 400,
     "G3": 1689,
-    "G4": 1757,
-    "G5": 2481,
-    "G6": 3532,
+    "G4": 1712,
+    "G5": 2360,
+    "G6": 3698,
     "G7": 5494
   },
   "cumulative_grade_counts": {
     "G1": 400,
     "G2": 800,
     "G3": 2489,
-    "G4": 4246,
-    "G5": 6727,
+    "G4": 4201,
+    "G5": 6561,
     "G6": 10259,
     "G7": 15753
   },
@@ -78,9 +78,9 @@
     "L1": 520,
     "L2": 863,
     "L3": 951,
-    "L4": 1874,
-    "L5": 2494,
-    "L6": 3548,
+    "L4": 1865,
+    "L5": 2497,
+    "L6": 3554,
     "L7": 5503
   },
   "level_cuts": [
@@ -92,15 +92,30 @@
     68.0
   ],
   "school_presets": {
+    "primary_basic": {
+      "label": "小学基础（累计约 500）",
+      "target": 500,
+      "max_band": "G3"
+    },
     "primary_core": {
       "label": "小学核心（累计约 800）",
       "target": 800,
       "max_band": "G3"
     },
+    "junior_basic": {
+      "label": "初中基础（累计约 1,600）",
+      "target": 1600,
+      "max_band": "G4"
+    },
     "junior_core": {
       "label": "初中核心（累计约 1,800）",
       "target": 1800,
       "max_band": "G4"
+    },
+    "senior_basic": {
+      "label": "高中基础（累计约 3,000）",
+      "target": 3000,
+      "max_band": "G6"
     },
     "senior_core": {
       "label": "高中核心（累计约 3,500）",
@@ -124,13 +139,13 @@
   "lemma_linked": 160,
   "entry_structure": {
     "n_entries": 15753,
-    "n_word_families": 13482,
-    "n_multi_entry_families": 1760,
-    "mean_entries_per_family": 1.168,
+    "n_word_families": 13480,
+    "n_multi_entry_families": 1762,
+    "mean_entries_per_family": 1.169,
     "max_family_size": 7,
     "entry_type_counts": {
-      "base": 13200,
-      "derived": 2324,
+      "base": 13198,
+      "derived": 2326,
       "inflected": 139,
       "proper_name": 85,
       "abbreviation": 5
@@ -206,10 +221,10 @@
     "high": 43
   },
   "core_content": {
-    "core_entries": 9241,
-    "core_in_lexicon": 9241,
+    "core_entries": 9292,
+    "core_in_lexicon": 9292,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.5866,
+    "coverage_ratio": 0.5899,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
     "sense_entries": 280,
     "phrase_entries": 369

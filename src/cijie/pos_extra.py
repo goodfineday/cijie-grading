@@ -219,5 +219,10 @@ POS_OVERRIDES: dict[str, str] = {
     # v1.13: reviewed primary POS corrections
     "stalwart": "adj", "crumbly": "adj", "gosling": "noun",
     "ablate": "verb", "forecourt": "noun",
+    # v1.37: 中小学基础学段明显词性误判修正（原后缀/短词默认名词规则）
+    "aglow": "adj", "bleat": "verb", "clatter": "verb", "cunning": "adj",
+    "furnish": "verb", "jeer": "verb",
+    "abrade": "verb", "demote": "verb", "rehire": "verb", "resize": "verb",
+    "retool": "verb", "costar": "noun", "prefab": "noun", "mynah": "noun",
 }
 EXTRA_POS.update(POS_OVERRIDES)
