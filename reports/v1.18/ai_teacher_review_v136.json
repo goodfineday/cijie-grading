@@ -1,0 +1,1903 @@
+{
+  "review_type": "ai_simulated_teacher_pre_review_not_human",
+  "n_words": 126,
+  "accepted_g2": 126,
+  "rejected": [],
+  "vote_distribution": {
+    "2": 38,
+    "3": 88
+  },
+  "records": [
+    {
+      "word": "answer",
+      "category": "school",
+      "gai": "38.2",
+      "zipf": "5.31",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "art",
+      "category": "school",
+      "gai": "36.2",
+      "zipf": "5.04",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "august",
+      "category": "time",
+      "gai": "35.2",
+      "zipf": "4.52",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "back",
+      "category": "function",
+      "gai": "32.5",
+      "zipf": "6.07",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "badminton",
+      "category": "sports",
+      "gai": "78.3",
+      "zipf": "1.43",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G3",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "basket",
+      "category": "object",
+      "gai": "34.0",
+      "zipf": "4.68",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "basketball",
+      "category": "sports",
+      "gai": "70.9",
+      "zipf": "2.95",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G3",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "behind",
+      "category": "preposition",
+      "gai": "38.2",
+      "zipf": "5.52",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "bell",
+      "category": "object",
+      "gai": "30.0",
+      "zipf": "4.82",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "belt",
+      "category": "clothing",
+      "gai": "34.0",
+      "zipf": "4.35",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "between",
+      "category": "preposition",
+      "gai": "38.9",
+      "zipf": "5.62",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "bicycle",
+      "category": "transport",
+      "gai": "45.4",
+      "zipf": "4.11",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "blanket",
+      "category": "home",
+      "gai": "37.1",
+      "zipf": "4.42",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "board",
+      "category": "object",
+      "gai": "29.1",
+      "zipf": "5.08",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "bone",
+      "category": "body",
+      "gai": "32.9",
+      "zipf": "4.44",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "bottle",
+      "category": "home",
+      "gai": "33.9",
+      "zipf": "4.67",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "bowl",
+      "category": "home",
+      "gai": "34.1",
+      "zipf": "4.30",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "breakfast",
+      "category": "food",
+      "gai": "46.9",
+      "zipf": "4.98",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "bush",
+      "category": "nature",
+      "gai": "30.8",
+      "zipf": "4.70",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "busy",
+      "category": "adjective",
+      "gai": "34.2",
+      "zipf": "5.00",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "candle",
+      "category": "object",
+      "gai": "35.6",
+      "zipf": "4.48",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "cart",
+      "category": "object",
+      "gai": "31.4",
+      "zipf": "4.67",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "cave",
+      "category": "nature",
+      "gai": "30.7",
+      "zipf": "4.71",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "cheer",
+      "category": "action",
+      "gai": "34.1",
+      "zipf": "4.50",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "chinese",
+      "category": "school",
+      "gai": "40.7",
+      "zipf": "4.47",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "circle",
+      "category": "math",
+      "gai": "33.2",
+      "zipf": "4.78",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "class",
+      "category": "school",
+      "gai": "38.3",
+      "zipf": "5.08",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "coach",
+      "category": "community",
+      "gai": "34.8",
+      "zipf": "4.34",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "color",
+      "category": "body",
+      "gai": "40.4",
+      "zipf": "4.78",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "comb",
+      "category": "home",
+      "gai": "42.4",
+      "zipf": "3.96",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "cookie",
+      "category": "food",
+      "gai": "54.6",
+      "zipf": "2.82",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "corn",
+      "category": "nature",
+      "gai": "30.8",
+      "zipf": "4.74",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "dig",
+      "category": "action",
+      "gai": "32.5",
+      "zipf": "4.37",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "doctor",
+      "category": "community",
+      "gai": "38.5",
+      "zipf": "5.26",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "down",
+      "category": "preposition",
+      "gai": "30.8",
+      "zipf": "6.17",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "english",
+      "category": "school",
+      "gai": "36.3",
+      "zipf": "5.25",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "excuse",
+      "category": "everyday",
+      "gai": "36.4",
+      "zipf": "4.61",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "february",
+      "category": "time",
+      "gai": "54.1",
+      "zipf": "4.12",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "fence",
+      "category": "object",
+      "gai": "32.6",
+      "zipf": "4.66",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "fetch",
+      "category": "action",
+      "gai": "34.1",
+      "zipf": "4.42",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "flag",
+      "category": "object",
+      "gai": "32.1",
+      "zipf": "4.58",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "flour",
+      "category": "food",
+      "gai": "36.4",
+      "zipf": "4.24",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "fork",
+      "category": "home",
+      "gai": "41.1",
+      "zipf": "4.12",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "free",
+      "category": "adjective",
+      "gai": "32.2",
+      "zipf": "5.29",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "friday",
+      "category": "time",
+      "gai": "50.6",
+      "zipf": "4.18",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "friendly",
+      "category": "adjective",
+      "gai": "46.6",
+      "zipf": "4.75",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "funny",
+      "category": "adjective",
+      "gai": "36.9",
+      "zipf": "4.76",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "gate",
+      "category": "object",
+      "gai": "29.1",
+      "zipf": "4.91",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "hamburger",
+      "category": "food",
+      "gai": "77.4",
+      "zipf": "1.70",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G3",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "heavy",
+      "category": "adjective",
+      "gai": "34.1",
+      "zipf": "5.20",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "hen",
+      "category": "animal",
+      "gai": "33.0",
+      "zipf": "4.30",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "hotel",
+      "category": "place",
+      "gai": "32.4",
+      "zipf": "4.75",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "in",
+      "category": "preposition",
+      "gai": "23.2",
+      "zipf": "7.21",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "january",
+      "category": "time",
+      "gai": "52.9",
+      "zipf": "4.20",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "joke",
+      "category": "everyday",
+      "gai": "32.5",
+      "zipf": "4.53",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "july",
+      "category": "time",
+      "gai": "41.7",
+      "zipf": "4.51",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "lamb",
+      "category": "animal",
+      "gai": "31.9",
+      "zipf": "4.61",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "lend",
+      "category": "action",
+      "gai": "34.6",
+      "zipf": "4.28",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "lip",
+      "category": "body",
+      "gai": "33.0",
+      "zipf": "4.30",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "mail",
+      "category": "communication",
+      "gai": "32.6",
+      "zipf": "4.48",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "march",
+      "category": "time",
+      "gai": "31.2",
+      "zipf": "4.83",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "math",
+      "category": "school",
+      "gai": "51.0",
+      "zipf": "2.91",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "may",
+      "category": "function",
+      "gai": "30.6",
+      "zipf": "6.04",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "mile",
+      "category": "measure",
+      "gai": "29.5",
+      "zipf": "4.86",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "mirror",
+      "category": "home",
+      "gai": "44.8",
+      "zipf": "4.26",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "monday",
+      "category": "time",
+      "gai": "44.5",
+      "zipf": "4.34",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "mud",
+      "category": "nature",
+      "gai": "30.6",
+      "zipf": "4.60",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "near",
+      "category": "preposition",
+      "gai": "34.5",
+      "zipf": "5.56",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "nut",
+      "category": "food",
+      "gai": "40.2",
+      "zipf": "4.05",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "ocean",
+      "category": "nature",
+      "gai": "32.5",
+      "zipf": "4.68",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "on",
+      "category": "preposition",
+      "gai": "25.1",
+      "zipf": "6.77",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "onion",
+      "category": "food",
+      "gai": "48.2",
+      "zipf": "3.45",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pan",
+      "category": "home",
+      "gai": "32.8",
+      "zipf": "4.33",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "path",
+      "category": "nature",
+      "gai": "28.8",
+      "zipf": "4.98",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pea",
+      "category": "food",
+      "gai": "43.0",
+      "zipf": "3.72",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pepper",
+      "category": "food",
+      "gai": "37.6",
+      "zipf": "4.27",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "photo",
+      "category": "school",
+      "gai": "48.8",
+      "zipf": "3.33",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pie",
+      "category": "food",
+      "gai": "32.8",
+      "zipf": "4.33",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pillow",
+      "category": "home",
+      "gai": "36.4",
+      "zipf": "4.36",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "police",
+      "category": "community",
+      "gai": "42.0",
+      "zipf": "4.70",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "policeman",
+      "category": "community",
+      "gai": "52.0",
+      "zipf": "4.29",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pool",
+      "category": "place",
+      "gai": "33.5",
+      "zipf": "4.40",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pot",
+      "category": "home",
+      "gai": "31.5",
+      "zipf": "4.49",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "prize",
+      "category": "school",
+      "gai": "34.1",
+      "zipf": "4.51",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pumpkin",
+      "category": "food",
+      "gai": "48.5",
+      "zipf": "3.71",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "pupil",
+      "category": "school",
+      "gai": "36.3",
+      "zipf": "4.26",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "rope",
+      "category": "object",
+      "gai": "30.1",
+      "zipf": "4.79",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "saturday",
+      "category": "time",
+      "gai": "49.6",
+      "zipf": "4.57",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "science",
+      "category": "school",
+      "gai": "51.0",
+      "zipf": "4.59",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "seat",
+      "category": "object",
+      "gai": "28.9",
+      "zipf": "4.93",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "september",
+      "category": "time",
+      "gai": "52.0",
+      "zipf": "4.36",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "shadow",
+      "category": "nature",
+      "gai": "32.6",
+      "zipf": "4.81",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "sheet",
+      "category": "object",
+      "gai": "33.8",
+      "zipf": "4.49",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "shell",
+      "category": "nature",
+      "gai": "32.6",
+      "zipf": "4.64",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "shore",
+      "category": "nature",
+      "gai": "28.4",
+      "zipf": "5.12",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "sign",
+      "category": "object",
+      "gai": "29.2",
+      "zipf": "4.94",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "sink",
+      "category": "object",
+      "gai": "34.1",
+      "zipf": "4.34",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "skin",
+      "category": "body",
+      "gai": "29.4",
+      "zipf": "4.91",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "soap",
+      "category": "home",
+      "gai": "34.0",
+      "zipf": "4.31",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "spell",
+      "category": "school",
+      "gai": "34.7",
+      "zipf": "4.42",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "square",
+      "category": "math",
+      "gai": "32.5",
+      "zipf": "4.89",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "stove",
+      "category": "object",
+      "gai": "33.8",
+      "zipf": "4.51",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "stream",
+      "category": "nature",
+      "gai": "32.0",
+      "zipf": "4.90",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "sunday",
+      "category": "time",
+      "gai": "40.4",
+      "zipf": "5.02",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "sunset",
+      "category": "nature",
+      "gai": "35.6",
+      "zipf": "4.48",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "taxi",
+      "category": "transport",
+      "gai": "46.1",
+      "zipf": "3.61",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "tent",
+      "category": "object",
+      "gai": "30.5",
+      "zipf": "4.79",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "thousand",
+      "category": "math",
+      "gai": "41.4",
+      "zipf": "5.16",
+      "concreteness": "",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "thumb",
+      "category": "body",
+      "gai": "35.7",
+      "zipf": "4.31",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "thursday",
+      "category": "time",
+      "gai": "54.4",
+      "zipf": "4.04",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "today",
+      "category": "time",
+      "gai": "45.4",
+      "zipf": "4.34",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "tomorrow",
+      "category": "time",
+      "gai": "54.0",
+      "zipf": "4.28",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "tongue",
+      "category": "body",
+      "gai": "32.0",
+      "zipf": "4.81",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "toothbrush",
+      "category": "home",
+      "gai": "73.6",
+      "zipf": "2.55",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G3",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "toothpaste",
+      "category": "home",
+      "gai": "79.7",
+      "zipf": "1.37",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G3",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "towel",
+      "category": "home",
+      "gai": "44.0",
+      "zipf": "3.90",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "tuesday",
+      "category": "time",
+      "gai": "52.6",
+      "zipf": "4.02",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "under",
+      "category": "preposition",
+      "gai": "35.2",
+      "zipf": "5.82",
+      "concreteness": "1.5",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "up",
+      "category": "preposition",
+      "gai": "28.1",
+      "zipf": "6.45",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "van",
+      "category": "transport",
+      "gai": "32.0",
+      "zipf": "4.43",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "volleyball",
+      "category": "sports",
+      "gai": "78.1",
+      "zipf": "1.67",
+      "concreteness": "3",
+      "teacher_votes": {
+        "T1_difficulty": "G3",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "wednesday",
+      "category": "time",
+      "gai": "64.3",
+      "zipf": "4.02",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "wheel",
+      "category": "object",
+      "gai": "32.9",
+      "zipf": "4.60",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "worker",
+      "category": "community",
+      "gai": "44.3",
+      "zipf": "4.10",
+      "concreteness": "4",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G2",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 3,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "yes",
+      "category": "function",
+      "gai": "33.4",
+      "zipf": "5.75",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    },
+    {
+      "word": "yesterday",
+      "category": "time",
+      "gai": "56.4",
+      "zipf": "4.73",
+      "concreteness": "2",
+      "teacher_votes": {
+        "T1_difficulty": "G2",
+        "T2_concreteness": "G3",
+        "T3_curriculum_theme": "G2"
+      },
+      "g2_votes": 2,
+      "majority": "G2",
+      "accepted": true
+    }
+  ],
+  "note": "3 位模拟教师按固定规则投票，不是真人教师；仅用于工程预审与可解释记录，正式使用前建议本地教师复核。"
+}

@@ -205,7 +205,6 @@
     "forgive",
     "furniture",
     "ending",
-    "friday",
     "armor",
     "junior",
     "berry",
@@ -365,7 +364,6 @@
     "venom",
     "prune",
     "entirely",
-    "science",
     "national",
     "deserted",
     "grateful",
@@ -397,7 +395,6 @@
     "flake",
     "whelp",
     "sedge",
-    "math",
     "huff",
     "foal",
     "departure",
@@ -613,7 +610,10 @@
     "tarragon",
     "windsock",
     "downfall",
-    "woodwork"
+    "woodwork",
+    "fake",
+    "chaplain",
+    "blubber"
   ],
   "schedule": [
     {
@@ -1210,7 +1210,6 @@
         "forgive",
         "furniture",
         "ending",
-        "friday",
         "armor",
         "junior",
         "berry",
@@ -1218,7 +1217,8 @@
         "chilly",
         "tutor",
         "parry",
-        "dominion"
+        "dominion",
+        "armchair"
       ],
       "review": [
         "crouch",
@@ -1288,7 +1288,6 @@
     {
       "day": 11,
       "new": [
-        "armchair",
         "crescent",
         "lemonade",
         "laborer",
@@ -1307,7 +1306,8 @@
         "unhurt",
         "banter",
         "somber",
-        "sphinx"
+        "sphinx",
+        "damsel"
       ],
       "review": [
         "deluge",
@@ -1361,7 +1361,6 @@
         "forgive",
         "furniture",
         "ending",
-        "friday",
         "armor",
         "junior",
         "berry",
@@ -1369,7 +1368,8 @@
         "chilly",
         "tutor",
         "parry",
-        "dominion"
+        "dominion",
+        "armchair"
       ],
       "new_count": 20,
       "review_count": 60
@@ -1377,7 +1377,6 @@
     {
       "day": 12,
       "new": [
-        "damsel",
         "retail",
         "blithe",
         "poodle",
@@ -1396,7 +1395,8 @@
         "section",
         "original",
         "faithful",
-        "everyone"
+        "everyone",
+        "realize"
       ],
       "review": [
         "mayor",
@@ -1439,7 +1439,6 @@
         "lathe",
         "whelk",
         "apex",
-        "armchair",
         "crescent",
         "lemonade",
         "laborer",
@@ -1458,7 +1457,8 @@
         "unhurt",
         "banter",
         "somber",
-        "sphinx"
+        "sphinx",
+        "damsel"
       ],
       "new_count": 20,
       "review_count": 60
@@ -1466,7 +1466,6 @@
     {
       "day": 13,
       "new": [
-        "realize",
         "dressing",
         "relieved",
         "gratitude",
@@ -1485,7 +1484,8 @@
         "fermion",
         "rotifer",
         "timpani",
-        "vacuole"
+        "vacuole",
+        "charter"
       ],
       "review": [
         "puddle",
@@ -1519,7 +1519,6 @@
         "forgive",
         "furniture",
         "ending",
-        "friday",
         "armor",
         "junior",
         "berry",
@@ -1528,7 +1527,7 @@
         "tutor",
         "parry",
         "dominion",
-        "damsel",
+        "armchair",
         "retail",
         "blithe",
         "poodle",
@@ -1547,7 +1546,8 @@
         "section",
         "original",
         "faithful",
-        "everyone"
+        "everyone",
+        "realize"
       ],
       "new_count": 20,
       "review_count": 60
@@ -1555,7 +1555,6 @@
     {
       "day": 14,
       "new": [
-        "charter",
         "printer",
         "shingle",
         "vestige",
@@ -1574,7 +1573,8 @@
         "aura",
         "darkness",
         "physician",
-        "gotten"
+        "gotten",
+        "wealthy"
       ],
       "review": [
         "outbreak",
@@ -1597,7 +1597,6 @@
         "waver",
         "strut",
         "neigh",
-        "armchair",
         "crescent",
         "lemonade",
         "laborer",
@@ -1617,7 +1616,7 @@
         "banter",
         "somber",
         "sphinx",
-        "realize",
+        "damsel",
         "dressing",
         "relieved",
         "gratitude",
@@ -1636,7 +1635,8 @@
         "fermion",
         "rotifer",
         "timpani",
-        "vacuole"
+        "vacuole",
+        "charter"
       ],
       "new_count": 20,
       "review_count": 60
@@ -1644,7 +1644,6 @@
     {
       "day": 15,
       "new": [
-        "wealthy",
         "petty",
         "barley",
         "hypoxia",
@@ -1663,7 +1662,8 @@
         "seaport",
         "assign",
         "inmate",
-        "broker"
+        "broker",
+        "loiter"
       ],
       "review": [
         "curious",
@@ -1706,7 +1706,6 @@
         "actress",
         "bladder",
         "mariner",
-        "damsel",
         "retail",
         "blithe",
         "poodle",
@@ -1726,7 +1725,7 @@
         "original",
         "faithful",
         "everyone",
-        "charter",
+        "realize",
         "printer",
         "shingle",
         "vestige",
@@ -1745,7 +1744,8 @@
         "aura",
         "darkness",
         "physician",
-        "gotten"
+        "gotten",
+        "wealthy"
       ],
       "new_count": 20,
       "review_count": 80
@@ -1753,7 +1753,6 @@
     {
       "day": 16,
       "new": [
-        "loiter",
         "allude",
         "cougar",
         "sneeze",
@@ -1772,7 +1771,8 @@
         "mission",
         "passion",
         "prepare",
-        "newspaper"
+        "newspaper",
+        "governor"
       ],
       "review": [
         "jute",
@@ -1815,7 +1815,6 @@
         "lathe",
         "whelk",
         "apex",
-        "realize",
         "dressing",
         "relieved",
         "gratitude",
@@ -1835,7 +1834,7 @@
         "rotifer",
         "timpani",
         "vacuole",
-        "wealthy",
+        "charter",
         "petty",
         "barley",
         "hypoxia",
@@ -1854,7 +1853,8 @@
         "seaport",
         "assign",
         "inmate",
-        "broker"
+        "broker",
+        "loiter"
       ],
       "new_count": 20,
       "review_count": 80
@@ -1862,7 +1862,6 @@
     {
       "day": 17,
       "new": [
-        "governor",
         "varied",
         "anguish",
         "skilled",
@@ -1881,7 +1880,8 @@
         "concord",
         "spinach",
         "clamour",
-        "uterus"
+        "uterus",
+        "lotion"
       ],
       "review": [
         "crouch",
@@ -1915,7 +1915,6 @@
         "forgive",
         "furniture",
         "ending",
-        "friday",
         "armor",
         "junior",
         "berry",
@@ -1924,7 +1923,7 @@
         "tutor",
         "parry",
         "dominion",
-        "charter",
+        "armchair",
         "printer",
         "shingle",
         "vestige",
@@ -1944,7 +1943,7 @@
         "darkness",
         "physician",
         "gotten",
-        "loiter",
+        "wealthy",
         "allude",
         "cougar",
         "sneeze",
@@ -1963,7 +1962,8 @@
         "mission",
         "passion",
         "prepare",
-        "newspaper"
+        "newspaper",
+        "governor"
       ],
       "new_count": 20,
       "review_count": 80
@@ -1971,7 +1971,6 @@
     {
       "day": 18,
       "new": [
-        "lotion",
         "peanut",
         "chaste",
         "flinch",
@@ -1982,7 +1981,6 @@
         "venom",
         "prune",
         "entirely",
-        "science",
         "national",
         "deserted",
         "grateful",
@@ -1990,7 +1988,9 @@
         "telephone",
         "seventeen",
         "remedy",
-        "tackle"
+        "tackle",
+        "quarry",
+        "nearby"
       ],
       "review": [
         "deluge",
@@ -2013,7 +2013,6 @@
         "teddy",
         "weekly",
         "brandy",
-        "armchair",
         "crescent",
         "lemonade",
         "laborer",
@@ -2033,7 +2032,7 @@
         "banter",
         "somber",
         "sphinx",
-        "wealthy",
+        "damsel",
         "petty",
         "barley",
         "hypoxia",
@@ -2053,7 +2052,7 @@
         "assign",
         "inmate",
         "broker",
-        "governor",
+        "loiter",
         "varied",
         "anguish",
         "skilled",
@@ -2072,7 +2071,8 @@
         "concord",
         "spinach",
         "clamour",
-        "uterus"
+        "uterus",
+        "lotion"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2080,8 +2080,6 @@
     {
       "day": 19,
       "new": [
-        "quarry",
-        "nearby",
         "husky",
         "lavender",
         "foothold",
@@ -2099,7 +2097,9 @@
         "teapot",
         "cyber",
         "knell",
-        "clove"
+        "clove",
+        "flake",
+        "whelp"
       ],
       "review": [
         "mayor",
@@ -2122,7 +2122,6 @@
         "stanza",
         "gamble",
         "marmot",
-        "damsel",
         "retail",
         "blithe",
         "poodle",
@@ -2142,7 +2141,7 @@
         "original",
         "faithful",
         "everyone",
-        "loiter",
+        "realize",
         "allude",
         "cougar",
         "sneeze",
@@ -2162,7 +2161,7 @@
         "passion",
         "prepare",
         "newspaper",
-        "lotion",
+        "governor",
         "peanut",
         "chaste",
         "flinch",
@@ -2173,7 +2172,6 @@
         "venom",
         "prune",
         "entirely",
-        "science",
         "national",
         "deserted",
         "grateful",
@@ -2181,7 +2179,9 @@
         "telephone",
         "seventeen",
         "remedy",
-        "tackle"
+        "tackle",
+        "quarry",
+        "nearby"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2189,10 +2189,7 @@
     {
       "day": 20,
       "new": [
-        "flake",
-        "whelp",
         "sedge",
-        "math",
         "huff",
         "foal",
         "departure",
@@ -2208,7 +2205,10 @@
         "recourse",
         "aircraft",
         "resource",
-        "pamphlet"
+        "pamphlet",
+        "referee",
+        "mineral",
+        "archaea"
       ],
       "review": [
         "puddle",
@@ -2231,7 +2231,6 @@
         "rusty",
         "slice",
         "premises",
-        "realize",
         "dressing",
         "relieved",
         "gratitude",
@@ -2251,7 +2250,7 @@
         "rotifer",
         "timpani",
         "vacuole",
-        "governor",
+        "charter",
         "varied",
         "anguish",
         "skilled",
@@ -2271,8 +2270,7 @@
         "spinach",
         "clamour",
         "uterus",
-        "quarry",
-        "nearby",
+        "lotion",
         "husky",
         "lavender",
         "foothold",
@@ -2290,7 +2288,9 @@
         "teapot",
         "cyber",
         "knell",
-        "clove"
+        "clove",
+        "flake",
+        "whelp"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2298,9 +2298,6 @@
     {
       "day": 21,
       "new": [
-        "referee",
-        "mineral",
-        "archaea",
         "caldera",
         "jejunum",
         "stapler",
@@ -2317,7 +2314,10 @@
         "nausea",
         "harrow",
         "ruffle",
-        "wiggle"
+        "wiggle",
+        "cleave",
+        "bison",
+        "booze"
       ],
       "review": [
         "outbreak",
@@ -2340,7 +2340,6 @@
         "waver",
         "strut",
         "neigh",
-        "charter",
         "printer",
         "shingle",
         "vestige",
@@ -2360,7 +2359,7 @@
         "darkness",
         "physician",
         "gotten",
-        "lotion",
+        "wealthy",
         "peanut",
         "chaste",
         "flinch",
@@ -2371,7 +2370,6 @@
         "venom",
         "prune",
         "entirely",
-        "science",
         "national",
         "deserted",
         "grateful",
@@ -2380,10 +2378,9 @@
         "seventeen",
         "remedy",
         "tackle",
-        "flake",
-        "whelp",
+        "quarry",
+        "nearby",
         "sedge",
-        "math",
         "huff",
         "foal",
         "departure",
@@ -2399,7 +2396,10 @@
         "recourse",
         "aircraft",
         "resource",
-        "pamphlet"
+        "pamphlet",
+        "referee",
+        "mineral",
+        "archaea"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2407,9 +2407,6 @@
     {
       "day": 22,
       "new": [
-        "cleave",
-        "bison",
-        "booze",
         "ladle",
         "metre",
         "glean",
@@ -2426,7 +2423,10 @@
         "rook",
         "cowl",
         "physical",
-        "artist"
+        "artist",
+        "foliage",
+        "survey",
+        "prudent"
       ],
       "review": [
         "probe",
@@ -2449,7 +2449,6 @@
         "actress",
         "bladder",
         "mariner",
-        "wealthy",
         "petty",
         "barley",
         "hypoxia",
@@ -2469,8 +2468,7 @@
         "assign",
         "inmate",
         "broker",
-        "quarry",
-        "nearby",
+        "loiter",
         "husky",
         "lavender",
         "foothold",
@@ -2489,9 +2487,8 @@
         "cyber",
         "knell",
         "clove",
-        "referee",
-        "mineral",
-        "archaea",
+        "flake",
+        "whelp",
         "caldera",
         "jejunum",
         "stapler",
@@ -2508,7 +2505,10 @@
         "nausea",
         "harrow",
         "ruffle",
-        "wiggle"
+        "wiggle",
+        "cleave",
+        "bison",
+        "booze"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2516,9 +2516,6 @@
     {
       "day": 23,
       "new": [
-        "foliage",
-        "survey",
-        "prudent",
         "entry",
         "usage",
         "mummy",
@@ -2535,7 +2532,10 @@
         "pilchard",
         "seamount",
         "seaplane",
-        "harpoon"
+        "harpoon",
+        "cleaner",
+        "ballast",
+        "embryo"
       ],
       "review": [
         "trainer",
@@ -2558,7 +2558,6 @@
         "lathe",
         "whelk",
         "apex",
-        "loiter",
         "allude",
         "cougar",
         "sneeze",
@@ -2578,10 +2577,8 @@
         "passion",
         "prepare",
         "newspaper",
-        "flake",
-        "whelp",
+        "governor",
         "sedge",
-        "math",
         "huff",
         "foal",
         "departure",
@@ -2598,9 +2595,9 @@
         "aircraft",
         "resource",
         "pamphlet",
-        "cleave",
-        "bison",
-        "booze",
+        "referee",
+        "mineral",
+        "archaea",
         "ladle",
         "metre",
         "glean",
@@ -2617,7 +2614,10 @@
         "rook",
         "cowl",
         "physical",
-        "artist"
+        "artist",
+        "foliage",
+        "survey",
+        "prudent"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2625,9 +2625,6 @@
     {
       "day": 24,
       "new": [
-        "cleaner",
-        "ballast",
-        "embryo",
         "demure",
         "sierra",
         "forego",
@@ -2644,7 +2641,10 @@
         "recur",
         "sedan",
         "logo",
-        "fend"
+        "fend",
+        "mash",
+        "mesh",
+        "possibly"
       ],
       "review": [
         "malt",
@@ -2658,7 +2658,6 @@
         "forgive",
         "furniture",
         "ending",
-        "friday",
         "armor",
         "junior",
         "berry",
@@ -2667,7 +2666,7 @@
         "tutor",
         "parry",
         "dominion",
-        "governor",
+        "armchair",
         "varied",
         "anguish",
         "skilled",
@@ -2687,9 +2686,7 @@
         "spinach",
         "clamour",
         "uterus",
-        "referee",
-        "mineral",
-        "archaea",
+        "lotion",
         "caldera",
         "jejunum",
         "stapler",
@@ -2707,9 +2704,9 @@
         "harrow",
         "ruffle",
         "wiggle",
-        "foliage",
-        "survey",
-        "prudent",
+        "cleave",
+        "bison",
+        "booze",
         "entry",
         "usage",
         "mummy",
@@ -2726,7 +2723,10 @@
         "pilchard",
         "seamount",
         "seaplane",
-        "harpoon"
+        "harpoon",
+        "cleaner",
+        "ballast",
+        "embryo"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2734,9 +2734,6 @@
     {
       "day": 25,
       "new": [
-        "mash",
-        "mesh",
-        "possibly",
         "describe",
         "intimate",
         "victor",
@@ -2753,10 +2750,12 @@
         "crusade",
         "cholera",
         "gunboat",
-        "indigo"
+        "indigo",
+        "pewter",
+        "revere",
+        "ledger"
       ],
       "review": [
-        "armchair",
         "crescent",
         "lemonade",
         "laborer",
@@ -2776,7 +2775,7 @@
         "banter",
         "somber",
         "sphinx",
-        "lotion",
+        "damsel",
         "peanut",
         "chaste",
         "flinch",
@@ -2787,7 +2786,6 @@
         "venom",
         "prune",
         "entirely",
-        "science",
         "national",
         "deserted",
         "grateful",
@@ -2796,9 +2794,8 @@
         "seventeen",
         "remedy",
         "tackle",
-        "cleave",
-        "bison",
-        "booze",
+        "quarry",
+        "nearby",
         "ladle",
         "metre",
         "glean",
@@ -2816,9 +2813,9 @@
         "cowl",
         "physical",
         "artist",
-        "cleaner",
-        "ballast",
-        "embryo",
+        "foliage",
+        "survey",
+        "prudent",
         "demure",
         "sierra",
         "forego",
@@ -2835,7 +2832,10 @@
         "recur",
         "sedan",
         "logo",
-        "fend"
+        "fend",
+        "mash",
+        "mesh",
+        "possibly"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2843,9 +2843,6 @@
     {
       "day": 26,
       "new": [
-        "pewter",
-        "revere",
-        "ledger",
         "weaver",
         "dogma",
         "boost",
@@ -2862,10 +2859,12 @@
         "ceiling",
         "baggage",
         "factor",
-        "fling"
+        "fling",
+        "puppy",
+        "volley",
+        "giddy"
       ],
       "review": [
-        "damsel",
         "retail",
         "blithe",
         "poodle",
@@ -2885,8 +2884,7 @@
         "original",
         "faithful",
         "everyone",
-        "quarry",
-        "nearby",
+        "realize",
         "husky",
         "lavender",
         "foothold",
@@ -2905,9 +2903,8 @@
         "cyber",
         "knell",
         "clove",
-        "foliage",
-        "survey",
-        "prudent",
+        "flake",
+        "whelp",
         "entry",
         "usage",
         "mummy",
@@ -2925,9 +2922,9 @@
         "seamount",
         "seaplane",
         "harpoon",
-        "mash",
-        "mesh",
-        "possibly",
+        "cleaner",
+        "ballast",
+        "embryo",
         "describe",
         "intimate",
         "victor",
@@ -2944,7 +2941,10 @@
         "crusade",
         "cholera",
         "gunboat",
-        "indigo"
+        "indigo",
+        "pewter",
+        "revere",
+        "ledger"
       ],
       "new_count": 20,
       "review_count": 80
@@ -2952,9 +2952,6 @@
     {
       "day": 27,
       "new": [
-        "puppy",
-        "volley",
-        "giddy",
         "particle",
         "ribosome",
         "courier",
@@ -2971,10 +2968,12 @@
         "header",
         "locust",
         "wearer",
-        "sprout"
+        "sprout",
+        "caper",
+        "diver",
+        "exam"
       ],
       "review": [
-        "realize",
         "dressing",
         "relieved",
         "gratitude",
@@ -2994,10 +2993,8 @@
         "rotifer",
         "timpani",
         "vacuole",
-        "flake",
-        "whelp",
+        "charter",
         "sedge",
-        "math",
         "huff",
         "foal",
         "departure",
@@ -3014,9 +3011,9 @@
         "aircraft",
         "resource",
         "pamphlet",
-        "cleaner",
-        "ballast",
-        "embryo",
+        "referee",
+        "mineral",
+        "archaea",
         "demure",
         "sierra",
         "forego",
@@ -3034,9 +3031,9 @@
         "sedan",
         "logo",
         "fend",
-        "pewter",
-        "revere",
-        "ledger",
+        "mash",
+        "mesh",
+        "possibly",
         "weaver",
         "dogma",
         "boost",
@@ -3053,7 +3050,10 @@
         "ceiling",
         "baggage",
         "factor",
-        "fling"
+        "fling",
+        "puppy",
+        "volley",
+        "giddy"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3061,9 +3061,6 @@
     {
       "day": 28,
       "new": [
-        "caper",
-        "diver",
-        "exam",
         "scoff",
         "ibis",
         "sometimes",
@@ -3080,10 +3077,12 @@
         "cufflink",
         "scallion",
         "sweetpea",
-        "upriver"
+        "upriver",
+        "cracker",
+        "conjure",
+        "cypress"
       ],
       "review": [
-        "charter",
         "printer",
         "shingle",
         "vestige",
@@ -3103,9 +3102,7 @@
         "darkness",
         "physician",
         "gotten",
-        "referee",
-        "mineral",
-        "archaea",
+        "wealthy",
         "caldera",
         "jejunum",
         "stapler",
@@ -3123,9 +3120,9 @@
         "harrow",
         "ruffle",
         "wiggle",
-        "mash",
-        "mesh",
-        "possibly",
+        "cleave",
+        "bison",
+        "booze",
         "describe",
         "intimate",
         "victor",
@@ -3143,9 +3140,9 @@
         "cholera",
         "gunboat",
         "indigo",
-        "puppy",
-        "volley",
-        "giddy",
+        "pewter",
+        "revere",
+        "ledger",
         "particle",
         "ribosome",
         "courier",
@@ -3162,7 +3159,10 @@
         "header",
         "locust",
         "wearer",
-        "sprout"
+        "sprout",
+        "caper",
+        "diver",
+        "exam"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3170,9 +3170,6 @@
     {
       "day": 29,
       "new": [
-        "cracker",
-        "conjure",
-        "cypress",
         "unwell",
         "cornet",
         "tripod",
@@ -3189,10 +3186,12 @@
         "swap",
         "gnat",
         "moreover",
-        "portion"
+        "portion",
+        "telegraph",
+        "tendency",
+        "engage"
       ],
       "review": [
-        "wealthy",
         "petty",
         "barley",
         "hypoxia",
@@ -3212,9 +3211,7 @@
         "assign",
         "inmate",
         "broker",
-        "cleave",
-        "bison",
-        "booze",
+        "loiter",
         "ladle",
         "metre",
         "glean",
@@ -3232,9 +3229,9 @@
         "cowl",
         "physical",
         "artist",
-        "pewter",
-        "revere",
-        "ledger",
+        "foliage",
+        "survey",
+        "prudent",
         "weaver",
         "dogma",
         "boost",
@@ -3252,9 +3249,9 @@
         "baggage",
         "factor",
         "fling",
-        "caper",
-        "diver",
-        "exam",
+        "puppy",
+        "volley",
+        "giddy",
         "scoff",
         "ibis",
         "sometimes",
@@ -3271,7 +3268,10 @@
         "cufflink",
         "scallion",
         "sweetpea",
-        "upriver"
+        "upriver",
+        "cracker",
+        "conjure",
+        "cypress"
       ],
       "new_count": 20,
       "review_count": 80
@@ -3279,9 +3279,6 @@
     {
       "day": 30,
       "new": [
-        "telegraph",
-        "tendency",
-        "engage",
         "package",
         "malice",
         "drowsy",
@@ -3298,10 +3295,12 @@
         "tarragon",
         "windsock",
         "downfall",
-        "woodwork"
+        "woodwork",
+        "fake",
+        "chaplain",
+        "blubber"
       ],
       "review": [
-        "loiter",
         "allude",
         "cougar",
         "sneeze",
@@ -3321,9 +3320,7 @@
         "passion",
         "prepare",
         "newspaper",
-        "foliage",
-        "survey",
-        "prudent",
+        "governor",
         "entry",
         "usage",
         "mummy",
@@ -3341,9 +3338,9 @@
         "seamount",
         "seaplane",
         "harpoon",
-        "puppy",
-        "volley",
-        "giddy",
+        "cleaner",
+        "ballast",
+        "embryo",
         "particle",
         "ribosome",
         "courier",
@@ -3361,9 +3358,9 @@
         "locust",
         "wearer",
         "sprout",
-        "cracker",
-        "conjure",
-        "cypress",
+        "caper",
+        "diver",
+        "exam",
         "unwell",
         "cornet",
         "tripod",
@@ -3380,7 +3377,10 @@
         "swap",
         "gnat",
         "moreover",
-        "portion"
+        "portion",
+        "telegraph",
+        "tendency",
+        "engage"
       ],
       "new_count": 20,
       "review_count": 80

@@ -17,6 +17,8 @@ from __future__ import annotations
 
 from typing import Any, Dict, Iterable, Mapping
 
+from .child_extension_v136 import GRADE34_EXTENSION
+
 # 第一层：低龄启蒙最核心的词（尽量覆盖儿童早期交流的高频概念）
 EARLY_CORE_WORDS = frozenset(
     """
@@ -89,6 +91,10 @@ CHILD_CORE_WORDS = EARLY_CORE_WORDS | frozenset(
     """.split()
 )
 
+# v1.36：统一小写，修复 Monday/January 等首字母大写词无法命中小写词条的问题。
+EARLY_CORE_WORDS = frozenset(w.lower() for w in EARLY_CORE_WORDS)
+CHILD_CORE_WORDS = frozenset(w.lower() for w in CHILD_CORE_WORDS)
+
 # 适合儿童的主题（主题名来自 themes.py；不把 work/law/politics 等放入）
 CHILD_THEMES = frozenset(
     {
@@ -142,6 +148,8 @@ CHILD_EXCLUDE_WORDS = frozenset(
     """.split()
 )
 
+CHILD_EXCLUDE_WORDS = frozenset(w.lower() for w in CHILD_EXCLUDE_WORDS)
+
 # 对儿童明显不合适的主题（作为负向信号；敏感词仍由 content_flag 硬过滤）
 ADULT_THEMES = frozenset(
     {
@@ -165,7 +173,7 @@ _ABSTRACT_SUFFIXES = (
     "ism", "ist", "ology", "graphy", "ability", "ibility", "ship", "hood", "dom",
 )
 
-_CHILD_POS = frozenset({"noun", "verb", "adj", "num", "art", "pron", "prep", "conj", "det", "aux", "modal", "interj"})
+_CHILD_POS = frozenset({"noun", "verb", "adj", "adv", "num", "art", "pron", "prep", "conj", "det", "aux", "modal", "interj"})
 
 
 def _f(row: Mapping[str, Any], key: str, default: float = 3.0) -> float:
@@ -198,6 +206,7 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
 
     early = word in EARLY_CORE_WORDS
     core = word in CHILD_CORE_WORDS
+    ext = word in GRADE34_EXTENSION
     themed = theme in CHILD_THEMES
     adult_theme = theme in ADULT_THEMES
     abstractish = any(word.endswith(s) and len(word) - len(s) >= 3 for s in _ABSTRACT_SUFFIXES)
@@ -208,6 +217,11 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
     elif core:
         tier = 1
         reasons.append("child_core")
+    elif ext:
+        # v1.36：原创 3–4 年级主题扩展词，仅补足儿童池；仍受上面的
+        # content_flag / 成人词 / 词性硬过滤约束。
+        tier = 2
+        reasons.append("grade34_curated_extension")
     elif themed and concreteness >= 3.5 and zipf >= 3.6 and freq_reliable:
         tier = 2
         reasons.append("child_theme")

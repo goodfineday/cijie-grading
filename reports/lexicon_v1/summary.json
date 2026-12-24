@@ -58,20 +58,20 @@
   "grade_framework": "GAI-1.2",
   "grade_counts": {
     "G1": 400,
-    "G2": 274,
-    "G3": 1783,
-    "G4": 1770,
-    "G5": 2493,
-    "G6": 3533,
-    "G7": 5500
+    "G2": 400,
+    "G3": 1689,
+    "G4": 1757,
+    "G5": 2481,
+    "G6": 3532,
+    "G7": 5494
   },
   "cumulative_grade_counts": {
     "G1": 400,
-    "G2": 674,
-    "G3": 2457,
-    "G4": 4227,
-    "G5": 6720,
-    "G6": 10253,
+    "G2": 800,
+    "G3": 2489,
+    "G4": 4246,
+    "G5": 6727,
+    "G6": 10259,
     "G7": 15753
   },
   "level_counts": {
@@ -118,9 +118,9 @@
       "max_band": "G7"
     }
   },
-  "child_pool_eligible": 1381,
-  "child_bands_eligible": 674,
-  "pos_secondary_filled": 105,
+  "child_pool_eligible": 1443,
+  "child_bands_eligible": 800,
+  "pos_secondary_filled": 123,
   "lemma_linked": 160,
   "entry_structure": {
     "n_entries": 15753,
@@ -206,13 +206,13 @@
     "high": 43
   },
   "core_content": {
-    "core_entries": 8973,
-    "core_in_lexicon": 8973,
+    "core_entries": 9241,
+    "core_in_lexicon": 9241,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.5696,
+    "coverage_ratio": 0.5866,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
-    "sense_entries": 236,
-    "phrase_entries": 309
+    "sense_entries": 280,
+    "phrase_entries": 369
   },
   "grade_quota_note": "G1–G7 为原创学段适配带（G1/G2 儿童池 + L1–L7 绝对 GAI 层 + 内容敏感最低学段地板），不是任何官方课标或教材的官方对应；可用 school-presets 导出累计上限。",
   "data_license": "CiJie-Original-Content-1.0 (original word list, annotations, templates; commercial use permitted with attribution; third-party components remain under their own terms)",

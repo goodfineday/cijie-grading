@@ -243,6 +243,7 @@ from .core_content_v135 import (
     CORE_G6_V135_ENTRIES,
     CORE_G7_V135_ENTRIES,
 )
+from .core_content_v136 import CORE_G2_V136_ENTRIES
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
 for _w, _meaning, _example in list(G1_ENTRIES) + list(G1_PLUS_ENTRIES) + list(G1_V118_ENTRIES) + list(CORE_V118_ENTRIES):
@@ -270,6 +271,18 @@ for _w, _meaning, _example in CORE_G2_V118_ENTRIES:
         _existing_words.add(_w)
 
 for _w, _meaning, _example in CORE_V119_ENTRIES:
+    if _w not in _existing_words:
+        CORE_ENTRIES.append(
+            {
+                "word": _w,
+                "meaning_zh": _meaning,
+                "example_original": _example,
+                "grade_band": "G2",
+            }
+        )
+        _existing_words.add(_w)
+
+for _w, _meaning, _example in CORE_G2_V136_ENTRIES:
     if _w not in _existing_words:
         CORE_ENTRIES.append(
             {

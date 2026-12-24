@@ -97,7 +97,7 @@ and	G3	7.52	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assis
 of	G3	7.45	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	9.4
 to	G3	7.43	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	9.3
 a	G3	7.35	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	9.2
-in	G3	7.21	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	8.8
+in	G2	7.21	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	8.8
 he	G3	7.13	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	8.6
 that	G3	7.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.0
 was	G3	7.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	7.4
@@ -111,7 +111,7 @@ with	G3	6.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assi
 had	G3	6.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.4
 is	G3	6.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	7.4
 but	G3	6.78	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.9
-on	G3	6.77	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.9
+on	G2	6.77	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.9
 at	G3	6.76	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.9
 be	G1	6.76	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.9
 not	G3	6.76	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.7
@@ -141,7 +141,7 @@ them	G3	6.48	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assi
 an	G3	6.45	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.0
 no	G1	6.45	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.0
 out	G3	6.45	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.8
-up	G3	6.45	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.9
+up	G2	6.45	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.9
 would	G3	6.44	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
 what	G3	6.42	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.7
 who	G3	6.40	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.6
@@ -166,7 +166,7 @@ see	G1	6.20	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assis
 any	G3	6.19	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.9
 than	G3	6.18	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
 can	G3	6.17	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.2
-down	G3	6.17	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
+down	G2	6.17	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
 over	G3	6.17	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.7
 well	G3	6.17	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.2
 good	G1	6.16	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	5.4
@@ -188,7 +188,7 @@ us	G3	6.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assist
 way	G3	6.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
 where	G3	6.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.4
 day	G1	6.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
-back	G3	6.07	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.5
+back	G2	6.07	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.5
 great	G3	6.07	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.7
 must	G3	6.07	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.2
 should	G3	6.07	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
@@ -197,7 +197,7 @@ here	G3	6.05	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assi
 its	G3	6.05	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.1
 first	G3	6.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	9.0
 just	G3	6.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
-may	G3	6.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
+may	G2	6.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
 never	G3	6.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.4
 such	G3	6.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.4
 these	G3	6.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.0
@@ -232,7 +232,7 @@ right	G1	5.91	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_po
 home	G1	5.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	9.7
 those	G3	5.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.0
 most	G3	5.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
-place	G3	5.87	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	8.1
+place	G3	5.87	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	8.1
 still	G3	5.87	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.6
 tell	G1	5.87	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.0
 being	G3	5.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
@@ -256,7 +256,7 @@ shall	G3	5.83	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_ass
 face	G1	5.82	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	9.3
 put	G1	5.82	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.9
 three	G1	5.82	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.8
-under	G3	5.82	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
+under	G2	5.82	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
 though	G3	5.81	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
 why	G3	5.81	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.1
 because	G3	5.80	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.2
@@ -277,7 +277,7 @@ water	G1	5.76	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_po
 find	G1	5.75	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.1
 school	G1	5.75	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.3
 soon	G3	5.75	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
-yes	G3	5.75	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
+yes	G1	5.75	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
 better	G3	5.74	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.1
 enough	G3	5.74	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.6
 far	G1	5.74	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.2
@@ -311,7 +311,7 @@ keep	G2	5.63	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assi
 love	G1	5.63	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.3
 next	G3	5.63	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
 along	G3	5.62	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
-between	G3	5.62	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.9
+between	G2	5.62	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.9
 round	G3	5.62	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
 sure	G3	5.62	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.4
 big	G1	5.61	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.4
@@ -330,7 +330,7 @@ name	G3	5.57	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assi
 rather	G3	5.57	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.9
 use	G2	5.57	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.4
 kind	G1	5.56	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.7
-near	G3	5.56	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
+near	G2	5.56	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
 sir	G3	5.56	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	8.7
 till	G3	5.56	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
 black	G1	5.55	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.5
@@ -346,7 +346,7 @@ project	G3	5.54	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_
 story	G3	5.54	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
 fire	G2	5.53	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	7.1
 air	G2	5.52	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	8.5
-behind	G3	5.52	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
+behind	G2	5.52	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
 hear	G2	5.52	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
 large	G1	5.52	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.4
 open	G1	5.52	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.4
@@ -417,9 +417,9 @@ already	G3	5.40	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_a
 captain	G3	5.40	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.0
 later	G3	5.40	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
 river	G1	5.40	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.2
-show	G1	5.40	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
+show	G1	5.40	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.7
 toward	G3	5.40	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.9
-hundred	G1	5.39	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
+hundred	G2	5.39	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
 land	G3	5.39	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.1
 least	G3	5.39	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.1
 lost	G3	5.39	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.6
@@ -433,7 +433,7 @@ beautiful	G1	5.38	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto
 blue	G1	5.38	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.6
 hold	G2	5.38	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.2
 possible	G4	5.38	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
-turn	G2	5.38	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.2
+turn	G2	5.38	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	2.2
 bad	G1	5.37	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.9
 body	G1	5.37	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
 either	G3	5.37	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.0
@@ -461,7 +461,7 @@ master	G3	5.35	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_as
 order	G3	5.35	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.3
 speak	G1	5.35	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.6
 suppose	G3	5.35	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
-table	G1	5.35	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.9
+table	G1	5.35	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	4.9
 ten	G1	5.35	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.6
 cold	G1	5.34	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.3
 different	G1	5.34	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
@@ -486,7 +486,7 @@ ought	G3	5.32	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_ass
 reason	G3	5.32	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.0
 rose	G3	5.32	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.3
 strange	G3	5.32	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
-answer	G3	5.31	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.2
+answer	G2	5.31	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.2
 chance	G3	5.31	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
 food	G2	5.31	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.0
 frank	G3	5.31	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.7
@@ -505,7 +505,7 @@ spoke	G3	5.30	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_ass
 although	G4	5.29	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.2
 deep	G1	5.29	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.2
 dog	G1	5.29	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	7.1
-free	G3	5.29	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.2
+free	G2	5.29	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.2
 real	G3	5.29	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.7
 return	G3	5.29	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
 stand	G2	5.29	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
@@ -514,7 +514,7 @@ baby	G1	5.28	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assi
 bit	G3	5.28	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	7.0
 form	G3	5.28	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
 itself	G3	5.28	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.7
-state	G3	5.28	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.1
+state	G3	5.28	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.1
 wind	G1	5.28	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.6
 camp	G3	5.27	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.5
 party	G3	5.27	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
@@ -523,7 +523,7 @@ uncle	G1	5.27	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_ass
 wild	G3	5.27	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.1
 afraid	G1	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
 bear	G1	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	5.7
-doctor	G3	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
+doctor	G2	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
 except	G3	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
 eye	G1	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	6.8
 feeling	G3	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.8
@@ -532,7 +532,7 @@ public	G3	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_as
 seem	G3	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
 stay	G2	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
 window	G1	5.26	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.7
-english	G3	5.25	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.7
+english	G2	5.25	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.7
 foot	G1	5.25	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.5
 past	G3	5.25	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.2
 person	G3	5.25	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
@@ -566,7 +566,7 @@ late	G1	5.21	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos
 sense	G3	5.21	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
 cause	G3	5.20	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.0
 further	G3	5.20	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.7
-heavy	G3	5.20	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.1
+heavy	G2	5.20	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.1
 instead	G3	5.20	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.4
 mouth	G1	5.20	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.9
 necessary	G4	5.20	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.3
@@ -610,7 +610,7 @@ silence	G4	5.16	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_a
 soul	G3	5.16	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
 stone	G2	5.16	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.5
 stop	G2	5.16	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
-thousand	G3	5.16	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.1
+thousand	G2	5.16	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.1
 winter	G1	5.16	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
 bird	G1	5.15	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.5
 follow	G3	5.15	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.0
@@ -646,7 +646,7 @@ learned	G3	5.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_a
 library	G2	5.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
 pass	G2	5.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
 purpose	G3	5.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.7
-shore	G3	5.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.6
+shore	G2	5.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.6
 sky	G1	5.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
 snow	G1	5.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.3
 act	G2	5.11	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.3
@@ -687,9 +687,9 @@ sit	G2	5.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assis
 strength	G3	5.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
 sudden	G3	5.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.4
 whatever	G3	5.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.7
-board	G3	5.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
+board	G2	5.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
 christmas	G2	5.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.2
-class	G3	5.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
+class	G2	5.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
 decided	G3	5.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
 fresh	G3	5.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
 hill	G2	5.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.1
@@ -735,9 +735,9 @@ laugh	G1	5.05	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_ass
 milk	G1	5.05	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.7
 third	G3	5.05	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.0
 worth	G3	5.05	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.6
-art	G3	5.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
+art	G2	5.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
 bound	G3	5.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
-figure	G3	5.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.0
+figure	G3	5.04	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.0
 forget	G2	5.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
 lake	G2	5.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.0
 move	G2	5.04	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
@@ -757,11 +757,11 @@ train	G1	5.03	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_po
 usually	G4	5.03	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.6
 ahead	G3	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
 catch	G3	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.0
-note	G3	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.8
+note	G3	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	3.8
 notice	G3	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
 rock	G2	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	3.8
 single	G3	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
-sunday	G3	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
+sunday	G2	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
 tall	G1	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.6
 write	G1	5.02	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	0.3
 breath	G3	5.01	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
@@ -772,7 +772,7 @@ neck	G1	5.01	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assi
 pocket	G1	5.01	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.1
 tea	G1	5.01	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.8
 training	G4	5.01	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
-busy	G3	5.00	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.2
+busy	G2	5.00	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.2
 car	G1	5.00	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	4.7
 dry	G2	5.00	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.6
 glass	G1	5.00	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.0
@@ -802,7 +802,7 @@ working	G3	4.99	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_a
 worse	G3	4.99	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	2.1
 animal	G2	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.0
 ball	G1	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.2
-breakfast	G4	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
+breakfast	G2	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
 cloth	G2	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
 crowd	G3	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.1
 dress	G1	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
@@ -813,14 +813,14 @@ listen	G1	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_as
 nobody	G3	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.0
 pain	G3	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.2
 pale	G3	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
-path	G3	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.2
+path	G2	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.2
 quietly	G4	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.7
 scarcely	G4	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq,core_content_missing	auto_assisted_unreviewed	0	0.6
 sick	G3	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
 various	G4	4.98	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
 action	G3	4.97	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.2
 beauty	G3	4.97	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.8
-break	G3	4.97	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
+break	G3	4.97	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.7
 cabin	G3	4.97	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
 fifty	G1	4.97	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.2
 teacher	G1	4.97	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
@@ -834,7 +834,7 @@ golden	G3	4.96	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_as
 mountain	G1	4.96	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
 race	G2	4.96	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.3
 tail	G1	4.96	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.3
-thirty	G1	4.96	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
+thirty	G2	4.96	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
 bank	G2	4.95	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
 bread	G1	4.95	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
 promise	G4	4.95	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
@@ -856,7 +856,7 @@ group	G3	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_ass
 meeting	G3	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
 plenty	G3	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.7
 proper	G3	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.1
-sign	G3	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.8
+sign	G2	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.8
 society	G3	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.5
 somewhat	G4	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
 tiny	G1	4.94	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.4
@@ -871,7 +871,7 @@ merely	G3	4.93	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_as
 noise	G3	4.93	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
 report	G3	4.93	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.1
 search	G3	4.93	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.0
-seat	G3	4.93	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
+seat	G2	4.93	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.1
 special	G2	4.93	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.6
 store	G1	4.93	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.7
 bent	G3	4.92	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
@@ -894,13 +894,13 @@ ear	G1	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assis
 evil	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.4
 fairy	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
 fun	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.4
-gate	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
+gate	G2	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
 mark	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.0
 nose	G1	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
 opinion	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.0
 pair	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.9
 scene	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
-skin	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
+skin	G2	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.6
 success	G3	4.91	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
 america	G3	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
 beat	G3	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.3
@@ -915,7 +915,7 @@ perfect	G3	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_a
 proud	G3	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.6
 sad	G1	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
 speed	G3	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
-stream	G3	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.0
+stream	G2	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.0
 thin	G1	4.90	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
 careful	G2	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.3
 cat	G1	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	3.8
@@ -930,12 +930,12 @@ rate	G3	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assi
 ring	G2	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
 space	G3	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
 spread	G3	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.1
-square	G3	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.5
+square	G2	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.5
 storm	G2	4.89	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
 broad	G3	4.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
 club	G3	4.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
 copyright	G4	4.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
-drive	G2	4.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
+drive	G2	4.88	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.3
 east	G3	4.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
 enter	G3	4.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
 iron	G3	4.88	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.9
@@ -975,7 +975,7 @@ fortune	G3	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_a
 grey	G1	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.0
 habit	G3	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
 lovely	G1	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.5
-mile	G3	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
+mile	G2	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
 prince	G3	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.0
 ride	G2	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.1
 size	G3	4.86	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.2
@@ -988,7 +988,7 @@ due	G3	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assis
 eager	G3	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.8
 fashion	G3	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.0
 finding	G3	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.0
-forty	G1	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
+forty	G2	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.3
 health	G3	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.3
 queen	G3	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.5
 social	G3	4.85	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
@@ -1024,7 +1024,7 @@ fully	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 grace	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 literary	G4	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
 luck	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.0
-march	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
+march	G1	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 mere	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 pat	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.3
 period	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
@@ -1036,7 +1036,7 @@ teach	G2	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 throw	G2	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 valley	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 willing	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
-bell	G3	4.82	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
+bell	G2	4.82	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 bow	G3	4.82	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	3.2
 cast	G3	4.82	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 control	G3	4.82	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
@@ -1067,24 +1067,24 @@ net	G3	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assis
 personal	G4	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 pride	G3	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 roof	G2	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
-shadow	G3	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+shadow	G2	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 slight	G2	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 somebody	G4	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 somehow	G4	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 strike	G3	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
-tongue	G3	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
+tongue	G2	4.81	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 aid	G3	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 daily	G3	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 draw	G1	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 huge	G3	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 meaning	G3	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 price	G3	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.7
-shape	G2	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
+shape	G2	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	1.0
 throat	G3	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 wear	G2	4.80	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
 bag	G1	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.0
 colour	G2	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
-cover	G3	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
+cover	G3	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	2.3
 dance	G1	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	1.8
 dangerous	G2	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 distant	G4	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
@@ -1101,13 +1101,13 @@ meat	G1	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 passage	G3	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 regard	G3	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 relief	G3	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
-rope	G3	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
+rope	G2	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 splendid	G4	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
-tent	G3	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
+tent	G2	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 whenever	G4	4.79	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 awful	G3	4.78	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
-circle	G3	4.78	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
-color	G3	4.78	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
+circle	G2	4.78	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
+color	G2	4.78	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
 dust	G3	4.78	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 former	G3	4.78	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 grand	G3	4.78	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
@@ -1143,7 +1143,7 @@ access	G3	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 author	G3	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 canoe	G3	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
 explain	G4	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
-funny	G3	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
+funny	G2	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 grandfather	G1	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
 honest	G3	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 lesson	G1	4.76	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
@@ -1163,10 +1163,10 @@ choose	G2	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 cup	G1	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.7
 faint	G3	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 flight	G3	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
-friendly	G4	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
+friendly	G2	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
 heat	G3	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 honor	G3	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.9
-hotel	G3	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
+hotel	G2	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 kiss	G3	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 president	G4	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
 stuff	G3	4.75	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
@@ -1179,7 +1179,7 @@ closely	G4	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 committee	G4	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
 content	G3	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 cool	G1	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
-corn	G3	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
+corn	G2	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 cow	G1	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
 dull	G3	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 fault	G3	4.74	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
@@ -1204,6 +1204,7 @@ seek	G3	4.73	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 similar	G3	4.73	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 sympathy	G4	4.73	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 unable	G4	4.73	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
+yesterday	G1	4.73	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 anger	G3	4.72	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 aware	G3	4.72	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 bore	G3	4.72	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
@@ -1223,7 +1224,7 @@ apart	G3	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 band	G2	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 bay	G3	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 cattle	G3	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
-cave	G3	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
+cave	G2	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 cruel	G1	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 entire	G3	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 equal	G3	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
@@ -1239,7 +1240,7 @@ season	G2	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 star	G1	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 sword	G3	4.71	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 blind	G3	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
-bush	G3	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
+bush	G2	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 castle	G3	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 cloud	G1	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 delicate	G4	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
@@ -1250,7 +1251,7 @@ learning	G4	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_
 modern	G2	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 nursery	G4	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 odd	G3	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
-police	G3	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
+police	G2	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 problem	G3	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 rush	G3	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 safety	G3	4.70	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
@@ -1265,7 +1266,7 @@ bye	G1	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assis
 cook	G2	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 dawn	G3	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 exercise	G2	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
-guide	G3	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
+guide	G3	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	2.0
 justice	G3	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 keen	G3	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 liberty	G4	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
@@ -1279,7 +1280,7 @@ wooden	G3	4.69	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 accept	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 adventure	G4	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 affair	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
-basket	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
+basket	G2	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 calm	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 clever	G1	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
 craft	G2	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
@@ -1289,10 +1290,10 @@ fill	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 firm	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 footnote	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 hero	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
-key	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
+key	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	1.0
 labor	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 member	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
-ocean	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
+ocean	G2	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 savage	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 someone	G4	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 truly	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
@@ -1300,8 +1301,8 @@ volume	G3	4.68	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 bark	G3	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	0.6
 beach	G2	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 birth	G3	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
-bottle	G3	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
-cart	G3	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+bottle	G2	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
+cart	G2	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 cent	G3	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 direct	G3	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 double	G3	4.67	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
@@ -1325,9 +1326,9 @@ beast	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 branch	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 crew	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 crown	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
-eleven	G1	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
+eleven	G2	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 extent	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
-fence	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+fence	G2	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 gain	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.0
 giant	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 grief	G3	4.66	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
@@ -1379,7 +1380,7 @@ oil	G3	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assis
 paris	G3	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 robin	G3	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 seldom	G4	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
-shell	G3	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+shell	G2	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 stock	G3	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 sugar	G2	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 teaching	G4	4.64	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
@@ -1436,13 +1437,13 @@ arrival	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 bearing	G4	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 current	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 date	G2	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
-excuse	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+excuse	G2	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 express	G4	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 false	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 flesh	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 forehead	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 growth	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
-lamb	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
+lamb	G2	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 lamp	G1	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 military	G4	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 obtain	G3	4.61	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
@@ -1466,14 +1467,14 @@ dirty	G1	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 earnest	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.8
 haste	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 household	G4	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
-mud	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
+mud	G2	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 pine	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 seed	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
 spare	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 steel	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 string	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 wave	G1	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	0.4
-wheel	G3	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
+wheel	G2	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 wolf	G2	4.60	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 avoid	G3	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
 bath	G3	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
@@ -1490,6 +1491,7 @@ medicine	G3	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_
 noon	G1	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 raise	G3	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
 safely	G4	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
+science	G2	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 shed	G3	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 sum	G2	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 treasure	G3	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
@@ -1497,10 +1499,10 @@ trick	G3	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 unhappy	G3	4.59	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 alike	G3	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 bar	G3	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	1.2
-check	G3	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
+check	G3	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	1.5
 cheek	G1	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 desk	G1	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
-flag	G3	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
+flag	G2	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 fourteen	G4	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
 gift	G1	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 heap	G3	4.58	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
@@ -1531,7 +1533,7 @@ rage	G3	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 rare	G3	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 refund	G3	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 request	G4	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
-saturday	G4	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
+saturday	G2	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 silk	G2	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 ugly	G1	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 wealth	G3	4.57	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
@@ -1549,11 +1551,11 @@ instinct	G4	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_
 knee	G1	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 leaf	G2	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 local	G3	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
-press	G3	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
+press	G3	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	3.1
 roll	G3	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 shade	G2	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 stout	G3	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
-treat	G3	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
+treat	G3	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	1.4
 victory	G4	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 whisper	G3	4.56	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 afford	G3	4.55	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
@@ -1614,8 +1616,8 @@ gather	G3	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 greek	G3	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 handle	G3	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 highly	G4	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
-joke	G3	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
-june	G2	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
+joke	G2	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
+june	G1	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 landing	G4	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 lucky	G1	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 meantime	G3	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
@@ -1629,7 +1631,7 @@ sin	G3	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assis
 stiff	G3	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 style	G3	4.53	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 amongst	G4	4.52	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
-august	G3	4.52	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
+august	G1	4.52	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 butter	G1	4.52	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 charming	G4	4.52	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 china	G3	4.52	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
@@ -1661,13 +1663,13 @@ devoted	G4	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 doll	G1	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 europe	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 hay	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
-july	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
+july	G2	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 lift	G2	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 lightly	G4	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	3.2
 lunch	G2	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 normal	G4	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 paint	G1	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
-prize	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
+prize	G2	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 proof	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 separate	G4	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 sergeant	G4	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
@@ -1675,19 +1677,19 @@ settle	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 severe	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 shock	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 shortly	G4	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.2
-sixty	G1	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
+sixty	G2	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 snake	G1	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 solemn	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
 southern	G4	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
 stomach	G1	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
-stove	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
+stove	G2	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 sue	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 text	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 trial	G3	4.51	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 adult	G3	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
 average	G4	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 beg	G3	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
-cheer	G3	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
+cheer	G2	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 correct	G3	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 cotton	G2	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
 daylight	G2	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
@@ -1708,7 +1710,7 @@ thunder	G2	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 tin	G3	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 visitor	G4	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 widow	G3	4.50	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
-april	G2	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
+april	G1	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 autumn	G1	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 border	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 brass	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
@@ -1727,17 +1729,17 @@ incident	G4	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_
 lately	G4	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 magic	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 obey	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.0
-pot	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
+pot	G2	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 pursuit	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 rescue	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 sadly	G4	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
-sheet	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
+sheet	G2	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 stable	G4	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 staff	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 utter	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 variety	G4	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 burn	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
-candle	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
+candle	G2	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 career	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 clay	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 decide	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
@@ -1748,13 +1750,13 @@ horn	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 jest	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 knight	G2	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 lively	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.9
-mail	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+mail	G2	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 pardon	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 refuse	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 sixteen	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
 slender	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 steam	G2	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
-sunset	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
+sunset	G2	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 tear	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 utterly	G4	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 venture	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
@@ -1764,7 +1766,7 @@ apparent	G4	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_
 burden	G3	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 capital	G3	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
 childish	G4	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
-chinese	G3	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.8
+chinese	G2	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.8
 district	G4	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 gravely	G4	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	3.1
 holiday	G2	4.47	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
@@ -1825,7 +1827,7 @@ whilst	G3	4.45	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 amid	G3	4.44	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 bedroom	G1	4.44	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 behold	G3	4.44	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
-bone	G3	4.44	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
+bone	G2	4.44	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 bunch	G3	4.44	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
 collar	G3	4.44	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 definite	G4	4.44	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
@@ -1862,17 +1864,17 @@ scarce	G3	4.43	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 smart	G3	4.43	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 steep	G3	4.43	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 straw	G3	4.43	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
-van	G3	4.43	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
+van	G2	4.43	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 whistle	G3	4.43	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
 writer	G3	4.43	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 apply	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
-blanket	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
+blanket	G2	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 chin	G1	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 coal	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 distress	G4	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.2
 exact	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 fearful	G4	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	2.5
-fetch	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
+fetch	G2	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 india	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 lap	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 leap	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
@@ -1881,7 +1883,7 @@ mount	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 push	G2	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 region	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 source	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
-spell	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
+spell	G2	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 theory	G4	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 virtue	G3	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 worship	G4	4.42	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
@@ -1922,7 +1924,7 @@ navy	G3	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 notion	G3	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 poem	G3	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 pond	G3	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
-pool	G3	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
+pool	G2	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 pound	G3	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 ranch	G3	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 rarely	G4	4.40	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
@@ -1979,7 +1981,7 @@ trousers	G1	4.38	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_
 avenue	G3	4.37	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 bid	G3	4.37	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 chiefly	G4	4.37	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	2.8
-dig	G3	4.37	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
+dig	G2	4.37	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 eagle	G2	4.37	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 earn	G3	4.37	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 eastern	G3	4.37	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
@@ -2012,15 +2014,16 @@ legal	G4	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 loudly	G4	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	2.8
 owl	G1	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 pet	G2	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
-pillow	G3	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+pillow	G2	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 possess	G4	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 quarrel	G3	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 radio	G2	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
+september	G1	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 troop	G3	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
 victim	G3	4.36	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 assumed	G4	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
 awfully	G4	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	2.3
-belt	G3	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
+belt	G2	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 bother	G3	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 cease	G3	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
 chorus	G3	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
@@ -2051,7 +2054,7 @@ worried	G4	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 absent	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 agony	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
 amusing	G4	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
-coach	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
+coach	G2	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 dirt	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 emperor	G4	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
 estate	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
@@ -2061,18 +2064,18 @@ grip	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 juvenile	G4	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 majesty	G4	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.8
 mild	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
-monday	G4	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
-october	G2	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
+monday	G2	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
+october	G1	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 onto	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 pilot	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
 prairie	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
-sink	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
+sink	G2	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 sparrow	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 strict	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
 sunlight	G2	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 thirst	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 throne	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
-today	G4	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
+today	G1	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 warmth	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 yield	G3	4.34	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 absolute	G4	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
@@ -2098,8 +2101,8 @@ linen	G2	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 manly	G4	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 million	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.9
 orchard	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
-pan	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
-pie	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
+pan	G2	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
+pie	G2	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 pin	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 piper	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 russian	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
@@ -2144,25 +2147,25 @@ male	G3	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 moss	G3	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 owe	G3	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 scale	G3	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
-soap	G3	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
+soap	G2	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 solitary	G4	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 swing	G3	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
-thumb	G3	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
+thumb	G2	4.31	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 advise	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 bat	G1	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 blade	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
 boldly	G4	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	3.0
-bowl	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
+bowl	G2	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 cherry	G4	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 cradle	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
 damp	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 dish	G2	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 dwell	G2	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 eternal	G4	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
-hen	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
+hen	G2	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 hive	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 inn	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
-lip	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
+lip	G2	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 manhood	G4	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	1.7
 occur	G3	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 orange	G1	4.30	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
@@ -2184,6 +2187,7 @@ fatal	G4	4.29	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 fist	G3	4.29	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
 gesture	G3	4.29	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 lodge	G3	4.29	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
+policeman	G2	4.29	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 profit	G3	4.29	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 proudly	G4	4.29	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	2.2
 raft	G3	4.29	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
@@ -2199,7 +2203,7 @@ exist	G3	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 foe	G3	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 folly	G4	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 fright	G3	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
-lend	G3	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
+lend	G2	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
 marble	G3	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 monkey	G1	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 mortal	G4	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.3
@@ -2211,6 +2215,7 @@ shine	G1	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 spear	G3	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 steamer	G2	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
 theirs	G4	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
+tomorrow	G1	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.0
 upset	G3	4.28	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 axe	G3	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 blank	G3	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
@@ -2223,9 +2228,9 @@ inquiry	G4	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 intent	G3	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 madam	G3	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
 murmur	G3	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
-november	G2	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
+november	G1	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
 patrol	G3	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
-pepper	G3	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+pepper	G2	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 piano	G2	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
 pitch	G3	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.7
 protest	G4	4.27	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
@@ -2253,10 +2258,10 @@ federal	G4	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 hare	G3	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
 jungle	G3	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 limit	G3	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
-mirror	G4	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
+mirror	G2	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 novel	G3	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 palm	G3	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
-pupil	G3	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
+pupil	G2	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
 revolver	G4	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.2
 saint	G3	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 scream	G2	4.26	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
@@ -2307,10 +2312,10 @@ amazed	G4	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 cage	G3	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 coarse	G3	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
 curtain	G2	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
-december	G2	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.2
+december	G1	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.2
 deliver	G4	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 fir	G3	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.5
-flour	G3	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
+flour	G2	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 flow	G3	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 holder	G3	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 ink	G3	4.24	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
@@ -2340,7 +2345,7 @@ dusty	G4	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_ass
 faintly	G4	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	1.5
 foster	G3	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.0
 hearth	G2	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
-issue	G4	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
+issue	G4	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	0.1
 manager	G3	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 rhyme	G3	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 select	G3	4.23	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.1
@@ -2410,6 +2415,7 @@ expert	G4	4.20	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 frankly	G4	4.20	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 hind	G3	4.20	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
 italy	G4	4.20	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.4
+january	G2	4.20	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.9
 nephew	G2	4.20	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 noisy	G2	4.20	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.4
 outfit	G4	4.20	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.0
@@ -2442,6 +2448,7 @@ cord	G3	4.18	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 dreary	G4	4.18	own_profile	high	P0_early_grades	early_grade,top3000_freq,core_content_missing	auto_assisted_unreviewed	0	1.1
 fatigue	G4	4.18	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
 format	G2	4.18	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
+friday	G2	4.18	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.6
 guy	G4	4.18	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.7
 hail	G2	4.18	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 interval	G4	4.18	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.4
@@ -2475,7 +2482,7 @@ mid	G4	4.17	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewe
 pursue	G4	4.17	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.3
 quaint	G3	4.17	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.4
 render	G4	4.17	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.2
-screen	G3	4.17	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.1
+screen	G3	4.17	own_profile	high	P0_early_grades	early_grade,multi_pos	auto_assisted_unreviewed	1	0.1
 seal	G3	4.17	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 sixth	G4	4.17	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.6
 wheat	G3	4.17	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.1
@@ -2571,7 +2578,8 @@ cash	G3	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreview
 cupboard	G2	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.0
 dam	G3	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.7
 error	G4	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.2
-fork	G3	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.4
+february	G2	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.9
+fork	G2	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.4
 hammer	G4	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.4
 jail	G3	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.5
 miracle	G4	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.4
@@ -2584,7 +2592,7 @@ wharf	G3	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevie
 wright	G4	4.12	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.0
 ample	G3	4.11	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
 beaver	G4	4.11	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.3
-bicycle	G4	4.11	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.9
+bicycle	G2	4.11	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.9
 bluff	G3	4.11	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.0
 britain	G4	4.11	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.3
 bury	G4	4.11	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.7
@@ -2628,7 +2636,7 @@ stump	G3	4.10	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevie
 token	G3	4.10	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.0
 twist	G3	4.10	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.2
 warrant	G4	4.10	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.1
-worker	G4	4.10	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
+worker	G2	4.10	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
 ant	G1	4.09	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 auto	G3	4.09	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.0
 blast	G3	4.09	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.1
@@ -2727,7 +2735,7 @@ herb	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreview
 hop	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 inward	G4	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.2
 nineteen	G4	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
-nut	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
+nut	G2	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 oven	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.7
 pop	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 ravine	G4	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.9
@@ -2754,6 +2762,7 @@ potato	G1	4.04	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevi
 punch	G3	4.04	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.6
 retire	G4	4.04	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.7
 tap	G3	4.04	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
+thursday	G2	4.04	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
 trench	G4	4.04	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.4
 urge	G3	4.04	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.7
 workshop	G4	4.04	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
@@ -2803,9 +2812,11 @@ pitcher	G4	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrev
 program	G4	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.1
 rainbow	G2	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.1
 resort	G4	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.9
-scissors	G1	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.3
+scissors	G2	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.3
 senate	G4	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.0
+tuesday	G2	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
 unkind	G4	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.9
+wednesday	G2	4.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.7
 butcher	G4	4.01	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.2
 cable	G3	4.01	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.3
 caravan	G4	4.01	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.3
@@ -2935,7 +2946,7 @@ boil	G2	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreview
 breadth	G2	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.5
 bridle	G4	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.6
 bulk	G3	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.0
-comb	G3	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.1
+comb	G2	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.1
 elm	G3	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.1
 exempt	G4	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.1
 extend	G4	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.0
@@ -2950,7 +2961,7 @@ singer	G2	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevi
 solve	G4	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.0
 tennis	G2	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.4
 tour	G3	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.4
-umbrella	G1	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
+umbrella	G2	3.96	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
 antelope	G4	3.95	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.0
 boom	G3	3.95	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.2
 concept	G4	3.95	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.7
@@ -3098,7 +3109,7 @@ swan	G3	3.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreview
 thorn	G4	3.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.9
 tidy	G2	3.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.4
 tire	G3	3.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.6
-towel	G4	3.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
+towel	G2	3.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
 zinc	G3	3.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.3
 ballad	G2	3.89	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.0
 banner	G4	3.89	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.4
@@ -3464,7 +3475,7 @@ dunk	G4	3.72	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreview
 era	G4	3.72	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.0
 garland	G4	3.72	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.0
 grandeur	G4	3.72	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.4
-pea	G3	3.72	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
+pea	G2	3.72	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
 peddler	G4	3.72	own_profile	high	P0_early_grades	early_grade,core_content_missing	auto_assisted_unreviewed	0	1.3
 plunder	G4	3.72	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.6
 tape	G4	3.72	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
@@ -3489,7 +3500,7 @@ mane	G4	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreview
 mug	G3	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.4
 necklace	G4	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
 oxygen	G4	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.1
-pumpkin	G4	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.5
+pumpkin	G2	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.5
 shrine	G4	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.1
 skate	G2	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.0
 soothe	G4	3.71	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
@@ -3644,7 +3655,7 @@ glade	G4	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevie
 hoop	G4	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.5
 incline	G2	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.0
 lard	G4	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.6
-lemon	G1	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.8
+lemon	G2	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.8
 muster	G4	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.9
 noose	G4	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.5
 oblong	G4	3.63	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.2
@@ -3662,7 +3673,7 @@ brownie	G4	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrev
 census	G4	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.2
 dilemma	G4	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.3
 flatter	G2	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
-giraffe	G1	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.3
+giraffe	G2	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.3
 glitter	G4	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
 gutter	G4	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.0
 hangar	G4	3.62	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
@@ -3694,7 +3705,7 @@ solar	G4	3.61	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevie
 stab	G4	3.61	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.8
 starch	G4	3.61	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
 sunroom	G2	3.61	own_modern_supplement	medium	P0_early_grades	early_grade,low_frequency_evidence	auto_assisted_unreviewed	1	0.8
-taxi	G4	3.61	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
+taxi	G2	3.61	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
 zone	G4	3.61	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.7
 chisel	G4	3.60	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.4
 curate	G4	3.60	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.6
@@ -3779,7 +3790,7 @@ pastime	G4	3.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrev
 relax	G4	3.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.9
 spout	G4	3.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 squeak	G4	3.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.4
-sweater	G1	3.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.2
+sweater	G2	3.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.2
 thwart	G4	3.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.7
 unison	G4	3.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.1
 ardour	G4	3.54	own_profile	high	P0_early_grades	early_grade,core_content_missing	auto_assisted_unreviewed	0	1.5
@@ -3984,7 +3995,7 @@ locker	G4	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevi
 mead	G4	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.7
 notch	G4	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.7
 omit	G4	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.8
-onion	G4	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.8
+onion	G2	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.8
 spire	G4	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.3
 sweden	G4	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
 swoop	G4	3.45	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.1
@@ -4118,7 +4129,7 @@ gourd	G4	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevie
 jolt	G4	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.1
 mint	G4	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.4
 ode	G4	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
-photo	G4	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.2
+photo	G2	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.2
 shroud	G4	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.3
 swirl	G4	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.3
 valid	G4	3.33	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.2
@@ -4273,14 +4284,18 @@ pout	G4	3.02	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreview
 tomato	G1	3.01	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.4
 tout	G4	3.01	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.2
 hub	G4	2.97	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.9
+basketball	G2	2.95	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.9
 dolphin	G1	2.95	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.6
 rut	G4	2.95	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.7
-jeans	G1	2.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.8
+math	G2	2.91	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.0
+jeans	G2	2.90	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.8
 oat	G4	2.89	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.2
 octopus	G2	2.88	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.5
-mango	G1	2.85	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.1
+mango	G2	2.85	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.1
 robot	G2	2.85	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.7
+cookie	G2	2.82	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.4
 shorts	G2	2.82	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.4
+toothbrush	G2	2.55	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	5.6
 noodle	G1	2.54	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
 crayon	G2	2.53	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.2
 weekend	G1	2.53	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.0
@@ -4290,7 +4305,11 @@ airport	G2	2.34	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrev
 eraser	G1	2.19	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.5
 noodles	G1	1.95	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	5.0
 burger	G1	1.70	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	5.1
+hamburger	G2	1.70	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	9.4
+volleyball	G2	1.67	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	10.1
+badminton	G2	1.43	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	10.3
 supermarket	G2	1.37	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	13.6
+toothpaste	G2	1.37	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	11.7
 pizza	G1	0.89	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.9
 suddenly	G5	5.46	own_profile	high	P1_high_value	top1000_freq	auto_assisted_unreviewed	1	0.2
 sometimes	G5	5.45	own_profile	high	P1_high_value	top1000_freq	auto_assisted_unreviewed	1	1.5
@@ -5352,7 +5371,6 @@ treatment	G5	4.74	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unrev
 comfortable	G6	4.73	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.1
 everywhere	G6	4.73	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.5
 permission	G6	4.73	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.6
-yesterday	G5	4.73	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.6
 imagination	G6	4.72	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.5
 powerful	G5	4.72	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.5
 anywhere	G5	4.71	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.3
@@ -5411,7 +5429,6 @@ faithful	G5	4.59	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unrevi
 judgment	G5	4.59	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.9
 portion	G5	4.59	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.6
 remarkable	G6	4.59	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.4
-science	G5	4.59	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.0
 suggestion	G6	4.59	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.4
 understanding	G6	4.59	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	5.5
 conclusion	G6	4.58	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.4
@@ -5605,7 +5622,6 @@ instrument	G6	4.36	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unre
 introduction	G6	4.36	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.5
 organization	G6	4.36	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.9
 recently	G5	4.36	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.8
-september	G5	4.36	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.0
 unpleasant	G6	4.36	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.7
 arrangement	G6	4.35	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	5.2
 continually	G6	4.35	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.4
@@ -5683,7 +5699,6 @@ exclamation	G6	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unr
 hitherto	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.4
 japanese	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.2
 misfortune	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.1
-policeman	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.0
 population	G6	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.9
 positive	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.5
 replacement	G6	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	5.5
@@ -5704,7 +5719,6 @@ permanent	G5	4.28	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unrev
 philosophy	G6	4.28	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.1
 profession	G6	4.28	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.3
 satisfactory	G6	4.28	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	4.6
-tomorrow	G5	4.28	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.0
 version	G5	4.28	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.2
 consequently	G7	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.2
 effective	G6	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.1
@@ -5830,7 +5844,6 @@ commonly	G6	4.20	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unrevi
 courtesy	G5	4.20	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.8
 discuss	G5	4.20	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.0
 employ	G5	4.20	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.2
-january	G5	4.20	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.9
 literally	G6	4.20	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.0
 painting	G5	4.20	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.4
 passionate	G6	4.20	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.6
@@ -9019,7 +9032,6 @@ quatrain	G6	2.55	own_profile	high	P3_content_backlog	core_content_missing	auto_a
 rearrange	G7	2.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.6
 redundant	G7	2.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.4
 sporadic	G7	2.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.3
-toothbrush	G7	2.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.6
 truism	G6	2.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.1
 typify	G6	2.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.3
 underrate	G7	2.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.6
@@ -10566,7 +10578,6 @@ filtrate	G7	1.70	own_profile	high	P3_content_backlog	core_content_missing	auto_a
 flavorless	G7	1.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	15.2
 frameless	G7	1.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	13.0
 functionally	G7	1.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	20.4
-hamburger	G7	1.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.4
 impeach	G7	1.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.9
 instigate	G7	1.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	13.1
 interpretive	G7	1.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	19.9
@@ -10733,7 +10744,6 @@ verifiable	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto
 viewable	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.8
 visually	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.8
 vituperate	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	9.4
-volleyball	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.1
 worsen	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.2
 zinnia	G6	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.7
 decompression	G7	1.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	20.6
@@ -10786,7 +10796,6 @@ modernization	G7	1.49	own_profile	high	P3_content_backlog	core_content_missing	a
 solidify	G7	1.49	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.6
 unusable	G7	1.49	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.6
 adjudication	G7	1.43	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	20.8
-badminton	G7	1.43	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.3
 bluefish	G6	1.43	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.8
 dative	G7	1.43	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.9
 debacle	G7	1.43	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	7.6
@@ -10841,7 +10850,6 @@ saleable	G7	1.37	own_profile	high	P3_content_backlog	core_content_missing	auto_a
 serendipity	G7	1.37	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	14.7
 sterilise	G7	1.37	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	13.8
 subsystem	G7	1.37	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	13.9
-toothpaste	G7	1.37	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	11.7
 ventricle	G7	1.37	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.9
 accumulator	G7	1.29	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.1
 ambivalent	G7	1.29	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	14.8
@@ -11423,7 +11431,6 @@ vibrato	G6	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_as
 wearable	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.5
 woodwind	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
 wristlet	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
-friday	G5	4.18	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 imitation	G6	4.18	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 liable	G5	4.18	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 newly	G5	4.18	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
@@ -11523,7 +11530,6 @@ attract	G5	4.12	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 battery	G5	4.12	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 celebrated	G6	4.12	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 dimly	G5	4.12	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
-february	G5	4.12	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 fiction	G5	4.12	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 frighten	G5	4.12	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
 handful	G5	4.12	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
@@ -11717,7 +11723,6 @@ prosperity	G7	4.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
 reluctantly	G7	4.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
 security	G6	4.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 spirited	G5	4.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
-thursday	G5	4.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 tragic	G5	4.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 typical	G5	4.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 ambitious	G6	4.03	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
@@ -11767,10 +11772,8 @@ shilling	G5	4.02	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 skilled	G5	4.02	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 sting	G5	4.02	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 thrilled	G5	4.02	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
-tuesday	G5	4.02	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 undertaking	G7	4.02	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 vacant	G5	4.02	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
-wednesday	G6	4.02	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
 announcement	G7	4.01	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.5
 armor	G5	4.01	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 comprehend	G6	4.01	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.7
@@ -14264,7 +14267,6 @@ rainfall	G5	2.96	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 selective	G7	2.96	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.8
 slogan	G5	2.96	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 surveillance	G7	2.96	own_profile	high	P3_routine		auto_assisted_unreviewed	1	12.4
-basketball	G7	2.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 brawl	G5	2.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 cinema	G5	2.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
 debut	G5	2.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
@@ -14331,7 +14333,6 @@ cringe	G5	2.91	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 gape	G5	2.91	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 inhale	G5	2.91	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 mandate	G6	2.91	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.4
-math	G5	2.91	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 misuse	G5	2.91	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 provider	G6	2.91	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 reaper	G5	2.91	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
@@ -14483,7 +14484,6 @@ vixen	G5	2.83	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
 waive	G6	2.83	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 component	G7	2.82	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 convex	G5	2.82	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
-cookie	G5	2.82	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 deduce	G5	2.82	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
 environmental	G7	2.82	own_profile	high	P3_routine		auto_assisted_unreviewed	1	14.3
 evolutionary	G7	2.82	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.9

@@ -1,0 +1,177 @@
+{
+  "framework": "CiJie Curriculum Alignment Report v1.36 (original alignment, not an official curriculum word list)",
+  "note": "累计目标来自本项目可配置预设，用于近似对标中国英语学习常见阶段词汇量；不复制任何官方课标、教材目录或词表。",
+  "grade_counts": {
+    "G3": 1689,
+    "G7": 5494,
+    "G6": 3532,
+    "G5": 2481,
+    "G4": 1757,
+    "G2": 400,
+    "G1": 400
+  },
+  "child_pool": {
+    "tier_counts": {
+      "3": 643,
+      "2": 281,
+      "0": 246,
+      "1": 273
+    },
+    "g1_plus_g2": 800
+  },
+  "presets": {
+    "primary_core": {
+      "label": "小学核心（累计约 800）",
+      "target": 800,
+      "max_band": "G3",
+      "exclude_flags": [
+        "high",
+        "medium"
+      ],
+      "selected": 800,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400
+      },
+      "content_flag_counts": {
+        "none": 800
+      },
+      "stage_counts": {
+        "S1": 120,
+        "S2": 475,
+        "S3": 176,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "core_covered": 800,
+      "core_coverage": 1.0,
+      "cji_mean": 37.23,
+      "gai_mean": 37.36
+    },
+    "junior_core": {
+      "label": "初中核心（累计约 1,800）",
+      "target": 1800,
+      "max_band": "G4",
+      "exclude_flags": [
+        "high",
+        "medium"
+      ],
+      "selected": 1800,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1000
+      },
+      "content_flag_counts": {
+        "none": 1800
+      },
+      "stage_counts": {
+        "S1": 195,
+        "S2": 1365,
+        "S3": 211,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "core_covered": 1797,
+      "core_coverage": 0.9983,
+      "cji_mean": 35.7,
+      "gai_mean": 35.63
+    },
+    "senior_core": {
+      "label": "高中核心（累计约 3,500）",
+      "target": 3500,
+      "max_band": "G6",
+      "exclude_flags": [
+        "high"
+      ],
+      "selected": 3500,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1689,
+        "G4": 1011
+      },
+      "content_flag_counts": {
+        "none": 3478,
+        "medium": 22
+      },
+      "stage_counts": {
+        "S1": 201,
+        "S2": 2052,
+        "S3": 1218,
+        "S4": 14,
+        "S5": 9,
+        "S6": 6
+      },
+      "core_covered": 3417,
+      "core_coverage": 0.9763,
+      "cji_mean": 39.67,
+      "gai_mean": 40.08
+    },
+    "cet4_core": {
+      "label": "CET4 核心（累计约 4,500）",
+      "target": 4500,
+      "max_band": "G6",
+      "exclude_flags": [],
+      "selected": 4500,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1689,
+        "G4": 1757,
+        "G5": 254
+      },
+      "content_flag_counts": {
+        "none": 4440,
+        "medium": 29,
+        "high": 31
+      },
+      "stage_counts": {
+        "S1": 205,
+        "S2": 2094,
+        "S3": 2149,
+        "S4": 37,
+        "S5": 9,
+        "S6": 6
+      },
+      "core_covered": 4360,
+      "core_coverage": 0.9689,
+      "cji_mean": 41.08,
+      "gai_mean": 41.68
+    },
+    "cet6_core": {
+      "label": "CET6 核心（累计约 6,000）",
+      "target": 6000,
+      "max_band": "G7",
+      "exclude_flags": [],
+      "selected": 6000,
+      "grade_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1689,
+        "G4": 1757,
+        "G5": 1754
+      },
+      "content_flag_counts": {
+        "none": 5933,
+        "medium": 33,
+        "high": 34
+      },
+      "stage_counts": {
+        "S1": 205,
+        "S2": 2094,
+        "S3": 3626,
+        "S4": 60,
+        "S5": 9,
+        "S6": 6
+      },
+      "core_covered": 5677,
+      "core_coverage": 0.9462,
+      "cji_mean": 43.94,
+      "gai_mean": 44.79
+    }
+  },
+  "ok": true
+}

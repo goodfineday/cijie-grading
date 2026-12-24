@@ -303,15 +303,18 @@ def _assign_quota_bands(work: List[Dict[str, Any]], quotas: Optional[Any]) -> Li
 
 
 def _child_selection(work: List[Dict[str, Any]]) -> tuple[List[int], List[int]]:
-    """从儿童池中选 G1 400 / G2 至多 400；tier 3 通用高频词不进入低龄带。
+    """从儿童池中均衡选取 G1 / G2（各至多 400；不足 800 时均分）。
 
-    低龄带宁缺毋滥：若儿童池不足，不把成人/抽象通用词补进 G1/G2，剩余词
-    交给 G3 及以上的绝对 level 层。
+    v1.36 起：
+    - 先收集全部 child_tier<3 的候选，再按``child_pool``既定顺序（tier →
+      child_score → GAI）切成两段，G1/G2 尽量各占一半；
+    - 当儿童池达到 800（v1.36 实测 800）时，G1=400、G2=400；
+    - 若未来池子不足 800，也不让 G1 先吃满、G2 只剩零头，而是均分；
+    - tier 3 通用高频词仍不进入低龄带；不足部分宁缺毋滥，交给 G3+。
     """
     pool = child_pool(work)
     by_word = {str(r.get("word", "")).lower(): i for i, r in enumerate(work)}
-    g1: List[int] = []
-    g2: List[int] = []
+    order: List[int] = []
     used: set[int] = set()
     for cand in pool:
         if int(cand.get("child_tier", 3)) >= 3:
@@ -319,14 +322,13 @@ def _child_selection(work: List[Dict[str, Any]]) -> tuple[List[int], List[int]]:
         idx = by_word.get(str(cand.get("word", "")).lower())
         if idx is None or idx in used:
             continue
-        if len(g1) < 400:
-            g1.append(idx)
-            used.add(idx)
-        elif len(g2) < 400:
-            g2.append(idx)
-            used.add(idx)
-        else:
-            break
+        order.append(idx)
+        used.add(idx)
+    total = len(order)
+    g1_cap = min(400, (total + 1) // 2)
+    g2_cap = min(400, total - g1_cap)
+    g1 = order[:g1_cap]
+    g2 = order[g1_cap:g1_cap + g2_cap]
     return g1, g2
 
 
