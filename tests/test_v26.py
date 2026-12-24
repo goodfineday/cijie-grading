@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 class V123Test(unittest.TestCase):
     def test_core_content_total_and_bands(self) -> None:
-        self.assertEqual(len(CORE_ENTRIES), 9511)
+        self.assertEqual(len(CORE_ENTRIES), 9625)
         for g in ("G5", "G6", "G7"):
             n = sum(1 for e in CORE_ENTRIES if e["grade_band"] == g)
             self.assertGreater(n, 0)
@@ -48,5 +48,7 @@ class V123Test(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
 
 

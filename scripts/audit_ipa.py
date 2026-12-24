@@ -16,6 +16,7 @@ ALLOWED_SOURCES = {
     "misaki_lexicon_ipa",
     "cijie_morph_ipa",
     "cijie_rule_ipa",
+    "cijie_manual_ipa",
     "affix_composed_approx",
 }
 

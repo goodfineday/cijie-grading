@@ -1,0 +1,17 @@
+{
+  "version": "1.41.0",
+  "n_words": 15753,
+  "ipa_coverage": 1.0,
+  "missing_ipa": 0,
+  "no_source": 0,
+  "bad_source": 0,
+  "bad_chars": 0,
+  "no_vowel": 0,
+  "multi_primary_stress": 0,
+  "source_counts": {
+    "cmudict_ipa": 14494,
+    "misaki_lexicon_ipa": 1055,
+    "cijie_manual_ipa": 204
+  },
+  "ok": true
+}

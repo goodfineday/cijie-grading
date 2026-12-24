@@ -56,7 +56,7 @@ smoker	G4	3.93	own_profile	high	P0_content_sensitive	early_grade,content_sensiti
 drug	G5	3.88	own_profile	high	P0_content_sensitive	content_sensitive	auto_assisted_unreviewed	1	0.4
 murderer	G5	3.86	own_profile	high	P0_content_sensitive	content_sensitive	auto_assisted_unreviewed	1	0.5
 fighter	G4	3.84	own_profile	high	P0_content_sensitive	early_grade,content_sensitive	auto_assisted_unreviewed	1	2.6
-champagne	G6	3.82	own_profile	high	P0_content_sensitive	content_sensitive,core_content_missing	auto_assisted_unreviewed	0	5.3
+champagne	G6	3.82	own_profile	high	P0_content_sensitive	content_sensitive	auto_assisted_unreviewed	1	5.3
 insane	G4	3.81	own_profile	high	P0_content_sensitive	early_grade,content_sensitive	auto_assisted_unreviewed	1	2.9
 alcohol	G5	3.79	own_profile	high	P0_content_sensitive	content_sensitive	auto_assisted_unreviewed	1	2.0
 bomb	G5	3.78	own_profile	high	P0_content_sensitive	content_sensitive	auto_assisted_unreviewed	1	0.4
@@ -184,7 +184,7 @@ how	G1	6.12	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assis
 our	G1	6.11	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.9
 upon	G3	6.10	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.2
 much	G1	6.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.7
-us	G1	6.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
+us	G1	6.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.8
 way	G3	6.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
 where	G1	6.09	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.4
 day	G1	6.08	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
@@ -548,7 +548,7 @@ company	G3	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_a
 doubt	G3	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	0.9
 game	G1	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	5.6
 letter	G2	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.7
-outside	G3	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
+outside	G3	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.1
 slowly	G3	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
 thinking	G4	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.4
 watch	G1	5.23	own_profile	high	P0_early_grades	early_grade,top1000_freq,multi_pos	auto_assisted_unreviewed	1	1.4
@@ -1019,7 +1019,7 @@ brain	G3	4.83	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_ass
 comfort	G3	4.83	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.5
 cottage	G3	4.83	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	1.5
 deck	G2	4.83	own_profile	high	P0_early_grades	early_grade,top1000_freq	auto_assisted_unreviewed	1	2.3
-fifteen	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.2
+fifteen	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.3
 flat	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.2
 fully	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
 grace	G3	4.83	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
@@ -1718,7 +1718,7 @@ cake	G1	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assi
 crazy	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 destroy	G4	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 dollar	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.6
-eighteen	G4	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.8
+eighteen	G4	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.2
 event	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
 file	G3	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.5
 finish	G2	4.49	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.3
@@ -1753,7 +1753,7 @@ lively	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_as
 mail	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.6
 pardon	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
 refuse	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.9
-sixteen	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
+sixteen	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
 slender	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.1
 steam	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 sunset	G3	4.48	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.4
@@ -2047,7 +2047,7 @@ revenge	G3	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 sale	G3	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.5
 seventy	G2	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.2
 squirrel	G4	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.1
-thirteen	G4	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
+thirteen	G4	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.1
 twilight	G4	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.0
 waist	G3	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 worried	G4	4.35	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.8
@@ -2087,7 +2087,7 @@ crimson	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_a
 dash	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
 design	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq,multi_pos	auto_assisted_unreviewed	1	0.7
 endure	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	0.7
-engineer	G4	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.2
+engineer	G4	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.9
 exchange	G4	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	3.2
 factory	G4	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	2.6
 fame	G3	4.33	own_profile	high	P0_early_grades	early_grade,top3000_freq	auto_assisted_unreviewed	1	1.9
@@ -2730,7 +2730,7 @@ handy	G4	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevie
 herb	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.8
 hop	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 inward	G4	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.2
-nineteen	G4	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
+nineteen	G4	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.3
 nut	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
 oven	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.7
 pop	G3	4.05	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	3.2
@@ -3868,7 +3868,7 @@ polar	G4	3.50	own_profile	high	P0_early_grades	early_grade	auto_assisted_unrevie
 reject	G4	3.50	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.5
 spaniel	G4	3.50	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.2
 stripe	G4	3.50	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.3
-unborn	G4	3.50	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.8
+unborn	G4	3.50	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.3
 adjust	G4	3.49	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	0.4
 atom	G4	3.49	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	2.9
 azure	G4	3.49	own_profile	high	P0_early_grades	early_grade	auto_assisted_unreviewed	1	1.9
@@ -4301,8 +4301,8 @@ increase	G5	4.49	own_profile	high	P1_high_value	top3000_freq,multi_pos	auto_assi
 focus	G5	3.53	own_profile	high	P1_high_value	multi_pos	auto_assisted_unreviewed	1	0.8
 decrease	G6	3.43	own_profile	high	P1_high_value	multi_pos	auto_assisted_unreviewed	1	2.4
 reassess	G6	3.75	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.1
-brushless	G6	3.69	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.3
-catalysis	G6	3.69	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.3
+brushless	G6	3.69	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.3
+catalysis	G6	3.69	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.3
 immunization	G7	3.69	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.6
 abiotic	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
 addressable	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.8
@@ -4736,7 +4736,7 @@ inactivation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequ
 inauthentic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.8
 incentivize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.3
 incise	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.0
-indexation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.0
+indexation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.4
 indonesian	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
 inducible	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.8
 industrialize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.7
@@ -4896,7 +4896,7 @@ multipurpose	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequ
 multiracial	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.4
 multitask	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.3
 multivitamin	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.0
-multiyear	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
+multiyear	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
 municipally	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.7
 musicality	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.9
 myelin	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
@@ -4913,7 +4913,7 @@ nightclub	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequenc
 nondisclosure	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.7
 nondiscrimination	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
 nonessential	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.9
-nonfarm	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.2
+nonfarm	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
 nonlinear	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
 nonresident	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.4
 nonstandard	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.7
@@ -4959,7 +4959,7 @@ overexpression	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_fre
 overground	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
 overlie	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
 overpayment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.5
-overreact	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
+overreact	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.5
 overthink	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
 overthinking	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.0
 overwatch	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.6
@@ -5000,7 +5000,7 @@ postsecondary	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_freq
 precast	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
 preconceive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.9
 precondition	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
-predate	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
+predate	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
 prefab	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.5
 prefabricate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.8
 preferentially	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
@@ -5047,7 +5047,7 @@ reappraisal	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_freque
 reassessment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
 reassign	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.1
 reassignment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
-reattach	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.5
+reattach	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.0
 rebalance	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.4
 rebrand	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
 rebroadcast	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.2
@@ -5173,7 +5173,7 @@ subcontinent	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequ
 subcontract	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.6
 subcontractor	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.4
 subfamily	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.6
-subgenre	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.9
+subgenre	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.5
 subgenus	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
 subhuman	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.2
 submariner	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
@@ -5235,7 +5235,7 @@ tradable	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency
 traditionalist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
 transboundary	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.3
 transformational	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.8
-transgender	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.9
+transgender	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.3
 transgressive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.2
 translational	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.3
 translocation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.9
@@ -5667,7 +5667,7 @@ ceremony	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unrevi
 convenient	G6	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.2
 devotion	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.0
 exclamation	G6	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.2
-hitherto	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.4
+hitherto	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.9
 japanese	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.2
 misfortune	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.1
 policeman	G5	4.29	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.0
@@ -5699,7 +5699,7 @@ recognition	G6	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unr
 resistance	G6	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.0
 seemingly	G6	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.9
 selection	G6	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.0
-seventeen	G5	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.0
+seventeen	G5	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	1.5
 surprising	G6	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	2.6
 surrounding	G6	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.7
 violently	G6	4.27	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.4
@@ -5853,90 +5853,39 @@ bodily	G5	4.18	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreview
 continent	G6	4.18	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.6
 ending	G5	4.18	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.6
 forbidden	G6	4.18	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	4.9
-slaughter	G6	3.80	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.5
-verily	G6	3.73	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.6
-forefinger	G6	3.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.5
-periodic	G6	3.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
-timidity	G6	3.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.1
-truthful	G6	3.70	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.3
-destitute	G6	3.69	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.1
-envious	G6	3.69	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
-indulgent	G6	3.69	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.1
-locality	G6	3.69	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
-ludicrous	G6	3.69	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
-obstinacy	G6	3.69	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.6
-calmness	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.3
-darkly	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
-deficient	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
-dispersed	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.3
-fanciful	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.6
 forecastle	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.4
-masculine	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.4
 menacing	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
 nameless	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.6
-paternal	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
 poetical	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.2
-skillful	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.6
-squarely	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.6
-visibly	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
-woolly	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.6
-boldness	G6	3.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.8
 firmness	G6	3.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.8
 imperfect	G6	3.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.6
-repress	G6	3.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
-shameful	G6	3.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.1
 unwelcome	G6	3.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
 charcoal	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
-dishonest	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
-elastic	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
-elegance	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.8
 fleeting	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
-gratify	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
-gymnasium	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.8
 impudent	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	3.5
-inspect	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.3
 languid	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	4.8
 needful	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
-reliance	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.1
-undertone	G6	3.66	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.3
 abashed	G6	3.65	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
-divinity	G6	3.65	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.4
 evenly	G6	3.65	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.5
 evergreen	G6	3.65	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
-exclaim	G6	3.65	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.1
 goldsmith	G6	3.65	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.0
 harvester	G6	3.65	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.3
-inflict	G6	3.65	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
-allusion	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
 blankly	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
 bluntly	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.6
 chickadee	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.2
 deftly	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.5
 dismayed	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.5
-emphatic	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.9
-foreigner	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.0
 formally	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.8
-fruitful	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.4
 goldfinch	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.7
 secluded	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.6
 astounded	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.2
-commend	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
-dormitory	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.2
-graveyard	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.0
 mulberry	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.2
-overlook	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.7
 softness	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
 surly	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
 admiralty	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
 alacrity	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.0
 chrysalis	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.5
-deprive	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.9
-observant	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.2
-proofread	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.3
 tearful	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
-withstand	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.3
-bashful	G6	3.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.6
-benevolent	G6	3.61	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	0.1
 conceited	G6	3.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
 dispatch	G6	3.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.4
 downright	G6	3.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.8
@@ -5949,18 +5898,12 @@ stretcher	G6	3.61	own_profile	high	P3_content_backlog	core_content_missing	auto_
 broadly	G6	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
 compose	G6	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
 contrive	G6	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
-incredulous	G7	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.9
-indistinct	G7	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.9
-injunction	G7	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.1
-miraculous	G7	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.4
-murderous	G7	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
 obediently	G7	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.3
 parentage	G6	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.4
 persist	G6	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
 roundabout	G6	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.8
 unsteady	G6	3.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.6
 agility	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.7
-ceaseless	G7	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.3
 childlike	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.0
 disclaim	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.9
 eminence	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.2
@@ -5968,102 +5911,67 @@ gallantly	G7	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_
 honeysuckle	G7	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.9
 inflamed	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
 metallic	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
-preferable	G7	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.6
 shoemaker	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.3
-stimulate	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
 stimulating	G7	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.5
 undecided	G7	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.9
-undesirable	G7	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.1
 unequal	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
 waterfall	G6	3.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
 attribute	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.0
-circumference	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.6
-contemplate	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.4
 delightfully	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.2
-dissatisfied	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.0
 eruption	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
-exasperated	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.0
 ferocity	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.8
 furtive	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	4.7
 homestead	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.4
 laziness	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.6
 lovable	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
 oatmeal	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.9
-oppressive	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.9
-originality	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.3
 prodigious	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	0.3
 sanguine	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	3.3
 scripture	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.4
 sleepless	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
-unbearable	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.2
-unskilled	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
-viciously	G7	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.4
 wanton	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	5.5
 whirlwind	G6	3.58	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.3
-affirmative	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.0
 bunting	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.2
 dejected	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.1
 disclose	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.1
-disgraceful	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.6
 disordered	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.9
 enquiry	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
-friendless	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
 girlhood	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.4
 greedily	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.6
-imaginable	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.3
 immoral	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
-infrequently	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.6
 insistent	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.4
 invalidity	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.3
 listless	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
 mechanic	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
-momentarily	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.7
 nightly	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.0
 spiteful	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
-uncomfortably	G7	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.6
-apparition	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.7
 arduous	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.5
 assemble	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
 aversion	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.1
-conceivable	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.3
 condemnation	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.3
-contradict	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
-deplorable	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.2
 deserving	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
 dubious	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.1
-emancipation	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.4
 felicity	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
 forsake	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
-harmonious	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.7
 headmaster	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
 imperious	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	1.5
-indefinitely	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.8
 noisily	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
 paperwork	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.1
-peculiarity	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.3
-provocation	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.8
 rattlesnake	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.2
-redistribute	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.6
 rigidly	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
-sensational	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.8
 sordid	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	5.4
 spokesman	G6	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.2
 strangeness	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.5
 unconsciousness	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.9
 unfriendly	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.1
-whimsical	G7	3.56	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.7
 abundantly	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.6
 constipation	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.8
 conveniently	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.7
-delinquent	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.2
 delusion	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.8
-dexterity	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.7
 discreet	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.2
 doleful	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
 eminently	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
 eventful	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
-exaggeration	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.4
-extravagance	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.7
 impressively	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.7
 intelligently	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	11.2
 microscope	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.1
@@ -6071,21 +5979,16 @@ pneumonia	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_
 princely	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.3
 provoke	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
 rightful	G6	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.8
-sarcastic	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
 thankfulness	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.7
 unimportant	G7	3.55	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.9
-absurdity	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.8
 acknowledgment	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.5
-administer	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
 amazingly	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
 baptism	G6	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.4
 boathouse	G6	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.5
 bronchitis	G6	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
 chronicle	G6	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.0
 commandment	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.6
-congenial	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
 conscientiously	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.9
-correspond	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
 cunningly	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
 departmental	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.9
 inhabit	G6	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.5
@@ -6097,27 +6000,18 @@ signify	G6	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_as
 unhealthy	G6	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.8
 uninteresting	G7	3.54	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.1
 attired	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
-compartment	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.9
-compulsion	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.9
 contemptible	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.4
-degradation	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.5
 discard	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
 enormously	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.4
 entreaty	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.9
 expressly	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.9
 godmother	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.2
-grievance	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
 grumble	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.2
-manifestation	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.0
 puberty	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
 quicken	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
 sportsman	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.6
 syllable	G6	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
 unnecessarily	G7	3.53	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	11.0
-appreciative	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.0
-benevolence	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.0
-cessation	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.8
-contradiction	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.5
 courtship	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
 desertion	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
 didactic	G6	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
@@ -6135,7 +6029,6 @@ priceless	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_
 recklessly	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.3
 singly	G6	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.4
 sovereignty	G7	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.6
-zealous	G6	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
 beseech	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.7
 brutality	G7	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.6
 bustling	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.9
@@ -6165,7 +6058,6 @@ barbarian	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_
 battalion	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
 deceitful	G7	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
 dilapidated	G7	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.6
-diligent	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
 dismount	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
 disobedient	G7	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.7
 enchanting	G7	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.8
@@ -6252,7 +6144,6 @@ dishonesty	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto
 dissipated	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
 embodied	G6	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
 exultant	G6	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.1
-impartial	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
 impertinent	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.4
 indolent	G6	3.46	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	2.7
 inexorable	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	2.1
@@ -6359,7 +6250,7 @@ gentlemanly	G7	3.42	own_profile	high	P3_content_backlog	core_content_missing	aut
 indecision	G7	3.42	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.0
 notably	G6	3.42	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.5
 novelist	G6	3.42	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.2
-overhear	G6	3.42	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.0
+overhear	G6	3.42	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.4
 overthrow	G7	3.42	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.3
 portly	G6	3.42	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
 rudeness	G6	3.42	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.9
@@ -6817,7 +6708,7 @@ inexpensive	G7	3.25	own_profile	high	P3_content_backlog	core_content_missing	aut
 mediocre	G6	3.25	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
 notoriously	G7	3.25	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.1
 ordinance	G7	3.25	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.6
-overbearing	G7	3.25	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.9
+overbearing	G7	3.25	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.4
 penitent	G6	3.25	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	1.5
 perusal	G6	3.25	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.1
 presumptuous	G7	3.25	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	7.2
@@ -7049,7 +6940,7 @@ taxation	G6	3.18	own_profile	high	P3_content_backlog	core_content_missing	auto_a
 terminate	G7	3.18	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
 timorous	G6	3.18	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	1.4
 undeveloped	G7	3.18	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.3
-upstream	G6	3.18	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
+upstream	G6	3.18	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.8
 betrayal	G6	3.17	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.3
 burgundy	G6	3.17	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
 communicative	G7	3.17	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	12.2
@@ -7320,7 +7211,7 @@ grandstand	G7	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto
 inculcate	G7	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.2
 insignificance	G7	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	13.7
 midwinter	G6	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.2
-nonchalantly	G7	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	13.2
+nonchalantly	G7	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	13.6
 portray	G6	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.0
 prolific	G6	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.1
 prophesy	G6	3.08	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
@@ -8315,7 +8206,7 @@ fatness	G6	2.74	own_profile	high	P3_content_backlog	core_content_missing	auto_as
 frugality	G7	2.74	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.0
 imminence	G7	2.74	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.2
 impecunious	G7	2.74	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	7.7
-overshadow	G7	2.74	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.1
+overshadow	G7	2.74	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.5
 peerage	G6	2.74	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.9
 portrayal	G7	2.74	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.3
 propagate	G7	2.74	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.8
@@ -8362,7 +8253,6 @@ spherical	G7	2.72	own_profile	high	P3_content_backlog	core_content_missing	auto_
 transgress	G7	2.72	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.2
 veracious	G7	2.72	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	2.5
 abdication	G7	2.71	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.9
-acknowledgement	G7	2.71	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	14.5
 admixture	G7	2.71	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
 armadillo	G7	2.71	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.0
 bumblebee	G7	2.71	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.1
@@ -8639,7 +8529,7 @@ scintillating	G7	2.61	own_profile	high	P3_content_backlog	core_content_missing	c
 tabby	G6	2.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
 transverse	G7	2.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.8
 unashamed	G7	2.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.7
-worthwhile	G7	2.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.3
+worthwhile	G7	2.61	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.8
 chimpanzee	G7	2.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.5
 coinage	G6	2.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.9
 coincident	G7	2.60	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.1
@@ -9038,7 +8928,7 @@ persimmon	G7	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_
 polity	G6	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.6
 professionalism	G7	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	17.1
 reopening	G7	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.1
-rereading	G7	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.2
+rereading	G7	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.7
 seahorse	G6	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
 separator	G7	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.5
 soapbox	G6	2.45	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.8
@@ -9180,7 +9070,6 @@ expedite	G7	2.38	own_profile	high	P3_content_backlog	core_content_missing	auto_a
 grayling	G7	2.38	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
 halyard	G6	2.38	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
 ironmonger	G7	2.38	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.3
-meticulous	G7	2.38	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.9
 mutilate	G7	2.38	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
 regression	G7	2.38	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	12.3
 whitebait	G7	2.38	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.0
@@ -9750,7 +9639,7 @@ imbue	G6	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assi
 insensitive	G7	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	15.6
 liquidation	G7	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	16.6
 mayonnaise	G7	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	10.9
-noncommercial	G7	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	17.7
+noncommercial	G7	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.1
 personable	G7	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	12.6
 unfamiliarity	G7	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	19.2
 unmask	G6	2.11	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.0
@@ -10108,7 +9997,7 @@ divisible	G7	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_
 empirically	G7	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.8
 ensconce	G7	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.6
 entomb	G6	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.1
-freewill	G6	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.0
+freewill	G6	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
 inundate	G7	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.8
 irradiate	G7	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	12.8
 misrepresent	G7	1.87	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	16.1
@@ -10439,7 +10328,7 @@ misinform	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_
 natively	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.2
 observational	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	20.1
 outrank	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.0
-overburden	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	14.0
+overburden	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	14.4
 overspend	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	12.8
 overstatement	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	20.0
 overzealous	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.1
@@ -10501,7 +10390,7 @@ worsen	G7	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_ass
 zinnia	G6	1.67	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.7
 decompression	G7	1.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	20.6
 manic	G7	1.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
-preexisting	G7	1.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	17.3
+preexisting	G7	1.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	17.7
 resuscitate	G7	1.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	15.8
 turmeric	G7	1.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.5
 upwind	G6	1.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.4
@@ -10693,7 +10582,7 @@ misconceive	G7	1.19	own_profile	high	P3_content_backlog	core_content_missing	aut
 modulate	G7	1.19	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.0
 notional	G7	1.19	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.7
 overexcited	G7	1.19	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.8
-overproduction	G7	1.19	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	21.7
+overproduction	G7	1.19	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	22.2
 phoneme	G6	1.19	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.6
 pineal	G7	1.19	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.0
 preschool	G7	1.19	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	11.5
@@ -10720,7 +10609,7 @@ biweekly	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_a
 cagey	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.6
 cenotaph	G6	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
 cirrhosis	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	12.2
-coeducational	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	20.8
+coeducational	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	21.2
 configure	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	12.4
 congruent	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	14.1
 consensual	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.2
@@ -10776,7 +10665,7 @@ provable	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_a
 provocatively	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	22.6
 quotidian	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	13.0
 reachable	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	15.8
-recheck	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.0
+recheck	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	6.4
 recycling	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	16.3
 redeemable	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.7
 reducible	G7	1.07	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	16.9
@@ -10901,7 +10790,7 @@ parameter	G7	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_
 pharmacology	G7	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	21.7
 phylum	G6	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
 predictive	G7	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.6
-privatization	G7	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	21.3
+privatization	G7	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	21.7
 receptionist	G7	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	21.8
 recognizance	G7	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	21.8
 reconvene	G7	0.89	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	15.9
@@ -10949,7 +10838,7 @@ adrenaline	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto
 aerate	G6	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
 allocate	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.1
 aquatint	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.6
-archetypal	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.0
+archetypal	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.6
 atypical	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.5
 autistic	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	9.9
 baccalaureate	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	19.7
@@ -11087,7 +10976,7 @@ nonstop	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_as
 normalize	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	16.3
 orangutan	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	12.8
 outplay	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.7
-overactive	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	18.7
+overactive	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	19.1
 overextended	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	21.4
 overpay	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.9
 overpopulation	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	22.3
@@ -11142,7 +11031,7 @@ resection	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_
 resettle	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	8.5
 resistor	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.6
 resurface	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	15.9
-retest	G6	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.0
+retest	G6	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.5
 rewire	G6	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.5
 ritually	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	11.6
 romanticize	G7	0.59	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	19.4
@@ -11205,7 +11094,7 @@ inspiration	G7	4.17	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
 maintain	G5	4.17	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 naval	G5	4.17	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
 sparkling	G6	4.17	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
-thereby	G5	4.17	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
+thereby	G5	4.17	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 threatening	G7	4.17	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 tragedy	G5	4.17	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 applicable	G7	4.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
@@ -11749,7 +11638,7 @@ elevated	G5	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 fundamental	G7	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.6
 generosity	G7	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 glaring	G5	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
-henceforth	G7	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
+henceforth	G7	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 infinitely	G7	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 inheritance	G7	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.1
 leisurely	G6	3.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
@@ -11785,7 +11674,7 @@ intensity	G7	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 joyfully	G6	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.1
 location	G6	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 massive	G5	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
-nearby	G5	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
+nearby	G5	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 prejudice	G6	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
 preliminary	G7	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 prominently	G7	3.92	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.5
@@ -11984,7 +11873,7 @@ nervousness	G7	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.5
 politeness	G7	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 poorly	G5	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 puppy	G5	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
-realization	G7	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
+realization	G7	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.7
 reporter	G5	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 respond	G5	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 restrain	G5	3.85	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
@@ -12167,6 +12056,7 @@ puzzling	G6	3.80	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 reluctant	G6	3.80	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 resemble	G6	3.80	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 rudely	G6	3.80	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
+slaughter	G6	3.80	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.5
 transport	G6	3.80	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
 twentieth	G6	3.80	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.5
 uncovered	G6	3.80	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
@@ -12348,7 +12238,7 @@ deception	G7	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 destructive	G7	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.6
 disobedience	G7	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.3
 distorted	G6	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
-duration	G6	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
+duration	G6	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 enforce	G5	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.7
 fastening	G6	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 graciously	G7	3.74	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
@@ -12396,6 +12286,7 @@ recital	G6	3.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 scornful	G6	3.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 seriousness	G7	3.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.7
 splendidly	G7	3.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
+verily	G6	3.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 whereby	G5	3.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 yearly	G5	3.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 adjacent	G5	3.72	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
@@ -12477,6 +12368,7 @@ elated	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 emerge	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
 enmity	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 fabric	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
+forefinger	G6	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
 horizontal	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
 improper	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
 initial	G6	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
@@ -12484,12 +12376,15 @@ investment	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
 malicious	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 naturalist	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.5
 passive	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
+periodic	G6	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 perpetually	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.2
 publicly	G6	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
 refreshment	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.0
 significantly	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.4
 swiss	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 systematic	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
+timidity	G6	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
+truthful	G6	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 uneven	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
 unhappiness	G7	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.3
 wary	G5	3.70	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
@@ -12507,8 +12402,14 @@ clearness	G7	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 continental	G7	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.0
 convict	G5	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 deference	G7	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
+destitute	G6	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
+envious	G6	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 filthy	G5	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
+indulgent	G6	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 invent	G5	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
+locality	G6	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
+ludicrous	G6	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
+obstinacy	G6	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 osprey	G5	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 promote	G5	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.7
 purposely	G7	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
@@ -12516,6 +12417,7 @@ swiftness	G7	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 transaction	G7	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.5
 unfinished	G7	3.69	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 accusation	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.3
+calmness	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 captivity	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 coaxing	G5	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 coincidence	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.6
@@ -12525,6 +12427,10 @@ creator	G5	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 crevice	G5	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 critic	G5	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 curriculum	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
+darkly	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
+deficient	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
+dispersed	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
+fanciful	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 fellowship	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
 fray	G5	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 fundraising	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
@@ -12534,14 +12440,21 @@ infringement	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.0
 insufficient	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.6
 intimately	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
 mahogany	G5	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
+masculine	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.4
 merchandise	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
 municipal	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 mythology	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
+paternal	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 persistence	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.1
 privileged	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 restlessness	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.6
 sanctuary	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
+skillful	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
+squarely	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.6
+visibly	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
+woolly	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 boisterous	G7	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
+boldness	G6	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 burly	G5	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 contagious	G7	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 discontented	G7	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.9
@@ -12558,6 +12471,8 @@ outrage	G5	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
 potent	G5	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
 rebellious	G7	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
 reliable	G6	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
+repress	G6	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
+shameful	G6	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 shopping	G5	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 straighten	G7	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 trophy	G5	3.67	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
@@ -12569,12 +12484,18 @@ constitutional	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9
 decoration	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
 defiantly	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 desperation	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.7
+dishonest	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
+elastic	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
+elegance	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 expenditure	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 grasshopper	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
+gratify	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
+gymnasium	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
 habitation	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 hostility	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 inconvenience	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.3
 infection	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
+inspect	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 intricate	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 involve	G5	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 lessen	G5	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
@@ -12585,6 +12506,7 @@ organize	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 progressive	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.0
 quotation	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 refinement	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
+reliance	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 restlessly	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.8
 serviceable	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
 stumble	G5	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
@@ -12592,6 +12514,7 @@ superficial	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.2
 testify	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 threaten	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 tremendously	G7	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.7
+undertone	G6	3.66	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.3
 compensation	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.8
 consequential	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.8
 crafty	G5	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
@@ -12600,13 +12523,16 @@ deliberation	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.5
 diligently	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.6
 disapproval	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.1
 discontinue	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.6
+divinity	G6	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 dominion	G5	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
+exclaim	G6	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 exclusively	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.0
 execute	G6	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 fervently	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 fireside	G5	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 framework	G6	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
 homeless	G6	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
+inflict	G6	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 invaluable	G7	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
 junction	G6	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 marshal	G6	3.65	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
@@ -12626,6 +12552,7 @@ acceptable	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.1
 accompaniment	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.2
 advocate	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 alleged	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
+allusion	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 altitude	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 bleed	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 brilliantly	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.5
@@ -12639,7 +12566,10 @@ deem	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 deliverance	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.9
 discontent	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 dismiss	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
+emphatic	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 experimental	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.8
+foreigner	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
+fruitful	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 fruitless	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 hooray	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 housing	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
@@ -12662,14 +12592,17 @@ willingness	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.2
 womanhood	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 accommodate	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
 carving	G5	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
+commend	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 constrained	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.4
 constructive	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.6
 depending	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 diligence	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
+dormitory	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
 exquisitely	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.2
 fragile	G5	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 frankness	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 gentry	G5	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
+graveyard	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.0
 gravy	G5	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 habitually	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.7
 immortality	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.3
@@ -12683,6 +12616,7 @@ intuition	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 loveliness	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
 medal	G5	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 obscurity	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
+overlook	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
 query	G5	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 reproduction	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.4
 superfluous	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.1
@@ -12697,6 +12631,7 @@ brazen	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 collision	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 consequent	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 defy	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
+deprive	G6	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 diary	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 disregard	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 filial	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
@@ -12706,7 +12641,9 @@ interpret	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 materially	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.8
 molasses	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 momentous	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
+observant	G6	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
 philosophical	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.6
+proofread	G6	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 proximity	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 radical	G6	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 seaweed	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
@@ -12719,6 +12656,9 @@ uncommonly	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.7
 universally	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.7
 vocabulary	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 wintry	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
+withstand	G6	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
+bashful	G6	3.61	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
+benevolent	G6	3.61	own_profile	high	P3_routine		curated_overrides_unreviewed	1	0.1
 confide	G5	3.61	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 custody	G5	3.61	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 deductible	G7	3.61	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
@@ -12757,7 +12697,12 @@ exultation	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.0
 frequency	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 greed	G5	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 hazardous	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
+incredulous	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.9
+indistinct	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
+injunction	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.1
 lavender	G5	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
+miraculous	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
+murderous	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 nutrition	G7	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 organic	G6	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 risky	G5	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
@@ -12769,80 +12714,116 @@ wholesale	G6	3.60	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.9
 anticipate	G7	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
 bluish	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 bondage	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
+ceaseless	G7	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 dewy	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 gem	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 isolation	G7	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 janitor	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 partition	G7	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 petition	G6	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
+preferable	G7	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.6
 recourse	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 rivalry	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
 statistics	G7	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
+stimulate	G6	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 taffy	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 trump	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
+undesirable	G7	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.1
 weaken	G5	3.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 abbey	G5	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 anecdote	G5	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 appoint	G6	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 armchair	G5	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 cherish	G5	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
+circumference	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.6
 citizenship	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.2
 collapse	G6	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
+contemplate	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.4
 crescent	G5	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 dependence	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.2
+dissatisfied	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.0
+exasperated	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.0
 finery	G5	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
+oppressive	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
 orchestra	G6	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
+originality	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.3
 reduction	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 roadway	G5	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
+unbearable	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.2
 undergo	G6	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
+unskilled	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
+viciously	G7	3.58	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
+affirmative	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.0
 bridal	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 calendar	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 condemn	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 controversy	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
 correction	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.5
+disgraceful	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.6
 dominant	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 exploration	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.1
 forfeit	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
+friendless	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
+imaginable	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.3
+infrequently	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.6
 irony	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 likelihood	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
 lullaby	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
 maintenance	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.7
+momentarily	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.7
 publish	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 resident	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 supervisor	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 supplement	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.5
 timely	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 trolley	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
+uncomfortably	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.6
 adaptation	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.2
 advancement	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.7
+apparition	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.7
 championship	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.9
+conceivable	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.3
 continuation	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.9
+contradict	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 conversion	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.6
+deplorable	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.2
 disgusting	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
-engineering	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.6
+emancipation	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.4
+engineering	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.1
 gangway	G5	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
+harmonious	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
+indefinitely	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.8
 loosen	G5	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 nickname	G5	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 occupant	G5	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
+peculiarity	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.3
 pinafore	G5	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
+provocation	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.8
 rally	G5	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
+redistribute	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.6
 relatively	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.8
 revive	G6	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
-straightforward	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.8
+sensational	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.8
+straightforward	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.2
 vacancy	G5	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.7
+whimsical	G7	3.56	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.7
 accommodation	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.5
 acquisition	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.9
 adjustment	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
 chubby	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
+delinquent	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
 detection	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
+dexterity	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
 disobey	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 elevator	G6	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
+exaggeration	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.4
+extravagance	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.7
 fervent	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
 flexible	G6	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 graphic	G6	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 integrity	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 judicial	G6	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
-lemonade	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
+lemonade	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 magnetic	G6	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 meaningless	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.2
 presumably	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
@@ -12851,16 +12832,21 @@ prospective	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.8
 relax	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 renowned	G6	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 respectively	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.4
+sarcastic	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 skinny	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 sterile	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 strategy	G6	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 thrive	G5	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 transmission	G7	3.55	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.8
+absurdity	G7	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
+administer	G7	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 allegiance	G7	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.7
 automatically	G7	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	11.0
 bulky	G5	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 clamor	G5	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
+congenial	G7	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 continuously	G7	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	11.0
+correspond	G7	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 dairy	G5	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
 decorative	G7	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
 emblem	G5	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
@@ -12879,11 +12865,16 @@ volcano	G5	3.54	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 aircraft	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 apologize	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 bounty	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
+compartment	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.9
+compulsion	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
 contention	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
 cowboy	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 defensive	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
+degradation	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.5
 fry	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
+grievance	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 hedgehog	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
+manifestation	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.0
 nitrogen	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 resource	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 responsive	G7	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
@@ -12894,8 +12885,12 @@ triangle	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 tunic	G5	3.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 actively	G6	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.3
 agriculture	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
+appreciative	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.0
 approximately	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	11.0
+benevolence	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.0
 bonfire	G5	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
+cessation	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
+contradiction	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.5
 critically	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.8
 embarrassing	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	8.3
 exterior	G6	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
@@ -12912,6 +12907,7 @@ vapor	G5	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.5
 vertical	G6	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 vocal	G5	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 witty	G5	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
+zealous	G6	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 aggressive	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.3
 anonymous	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 bibliography	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.2
@@ -12938,9 +12934,10 @@ watchman	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 actress	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 anniversary	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.0
 concentrate	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.9
+diligent	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 expand	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 freshman	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
-overnight	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
+overnight	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 portal	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 potential	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 poultice	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
@@ -13019,6 +13016,7 @@ booty	G5	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 censure	G5	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 countryside	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 hobby	G5	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
+impartial	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 individually	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	11.4
 mathematical	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.9
 plastic	G6	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
@@ -13764,7 +13762,7 @@ manipulation	G7	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	12.
 marketing	G7	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
 memoir	G5	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 mermaid	G5	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
-nestle	G5	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
+nestle	G5	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
 opine	G5	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 pucker	G5	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 regime	G5	3.13	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
@@ -13987,7 +13985,7 @@ ladle	G5	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 landmark	G5	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 mentor	G6	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
 metre	G5	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
-ok	G5	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
+ok	G5	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 penal	G6	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 phoenix	G5	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 tornado	G5	3.04	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
@@ -14151,7 +14149,7 @@ lingo	G5	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 negotiation	G7	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.5
 netherlands	G7	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.7
 nucleus	G5	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
-offshore	G6	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
+offshore	G6	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.2
 pelican	G5	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 repeal	G6	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.8
 serf	G5	2.97	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
@@ -14299,7 +14297,7 @@ crunch	G5	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 draper	G5	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 fend	G5	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 fresco	G5	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
-overseas	G6	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
+overseas	G6	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 palette	G5	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 pedal	G6	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
 prism	G5	2.89	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
@@ -14339,7 +14337,7 @@ fennel	G5	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 flaunt	G5	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.5
 foal	G5	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 garlic	G6	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.4
-homemade	G6	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
+homemade	G6	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.3
 ibis	G5	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 liaison	G5	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 manhole	G5	2.87	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
@@ -14519,7 +14517,7 @@ finite	G5	2.77	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 jazz	G5	2.77	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 lender	G5	2.77	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 obelisk	G5	2.77	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
-overdo	G5	2.77	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
+overdo	G5	2.77	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 topple	G5	2.77	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 accost	G5	2.76	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 accrue	G5	2.76	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
@@ -14574,7 +14572,7 @@ manipulate	G7	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.6
 notification	G7	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	15.0
 peruse	G5	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 postcard	G6	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
-reread	G5	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
+reread	G5	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 rodent	G6	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
 uranium	G6	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 usurp	G5	2.73	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
@@ -14599,6 +14597,7 @@ sear	G5	2.72	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
 stepson	G5	2.72	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 unsure	G5	2.72	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 voltage	G6	2.72	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.2
+acknowledgement	G7	2.71	own_profile	high	P3_routine		auto_assisted_unreviewed	1	14.5
 avid	G5	2.71	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 coalition	G7	2.71	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.3
 corvette	G6	2.71	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
@@ -14852,7 +14851,7 @@ plumber	G6	2.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 productivity	G7	2.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	16.1
 putter	G6	2.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 sniper	G6	2.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
-underestimate	G7	2.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	14.5
+underestimate	G7	2.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	15.0
 yolk	G5	2.53	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 append	G6	2.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 cassava	G6	2.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
@@ -15003,6 +15002,7 @@ beryl	G5	2.38	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 caviar	G6	2.38	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 glucose	G6	2.38	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 lingerie	G6	2.38	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
+meticulous	G7	2.38	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.9
 pander	G6	2.38	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 scone	G5	2.38	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 snowman	G6	2.38	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
@@ -15103,7 +15103,7 @@ compost	G6	2.25	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 cortex	G6	2.25	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 credibility	G7	2.25	own_profile	high	P3_routine		auto_assisted_unreviewed	1	15.2
 curator	G6	2.25	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
-upgrade	G7	2.25	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
+upgrade	G7	2.25	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 accelerate	G7	2.24	own_profile	high	P3_routine		auto_assisted_unreviewed	1	12.0
 allot	G6	2.24	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 amnesia	G6	2.24	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.5
@@ -15118,7 +15118,7 @@ cull	G5	2.23	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 directive	G7	2.23	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.5
 irk	G5	2.23	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 promo	G6	2.23	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
-remake	G6	2.23	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
+remake	G6	2.23	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 serum	G6	2.23	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 dynamics	G6	2.22	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.9
 hostel	G6	2.22	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
@@ -15177,7 +15177,7 @@ lifestyle	G7	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.2
 mantis	G6	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 orca	G6	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.7
 parse	G6	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
-retake	G6	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
+retake	G6	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 showcase	G6	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.5
 thriller	G6	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.1
 truffle	G6	2.16	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.1
@@ -15287,7 +15287,7 @@ affordable	G7	1.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	14.5
 assess	G6	1.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.6
 nationally	G7	1.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	15.1
 organizational	G7	1.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	19.4
-reborn	G6	1.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.7
+reborn	G6	1.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.1
 supplier	G6	1.95	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 amoeba	G6	1.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.0
 corsair	G6	1.93	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.4
@@ -15444,7 +15444,7 @@ backup	G6	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.0
 baseline	G6	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 cancellation	G7	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	20.0
 cosine	G6	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.6
-handmade	G7	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
+handmade	G7	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 integer	G6	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 leukemia	G6	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 motel	G6	1.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.4
@@ -15738,7 +15738,7 @@ sucrose	G6	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 surfer	G6	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 sustainability	G7	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	21.7
 termite	G6	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
-trainee	G6	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
+trainee	G6	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 tsunami	G6	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 uncool	G6	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 undead	G6	0.59	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5

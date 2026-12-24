@@ -50,6 +50,7 @@ class TestV17(unittest.TestCase):
             "misaki_lexicon_ipa",
             "cijie_morph_ipa",
             "cijie_rule_ipa",
+            "cijie_manual_ipa",
             "affix_composed_approx",
         }
         self.assertTrue(all(r["ipa_source"] in allowed for r in self.rows))
@@ -57,20 +58,14 @@ class TestV17(unittest.TestCase):
             self.assertTrue(r["ipa"].strip(), r["word"])
             self.assertTrue(r["ipa_source"], r["word"])
         misaki = sum(1 for r in self.rows if r["ipa_source"] == "misaki_lexicon_ipa")
-        variant = sum(
-            1 for r in self.rows if r["ipa_source"] == "cmudict_spelling_variant"
-        )
-        cijie_rule = sum(
+        manual = sum(
             1
             for r in self.rows
-            if r["ipa_source"] in {"cijie_morph_ipa", "cijie_rule_ipa"}
+            if r["ipa_source"] in {"cijie_morph_ipa", "cijie_rule_ipa", "cijie_manual_ipa"}
         )
         self.assertGreaterEqual(misaki, 1000)
         self.assertLessEqual(misaki, 1100)
-        self.assertGreaterEqual(variant, 30)
-        self.assertLessEqual(variant, 60)
-        self.assertGreaterEqual(cijie_rule, 40)
-        self.assertLessEqual(cijie_rule, 60)
+        self.assertEqual(manual, 204)
         self.assertFalse(any(r["ipa_source"] == "espeak_ng_ipa" for r in self.rows))
 
     def test_ipa_audit_has_no_structural_errors(self):
@@ -120,3 +115,5 @@ class TestV17(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+

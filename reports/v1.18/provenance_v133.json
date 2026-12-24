@@ -10,7 +10,7 @@
     {
       "name": "default_ipa_sources_declared",
       "ok": true,
-      "detail": "{'cmudict_ipa': 14609, 'misaki_lexicon_ipa': 1055, 'cijie_morph_ipa': 43, 'cmudict_spelling_variant': 37, 'cijie_rule_ipa': 9}"
+      "detail": "{'cmudict_ipa': 14494, 'misaki_lexicon_ipa': 1055, 'cijie_manual_ipa': 204}"
     },
     {
       "name": "default_ipa_coverage",

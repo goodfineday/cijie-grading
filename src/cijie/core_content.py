@@ -246,6 +246,7 @@ from .core_content_v135 import (
 from .core_content_v136 import CORE_G2_V136_ENTRIES
 from .core_content_v137 import CORE_G3_V137_ENTRIES, CORE_G4_V137_ENTRIES
 from .core_content_v138 import CORE_G5_V138_ENTRIES
+from .core_content_v141 import CORE_V141_ENTRIES
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
 for _w, _meaning, _example in list(G1_ENTRIES) + list(G1_PLUS_ENTRIES) + list(G1_V118_ENTRIES) + list(CORE_V118_ENTRIES):
@@ -427,6 +428,12 @@ CORE_ENTRIES += [
     {"word": "fireside", "meaning_zh": "炉边；壁炉旁", "example_original": "We read a story by the fireside on winter nights.", "grade_band": "G2"},
     {"word": "overcoat", "meaning_zh": "大衣；外套", "example_original": "He hung his warm overcoat behind the door.", "grade_band": "G2"},
 ]
+
+for _entry in CORE_V141_ENTRIES:
+    _w = str(_entry.get("word", "")).strip().lower()
+    if _w and _w not in _existing_words:
+        CORE_ENTRIES.append(dict(_entry))
+        _existing_words.add(_w)
 
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 

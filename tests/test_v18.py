@@ -47,11 +47,7 @@ class TestV18(unittest.TestCase):
         self.assertEqual(result["no_vowel_words"], [])
         self.assertNotIn("espeak_ng_ipa", result["source_counts"])
         self.assertEqual(result["source_counts"].get("misaki_lexicon_ipa"), 1055)
-        self.assertEqual(
-            result["source_counts"].get("cijie_morph_ipa", 0)
-            + result["source_counts"].get("cijie_rule_ipa", 0),
-            52,
-        )
+        self.assertEqual(result["source_counts"].get("cijie_manual_ipa"), 204)
 
     def test_curated_advanced_layer_transparency(self):
         curated = [r for r in self.rows if r["review_status"] == "curated_overrides_unreviewed"]
@@ -90,3 +86,6 @@ class TestV18(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+

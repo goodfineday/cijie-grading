@@ -20,6 +20,8 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Dict, Mapping, Optional, Tuple
 
+from .manual_ipa import MANUAL_IPA
+
 MISAKI_LICENSE = "Apache-2.0"
 _MANUAL_VARIANTS = {
     "manoeuvre": "maneuver",
@@ -211,6 +213,9 @@ def generate_ipa(word: str, entries: Optional[Mapping[str, str]] = None) -> Tupl
     w = (word or "").strip().lower()
     if not w:
         return "", ""
+    # v1.41：人工校订的标准美式 IPA 优先，覆盖所有非词典兜底词。
+    if w in MANUAL_IPA:
+        return MANUAL_IPA[w], "cijie_manual_ipa"
     if w in _RULE_OVERRIDES:
         return _RULE_OVERRIDES[w], "cijie_rule_ipa"
     lex = entries if entries is not None else _misaki_entries()

@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V137Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.40.0")
+        self.assertEqual(cijie.__version__, "1.41.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_grade_bands_and_evidence_floor(self):
@@ -47,8 +47,8 @@ class V137Test(unittest.TestCase):
         lex = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         core = read_tsv(ROOT / "data" / "cijie_core_content.tsv")
         core_words = {r["word"] for r in core}
-        self.assertEqual(len(core), 9511)
-        self.assertEqual(len(core_words), 9511)
+        self.assertEqual(len(core), 9625)
+        self.assertEqual(len(core_words), 9625)
         for g in ("G1", "G2", "G3", "G4"):
             words = [r["word"] for r in lex if r["grade_band"] == g]
             self.assertTrue(all(w in core_words for w in words), g)
@@ -88,3 +88,4 @@ class V137Test(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

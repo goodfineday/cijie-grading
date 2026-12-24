@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.41.0] — 2026-12-24
+
+### 100% 标准 IPA、G6/G7 原创内容扩充、学段×话题矩阵与 AI 模拟验证
+
+- **主词库 IPA 硬约束**：15,753 词 `ipa` 覆盖率 100%，缺失 0、多主重音 0、非法字符 0；新增 `src/cijie/manual_ipa.py`，对 204 词人工校订标准美式 IPA（89 个原兜底/变体词 + 115 个 CMU 双主重音复合词），来源统一标记 `cijie_manual_ipa`，并接入 `g2p.py` 与 `build_lexicon.py` 最高优先级。
+- **原创核心内容再扩充**：新增 `src/cijie/core_content_v141.py`（120 条新词条，去重后 +114），核心释义/例句从 9,511 增至 **9,625**；G6 1,668→1,725（约 46.60%）、G7 1,292→1,349（约 24.53%）；`audit_core_content.py` 0 问题，AI 编辑预审 core 0 问题。
+- **学段 × 话题覆盖矩阵**：新增 `scripts/export_curriculum_matrix_v141.py`、`docs/CURRICULUM_MATRIX_v1.41.md` 与 `reports/v1.18/curriculum_matrix_v141.json`，输出 11 档预设的选中词数、话题覆盖、CJI 均值与 G1–G5 分布；全库话题覆盖 4,328/15,753=27.47%。
+- **AI 模拟教师面板（非真人）**：新增 `scripts/external_validation_v141.py` 与 `reports/v1.18/external_validation_v141.json`，500 词分层样本（种子 20261224），明确 `synthetic=true`、`human_review=false`；模拟词频/词形/学段评分者与 CJI 的 Spearman 分别为 −0.7722 / −0.8271 / +0.8736，仅用于内部一致性诊断。
+- **合规与发布**：新增 `docs/IP_AND_IPA_POLICY_v1.41.md` 与 `reports/v1.18/RELEASE_REPORT_v1.41.0.md`；版本号升至 `1.41.0`；数据契约 `dist_data/cijie-1.41.0/`（lexicon 15,753 / core 9,625 / senses_phrases 649 / word_topics 4,589）；**298 项测试通过（skipped 2）**，来源自检 8 项通过。
+- **诚实边界**：G6/G7 核心仍未 100%；话题覆盖 27.47%；四套探针与 500 词样本均为原创方向性样本，非官方课标词表/真人金标准；AI 模拟不是真人；主词库 IPA 为 CMUdict/Misaki 开放许可 + 204 词人工校订，不宣称绝对零法律风险；clean-room 词库按设计不含 IPA，仅作敏感性分析。
+
 ## [1.40.0] — 2026-12-24
 
 ### 基础语义集、课程优先选词、17 个原创话题索引与 K12 原创覆盖探针

@@ -33,6 +33,7 @@ from cijie.metadata_v122 import metadata_summary
 from cijie.grade_alignment import grade_summary
 from cijie.provenance import CONTENT_LICENSE
 from cijie.semantics_extra import CURATED_WORDS
+from cijie.manual_ipa import MANUAL_IPA
 from cijie.scoring import analyze, estimate_uncertainty
 from cijie.senses_phrases import content_seed_summary
 from cijie.themes import theme_counts
@@ -323,9 +324,9 @@ def build_lexicon(
             frequency_evidence = "missing"
             zipf_confidence = "none"
         ipa_source = ""
-        if word in MANUAL_IPA_OVERRIDES:
-            ipa = MANUAL_IPA_OVERRIDES[word]
-            ipa_source = "cijie_rule_ipa"
+        if word in MANUAL_IPA:
+            ipa = MANUAL_IPA[word]
+            ipa_source = "cijie_manual_ipa"
         elif word in cmu_ipa:
             ipa = cmu_ipa[word]
             ipa_source = "cmudict_ipa"
@@ -345,6 +346,7 @@ def build_lexicon(
             "misaki_lexicon_ipa",
             "cijie_morph_ipa",
             "cijie_rule_ipa",
+            "cijie_manual_ipa",
         }:
             ipa_misaki += 1
         if ipa_source == "affix_composed_approx":

@@ -27,7 +27,7 @@ class TestCoreContentV116(unittest.TestCase):
         self.assertEqual(len(g1), 400)
         missing = sorted(w for w in g1 if core_for_word(w) is None)
         self.assertEqual(missing, [])
-        self.assertEqual(len(CORE_ENTRIES), 9511)
+        self.assertEqual(len(CORE_ENTRIES), 9625)
         g2 = {r["word"] for r in rows if r["grade_band"] == "G2"}
         self.assertGreaterEqual(len(g2), 250)
         self.assertEqual(sorted(w for w in g2 if core_for_word(w) is None), [])
@@ -108,8 +108,7 @@ class TestG2PAndProvenanceV116(unittest.TestCase):
         self.assertFalse(any("espeak" in (r["ipa_source"] or "").lower() for r in rows))
         sources = {r["ipa_source"] for r in rows}
         self.assertIn("misaki_lexicon_ipa", sources)
-        self.assertIn("cijie_morph_ipa", sources)
-        self.assertIn("cijie_rule_ipa", sources)
+        self.assertIn("cijie_manual_ipa", sources)
 
     def test_license_audit_no_espeak_warning(self):
         report = audit_lexicon(LEX)
@@ -160,5 +159,7 @@ class TestExternalCriterionV116(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
 
 

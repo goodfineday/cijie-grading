@@ -1,14 +1,14 @@
 {
-  "n_entries": 9511,
-  "n_unique": 9511,
+  "n_entries": 9625,
+  "n_unique": 9625,
   "grade_counts": {
     "G1": 400,
     "G3": 1624,
     "G2": 400,
     "G4": 1750,
     "G5": 2377,
-    "G6": 1668,
-    "G7": 1292
+    "G6": 1725,
+    "G7": 1349
   },
   "issue_counts": {},
   "issues": [],
@@ -500,6 +500,11 @@
     },
     {
       "word": "intercourse",
+      "type": "flagged_headword_in_core",
+      "detail": "high"
+    },
+    {
+      "word": "champagne",
       "type": "flagged_headword_in_core",
       "detail": "high"
     }

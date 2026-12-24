@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.40.0
+version: 1.41.0
 date-released: "2026-12-24"
 license: MIT
 authors:
@@ -32,5 +32,6 @@ abstract: >-
   gloss/example coverage, G5 60.04%, G6/G7 pilot entries, 41 themes, a
   15,753-word original graded lexicon with deep-audit fixes, and 18 original
   graded passages/dialogues/listening scripts.
+
 
 

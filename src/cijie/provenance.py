@@ -38,8 +38,8 @@ SOURCE_LEDGER = [
     },
     {
         "id": "cijie_morph_rule_ipa",
-        "used_in": "cijie_lexicon.tsv ipa where ipa_source in (cijie_morph_ipa, cijie_rule_ipa)",
-        "origin": "本项目原创拼写变体、词缀组合、复合词与少量手写标准 IPA 规则",
+        "used_in": "cijie_lexicon.tsv ipa where ipa_source in (cijie_manual_ipa, cijie_morph_ipa, cijie_rule_ipa)",
+        "origin": "本项目原创拼写变体、词缀组合、复合词与手工校订的标准美式 IPA 例外表（v1.41 共 89 词由人工逐词校订）",
         "license": CONTENT_LICENSE,
         "commercial_use": "allowed_with_attribution",
     },
