@@ -4120,15 +4120,15 @@ reassess	G6	3.75	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency
 brushless	G6	3.69	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.3
 catalysis	G6	3.69	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.3
 immunization	G7	3.69	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.6
-abiotic	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
+abiotic	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.7
 addressable	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.8
-alkane	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-amperage	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.5
-bilinear	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
+alkane	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.1
+amperage	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.5
+bilinear	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.2
 bilingualism	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
 biodiversity	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.1
-biosphere	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.0
-blocky	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.5
+biosphere	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.0
+blocky	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.5
 caliper	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.5
 capacitance	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.5
 choreographer	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.1
@@ -4140,12 +4140,12 @@ curation	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency
 debrief	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.4
 deferral	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.0
 disinformation	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.1
-diuretic	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.7
+diuretic	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.7
 escalation	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.5
 factorial	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.9
 folkloric	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.4
-gerbil	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-hemoglobin	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
+gerbil	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.1
+hemoglobin	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.9
 hyperthermia	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.1
 hypoxia	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.8
 inverter	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.9
@@ -4159,74 +4159,74 @@ piezoelectric	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_freq
 randomization	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.1
 saxophonist	G7	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.1
 sunroom	G6	3.61	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.8
-abattoir	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.0
-abrade	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.1
-abscissa	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.4
-absorbance	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.3
-absurdist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.8
-acculturate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.5
-acculturation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
-acerbic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.8
-acidic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-actuator	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
-addictive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-adenine	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.3
-aerobic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.4
-affordability	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
-aggrieve	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.5
-albacore	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
-albedo	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.1
-algorithmic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.2
-aliquot	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.0
-alkene	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
-allergen	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.0
-altarpiece	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.0
-amylase	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.3
-anaerobic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.9
-androgen	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-anesthesiologist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.8
-angelfish	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.1
-angiogenesis	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.6
-annulment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-anthemic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.2
-antiaircraft	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.8
-antibacterial	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
-antibiotic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.4
-antibody	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-anticancer	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
-anticoagulant	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.4
-antifreeze	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-antihero	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.6
-antimatter	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-antioxidant	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.9
-antisense	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
-antitank	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.8
-antonym	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
-apolitical	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.4
-apoptosis	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.5
-arboretum	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.5
-archaea	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
+abattoir	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.0
+abrade	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.1
+abscissa	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.4
+absorbance	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.3
+absurdist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.8
+acculturate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.5
+acculturation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
+acerbic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.8
+acidic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.3
+actuator	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.6
+addictive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.1
+adenine	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.3
+aerobic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.4
+affordability	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
+aggrieve	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.5
+albacore	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.7
+albedo	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.1
+algorithmic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.2
+aliquot	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.0
+alkene	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.9
+allergen	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.0
+altarpiece	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.0
+amylase	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.3
+anaerobic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.9
+androgen	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.1
+anesthesiologist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.8
+angelfish	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.1
+angiogenesis	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.6
+annulment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.1
+anthemic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.2
+antiaircraft	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.8
+antibacterial	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
+antibiotic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.4
+antibody	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.1
+anticancer	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.9
+anticoagulant	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.4
+antifreeze	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.3
+antihero	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.6
+antimatter	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.3
+antioxidant	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.9
+antisense	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.7
+antitank	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.8
+antonym	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.7
+apolitical	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.4
+apoptosis	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.5
+arboretum	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.5
+archaea	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.1
 arsonist	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.0
 arthropod	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.7
 arugula	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-aspirational	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
-assistive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.6
-asymmetric	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.1
+aspirational	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
+assistive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.6
+asymmetric	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.1
 atonal	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-attentional	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.2
+attentional	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.2
 aubergine	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.1
-authorial	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.8
-autocomplete	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.8
-autocorrect	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.3
+authorial	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.8
+autocomplete	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.8
+autocorrect	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.3
 autofocus	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.0
-autoimmune	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
+autoimmune	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.6
 automaker	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.4
-autonomously	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
+autonomously	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.4
 autoplay	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
 autotune	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
 auxin	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
 aversive	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.8
-bacteriophage	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.6
+bacteriophage	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.6
 bedazzle	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.5
 bedbug	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
 bellhop	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.4
@@ -4234,21 +4234,21 @@ biannual	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency
 biking	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.3
 bilayer	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.2
 billable	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.2
-bioaccumulation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-biochemistry	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.9
+bioaccumulation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+biochemistry	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.9
 biofuel	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
-biogeography	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.5
-bioinformatics	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.9
-biomechanics	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.7
-biopolymer	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.0
-bioreactor	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.4
+biogeography	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.5
+bioinformatics	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.9
+biomechanics	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.7
+biopolymer	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.0
+bioreactor	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.4
 bipedal	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.4
 bitmap	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
 blockage	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
-bodacious	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-boilermaker	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.8
+bodacious	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.3
+boilermaker	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.8
 boxcar	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
-bradycardia	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.0
+bradycardia	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.0
 brainstem	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.6
 brainstorm	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.7
 broadband	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.0
@@ -4258,30 +4258,30 @@ bryophyte	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequenc
 budgetary	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
 calamari	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.3
 caldera	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
-calligrapher	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.5
-cancelation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.4
-caramelize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.4
-carbonation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.4
-carcinogen	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.0
-cardinality	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.5
+calligrapher	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.5
+cancelation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.4
+caramelize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.4
+carbonation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.4
+carcinogen	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.0
+cardinality	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.5
 carpal	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
-catabolism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.0
+catabolism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.0
 ceasefire	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.6
 chamfer	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.6
 checkpoint	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
-chemosynthesis	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.0
+chemosynthesis	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.0
 chickpea	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.2
 chive	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.8
-chloroplast	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
-chromatography	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.0
-chromosomal	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.9
+chloroplast	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.6
+chromatography	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.0
+chromosomal	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.9
 chromosome	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.0
 cilantro	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.6
-cinematic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.9
+cinematic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.9
 circadian	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
-classless	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
-claustrophobic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.8
-clickable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
+classless	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.1
+claustrophobic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.8
+clickable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.3
 clipboard	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.0
 clonal	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
 cloning	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.5
@@ -4289,126 +4289,126 @@ coauthor	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency
 coenzyme	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.5
 cofactor	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
 cofferdam	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.7
-cognitively	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.9
+cognitively	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.9
 coking	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.3
 coleslaw	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.0
-collaboratively	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
+collaboratively	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.4
 collage	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
-collectible	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.6
-colonialist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.5
-commensal	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-compartmentalize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.7
+collectible	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.6
+colonialist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.5
+commensal	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.1
+compartmentalize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.7
 complicit	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-compositional	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
-conceptualize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.4
-concessional	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.9
-conductance	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.9
+compositional	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
+conceptualize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.4
+concessional	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.9
+conductance	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.9
 conflate	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.0
-conflation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	curated_overrides_unreviewed	0	6.6
-congruence	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.2
-constructivism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.2
-constructivist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.7
-consumable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.3
-consumerism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.5
-consumerist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.9
-contactless	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.1
-contractually	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.8
-controversially	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.8
-convection	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.3
+conflation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	curated_overrides_unreviewed	1	6.6
+congruence	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.2
+constructivism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.2
+constructivist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.7
+consumable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.3
+consumerism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.5
+consumerist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.9
+contactless	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.1
+contractually	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.8
+controversially	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.8
+convection	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.3
 copilot	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
 copolymer	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.0
 costal	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
 costar	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.5
 cottonseed	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.2
-countable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
+countable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.3
 counterargument	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.9
-counterproductive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.4
-covariance	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.4
-coworking	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
-creatinine	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.0
-creationist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.9
-crenellation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.9
-criticality	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.5
+counterproductive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.4
+covariance	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.4
+coworking	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.7
+creatinine	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.0
+creationist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.9
+crenellation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.9
+criticality	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.5
 crooner	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.8
-crucially	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.3
-cryogenics	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.1
+crucially	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.3
+cryogenics	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.1
 cubism	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
 cufflink	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.5
-curvaceous	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.8
-custodial	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.2
-customise	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.3
+curvaceous	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.8
+custodial	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.2
+customise	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.3
 cybercrime	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.6
-cybernetic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.3
+cybernetic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.3
 cyclotron	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.5
-cytotoxic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.8
+cytotoxic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.8
 dacha	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.3
-decelerate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.4
+decelerate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.4
 decibel	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
-declassification	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-declassify	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.6
-decolonization	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.6
-deconstruct	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.0
-deconstruction	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.2
-decontamination	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
+declassification	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+declassify	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.6
+decolonization	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.6
+deconstruct	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.0
+deconstruction	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.2
+decontamination	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
 decouple	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.3
-defeatist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.4
+defeatist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.4
 defector	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-defoliate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.4
-deforestation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
+defoliate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.4
+deforestation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
 defrost	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
 defund	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.0
-defunding	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.1
-dehydrate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-delegitimize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.9
-demography	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.9
-demolisher	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.5
+defunding	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.1
+dehydrate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.3
+delegitimize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.9
+demography	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.9
+demolisher	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.5
 demote	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.1
 denature	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.2
 dendrite	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
-denigration	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.9
-denotation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.5
+denigration	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.9
+denotation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.5
 denture	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
-deoxyribose	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.5
+deoxyribose	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.5
 deportee	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.8
-deregulate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.7
-dermatologist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
+deregulate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.7
+dermatologist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
 dermis	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
-desalination	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.6
-desertification	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-destabilize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.3
-detainment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.9
+desalination	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.6
+desertification	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+destabilize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.3
+detainment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.9
 detonate	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.3
-devaluation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.5
+devaluation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.5
 devalue	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
-diametrical	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.2
+diametrical	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.2
 dietitian	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.0
-diffraction	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.7
+diffraction	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.7
 digraph	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
 dimwitted	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.0
 diphthong	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.6
 diploid	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.2
-disassemble	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.5
-disassembly	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.6
-discontinuation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-disincentive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.9
-dismissive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.2
+disassemble	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.5
+disassembly	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.6
+discontinuation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+disincentive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.9
+dismissive	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.2
 disorient	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
-disorientation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-dispensable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.4
-dissidence	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.2
+disorientation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+dispensable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.4
+dissidence	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.2
 distributional	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.8
-divisiveness	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
+divisiveness	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
 downbeat	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.7
 downfield	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.5
 downforce	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.0
 downgrade	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
 downlink	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.2
-downpayment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.4
+downpayment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.4
 downplay	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.5
 downriver	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.6
 downsize	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.5
-downstate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
-dragonfruit	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.9
+downstate	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.2
+dragonfruit	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.9
 dressage	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.2
 driverless	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.7
 dropship	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.4
@@ -4416,61 +4416,61 @@ dwarfism	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency
 earlobe	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.2
 eatery	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
 echoic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.3
-ecologically	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
-ecosystem	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.0
+ecologically	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.4
+ecosystem	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.0
 ectotherm	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.1
 editable	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.5
-egalitarian	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.6
+egalitarian	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.6
 eigenvalue	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.5
-electrophoresis	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.0
+electrophoresis	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.0
 elitist	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.4
 emblazon	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.8
-emissivity	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.3
-empathetic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.2
+emissivity	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.3
+empathetic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.2
 empathic	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.7
-empathize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
+empathize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.6
 employable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.6
-encapsulation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
-endangerment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	10.5
+encapsulation	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.4
+endangerment	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	10.5
 endorphin	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.6
 endoscope	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.1
 endosperm	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.1
 endotherm	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.7
 engadget	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
 enthalpy	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.0
-entrepreneurship	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
+entrepreneurship	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.4
 entropy	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
-environmentalism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-environmentalist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-environmentally	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
+environmentalism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+environmentalist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+environmentally	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.4
 epicenter	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.0
-epithelium	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.5
-equivalently	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.8
-erythrocyte	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.9
+epithelium	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.5
+equivalently	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.8
+erythrocyte	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.9
 escalate	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.2
 escapist	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.4
 ethane	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
-ethnographer	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.8
-ethnographic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	9.7
-evaporative	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	7.5
-exceptionalism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-exhibitionist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
-existential	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	8.4
-existentialist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.0
+ethnographer	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	5.8
+ethnographic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	9.7
+evaporative	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	7.5
+exceptionalism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+exhibitionist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
+existential	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	8.4
+existentialist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.0
 exoplanet	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.6
-exoskeleton	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.5
-exothermic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.3
+exoskeleton	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.5
+exothermic	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.3
 expandable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.3
-expansionism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.4
-expressionism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	11.8
+expansionism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.4
+expressionism	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.8
 expressionist	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	11.2
-expressway	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	6.0
+expressway	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.0
 extendable	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	6.3
 extender	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.3
-extractor	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.6
-factually	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	3.9
+extractor	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	2.6
+factually	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	3.9
 falafel	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.8
-fantasize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.3
+fantasize	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	0.3
 farro	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	2.1
 fermion	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.7
 fibrin	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.9
@@ -4483,7 +4483,7 @@ finalize	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency
 finitely	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.2
 fiscally	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	5.0
 fission	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.2
-flavorful	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	1.8
+flavorful	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	1.8
 flightless	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence	auto_assisted_unreviewed	1	4.9
 floodlight	G7	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	0.6
 fluidly	G6	3.46	own_modern_supplement	medium	P1_low_freq_evidence	low_frequency_evidence,core_content_missing	auto_assisted_unreviewed	0	4.2
@@ -5667,72 +5667,7 @@ bodily	G5	4.18	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreview
 continent	G6	4.18	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	3.6
 ending	G5	4.18	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	0.6
 forbidden	G6	4.18	own_profile	high	P2_high_freq	top3000_freq	auto_assisted_unreviewed	1	4.9
-forecastle	G6	3.68	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.4
-chickadee	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.2
-goldfinch	G6	3.64	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.7
-mulberry	G6	3.63	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.2
-admiralty	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
-chrysalis	G6	3.62	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.5
-enquiry	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.8
-girlhood	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.4
-greedily	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.6
-listless	G6	3.57	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
-didactic	G6	3.52	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
-diseased	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.3
-hardness	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
-innkeeper	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.6
-lament	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
-refresh	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
-sanction	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.4
-smartly	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.6
-staid	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	4.4
-treatise	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.7
-womanly	G6	3.51	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.7
-acquaint	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
-barbarian	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.8
-battalion	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
-dismount	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.3
-fortitude	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.7
-postpone	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
-restful	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.9
-serenely	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	5.5
-shipwreck	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.3
-ugliness	G6	3.50	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.9
-entreat	G6	3.49	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.7
-nearness	G6	3.49	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.5
-overflow	G6	3.49	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
-stolid	G6	3.49	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	5.0
-surmise	G6	3.49	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.3
-theology	G6	3.49	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.7
-viewpoint	G6	3.49	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.8
-winsome	G6	3.49	own_profile	high	P3_content_backlog	core_content_missing	curated_overrides_unreviewed	0	4.1
-cartridge	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.7
-colossal	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.0
-commodore	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.2
-foresee	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.7
-inherit	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.9
-inhuman	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.0
-intercept	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.7
-parsonage	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.6
-pitiable	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
-unguarded	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
-unpopular	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.8
-woodchuck	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.3
-wreckage	G6	3.48	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.2
-deformed	G6	3.47	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.0
-duckling	G6	3.47	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.5
-literal	G6	3.47	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.4
-organism	G6	3.47	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.4
-paralysis	G6	3.47	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.0
-poignant	G6	3.47	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.1
-sanitary	G6	3.47	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.4
-temperate	G7	3.47	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	0.8
-ancestral	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.1
-benefactor	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	2.9
 crocodile	G6	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.5
-descriptive	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	7.3
-dishonesty	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	3.9
-dissipated	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.7
 embodied	G6	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.2
 exultant	G6	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	1.1
 impertinent	G7	3.46	own_profile	high	P3_content_backlog	core_content_missing	auto_assisted_unreviewed	0	4.4
@@ -12122,6 +12057,7 @@ deficient	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 dispersed	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 fanciful	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 fellowship	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
+forecastle	G6	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 fray	G5	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 fundraising	G7	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
 galley	G5	3.68	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
@@ -12278,6 +12214,7 @@ bleed	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 bluntly	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 brilliantly	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.5
 calculation	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.7
+chickadee	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.2
 cleverness	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.2
 compilation	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.3
 confine	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
@@ -12295,6 +12232,7 @@ foreigner	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
 formally	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.8
 fruitful	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 fruitless	G7	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
+goldfinch	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.7
 hooray	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 housing	G5	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 hurricane	G6	3.64	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
@@ -12341,6 +12279,7 @@ inconvenient	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.9
 inexperienced	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.2
 intuition	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 loveliness	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
+mulberry	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 muster	G5	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 obscurity	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 overlook	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
@@ -12352,12 +12291,14 @@ surly	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 translate	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 unsatisfactory	G7	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.5
 widespread	G6	3.63	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
+admiralty	G6	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 alacrity	G6	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
 architecture	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.6
 binary	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.5
 blindness	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 boxing	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 brazen	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
+chrysalis	G6	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.5
 collision	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 consequent	G7	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 defy	G5	3.62	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
@@ -12548,9 +12489,12 @@ disclose	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 disgraceful	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.6
 disordered	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 dominant	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
+enquiry	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 exploration	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.1
 forfeit	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 friendless	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
+girlhood	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
+greedily	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.6
 imaginable	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.3
 immoral	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 infrequently	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.6
@@ -12558,6 +12502,7 @@ insistent	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 invalidity	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.3
 irony	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 likelihood	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
+listless	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 lullaby	G5	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 maintenance	G7	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.7
 mechanic	G6	3.57	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
@@ -12760,6 +12705,7 @@ contradiction	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10
 courtship	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 critically	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.8
 desertion	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
+didactic	G6	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 divert	G5	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 dutiful	G6	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 embarrassing	G7	3.52	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.4
@@ -12807,14 +12753,18 @@ constitutionally	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1
 contemporary	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.2
 diminish	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 discourage	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
+diseased	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 dummy	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 emptiness	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.8
 excessively	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.9
 extinct	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
+hardness	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 healthful	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 hurl	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
 impetus	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 inconsistent	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.7
+innkeeper	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
+lament	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 latent	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 lavish	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 nationality	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.8
@@ -12823,23 +12773,32 @@ ostrich	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 particle	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 pore	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 prosecution	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.1
+refresh	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 reproduce	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 revival	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 rumor	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
+sanction	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.4
 sequence	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
+smartly	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.6
 soak	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
+staid	G6	3.51	own_profile	high	P3_routine		curated_overrides_unreviewed	1	4.4
 subscription	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.5
 suburban	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 sycamore	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
+treatise	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
 unaccountable	G7	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.2
 vehemence	G7	3.51	own_profile	high	P3_routine		curated_overrides_unreviewed	1	0.8
 verbal	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 watchman	G5	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
+womanly	G6	3.51	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
+acquaint	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 actress	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 anniversary	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.0
 auctioneer	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 autobiography	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	9.3
 bail	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
+barbarian	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
+battalion	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 bellow	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 churn	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.2
 concentrate	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.9
@@ -12847,10 +12806,12 @@ deceitful	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 detain	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 dilapidated	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
 diligent	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
+dismount	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
 disobedient	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.7
 embark	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 enchanting	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 expand	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
+fortitude	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
 freshman	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.9
 ingratitude	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
 ornamental	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.6
@@ -12858,6 +12819,7 @@ overnight	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 perpendicular	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.3
 pitifully	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 postmaster	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
+postpone	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 potential	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 poultice	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 recommendation	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.7
@@ -12865,10 +12827,14 @@ reconciliation	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1
 redeem	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
 reject	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 relic	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
+restful	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
+serenely	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.5
+shipwreck	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.3
 subordinate	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.0
 susceptible	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.6
 sympathize	G7	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 tonic	G5	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
+ugliness	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 velocity	G6	3.50	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 adjust	G6	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 aesthetic	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
@@ -12884,6 +12850,7 @@ directory	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.7
 distinctive	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.1
 dogged	G5	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 editorial	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
+entreat	G6	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
 exhaust	G6	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
 extraordinarily	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	12.0
 eyesight	G5	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
@@ -12897,7 +12864,9 @@ luxuriant	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 mariner	G5	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 merciless	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.4
 mimic	G5	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.6
+nearness	G6	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.5
 observance	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.1
+overflow	G6	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 peaceable	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.7
 perspective	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 physiology	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.8
@@ -12905,9 +12874,14 @@ productive	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.6
 prosper	G5	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.3
 referee	G5	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 repulsive	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
+stolid	G6	3.49	own_profile	high	P3_routine		curated_overrides_unreviewed	1	5.0
 super	G5	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.1
+surmise	G6	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 theatrical	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.5
+theology	G6	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
 unconcerned	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
+viewpoint	G6	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.8
+winsome	G6	3.49	own_profile	high	P3_routine		curated_overrides_unreviewed	1	4.1
 wonderment	G7	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.2
 yank	G5	3.49	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 apprehend	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
@@ -12918,6 +12892,9 @@ braid	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.0
 bramble	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 brotherly	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 calculating	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
+cartridge	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
+colossal	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
+commodore	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
 compete	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 consistency	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.8
 corruption	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.1
@@ -12927,16 +12904,22 @@ discrimination	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1
 exceptionally	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	11.3
 excitable	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 exploit	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
+foresee	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
 heritage	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 hysteria	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 independently	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	11.7
+inherit	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.9
+inhuman	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
+intercept	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 isthmus	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.0
 juniper	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 legacy	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
 lengthy	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 motherless	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.9
+parsonage	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
 peninsula	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 pension	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
+pitiable	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 racial	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 razor	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
 reindeer	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3
@@ -12946,7 +12929,11 @@ starfish	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
 trainer	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 transmitter	G7	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.0
 undo	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
+unguarded	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
+unpopular	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
+woodchuck	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.3
 wrapper	G5	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.6
+wreckage	G6	3.48	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 absorb	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 adverse	G5	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 canopy	G5	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.5
@@ -12955,29 +12942,42 @@ confidentially	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1
 confirm	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 continuance	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.4
 convulsive	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.7
+deformed	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.0
 demonstrate	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.0
 dentist	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
+duckling	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 elemental	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 enjoyable	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.6
 genuinely	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
 grinder	G5	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.5
 hindrance	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.2
 inaccessible	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	10.4
+literal	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
 manufacturer	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.9
 mineral	G5	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.1
 momentum	G5	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
 officially	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	6.2
+organism	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.4
+paralysis	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
 parenthood	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	5.6
+poignant	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 pottery	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
 precarious	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	4.8
 quietness	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.0
 rejoin	G5	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.1
 resentful	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.6
 reservoir	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.2
+sanitary	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.4
+temperate	G7	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.8
 township	G6	3.47	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.4
+ancestral	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.1
+benefactor	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.9
 booty	G5	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 censure	G5	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	0.2
 countryside	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.8
+descriptive	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	7.3
+dishonesty	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	3.9
+dissipated	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.7
 evade	G5	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	1.3
 hobby	G5	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.7
 impartial	G7	3.46	own_profile	high	P3_routine		auto_assisted_unreviewed	1	2.3

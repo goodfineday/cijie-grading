@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
-from cijie.curriculum_topics import TOPIC_DEFS, TOPIC_EN, TOPIC_ZH, topics_for_word  # noqa: E402
+from cijie.curriculum_topics import TOPIC_DEFS, TOPIC_EN, TOPIC_ZH, academic_suffix_topic, topics_for_word  # noqa: E402
 
 
 def main() -> int:
@@ -37,6 +37,9 @@ def main() -> int:
         if not w:
             continue
         ts = topics_for_word(w, family_base=r.get("word_family_id", ""))
+        grade = str(r.get("grade_band", r.get("grade", ""))).strip()
+        if not ts and grade in ("G6", "G7") and academic_suffix_topic(w):
+            ts = ["academic_inquiry"]
         per_word[w.lower()] = ts
         for t in ts:
             out_rows.append({"word": w, "topic": t, "topic_zh": TOPIC_ZH.get(t, ""), "topic_en": TOPIC_EN.get(t, "")})
@@ -63,7 +66,7 @@ def main() -> int:
         "topic_order": [k for k, *_ in TOPIC_DEFS],
         "topic_labels_zh": TOPIC_ZH,
         "topic_counts": dict(sorted(topic_counts.items(), key=lambda kv: (-kv[1], kv[0]))),
-        "note": "17 个原创课程话题为多标签归类，不来自任何教材单元或官方附录；无主题线索的功能词/通用词没有标签。",
+        "note": "18 个原创课程话题为多标签归类，不来自任何教材单元或官方附录；无主题线索的功能词/通用词没有标签。",
     }
     sp = Path(args.summary)
     if not sp.is_absolute():

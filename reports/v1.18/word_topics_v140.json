@@ -1,11 +1,11 @@
 {
   "lexicon": "data\\cijie_lexicon.tsv",
   "words_total": 15753,
-  "words_tagged": 4476,
-  "words_coverage": 0.2841,
+  "words_tagged": 6333,
+  "words_coverage": 0.402,
   "multi_topic_words": 249,
-  "word_topic_rows": 4738,
-  "topics": 17,
+  "word_topic_rows": 6595,
+  "topics": 18,
   "topic_order": [
     "self_family",
     "school_learning",
@@ -23,7 +23,8 @@
     "art_music",
     "society_business",
     "culture_history",
-    "geography_places"
+    "geography_places",
+    "academic_inquiry"
   ],
   "topic_labels_zh": {
     "self_family": "自我与家庭",
@@ -42,9 +43,11 @@
     "art_music": "艺术与音乐",
     "society_business": "社会与职业",
     "culture_history": "文化与历史",
-    "geography_places": "地理与场所"
+    "geography_places": "地理与场所",
+    "academic_inquiry": "学术探究"
   },
   "topic_counts": {
+    "academic_inquiry": 1858,
     "society_business": 929,
     "science_math_tech": 539,
     "culture_history": 374,
@@ -56,12 +59,12 @@
     "language_media": 244,
     "school_learning": 223,
     "travel_transport": 201,
-    "emotion_character": 176,
+    "emotion_character": 175,
     "animals_plants": 148,
     "geography_places": 127,
     "clothing_shopping": 124,
     "time_calendar": 97,
     "self_family": 80
   },
-  "note": "17 个原创课程话题为多标签归类，不来自任何教材单元或官方附录；无主题线索的功能词/通用词没有标签。"
+  "note": "18 个原创课程话题为多标签归类，不来自任何教材单元或官方附录；无主题线索的功能词/通用词没有标签。"
 }

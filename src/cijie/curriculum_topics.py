@@ -1,6 +1,6 @@
-"""原创课程话题索引（v1.40，17 个话题，多标签）。
+"""原创课程话题索引（v1.43，18 个话题，多标签）。
 
-把 ``themes.py`` 的 40 个细主题归并为 17 个适合 K12 学习资料编排的原创话题，
+把 ``themes.py`` 的 40 个细主题归并为 18 个适合 K12 学习资料编排的原创话题，
 并允许一个词同时属于多个话题（如 water → 饮食健康 / 自然天气）。
 
 重要说明：
@@ -34,6 +34,7 @@ TOPIC_DEFS = (
     ("society_business", "社会与职业", "Society & Work", "society work business economy politics law military"),
     ("culture_history", "文化与历史", "Culture & History", "history religion philosophy psychology"),
     ("geography_places", "地理与场所", "Geography & Places", "geography"),
+    ("academic_inquiry", "学术探究", "Academic Inquiry", ""),
 )
 
 TOPIC_ZH: Dict[str, str] = {k: zh for k, zh, _en, _themes in TOPIC_DEFS}
@@ -53,6 +54,23 @@ for _k, *_rest in TOPIC_DEFS:
         if THEME_TO_TOPIC.get(_theme) == _k:
             _words.update(_ws)
     _TOPIC_WORDS[_k] = frozenset(_words)
+
+
+_ACADEMIC_SUFFIXES = (
+    "tion", "sion", "ment", "ity", "ness", "ism", "ist", "ology",
+    "ography", "ical", "ive", "ous", "able", "ible",
+)
+
+
+def academic_suffix_topic(word: str) -> bool:
+    """v1.43 高置信形态规则：仅用于 G6/G7 且尚无话题的派生学术词。
+
+    这是保守的形态学兜底，不声称覆盖全部学术词；规则与词表均为本项目自定。
+    """
+    w = (word or "").strip().lower()
+    if len(w) < 6 or not w.isalpha():
+        return False
+    return any(w.endswith(s) for s in _ACADEMIC_SUFFIXES)
 
 
 def topic_words(topic: str) -> FrozenSet[str]:
