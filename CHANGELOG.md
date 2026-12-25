@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.52.0] — 2026-12-25
+
+### 科学效度证据、用法易错层与逐条来源台账：义项/短语 2,680 条、用法 216 条、核心 13,907 条
+
+- **内容深度扩充**：新增 `senses_v152.py`（100 条原创多义义项，覆盖 see/come/go/put/give/need/fish/day/night/room/family/mother/father/child/life/people/sun/moon/same/young/quiet 等 21 个无义项词与 25 个补义项词，另含 15 个高频动词各 2 条）与 `phrases_v152.py`（215 条原创短语/搭配：G1–G3 日常搭配 + G4–G6 学术搭配）；义项由 1,071 增至 **1,171 条**，短语由 1,294 增至 **1,509 条**，合计 **2,680 条**（+315）。已并入 `senses_phrases.py`，沿用 `sense_id` + 词/词性/释义 + 短语小写三重去重，无重复例句。
+- **用法易错层**：新增 `usage_notes.py`、`data/cijie_usage_notes.tsv` 与包内副本（216 条，覆盖 97 个高频词），字段 `word,pos,collocation,collocation_zh,l1_pitfall_zh,register,grade_band,example_original`；语域 neutral 73 / formal 123 / informal 11 / academic 9；`validate_usage_notes()` 0 问题；`synthetic=true / human_review=false / CiJie-Original-Content-1.0`。`cijie` 导出 `USAGE_NOTES / usage_notes_for_word / usage_note_summary / validate_usage_notes`。
+- **逐条来源台账**：新增 `scripts/export_provenance_v152.py` 生成 `data/cijie_core_provenance.tsv`（13,907 行 / 13,907 唯一词 / 核心覆盖 100%，71 个来源模块；未定位内联基础词条归 `core_content_inline / initial`），字段 `word,source_module,batch_version,origin,ai_assisted,human_review,license`。
+- **效度证据**：新增 `scripts/validity_evidence_v152.py` → `reports/v1.18/validity_evidence_v152.json` 与 `docs/VALIDITY_EVIDENCE_v1.52.md`。学段 CJI 均值/中位数、G2−G3 均值差 0.7558（2,000 次 bootstrap 95% CI [-0.1425, 1.7274] 跨 0；中位数 35.3 < 37.4）、GAI 后验低置信 35.8%、高频分层深度（top500 义项 41.80% / 多义 23.00% / 短语 53.80% / 用法 8.20%）、低频尾部（核心 zipf<2.5 占 9.22%）、真实外部 AoA ρ=0.469（n=1,740）。真实逐词增量效度因缺少外部原始表标记不可得；AI 模拟教师面板基线 R²=0.6531 → 加 CJI 0.6970，ΔR²=0.0439，明确标注 `synthetic=true / human_review=false` 且存在循环性，不替代真人证据。
+- **许可分界**：新增 `LICENSE-CONTENT.md`，明确代码 MIT、原创内容 CiJie Original Content License 1.0、第三方 IPA 边界、商标/软著另办与非法律意见；更新 `LICENSE-DOCS.md` 覆盖 v1.52 数据与模块。
+- **报告与契约**：新增 v1.52 五个报告脚本（`content_quality_audit_v152.py`、`curriculum_alignment_v152.py`、`external_validation_v152.py`、`export_curriculum_matrix_v152.py`、`project_health_v152.py`）；质量审计重复例句 0、8-gram 重复实例占比 0.17%；数据契约 `dist_data/cijie-1.52.0/` 新增 `usage_notes.jsonl`（216）与 `content_provenance.jsonl`（13,907），manifest counts 增加 `usage_notes` 与 `content_provenance`。
+- **测试与文档**：版本升至 `1.52.0`（`__init__`、`pyproject.toml`、`CITATION.cff`）；更新旧测试版本/计数断言，新增 `tests/test_v53.py`，全量 **354 项测试通过（skipped=2）**；同步 README、NOTICE 双份、合规与发布报告。
+- **版权与诚实边界**：新增内容均为 AI 辅助独立撰写并经规则校验，未复制词典/教材/教辅/第三方题库；未使用 wordfreq，未引入任何新的第三方词频、词典或词表；主词库 IPA 仍为 CMUdict/Misaki 开放许可 + 204 词人工校订（按用户要求暂不追求 IPA 完全自有版权），不宣称绝对零法律风险。真实增量效度、真人教师双评与学生试测仍未实施；AI 模拟不得冒充真人。
+
 ## [1.51.0] — 2026-12-25
 
 ### G6 剩余缺口全部补齐、G7 高频缺口再补 112 条、核心 13,907 条、G1–G6 覆盖 100%

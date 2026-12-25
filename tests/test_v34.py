@@ -23,7 +23,7 @@ def _lex(path: Path):
 
 class V131Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.51.0")
+        self.assertEqual(cijie.__version__, "1.52.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_zipf_source_column_and_values(self):
@@ -68,10 +68,10 @@ class V131Test(unittest.TestCase):
             self.assertIn(w, e["example_original"].lower())
 
     def test_senses_and_phrases_v131(self):
-        self.assertEqual(len(SENSE_ENTRIES), 1071)
-        self.assertEqual(len(PHRASE_ENTRIES), 1294)
-        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1071)
-        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1294)
+        self.assertEqual(len(SENSE_ENTRIES), 1171)
+        self.assertEqual(len(PHRASE_ENTRIES), 1509)
+        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1171)
+        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1509)
         self.assertEqual({e["meaning_zh"] for e in senses_for_word("bark")}, {"树皮", "（狗）叫"})
         self.assertIn("account for", PHRASE_BY_TEXT)
         self.assertIn("make up for", PHRASE_BY_TEXT)

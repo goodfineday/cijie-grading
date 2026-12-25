@@ -36,6 +36,8 @@ Copyright (c) 2026 goodfineday (词阶 CiJie)
 
 补充（v1.33）：完全不含第三方音标字符串的 clean-room 词库见 data/cijie_lexicon_clean.tsv（ipa 为空，P 维使用本项目拼写估计）；另已彻底删除 wordfreq 兼容路径，源码不再包含 wordfreq 导入。
 
+补充（v1.52）：新增 100 条原创多义义项（senses_v152.py）与 215 条原创短语/搭配（phrases_v152.py），义项 1,171 / 短语 1,509 / 合计 2,680 条；新增 216 条原创用法易错提示（usage_notes.py、data/cijie_usage_notes.tsv，覆盖 97 个高频词，含中文 L1 负迁移提示与语域标记）；新增 data/cijie_core_provenance.tsv 逐条来源台账（13,907/13,907，字段含来源模块、批次、AI 辅助标记、人工审读状态与许可）；新增 LICENSE-CONTENT.md 明确代码 MIT 与原创内容 CiJie Original Content License 1.0 的分界。上述新增释义、例句、短语与用法提示均为 AI 辅助独立撰写并经规则校验（synthetic=true / human_review=false），未复制任何词典、教材、教辅或第三方题库内容；未使用 wordfreq，未引入任何新的第三方词频/词典/词表；主词库 IPA 仍来自 CMUdict/Misaki 开放许可 + 204 词人工校订（本轮按用户要求暂不追求 IPA 完全自有版权），项目不宣称 IPA 完全从零原创或绝对零法律风险。
+
 二、音标（IPA）列转换来源
 - CMU Pronouncing Dictionary（via eng-to-ipa 构建期转换，来源字段 cmudict_ipa /
   cmudict_spelling_variant）：BSD 风格许可，须保留下列致谢与声明。

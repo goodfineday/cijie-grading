@@ -21,6 +21,8 @@ from .senses_phrases_v146 import PHRASE_V146_ENTRIES
 from .senses_v143 import ENTRIES as SENSE_V143_ENTRIES
 from .senses_v147 import SENSE_V147_ENTRIES
 from .phrases_v147 import PHRASE_V147_ENTRIES
+from .senses_v152 import SENSE_V152_ENTRIES
+from .phrases_v152 import PHRASE_V152_ENTRIES
 
 SENSE_ENTRIES: List[Dict[str, str]] = [
     {"word": "bank", "sense_id": "bank.1", "pos": "noun", "meaning_zh": "银行", "example_original": "The bank opens at nine in the morning.", "grade_band": "G1"},
@@ -107,6 +109,22 @@ for _e in SENSE_V147_ENTRIES:
 # v1.47：按短语文本小写去重后并入。
 _phrase_keys = {e["phrase"].strip().lower() for e in PHRASE_ENTRIES}
 for _e in PHRASE_V147_ENTRIES:
+    _pk = _e["phrase"].strip().lower()
+    if _pk in _phrase_keys:
+        continue
+    PHRASE_ENTRIES.append(_e)
+    _phrase_keys.add(_pk)
+
+# v1.52：新增 100 条高频多义词义项与 215 条日常/学术搭配，沿用同一去重规则。
+for _e in SENSE_V152_ENTRIES:
+    _key = (_e["word"].lower(), _e["pos"], _e["meaning_zh"])
+    if _e["sense_id"] in _sense_ids or _key in _sense_keys:
+        continue
+    SENSE_ENTRIES.append(_e)
+    _sense_ids.add(_e["sense_id"])
+    _sense_keys.add(_key)
+
+for _e in PHRASE_V152_ENTRIES:
     _pk = _e["phrase"].strip().lower()
     if _pk in _phrase_keys:
         continue

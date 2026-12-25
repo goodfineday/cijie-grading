@@ -16,7 +16,7 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV48(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.51.0")
+        self.assertEqual(__version__, "1.52.0")
 
     def test_core_content_13907(self):
         self.assertEqual(len(CORE_ENTRIES), 13907)
@@ -29,12 +29,12 @@ class TestV48(unittest.TestCase):
             lex = {r["word"].strip().lower() for r in csv.DictReader(fh, delimiter="\t")}
         self.assertFalse({w.lower() for w in words} - lex)
 
-    def test_senses_phrases_2365(self):
-        self.assertEqual(len(SENSE_ENTRIES), 1071)
-        self.assertEqual(len(PHRASE_ENTRIES), 1294)
-        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 2365)
-        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1071)
-        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1294)
+    def test_senses_phrases_2680(self):
+        self.assertEqual(len(SENSE_ENTRIES), 1171)
+        self.assertEqual(len(PHRASE_ENTRIES), 1509)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 2680)
+        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1171)
+        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1509)
         senses = {e["sense_id"]: e for e in SENSE_ENTRIES}
         self.assertIn("account.v147.", "".join(senses))
         phrases = {e["phrase"] for e in PHRASE_ENTRIES}
@@ -42,8 +42,8 @@ class TestV48(unittest.TestCase):
             self.assertIn(p, phrases)
 
     def test_quality_report(self):
-        q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v151.json").read_text(encoding="utf-8"))
-        self.assertEqual(q["version"], "1.51.0")
+        q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v152.json").read_text(encoding="utf-8"))
+        self.assertEqual(q["version"], "1.52.0")
         self.assertEqual(q["core_grade_mismatch_n"], 0)
         self.assertEqual(q["duplicate_sense_ids"], [])
         self.assertEqual(q["duplicate_phrase_texts"], [])
@@ -54,15 +54,15 @@ class TestV48(unittest.TestCase):
         self.assertGreaterEqual(q["topn_coverage"]["2000"]["G7"]["coverage"], 0.99)
 
     def test_health_and_editorial(self):
-        health = json.loads((ROOT / "reports" / "v1.18" / "project_health_v151.json").read_text(encoding="utf-8"))
+        health = json.loads((ROOT / "reports" / "v1.18" / "project_health_v152.json").read_text(encoding="utf-8"))
         self.assertEqual(health["core_content"]["n_entries"], 13907)
         self.assertEqual(health["core_content"]["g6_coverage"], 1.0)
         self.assertEqual(health["core_content"]["g7_coverage"], 0.6636)
-        self.assertEqual(health["senses_phrases"]["n_entries"], 2365)
+        self.assertEqual(health["senses_phrases"]["n_entries"], 2680)
         ed = json.loads((ROOT / "reports" / "v1.18" / "ai_editorial_review_v133.json").read_text(encoding="utf-8"))
         self.assertEqual(ed["core_checked"], 13907)
         self.assertEqual(ed["core_issues"], 0)
-        self.assertEqual(ed["senses_phrases_checked"], 2365)
+        self.assertEqual(ed["senses_phrases_checked"], 2680)
         self.assertEqual(ed["senses_phrases_issues"], 0)
         self.assertFalse(ed["human_review"])
 

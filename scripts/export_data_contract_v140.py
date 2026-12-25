@@ -1,7 +1,7 @@
-"""导出 v1.40 稳定数据契约（JSONL + manifest + JSON Schema），供小程序/资料管线使用。
+"""导出 v1.52 稳定数据契约（JSONL + manifest + JSON Schema），供小程序/资料管线使用。
 
 用法：
-    python scripts/export_data_contract_v140.py --out-dir dist_data/cijie-1.51.0
+    python scripts/export_data_contract_v140.py --out-dir dist_data/cijie-1.52.0
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ from typing import Any, Dict, List
 from cijie.grade_alignment import gai_level_posterior
 
 ROOT = Path(__file__).resolve().parent.parent
-LEXICON_VERSION = "1.51.0"
+LEXICON_VERSION = "1.52.0"
 SCHEMA_VERSION = "cijie-data-contract-1.1"
 
 FLOAT_FIELDS = {"zipf", "cji", "cji_low", "cji_high", "gai", "gai_ease", "gai_margin", "l2_zh_load", "child_score"}
@@ -42,6 +42,8 @@ FIELD_DOC = {
     "grade_band": "G1-G7 (own grade adaptation band, not official curriculum mapping)",
     "topics": "list of 0+ original curriculum topic keys (v1.40 multi-label index; see word_topics.jsonl)",
     "review_status": "auto_assisted_unreviewed | curated_overrides_unreviewed; AI precheck is separate and never labeled human_reviewed",
+    "usage_notes": "v1.52 original usage layer: collocation + collocation_zh + l1_pitfall_zh + register + grade_band + example_original; synthetic=true, human_review=false",
+    "content_provenance": "v1.52 per-word core content provenance: source_module + batch_version + origin + ai_assisted + human_review + license",
 }
 
 
@@ -74,7 +76,7 @@ def sha256_file(path: Path) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / "cijie-1.51.0")
+    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / "cijie-1.52.0")
     args = ap.parse_args()
     out_dir = args.out_dir
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -83,6 +85,8 @@ def main() -> None:
     core = read_tsv(ROOT / "data" / "cijie_core_content.tsv")
     sp = read_tsv(ROOT / "data" / "cijie_senses_phrases.tsv")
     topic_rows = read_tsv(ROOT / "data" / "cijie_word_topics.tsv")
+    usage_rows = read_tsv(ROOT / "data" / "cijie_usage_notes.tsv")
+    provenance_rows = read_tsv(ROOT / "data" / "cijie_core_provenance.tsv")
     core_by_word = {r["word"]: r for r in core}
     topics_by_word: Dict[str, List[str]] = {}
     for tr in topic_rows:
@@ -137,6 +141,16 @@ def main() -> None:
         for r in topic_rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
 
+    usage_path = out_dir / "usage_notes.jsonl"
+    with usage_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for r in usage_rows:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+    provenance_path = out_dir / "content_provenance.jsonl"
+    with provenance_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for r in provenance_rows:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+
     schema = {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
         "$id": f"cijie-lexicon-{LEXICON_VERSION}.schema.json",
@@ -179,6 +193,8 @@ def main() -> None:
             "senses_phrases": len(sp),
             "word_topics": len(topic_rows),
             "words_tagged": len(topics_by_word),
+            "usage_notes": len(usage_rows),
+            "content_provenance": len(provenance_rows),
         },
         "files": {},
         "fields": FIELD_DOC,
@@ -190,7 +206,7 @@ def main() -> None:
         },
         "stability": "schema_version 仅在破坏性字段变更时递增；新增字段保持向后兼容。",
     }
-    for p in (lex_path, clean_path, core_path, sp_path, topics_path, schema_path):
+    for p in (lex_path, clean_path, core_path, sp_path, topics_path, usage_path, provenance_path, schema_path):
         manifest["files"][p.name] = {
             "bytes": p.stat().st_size,
             "sha256": sha256_file(p),
