@@ -13,8 +13,8 @@ from cijie.word_family import inflect_forms, plural_forms
 
 class V121Test(unittest.TestCase):
     def test_core_content_total(self):
-        self.assertEqual(len(CORE_ENTRIES), 10134)
-        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 10134)
+        self.assertEqual(len(CORE_ENTRIES), 10597)
+        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 10597)
 
     def test_pos_review_v121(self):
         for w in ("assembly", "butterfly", "jelly", "sergeant", "eggplant", "accent", "clay", "setting", "funding", "healing", "rally", "offspring", "reasoning"):
@@ -24,7 +24,7 @@ class V121Test(unittest.TestCase):
 
     def test_senses_and_phrases_extended(self):
         self.assertEqual(len(SENSE_ENTRIES), 446)
-        self.assertEqual(len(PHRASE_ENTRIES), 554)
+        self.assertEqual(len(PHRASE_ENTRIES), 754)
         self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), len(SENSE_ENTRIES))
         self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), len(PHRASE_ENTRIES))
 

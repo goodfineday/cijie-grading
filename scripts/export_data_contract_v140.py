@@ -1,7 +1,7 @@
 """导出 v1.40 稳定数据契约（JSONL + manifest + JSON Schema），供小程序/资料管线使用。
 
 用法：
-    python scripts/export_data_contract_v140.py --out-dir dist_data/cijie-1.43.0
+    python scripts/export_data_contract_v140.py --out-dir dist_data/cijie-1.44.0
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ from typing import Any, Dict, List
 from cijie.grade_alignment import gai_level_posterior
 
 ROOT = Path(__file__).resolve().parent.parent
-LEXICON_VERSION = "1.43.0"
+LEXICON_VERSION = "1.44.0"
 SCHEMA_VERSION = "cijie-data-contract-1.1"
 
 FLOAT_FIELDS = {"zipf", "cji", "cji_low", "cji_high", "gai", "gai_ease", "gai_margin", "l2_zh_load", "child_score"}
@@ -74,7 +74,7 @@ def sha256_file(path: Path) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / "cijie-1.43.0")
+    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / "cijie-1.44.0")
     args = ap.parse_args()
     out_dir = args.out_dir
     out_dir.mkdir(parents=True, exist_ok=True)

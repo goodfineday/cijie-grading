@@ -23,7 +23,7 @@ def _lex(path: Path):
 
 class V131Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.43.0")
+        self.assertEqual(cijie.__version__, "1.44.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_zipf_source_column_and_values(self):
@@ -55,12 +55,12 @@ class V131Test(unittest.TestCase):
         self.assertEqual(audit["zipf_sources"], {"own_profile": 14743, "own_modern_supplement": 1010})
 
     def test_core_content_v131_expansion(self):
-        self.assertEqual(len(CORE_ENTRIES), 10134)
-        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 10134)
+        self.assertEqual(len(CORE_ENTRIES), 10597)
+        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 10597)
         counts = Counter(e["grade_band"] for e in CORE_ENTRIES)
         self.assertEqual(counts["G5"], 2496)
-        self.assertEqual(counts["G6"], 2041)
-        self.assertEqual(counts["G7"], 1610)
+        self.assertEqual(counts["G6"], 2293)
+        self.assertEqual(counts["G7"], 1821)
         for w, band in (("evidently", "G5"), ("accompany", "G6"), ("picturesque", "G7")):
             e = CORE_BY_WORD[w]
             self.assertEqual(e["grade_band"], band)
@@ -69,9 +69,9 @@ class V131Test(unittest.TestCase):
 
     def test_senses_and_phrases_v131(self):
         self.assertEqual(len(SENSE_ENTRIES), 446)
-        self.assertEqual(len(PHRASE_ENTRIES), 554)
+        self.assertEqual(len(PHRASE_ENTRIES), 754)
         self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 446)
-        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 554)
+        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 754)
         self.assertEqual({e["meaning_zh"] for e in senses_for_word("bark")}, {"树皮", "（狗）叫"})
         self.assertIn("account for", PHRASE_BY_TEXT)
         self.assertIn("make up for", PHRASE_BY_TEXT)

@@ -24,7 +24,7 @@ def read_tsv(p: Path):
 
 class V140Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.43.0")
+        self.assertEqual(cijie.__version__, "1.44.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -108,9 +108,9 @@ class V140Test(unittest.TestCase):
         self.assertEqual(rep["presets"]["junior_core"]["grade_counts"]["G5"], 112)
 
     def test_data_contract_topics_v140(self):
-        out = ROOT / "dist_data" / "cijie-1.43.0"
+        out = ROOT / "dist_data" / "cijie-1.44.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.43.0")
+        self.assertEqual(manifest["lexicon_version"], "1.44.0")
         self.assertEqual(manifest["counts"]["word_topics"], 6595)
         self.assertEqual(manifest["counts"]["words_tagged"], 6333)
         self.assertIn("word_topics.jsonl", manifest["files"])
