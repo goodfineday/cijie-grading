@@ -24,6 +24,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
+      - name: Install test helper dependencies
+        run: python -m pip install "numpy>=1.24"
+      - name: Build data contract and stage packs for tests
+        run: |
+          python scripts/export_stage_packs_v154.py --out-dir dist_data/cijie-1.56.0/stage_packs
+          python scripts/export_data_contract_v140.py --out-dir dist_data/cijie-1.56.0
       - name: Compile check
         run: python -m compileall -q src tests scripts
       - name: Run unit tests

@@ -72,7 +72,8 @@ def audit_manifest(manifest: Path, text_root: Path) -> Dict[str, Any]:
             issues.append({"row": i, "doc_id": doc_id, "issue": "file_missing", "value": rel})
             row_ok = False
             continue
-        data = path.read_bytes()
+        # 哈希按 LF 规范化后的文本计算，避免 Windows/Linux 检出换行差异导致审计误报。
+        data = path.read_bytes().replace(b"\r\n", b"\n")
         real_hash = hashlib.sha256(data).hexdigest()
         if real_hash != claimed_hash:
             issues.append({"row": i, "doc_id": doc_id, "issue": "sha256_mismatch", "actual": real_hash})
