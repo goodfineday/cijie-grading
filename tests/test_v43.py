@@ -24,7 +24,7 @@ def read_tsv(p: Path):
 
 class V140Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.61.0")
+        self.assertEqual(cijie.__version__, "1.62.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -47,26 +47,26 @@ class V140Test(unittest.TestCase):
 
     def test_presets_curriculum_first(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
-        primary = select_school_preset(rows, "primary_core")
+        primary = select_school_preset(rows, "primary_core", policy="v1.59")
         self.assertEqual(Counter(r["grade_band"] for r in primary), {"G1": 400, "G2": 400})
-        junior = select_school_preset(rows, "junior_core")
+        junior = select_school_preset(rows, "junior_core", policy="v1.59")
         jc = Counter(r["grade_band"] for r in junior)
         self.assertEqual(jc["G1"], 400)
         self.assertEqual(jc["G2"], 400)
         self.assertGreater(jc["G5"], 0)
-        senior = select_school_preset(rows, "senior_core")
+        senior = select_school_preset(rows, "senior_core", policy="v1.59")
         sc = Counter(r["grade_band"] for r in senior)
         self.assertEqual(sc["G5"], 440)
         self.assertGreater(sc["G6"], 0)
         for key, cfg in SCHOOL_PRESETS.items():
-            sel = select_school_preset(rows, key)
+            sel = select_school_preset(rows, key, policy="v1.59")
             self.assertEqual(len(sel), cfg["target"], key)
             if key in ("primary_basic", "primary_core", "junior_basic", "junior_core"):
                 self.assertTrue(all(r["content_flag"] == "none" for r in sel), key)
             else:
                 # v1.59：高中/CET 不再整类排除 medium/high 内容标记词（如 death/fight/fear/crime）。
                 self.assertTrue(all(r["content_flag"] in {"none", "medium", "high"} for r in sel), key)
-        means = [float(sum(float(r["cji"]) for r in select_school_preset(rows, k)) / SCHOOL_PRESETS[k]["target"]) for k in (
+        means = [float(sum(float(r["cji"]) for r in select_school_preset(rows, k, policy="v1.59")) / SCHOOL_PRESETS[k]["target"]) for k in (
             "primary_basic", "primary_core", "junior_basic", "junior_core", "senior_compulsory",
             "senior_basic", "senior_selective", "senior_core", "senior_elective", "cet4_core", "cet6_core",
         )]
@@ -112,9 +112,9 @@ class V140Test(unittest.TestCase):
         self.assertEqual(rep["presets"]["junior_core"]["grade_counts"]["G5"], 112)
 
     def test_data_contract_topics_v140(self):
-        out = ROOT / "dist_data" / "cijie-1.61.0"
+        out = ROOT / "dist_data" / "cijie-1.62.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.61.0")
+        self.assertEqual(manifest["lexicon_version"], "1.62.0")
         self.assertEqual(manifest["counts"]["word_topics"], 6595)
         self.assertEqual(manifest["counts"]["words_tagged"], 6333)
         self.assertIn("word_topics.jsonl", manifest["files"])

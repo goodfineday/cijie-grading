@@ -23,7 +23,7 @@ def _lex(path: Path):
 
 class V131Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.61.0")
+        self.assertEqual(cijie.__version__, "1.62.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_zipf_source_column_and_values(self):
@@ -47,7 +47,7 @@ class V131Test(unittest.TestCase):
         self.assertTrue(pkg_notice.exists())
         self.assertEqual(root_notice.read_bytes(), pkg_notice.read_bytes())
         text = root_notice.read_text(encoding="utf-8")
-        for needle in ("CiJie-Original-Content-1.0", "CiJie-Original-Frequency-1.4", "Carnegie Mellon", "Apache License", "CC BY 4.0"):
+        for needle in ("CiJie Original Content License 1.0", "CiJie-Original-Frequency-1.4", "Carnegie Mellon", "Apache License", "CC BY 4.0"):
             self.assertIn(needle, text)
         audit = audit_lexicon(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertTrue(audit["ok"])

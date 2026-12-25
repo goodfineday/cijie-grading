@@ -1,9 +1,9 @@
-# 词阶 CiJie SDK 与本地 API（v1.56）
+# 词阶 CiJie SDK 与本地 API（v1.62）
 
-> 版本：`1.58.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
-> 这是面向老师、家长与开发者的**最小可用接入层**：把 15,753 词的原创分级词库、11 档学段预设、3,046 条义项/短语、758 条用法提示与匿名作答采集，收敛成少量函数与端点。
+> 版本：`1.62.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
+> 这是面向老师、家长与开发者的**最小可用接入层**：把 15,753 词的原创分级词库、11 档学段预设、3,046 条义项/短语、1,311 条用法提示与匿名作答采集，收敛成少量函数与端点。
 >
-> **边界先行**：CJI 是相对难度排序指标，不是精确测量；11 档预设是原创可配置累计预设，**不是官方课标词表或考试范围**；释义、例句、义项、短语与用法为 AI 辅助原创内容（`synthetic=true / human_review=false`）；真实学生效度数据尚未采集。IPA 来自 CMUdict / Misaki + 204 词人工校订，按项目当前决策暂不追求 IPA 完全自有版权，本项目不宣称绝对零法律风险。
+> **边界先行**：CJI 是相对难度排序指标，不是精确测量；11 档预设是原创可配置累计预设，**不是官方课标词表或考试范围**；释义、例句、义项、短语与用法为 AI 辅助原创内容（`synthetic=true / human_review=false`）；真实学生效度数据尚未采集。IPA 来自 CMUdict 14,609 词 + 拼写变体 37 词 + Misaki 1,055 词 + 本项目校订 52 词（共 15,753 词、100% 覆盖）；按项目当前决策暂不追求 IPA 完全自有版权，本项目不宣称绝对零法律风险。
 
 ---
 
@@ -96,6 +96,8 @@ print(out["results"][0]["in_target_preset"])
 | `cet6_core` | CET6 核心 | 6,000 |
 
 每项返回 `name / label / target / selected / max_band / selection_mode / reference / core_coverage / is_official_curriculum / note`。当前 11 档均 `selected == target`、`core_coverage == 1.0`、`is_official_curriculum == False`。课标数字只作量级参考，**不逐词照搬任何官方词表**。
+
+v1.62 默认预设策略为 `select_school_preset(rows, preset, policy="v1.62")`：先锁定 G1/G2，再纳入受 CJI 上限约束的学段锚点，剩余席位按词频与词类排序（移除旧版 22 话题统一 +0.65 与种子 +10 偏置）；旧行为可用 `policy="v1.59"` 复现。小学 500/800 档沿用既有儿童池策略。
 
 ### 2.4 学段词表画像 `analyze_wordlist(...)`
 

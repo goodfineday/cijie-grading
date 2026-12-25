@@ -1,12 +1,12 @@
 {
   "title": "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法、原创词库与学段学习包",
-  "description": "CiJie is an original, reproducible six-dimension, six-stage English vocabulary difficulty grading framework (CGF-1.4) with a Chinese learner grade-alignment layer (GAI-1.2), a 15,753-word original graded lexicon with 100% standard IPA, 15,753 original core gloss/example entries, 3,046 senses/phrases, 1,311 usage notes, 11 school-stage learning packs (31,100 rows), data contracts, model card and data card. Version 1.56 adds a high-level Python SDK (single-word lookup, batch grading, 11-preset wordlist profiling, 7-day study plan, text profiling), a local HTTP API with an anonymous response endpoint, a stratified pilot kit and real-data efficacy analysis entry point, plus a transparent rule-based content review queue. It uses an original frequency profile computed from public-domain Project Gutenberg texts and original CiJie corpora; no wordfreq or third-party frequency table is used. External criterion: Wang & Chen (2020) L2 age-of-acquisition norms (CC BY 4.0), aggregate statistics only. AI-assisted content and rule prechecks are labeled synthetic=true / human_review=false; real student efficacy data has not yet been collected.",
+  "description": "CiJie is an original, reproducible six-dimension, six-stage English vocabulary difficulty grading framework (CGF-1.4) with a Chinese learner grade-alignment layer (GAI-1.2), a 15,753-word graded lexicon with 100% standard IPA (CMUdict 14,609 / CMUdict spelling variants 37 / Misaki 1,055 / CiJie manual revisions 52), 15,753 original core gloss/example entries (G1-G7 core coverage 100%), 3,046 senses/phrases, 1,311 usage notes covering 1,079 words, 6,595 topic rows, 15,753 provenance records, 11 school-stage learning packs (31,100 rows), data contracts, model card and data card. Version 1.62 replaces the 22-theme +0.65 and seed +10 preset tilt with an anchor-first policy (lock G1+G2, add original stage anchors under per-preset CJI caps, fill by frequency with a small word-form bonus), yielding strictly increasing mean/median CJI across all 11 presets and directional probe coverage 100% primary, 99.35% junior, 100% senior and 100% senior-advanced (probes are also anchor sources, not an official curriculum list or independent validity evidence). All 1,311 usage notes are normalized and strictly validated (token boundary, grade_band >= head-word grade, controlled POS, example head-word check, case checks). It uses an original frequency profile computed from public-domain Project Gutenberg texts and 65 original CiJie corpus texts; no wordfreq or third-party frequency table is used. External criterion: Wang & Chen (2020) L2 age-of-acquisition norms (CC BY 4.0), aggregate statistics only. AI-assisted content and simulated reviews are labeled synthetic=true / human_review=false; real student efficacy data, human double-rating, legal review, copyright registration and DOI have not yet been completed.",
   "creators": [
     {
       "name": "goodfineday"
     }
   ],
-  "version": "1.61.0",
+  "version": "1.62.0",
   "publication_date": "2026-12-25",
   "license": "other-open",
   "access_right": "open",
@@ -28,5 +28,5 @@
       "scheme": "url"
     }
   ],
-  "notes": "Code is MIT-licensed; original documents, lexicon, content and learning packs use CiJie Original Content License 1.0. Third-party pronunciation references (CMUdict, Misaki) and the external criterion (Wang & Chen, 2020) retain their own terms; see NOTICE and docs/PROVENANCE.md. This metadata is prepared for Zenodo deposition; a DOI has not yet been minted."
+  "notes": "Code is MIT-licensed; original documents, lexicon, content and learning packs use CiJie Original Content License 1.0. Third-party pronunciation references (CMUdict, Misaki) and the external criterion (Wang & Chen, 2020) retain their own terms; see NOTICE and docs/PROVENANCE.md. AI-assisted content is marked synthetic=true / human_review=false. This metadata is prepared for Zenodo deposition; a DOI has not yet been minted."
 }

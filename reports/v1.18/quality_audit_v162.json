@@ -1,0 +1,125 @@
+{
+  "version": "1.62.0",
+  "audit_scope": "full v1.52-v1.62 usage layer (all rows)",
+  "usage_layer": {
+    "notes": 1311,
+    "words_covered": 1079,
+    "distinct_word_collocation_keys": 1311,
+    "duplicate_keys": [],
+    "usage_words_outside_lexicon": [],
+    "by_grade_band": {
+      "G1": 194,
+      "G2": 216,
+      "G3": 514,
+      "G4": 128,
+      "G5": 175,
+      "G6": 56,
+      "G7": 28
+    },
+    "by_register": {
+      "academic": 93,
+      "formal": 183,
+      "informal": 17,
+      "neutral": 1018
+    },
+    "by_pos_canonical": {
+      "adj": 177,
+      "adv": 98,
+      "art": 4,
+      "aux": 15,
+      "conj": 16,
+      "det": 28,
+      "interj": 5,
+      "modal": 12,
+      "noun": 479,
+      "num": 19,
+      "prep": 51,
+      "pron": 43,
+      "verb": 364
+    },
+    "validation_issues": [],
+    "boundary_bad_n": 0,
+    "example_missing_head_n": 0,
+    "grade_below_head_n": 0,
+    "grade_below_head_examples": [],
+    "noncanonical_pos_n": 0,
+    "case_issue_n": 0,
+    "duplicate_examples": [],
+    "example_len_min": 4,
+    "example_len_max": 13
+  },
+  "coverage_sla": {
+    "tiers": {
+      "top_500": {
+        "n": 500,
+        "covered": 500,
+        "ratio": 1.0,
+        "sla": 0.9,
+        "met": true
+      },
+      "top_1000": {
+        "n": 1000,
+        "covered": 998,
+        "ratio": 0.998,
+        "sla": 0.7,
+        "met": true
+      },
+      "top_2000": {
+        "n": 2000,
+        "covered": 1036,
+        "ratio": 0.518,
+        "sla": 0.5,
+        "met": true
+      },
+      "top_3000": {
+        "n": 3000,
+        "covered": 1050,
+        "ratio": 0.35,
+        "sla": 0.35,
+        "met": true
+      }
+    },
+    "all_met": true
+  },
+  "provenance": {
+    "origin": "cijie_original_synthetic_v1.52-v1.62",
+    "generation_method": "ai_assisted_original_authorship",
+    "validation": "rule_based_token_boundary_grade_example_case_pos_audit",
+    "synthetic": true,
+    "human_review": false,
+    "license": "CiJie-Original-Content-1.0",
+    "note": "AI 辅助原创并规则校验，未冒充真人研究；正式商用前建议教师抽检。"
+  },
+  "ai_simulated_review": {
+    "version": "1.62.0",
+    "kind": "ai_simulated_teacher_review",
+    "reviewer": "AI self-review with deterministic rubric (simulated teacher; not a human)",
+    "synthetic": true,
+    "human_review": false,
+    "population": 1311,
+    "sample_size": 1311,
+    "sampling": "full population (all 1,311 usage notes), deterministic rubric",
+    "rubric": [
+      "搭配按词边界包含词头",
+      "中文搭配释义含汉字",
+      "中文 L1 负迁移提示含汉字",
+      "grade_band 不低于词头学段",
+      "词性为受控简写",
+      "例句包含词头或常见屈折",
+      "例句首字母大写且以句末标点结尾",
+      "例句 4–20 词",
+      "无占位符或网址",
+      "语域合法",
+      "节日专名大小写一致"
+    ],
+    "passed": 1311,
+    "failed": 0,
+    "note": "仅为 AI 模拟规则审校，不替代真人教师逐条审读；不构成外部效度或法律意见。"
+  },
+  "files": {
+    "data/cijie_usage_notes.tsv": "e7f8f5400252f86bf0ef250e1b52030847f99728d08942c4460a73e0c31b275e",
+    "src/cijie/data/cijie_usage_notes.tsv": "e7f8f5400252f86bf0ef250e1b52030847f99728d08942c4460a73e0c31b275e",
+    "data/cijie_lexicon.tsv": "dc182f2272b5d700295a5ae0fd548f88fd52361dac8e2ec33bd07b7439ca2104"
+  },
+  "passed": true
+}

@@ -22,7 +22,7 @@ _FIELDS = (
 _RAW = r"""
 like|verb|like doing sth|喜欢做某事|like 表示习惯性喜好时常用 like doing，like to do 多指具体一次选择|neutral|My sister likes drawing animals.
 people|noun|people are|people 作“人们”时视为复数|people 本身是复数，不说 peoples are，也不说 people is|neutral|Many people are waiting outside the hall.
-mother|noun|mother's Day|母亲节|Mother's Day 是节日专名，Mother 和 Day 首字母都大写|neutral|We made a card for Mother's Day.
+mother|noun|Mother's Day|母亲节|Mother's Day 是节日专名，Mother 和 Day 首字母都大写|neutral|We made a card for Mother's Day.
 father|noun|father's job|父亲的工作|谈论某人的父亲时常用 father's，不用 fathers|neutral|What is your father's job?
 house|noun|house + 介词|房屋的位置搭配|house 指建筑，home 指家；地址前常用 in/at the house|neutral|They live in a small house near the park.
 head|noun|head for|朝……前进|head for 表示朝某地走，for 不可省|neutral|We headed for the station after lunch.

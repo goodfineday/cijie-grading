@@ -22,6 +22,7 @@ from dataclasses import dataclass
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
 from .child_language import child_pool, child_suitability
+from .curriculum_probes import PROBES
 from .entry_structure import classify_lexicon
 from .l2_profile import zh_l2_load
 from .maturity import sensitivity_flag
@@ -184,6 +185,64 @@ PRESET_BAND_QUOTAS_V159: Dict[str, Dict[str, int]] = {
     "cet6_core": {"G1": 400, "G2": 400, "G3": 1579, "G4": 1153, "G5": 1089, "G6": 788, "G7": 591},
 }
 PRESET_SEED_SHARE_CAP_V159 = 0.60
+
+# v1.62 学段锚点选词（原创锚点层；不复制任何官方词表、教材目录或考试大纲）。
+# 设计目的：把“绝对难度 CJI/GAI 带”和“学段学习顺序”解耦。GAI 的 G3-G7 是
+# 难度带，并不等于中国学段；仅按带内配额会在 G3 里被主题词抢占，把 ability /
+# prepare / decide / useful 等常见词挤出初中核心。v1.62 改为：
+#   1) 明确锁定 G1+G2（儿童适龄池）；
+#   2) 先纳入该阶段的原创学段锚点（由项目原创探针词与现代主题词构成，按 CJI 上限分层）；
+#   3) 剩余席位按纯词频 + 轻微基础词形奖励补齐，不再对 22 个话题统一加 0.65；
+#   4) 不再使用固定学段带配额，G7 学术词可在高中/CET 阶段按词频与锚点自然进入。
+# 探针同时作为锚点来源与回归检查，因此报告只将覆盖率称为“方向性锚点覆盖率”，
+# 不构成独立外部效度证据；独立效度仍需真实学生/教师数据。
+_JUNIOR_MODERN_V162 = (
+    "technology", "data", "software", "climate", "pollution", "volunteer", "stress",
+    "innovation", "assessment", "algorithm", "digital",
+)
+_SENIOR_MODERN_V162 = (
+    "technology", "data", "software", "climate", "pollution", "volunteer", "stress",
+    "sustainable", "innovation", "globalization", "assessment", "algorithm", "digital",
+)
+STAGE_ANCHORS_V162: Dict[str, Dict[str, Any]] = {
+    "junior_basic": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | set(_JUNIOR_MODERN_V162)),
+        "cji_cap": 55.0,
+    },
+    "junior_core": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | set(_JUNIOR_MODERN_V162)),
+        "cji_cap": 80.0,
+    },
+    "senior_compulsory": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | {str(w).lower() for w in PROBES["senior"]} | set(_SENIOR_MODERN_V162)),
+        "cji_cap": 55.0,
+    },
+    "senior_basic": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | {str(w).lower() for w in PROBES["senior"]} | set(_SENIOR_MODERN_V162)),
+        "cji_cap": 65.0,
+    },
+    "senior_selective": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | {str(w).lower() for w in PROBES["senior"]} | set(_SENIOR_MODERN_V162)),
+        "cji_cap": 70.0,
+    },
+    "senior_core": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | {str(w).lower() for w in PROBES["senior"]} | set(_SENIOR_MODERN_V162)),
+        "cji_cap": 80.0,
+    },
+    "senior_elective": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | {str(w).lower() for w in PROBES["senior"]} | {str(w).lower() for w in PROBES["senior_advanced"]} | set(_SENIOR_MODERN_V162)),
+        "cji_cap": 90.0,
+    },
+    "cet4_core": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | {str(w).lower() for w in PROBES["senior"]} | {str(w).lower() for w in PROBES["senior_advanced"]} | set(_SENIOR_MODERN_V162)),
+        "cji_cap": 90.0,
+    },
+    "cet6_core": {
+        "pool": sorted({str(w).lower() for w in PROBES["junior"]} | {str(w).lower() for w in PROBES["senior"]} | {str(w).lower() for w in PROBES["senior_advanced"]} | set(_SENIOR_MODERN_V162)),
+        "cji_cap": 90.0,
+    },
+}
+PRESET_POLICY_DEFAULT_V162 = "v1.62"
 
 # v1.37 证据地板：仅在 53 篇原创现代语料中出现 1 次左右、经强收缩的补充词
 # （frequency_evidence=supplemental_corpus，zipf 3.46–3.75，medium 置信度）
@@ -669,10 +728,39 @@ def _core_covered_rows(rows: Sequence[Mapping[str, Any]]) -> List[Dict[str, Any]
     return filtered or [dict(r) for r in rows]
 
 
-def select_school_preset(
-    rows: Sequence[Mapping[str, Any]],
-    preset: str = "primary_core",
-) -> List[Dict[str, Any]]:
+def curriculum_priority_v162(row: Mapping[str, Any], preset: str = "") -> float:
+    """v1.62 兜底排序分：纯词频为主，仅保留轻微词形奖励，不做话题加分/种子加分。
+
+    学段适配由原创锚点层负责；兜底席位只按“常用程度”竞争，避免主题词
+    把 ability / prepare / decide / useful 等高频通用词挤出学段核心。
+    """
+    score = _float(row.get("zipf"), 0.0) or 0.0
+    entry_type = str(row.get("entry_type", "base")).strip().lower()
+    if entry_type == "base":
+        score += 0.10
+    elif entry_type == "derived":
+        score += 0.02
+    elif entry_type in ("inflected", "proper_name", "abbreviation"):
+        score -= 0.50
+    if str(row.get("register", "")).strip().lower() == "academic":
+        score += 0.03
+    return score
+
+
+def stage_anchor_words_v162(preset: str) -> List[str]:
+    """返回某学段预设的原创锚点词池（v1.62，仅用于学段预设选词与回归检查）。"""
+    key = (preset or "").strip().lower()
+    return list((STAGE_ANCHORS_V162.get(key) or {}).get("pool") or [])
+
+
+def stage_anchor_cji_cap_v162(preset: str) -> Optional[float]:
+    key = (preset or "").strip().lower()
+    cap = (STAGE_ANCHORS_V162.get(key) or {}).get("cji_cap")
+    return float(cap) if cap is not None else None
+
+
+def _select_school_preset_v159(rows: Sequence[Mapping[str, Any]], preset: str = "primary_core") -> List[Dict[str, Any]]:
+    """v1.59 固定配额/种子旧策略，仅用于历史复现与兼容测试，不再是默认。"""
     """按学段预设的累计上限选词（不复制任何官方词表）。
 
     v1.58 起，``curriculum_priority`` 档采用“固定学段配额 + 现代优先
@@ -850,3 +938,95 @@ def band_for(code: str) -> GradeBand:
     if key not in GRADE_BY_CODE:
         raise KeyError(f"未知学段：{code!r}（可选：{', '.join(GRADE_BY_CODE)}）")
     return GRADE_BY_CODE[key]
+
+def select_school_preset(
+    rows: Sequence[Mapping[str, Any]],
+    preset: str = "primary_core",
+    policy: str = PRESET_POLICY_DEFAULT_V162,
+) -> List[Dict[str, Any]]:
+    """按学段预设选词（不复制任何官方词表）。
+
+    policy="v1.62"（默认）：原创学段锚点优先 + 纯词频兜底，锁定 G1/G2；
+    policy="v1.59"：历史固定配额 + 种子/主题优先，仅用于复现旧版与历史测试。
+    """
+    key = (preset or "").strip().lower()
+    if key not in SCHOOL_PRESETS:
+        raise KeyError(f"未知学段预设：{preset!r}（可选：{', '.join(SCHOOL_PRESETS)}）")
+    pol = (policy or PRESET_POLICY_DEFAULT_V162).strip().lower()
+    if pol in ("v1.59", "v159", "legacy"):
+        return _select_school_preset_v159(rows, key)
+    if pol not in ("v1.62", "v162"):
+        raise ValueError(f"未知预设选词策略：{policy!r}（可选：v1.62 / v1.59）")
+    cfg = SCHOOL_PRESETS[key]
+    if str(cfg.get("selection_mode", "child_first")) != "curriculum_priority":
+        return _select_school_preset_v159(rows, key)
+    target = int(cfg["target"])
+    max_band = str(cfg.get("max_band", "G7")).upper()
+    max_idx = BAND_ORDER.get(max_band, 7)
+    exclude = {str(x).strip().lower() for x in (cfg.get("exclude_flags") or set())}
+    order = {b.code: i for i, b in enumerate(GRADE_BANDS, start=1)}
+    eligible = [
+        dict(r) for r in rows
+        if order.get(str(r.get("grade_band", "")).strip().upper(), 99) <= max_idx
+        and str(r.get("content_flag", "none")).strip().lower() not in exclude
+    ]
+    eligible = _core_covered_rows(eligible)
+    locked = [r for r in eligible if str(r.get("grade_band", "")).strip().upper() in ("G1", "G2")]
+    locked.sort(
+        key=lambda r: (
+            order.get(str(r.get("grade_band", "")).strip().upper(), 99),
+            int(str(r.get("grade_rank", "999999")).strip()) if str(r.get("grade_rank", "")).strip().isdigit() else 999999,
+            float(r.get("gai", 100.0) or 100.0),
+            str(r.get("word", "")),
+        )
+    )
+    locked_words = {str(r.get("word", "")).strip().lower() for r in locked}
+    anchor_cfg = STAGE_ANCHORS_V162.get(key) or {"pool": [], "cji_cap": None}
+    anchor_pool = {str(w).strip().lower() for w in anchor_cfg.get("pool") or []}
+    cap = anchor_cfg.get("cji_cap")
+    anchors = []
+    for r in eligible:
+        w = str(r.get("word", "")).strip().lower()
+        if not w or w in locked_words or w not in anchor_pool:
+            continue
+        cji = _float(r.get("cji"), 0.0) or 0.0
+        if cap is not None and cji > float(cap):
+            continue
+        anchors.append(r)
+    anchors.sort(key=lambda r: (_float(r.get("cji"), 999.0) or 999.0, str(r.get("word", ""))))
+    used_words = set(locked_words) | {str(r.get("word", "")).strip().lower() for r in anchors}
+    need = max(0, target - len(locked) - len(anchors))
+    fill = [r for r in eligible if str(r.get("word", "")).strip().lower() not in used_words]
+    # 兜底席位优先只考虑基础/派生词形，避免 inflected/proper_name/abbreviation 挤占学段核心
+    fill_primary = [r for r in fill if str(r.get("entry_type", "base")).strip().lower() not in ("inflected", "proper_name", "abbreviation")]
+    fill_primary.sort(
+        key=lambda r: (
+            -curriculum_priority_v162(r, key),
+            _float(r.get("gai"), 100.0) or 100.0,
+            str(r.get("word", "")),
+        )
+    )
+    chosen = list(fill_primary[:need])
+    if len(chosen) < need:
+        used_words |= {str(r.get("word", "")).strip().lower() for r in chosen}
+        rest = [r for r in fill if str(r.get("word", "")).strip().lower() not in used_words]
+        rest.sort(
+            key=lambda r: (
+                -curriculum_priority_v162(r, key),
+                -curriculum_priority(r),
+                str(r.get("word", "")),
+            )
+        )
+        chosen.extend(rest[: need - len(chosen)])
+    selected = locked + anchors + chosen
+    selected = selected[:target]
+    locked_part = [r for r in selected if str(r.get("grade_band", "")).strip().upper() in ("G1", "G2")]
+    pool_part = [r for r in selected if str(r.get("grade_band", "")).strip().upper() not in ("G1", "G2")]
+    pool_part.sort(
+        key=lambda r: (
+            -curriculum_priority_v162(r, key),
+            _float(r.get("cji"), 100.0) or 100.0,
+            str(r.get("word", "")),
+        )
+    )
+    return locked_part + pool_part

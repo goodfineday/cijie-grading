@@ -26,7 +26,7 @@ promise|verb|promise to|承诺做|promise 后接 to do 或 that 从句|neutral|I
 rain|noun|heavy rain|大雨|rain 不可数，修饰用 heavy，不用 big|neutral|Heavy rain stopped the game.
 remarked|verb|remarked that|评论说|remark 后接 that 从句或 on sth|formal|She remarked that the garden looked fresh.
 rough|adjective|rough + noun|粗糙的；粗略的|rough 可指表面粗糙或估算粗略|neutral|The path is rough and hard to walk.
-serious|adjective|serious + noun|严重的；认真的|serious 是形容词，seriously 是副词|neutral|We should take the warning seriously.
+serious|adjective|serious + noun|严重的；认真的|serious 是形容词，seriously 是副词|neutral|This is a serious problem for the whole team.
 silver|noun|silver + noun|银制的；银色的|silver 作定语指银制的，silvery 指银色的|neutral|She keeps her keys on a silver ring.
 speech|noun|give a speech|发表演讲|speech 可数，give a speech 不加 the|neutral|He gave a short speech at the meeting.
 supper|noun|have supper|吃晚饭|supper 不可数，三餐前不加冠词|neutral|We usually have supper at seven.

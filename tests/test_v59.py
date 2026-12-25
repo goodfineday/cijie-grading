@@ -98,7 +98,7 @@ class TestV159Presets(unittest.TestCase):
     def setUpClass(cls):
         cls.rows = _rows()
         cls.by_word = {r["word"]: r for r in cls.rows}
-        cls.sets = {k: select_school_preset(cls.rows, k) for k in SCHOOL_PRESETS}
+        cls.sets = {k: select_school_preset(cls.rows, k, policy="v1.59") for k in SCHOOL_PRESETS}
 
     def test_counts_and_seed_ceiling(self):
         seeds = set(CURRICULUM_MODERN_SEED_TERMS)

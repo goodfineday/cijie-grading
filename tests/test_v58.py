@@ -28,7 +28,7 @@ def _run_cli(argv):
 
 class TestV58Exporters(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.61.0")
+        self.assertEqual(cijie.__version__, "1.62.0")
         for name in (
             "export_learning_pack", "preset_word_list", "EXPORT_SCHEMA",
             "init_learner_state", "apply_responses", "build_daily_plan", "diagnose_state",
@@ -57,7 +57,7 @@ class TestV58Exporters(unittest.TestCase):
             self.assertEqual(set(res["formats"]), set(exporters.DEFAULT_FORMATS))
             manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual(manifest["schema"], "cijie-export-1.0")
-            self.assertEqual(manifest["version"], "1.61.0")
+            self.assertEqual(manifest["version"], "1.62.0")
             self.assertEqual(manifest["count"], 2)
             self.assertEqual(manifest["generated_at"], "2026-12-25")
             self.assertTrue(manifest["synthetic"])
@@ -499,7 +499,7 @@ class TestV158DataAndPresets(unittest.TestCase):
             lst = preset_word_list(preset)
             self.assertEqual(len(lst), len(set(lst)), preset)
         self.assertEqual(keywords - set(preset_word_list("junior_basic")),
-                         {"technology", "pollution", "innovation", "assessment", "algorithm",
+                         {"technology", "pollution", "volunteer", "innovation", "assessment", "algorithm",
                           "globalization", "sustainable", "digital"})
         self.assertEqual(keywords - set(preset_word_list("junior_core")), {"globalization", "sustainable"})
         for preset in ("senior_elective", "cet4_core", "cet6_core"):

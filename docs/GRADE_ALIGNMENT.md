@@ -1,4 +1,4 @@
-# 学段对齐层 GAI-1.2（Grade Alignment Index）
+# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.62）
 
 ## 1. 定位
 
@@ -9,22 +9,23 @@ CGF-1.4 回答「这个词本身有多难」；GAI-1.2 回答「在中国学生�
 对词条 \(w\)：
 
 \[
-\text{ease}(w)=0.45\,e_{freq}+0.20\,e_{conc}+0.12\,e_{len}+0.13\,e_{reg}+0.10\,e_{pos}
+	ext{ease}(w)=0.45\,e_{freq}+0.20\,e_{conc}+0.12\,e_{len}+0.13\,e_{reg}+0.10\,e_{pos}
 \]
 
 \[
-GAI(w)=100\left(0.60\cdot \frac{CJI(w)}{100}+0.40\cdot(1-\text{ease}(w))\right)
+GAI(w)=100\left(0.60\cdot rac{CJI(w)}{100}+0.40\cdot(1-	ext{ease}(w))
+ight)
 \]
 
-- \(e_{freq}=\mathrm{clip}((\text{zipf}-2)/5,0,1)\)：高频更容易早学；
-- \(e_{conc}=\mathrm{clip}((\text{concreteness}-1)/4,0,1)\)：具体词更容易早学；
+- \(e_{freq}=\mathrm{clip}((	ext{zipf}-2)/5,0,1)\)：高频更容易早学；
+- \(e_{conc}=\mathrm{clip}((	ext{concreteness}-1)/4,0,1)\)：具体词更容易早学；
 - \(e_{len}=\mathrm{clip}(1-(\max(0,L-2))/10,0,1)\)：短词更容易早学；
 - \(e_{reg}\)：everyday=1.0，school=0.75，formal=0.40，academic=0.15，缺失=0.5；
 - \(e_{pos}\)：功能词=1.0，num=0.85，noun=0.70，adj=0.60，verb=0.55，adv=0.45，phrase=0.35，idiom=0.20，缺失=0.5。
 
 缺失标注用中性值，并写入 `gai_missing`；不假装精确。
 
-## 3. 绝对难度层 L1–L7（v1.18 新增，不随扩容漂移）
+## 3. 绝对难度层 L1–L7
 
 固定切点 `LEVEL_CUTS = (32.0, 37.0, 43.5, 50.0, 57.0, 68.0)`：
 
@@ -40,11 +41,11 @@ GAI(w)=100\left(0.60\cdot \frac{CJI(w)}{100}+0.40\cdot(1-\text{ease}(w))\right)
 
 `level` 是词的稳定属性：词库扩容时，同一 GAI 仍落在同一层。G1/G2 另有儿童池约束，因此低龄带不是简单按 GAI 切分。
 
-## 4. 分配算法（v1.18 默认）
+## 4. 分配算法（v1.62）
 
-1. **G1（400 词）**：从 `child_language.py` 的儿童池按 `child_tier`（0 早阶核心、1 儿童核心、2 儿童主题）与儿童分选词；`child_tier=3` 的通用高频词不进入低龄带；`content_flag` 为 medium/high 或成人概念排除表中的词不进入。
-2. **G2（至多 400 词）**：继续从儿童池的 tier 0–2 选；本版可用池共 683 词，G2 实际 283 词。儿童池不足时不兜底成人词，宁缺毋滥。
-3. **G3**：其余词中 `level` 为 L1–L3 的衔接层（含少量未进 G1/G2 的儿童主题词）。
+1. **G1（400 词）**：从 `child_language.py` 的儿童池按 `child_tier`（-1 高频功能词、0 早阶核心、1 儿童核心、2 儿童主题/基础语义）与儿童分选词；`child_tier=3` 的通用高频词不进入低龄带；`content_flag` 为 medium/high 或成人概念排除表中的词不进入。
+2. **G2（400 词）**：继续从儿童池的 tier -1–2 选，v1.36 起儿童池扩至 800 并均衡为 G1 400 / G2 400。
+3. **G3（1,579 词）**：其余词中 `level` 为 L1–L3 的衔接层（含少量未进 G1/G2 的儿童主题词）。
 4. **G4–G7**：按 `level` 归入同层，再应用内容敏感最低学段地板：`medium → G4`、`high → G5`；不会把所有敏感词都堆入 G7。
 5. 每个词同时输出 `level`、`grade_band`、`child_eligible`、`child_tier`、`child_score`、`child_reasons`、`pos_secondary`、`lemma`。
 
@@ -54,31 +55,50 @@ GAI(w)=100\left(0.60\cdot \frac{CJI(w)}{100}+0.40\cdot(1-\text{ease}(w))\right)
 
 | 代码 | 学段 | 默认配额 | 累计 | 说明 |
 |---|---|---:|---:|---|
-| G1 | 小学低段（1–2 年级） | 400 | 400 | 儿童池 tier 0/1 |
-| G2 | 小学中段（3–4 年级） | 400 | 800 | 儿童池 tier 1/2；本版 283 |
-| G3 | 小学高段（5–6 年级） | 1,500 | 2,300 | 剩余 L1–L3 与儿童主题词 |
-| G4 | 初中（7–9 年级） | 1,800 | 4,100 | L4 为主；medium 地板 |
-| G5 | 高中（10–12 年级） | 2,400 | 6,500 | L5 为主；high 地板 |
-| G6 | 大学基础 / 四六级核心 | 3,500 | 10,000 | L6 |
-| G7 | 学术与专业拓展 | 5,753 | 15,753 | L7 |
+| G1 | 小学低段（1–2 年级） | 400 | 400 | 儿童池 tier -1/0/1 |
+| G2 | 小学中段（3–4 年级） | 400 | 800 | 儿童池 tier 1/2；与 G1 均衡 |
+| G3 | 小学高段（5–6 年级） | 1,579 | 2,379 | 剩余 L1–L3 与儿童主题词 |
+| G4 | 初中（7–9 年级） | 1,608 | 3,987 | L4 为主；medium 地板 |
+| G5 | 高中（10–12 年级） | 2,491 | 6,478 | L5 为主；high 地板 |
+| G6 | 大学基础 / 四六级核心 | 3,788 | 10,266 | L6 |
+| G7 | 学术与专业拓展 | 5,487 | 15,753 | L7 |
 
-默认配额合计 15,753，与 v1.18 词库规模一致；学段带边界按规则自动生成，不是官方课标。
+默认配额合计 15,753，与当前词库规模一致；学段带边界按规则自动生成，不是官方课标。
 
-### 学段导出预设（`school-presets`）
+### 学段导出预设（v1.62 锚点优先）
 
-| 预设 | 标签 | 累计上限 | 最高带 | 排除内容标记 |
-|---|---|---:|---|---|
-| `primary_core` | 小学核心 | 800 | G3 | high/medium |
-| `junior_core` | 初中核心 | 1,800 | G4 | high/medium |
-| `senior_core` | 高中核心 | 3,500 | G6 | high |
-| `cet4_core` | CET4 核心 | 4,500 | G6 | 不排除 |
-| `cet6_core` | CET6 核心 | 6,000 | G7 | 不排除 |
+| 预设 | 标签 | 累计目标 | 最高带 | 排除内容标记 | 选词模式 |
+|---|---|---:|---|---|---|
+| `primary_basic` | 小学基础 | 500 | G2 | high/medium | child_first |
+| `primary_core` | 小学核心 | 800 | G2 | high/medium | child_first |
+| `junior_basic` | 初中基础 | 1,600 | G7 | high/medium | curriculum_priority |
+| `junior_core` | 初中核心 | 1,800 | G7 | high/medium | curriculum_priority |
+| `senior_compulsory` | 高中必修 | 2,100 | G7 | 不排除 | curriculum_priority |
+| `senior_basic` | 高中基础 | 3,000 | G7 | 不排除 | curriculum_priority |
+| `senior_selective` | 高中选择性必修 | 3,100 | G7 | 不排除 | curriculum_priority |
+| `senior_core` | 高中核心 | 3,500 | G7 | 不排除 | curriculum_priority |
+| `senior_elective` | 高中选修提高 | 4,200 | G7 | 不排除 | curriculum_priority |
+| `cet4_core` | CET4 核心 | 4,500 | G7 | 不排除 | curriculum_priority |
+| `cet6_core` | CET6 核心 | 6,000 | G7 | 不排除 | curriculum_priority |
 
-预设只是本库的分层截取顺序（G1→G7，带内按 `grade_rank`），不是任何官方词表。导出示例：
+**v1.62 选词策略（`selection_mode=curriculum_priority`）**：
+
+1. 锁定全部非敏感 G1+G2（800 词），不再对 G3 预设“每带固定配额”而把 `ability / prepare / decide / useful / popular` 等高通用词挤出初中核心。
+2. 先纳入该档的**原创学段锚点**（`STAGE_ANCHORS_V162`：由项目原创探针词与现代主题词构成）；每档设有锚点 CJI 上限（`junior_basic 55 / junior_core 80 / senior_compulsory 55 / senior_basic 65 / senior_selective 70 / senior_core 80 / senior_elective 90 / cet4_core 90 / cet6_core 90`），防止高阶锚点被硬塞进低学段；`senior_elective / cet4_core / cet6_core` 用 90 上限纳入 `technology / globalization / sustainable` 等高 CJI 现代主题锚点，保证高阶档位覆盖。
+3. 剩余席位按 `priority = zipf + 0.10(base)/0.02(derived)/−0.50(inflected/proper/abbrev) + 0.03(academic)` 从高到低补齐；区分基础/派生/屈折词形，避免屈折词与专名挤占核心。
+4. 移除旧版 22 个话题统一 +0.65、base +0.20、种子 +10 与 60% 种子席位上限；旧策略通过 `policy="v1.59"` 显式调用，仅用于历史复现与测试。
+
+**结果**（`reports/v1.18/curriculum_alignment_v162.json`，`ok=true`）：
+
+- 11 档 `selected == target`，核心覆盖 100%；CJI 均值与中位数均严格递增。
+- 预设探针覆盖（方向性锚点覆盖）：`primary_core` 100%（225/225）、`junior_core` 99.35%（152/153，唯一缺 `fear`，因 medium 内容标记在小学/初中预设被过滤）、`senior_core` 100%（212/212）、`cet6_core` 100%（231/231）。
+- **探针同时是 v1.62 锚点来源与回归检查，因此覆盖率只是设计一致性指标，不是官方课标覆盖率或独立外部效度证据。** 独立效度仍需真实学生/教师数据。
+
+预设只是本库的原创分层截取顺序，不是任何官方词表。导出示例：
 
 ```powershell
 $env:PYTHONPATH = "src"
-python -m cijie school-presets --input data/cijie_lexicon.tsv --out-dir reports/v1.18/school_presets
+python -m cijie school-presets --input data/cijie_lexicon.tsv --preset junior_core --out-dir exports --json
 ```
 
 ## 6. 命令
@@ -96,6 +116,7 @@ python -m cijie school-presets --input data/cijie_lexicon.tsv --preset primary_c
 1. GAI 是透明启发式，不是心理测量量表；没有真实年龄习得常模、儿童语料频率或教师评分常模。
 2. 学段预设是产品分段参数，不是任何教材/课标的官方词量；用于正式商业教材前仍需真实教师复核。
 3. `register`、`opacity` 等输入字段部分为自动标注/未复核；GAI 继承其不确定性。
-4. 多义词、短语、词族尚未按义项拆分；v1.18 增加 `pos_secondary` 与高置信 `lemma` 映射，但主词库仍是一词一条。
+4. 多义词、短语、词族尚未按义项拆分；主词库仍是一词一条，另有 1,331 义项 / 1,715 短语独立条目。
 5. 内容敏感词表是产品安全默认，不是价值判断或审查；派生匹配降低漏标但不保证穷尽，教师可按场景覆盖。
-6. G2 283 词仍可能有边缘成人/抽象词；G1/G2 已做儿童池与显式排除治理，但不等同于逐词人工审定。
+6. G2 绝对难度带 CJI 均值（37.90）略高于 G3（37.14），差约 0.76，bootstrap 95% CI 跨 0；中位数方向正常（35.35 < 37.4）。这是“低龄词表先保适龄、后保均值”的设计取舍，不隐藏。
+7. 学段锚点清单、探针与 CJI 上限均为本项目原创参数；其有效性需要真实学生与教师数据校准，v1.62 尚未获得真实数据。

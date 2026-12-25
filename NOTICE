@@ -1,50 +1,45 @@
-词阶 CiJie (CiJie Grading Framework) — NOTICE / 版权与第三方组件声明
-Copyright (c) 2026 goodfineday (词阶 CiJie)
+词阶 CiJie（CiJie Grading Framework）— NOTICE / 版权与第三方组件声明
+Copyright (c) 2026 goodfineday（词阶 CiJie）
+当前发行版：v1.62.0（2026-12-25）
+历史版本变更见 CHANGELOG.md；本文件只描述当前发行版，不再逐版本追加过时段落。
 
-本仓库采用分层授权：
+一、分层授权
 - 源代码（src/、scripts/、tests/）：MIT License，见 LICENSE。
-- 算法规范、词库、原创释义/例句、词卡/练习纸模板、文档与示例文本：
-  CiJie-Original-Content-1.0，见 LICENSE-DOCS.md（作者保留版权，允许含商业用途的
-  使用与改编，须保留署名与声明；禁止搬用教材/词典/第三方题库内容作为衍生输入）。
+- 算法规范、词库、原创释义/例句、义项/短语、用法提示、词卡/练习纸模板、文档与示例文本：
+  CiJie Original Content License 1.0，见 LICENSE-DOCS.md / LICENSE-CONTENT.md（作者保留版权，
+  允许含商业用途的使用与改编，须保留署名与声明；禁止搬用教材、词典、官方课标词表或第三方题库
+  内容作为衍生输入）。
+- 第三方音标参考与外部门效标保留各自条款（见下）。
 
-一、默认词库的词频与内容（完全自有计算）
-- zipf 列：CiJie-Original-Frequency-1.4。由本项目自写脚本统计 Project Gutenberg
-  版权到期英文文本（977 本，文本原件未随仓库/发行包分发）与 65 篇本项目原创语料得到；现代语料独有词采用经验贝叶斯收缩（现代先验 zipf=2.0，收缩强度 K=10,000）；v1.35 起全部词条均有语料实证或实测，形态回退词为 0；
-  未使用 wordfreq 或任何第三方频率表，不包含第三方频率数据。
-- 原创语料：data/own_corpus/texts/ 共 65 篇（12 篇原创短文 + 53 篇原创现代说明文，
-  约 10,700 词），均为本项目独立撰写；词频逐词证据层级见 frequency_evidence /
-  zipf_confidence 列（corpus_measured / supplemental_corpus /
-  morphological_backoff / missing）。
-- word、CJI/GAI/学段/主题等标注、原创中文释义与英文例句、义项/短语、短文脚本：
-  均为本项目独立撰写或计算（CiJie-Original-Content-1.0）。
+二、当前词库、词频与原创内容（v1.62.0）
+- 主词库：15,753 词；学段分布 G1 400 / G2 400 / G3 1,579 / G4 1,608 / G5 2,491 / G6 3,788 / G7 5,487。
+- 词频：CiJie-Original-Frequency-1.4。由本项目自写脚本统计 Project Gutenberg 版权到期英文文本
+  （977 本，文本原件未随仓库/发行包分发）与 65 篇本项目原创语料得到；现代语料独有词采用经验
+  贝叶斯收缩。未使用 wordfreq 或任何第三方频率表，不包含第三方频率数据。
+- 原创语料：data/own_corpus/texts/ 共 65 篇（12 篇原创短文 + 53 篇原创现代说明文，约 10,700 词），
+  均为本项目独立撰写；逐词证据层级见 frequency_evidence / zipf_confidence 列。
+- 核心释义/英文例句：15,753 条，G1–G7 七个学段核心覆盖均 100%；逐条来源台账 15,753 行
+  （data/cijie_core_provenance.tsv，含 AI 辅助标记、human_review 状态、许可与来源模块）。
+- 义项 1,331 条 + 短语 1,715 条 = 3,046 条；话题索引 6,595 行 / 6,333 词（40.20%）。
+- 用法易错层：1,311 条 / 1,079 词（v1.52–v1.62），含高频搭配、中文 L1 负迁移提示、语域与
+  受控词性简写；v1.62 对全量做学段不低于词头、词边界、例句含词头、大小写与词性校验。
+- 学段学习包：11 个原创累计预设 / 31,100 行，随数据契约 dist_data/cijie-1.62.0 分发。
+- 全部中文释义、英文例句、义项、短语、用法提示、话题规则与学段锚点清单均为本项目独立撰写
+  或计算，或由 AI 辅助独立生成后经规则校验（synthetic=true / human_review=false）；未复制任何
+  教材目录、单元标题、课文、例题、角色名、官方课标词表、第三方词典/题库或考试大纲。
+- v1.62 学段预设：锁定 G1+G2，先纳入原创学段锚点（按每档 CJI 上限），剩余席位按纯词频 +
+  轻微基础词形奖励补齐；移除 22 话题统一 +0.65 与种子 +10。11 档预设是本项目原创可配置
+  累计档，不是官方课标词表；探针覆盖只表示方向性锚点覆盖与设计一致性，不是独立效度证据。
 
-补充（v1.43）：面向中国学段学生补齐 G6/G7 词频前 1,000 高频核心缺口 263 条（G6 95 + G7 168），原创核心释义/例句合计 10,134 条，G6/G7 词频前 1,000 覆盖率均 100%（整体覆盖 G6 53.95%、G7 29.34%）；新增 166 条原创多义义项（senses_v143.py）与 185 条学术/抽象搭配短语（senses_phrases_v143.py），义项/短语合计 1,000 条（义项 446 / 短语 554）；新增第 18 个原创话题“学术探究（academic_inquiry）”及保守形态后缀规则，仅对 G6/G7 中尚无话题且符合高置信后缀的词打标，话题索引重建为 6,595 行 / 6,333 词 / 40.20%。上述中文释义、英文例句、短语与话题规则均为本项目独立撰写或计算，未引入 wordfreq、第三词典、教材目录或任何新的第三方词频/词表；主词库 IPA 仍透明标注为 CMUdict/Misaki 开放许可 + 204 词人工校订，项目不宣称 IPA 完全从零原创或绝对零法律风险。
-
-补充（v1.42）：新增 pos_review_v142.py 对 1,155 个词做系统化词性复核，修复 -y/-ed/-ing/-al 与短词默认名词误标；FOUNDATIONAL_SETS 扩至 25 词（补入 sixth 至 nineteenth、twentieth、thirtieth），pork 纳入儿童扩展池；课程优先选词 α 调整为 0.0；话题索引支持词族回溯，重建为 4,738 条 word-topic、4,476 词有标签；新增 core_content_v142.py 与 core_content_v142_g67.py，将原创核心释义/例句扩至 9,871 条（G1–G5 100%，G6 51.44%，G7 26.28%）；新增 scripts/project_health_v142.py、docs/PROJECT_HEALTH_v1.42.md 与 reports/v1.18/RELEASE_REPORT_v1.42.0.md；数据契约 dist_data/cijie-1.42.0。上述词性修正、基础词清单、话题归并、原创释义与例句均为本项目独立撰写或计算，未复制任何官方课标词表、教材目录、单元词表或第三方词典。主词库 IPA 来源仍透明标注为 CMUdict/Misaki 开放许可 + 204 词人工校订（cijie_manual_ipa），项目不宣称 IPA 为完全从零原创，也不宣称绝对零法律风险。
-
-补充（v1.40）：在 G1/G2 新增 9 个基础语义词（FOUNDATIONAL_SETS：zero / first / second / third / fourth / fifth / colour / color / number，tier 2）；初中及以上 8 档原创累计预设改为「锁定全部非敏感 G1+G2，再从 G3–G5 按 zipf−0.012×GAI 课程优先分补足」；再修正 53 个高频动词/形容词词性误判（POS_OVERRIDES）；新增 17 个原创课程话题多标签索引（curriculum_topics.py、data/cijie_word_topics.tsv，4,589 条 word-topic）与 4 套原创 K12 覆盖探针（curriculum_probes.py：primary 225 / junior 153 / senior 212 / senior_advanced 231，仅为方向性自检、不是官方词表）；核心内容 9,511 条中仅将 second 例句缩短为 7 词以适配 G2 句长规则；数据契约升级为 dist_data/cijie-1.40.0（新增 word_topics.jsonl 与每词 topics 字段）。上述话题名、归并规则、探针清单、预设选词公式与词性修正均为本项目独立撰写或计算，未复制任何官方课标词表、教材目录、单元词表或第三方词典；课标数字仅作量级参考，本轮未引入任何新的第三方数据或词频。
-
-补充（v1.39）：新增 229 个原创小学中段主题扩展词（child_extension_v139.py）与 122 个高频功能词优先层（EARLY_FUNCTION_WORDS，tier -1，child_language.py）；自动主题猜测改为仅诊断（tier 3），不参与 G1/G2 选词；学段/课标量级预设扩至 11 档（新增高中必修 2,100 / 选择性必修 3,100 / 选修提高 4,200），全部核心内容 100% 且排除 high/medium 内容标记；再修正 37 个低龄/边界词词性误判（POS_OVERRIDES 最高优先）。上述均为本项目独立撰写或计算，未复制任何官方课标词表、教材目录、单元词表或第三方词典；课标数字仅作量级参考。
-
-补充（v1.38）：G5 核心释义/例句补齐 219 条（core_content_v138.py），核心内容合计 9,511 条，G1–G5 覆盖 100%；8 档原创学段预设全部核心覆盖 100% 且排除 high/medium 内容标记；同一学段内改为按非敏感→level→GAI 由易到难排序；再修正 15 个明显词性误判。上述均为本项目独立撰写或计算，未复制任何官方课标词表、教材目录或第三方词典。
-
-补充（v1.37）：1,010 个短文本补充词（frequency_evidence=supplemental_corpus，zipf 3.46–3.75，medium）默认最低进入 G6；新增 8 档原创可配置学段量级预设（500/800/1,600/1,800/3,000/3,500/4,500/6,000）与 51 条原创核心释义/例句（core_content_v137.py，G1–G4 覆盖 100%）；修正 14 个词性误判。上述均为本项目独立撰写或计算，未复制任何官方课标词表、教材目录或第三方词典。
-
-补充（v1.36）：G1/G2 儿童池扩至 800 并均衡为 G1 400 / G2 400；其中 107 个小学中段 3–4 年级扩展词由本项目独立整理（child_extension_v136.py，原创主题分组，非教材/课标/词典词表），19 个星期/月份词由小写归一化修复纳入；AI 模拟教师预审记录见 reports/v1.18/ai_teacher_review_v136.json（非真人）。
-
-补充（v1.35）：默认词频升级为 Original-Frequency-1.4：15,753 词覆盖率达到 100%（corpus_measured 14,743 / supplemental_corpus 1,010 / morphological_backoff 0 / missing 0）；1,010 个现代补充词来自 53 篇原创现代说明文的计数，zipf 3.46–3.75 为带不确定性的经验贝叶斯收缩估计，多为单次出现，不等同于 2.5 亿 token 级混合总池的实测值。
-
-补充（v1.33）：完全不含第三方音标字符串的 clean-room 词库见 data/cijie_lexicon_clean.tsv（ipa 为空，P 维使用本项目拼写估计）；另已彻底删除 wordfreq 兼容路径，源码不再包含 wordfreq 导入。
-
-补充（v1.52）：新增 100 条原创多义义项（senses_v152.py）与 215 条原创短语/搭配（phrases_v152.py），义项 1,171 / 短语 1,509 / 合计 2,680 条；新增 216 条原创用法易错提示（usage_notes.py、data/cijie_usage_notes.tsv，覆盖 97 个高频词，含中文 L1 负迁移提示与语域标记）；新增 data/cijie_core_provenance.tsv 逐条来源台账（13,907/13,907，字段含来源模块、批次、AI 辅助标记、人工审读状态与许可）；新增 LICENSE-CONTENT.md 明确代码 MIT 与原创内容 CiJie Original Content License 1.0 的分界。上述新增释义、例句、短语与用法提示均为 AI 辅助独立撰写并经规则校验（synthetic=true / human_review=false），未复制任何词典、教材、教辅或第三方题库内容；未使用 wordfreq，未引入任何新的第三方词频/词典/词表；主词库 IPA 仍来自 CMUdict/Misaki 开放许可 + 204 词人工校订（本轮按用户要求暂不追求 IPA 完全自有版权），项目不宣称 IPA 完全从零原创或绝对零法律风险。
-
-二、音标（IPA）列转换来源
-- CMU Pronouncing Dictionary（via eng-to-ipa 构建期转换，来源字段 cmudict_ipa /
-  cmudict_spelling_variant）：BSD 风格许可，须保留下列致谢与声明。
-- Misaki English pronunciation lexicon（Apache-2.0，构建期读取 us_gold/us_silver，
-  原始词典未随包分发；来源字段 misaki_lexicon_ipa）。
-- 本项目原创拼写变体/词缀规则（cijie_morph_ipa / cijie_rule_ipa）。
-- 本项目人工校订标准美式 IPA（cijie_manual_ipa，204 词；见 src/cijie/manual_ipa.py）。
+三、音标（IPA）列来源（v1.62 按用户要求暂不将 IPA 完全自有版权作为阻塞项）
+主词库 IPA 100% 覆盖（15,753/15,753），来源精确计数：
+- cmudict_ipa：14,609 词（CMU Pronouncing Dictionary 经构建期转换，BSD 风格许可）；
+- cmudict_spelling_variant：37 词（由 CMUdict 拼写变体规则映射）；
+- misaki_lexicon_ipa：1,055 词（Misaki English pronunciation lexicon，Apache-2.0，构建期读取
+  us_gold/us_silver，上游词典文件未随包分发）；
+- cijie_manual_ipa：52 词（本项目人工校订标准美式 IPA，见 src/cijie/manual_ipa.py）。
+clean-room 对照库 data/cijie_lexicon_clean.tsv 不含第三方音标字符串，仅用于敏感性对照。
+本项目不宣称 IPA 为完全从零原创，也不宣称绝对零法律风险。
 
 CMUdict notice:
   The CMU Pronouncing Dictionary is Copyright (c) 1998-2007, Carnegie Mellon
@@ -61,88 +56,19 @@ Misaki notice:
   (https://www.apache.org/licenses/LICENSE-2.0). Only converted IPA strings are
   included in the lexicon; the upstream lexicon files are not redistributed.
 
-三、验证用外部效标（仅聚合统计出现在报告中，原始数据未随包分发）
+四、验证用外部效标（仅聚合统计出现在报告中，原始数据未随包分发）
 - Wang & Chen (2020), "Age of acquisition norms for 1,835 English words in
   Chinese learners", Frontiers in Psychology 11:554785,
   DOI 10.3389/fpsyg.2020.554785 — CC BY 4.0. Only aggregate correlation
   statistics are reported.
+- 当前真实效度仍有限：无真实学生数据、无真人教师双评；外部逐词原始表缺失，真实逐词
+  增量效度暂不可计算。AI 模拟教师面板与 AI 模拟审校全部标记 synthetic=true /
+  human_review=false，不能冒充真人研究或外部效度证据。
 
-四、说明
-本文件是工程合规声明，不构成法律意见。商业发布前请保留本 NOTICE 与 LICENSE /
-LICENSE-DOCS.md，并按需完成软著登记、商标检索与律师复核。
-
-五、v1.44 新增内容说明
-v1.44 新增的 463 条原创核心释义/例句与 200 条原创短语/搭配/习语均为独立撰写，
-未使用 wordfreq，也未引入任何新的第三方词频、词典或词表。主词库 IPA 来源与
-许可保持不变（CMUdict / Misaki + 204 词人工校订）；本版本不改变 IPA 许可安排。
-
-六、v1.45 新增内容说明
-v1.45 新增的 405 条原创核心释义/例句与 200 条原创短语/搭配/习语均为独立撰写，
-未使用 wordfreq，也未引入任何新的第三方词频、词典或词表。主词库 IPA 来源与
-许可保持不变（CMUdict / Misaki + 204 词人工校订）；本版本不改变 IPA 许可安排。
-
-七、v1.46 新增内容说明
-v1.46 新增的 385 条原创核心释义/例句与 200 条原创短语/搭配/习语均为独立撰写，
-未使用 wordfreq，也未引入任何新的第三方词频、词典或词表。主词库 IPA 来源与
-许可保持不变（CMUdict / Misaki + 204 词人工校订）；本版本不改变 IPA 许可安排。
-
-八、v1.47 新增内容说明
-v1.47 新增的 670 条原创核心释义/例句、625 条原创多义义项与 140 条原创短语/习语
-均为独立撰写，未使用 wordfreq，也未引入任何新的第三方词频、词典或词表。
-主词库 IPA 来源与许可保持不变（CMUdict / Misaki + 204 词人工校订）；
-本版本不改变 IPA 许可安排。学段缺口与 8-gram 重复度台账仅用于内部质量诊断，
-不构成外部查重或法律意见。
-
-九、v1.48 新增内容说明
-v1.48 新增的 450 条原创核心释义/例句（G6 150 条、G7 300 条）均为独立撰写，
-未使用 wordfreq，也未引入任何新的第三方词频、词典或词表。本版同时改写 20 条
-历史跨条目重复例句，使核心与义项/短语全库精确重复例句归零。主词库 IPA 来源与
-许可保持不变（CMUdict / Misaki + 204 词人工校订）；本版本不改变 IPA 许可安排。
-
-十、v1.49 新增内容说明
-v1.49 新增的 400 条 G7 原创核心释义/例句（A/B/C/D 四组各 100 条）均为独立撰写，
-未使用 wordfreq，也未引入任何新的第三方词频、词典或词表。本版将初中及以上 9 档
-学段累计预设的候选池由 G3–G5 扩展为 G3–G7 并按词频优先选词，属于本项目原创
-学段对齐规则调整，不复制任何官方课标或教材词表。主词库 IPA 来源与许可保持不变
-（CMUdict / Misaki + 204 词人工校订）；本版本不改变 IPA 许可安排。学段探针覆盖
-与 8-gram 重复度台账仅用于内部质量诊断，不构成外部查重或法律意见。
-
-十一、v1.50 新增内容说明
-v1.50 新增的 500 条 G6/G7 高频缺口原创核心释义/例句（G6 250 条、G7 250 条）均为
-独立撰写，未使用 wordfreq，也未引入任何新的第三方词频、词典或词表。新增词条取自
-本项目自建词库中尚未覆盖核心的 G6/G7 词，按自有词频画像从高到低补齐，属于本项目
-原创内容建设，不复制任何官方课标、教材目录或第三方词表。主词库 IPA 来源与许可
-保持不变（CMUdict / Misaki + 204 词人工校订）；本版本不改变 IPA 许可安排。学段
-探针覆盖、词频分层覆盖与 8-gram 重复度台账仅用于内部质量诊断，不构成外部查重
-或法律意见。
-
-十二、v1.51 新增内容说明
-v1.51 新增的 500 条原创核心释义/例句（G6 388 条、G7 112 条）均为独立撰写，
-未使用 wordfreq，也未引入任何新的第三方词频、词典或词表。G6 词条来自本项目
-自建词库中尚未覆盖核心的全部 G6 缺失词，补齐后 G1–G6 六个学段原创核心覆盖
-全部达到 100%；G7 词条从尚未覆盖核心的 G7 词中按自有词频画像 zipf 从高到低
-选取补齐。上述内容属于本项目原创内容建设，不复制任何官方课标、教材目录或
-第三方词表。主词库 IPA 来源与许可保持不变（CMUdict / Misaki + 204 词人工校订）；
-本版本不改变 IPA 许可安排。学段探针覆盖、词频分层覆盖与 8-gram 重复度台账
-仅用于内部质量诊断，不构成外部查重或法律意见。
-
-十三、v1.53 新增内容说明
-v1.53 新增的 302 条用法易错提示（usage_notes_v153.py）、80 条高频多义义项
-（senses_v153.py）与 106 条固定搭配/学术短语（phrases_v153.py）均为本项目独立撰写，
-并经规则校验；义项/短语与用法累计为 1,251 / 1,615 / 518 条。全部新增内容标注
-synthetic=true / human_review=false。本轮未使用 wordfreq，未引入任何新的第三方
-词频、词典、词表或语料；主词库 IPA 来源与许可保持不变（CMUdict / Misaki + 204 词
-人工校订）。高频分层覆盖、重复度与效度报告仅用于内部质量诊断，不构成外部查重、
-官方课标覆盖率或法律意见。
-
-十四、v1.54 新增内容说明
-v1.54 新增的 240 条用法易错提示（usage_notes_v154.py）、80 条高频多义义项
-（senses_v154.py）、100 条学术/固定短语（phrases_v154.py）及其英文例句均为本项目
-独立撰写并经规则校验；义项/短语与用法累计为 1,331 / 1,715 / 758 条（义项+短语
-3,046 条）。全部新增内容标注 synthetic=true / human_review=false。本轮未使用 wordfreq，
-未引入任何新的第三方词频、词典、词表或语料。11 档学段学习包（stage_packs/）由本项目
-原创词库、核心释义/例句、义项/短语与用法提示按原创可配置预设派生，属于本项目原创
-内容的导出，采用同一 CiJie-Original-Content-1.0 许可，不是官方课标词表。主词库 IPA
-来源与许可保持不变（CMUdict / Misaki + 204 词人工校订）；本版本不改变 IPA 许可安排。
-高频分层覆盖、重复度、学段探针与效度报告仅用于内部质量诊断，不构成外部查重、官方
-课标覆盖率或法律意见。
+五、诚实边界与合规提示
+- 本文件是工程合规声明，不构成法律意见；商业发布/出版前请保留本 NOTICE 与 LICENSE /
+  LICENSE-DOCS.md。
+- AI 辅助生成内容的可版权性需结合实际人工编辑、筛选、编排证据与专业律师意见评估；
+  建议后续完成软著登记、商标检索、版权登记与真实用户效度研究。
+- 真实学生数据、真人双评、律师意见、软著/商标登记与 DOI 尚未完成；本项目不宣称
+  绝对零法律风险，也不宣称官方课标覆盖率。

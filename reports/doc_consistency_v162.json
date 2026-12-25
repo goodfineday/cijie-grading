@@ -1,0 +1,227 @@
+{
+  "version": "1.62.0",
+  "checks": [
+    {
+      "name": "version_is_1_62_0",
+      "ok": true,
+      "detail": "package version=1.62.0"
+    },
+    {
+      "name": "readme_v162_current_block",
+      "ok": true,
+      "detail": "README 含 v1.62 当前版本块"
+    },
+    {
+      "name": "readme_v162_block_tokens",
+      "ok": true,
+      "detail": "v1.62 block tokens present"
+    },
+    {
+      "name": "readme_no_overclaims",
+      "ok": true,
+      "detail": "no overclaims in current README"
+    },
+    {
+      "name": "doc_tokens_docs/UPGRADE_NOTES_v1.62.md",
+      "ok": true,
+      "detail": "ok (5061 chars)"
+    },
+    {
+      "name": "doc_tokens_reports/v1.18/RELEASE_REPORT_v1.62.0.md",
+      "ok": true,
+      "detail": "ok (4410 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/ROADMAP.md",
+      "ok": true,
+      "detail": "ok (7101 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/DATA_CARD.md",
+      "ok": true,
+      "detail": "ok (4001 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/MODEL_CARD.md",
+      "ok": true,
+      "detail": "ok (3323 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/SDK_AND_API.md",
+      "ok": true,
+      "detail": "ok (9784 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/LEXICON.md",
+      "ok": true,
+      "detail": "ok (7683 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/GRADE_ALIGNMENT.md",
+      "ok": true,
+      "detail": "ok (5453 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/PROVENANCE.md",
+      "ok": true,
+      "detail": "ok (10480 chars)"
+    },
+    {
+      "name": "doc_tokens_CHANGELOG.md",
+      "ok": true,
+      "detail": "ok (109677 chars)"
+    },
+    {
+      "name": "doc_no_stale_docs/PROVENANCE.md",
+      "ok": true,
+      "detail": "no stale tokens"
+    },
+    {
+      "name": "doc_no_stale_docs/MODEL_CARD.md",
+      "ok": true,
+      "detail": "no stale tokens"
+    },
+    {
+      "name": "doc_no_stale_docs/DATA_CARD.md",
+      "ok": true,
+      "detail": "no stale tokens"
+    },
+    {
+      "name": "doc_no_stale_docs/SDK_AND_API.md",
+      "ok": true,
+      "detail": "no stale tokens"
+    },
+    {
+      "name": "doc_no_stale_README.md",
+      "ok": true,
+      "detail": "no stale tokens"
+    },
+    {
+      "name": "quality_audit_v162",
+      "ok": true,
+      "detail": "version=1.62.0 passed=True"
+    },
+    {
+      "name": "audit_usage_counts",
+      "ok": true,
+      "detail": "notes=1311 words=1079"
+    },
+    {
+      "name": "audit_usage_clean",
+      "ok": true,
+      "detail": "issues=0 dups=0"
+    },
+    {
+      "name": "audit_usage_normalized",
+      "ok": true,
+      "detail": "grade_below=0 pos_bad=0 boundary_bad=0"
+    },
+    {
+      "name": "audit_grade_band",
+      "ok": true,
+      "detail": "bands={'G1': 194, 'G2': 216, 'G3': 514, 'G4': 128, 'G5': 175, 'G6': 56, 'G7': 28}"
+    },
+    {
+      "name": "coverage_sla_met",
+      "ok": true,
+      "detail": "tiers=top_500:500/500, top_1000:998/1000, top_2000:1036/2000, top_3000:1050/3000"
+    },
+    {
+      "name": "audit_provenance_honest",
+      "ok": true,
+      "detail": "origin=cijie_original_synthetic_v1.52-v1.62"
+    },
+    {
+      "name": "ai_review_honest",
+      "ok": true,
+      "detail": "synthetic=True human_review=False failed=0 sample=1311"
+    },
+    {
+      "name": "usage_tsv_counts",
+      "ok": true,
+      "detail": "rows=1311 synced=True"
+    },
+    {
+      "name": "curriculum_alignment_v162",
+      "ok": true,
+      "detail": "ok=True policy=v1.62"
+    },
+    {
+      "name": "probe_coverage_v162",
+      "ok": true,
+      "detail": "probes={'primary': 1.0, 'junior': 0.9935, 'senior': 1.0, 'senior_advanced': 1.0}"
+    },
+    {
+      "name": "project_health_v162",
+      "ok": true,
+      "detail": "version=1.62.0"
+    },
+    {
+      "name": "report_version_content_quality_v162.json",
+      "ok": true,
+      "detail": "version=1.62.0"
+    },
+    {
+      "name": "report_version_validity_evidence_v162.json",
+      "ok": true,
+      "detail": "version=1.62.0"
+    },
+    {
+      "name": "report_version_external_validation_v162.json",
+      "ok": true,
+      "detail": "version=1.62.0"
+    },
+    {
+      "name": "report_version_curriculum_matrix_v162.json",
+      "ok": true,
+      "detail": "version=1.62.0"
+    },
+    {
+      "name": "data_contract_v162",
+      "ok": true,
+      "detail": "counts={'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 15753, 'senses_phrases': 3046, 'word_topics': 6595, 'words_tagged': 6333, 'usage_notes': 1311, 'content_provenance': 15753}"
+    },
+    {
+      "name": "stage_packs_v162",
+      "ok": true,
+      "detail": "version=1.62.0 totals={'presets': 11, 'rows': 31100, 'with_core': 31100, 'with_sense': 7736, 'with_phrase': 5493, 'with_usage': 10123}"
+    },
+    {
+      "name": "notice_synced",
+      "ok": true,
+      "detail": "root == dist_data == package"
+    },
+    {
+      "name": "notice_current",
+      "ok": true,
+      "detail": "NOTICE current tokens"
+    },
+    {
+      "name": "version_in_CITATION.cff",
+      "ok": true,
+      "detail": "CITATION.cff"
+    },
+    {
+      "name": "license_in_CITATION.cff",
+      "ok": true,
+      "detail": "CITATION.cff"
+    },
+    {
+      "name": "version_in_.zenodo.json",
+      "ok": true,
+      "detail": ".zenodo.json"
+    },
+    {
+      "name": "license_in_.zenodo.json",
+      "ok": true,
+      "detail": ".zenodo.json"
+    },
+    {
+      "name": "version_in_pyproject",
+      "ok": true,
+      "detail": "pyproject 1.62.0"
+    }
+  ],
+  "issues": [],
+  "ok": true
+}

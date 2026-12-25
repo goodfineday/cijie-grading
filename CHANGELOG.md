@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.62.0] — 2026-12-25
+
+### 学段预设锚点优先 + 用法易错层全量规范化 + 对外口径收口
+
+- **学段预设重构**：`src/cijie/grade_alignment.py` 新增 `_JUNIOR_MODERN_V162`（11 词）、`_SENIOR_MODERN_V162`（13 词）、9 档 `STAGE_ANCHORS_V162` 锚点池与 CJI 上限；新增 `curriculum_priority_v162`（`zipf + 0.10 base / 0.02 derived / −0.50 inflected/proper/abbreviation + 0.03 academic`），彻底移除旧版 22 话题统一 +0.65、base +0.20、种子 +10。默认 `select_school_preset(..., policy="v1.62")`：锁 G1/G2 → 纳入受 CJI 上限约束锚点 → 剩余席位按优先级补齐；旧逻辑改名 `_select_school_preset_v159` 并通过 `policy="v1.59"` 保留。11 档全部 `selected == target`、核心 100%、中位数严格递增；探针 小学 100% / 初中 99.35% / 高中 100% / 高中进阶 100%（初中唯一缺口 `fear` 因 `content_flag=medium` 按设计排除）。
+- **用法易错层修复**：`usage_notes_v153.py` 修正 `hard/hardly ever` 词性搭配与例句、`spend time doing` 例句；`usage_notes_v154.py` 修正 `Mother's Day` 大小写；`usage_notes_v161_d.py` 修正 `serious + noun` 例句。1,311 条全量重建（`scripts/export_usage_v162.py`）：词性统一为受控简写（art/aux/det/conj/prep/pron/adv/adj/interj/num 等）；`grade_band = max(词头学段, 搭配实词最高学段)`；新学段分布 G1 194 / G2 216 / G3 514 / G4 128 / G5 175 / G6 56 / G7 28。
+- **严格校验与审计**：`usage_notes.py` 新增 `contains_head_word`（屈折、双写辅音、不规则动词表，不含 -ly 派生）、受控词性映射、节日所有格检查、学段带下限检查；`validate_usage_notes()` 0 问题。`scripts/quality_audit_v162.py` 全量 1,311 条 / 1,079 词 → `reports/v1.18/quality_audit_v162.json` `passed=true`；`ai_simulated_review_v162.json` 全量 1,311 条规则审校通过（`synthetic=true / human_review=false`，非真人）。
+- **证据与文档**：刷新 `curriculum_alignment_v162.json`、`content_quality_v162.json`、`validity_evidence_v162.json`、`external_validation_v162.json`、`curriculum_matrix_v162.json`、`project_health_v162.json` 与 `docs/*_v1.62.md`；重写 `docs/LEXICON.md`、`docs/GRADE_ALIGNMENT.md`、`docs/DATA_CARD.md`、`docs/MODEL_CARD.md`、`docs/SDK_AND_API.md`、`README.md`、`CITATION.cff`、`.zenodo.json`、`NOTICE`；新增 `docs/UPGRADE_NOTES_v1.62.md` 与 `scripts/doc_consistency_v162.py`。
+- **数据契约**：重建 `dist_data/cijie-1.62.0/`（8 JSONL + schema + manifest + NOTICE + stage_packs），11 档学习包 31,100 行，含用法 10,123 行。
+- **测试**：新增 `tests/test_v62.py`，全量测试见 `reports/v1.18/RELEASE_REPORT_v1.62.0.md`。
+- **诚实边界**：全部内容 `synthetic=true / human_review=false`；例句中文译文仍为 0 条；没有真实学生数据；真人教师双评、律师复核、软著、商标与 DOI 未完成；IPA 按用户要求暂不追求完全自有版权；11 档为原创可配置预设，不是官方课标词表；不宣称绝对零法律风险。
+
 ## [1.61.0] — 2026-12-25
 
 ### 用法易错层深度补齐：1,311 条 / 1,079 词，高频覆盖 SLA 全部达标

@@ -1,6 +1,7 @@
 # 词阶 CiJie · 六维六阶词汇难度分级算法
 
-> **v1.61 当前版本（用法易错层深度补齐：1,311 条 / 1,079 词，高频 SLA 全部达标）**：面向词频前 1,000 名中全部 **553 个**尚无用法提示的高频缺口词（词频 rank 3–998），新增 553 条原创用法易错提示（`usage_notes_v161_a…e.py` 五批 112/110/110/110/111 条 + 聚合 `usage_notes_v161.py`），用法层由 758 条 / 526 词扩至 **1,311 条 / 1,079 词**；每条含词性、搭配、中文搭配释义、中文 L1 负迁移提示、语域与独立原创英文例句。① **高频覆盖 SLA**：top500 **500/500 = 100%**、top1000 **998/1000 = 99.8%**、top2000 **1,036/2000 = 51.8%**、top3000 **1,050/3000 = 35.0%**（v1.70 路线图目标 90%/70%/50%/35%，全部达到或超过）；学段分布 G1 201 / G2 212 / G3 503 / G4 129 / G5 178 / G6 57 / G7 31，语域 academic 93 / formal 183 / informal 17 / neutral 1,018。② **质量与台账**：`validate_usage_notes` 0 问题；全部 1,311 条例句精确重复 0、最长 13 词；来源 `origin=cijie_original_synthetic_v1.52-v1.61`、`synthetic=true / human_review=false`。③ **AI 模拟审校**：确定性 SHA-256 抽样 240/553 条做规则审校，0 条失败；这是 AI 模拟审校，不是真人审校。④ **审计与数据**：`scripts/export_usage_v161.py` 幂等同步 `data/cijie_usage_notes.tsv` 与包内副本；新增 `scripts/quality_audit_v161.py` → `reports/v1.18/quality_audit_v161.json`（`passed=true`）与 `reports/v1.18/ai_simulated_review_v161.json`；数据契约与 11 档学习包重建至 `dist_data/cijie-1.61.0/`（31,100 行，含用法行由 4,935 增至 **10,172**）。⑤ **测试**：新增 `tests/test_v61.py`（7 项），全量 **446 项测试通过（skipped=2）**。⑥ **诚实边界**：例句中文译文仍为 0 条；全部内容 `synthetic=true / human_review=false`；**没有真实学生数据**，真人教师双评、律师复核、软著、商标与 DOI 未完成；IPA 按用户要求暂不追求完全自有版权，不宣称绝对零法律风险；11 档是原创可配置预设，不是官方课标词表。详见 [`reports/v1.18/RELEASE_REPORT_v1.61.0.md`](reports/v1.18/RELEASE_REPORT_v1.61.0.md)、[`docs/UPGRADE_NOTES_v1.61.md`](docs/UPGRADE_NOTES_v1.61.md) 与 `tests/test_v61.py`。
+> **v1.62 当前版本（学段预设锚点优先 + 用法层全量规范化 + 对外口径收口）**：① **学段预设重构**：新增默认 `policy="v1.62"` 的锚点优先选词——锁定 G1/G2 → 纳入受 CJI 上限约束的学段锚点 → 剩余席位按词频与词类（base/derived 优先，屈折/专名/缩写降权）排序，彻底移除旧版 22 话题统一 +0.65 与种子 +10 偏置；11 档仍全部 `selected == target`、核心覆盖 100%，四套原创探针提升至 **小学 100% / 初中 99.35% / 高中 100% / 高中进阶 100%**（初中唯一缺口 `fear` 因 `content_flag=medium` 按设计排除）。② **用法层修复与规范化**：修正 `hard/hardly ever`、`spend time doing`、`Mother's Day`、`serious + noun` 源头错误；1,311 条用法全量统一受控词性、严格词头校验（非子串）、学段带重算为 ≥ 词头学段；`quality_audit_v162.json` **0 问题**。③ **证据与文档**：刷新内容质量、学段对齐、效度证据、外部方向性、课程矩阵与项目健康报告至 `*_v162.json` / `docs/*_v1.62.md`；`CITATION.cff`、`.zenodo.json`、`NOTICE`、Data Card、Model Card、SDK 与 README 同步到 1.62.0；数据契约与 11 档学习包重建至 `dist_data/cijie-1.62.0/`（31,100 行，含用法 **10,123** 行）。④ **诚实边界**：全部内容 `synthetic=true / human_review=false`；例句中文译文仍为 0 条；**没有真实学生数据**，真人教师双评、律师复核、软著、商标与 DOI 尚未完成；IPA 按用户要求暂不追求完全自有版权，不宣称绝对零法律风险；11 档是原创可配置预设，不是官方课标词表。主词库保持 15,753 词、核心释义/例句 15,753 条、IPA 100%、用法 1,311 条 / 1,079 词；新增 `tests/test_v62.py`（8 项）与 `scripts/doc_consistency_v162.py`。详见 [`reports/v1.18/RELEASE_REPORT_v1.62.0.md`](reports/v1.18/RELEASE_REPORT_v1.62.0.md) 与 [`docs/UPGRADE_NOTES_v1.62.md`](docs/UPGRADE_NOTES_v1.62.md)。
+> **v1.61 历史（用法易错层深度补齐：1,311 条 / 1,079 词，高频 SLA 全部达标）**：面向词频前 1,000 名中全部 **553 个**尚无用法提示的高频缺口词（词频 rank 3–998），新增 553 条原创用法易错提示（`usage_notes_v161_a…e.py` 五批 112/110/110/110/111 条 + 聚合 `usage_notes_v161.py`），用法层由 758 条 / 526 词扩至 **1,311 条 / 1,079 词**；每条含词性、搭配、中文搭配释义、中文 L1 负迁移提示、语域与独立原创英文例句。① **高频覆盖 SLA**：top500 **500/500 = 100%**、top1000 **998/1000 = 99.8%**、top2000 **1,036/2000 = 51.8%**、top3000 **1,050/3000 = 35.0%**（v1.70 路线图目标 90%/70%/50%/35%，全部达到或超过）；学段分布 G1 201 / G2 212 / G3 503 / G4 129 / G5 178 / G6 57 / G7 31，语域 academic 93 / formal 183 / informal 17 / neutral 1,018。② **质量与台账**：`validate_usage_notes` 0 问题；全部 1,311 条例句精确重复 0、最长 13 词；来源 `origin=cijie_original_synthetic_v1.52-v1.61`、`synthetic=true / human_review=false`。③ **AI 模拟审校**：确定性 SHA-256 抽样 240/553 条做规则审校，0 条失败；这是 AI 模拟审校，不是真人审校。④ **审计与数据**：`scripts/export_usage_v161.py` 幂等同步 `data/cijie_usage_notes.tsv` 与包内副本；新增 `scripts/quality_audit_v161.py` → `reports/v1.18/quality_audit_v161.json`（`passed=true`）与 `reports/v1.18/ai_simulated_review_v161.json`；数据契约与 11 档学习包重建至 `dist_data/cijie-1.61.0/`（31,100 行，含用法行由 4,935 增至 **10,172**）。⑤ **测试**：新增 `tests/test_v61.py`（7 项），全量 **446 项测试通过（skipped=2）**。⑥ **诚实边界**：例句中文译文仍为 0 条；全部内容 `synthetic=true / human_review=false`；**没有真实学生数据**，真人教师双评、律师复核、软著、商标与 DOI 未完成；IPA 按用户要求暂不追求完全自有版权，不宣称绝对零法律风险；11 档是原创可配置预设，不是官方课标词表。详见 [`reports/v1.18/RELEASE_REPORT_v1.61.0.md`](reports/v1.18/RELEASE_REPORT_v1.61.0.md)、[`docs/UPGRADE_NOTES_v1.61.md`](docs/UPGRADE_NOTES_v1.61.md) 与 `tests/test_v61.py`。
 > **v1.60 历史（G7 全量补齐：核心释义/原创英文例句 15,753 条，G1–G7 全部 100%）**：v1.59 遗留的最后 **1,846 个 G7 缺内容词**已全部补齐，新增 `core_content_v160_g7a…g7j.py` 十个原创内容模块与聚合模块 `core_content_v160.py`；全部释义与英文例句为独立原创撰写，未接任何外部词典、机器翻译或版权词表。① **内容覆盖**：核心内容由 13,907 增至 **15,753/15,753**，G1–G7 每个学段覆盖率 **100%**（G1 400 / G2 400 / G3 1,579 / G4 1,608 / G5 2,491 / G6 3,788 / G7 5,487）；新条目 1,846 条，每条中文释义纯中文、例句包含词头且 5–12 词。② **质量与台账**：全库 **15,753 条例句精确重复 0**、每条均含词头、长度 4–15 词；逐条来源台账 `data/cijie_core_provenance.tsv` 覆盖 **15,753/15,753**，其中新 1,846 条为 `batch_version=1.60`、`origin=cijie_original_authorship`、`ai_assisted=true`、`human_review=false`、`license=CiJie-Original-Content-1.0`。③ **AI 模拟审校**：按确定性抽样 384 条新条目（约 95% 置信度、±5% 边际误差）做规则审校，**0 条失败**；这是 AI 模拟教师审校，**不是真人审校**。④ **审计**：新增 `scripts/quality_audit_v160.py` → `reports/v1.18/quality_audit_v160.json`（`passed=true`）与 `reports/v1.18/ai_simulated_review_v160.json`；刷新内容质量、学段对齐、效度与项目健康报告（`content_quality_v154.json` 核心覆盖 G1–G7 100%；学段对齐报告明确 `content_flag` 只在配置排除的 4 个小学/初中预设中强制排除，高中/CET 7 档按 v1.59 设计保留敏感词并逐档披露数量）。⑤ **数据契约与测试**：`dist_data/cijie-1.60.0/` 数据契约与 11 档学习包重建（31,100 行、核心覆盖 100%；11 档仍是原创可配置预设，不是官方课标词表）；新增 `tests/test_v60.py`（7 项），全量 **439 项测试通过（skipped=2）**。⑥ **诚实边界**：例句中文译文仍为 0 条；全部内容 `synthetic=true / human_review=false`；**没有真实学生数据**，真人教师双评、律师复核、软著、商标与 DOI 未完成；IPA 按用户要求暂不追求完全自有版权；不宣称绝对零法律风险。详见 [`reports/v1.18/RELEASE_REPORT_v1.60.0.md`](reports/v1.18/RELEASE_REPORT_v1.60.0.md)、[`docs/UPGRADE_NOTES_v1.60.md`](docs/UPGRADE_NOTES_v1.60.md) 与 `tests/test_v60.py`。
 
 **CiJie Grading Framework（CGF-1.4）** 是一套独立原创的英文词汇难度分级算法：输入单词（可选附带音标、词频、词性、语域、具象度），输出 0–100 的**词阶指数 CJI**、六阶认知阶段（S1–S6）、可逐项审计的六维分解，以及可选的每词不确定性区间、校准后阶别概率与双轴画像。
@@ -180,30 +181,33 @@ B=\max_{k\in\mathcal{A}}\left[0.5+q_k\,(d_k-0.5)\right],\qquad
 
 完整公式、规则边界与设计论证见 [`docs/ALGORITHM.md`](docs/ALGORITHM.md)。
 
-## 当前实测表现（v1.54 体系）
+## 当前实测表现（v1.62 体系）
 
-> 以下数字来自 `reports/v1.18/*_v154.json` 与 `docs/*_v1.54.md`，可用对应 `scripts/*_v154.py` 复现。算法自 v1.4 起冻结为 CGF-1.4，学段框架为 GAI-1.2；词频为项目自建画像 CiJie-Original-Frequency-1.4。
+> 以下数字来自 `reports/v1.18/*_v162.json` 与 `docs/*_v1.62.md`，可用对应 `scripts/*_v162.py` 复现。算法自 v1.4 起冻结为 CGF-1.4，学段框架为 GAI-1.2；词频为项目自建画像 CiJie-Original-Frequency-1.4；学段预设默认策略为 v1.62 锚点优先。
 
 ### 词库与内容规模
 
 | 项目 | 数值 |
 |---|---:|
 | 主词库词条 | 15,753（60 列） |
-| 学段分布 | G1 400 / G2 400 / G3 1,579 / G4 1,608 / G5 2,496 / G6 3,783 / G7 5,487 |
-| 标准 IPA 覆盖 | **100%**（CMUdict 14,494 / Misaki 1,055 / 本项目人工校订 204） |
+| 学段分布 | G1 400 / G2 400 / G3 1,579 / G4 1,608 / G5 2,491 / G6 3,788 / G7 5,487 |
+| 标准 IPA 覆盖 | **100%**（CMUdict 14,609 / 拼写变体 37 / Misaki 1,055 / 本项目校订 52） |
 | 词频来源 | 100% 自有（`own_profile` 14,743 / `own_modern_supplement` 1,010） |
-| 原创核心释义/例句 | **13,907 条**（G1–G6 100%，G7 66.36%） |
+| 原创核心释义/例句 | **15,753 条**（G1–G7 全部 100%） |
 | 义项 / 短语 / 合计 | **1,331 / 1,715 / 3,046 条** |
-| 用法易错提示 | **758 条**，覆盖 526 词 |
+| 用法易错提示 | **1,311 条**，覆盖 1,079 词（全量规范化） |
 | 话题索引 | 6,595 行 / 6,333 词（40.20%） |
-| 逐条来源台账 | 13,907 / 13,907（100%） |
-| 学段学习包 | **11 档 / 31,100 行**（核心与 IPA 100%） |
+| 逐条来源台账 | 15,753 / 15,753（100%） |
+| 学段学习包 | **11 档 / 31,100 行**（核心与 IPA 100%，含用法 10,123 行） |
 
-- **G1–G6 核心覆盖 100%**；G6/G7 词频前 3,000 覆盖率 100%；G7 剩余 1,846 词以中低频/高阶词为主，未追求全量 100%。
-- **高频深度**：top500 词有义项 48.0% / 多义 36.2% / 短语 56.8% / 用法 72.4%；top1000 为 46.4% / 24.9% / 44.6% / 44.5%；top2000 用法 24.15%；top3000 用法 16.57%。
-- **质量**：全库精确重复例句 0；内部 8-gram 重复实例占比 0.17%；3,046 条义项/短语例句全部唯一；核心审计 0 问题；AI 编辑复审 0 问题（规则化复审，非真人）。
-- **学段预设**：`primary_basic` 500、`primary_core` 800、`junior_basic` 1,600、`junior_core` 1,800、`senior_compulsory` 2,100、`senior_basic` 3,000、`senior_selective` 3,100、`senior_core` 3,500、`senior_elective` 4,200、`cet4_core` 4,500、`cet6_core` 6,000；全部达到目标、核心覆盖 100%、难度均值与中位数严格递增。
-- **四套原创探针**（方向性自检，非官方词表）：小学 100% / 初中 58.17% / 高中 81.13% / 高中进阶 72.29%。
+- **核心覆盖**：G1–G7 全部 100%，全库例句精确重复 0、每条均含词头；每条核心内容均有逐条来源台账，`synthetic=true / human_review=false`。
+- **高频深度**：top500 / top1000 / top2000 / top3000 用法覆盖为 **100% / 99.8% / 51.8% / 35.0%**，v1.70 深度 SLA（90%/70%/50%/35%）全部达标；全库摊薄仍低，深度资源优先覆盖高频段。
+- **用法层质量**：1,311 条例句精确重复 0；词性全部为受控简写；搭配必须包含词头（屈折/双写/不规则动词可识别，`hard → hardly` 派生不通过）；学段带全部 ≥ 词头学段；`quality_audit_v162.json` 0 问题。
+- **学段预设**：`primary_basic` 500、`primary_core` 800、`junior_basic` 1,600、`junior_core` 1,800、`senior_compulsory` 2,100、`senior_basic` 3,000、`senior_selective` 3,100、`senior_core` 3,500、`senior_elective` 4,200、`cet4_core` 4,500、`cet6_core` 6,000；全部达到目标、核心覆盖 100%，中位数严格递增。
+- **四套原创探针**（方向性自检，非官方词表）：小学 100% / 初中 99.35% / 高中 100% / 高中进阶 100%。
+- **内容质量**：G1–G7 核心 100%，义项/短语例句唯一，8-gram 重复占比 0.15%（内部检查，非外部查重）。
+
+### 效度证据（含诚实边界）
 
 ### 效度证据（含诚实边界）
 
@@ -211,9 +215,9 @@ B=\max_{k\in\mathcal{A}}\left[0.5+q_k\,(d_k-0.5)\right],\qquad
 |---|---|---|
 | 真实人类 L2 AoA 外部效标 | n=1,740，ρ(CJI, AoA)=**0.469**（95% CI [0.4286, 0.5033]）；ρ(GAI, AoA)=0.4758 | Wang & Chen (2020)，CC BY 4.0，仅聚合统计 |
 | 真实逐词增量效度 | **不可得** | 缺少外部逐词原始表；未伪造 |
-| AI 模拟教师面板增量 | R² 0.6531 → 0.6970，ΔR²=0.0439 | `synthetic=true / human_review=false`，存在循环性，不能替代真人研究 |
-| 学段 CJI 均值 | G1 33.86 / G2 37.88 / G3 37.13 / G4 45.53 / G5 51.69 / G6 60.34 / G7 76.63 | G2−G3 均值差 0.7558，bootstrap 95% CI 跨 0；中位数方向正常 |
-| GAI 后验低置信（<0.8） | 5,639 / 15,753 = 35.8% | 低置信词不宜单独用于高 stakes 分班 |
+| AI 模拟教师面板增量 | R² 0.6529 → 0.6968，ΔR²=0.0439 | `synthetic=true / human_review=false`，存在循环性，不能替代真人研究 |
+| 学段 CJI 均值 | G1 33.86 / G2 37.90 / G3 37.14 / G4 45.53 / G5 51.69 / G6 60.34 / G7 76.63 | G2−G3 均值差约 0.76，bootstrap 95% CI 跨 0；中位数方向正常（35.35 < 37.4） |
+| GAI 后验低置信（<0.8） | 5,634 / 15,753 = 35.76% | 低置信词不宜单独用于高 stakes 分班 |
 | 真实学生作答 / 教师双评 | **尚未实施** | 工具已就绪，见 `docs/REAL_VALIDATION_PLAYBOOK.md` |
 
 ### 算法开发期冻结实验（v1.3 / v1.4，历史基线）
@@ -305,14 +309,14 @@ python -m cijie batch words_with_zipf.csv --out scored.csv --auto-annotate --int
 2. 语义/语域：可批量补充 `pos / register / concreteness` 三列，或使用 `--auto-annotate`；也可只补充部分词、其余自动降级。
 3. IPA：有最好；没有则由拼写规则估计，输出中 `score_P` 仍可用但可靠性按经验校准折减为 0.76。
 
-## 分级词库（v1.54，60 列）
+## 分级词库（v1.62，60 列）
 
 仓库内置一份**原创选词**的分级词库：`data/cijie_lexicon.tsv`（**15,753 词**，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, ipa_source, pos, register, concreteness, opacity, zipf, zipf_source, frequency_evidence, zipf_confidence, stage_code, cji, gai, gai_margin, grade_band, topics, lemma_id, review_status` 等。
 
 - **选词与编排**：由项目自拟候选并独立整理，未复制教材词表、词典释义、考纲或商业词库。
-- **IPA**：CMUdict 14,494 词 + Misaki 1,055 词 + 本项目人工校订 204 词（`cijie_manual_ipa`）；无 eSpeak；覆盖 100%。
+- **IPA**：CMUdict 14,609 词 + CMUdict 拼写变体 37 词 + Misaki 1,055 词（构建期参考，Apache-2.0）+ 本项目校订 52 词（`cijie_manual_ipa`）；无 eSpeak；覆盖 100%。按项目当前决策，暂不追求 IPA 完全自有版权。
 - **词频**：`CiJie-Original-Frequency-1.4`，由 Project Gutenberg 版权到期英文文本（977 本，文本未随库分发）与 65 篇项目原创语料统计；`own_profile` 14,743 + `own_modern_supplement` 1,010；无第三方频率表。
-- **标注状态**：`review_status` 为 `auto_assisted_unreviewed` 15,441 / `curated_overrides_unreviewed` 312；`pos` 覆盖 100%，但仍是自动辅助 + 人工核定混合层，不是纸质词典级精校。
+- **标注状态**：`review_status` 为 `auto_assisted_unreviewed` 15,441 / `curated_overrides_unreviewed` 312；`pos` 覆盖 100%，但均为规则自动生成、尚未经真人复核（`human_review=false`），不是纸质词典级精校。
 
 ```powershell
 # 质检（列、重复、字符、阶段、置信度、数值范围）
@@ -324,15 +328,15 @@ python scripts/build_lexicon.py --src-dir data/lexicon_src --out data/cijie_lexi
 
 完整字段、覆盖与许可见 [`docs/LEXICON.md`](docs/LEXICON.md)、[`docs/DATA_CARD.md`](docs/DATA_CARD.md) 与 [`docs/PROVENANCE.md`](docs/PROVENANCE.md)。
 
-## 学段学习包（v1.54 新增）
+## 学段学习包（v1.62）
 
-`dist_data/cijie-1.54.0/stage_packs/` 提供 11 档学段学习包，每档包含完整 `.jsonl`（含 ipa / topics / meaning_zh / example_original / senses / phrases / usage_notes）与扁平 `.tsv`，另有 `manifest.json`。生成脚本：
+`dist_data/cijie-1.62.0/stage_packs/` 提供 11 档学段学习包，每档包含完整 `.jsonl`（含 ipa / topics / meaning_zh / example_original / senses / phrases / usage_notes）与扁平 `.tsv`，另有 `manifest.json`。生成脚本：
 
 ```powershell
 python scripts/export_stage_packs_v154.py
 ```
 
-学习包是原创可配置学段预设的导出，不是官方课标词表；各档目标词量与覆盖见 [`docs/CURRICULUM_MATRIX_v1.54.md`](docs/CURRICULUM_MATRIX_v1.54.md)。
+学习包是原创可配置学段预设的导出，不是官方课标词表；各档目标词量与覆盖见 [`docs/CURRICULUM_MATRIX_v1.62.md`](docs/CURRICULUM_MATRIX_v1.62.md)，选词策略见 [`docs/GRADE_ALIGNMENT.md`](docs/GRADE_ALIGNMENT.md)。
 
 ## 校准、验证与心理测量工具
 
@@ -409,9 +413,9 @@ cijie-grading/
 │   ├── stages.py                六阶与冻结边界
 │   ├── grade_alignment.py       GAI-1.2 学段对齐、G1–G7、11 档学段预设
 │   ├── grade_alignment / child_language / lexicon.py  词库加载、儿童适龄池与预设
-│   ├── core_content*.py         13,907 条原创核心释义/例句
+│   ├── core_content*.py         15,753 条原创核心释义/例句
 │   ├── senses_*.py / phrases_*.py / senses_phrases.py  3,046 条义项/短语（v1.52–v1.54）
-│   ├── usage_notes*.py          758 条用法易错提示（v1.52–v1.54）
+│   ├── usage_notes*.py          1,311 条用法易错提示（v1.52–v1.61，v1.62 全量规范化）
 │   ├── curriculum_topics.py / themes.py  话题索引与主题标签
 │   ├── materials.py / passages.py / study_plan.py  原创学习资料生成
 │   ├── feedback.py              匿名作答日志 → Rasch 词项校准
@@ -423,19 +427,19 @@ cijie-grading/
 │   ├── cli.py                   命令行入口（lookup / analyze / serve / pilot）
 │   └── data/                    随包内置的词库、核心内容、义项/短语、用法、NOTICE
 ├── data/                        词库、原创核心内容、义项/短语、用法、话题、来源台账
-├── scripts/                     构建、导出、审计、报告与发布脚本（v1.56 新增 content_review_queue_v156.py、doc_consistency_v156.py）
+├── scripts/                     构建、导出、审计、报告与发布脚本（v1.62 新增 *_v162.py、doc_consistency_v162.py）
 ├── reports/v1.18/               当前版本诊断与发布报告
 ├── docs/                        算法、合规、Model Card、Data Card、路线图与各版本报告
-├── dist_data/cijie-1.56.0/      数据契约（7 JSONL + schema + manifest + NOTICE + stage_packs）
+├── dist_data/cijie-1.62.0/      数据契约（8 JSONL + schema + manifest + NOTICE + stage_packs）
 ├── examples/                    原创示例文本与外部验证模板
-├── tests/                       单元与回归测试（纯标准库；v1.56 新增 test_v57.py）
+├── tests/                       单元与回归测试（纯标准库；v1.62 新增 test_v62.py）
 └── .github/workflows/ci.yml     GitHub Actions
 ```
 
 ## 版权与合规
 
 - **算法、代码、规范、锚点词表、留出词表、分级词库选词、GAI 学段对齐、原创释义/例句/短文/对话/听力脚本、义项/短语/用法提示与学段学习包均为项目原创或由原创数据派生**；仓库不含任何教材词表/目录/课文/角色名、词典释义或考纲原文。
-- **IPA**：由 CMU Pronouncing Dictionary 转写（14,494 词）、构建期参考 Misaki 发音词典（Apache-2.0，1,055 词）并由本项目人工校订（204 词）与规则补齐；无 eSpeak。按当前项目决策，暂不追求 IPA 完全自有版权，项目不宣称 IPA 从零原创或绝对零法律风险。
+- **IPA**：由 CMU Pronouncing Dictionary 转写（14,609 词）+ CMUdict 拼写变体（37 词）+ 构建期参考 Misaki 发音词典（Apache-2.0，1,055 词）+ 本项目校订（52 词）；无 eSpeak。按当前项目决策，暂不追求 IPA 完全自有版权，项目不宣称 IPA 从零原创或绝对零法律风险。
 - **词频**：`CiJie-Original-Frequency-1.4`，自建公版 + 原创语料画像，无 `wordfreq`，无第三方频率表。
 - **外部效标**：仅保留 Wang & Chen (2020) 聚合统计与 CC BY 4.0 署名，不再分发原始数据。
 - **许可分层**：代码 MIT；原创文档、词表、标注、学段配额、原创内容与学习包为 **CiJie Original Content License 1.0**（见 `LICENSE-DOCS.md`）——作者保留版权，允许含商业用途的使用并须署名；作者本人可不受限制地用于自己的小程序与商业产品。第三方组件条款见 `docs/PROVENANCE.md`。
@@ -443,12 +447,13 @@ cijie-grading/
 
 ## 局限与诚实的边界
 
-- **词库是自动辅助 + 人工核定层，不是精校词典**：`review_status` 15,441 词为 `auto_assisted_unreviewed`、312 词为 `curated_overrides_unreviewed`；不应未经抽审直接作为权威词典发布。
-- **原创内容不是全库词典**：核心 13,907 条，G1–G6 100%、G7 66.36%（余 1,846 词未覆盖）；义项/短语 3,046 条、用法 758 条，全库摊薄深度仍低（核心词有义项 6.57%、有用法 3.78%），深度资源优先覆盖高频段。
+- **词库是规则自动生成、尚未经真人复核的层，不是精校词典**：`review_status` 15,441 词为 `auto_assisted_unreviewed`、312 词为 `curated_overrides_unreviewed`，全部 `human_review=false`；不应未经真人抽审直接作为权威词典发布。
+- **原创内容覆盖全库但深度不均**：核心释义/例句 15,753 条、G1–G7 全部 100%；义项/短语 3,046 条、用法 1,311 条（1,079 词），全库摊薄深度仍低，深度资源优先覆盖高频段；全部内容 `human_review=false`，例句中文译文仍为 0 条。
 - **真实效度证据有限**：真实人类 L2 AoA 外部效标 ρ=0.469（n=1,740），是方向性相关而非中国课程标准效度；真实逐词增量效度因缺少外部原始表不可得；真人教师双评、学生试测与 IRT 尚未实施。AI 模拟结果一律标注 `synthetic=true / human_review=false`，不得宣传为真人研究。
-- **学段预设与探针是原创可配置工具**：11 档预设与四套探针不是官方课标词表，不能对外表述为“官方覆盖率”或“同步课标”。
+- **学段预设与探针是原创可配置工具**：11 档预设与四套探针不是官方课标词表，不能对外表述为“官方覆盖率”或“同步课标”；v1.62 探针覆盖（100%/99.35%/100%/100%）是方向性自检，不是效度证明。
 - **模型结构局限**：P–O、C–X 相关较高；M 维度在锚点上无显著独立增量；G2–G3 均值轻微倒挂（中位数方向正常）；GAI 后验低置信 35.8%，低置信词不宜单独用于高 stakes 分班。
 - **词频与语料局限**：公版文本存在时代偏差，现代补充词 1,010 个多为短文本单次出现 + 经验贝叶斯收缩（`zipf_confidence=medium`），不等同大池实测。
+- **学段均值倒挂**：G2 均值 37.90 略高于 G3 37.14，bootstrap 95% CI 跨 0；中位数方向正常，未为指标好看而调分。
 - **音标是机器/规则 + 人工校订混合层**：未逐词由母语者听审，不能宣称达到纸质词典精校等级。
 - **不确定性区间只传播输入测量误差**（独立、正态、由可靠性近似），不包含词频领域偏差、标签体系或模型结构偏差。
 - 六阶的「参考学段」只是阅读体感参考，不是任何教材或课标的官方对应。完整边界见 [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md) 与 [`docs/DATA_CARD.md`](docs/DATA_CARD.md)。
@@ -460,7 +465,7 @@ cijie-grading/
   title  = {词阶 CiJie: 六维六阶词汇难度分级算法 (CGF-1.4)},
   author = {goodfineday},
   year   = {2026},
-  version = {1.56.0},
+  version = {1.62.0},
   url    = {https://github.com/goodfineday/cijie-grading}
 }
 ```

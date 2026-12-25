@@ -1,0 +1,27 @@
+{
+  "version": "1.62.0",
+  "kind": "ai_simulated_teacher_review",
+  "reviewer": "AI self-review with deterministic rubric (simulated teacher; not a human)",
+  "synthetic": true,
+  "human_review": false,
+  "population": 1311,
+  "sample_size": 1311,
+  "sampling": "full population (all 1,311 usage notes), deterministic rubric",
+  "rubric": [
+    "搭配按词边界包含词头",
+    "中文搭配释义含汉字",
+    "中文 L1 负迁移提示含汉字",
+    "grade_band 不低于词头学段",
+    "词性为受控简写",
+    "例句包含词头或常见屈折",
+    "例句首字母大写且以句末标点结尾",
+    "例句 4–20 词",
+    "无占位符或网址",
+    "语域合法",
+    "节日专名大小写一致"
+  ],
+  "passed": 1311,
+  "failed": 0,
+  "failures": [],
+  "note": "仅为 AI 模拟规则审校，不替代真人教师逐条审读；不构成外部效度或法律意见。"
+}

@@ -20,7 +20,7 @@ from cijie.usage_notes_v154 import USAGE_V154_ROWS
 
 class TestV55(unittest.TestCase):
     def test_version_and_modules(self):
-        self.assertEqual(__version__, "1.61.0")
+        self.assertEqual(__version__, "1.62.0")
         self.assertEqual(len(SENSE_V154_ENTRIES), 80)
         self.assertEqual(len(PHRASE_V154_ENTRIES), 100)
         self.assertEqual(len(USAGE_V154_ROWS), 240)
@@ -44,7 +44,7 @@ class TestV55(unittest.TestCase):
         self.assertEqual(kept, 240)
         self.assertTrue(USAGE_PROVENANCE["synthetic"])
         self.assertFalse(USAGE_PROVENANCE["human_review"])
-        self.assertIn("v1.52-v1.61", USAGE_PROVENANCE["origin"])
+        self.assertIn("v1.52-v1.62", USAGE_PROVENANCE["origin"])
         self.assertEqual(USAGE_PROVENANCE["license"], "CiJie-Original-Content-1.0")
 
     def test_usage_grade_balance(self):
@@ -52,8 +52,8 @@ class TestV55(unittest.TestCase):
         self.assertEqual(summary["usage_notes"], 1311)
         self.assertEqual(summary["words_covered"], 1079)
         bands = summary["by_grade_band"]
-        self.assertEqual(bands, {"G1": 201, "G2": 212, "G3": 503, "G4": 129, "G5": 178, "G6": 57, "G7": 31})
-        self.assertEqual(sum(bands[g] for g in ("G4", "G5", "G6", "G7")), 395)
+        self.assertEqual(bands, {"G1": 194, "G2": 216, "G3": 514, "G4": 128, "G5": 175, "G6": 56, "G7": 28})
+        self.assertEqual(sum(bands[g] for g in ("G4", "G5", "G6", "G7")), 387)
         self.assertGreaterEqual(summary["by_register"].get("academic", 0), 60)
 
     def test_usage_tsv_sync(self):
@@ -76,9 +76,9 @@ class TestV55(unittest.TestCase):
         self.assertGreaterEqual(tiers["top_500"]["multiple_senses"], 0.35)
 
     def test_data_contract_v154(self):
-        out = ROOT / "dist_data" / "cijie-1.61.0"
+        out = ROOT / "dist_data" / "cijie-1.62.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.61.0")
+        self.assertEqual(manifest["lexicon_version"], "1.62.0")
         self.assertEqual(manifest["counts"]["senses_phrases"], 3046)
         self.assertEqual(manifest["counts"]["usage_notes"], 1311)
         self.assertEqual(manifest["counts"]["content_provenance"], 15753)
@@ -90,12 +90,12 @@ class TestV55(unittest.TestCase):
         self.assertEqual(len(usage), 1311)
 
     def test_stage_packs(self):
-        root = ROOT / "dist_data" / "cijie-1.61.0" / "stage_packs"
+        root = ROOT / "dist_data" / "cijie-1.62.0" / "stage_packs"
         manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["version"], "1.61.0")
+        self.assertEqual(manifest["version"], "1.62.0")
         self.assertEqual(manifest["totals"], {
             "presets": 11, "rows": 31100, "with_core": 31100,
-            "with_sense": 7556, "with_phrase": 5319, "with_usage": 10172,
+            "with_sense": 7736, "with_phrase": 5493, "with_usage": 10123,
         })
         self.assertEqual(len(manifest["presets"]), 11)
         for preset, cfg in manifest["presets"].items():

@@ -140,7 +140,7 @@ myself|pronoun|by myself|独自地|by myself 表示独自，不表示“我自�
 himself|pronoun|by himself|独自地|by himself 表示独自，反身代词不能作主语|neutral|He cleaned the room by himself.
 themselves|pronoun|by themselves|独自地|by themselves 表示他们自己，注意与 themselves 拼写|neutral|They finished the project by themselves.
 whom|pronoun|to whom|介词后指人用 whom|介词后指人用 whom，不用 who，不说 to who|formal|The teacher to whom I spoke was very kind.
-time|noun|spend time doing|花时间做某事|spend time doing 用 doing，不说 spend time to read|neutral|She spends an hour reading every evening.
+time|noun|spend time doing|花时间做某事|spend time doing 用 doing，不说 spend time to read|neutral|She spends her time reading every evening.
 time|noun|it is time to do|该做某事了|It is time to do，不说 It is time go|neutral|It is time to go to bed.
 man|noun|a man of few words|沉默寡言的人|a man of few words 中 words 用复数|formal|Our new teacher is a man of few words.
 well|adverb|as well as|也；和|as well as 连接并列成分，谓语与前面主语一致|neutral|He plays basketball as well as football.
@@ -240,7 +240,7 @@ air|noun|by air|乘飞机|by air 表示乘飞机，不用 by the air|neutral|We 
 air|noun|in the air|在空中|in the air 表示在空中，也可表示“弥漫着”|neutral|I can smell rain in the air.
 large|adjective|a large number of|大量|a large number of 修饰可数复数，谓语用复数|neutral|A large number of people came to the concert.
 hard|adverb|work hard|努力工作|work hard 中 hard 是副词，hardly 表示几乎不|neutral|The students work hard to improve their grades.
-hard|adverb|hardly ever|几乎从不|hardly 表示几乎不，不与 hard 混用|neutral|He hardly ever watches TV on weekdays.
+hard|adjective|hard to do|很难做|hard to do 中 hard 是形容词，后接动词原形|neutral|This question is hard to answer.
 word|noun|in other words|换句话说|in other words 表示换句话说，words 用复数|neutral|In other words, you disagree with the plan.
 word|noun|keep one's word|遵守诺言|keep one's word 中 word 用单数，one's 随主语变化|neutral|She always keeps her word.
 care|verb|care about|关心|care about 表示关心，care for 表示照顾|neutral|Young people care about the environment.
