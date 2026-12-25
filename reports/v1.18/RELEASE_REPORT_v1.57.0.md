@@ -102,7 +102,11 @@ python -m build --wheel --sdist
 
 ## 七、发布记录
 
-- 待发布后回填 GitHub commit / tag / release ID 与资产上传状态。
+- GitHub 主分支提交：`a92140cef3c82bede8365272a9374940d0800248`（与本地提交 `d41ad39cdae0075de8cb328c9f00883555e9414e` 同 tree `5e8edb210fb52d5f729965ed78e28f8e6e42ef08`）
+- 标签：`v1.57.0`（标签对象 `5fae3abfd7b2b3afc23917cc04c5f1e288956ac7`）
+- GitHub Release：`https://github.com/goodfineday/cijie-grading/releases/tag/v1.57.0`（release id `497250233`）
+- 资产上传状态（API 回读核验）：`cijie_grading-1.57.0-py3-none-any.whl` 3,372,286 字节 / `uploaded`；`cijie_grading-1.57.0.tar.gz` 3,303,452 字节 / `uploaded`；`cijie-1.57.0-data-contract.zip` 10,365,448 字节 / `uploaded`；`cijie-1.57.0-stage-packs.zip` 4,613,465 字节 / `uploaded`。
+- 说明：本机 `git fetch` 访问 `github.com:443` 不稳定，发布通过 GitHub REST API 完成；本地提交哈希与远端不同但 tree 一致。发布后 CI 结果尚待 GitHub Actions 运行完成，不在本报告中预先宣称通过。
 
 ## 八、诚实边界
 
