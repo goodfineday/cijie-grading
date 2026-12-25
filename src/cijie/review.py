@@ -178,9 +178,17 @@ def validate_state(state: Mapping[str, Any]) -> Dict[str, Any]:
         expected_accuracy = correct / max(1, attempts)
         if attempts > 0 and abs(accuracy - expected_accuracy) > 0.02:
             raise ValueError(f"词卡 {key!r} 的 accuracy 与 correct/attempts 不一致")
+        parsed_dates: Dict[str, Optional[date]] = {}
         for field_name in ("last_reviewed", "next_due", "first_seen"):
-            if str(card.get(field_name, "")).strip():
-                _as_date(card[field_name])
+            raw_date = str(card.get(field_name, "")).strip()
+            parsed_dates[field_name] = _as_date(raw_date) if raw_date else None
+        fs, lr, nd = parsed_dates["first_seen"], parsed_dates["last_reviewed"], parsed_dates["next_due"]
+        if fs and lr and lr < fs:
+            raise ValueError(f"词卡 {key!r} 的 last_reviewed 不能早于 first_seen")
+        if lr and nd and nd < lr:
+            raise ValueError(f"词卡 {key!r} 的 next_due 不能早于 last_reviewed")
+        if fs and nd and nd < fs:
+            raise ValueError(f"词卡 {key!r} 的 next_due 不能早于 first_seen")
         card["word"] = card_word
         card["stage"] = stage
         card["attempts"] = attempts
@@ -211,9 +219,21 @@ def validate_state(state: Mapping[str, Any]) -> Dict[str, Any]:
             "word": word,
             "correct": correct_val,
             "error_type": "" if correct_val else normalize_error_type(entry.get("error_type")),
+            **({"attempt_id": str(entry.get("attempt_id", "") or "").strip()} if str(entry.get("attempt_id", "") or "").strip() else {}),
         })
     created = _iso(_as_date(state.get("created_at"))) if str(state.get("created_at", "")).strip() else _iso(date.today())
     updated = _iso(_as_date(state.get("updated_at"))) if str(state.get("updated_at", "")).strip() else created
+    if updated < created:
+        raise ValueError("学习者状态的 updated_at 不能早于 created_at")
+    for h in history:
+        if h["date"] < created:
+            raise ValueError(f"历史记录的日期 {h['date']} 不能早于 created_at")
+        if h["date"] > updated:
+            raise ValueError(f"历史记录的日期 {h['date']} 不能晚于 updated_at")
+    for word, card in cards.items():
+        lr = str(card.get("last_reviewed", "")).strip()
+        if lr and lr > updated:
+            raise ValueError(f"词卡 {word!r} 的 last_reviewed 不能晚于 updated_at")
     return {
         "schema": REVIEW_SCHEMA,
         "version": __version__,
@@ -324,7 +344,9 @@ def _schedule(card: Dict[str, Any], correct: bool, day: date, error_type: str) -
         card["stage"] = max(0, stage - 2)
         card["last_error_type"] = error_type if error_type in ERROR_TYPES else "other"
     card["accuracy"] = round(card["correct"] / max(1, card["attempts"]), 4)
-    interval = STAGE_INTERVALS[int(card["stage"])]
+    # v1.59：答错无论此前处于哪个阶段，下次一律次日重来；不再套用降级后阶段的
+    # 3/7/14 天间隔（那会让高阶段答错反而更晚复习）。
+    interval = STAGE_INTERVALS[int(card["stage"])] if correct else 1
     card["last_reviewed"] = _iso(day)
     card["next_due"] = _iso(day + timedelta(days=interval))
     return card
@@ -338,6 +360,7 @@ def apply_responses(
 ) -> Dict[str, Any]:
     """把作答记录按日期稳定排序后合并进学习者状态；返回 ``{state, summary}``。
 
+    v1.59 起：答错一律次日重来；可选 ``attempt_id`` 支持同日多次练习。
     v1.58 起：
     - 乱序 CSV 先按 (date, 原始顺序) 稳定排序，避免旧日期把新阶段回滚；
     - 同一 (date, word) 重复且内容一致时跳过（幂等）；内容冲突时报错；
@@ -353,7 +376,7 @@ def apply_responses(
     cards = {str(k): dict(v) for k, v in clean["cards"].items()}
     history = list(clean["history"])
     skipped_unknown: List[str] = []
-    parsed: List[Tuple[date, int, str, bool, str]] = []
+    parsed: List[Tuple[date, int, str, bool, str, str]] = []
     for idx, row in enumerate(rows):
         raw_word = str(row.get("word", "")).strip()
         rec = lookup_word(raw_word, include_content=False)
@@ -368,14 +391,17 @@ def apply_responses(
             continue
         day = _as_date(row.get("date")) if str(row.get("date", "")).strip() else default_day
         error_type = normalize_error_type(row.get("error_type")) if not correct else ""
-        parsed.append((day, idx, word, correct, error_type))
+        attempt_id = str(row.get("attempt_id", "") or "").strip()
+        parsed.append((day, idx, word, correct, error_type, attempt_id))
     parsed.sort(key=lambda item: (item[0], item[1]))
 
-    # 历史中已有的 (date, word) 作为幂等键；历史被截断时只能检查可见部分。
-    existing: Dict[Tuple[str, str], Tuple[int, str]] = {}
+    # 幂等键：默认 (date, word)；提供 attempt_id 时使用 (date, word, attempt_id)，
+    # 从而支持同一天同一词的多次独立练习，同时保持重复导入幂等。
+    existing: Dict[Tuple[str, str, str], Tuple[int, str]] = {}
     for entry in history:
         try:
-            key = (str(entry.get("date", "")), str(entry.get("word", "")).lower())
+            aid = str(entry.get("attempt_id", "") or "").strip()
+            key = (str(entry.get("date", "")), str(entry.get("word", "")).lower(), aid)
             old_correct = int(entry.get("correct", 1))
             existing[key] = (old_correct, "" if old_correct else normalize_error_type(entry.get("error_type")))
         except (TypeError, ValueError):
@@ -384,17 +410,17 @@ def apply_responses(
     skipped_duplicates: List[str] = []
     error_counts: Dict[str, int] = {k: 0 for k in ERROR_TYPES}
     applied_dates: List[date] = []
-    for day, _idx, word, correct, error_type in parsed:
+    for day, _idx, word, correct, error_type, attempt_id in parsed:
         if day < created_day:
             raise ValueError(f"作答日期 {day.isoformat()} 早于学习者创建日期 {created_day.isoformat()}")
         day_iso = _iso(day)
-        key = (day_iso, word)
+        key = (day_iso, word, attempt_id)
         if key in existing:
             old_correct, old_error = existing[key]
             if old_correct == (1 if correct else 0) and old_error == error_type:
                 skipped_duplicates.append(f"{day_iso}:{word}")
                 continue
-            raise ValueError(f"同一日期、同一单词存在冲突作答：{day_iso}:{word}")
+            raise ValueError(f"同一日期、同一单词存在冲突作答：{day_iso}:{word}" + (f"#{attempt_id}" if attempt_id else ""))
         card = cards.get(word)
         if card is not None and str(card.get("last_reviewed", "")).strip():
             last_day = _as_date(card["last_reviewed"])
@@ -412,7 +438,7 @@ def apply_responses(
         existing[key] = (1 if correct else 0, error_type)
         if not correct:
             error_counts[error_type] += 1
-        history.append({"date": day_iso, "word": word, "correct": 1 if correct else 0, "error_type": error_type})
+        history.append({"date": day_iso, "word": word, "correct": 1 if correct else 0, "error_type": error_type, **({"attempt_id": attempt_id} if attempt_id else {})})
         applied_dates.append(day)
         applied += 1
     if applied == 0 and not skipped_duplicates:

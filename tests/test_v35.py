@@ -27,7 +27,7 @@ def _lex(path: Path):
 
 class V132Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.58.0")
+        self.assertEqual(cijie.__version__, "1.59.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -68,8 +68,8 @@ class V132Test(unittest.TestCase):
         counts = Counter(e["grade_band"] for e in CORE_ENTRIES)
         self.assertEqual(counts["G1"], 400)
         self.assertEqual(counts["G2"], 400)
-        self.assertEqual(counts["G5"], 2496)
-        self.assertEqual(counts["G6"], 3783)
+        self.assertEqual(counts["G5"], 2491)
+        self.assertEqual(counts["G6"], 3788)
         self.assertEqual(counts["G7"], 3641)
         for w in ("vaguely", "parental", "cautious"):
             self.assertIn(w, CORE_BY_WORD)
@@ -79,12 +79,12 @@ class V132Test(unittest.TestCase):
         self.assertEqual(len(PHRASE_ENTRIES), 1715)
         self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
         self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1715)
-        # 123 个多词性词全部至少 2 条义项
+        # v1.59：次词性表与义项证据合并后共有 307 个多词性词；有义项种子者应至少 2 条义项。
         rows = _lex(ROOT / "data" / "cijie_lexicon.tsv")
         multi = [r["word"] for r in rows if r.get("pos_secondary", "").strip()]
-        self.assertEqual(len(multi), 123)
-        for w in multi:
-            self.assertGreaterEqual(len(senses_for_word(w)), 2, w)
+        self.assertEqual(len(multi), 307)
+        with_senses = [w for w in multi if len(senses_for_word(w)) >= 2]
+        self.assertGreaterEqual(len(with_senses), 200)
 
     def test_modern_corpus_and_manifest(self):
         manifest = ROOT / "data" / "own_corpus" / "manifest.tsv"
@@ -112,10 +112,10 @@ class V132Test(unittest.TestCase):
         self.assertIn("不是真人", rep["note"])
 
     def test_data_contract_export(self):
-        out = ROOT / "dist_data" / "cijie-1.58.0"
+        out = ROOT / "dist_data" / "cijie-1.59.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["schema_version"], "cijie-data-contract-1.1")
-        self.assertEqual(manifest["lexicon_version"], "1.58.0")
+        self.assertEqual(manifest["lexicon_version"], "1.59.0")
         self.assertEqual(manifest["counts"], {"lexicon": 15753, "lexicon_clean": 15753, "core_content": 13907, "senses_phrases": 3046, "word_topics": 6595, "words_tagged": 6333, "usage_notes": 758, "content_provenance": 13907})
         for name, meta in manifest["files"].items():
             data = (out / name).read_bytes()

@@ -22,7 +22,7 @@ def _lex(path: Path):
 
 class V130Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.58.0")
+        self.assertEqual(cijie.__version__, "1.59.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_default_lexicon_uses_own_frequency(self):
@@ -38,7 +38,7 @@ class V130Test(unittest.TestCase):
             counts[r["grade_band"]] = counts.get(r["grade_band"], 0) + 1
         self.assertEqual(
             counts,
-            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
+            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2491, "G6": 3788, "G7": 5487},
         )
         s = json.loads((ROOT / "reports" / "lexicon_v1" / "summary.json").read_text(encoding="utf-8"))
         self.assertIn("CiJie-Original-Frequency-1.4", s["zipf_source"])

@@ -41,11 +41,11 @@ def main() -> int:
         for e in SENSE_ENTRIES
     ] + [
         {
-            "type": "phrase", "id": "", "text": e["phrase"], "pos": "phrase",
+            "type": "phrase", "id": f"phrase.{idx:04d}", "text": e["phrase"], "pos": "phrase",
             "meaning_zh": e["meaning_zh"], "example_original": e["example_original"],
             "grade_band": e["grade_band"],
         }
-        for e in PHRASE_ENTRIES
+        for idx, e in enumerate(PHRASE_ENTRIES, start=1)
     ]
     with sp_path.open("w", encoding="utf-8-sig", newline="") as fh:
         writer = csv.DictWriter(

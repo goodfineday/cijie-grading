@@ -1,0 +1,902 @@
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=68
+* Getting build dependencies for wheel...
+running egg_info
+writing src\cijie_grading.egg-info\PKG-INFO
+writing dependency_links to src\cijie_grading.egg-info\dependency_links.txt
+writing entry points to src\cijie_grading.egg-info\entry_points.txt
+writing requirements to src\cijie_grading.egg-info\requires.txt
+writing top-level names to src\cijie_grading.egg-info\top_level.txt
+reading manifest file 'src\cijie_grading.egg-info\SOURCES.txt'
+adding license file 'LICENSE'
+adding license file 'LICENSE-CONTENT.md'
+adding license file 'LICENSE-DOCS.md'
+adding license file 'NOTICE'
+writing manifest file 'src\cijie_grading.egg-info\SOURCES.txt'
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+copying src\cijie\content_overrides_v158.py -> build\lib\cijie
+copying src\cijie\exporters.py -> build\lib\cijie
+copying src\cijie\g2p.py -> build\lib\cijie
+copying src\cijie\grade_alignment.py -> build\lib\cijie
+copying src\cijie\ipa.py -> build\lib\cijie
+copying src\cijie\manual_ipa.py -> build\lib\cijie
+copying src\cijie\phonology.py -> build\lib\cijie
+copying src\cijie\review.py -> build\lib\cijie
+copying src\cijie\sdk.py -> build\lib\cijie
+copying src\cijie\__init__.py -> build\lib\cijie
+running egg_info
+writing src\cijie_grading.egg-info\PKG-INFO
+writing dependency_links to src\cijie_grading.egg-info\dependency_links.txt
+writing entry points to src\cijie_grading.egg-info\entry_points.txt
+writing requirements to src\cijie_grading.egg-info\requires.txt
+writing top-level names to src\cijie_grading.egg-info\top_level.txt
+reading manifest file 'src\cijie_grading.egg-info\SOURCES.txt'
+adding license file 'LICENSE'
+adding license file 'LICENSE-CONTENT.md'
+adding license file 'LICENSE-DOCS.md'
+adding license file 'NOTICE'
+writing manifest file 'src\cijie_grading.egg-info\SOURCES.txt'
+copying src\cijie\data\cijie_lexicon.tsv -> build\lib\cijie\data
+installing to build\bdist.win-amd64\wheel
+running install
+running install_lib
+creating build\bdist.win-amd64\wheel
+creating build\bdist.win-amd64\wheel\cijie
+copying build\lib\cijie\ai_validation.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\api_server.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\autolabel.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\benchmark.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\calibration.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\child_extension_v136.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\child_extension_v139.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\child_language.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\cli.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\content_overrides_v158.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g1.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g1_plus.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g1_v118.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g2_v118.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g2_v121.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g3_v119.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g3_v120.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g3_v121a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g3_v121b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g3_v121c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g3_v121d.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g4_v120.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g4_v121.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g4_v121b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g4_v122a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g4_v122b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g4_v122c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g4_v122d.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g4_v122e.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v121.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v121b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v122a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v122b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v122c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v122d.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v123a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v123b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v123c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v124a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v124b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v124c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v125a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v125b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v125c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g5_v125d.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g6_v123a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g6_v124a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g6_v125a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g6_v125b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g6_v126a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g6_v127a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g7_v123a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g7_v124a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g7_v125a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g7_v125b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g7_v126a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_g7_v127a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v118.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v119.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v131.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v132.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v133.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v135.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v136.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v137.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v138.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v141.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v142.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v142_g67.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v143.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v144.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v144_g6.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v144_g7.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v145.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v145_g6.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v145_g7.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v146.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v146_g6.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v146_g7.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v147.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v147_g6a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v147_g6b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v147_g7a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v147_g7b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v148.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v148_g6.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v148_g7.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v149.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v149_g7a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v149_g7b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v149_g7c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v149_g7d.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v150.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v150_g6a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v150_g6b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v150_g6c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v150_g7a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v150_g7b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v150_g7c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v151.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v151_g6a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v151_g6b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v151_g6c.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v151_g6d.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v151_g7a.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\core_content_v151_g7b.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\corpus.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\curriculum_probes.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\curriculum_topics.py -> build\bdist.win-amd64\wheel\.\cijie
+creating build\bdist.win-amd64\wheel\cijie\data
+copying build\lib\cijie\data\anchor_lexicon.tsv -> build\bdist.win-amd64\wheel\.\cijie\data
+copying build\lib\cijie\data\cijie_lexicon.tsv -> build\bdist.win-amd64\wheel\.\cijie\data
+copying build\lib\cijie\data\cijie_lexicon_clean.tsv -> build\bdist.win-amd64\wheel\.\cijie\data
+copying build\lib\cijie\data\cijie_usage_notes.tsv -> build\bdist.win-amd64\wheel\.\cijie\data
+copying build\lib\cijie\data\holdout_lexicon.tsv -> build\bdist.win-amd64\wheel\.\cijie\data
+copying build\lib\cijie\diagnostics.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\efficacy.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\entry_structure.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\exporters.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\external_validation.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\feedback.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\frequency.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\g2p.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\grade_alignment.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\ipa.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\irr.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\l2_profile.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\lemmatize.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\lexicon.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\lexicon_review.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\manual_ipa.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\materials.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\maturity.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\metadata_v122.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\morphology.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\NOTICE -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\orthography.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\passages.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\phonology.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\phrases_v120.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\phrases_v121.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\phrases_v147.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\phrases_v152.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\phrases_v153.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\phrases_v154.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pilot.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_core_g1.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_extra.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_g7_curated.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_lexicon.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_review_v118.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_review_v120.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_review_v121.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_review_v142.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\pos_supplement.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\profiles.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\provenance.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\psychometrics.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\register_extra.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\reliability.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\review.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\scoring.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\scoring_v15.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\sdk.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\semantics_extra.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_phrases.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_phrases_v131.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_phrases_v132.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_phrases_v135.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_phrases_v143.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_phrases_v144.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_phrases_v145.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_phrases_v146.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_v120.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_v121.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_v143.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_v147.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_v152.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_v153.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\senses_v154.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\simulation.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\stages.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\study_plan.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\text_profile.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\themes.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\usage_notes.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\usage_notes_v153.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\usage_notes_v154.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\validation.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\word_family.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\__init__.py -> build\bdist.win-amd64\wheel\.\cijie
+copying build\lib\cijie\__main__.py -> build\bdist.win-amd64\wheel\.\cijie
+running install_egg_info
+Copying src\cijie_grading.egg-info to build\bdist.win-amd64\wheel\.\cijie_grading-1.59.0-py3.13.egg-info
+running install_scripts
+creating build\bdist.win-amd64\wheel\cijie_grading-1.59.0.dist-info\WHEEL
+creating 'F:\\词汇分级\\dist\\.tmp-q16o85he\\cijie_grading-1.59.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+adding 'cijie/NOTICE'
+adding 'cijie/__init__.py'
+adding 'cijie/__main__.py'
+adding 'cijie/ai_validation.py'
+adding 'cijie/api_server.py'
+adding 'cijie/autolabel.py'
+adding 'cijie/benchmark.py'
+adding 'cijie/calibration.py'
+adding 'cijie/child_extension_v136.py'
+adding 'cijie/child_extension_v139.py'
+adding 'cijie/child_language.py'
+adding 'cijie/cli.py'
+adding 'cijie/content_overrides_v158.py'
+adding 'cijie/core_content.py'
+adding 'cijie/core_content_g1.py'
+adding 'cijie/core_content_g1_plus.py'
+adding 'cijie/core_content_g1_v118.py'
+adding 'cijie/core_content_g2_v118.py'
+adding 'cijie/core_content_g2_v121.py'
+adding 'cijie/core_content_g3_v119.py'
+adding 'cijie/core_content_g3_v120.py'
+adding 'cijie/core_content_g3_v121a.py'
+adding 'cijie/core_content_g3_v121b.py'
+adding 'cijie/core_content_g3_v121c.py'
+adding 'cijie/core_content_g3_v121d.py'
+adding 'cijie/core_content_g4_v120.py'
+adding 'cijie/core_content_g4_v121.py'
+adding 'cijie/core_content_g4_v121b.py'
+adding 'cijie/core_content_g4_v122a.py'
+adding 'cijie/core_content_g4_v122b.py'
+adding 'cijie/core_content_g4_v122c.py'
+adding 'cijie/core_content_g4_v122d.py'
+adding 'cijie/core_content_g4_v122e.py'
+adding 'cijie/core_content_g5_v121.py'
+adding 'cijie/core_content_g5_v121b.py'
+adding 'cijie/core_content_g5_v122a.py'
+adding 'cijie/core_content_g5_v122b.py'
+adding 'cijie/core_content_g5_v122c.py'
+adding 'cijie/core_content_g5_v122d.py'
+adding 'cijie/core_content_g5_v123a.py'
+adding 'cijie/core_content_g5_v123b.py'
+adding 'cijie/core_content_g5_v123c.py'
+adding 'cijie/core_content_g5_v124a.py'
+adding 'cijie/core_content_g5_v124b.py'
+adding 'cijie/core_content_g5_v124c.py'
+adding 'cijie/core_content_g5_v125a.py'
+adding 'cijie/core_content_g5_v125b.py'
+adding 'cijie/core_content_g5_v125c.py'
+adding 'cijie/core_content_g5_v125d.py'
+adding 'cijie/core_content_g6_v123a.py'
+adding 'cijie/core_content_g6_v124a.py'
+adding 'cijie/core_content_g6_v125a.py'
+adding 'cijie/core_content_g6_v125b.py'
+adding 'cijie/core_content_g6_v126a.py'
+adding 'cijie/core_content_g6_v127a.py'
+adding 'cijie/core_content_g7_v123a.py'
+adding 'cijie/core_content_g7_v124a.py'
+adding 'cijie/core_content_g7_v125a.py'
+adding 'cijie/core_content_g7_v125b.py'
+adding 'cijie/core_content_g7_v126a.py'
+adding 'cijie/core_content_g7_v127a.py'
+adding 'cijie/core_content_v118.py'
+adding 'cijie/core_content_v119.py'
+adding 'cijie/core_content_v131.py'
+adding 'cijie/core_content_v132.py'
+adding 'cijie/core_content_v133.py'
+adding 'cijie/core_content_v135.py'
+adding 'cijie/core_content_v136.py'
+adding 'cijie/core_content_v137.py'
+adding 'cijie/core_content_v138.py'
+adding 'cijie/core_content_v141.py'
+adding 'cijie/core_content_v142.py'
+adding 'cijie/core_content_v142_g67.py'
+adding 'cijie/core_content_v143.py'
+adding 'cijie/core_content_v144.py'
+adding 'cijie/core_content_v144_g6.py'
+adding 'cijie/core_content_v144_g7.py'
+adding 'cijie/core_content_v145.py'
+adding 'cijie/core_content_v145_g6.py'
+adding 'cijie/core_content_v145_g7.py'
+adding 'cijie/core_content_v146.py'
+adding 'cijie/core_content_v146_g6.py'
+adding 'cijie/core_content_v146_g7.py'
+adding 'cijie/core_content_v147.py'
+adding 'cijie/core_content_v147_g6a.py'
+adding 'cijie/core_content_v147_g6b.py'
+adding 'cijie/core_content_v147_g7a.py'
+adding 'cijie/core_content_v147_g7b.py'
+adding 'cijie/core_content_v148.py'
+adding 'cijie/core_content_v148_g6.py'
+adding 'cijie/core_content_v148_g7.py'
+adding 'cijie/core_content_v149.py'
+adding 'cijie/core_content_v149_g7a.py'
+adding 'cijie/core_content_v149_g7b.py'
+adding 'cijie/core_content_v149_g7c.py'
+adding 'cijie/core_content_v149_g7d.py'
+adding 'cijie/core_content_v150.py'
+adding 'cijie/core_content_v150_g6a.py'
+adding 'cijie/core_content_v150_g6b.py'
+adding 'cijie/core_content_v150_g6c.py'
+adding 'cijie/core_content_v150_g7a.py'
+adding 'cijie/core_content_v150_g7b.py'
+adding 'cijie/core_content_v150_g7c.py'
+adding 'cijie/core_content_v151.py'
+adding 'cijie/core_content_v151_g6a.py'
+adding 'cijie/core_content_v151_g6b.py'
+adding 'cijie/core_content_v151_g6c.py'
+adding 'cijie/core_content_v151_g6d.py'
+adding 'cijie/core_content_v151_g7a.py'
+adding 'cijie/core_content_v151_g7b.py'
+adding 'cijie/corpus.py'
+adding 'cijie/curriculum_probes.py'
+adding 'cijie/curriculum_topics.py'
+adding 'cijie/diagnostics.py'
+adding 'cijie/efficacy.py'
+adding 'cijie/entry_structure.py'
+adding 'cijie/exporters.py'
+adding 'cijie/external_validation.py'
+adding 'cijie/feedback.py'
+adding 'cijie/frequency.py'
+adding 'cijie/g2p.py'
+adding 'cijie/grade_alignment.py'
+adding 'cijie/ipa.py'
+adding 'cijie/irr.py'
+adding 'cijie/l2_profile.py'
+adding 'cijie/lemmatize.py'
+adding 'cijie/lexicon.py'
+adding 'cijie/lexicon_review.py'
+adding 'cijie/manual_ipa.py'
+adding 'cijie/materials.py'
+adding 'cijie/maturity.py'
+adding 'cijie/metadata_v122.py'
+adding 'cijie/morphology.py'
+adding 'cijie/orthography.py'
+adding 'cijie/passages.py'
+adding 'cijie/phonology.py'
+adding 'cijie/phrases_v120.py'
+adding 'cijie/phrases_v121.py'
+adding 'cijie/phrases_v147.py'
+adding 'cijie/phrases_v152.py'
+adding 'cijie/phrases_v153.py'
+adding 'cijie/phrases_v154.py'
+adding 'cijie/pilot.py'
+adding 'cijie/pos_core_g1.py'
+adding 'cijie/pos_extra.py'
+adding 'cijie/pos_g7_curated.py'
+adding 'cijie/pos_lexicon.py'
+adding 'cijie/pos_review_v118.py'
+adding 'cijie/pos_review_v120.py'
+adding 'cijie/pos_review_v121.py'
+adding 'cijie/pos_review_v142.py'
+adding 'cijie/pos_supplement.py'
+adding 'cijie/profiles.py'
+adding 'cijie/provenance.py'
+adding 'cijie/psychometrics.py'
+adding 'cijie/register_extra.py'
+adding 'cijie/reliability.py'
+adding 'cijie/review.py'
+adding 'cijie/scoring.py'
+adding 'cijie/scoring_v15.py'
+adding 'cijie/sdk.py'
+adding 'cijie/semantics_extra.py'
+adding 'cijie/senses_phrases.py'
+adding 'cijie/senses_phrases_v131.py'
+adding 'cijie/senses_phrases_v132.py'
+adding 'cijie/senses_phrases_v135.py'
+adding 'cijie/senses_phrases_v143.py'
+adding 'cijie/senses_phrases_v144.py'
+adding 'cijie/senses_phrases_v145.py'
+adding 'cijie/senses_phrases_v146.py'
+adding 'cijie/senses_v120.py'
+adding 'cijie/senses_v121.py'
+adding 'cijie/senses_v143.py'
+adding 'cijie/senses_v147.py'
+adding 'cijie/senses_v152.py'
+adding 'cijie/senses_v153.py'
+adding 'cijie/senses_v154.py'
+adding 'cijie/simulation.py'
+adding 'cijie/stages.py'
+adding 'cijie/study_plan.py'
+adding 'cijie/text_profile.py'
+adding 'cijie/themes.py'
+adding 'cijie/usage_notes.py'
+adding 'cijie/usage_notes_v153.py'
+adding 'cijie/usage_notes_v154.py'
+adding 'cijie/validation.py'
+adding 'cijie/word_family.py'
+adding 'cijie/data/anchor_lexicon.tsv'
+adding 'cijie/data/cijie_lexicon.tsv'
+adding 'cijie/data/cijie_lexicon_clean.tsv'
+adding 'cijie/data/cijie_usage_notes.tsv'
+adding 'cijie/data/holdout_lexicon.tsv'
+adding 'cijie_grading-1.59.0.dist-info/licenses/LICENSE'
+adding 'cijie_grading-1.59.0.dist-info/licenses/LICENSE-CONTENT.md'
+adding 'cijie_grading-1.59.0.dist-info/licenses/LICENSE-DOCS.md'
+adding 'cijie_grading-1.59.0.dist-info/licenses/NOTICE'
+adding 'cijie_grading-1.59.0.dist-info/METADATA'
+adding 'cijie_grading-1.59.0.dist-info/WHEEL'
+adding 'cijie_grading-1.59.0.dist-info/entry_points.txt'
+adding 'cijie_grading-1.59.0.dist-info/top_level.txt'
+adding 'cijie_grading-1.59.0.dist-info/RECORD'
+removing build\bdist.win-amd64\wheel
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=68
+* Getting build dependencies for sdist...
+running egg_info
+writing src\cijie_grading.egg-info\PKG-INFO
+writing dependency_links to src\cijie_grading.egg-info\dependency_links.txt
+writing entry points to src\cijie_grading.egg-info\entry_points.txt
+writing requirements to src\cijie_grading.egg-info\requires.txt
+writing top-level names to src\cijie_grading.egg-info\top_level.txt
+reading manifest file 'src\cijie_grading.egg-info\SOURCES.txt'
+adding license file 'LICENSE'
+adding license file 'LICENSE-CONTENT.md'
+adding license file 'LICENSE-DOCS.md'
+adding license file 'NOTICE'
+writing manifest file 'src\cijie_grading.egg-info\SOURCES.txt'
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building sdist...
+running sdist
+running egg_info
+writing src\cijie_grading.egg-info\PKG-INFO
+writing dependency_links to src\cijie_grading.egg-info\dependency_links.txt
+writing entry points to src\cijie_grading.egg-info\entry_points.txt
+writing requirements to src\cijie_grading.egg-info\requires.txt
+writing top-level names to src\cijie_grading.egg-info\top_level.txt
+reading manifest file 'src\cijie_grading.egg-info\SOURCES.txt'
+adding license file 'LICENSE'
+adding license file 'LICENSE-CONTENT.md'
+adding license file 'LICENSE-DOCS.md'
+adding license file 'NOTICE'
+writing manifest file 'src\cijie_grading.egg-info\SOURCES.txt'
+running check
+creating cijie_grading-1.59.0
+creating cijie_grading-1.59.0\src\cijie
+creating cijie_grading-1.59.0\src\cijie\data
+creating cijie_grading-1.59.0\src\cijie_grading.egg-info
+creating cijie_grading-1.59.0\tests
+copying files to cijie_grading-1.59.0...
+copying LICENSE -> cijie_grading-1.59.0
+copying LICENSE-CONTENT.md -> cijie_grading-1.59.0
+copying LICENSE-DOCS.md -> cijie_grading-1.59.0
+copying NOTICE -> cijie_grading-1.59.0
+copying README.md -> cijie_grading-1.59.0
+copying pyproject.toml -> cijie_grading-1.59.0
+copying src\cijie\NOTICE -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\__init__.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\__main__.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\ai_validation.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\api_server.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\autolabel.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\benchmark.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\calibration.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\child_extension_v136.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\child_extension_v139.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\child_language.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\cli.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\content_overrides_v158.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g1.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g1_plus.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g1_v118.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g2_v118.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g2_v121.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g3_v119.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g3_v120.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g3_v121a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g3_v121b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g3_v121c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g3_v121d.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g4_v120.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g4_v121.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g4_v121b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g4_v122a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g4_v122b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g4_v122c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g4_v122d.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g4_v122e.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v121.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v121b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v122a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v122b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v122c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v122d.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v123a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v123b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v123c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v124a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v124b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v124c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v125a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v125b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v125c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g5_v125d.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g6_v123a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g6_v124a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g6_v125a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g6_v125b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g6_v126a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g6_v127a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g7_v123a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g7_v124a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g7_v125a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g7_v125b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g7_v126a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_g7_v127a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v118.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v119.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v131.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v132.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v133.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v135.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v136.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v137.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v138.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v141.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v142.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v142_g67.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v143.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v144.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v144_g6.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v144_g7.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v145.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v145_g6.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v145_g7.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v146.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v146_g6.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v146_g7.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v147.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v147_g6a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v147_g6b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v147_g7a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v147_g7b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v148.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v148_g6.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v148_g7.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v149.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v149_g7a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v149_g7b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v149_g7c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v149_g7d.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v150.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v150_g6a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v150_g6b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v150_g6c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v150_g7a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v150_g7b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v150_g7c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v151.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v151_g6a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v151_g6b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v151_g6c.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v151_g6d.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v151_g7a.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\core_content_v151_g7b.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\corpus.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\curriculum_probes.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\curriculum_topics.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\diagnostics.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\efficacy.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\entry_structure.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\exporters.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\external_validation.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\feedback.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\frequency.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\g2p.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\grade_alignment.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\ipa.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\irr.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\l2_profile.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\lemmatize.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\lexicon.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\lexicon_review.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\manual_ipa.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\materials.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\maturity.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\metadata_v122.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\morphology.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\orthography.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\passages.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\phonology.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\phrases_v120.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\phrases_v121.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\phrases_v147.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\phrases_v152.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\phrases_v153.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\phrases_v154.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pilot.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_core_g1.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_extra.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_g7_curated.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_lexicon.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_review_v118.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_review_v120.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_review_v121.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_review_v142.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\pos_supplement.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\profiles.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\provenance.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\psychometrics.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\register_extra.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\reliability.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\review.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\scoring.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\scoring_v15.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\sdk.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\semantics_extra.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_phrases.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_phrases_v131.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_phrases_v132.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_phrases_v135.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_phrases_v143.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_phrases_v144.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_phrases_v145.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_phrases_v146.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_v120.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_v121.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_v143.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_v147.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_v152.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_v153.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\senses_v154.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\simulation.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\stages.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\study_plan.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\text_profile.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\themes.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\usage_notes.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\usage_notes_v153.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\usage_notes_v154.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\validation.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\word_family.py -> cijie_grading-1.59.0\src\cijie
+copying src\cijie\data\anchor_lexicon.tsv -> cijie_grading-1.59.0\src\cijie\data
+copying src\cijie\data\cijie_lexicon.tsv -> cijie_grading-1.59.0\src\cijie\data
+copying src\cijie\data\cijie_lexicon_clean.tsv -> cijie_grading-1.59.0\src\cijie\data
+copying src\cijie\data\cijie_usage_notes.tsv -> cijie_grading-1.59.0\src\cijie\data
+copying src\cijie\data\holdout_lexicon.tsv -> cijie_grading-1.59.0\src\cijie\data
+copying src\cijie_grading.egg-info\PKG-INFO -> cijie_grading-1.59.0\src\cijie_grading.egg-info
+copying src\cijie_grading.egg-info\SOURCES.txt -> cijie_grading-1.59.0\src\cijie_grading.egg-info
+copying src\cijie_grading.egg-info\dependency_links.txt -> cijie_grading-1.59.0\src\cijie_grading.egg-info
+copying src\cijie_grading.egg-info\entry_points.txt -> cijie_grading-1.59.0\src\cijie_grading.egg-info
+copying src\cijie_grading.egg-info\requires.txt -> cijie_grading-1.59.0\src\cijie_grading.egg-info
+copying src\cijie_grading.egg-info\top_level.txt -> cijie_grading-1.59.0\src\cijie_grading.egg-info
+copying tests\test_autolabel.py -> cijie_grading-1.59.0\tests
+copying tests\test_calibration.py -> cijie_grading-1.59.0\tests
+copying tests\test_cli.py -> cijie_grading-1.59.0\tests
+copying tests\test_irr.py -> cijie_grading-1.59.0\tests
+copying tests\test_morphology.py -> cijie_grading-1.59.0\tests
+copying tests\test_orthography.py -> cijie_grading-1.59.0\tests
+copying tests\test_phonology.py -> cijie_grading-1.59.0\tests
+copying tests\test_psychometrics.py -> cijie_grading-1.59.0\tests
+copying tests\test_scoring.py -> cijie_grading-1.59.0\tests
+copying tests\test_v13.py -> cijie_grading-1.59.0\tests
+copying tests\test_v14.py -> cijie_grading-1.59.0\tests
+copying tests\test_v15.py -> cijie_grading-1.59.0\tests
+copying tests\test_v16.py -> cijie_grading-1.59.0\tests
+copying tests\test_v17.py -> cijie_grading-1.59.0\tests
+copying tests\test_v18.py -> cijie_grading-1.59.0\tests
+copying tests\test_v19.py -> cijie_grading-1.59.0\tests
+copying tests\test_v20.py -> cijie_grading-1.59.0\tests
+copying tests\test_v21.py -> cijie_grading-1.59.0\tests
+copying tests\test_v22.py -> cijie_grading-1.59.0\tests
+copying tests\test_v23.py -> cijie_grading-1.59.0\tests
+copying tests\test_v24.py -> cijie_grading-1.59.0\tests
+copying tests\test_v25.py -> cijie_grading-1.59.0\tests
+copying tests\test_v26.py -> cijie_grading-1.59.0\tests
+copying tests\test_v27.py -> cijie_grading-1.59.0\tests
+copying tests\test_v28.py -> cijie_grading-1.59.0\tests
+copying tests\test_v29.py -> cijie_grading-1.59.0\tests
+copying tests\test_v30.py -> cijie_grading-1.59.0\tests
+copying tests\test_v31.py -> cijie_grading-1.59.0\tests
+copying tests\test_v32.py -> cijie_grading-1.59.0\tests
+copying tests\test_v33.py -> cijie_grading-1.59.0\tests
+copying tests\test_v34.py -> cijie_grading-1.59.0\tests
+copying tests\test_v35.py -> cijie_grading-1.59.0\tests
+copying tests\test_v36.py -> cijie_grading-1.59.0\tests
+copying tests\test_v37.py -> cijie_grading-1.59.0\tests
+copying tests\test_v38.py -> cijie_grading-1.59.0\tests
+copying tests\test_v39.py -> cijie_grading-1.59.0\tests
+copying tests\test_v40.py -> cijie_grading-1.59.0\tests
+copying tests\test_v41.py -> cijie_grading-1.59.0\tests
+copying tests\test_v42.py -> cijie_grading-1.59.0\tests
+copying tests\test_v43.py -> cijie_grading-1.59.0\tests
+copying tests\test_v44.py -> cijie_grading-1.59.0\tests
+copying tests\test_v45.py -> cijie_grading-1.59.0\tests
+copying tests\test_v46.py -> cijie_grading-1.59.0\tests
+copying tests\test_v47.py -> cijie_grading-1.59.0\tests
+copying tests\test_v48.py -> cijie_grading-1.59.0\tests
+copying tests\test_v49.py -> cijie_grading-1.59.0\tests
+copying tests\test_v50.py -> cijie_grading-1.59.0\tests
+copying tests\test_v51.py -> cijie_grading-1.59.0\tests
+copying tests\test_v52.py -> cijie_grading-1.59.0\tests
+copying tests\test_v53.py -> cijie_grading-1.59.0\tests
+copying tests\test_v54.py -> cijie_grading-1.59.0\tests
+copying tests\test_v55.py -> cijie_grading-1.59.0\tests
+copying tests\test_v56.py -> cijie_grading-1.59.0\tests
+copying tests\test_v57.py -> cijie_grading-1.59.0\tests
+copying tests\test_v58.py -> cijie_grading-1.59.0\tests
+copying tests\test_v59.py -> cijie_grading-1.59.0\tests
+copying tests\test_validation.py -> cijie_grading-1.59.0\tests
+Writing cijie_grading-1.59.0\setup.cfg
+Creating tar archive
+removing 'cijie_grading-1.59.0' (and everything under it)
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+Successfully built cijie_grading-1.59.0-py3-none-any.whl and cijie_grading-1.59.0.tar.gz

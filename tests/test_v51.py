@@ -15,7 +15,7 @@ from cijie.core_content import CORE_BY_WORD, CORE_ENTRIES
 
 class TestV51(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.58.0")
+        self.assertEqual(__version__, "1.59.0")
 
     def test_core_content_13907(self):
         self.assertEqual(len(CORE_ENTRIES), 13907)
@@ -26,7 +26,7 @@ class TestV51(unittest.TestCase):
         grades = {}
         for e in CORE_ENTRIES:
             grades[e["grade_band"]] = grades.get(e["grade_band"], 0) + 1
-        self.assertEqual(grades["G6"], 3783)
+        self.assertEqual(grades["G6"], 3788)
         self.assertEqual(grades["G7"], 3641)
         with (ROOT / "data" / "cijie_lexicon.tsv").open("r", encoding="utf-8-sig", newline="") as fh:
             lex = {r["word"].strip().lower(): r for r in csv.DictReader(fh, delimiter="\t")}

@@ -21,14 +21,14 @@ def read_tsv(p: Path):
 
 class V137Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.58.0")
+        self.assertEqual(cijie.__version__, "1.59.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_grade_bands_and_evidence_floor(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertEqual(
             Counter(r["grade_band"] for r in rows),
-            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
+            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2491, "G6": 3788, "G7": 5487},
         )
         self.assertEqual(evidence_band_floor({"frequency_evidence": "supplemental_corpus"}), 6)
         self.assertEqual(evidence_band_floor({"frequency_evidence": "corpus_measured"}), 1)

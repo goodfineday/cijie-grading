@@ -1,0 +1,15 @@
+{
+  "n_words": 15753,
+  "missing_ipa": 0,
+  "coverage": 1.0,
+  "source_counts": {
+    "cmudict_ipa": 14609,
+    "misaki_lexicon_ipa": 1055,
+    "cijie_manual_ipa": 52,
+    "cmudict_spelling_variant": 37
+  },
+  "bad_source_words": [],
+  "bad_char_words": [],
+  "no_vowel_words": [],
+  "multi_primary_stress_words": []
+}

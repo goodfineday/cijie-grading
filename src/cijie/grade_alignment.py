@@ -88,13 +88,13 @@ SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
     "primary_core": {"label": "小学核心（累计约 800）", "target": 800, "max_band": "G2", "selection_mode": "child_first", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级 + 100~300 拓展词量级"},
     "junior_basic": {"label": "初中基础（累计约 1,600）", "target": 1600, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级约 1,600 词量级"},
     "junior_core": {"label": "初中核心（累计约 1,800）", "target": 1800, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级+ 约 1,800 词量级"},
-    "senior_compulsory": {"label": "高中必修（累计约 2,100）", "target": 2100, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "高中课标必修累计约 2,100 词量级"},
-    "senior_basic": {"label": "高中基础（累计约 3,000）", "target": 3000, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "高中课标选择性必修下沿约 3,000 词量级"},
-    "senior_selective": {"label": "高中选择性必修（累计约 3,100）", "target": 3100, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "高中课标选择性必修累计约 3,100 词量级"},
-    "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "产品参考档：原高中核心预设（不对应课标原文）"},
-    "senior_elective": {"label": "高中选修提高（累计约 4,200）", "target": 4200, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "高中课标选修提高类累计约 4,000~4,200 词量级"},
-    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "CET4 备考常见参考约 4,500 词量级（非官方大纲）"},
-    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "CET6 备考常见参考约 6,000 词量级（非官方大纲）"},
+    "senior_compulsory": {"label": "高中必修（累计约 2,100）", "target": 2100, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": set(), "reference": "高中课标必修累计约 2,100 词量级"},
+    "senior_basic": {"label": "高中基础（累计约 3,000）", "target": 3000, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": set(), "reference": "高中课标选择性必修下沿约 3,000 词量级"},
+    "senior_selective": {"label": "高中选择性必修（累计约 3,100）", "target": 3100, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": set(), "reference": "高中课标选择性必修累计约 3,100 词量级"},
+    "senior_core": {"label": "高中核心（累计约 3,500）", "target": 3500, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": set(), "reference": "产品参考档：原高中核心预设（不对应课标原文）"},
+    "senior_elective": {"label": "高中选修提高（累计约 4,200）", "target": 4200, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": set(), "reference": "高中课标选修提高类累计约 4,000~4,200 词量级"},
+    "cet4_core": {"label": "CET4 核心（累计约 4,500）", "target": 4500, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": set(), "reference": "CET4 备考常见参考约 4,500 词量级（非官方大纲）"},
+    "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G7", "selection_mode": "curriculum_priority", "exclude_flags": set(), "reference": "CET6 备考常见参考约 6,000 词量级（非官方大纲）"},
 }
 
 # v1.42 课程优先分：在 G3–G5 池内直接按词频优先（α=0）。
@@ -155,6 +155,35 @@ PRESET_BAND_QUOTAS_V158: Dict[str, Dict[str, int]] = {
     "cet4_core": {"G1": 400, "G2": 400, "G3": 1557, "G4": 731, "G5": 740, "G6": 463, "G7": 209},
     "cet6_core": {"G1": 400, "G2": 400, "G3": 1579, "G4": 1153, "G5": 1089, "G6": 788, "G7": 591},
 }
+
+# v1.59 学段化现代种子：按学段设置可接受的 CJI 上限；每个学段带最多 60% 席位
+# 留给种子，其余由非种子自然竞争，避免同一批高难种子统治所有预设。
+PRESET_SEED_CJI_CEILING_V159: Dict[str, float] = {
+    "primary_basic": 0.0, "primary_core": 0.0,
+    "junior_basic": 74.9,
+    "junior_core": 78.0,
+    "senior_compulsory": 82.0,
+    "senior_basic": 84.0,
+    "senior_selective": 85.0,
+    "senior_core": 87.0,
+    "senior_elective": 100.0,
+    "cet4_core": 100.0,
+    "cet6_core": 100.0,
+}
+PRESET_BAND_QUOTAS_V159: Dict[str, Dict[str, int]] = {
+    "primary_basic": {"G1": 400, "G2": 100},
+    "primary_core": {"G1": 400, "G2": 400},
+    "junior_basic": {"G1": 400, "G2": 400, "G3": 600, "G4": 90, "G5": 80, "G6": 30, "G7": 0},
+    "junior_core": {"G1": 400, "G2": 400, "G3": 700, "G4": 120, "G5": 110, "G6": 50, "G7": 20},
+    "senior_compulsory": {"G1": 400, "G2": 400, "G3": 872, "G4": 168, "G5": 158, "G6": 78, "G7": 24},
+    "senior_basic": {"G1": 400, "G2": 400, "G3": 1293, "G4": 331, "G5": 311, "G6": 235, "G7": 30},
+    "senior_selective": {"G1": 400, "G2": 400, "G3": 1321, "G4": 353, "G5": 329, "G6": 257, "G7": 40},
+    "senior_core": {"G1": 400, "G2": 400, "G3": 1430, "G4": 461, "G5": 440, "G6": 320, "G7": 49},
+    "senior_elective": {"G1": 400, "G2": 400, "G3": 1541, "G4": 640, "G5": 654, "G6": 421, "G7": 144},
+    "cet4_core": {"G1": 400, "G2": 400, "G3": 1557, "G4": 731, "G5": 740, "G6": 463, "G7": 209},
+    "cet6_core": {"G1": 400, "G2": 400, "G3": 1579, "G4": 1153, "G5": 1089, "G6": 788, "G7": 591},
+}
+PRESET_SEED_SHARE_CAP_V159 = 0.60
 
 # v1.37 证据地板：仅在 53 篇原创现代语料中出现 1 次左右、经强收缩的补充词
 # （frequency_evidence=supplemental_corpus，zipf 3.46–3.75，medium 置信度）
@@ -530,12 +559,18 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
             r["word_family_id"] = homograph_meta["word_family_id"]
             r["family_method"] = homograph_meta["family_method"]
             r["pos"] = homograph_meta.get("pos", r.get("pos", ""))
-            r["pos_secondary"] = homograph_meta.get("pos_secondary", "")
+            # v1.59：同形词优先用显式次词性；未显式给出时回落到原有次词性表/义项证据，避免一律清空。
+            r["pos_secondary"] = homograph_meta.get("pos_secondary") or secondary_pos_for(word, str(r.get("pos", "")))
         else:
             # 独立 lemma 字段：人工高置信映射优先；其次屈折标量还原；派生词 lemma 为自身。
             lemma = LEMMA_OVERRIDES.get(word, s_info["lemma"])
             r["lemma"] = lemma if lemma in all_words else word
             r["pos_secondary"] = secondary_pos_for(word, str(r.get("pos", "")))
+        # v1.59 元数据不变量：只要 lemma 指向词库内另一词元，就应标为 inflected 且与词族一致。
+        if r.get("entry_type") == "base" and r.get("lemma") and r["lemma"] != word and r["lemma"] in all_words:
+            r["entry_type"] = "inflected"
+            r["word_family_id"] = r["lemma"]
+            r["family_method"] = "inflection"
         # v1.22 可审计元数据（估计列不并入 CGF-1.4 现有校准输入）
         reg = infer_register(word, str(r.get("pos", "")), float(r.get("zipf", 0) or 0), theme, str(r.get("register", "")))
         r.update(reg)
@@ -590,6 +625,38 @@ def curriculum_priority_v158(row: Mapping[str, Any]) -> float:
     return score
 
 
+def curriculum_priority_v159(row: Mapping[str, Any], preset: str = "") -> float:
+    """v1.59 预设优先分：仅在学段 CJI 上限内的现代种子享有优先加成。
+
+    种子不再对全部学段无条件给 1000 分；每个学段带还会限制种子席位比例，
+    其余词按自有词频、主题和词条结构自然竞争。
+    """
+    word = str(row.get("word", "")).strip().lower()
+    cji = _float(row.get("cji"), 0.0) or 0.0
+    ceiling = PRESET_SEED_CJI_CEILING_V159.get(preset, 0.0)
+    score = _float(row.get("zipf"), 0.0) or 0.0
+    themes = {str(row.get("theme", "")).strip().lower()}
+    themes.update(t.strip().lower() for t in str(row.get("themes", "")).split(",") if t.strip())
+    if themes & MODERN_TOPIC_THEMES:
+        score += 0.65
+    entry_type = str(row.get("entry_type", "base")).strip().lower()
+    if entry_type == "base":
+        score += 0.20
+    elif entry_type in ("inflected", "proper_name", "abbreviation"):
+        score -= 0.50
+    if str(row.get("register", "")).strip().lower() == "academic":
+        score += 0.10
+    if word in _CURRICULUM_SEED_INDEX and cji <= ceiling:
+        score += 10.0
+    return score
+
+
+def _is_seed_for_preset(row: Mapping[str, Any], preset: str) -> bool:
+    word = str(row.get("word", "")).strip().lower()
+    cji = _float(row.get("cji"), 0.0) or 0.0
+    return word in _CURRICULUM_SEED_INDEX and cji <= PRESET_SEED_CJI_CEILING_V159.get(preset, 0.0)
+
+
 def _core_covered_rows(rows: Sequence[Mapping[str, Any]]) -> List[Dict[str, Any]]:
     """预设只选有原创核心释义/例句的词，避免导出空内容；若核心模块不可用则不过滤。"""
     try:
@@ -639,7 +706,7 @@ def select_school_preset(
                 str(r.get("word", "")),
             )
         )
-        quotas = PRESET_BAND_QUOTAS_V158.get(key)
+        quotas = PRESET_BAND_QUOTAS_V159.get(key)
         if quotas:
             selected: List[Dict[str, Any]] = []
             used: set[str] = set()
@@ -659,12 +726,20 @@ def select_school_preset(
                 else:
                     bucket.sort(
                         key=lambda r: (
-                            -curriculum_priority_v158(r),
+                            -curriculum_priority_v159(r, key),
                             -(_float(r.get("zipf"), 0.0) or 0.0),
                             float(r.get("gai", 100.0) or 100.0),
                             str(r.get("word", "")),
                         )
                     )
+                    # 每个学段带最多 60% 席位来自种子；先取有限种子，再让非种子自然补位。
+                    seed_cap = max(1, int(math.ceil(quota * PRESET_SEED_SHARE_CAP_V159)))
+                    seeds_in_band = [r for r in bucket if _is_seed_for_preset(r, key)]
+                    others_in_band = [r for r in bucket if not _is_seed_for_preset(r, key)]
+                    ordered_bucket = seeds_in_band[:seed_cap] + others_in_band
+                    if len(ordered_bucket) < quota:
+                        ordered_bucket += seeds_in_band[seed_cap:]
+                    bucket = ordered_bucket
                 for r in bucket:
                     w = str(r.get("word", "")).strip().lower()
                     if w in used:
@@ -677,7 +752,7 @@ def select_school_preset(
                 remaining = [r for r in eligible if str(r.get("word", "")).strip().lower() not in used]
                 remaining.sort(
                     key=lambda r: (
-                        -curriculum_priority_v158(r),
+                        -curriculum_priority_v159(r, key),
                         -(_float(r.get("zipf"), 0.0) or 0.0),
                         float(r.get("gai", 100.0) or 100.0),
                         str(r.get("word", "")),
@@ -692,7 +767,7 @@ def select_school_preset(
             pool_part.sort(
                 key=lambda r: (
                     -curriculum_priority(r),
-                    -curriculum_priority_v158(r),
+                    -curriculum_priority_v159(r, key),
                     float(r.get("gai", 100.0) or 100.0),
                     str(r.get("word", "")),
                 )

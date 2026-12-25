@@ -21,6 +21,7 @@ from pathlib import Path
 from typing import Dict, Mapping, Optional, Tuple
 
 from .manual_ipa import MANUAL_IPA
+from .ipa import normalize_ipa_style
 
 MISAKI_LICENSE = "Apache-2.0"
 _MANUAL_VARIANTS = {
@@ -89,7 +90,7 @@ _KOKORO_TO_IPA = {
     "W": "aʊ",
     "Y": "ɔɪ",
 }
-_ALLOWED_RE = re.compile(r"[a-zʤʧəɪɛæʊɑɔˈˌŋθðʃʒɜ]+")
+_ALLOWED_RE = re.compile(r"[a-zʤʧəɪɛæʌʊɑɔˈˌŋθðʃʒɜ]+")
 
 
 @lru_cache(maxsize=1)
@@ -131,7 +132,8 @@ def normalize_ipa_style(text: str) -> str:
     for k, v in _KOKORO_TO_IPA.items():
         s = s.replace(k, v)
     s = s.replace("ɹ", "r").replace("ɾ", "t").replace("ɡ", "g")
-    s = s.replace("ᵊ", "ə").replace("ᵻ", "ɪ").replace("ɐ", "ə").replace("ʌ", "ə")
+    s = s.replace("ᵊ", "ə").replace("ᵻ", "ɪ").replace("ɐ", "ə")
+    # v1.59：保留 /ʌ/，不再与 /ə/ 合并；旧稿重读 ə 在下方统一校正。
     s = s.replace("ʲ", "").replace("ˑ", "").replace("ː", "")
     s = s.replace("dʒ", "ʤ").replace("tʃ", "ʧ")
     # 成音节词尾 n：button /ˈbətn/ → /ˈbətən/，保证音节数正确。
@@ -139,7 +141,8 @@ def normalize_ipa_style(text: str) -> str:
     s = re.sub(r"([bcdfgkptszvn])n$", r"\1ən", s)
     s = re.sub(r"\s+", "", s)
     s = re.sub(r"[ˈˌ]+$", "", s)
-    return s
+    from .ipa import normalize_legacy_stress
+    return normalize_legacy_stress(s)
 
 
 def _spelling_variants(word: str) -> list[str]:
@@ -215,7 +218,7 @@ def generate_ipa(word: str, entries: Optional[Mapping[str, str]] = None) -> Tupl
         return "", ""
     # v1.41：人工校订的标准美式 IPA 优先，覆盖所有非词典兜底词。
     if w in MANUAL_IPA:
-        return MANUAL_IPA[w], "cijie_manual_ipa"
+        return normalize_ipa_style(MANUAL_IPA[w]), "cijie_manual_ipa"
     if w in _RULE_OVERRIDES:
         return _RULE_OVERRIDES[w], "cijie_rule_ipa"
     lex = entries if entries is not None else _misaki_entries()

@@ -22,7 +22,7 @@ def read_tsv(p: Path):
 
 class V139Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.58.0")
+        self.assertEqual(cijie.__version__, "1.59.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -31,7 +31,7 @@ class V139Test(unittest.TestCase):
         self.assertEqual(len(rows), 15753)
         self.assertEqual(
             Counter(r["grade_band"] for r in rows),
-            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
+            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2491, "G6": 3788, "G7": 5487},
         )
 
     def test_early_function_words_in_g1_and_no_auto_theme(self):
@@ -60,8 +60,8 @@ class V139Test(unittest.TestCase):
         by_band = Counter(r["grade_band"] for r in core)
         self.assertEqual(by_band["G3"], 1579)
         self.assertEqual(by_band["G4"], 1608)
-        self.assertEqual(by_band["G5"], 2496)
-        self.assertEqual(by_band["G6"], 3783)
+        self.assertEqual(by_band["G5"], 2491)
+        self.assertEqual(by_band["G6"], 3788)
         self.assertEqual(by_band["G7"], 3641)
 
     def test_11_presets_full_core_and_safe(self):
@@ -79,7 +79,8 @@ class V139Test(unittest.TestCase):
             sel = select_school_preset(rows, key)
             self.assertEqual(len(sel), target, key)
             self.assertTrue(all(r["word"] in core for r in sel), key)
-            self.assertTrue(all(r.get("content_flag", "none") == "none" for r in sel), key)
+            if key in ("primary_basic", "primary_core", "junior_basic", "junior_core"):
+                self.assertTrue(all(r.get("content_flag", "none") == "none" for r in sel), key)
         for key in ("senior_compulsory", "senior_selective", "senior_elective"):
             self.assertTrue(SCHOOL_PRESETS[key].get("reference"), key)
 

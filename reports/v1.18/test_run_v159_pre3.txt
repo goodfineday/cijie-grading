@@ -1,0 +1,331 @@
+{
+  "primary_core": {
+    "label": "小学核心（累计约 800）",
+    "target": 800,
+    "selected": 2,
+    "file": "F:\\闪念单词\\outputs\\TMP~1\\tmphkfqxowi\\presets\\primary_core.tsv"
+  }
+}
+.....s........................s..................................................................................F..............................................................................................................................................................F.....................................F.....F.........F....F.........................F....F:\词汇分级\scripts\doc_consistency_v155.py:24: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_core_content.tsv' mode='r' encoding='utf-8-sig'>
+  core = sum(1 for _ in (ROOT / "data" / "cijie_core_content.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_senses_phrases.tsv' mode='r' encoding='utf-8-sig'>
+  sp = sum(1 for _ in (ROOT / "data" / "cijie_senses_phrases.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:26: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_usage_notes.tsv' mode='r' encoding='utf-8-sig'>
+  usage = sum(1 for _ in (ROOT / "data" / "cijie_usage_notes.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:24: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_core_content.tsv' mode='r' encoding='utf-8-sig'>
+  core = sum(1 for _ in (ROOT / "data" / "cijie_core_content.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_senses_phrases.tsv' mode='r' encoding='utf-8-sig'>
+  sp = sum(1 for _ in (ROOT / "data" / "cijie_senses_phrases.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:26: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_usage_notes.tsv' mode='r' encoding='utf-8-sig'>
+  usage = sum(1 for _ in (ROOT / "data" / "cijie_usage_notes.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+{
+  "ok": true,
+  "data_origin": "synthetic_demo",
+  "synthetic": true,
+  "real_evidence": false,
+  "sample": {
+    "n_participants": 60,
+    "n_items": 30,
+    "n_responses": 1800,
+    "n_active_items": 30,
+    "n_active_participants": 60,
+    "dropped_items": [],
+    "sample_adequacy": "insufficient",
+    "thresholds": {
+      "pilot": {
+        "participants": 50,
+        "items": 100,
+        "responses": 1000
+      },
+      "formal": {
+        "participants": 100,
+        "items": 300,
+        "responses": 10000
+      }
+    }
+  },
+  "validity": {
+    "n_matched": 30,
+    "matched_item_ids": [
+      "ancient",
+      "apple",
+      "book",
+      "bridge",
+      "cat",
+      "dog",
+      "efficient",
+      "environment",
+      "evidence",
+      "family",
+      "friend",
+      "garden",
+      "happy",
+      "holiday",
+      "jump",
+      "market",
+      "morning",
+      "necessary",
+      "perspective",
+      "run",
+      "school",
+      "significant",
+      "strategy",
+      "teacher",
+      "technology",
+      "tradition",
+      "travel",
+      "water",
+      "weather",
+      "window"
+    ],
+    "spearman_rasch_vs_cji": 0.8242,
+    "spearman_rasch_vs_cji_ci95": [
+      0.6222,
+      0.9156
+    ],
+    "interpretation": "正相关（强）；相关不等于因果，需结合样本设计与置信区间解读",
+    "spearman_rasch_vs_gai": 0.8003,
+    "spearman_rasch_vs_gai_ci95": [
+      0.5707,
+      0.9037
+    ],
+    "spearman_rasch_vs_zipf": -0.6369,
+    "spearman_rasch_vs_zipf_ci95": [
+      -0.818,
+      -0.3228
+    ]
+  }
+}
+{
+  "ok": false,
+  "data_origin": "real",
+  "synthetic": false,
+  "real_evidence": false,
+  "error": "real cohort requires --attest-real confirmation"
+}
+{
+  "ok": true,
+  "data_origin": "real",
+  "synthetic": false,
+  "real_evidence": false,
+  "sample": {
+    "n_participants": 60,
+    "n_items": 30,
+    "n_responses": 1800,
+    "n_active_items": 30,
+    "n_active_participants": 60,
+    "dropped_items": [],
+    "sample_adequacy": "insufficient",
+    "thresholds": {
+      "pilot": {
+        "participants": 50,
+        "items": 100,
+        "responses": 1000
+      },
+      "formal": {
+        "participants": 100,
+        "items": 300,
+        "responses": 10000
+      }
+    }
+  },
+  "validity": {
+    "n_matched": 30,
+    "matched_item_ids": [
+      "ancient",
+      "apple",
+      "book",
+      "bridge",
+      "cat",
+      "dog",
+      "efficient",
+      "environment",
+      "evidence",
+      "family",
+      "friend",
+      "garden",
+      "happy",
+      "holiday",
+      "jump",
+      "market",
+      "morning",
+      "necessary",
+      "perspective",
+      "run",
+      "school",
+      "significant",
+      "strategy",
+      "teacher",
+      "technology",
+      "tradition",
+      "travel",
+      "water",
+      "weather",
+      "window"
+    ],
+    "spearman_rasch_vs_cji": 0.8242,
+    "spearman_rasch_vs_cji_ci95": [
+      0.6222,
+      0.9156
+    ],
+    "interpretation": "正相关（强）；相关不等于因果，需结合样本设计与置信区间解读",
+    "spearman_rasch_vs_gai": 0.8003,
+    "spearman_rasch_vs_gai_ci95": [
+      0.5707,
+      0.9037
+    ],
+    "spearman_rasch_vs_zipf": -0.6369,
+    "spearman_rasch_vs_zipf_ci95": [
+      -0.818,
+      -0.3228
+    ]
+  }
+}
+{
+  "schema": "cijie-pilot-kit-1.0",
+  "version": "1.59.0",
+  "algorithm_version": "CGF-1.4",
+  "preset": "primary_core",
+  "preset_label": "小学核心（累计约 800）",
+  "participants": 4,
+  "items": 8,
+  "seed": 42,
+  "contains_real_data": false,
+  "note": "空白采集模板，不含真实学生作答；p001... 为占位匿名 ID。",
+  "strata_counts": {
+    "Q1_easy": 3,
+    "Q2_low_mid": 2,
+    "Q3_high_mid": 2,
+    "Q4_hard": 1
+  },
+  "files": {
+    "items": "pilot_items.tsv",
+    "responses_template": "responses_template.csv",
+    "protocol": "pilot_protocol.md",
+    "preregistration": "preregistration_template.md"
+  },
+  "thresholds": {
+    "pilot": {
+      "participants": 50,
+      "items": 100,
+      "responses": 1000
+    },
+    "formal": {
+      "participants": 100,
+      "items": 300,
+      "responses": 10000
+    }
+  },
+  "out_dir": "F:\\闪念单词\\outputs\\TMP~1\\tmpoau5rev1\\kit"
+}
+matched=3 unknown=0 target=primary_basic coverage=0.6667 need=1
+.................F........................................
+======================================================================
+FAIL: test_ipa_coverage_and_source_transparency (test_v17.TestV17.test_ipa_coverage_and_source_transparency)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v17.py", line 68, in test_ipa_coverage_and_source_transparency
+    self.assertEqual(manual, 204)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 52 != 204
+
+======================================================================
+FAIL: test_11_presets_full_core_and_safe (test_v42.V139Test.test_11_presets_full_core_and_safe)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v42.py", line 82, in test_11_presets_full_core_and_safe
+    self.assertTrue(all(r.get("content_flag", "none") == "none" for r in sel), key)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : senior_compulsory
+
+======================================================================
+FAIL: test_quality_report (test_v48.TestV48.test_quality_report)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v48.py", line 51, in test_quality_report
+    self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3788)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3783 != 3788
+
+======================================================================
+FAIL: test_quality_report_v151 (test_v49.TestV49.test_quality_report_v151)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v49.py", line 56, in test_quality_report_v151
+    self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3788)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3783 != 3788
+
+======================================================================
+FAIL: test_quality_and_topn_v151 (test_v51.TestV51.test_quality_and_topn_v151)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v51.py", line 38, in test_quality_and_topn_v151
+    self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3788)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3783 != 3788
+
+======================================================================
+FAIL: test_quality_and_topn_v151 (test_v52.TestV52.test_quality_and_topn_v151)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v52.py", line 38, in test_quality_and_topn_v151
+    self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3788)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3783 != 3788
+
+======================================================================
+FAIL: test_stage_packs (test_v55.TestV55.test_stage_packs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v55.py", line 96, in test_stage_packs
+    self.assertEqual(manifest["totals"], {
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+        "presets": 11, "rows": 31100, "with_core": 31100,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "with_sense": 7531, "with_phrase": 5320, "with_usage": 4915,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    })
+    ^^
+AssertionError: {'pre[43 chars]0, 'with_sense': 7556, 'with_phrase': 5319, 'with_usage': 4935} != {'pre[43 chars]0, 'with_sense': 7531, 'with_phrase': 5320, 'with_usage': 4915}
+  {'presets': 11,
+   'rows': 31100,
+   'with_core': 31100,
+-  'with_phrase': 5319,
+?                   ^^
+
++  'with_phrase': 5320,
+?                   ^^
+
+-  'with_sense': 7556,
+?                  ^^
+
++  'with_sense': 7531,
+?                  ^^
+
+-  'with_usage': 4935}
+?                  ^
+
++  'with_usage': 4915}
+?                  ^
+
+
+======================================================================
+FAIL: test_analyze_wordlist_demo (test_v57.TestV57SDK.test_analyze_wordlist_demo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v57.py", line 115, in test_analyze_wordlist_demo
+    self.assertEqual(len(rep["learning_plan"]["words"]), 3)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 3
+
+----------------------------------------------------------------------
+Ran 420 tests in 90.181s
+
+FAILED (failures=8, skipped=2)

@@ -17,8 +17,8 @@ class V124Test(unittest.TestCase):
         counts = {}
         for e in CORE_ENTRIES:
             counts[e["grade_band"]] = counts.get(e["grade_band"], 0) + 1
-        self.assertEqual(counts["G5"], 2496)
-        self.assertEqual(counts["G6"], 3783)
+        self.assertEqual(counts["G5"], 2491)
+        self.assertEqual(counts["G6"], 3788)
         self.assertEqual(counts["G7"], 3641)
         self.assertIn("gondola", CORE_BY_WORD)
         self.assertIn("correspondence", CORE_BY_WORD)

@@ -75,15 +75,24 @@ def _phrase_index() -> Dict[str, List[Dict[str, str]]]:
     lex_words = set(_lex_map())
     out: Dict[str, List[Dict[str, str]]] = {}
     for e in PHRASE_ENTRIES:
-        head = str(e.get("word", "")).strip().lower()
-        if not head:
-            tokens = re.findall(r"[a-z][a-z'-]*", str(e.get("phrase", "")).lower())
-            cands = [t for t in tokens if t not in _STOP and t in lex_words]
-            if not cands:
-                cands = [t for t in tokens if t in lex_words]
-            head = cands[0] if cands else ""
-        if head:
-            out.setdefault(head, []).append(e)
+        # v1.59：短语按全部实词中心词挂载（take care of → take / care；make a decision → make / decision），
+        # 不再只挂到首个实词，查 care 或 decision 也能看到相关短语。
+        tokens = re.findall(r"[a-z][a-z'-]*", str(e.get("phrase", "")).lower())
+        explicit = str(e.get("word", "")).strip().lower()
+        cands = []
+        if explicit:
+            cands.append(explicit)
+        for t in tokens:
+            if t in lex_words and t not in _STOP and t not in cands:
+                cands.append(t)
+        if not cands:
+            for t in tokens:
+                if t in lex_words and t not in cands:
+                    cands.append(t)
+        for head in cands:
+            bucket = out.setdefault(head, [])
+            if e not in bucket:
+                bucket.append(e)
     return out
 
 
@@ -100,7 +109,13 @@ def _resolve(query: str) -> Tuple[Optional[Dict[str, str]], str]:
         return None, q
     lex = _lex_map()
     if q in lex:
-        return lex[q], q
+        row = lex[q]
+        # v1.59：词库内屈折形（was/is/broken 等）统一归到基础词元，matched_form 与 word 一致指向词元。
+        if str(row.get("entry_type", "")).strip().lower() == "inflected":
+            base = str(row.get("lemma", "")).strip().lower()
+            if base and base != q and base in lex:
+                return lex[base], base
+        return row, q
     if q.endswith("'s") and q[:-2] in lex:
         return lex[q[:-2]], q[:-2]
     for cand in candidate_lemmas(q):
@@ -179,6 +194,12 @@ def _word_record(row: Mapping[str, Any], *, include_content: bool = True, max_se
         "confidence": row.get("confidence", ""),
         "review_status": row.get("review_status", ""),
         "content_flag": row.get("content_flag", ""),
+        # v1.59：对外暴露词元、词条类型、词族与次词性，便于上层做词形归并与多词性展示。
+        "lemma": row.get("lemma", word) or word,
+        "entry_type": row.get("entry_type", "base") or "base",
+        "word_family_id": row.get("word_family_id", word) or word,
+        "family_method": row.get("family_method", ""),
+        "pos_secondary": row.get("pos_secondary", ""),
         "syllable_count": _i(row.get("syllable_count")),
         "themes": row.get("themes", ""),
         "source": f"cijie_lexicon_v{__version__}",
@@ -191,6 +212,12 @@ def _word_record(row: Mapping[str, Any], *, include_content: bool = True, max_se
     core = core_for_word(word) if include_content else None
     rec["meaning_zh"] = (core or {}).get("meaning_zh")
     rec["example_original"] = (core or {}).get("example_original")
+    if include_content:
+        rec["content_status"] = "available" if core else "missing"
+        if not core:
+            rec["missing_content"] = ["meaning_zh", "example_original"]
+    else:
+        rec["content_status"] = "not_requested"
     rec["senses_n"] = len(senses)
     rec["phrases_n"] = len(phrases)
     rec["usage_notes_n"] = len(usage)

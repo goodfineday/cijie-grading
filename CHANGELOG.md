@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.59.0] — 2026-12-25
+
+### 正确性总收口：标准 IPA、复习闭环、学段梯度、词元/短语 SDK 与原子导出
+
+- **标准 IPA 重建**：新增 `src/cijie/ipa.py`；CMUdict 首读音批量转换标准美式 IPA，重读 `ʌ`、`ɜr/ər`、唯一主重音；修复 `phonology.normalize_espeak_ipa` 压扁 `ʌ`、重复 `r` 的问题；重建 15,753 词主词库并同步包内副本（LF）。IPA 缺失/坏字符/多主重音/多音节无主重音/重读开头 `ə` 全为 0；来源 14,609/1,055/52/37；音标按用户要求暂不追求完全自有版权。
+- **复习闭环**：任一阶段答错统一次日复习；`validate_state` 校验日期顺序；`apply_responses` 支持 `attempt_id`，同日多次作答顺序应用、重复导入幂等。
+- **学段预设**：小学/初中继续排除 `medium/high`；高中与 CET 7 档取消整类排除；新增 `PRESET_SEED_CJI_CEILING_V159`、`PRESET_BAND_QUOTAS_V159`、`PRESET_SEED_SHARE_CAP_V159=0.60`、`curriculum_priority_v159`；现代种子不再全局硬优先；11 档数量 100% 达标、平均 CJI 严格递增；仍是原创可配置预设，不是官方课标词表。
+- **词形/SDK/短语**：13 个屈折形归并到基础词元；`pos_secondary` 回落填充 307 词；SDK 增 `lemma/entry_type/word_family_id/family_method/pos_secondary` 与屈折查询归一；短语索引挂载全部实词中心词；缺失核心内容显式 `content_status=missing`（1,846 个 G7 词）。
+- **导出可靠性**：小程序计划每日新词上限 20、7 天 140 词、schema 1.1；CSV UTF-8 BOM + LF；导出统一原子写；学习包 staging+备份替换、失败回滚；XLSX 增 `content_status` 列；短语获得确定性 ID。
+- **验证与边界**：新增 `tests/test_v59.py`（12 项），全量 432 项通过（skipped=2）；`quality_audit_v159.json` `passed=true`；数据契约与 11 档学习包重建至 `dist_data/cijie-1.59.0/`；例句中文译文 0 条（不接外部机翻）；全部内容 `synthetic=true / human_review=false`；无真实学生数据；未做真人双评、律师意见、软著、商标与 DOI。
+
 ## [1.58.0] — 2026-12-25
 
 ### 正确性修复、现代主题学段覆盖与同形词原创内容

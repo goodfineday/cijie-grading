@@ -1,0 +1,541 @@
+{
+  "primary_core": {
+    "label": "小学核心（累计约 800）",
+    "target": 800,
+    "selected": 2,
+    "file": "F:\\闪念单词\\outputs\\TMP~1\\tmpmr_we8mf\\presets\\primary_core.tsv"
+  }
+}
+.....s........................s....................................................................F............FF......F.............................................................F..............................F.........FF.F.............F..F..F....FF.......F...F.F...F.FF..F.......F.............................................................................F:\词汇分级\scripts\doc_consistency_v155.py:24: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_core_content.tsv' mode='r' encoding='utf-8-sig'>
+  core = sum(1 for _ in (ROOT / "data" / "cijie_core_content.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_senses_phrases.tsv' mode='r' encoding='utf-8-sig'>
+  sp = sum(1 for _ in (ROOT / "data" / "cijie_senses_phrases.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:26: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_usage_notes.tsv' mode='r' encoding='utf-8-sig'>
+  usage = sum(1 for _ in (ROOT / "data" / "cijie_usage_notes.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:24: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_core_content.tsv' mode='r' encoding='utf-8-sig'>
+  core = sum(1 for _ in (ROOT / "data" / "cijie_core_content.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_senses_phrases.tsv' mode='r' encoding='utf-8-sig'>
+  sp = sum(1 for _ in (ROOT / "data" / "cijie_senses_phrases.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:26: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_usage_notes.tsv' mode='r' encoding='utf-8-sig'>
+  usage = sum(1 for _ in (ROOT / "data" / "cijie_usage_notes.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+{
+  "ok": true,
+  "data_origin": "synthetic_demo",
+  "synthetic": true,
+  "real_evidence": false,
+  "sample": {
+    "n_participants": 60,
+    "n_items": 30,
+    "n_responses": 1800,
+    "n_active_items": 30,
+    "n_active_participants": 60,
+    "dropped_items": [],
+    "sample_adequacy": "insufficient",
+    "thresholds": {
+      "pilot": {
+        "participants": 50,
+        "items": 100,
+        "responses": 1000
+      },
+      "formal": {
+        "participants": 100,
+        "items": 300,
+        "responses": 10000
+      }
+    }
+  },
+  "validity": {
+    "n_matched": 30,
+    "matched_item_ids": [
+      "ancient",
+      "apple",
+      "book",
+      "bridge",
+      "cat",
+      "dog",
+      "efficient",
+      "environment",
+      "evidence",
+      "family",
+      "friend",
+      "garden",
+      "happy",
+      "holiday",
+      "jump",
+      "market",
+      "morning",
+      "necessary",
+      "perspective",
+      "run",
+      "school",
+      "significant",
+      "strategy",
+      "teacher",
+      "technology",
+      "tradition",
+      "travel",
+      "water",
+      "weather",
+      "window"
+    ],
+    "spearman_rasch_vs_cji": 0.8242,
+    "spearman_rasch_vs_cji_ci95": [
+      0.6222,
+      0.9156
+    ],
+    "interpretation": "正相关（强）；相关不等于因果，需结合样本设计与置信区间解读",
+    "spearman_rasch_vs_gai": 0.8003,
+    "spearman_rasch_vs_gai_ci95": [
+      0.5707,
+      0.9037
+    ],
+    "spearman_rasch_vs_zipf": -0.6369,
+    "spearman_rasch_vs_zipf_ci95": [
+      -0.818,
+      -0.3228
+    ]
+  }
+}
+{
+  "ok": false,
+  "data_origin": "real",
+  "synthetic": false,
+  "real_evidence": false,
+  "error": "real cohort requires --attest-real confirmation"
+}
+{
+  "ok": true,
+  "data_origin": "real",
+  "synthetic": false,
+  "real_evidence": false,
+  "sample": {
+    "n_participants": 60,
+    "n_items": 30,
+    "n_responses": 1800,
+    "n_active_items": 30,
+    "n_active_participants": 60,
+    "dropped_items": [],
+    "sample_adequacy": "insufficient",
+    "thresholds": {
+      "pilot": {
+        "participants": 50,
+        "items": 100,
+        "responses": 1000
+      },
+      "formal": {
+        "participants": 100,
+        "items": 300,
+        "responses": 10000
+      }
+    }
+  },
+  "validity": {
+    "n_matched": 30,
+    "matched_item_ids": [
+      "ancient",
+      "apple",
+      "book",
+      "bridge",
+      "cat",
+      "dog",
+      "efficient",
+      "environment",
+      "evidence",
+      "family",
+      "friend",
+      "garden",
+      "happy",
+      "holiday",
+      "jump",
+      "market",
+      "morning",
+      "necessary",
+      "perspective",
+      "run",
+      "school",
+      "significant",
+      "strategy",
+      "teacher",
+      "technology",
+      "tradition",
+      "travel",
+      "water",
+      "weather",
+      "window"
+    ],
+    "spearman_rasch_vs_cji": 0.8242,
+    "spearman_rasch_vs_cji_ci95": [
+      0.6222,
+      0.9156
+    ],
+    "interpretation": "正相关（强）；相关不等于因果，需结合样本设计与置信区间解读",
+    "spearman_rasch_vs_gai": 0.8003,
+    "spearman_rasch_vs_gai_ci95": [
+      0.5707,
+      0.9037
+    ],
+    "spearman_rasch_vs_zipf": -0.6369,
+    "spearman_rasch_vs_zipf_ci95": [
+      -0.818,
+      -0.3228
+    ]
+  }
+}
+{
+  "schema": "cijie-pilot-kit-1.0",
+  "version": "1.58.0",
+  "algorithm_version": "CGF-1.4",
+  "preset": "primary_core",
+  "preset_label": "小学核心（累计约 800）",
+  "participants": 4,
+  "items": 8,
+  "seed": 42,
+  "contains_real_data": false,
+  "note": "空白采集模板，不含真实学生作答；p001... 为占位匿名 ID。",
+  "strata_counts": {
+    "Q1_easy": 3,
+    "Q2_low_mid": 2,
+    "Q3_high_mid": 2,
+    "Q4_hard": 1
+  },
+  "files": {
+    "items": "pilot_items.tsv",
+    "responses_template": "responses_template.csv",
+    "protocol": "pilot_protocol.md",
+    "preregistration": "preregistration_template.md"
+  },
+  "thresholds": {
+    "pilot": {
+      "participants": 50,
+      "items": 100,
+      "responses": 1000
+    },
+    "formal": {
+      "participants": 100,
+      "items": 300,
+      "responses": 10000
+    }
+  },
+  "out_dir": "F:\\闪念单词\\outputs\\TMP~1\\tmpfwbzx7ag\\kit"
+}
+matched=3 unknown=0 target=primary_basic coverage=0.6667 need=1
+.................F......F..F.........F....................
+======================================================================
+FAIL: test_bundled_lexicon_is_valid_and_synced (test_v15.TestLexiconV15.test_bundled_lexicon_is_valid_and_synced)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v15.py", line 97, in test_bundled_lexicon_is_valid_and_synced
+    self.assertEqual(root_lex.read_bytes(), pkg_lex.read_bytes())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'\xe[750 chars]thod\r\na\te\xc9\xaa\tcmudict_ipa\tart\teveryd[13152874 chars]\r\n' != b'\xe[750 chars]thod\na\t\xc9\x99\tcmudict_ipa\tart\teveryday\[13119885 chars]nt\n'
+
+======================================================================
+FAIL: test_ipa_audit_has_no_structural_errors (test_v17.TestV17.test_ipa_audit_has_no_structural_errors)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v17.py", line 75, in test_ipa_audit_has_no_structural_errors
+    self.assertEqual(result["bad_char_words"], [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['abduct', 'above', 'abrupt', 'abruptly', [559 chars]tly'] != []
+
+First list contains 50 additional elements.
+First extra element 0:
+'abduct'
+
+Diff is 761 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_ipa_coverage_and_source_transparency (test_v17.TestV17.test_ipa_coverage_and_source_transparency)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v17.py", line 68, in test_ipa_coverage_and_source_transparency
+    self.assertEqual(manual, 204)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 52 != 204
+
+======================================================================
+FAIL: test_ipa_audit_still_clean_after_normalization (test_v18.TestV18.test_ipa_audit_still_clean_after_normalization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v18.py", line 46, in test_ipa_audit_still_clean_after_normalization
+    self.assertEqual(result["bad_char_words"], [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['abduct', 'above', 'abrupt', 'abruptly', [559 chars]tly'] != []
+
+First list contains 50 additional elements.
+First extra element 0:
+'abduct'
+
+Diff is 761 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_new_lexicon_columns_and_coverage (test_v25.V122Test.test_new_lexicon_columns_and_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v25.py", line 60, in test_new_lexicon_columns_and_coverage
+    self.assertEqual(len(g5), 2496)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: 2491 != 2496
+
+======================================================================
+FAIL: test_default_lexicon_uses_own_frequency (test_v33.V130Test.test_default_lexicon_uses_own_frequency)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v33.py", line 32, in test_default_lexicon_uses_own_frequency
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        [(r["word"], r["zipf"], r["cji"], r["grade_band"]) for r in rows],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [(r["word"], r["zipf"], r["cji"], r["grade_band"]) for r in pkg],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: Lists differ: [('a'[580 chars]', '48.3', 'G4'), ('abduct', '2.08', '65.7', '[562424 chars]G6')] != [('a'[580 chars]', '47.6', 'G4'), ('abduct', '2.08', '65.7', '[562424 chars]G6')]
+
+First differing element 16:
+('abdomen', '3.73', '48.3', 'G4')
+('abdomen', '3.73', '47.6', 'G4')
+
+Diff is 643730 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_zipf_source_column_and_values (test_v34.V131Test.test_zipf_source_column_and_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v34.py", line 35, in test_zipf_source_column_and_values
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        [(r["word"], r["zipf"], r["zipf_source"], r["cji"], r["grade_band"]) for r in rows],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [(r["word"], r["zipf"], r["zipf_source"], r["cji"], r["grade_band"]) for r in pkg],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: Lists differ: [('a'[845 chars]', '48.3', 'G4'), ('abduct', '2.08', 'own_prof[808554 chars]G6')] != [('a'[845 chars]', '47.6', 'G4'), ('abduct', '2.08', 'own_prof[808554 chars]G6')]
+
+First differing element 16:
+('abdomen', '3.73', 'own_profile', '48.3', 'G4')
+('abdomen', '3.73', 'own_profile', '47.6', 'G4')
+
+Diff is 905515 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_core_content_and_senses_v132 (test_v35.V132Test.test_core_content_and_senses_v132)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v35.py", line 85, in test_core_content_and_senses_v132
+    self.assertEqual(len(multi), 123)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: 307 != 123
+
+======================================================================
+FAIL: test_frequency_evidence_tiers (test_v35.V132Test.test_frequency_evidence_tiers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v35.py", line 40, in test_frequency_evidence_tiers
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        [(r["word"], r["zipf"], r["frequency_evidence"], r["zipf_confidence"], r["gai_margin"]) for r in rows],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [(r["word"], r["zipf"], r["frequency_evidence"], r["zipf_confidence"], r["gai_margin"]) for r in pkg],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: Lists differ: [('a'[936 chars], '1.0'), ('abduct', '2.08', 'corpus_measured'[885226 chars].0')] != [('a'[936 chars], '1.5'), ('abduct', '2.08', 'corpus_measured'[885224 chars].0')]
+
+First differing element 16:
+('abdomen', '3.73', 'corpus_measured', 'high', '1.0')
+('abdomen', '3.73', 'corpus_measured', 'high', '1.5')
+
+Diff is 990730 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_core_content_and_grades (test_v37.V134Test.test_core_content_and_grades)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v37.py", line 68, in test_core_content_and_grades
+    self.assertEqual(by_band['G6'], 3783)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3788 != 3783
+
+======================================================================
+FAIL: test_full_own_frequency_coverage (test_v37.V134Test.test_full_own_frequency_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v37.py", line 38, in test_full_own_frequency_coverage
+    self.assertEqual(Counter(r['grade_band'] for r in rows), {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': 1608, 'G5': 2496, 'G6': 3783, 'G7': 5487})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Counter({'G7': 5487, 'G6': 3788, 'G5': 24[45 chars]400}) != {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': [36 chars]5487}
+
+======================================================================
+FAIL: test_core_and_senses_expansion (test_v38.V135Test.test_core_and_senses_expansion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v38.py", line 67, in test_core_and_senses_expansion
+    self.assertEqual(by_band['G6'], 3783)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3788 != 3783
+
+======================================================================
+FAIL: test_zero_low_confidence_and_full_coverage (test_v38.V135Test.test_zero_low_confidence_and_full_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v38.py", line 36, in test_zero_low_confidence_and_full_coverage
+    self.assertEqual(Counter(r['grade_band'] for r in rows), {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': 1608, 'G5': 2496, 'G6': 3783, 'G7': 5487})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Counter({'G7': 5487, 'G6': 3788, 'G5': 24[45 chars]400}) != {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': [36 chars]5487}
+
+======================================================================
+FAIL: test_core_coverage_g1_g2_full (test_v39.V136Test.test_core_coverage_g1_g2_full)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v39.py", line 61, in test_core_coverage_g1_g2_full
+    self.assertEqual(by_band['G5'], 2496)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2491 != 2496
+
+======================================================================
+FAIL: test_grade_bands_and_evidence_floor (test_v40.V137Test.test_grade_bands_and_evidence_floor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v40.py", line 29, in test_grade_bands_and_evidence_floor
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        Counter(r["grade_band"] for r in rows),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: Counter({'G7': 5487, 'G6': 3788, 'G5': 24[45 chars]400}) != {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': [36 chars]5487}
+
+======================================================================
+FAIL: test_core_g1_to_g5_full (test_v41.V138Test.test_core_g1_to_g5_full)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v41.py", line 44, in test_core_g1_to_g5_full
+    self.assertEqual(by_band["G5"], 2496)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2491 != 2496
+
+======================================================================
+FAIL: test_grade_bands (test_v41.V138Test.test_grade_bands)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v41.py", line 29, in test_grade_bands
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        Counter(r["grade_band"] for r in rows),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: Counter({'G7': 5487, 'G6': 3788, 'G5': 24[45 chars]400}) != {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': [36 chars]5487}
+
+======================================================================
+FAIL: test_presets_core_full_and_content_safe (test_v41.V138Test.test_presets_core_full_and_content_safe)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v41.py", line 54, in test_presets_core_full_and_content_safe
+    self.assertTrue(all(r.get("content_flag", "none") == "none" for r in sel), key)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : senior_compulsory
+
+======================================================================
+FAIL: test_11_presets_full_core_and_safe (test_v42.V139Test.test_11_presets_full_core_and_safe)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v42.py", line 82, in test_11_presets_full_core_and_safe
+    self.assertTrue(all(r.get("content_flag", "none") == "none" for r in sel), key)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : senior_compulsory
+
+======================================================================
+FAIL: test_core_g1_to_g5_full (test_v42.V139Test.test_core_g1_to_g5_full)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v42.py", line 63, in test_core_g1_to_g5_full
+    self.assertEqual(by_band["G5"], 2496)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2491 != 2496
+
+======================================================================
+FAIL: test_grade_bands (test_v42.V139Test.test_grade_bands)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v42.py", line 32, in test_grade_bands
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        Counter(r["grade_band"] for r in rows),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: Counter({'G7': 5487, 'G6': 3788, 'G5': 24[45 chars]400}) != {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': [36 chars]5487}
+
+======================================================================
+FAIL: test_presets_curriculum_first (test_v43.V140Test.test_presets_curriculum_first)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v43.py", line 64, in test_presets_curriculum_first
+    self.assertTrue(all(r["content_flag"] == "none" for r in sel), key)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : senior_compulsory
+
+======================================================================
+FAIL: test_analyze_wordlist_demo (test_v57.TestV57SDK.test_analyze_wordlist_demo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v57.py", line 109, in test_analyze_wordlist_demo
+    self.assertEqual(rep["target_preset_covered"], 27)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 28 != 27
+
+======================================================================
+FAIL: test_modern_topics_enter_school_presets (test_v58.TestV158DataAndPresets.test_modern_topics_enter_school_presets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v58.py", line 499, in test_modern_topics_enter_school_presets
+    self.assertEqual(keywords - set(lst), set(), preset)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'sustainable'
+'globalization' : junior_core
+
+======================================================================
+FAIL: test_miniprogram_seven_day_even_split (test_v58.TestV158ExporterRegression.test_miniprogram_seven_day_even_split)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v58.py", line 540, in test_miniprogram_seven_day_even_split
+    self.assertEqual(counts, [3, 2, 2, 2, 2, 2, 2])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [15, 0, 0, 0, 0, 0, 0] != [3, 2, 2, 2, 2, 2, 2]
+
+First differing element 0:
+15
+3
+
+- [15, 0, 0, 0, 0, 0, 0]
++ [3, 2, 2, 2, 2, 2, 2]
+
+======================================================================
+FAIL: test_preset_export_json (test_v58.TestV58Exporters.test_preset_export_json)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\词汇分级\tests\test_v58.py", line 181, in test_preset_export_json
+    self.assertEqual(res["count"], 500)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: 487 != 500
+
+----------------------------------------------------------------------
+Ran 420 tests in 53.525s
+
+FAILED (failures=26, skipped=2)

@@ -128,9 +128,12 @@ def main() -> int:
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8-sig", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=bl.COLUMNS, delimiter="\t")
+        writer = csv.DictWriter(fh, fieldnames=bl.COLUMNS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+    pkg_copy = ROOT / "src" / "cijie" / "data" / "cijie_lexicon_clean.tsv"
+    if pkg_copy.parent.exists():
+        pkg_copy.write_bytes(out.read_bytes())
     sp = Path(args.summary)
     sp.parent.mkdir(parents=True, exist_ok=True)
     sp.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")

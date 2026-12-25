@@ -83,6 +83,59 @@ HOMOGRAPH_METADATA_V158: Dict[str, Dict[str, str]] = {
         "entry_type": "inflected", "lemma": "be", "word_family_id": "be",
         "family_method": "inflection", "pos": "aux", "pos_secondary": "",
     },
+    # v1.59：系统补齐 be/do/have 的屈折形与形容词化分词，消除“entry_type=base 但 lemma 不同”的元数据矛盾。
+    "is": {
+        "entry_type": "inflected", "lemma": "be", "word_family_id": "be",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "am": {
+        "entry_type": "inflected", "lemma": "be", "word_family_id": "be",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "are": {
+        "entry_type": "inflected", "lemma": "be", "word_family_id": "be",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "were": {
+        "entry_type": "inflected", "lemma": "be", "word_family_id": "be",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "been": {
+        "entry_type": "inflected", "lemma": "be", "word_family_id": "be",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "being": {
+        "entry_type": "inflected", "lemma": "be", "word_family_id": "be",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "does": {
+        "entry_type": "inflected", "lemma": "do", "word_family_id": "do",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "did": {
+        "entry_type": "inflected", "lemma": "do", "word_family_id": "do",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "has": {
+        "entry_type": "inflected", "lemma": "have", "word_family_id": "have",
+        "family_method": "inflection", "pos": "aux", "pos_secondary": "",
+    },
+    "broken": {
+        "entry_type": "inflected", "lemma": "break", "word_family_id": "break",
+        "family_method": "inflection", "pos": "adj", "pos_secondary": "",
+    },
+    "hidden": {
+        "entry_type": "inflected", "lemma": "hide", "word_family_id": "hide",
+        "family_method": "inflection", "pos": "adj", "pos_secondary": "",
+    },
+    "driven": {
+        "entry_type": "inflected", "lemma": "drive", "word_family_id": "drive",
+        "family_method": "inflection", "pos": "adj", "pos_secondary": "",
+    },
+    "lost": {
+        "entry_type": "inflected", "lemma": "lose", "word_family_id": "lose",
+        "family_method": "inflection", "pos": "adj", "pos_secondary": "",
+    },
 }
 
 # 核心释义/原创例句覆盖；word 必须已存在于 13,907 条核心内容中。

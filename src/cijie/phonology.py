@@ -182,7 +182,7 @@ def normalize_espeak_ipa(ipa_text: str) -> str:
     - 保留成音节辅音（n̩/l̩/m̩）为 ə+n/l/m，避免 glutton 变成 glˈən；
     - 喉塞音 ʔ 在成音节鼻音前还原为 t（button/glutton → ...tən）；
     - 保留 ɜ/ɚ 的 r 色彩，ɹ→r、ɾ→t、ɡ→g，去掉 ʲ/ː/ˑ 与句末重音；
-    - ʌ→ə、ɐ→ə 与 CMU/eng-to-ipa 的记法保持一致。
+    - v1.59 起保留 ʌ（重读 STRUT）与 ɜ（r 化为 ɜr 或非重读 ər），不再把 ʌ 压成 ə。
     """
     if not ipa_text:
         return ""
@@ -196,11 +196,19 @@ def normalize_espeak_ipa(ipa_text: str) -> str:
     # eSpeak 用 ʔ 表示舌尖闪音/喉塞；成音节鼻音前应还原为 t。
     s = re.sub(r"ʔ(?=ə)", "t", s).replace("ʔ", "")
     for a, b in (
-        ("ᵻ", "ɪ"), ("ɜ", "ər"), ("ɚ", "ər"), ("ɝ", "ər"),
-        ("ɐ", "ə"), ("ʌ", "ə"), ("ʲ", ""), ("ː", ""), ("ˑ", ""),
+        ("ᵻ", "ɪ"), ("ɚ", "ər"), ("ɝ", "ər"),
+        ("ɐ", "ə"), ("ʲ", ""), ("ː", ""), ("ˑ", ""),
         ("dʒ", "ʤ"), ("tʃ", "ʧ"), ("rr", "r"),
     ):
         s = s.replace(a, b)
+    # eSpeak 的 ɜ 在重读音节对应 NURSE，保留为 ɜr；非重读再并回 ər。
+    s = s.replace("ɜ", "\x01")
+    s = re.sub(
+        r"([ˈˌ][^əɪɛæʌɑɔʊuɐ]*?)\x01",
+        lambda m: m.group(1) + "ɜr",
+        s,
+    )
+    s = s.replace("\x01", "ər")
     s = re.sub(r"\s+", "", s)
     return re.sub(r"[ˈˌ]+$", "", s)
 

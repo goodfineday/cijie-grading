@@ -22,6 +22,7 @@ import io
 import json
 import re
 import shutil
+import tempfile
 import zipfile
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
@@ -66,6 +67,7 @@ _XLSX_COLUMNS: Tuple[Tuple[str, str, int], ...] = (
     ("grade_band_zh", "学段中文", 16),
     ("zipf", "词频 zipf", 10),
     ("themes", "话题", 24),
+    ("content_status", "内容状态", 12),
 )
 
 
@@ -83,6 +85,15 @@ def _write_text_lf(path: Path, text: str, *, encoding: str = "utf-8") -> Path:
     tmp = path.with_name(path.name + ".tmp")
     with tmp.open("w", encoding=encoding, newline="\n") as fh:
         fh.write(text)
+    tmp.replace(path)
+    return path
+
+
+def _write_bytes_atomic(path: Path, data: bytes) -> Path:
+    """原子写入二进制内容（先写同目录临时文件，再替换）。"""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_bytes(data)
     tmp.replace(path)
     return path
 
@@ -215,6 +226,7 @@ def _flat_record(rec: Mapping[str, Any]) -> Dict[str, Any]:
         "grade_band_zh": rec.get("grade_band_zh", ""),
         "zipf": rec.get("zipf"),
         "themes": rec.get("themes", ""),
+        "content_status": rec.get("content_status", ""),
     }
 
 
@@ -260,13 +272,15 @@ def write_json_export(records: Sequence[Mapping[str, Any]], out_dir: Path, manif
 
 
 def write_csv_export(records: Sequence[Mapping[str, Any]], out_dir: Path) -> Path:
+    """写出 UTF-8 BOM + LF 的 CSV，并保证原子替换（失败不留半截文件）。"""
     path = out_dir / "words.csv"
     fields = [k for k, _, _ in _XLSX_COLUMNS]
-    with path.open("w", encoding="utf-8-sig", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=fields)
-        w.writeheader()
-        for rec in records:
-            w.writerow(_flat_record(rec))
+    buf = io.StringIO(newline="")
+    w = csv.DictWriter(buf, fieldnames=fields, lineterminator="\n")
+    w.writeheader()
+    for rec in records:
+        w.writerow(_flat_record(rec))
+    _write_bytes_atomic(path, ("\ufeff" + buf.getvalue()).encode("utf-8"))
     return path
 
 
@@ -307,32 +321,31 @@ def _anki_tags(rec: Mapping[str, Any], source: Mapping[str, Any]) -> str:
 def write_anki_export(records: Sequence[Mapping[str, Any]], out_dir: Path, manifest: Mapping[str, Any]) -> Path:
     path = out_dir / "anki_import.tsv"
     source = manifest.get("source") or {}
-    with path.open("w", encoding="utf-8", newline="") as fh:
-        fh.write("#separator:tab\n#html:true\n#columns:Front\tBack\tTags\n")
-        for rec in records:
-            front = _anki_front(rec)
-            back = _anki_back(rec)
-            tags = _anki_tags(rec, source)
-            fh.write("\t".join([front, back, tags]) + "\n")
-    return path
+    lines = ["#separator:tab\n", "#html:true\n", "#columns:Front\tBack\tTags\n"]
+    for rec in records:
+        front = _anki_front(rec)
+        back = _anki_back(rec)
+        tags = _anki_tags(rec, source)
+        lines.append("\t".join([front, back, tags]) + "\n")
+    return _write_text_lf(path, "".join(lines))
 
 
 def write_quizlet_export(records: Sequence[Mapping[str, Any]], out_dir: Path) -> Path:
     path = out_dir / "quizlet_import.tsv"
-    with path.open("w", encoding="utf-8", newline="") as fh:
-        for rec in records:
-            term = _clean_line(rec.get("word", ""))
-            ipa = _clean_line(rec.get("ipa", ""))
-            if ipa:
-                term = f"{term} /{ipa}/"
-            definition = _clean_line(rec.get("meaning_zh", ""))
-            example = _clean_line(rec.get("example_original", ""))
-            if example:
-                definition = f"{definition} | {example}" if definition else example
-            term = term.replace("\t", " ")
-            definition = definition.replace("\t", " ")
-            fh.write(f"{term}\t{definition}\n")
-    return path
+    lines: List[str] = []
+    for rec in records:
+        term = _clean_line(rec.get("word", ""))
+        ipa = _clean_line(rec.get("ipa", ""))
+        if ipa:
+            term = f"{term} /{ipa}/"
+        definition = _clean_line(rec.get("meaning_zh", ""))
+        example = _clean_line(rec.get("example_original", ""))
+        if example:
+            definition = f"{definition} | {example}" if definition else example
+        term = term.replace("\t", " ")
+        definition = definition.replace("\t", " ")
+        lines.append(f"{term}\t{definition}\n")
+    return _write_text_lf(path, "".join(lines))
 
 
 def _col_letter(index: int) -> str:
@@ -562,6 +575,10 @@ def write_html_export(records: Sequence[Mapping[str, Any]], out_dir: Path, manif
     return path
 
 
+MINIPROGRAM_PLAN_DAYS = 7
+MINIPROGRAM_DAILY_NEW_LIMIT = 20
+
+
 def write_miniprogram_export(records: Sequence[Mapping[str, Any]], out_dir: Path, manifest: Mapping[str, Any]) -> List[Path]:
     mp_dir = out_dir / "miniprogram"
     mp_dir.mkdir(parents=True, exist_ok=True)
@@ -570,31 +587,44 @@ def write_miniprogram_export(records: Sequence[Mapping[str, Any]], out_dir: Path
         "word", "ipa", "pos", "meaning_zh", "example_original",
         "cji", "cji_low", "cji_high", "gai", "grade_band", "grade_band_zh", "stage_code", "themes",
     )
-    with words_path.open("w", encoding="utf-8", newline="\n") as fh:
-        for rec in records:
-            row = {k: rec.get(k) for k in compact_keys if rec.get(k) not in (None, "")}
-            row["synthetic"] = True
-            row["human_review"] = False
-            fh.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
-    days = 7
-    base, remainder = divmod(len(records), days)
+    lines: List[str] = []
+    for rec in records:
+        row = {k: rec.get(k) for k in compact_keys if rec.get(k) not in (None, "")}
+        row["synthetic"] = True
+        row["human_review"] = False
+        if rec.get("content_status") == "missing":
+            row["content_status"] = "missing"
+        lines.append(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
+    _write_text_lf(words_path, "".join(lines))
+    days = MINIPROGRAM_PLAN_DAYS
+    cap = MINIPROGRAM_DAILY_NEW_LIMIT
     schedule = []
     cursor = 0
     for d in range(1, days + 1):
-        size = base + (1 if d <= remainder else 0)
-        chunk = [r["word"] for r in records[cursor : cursor + size]]
-        cursor += size
+        chunk = [r["word"] for r in records[cursor : cursor + cap]]
+        cursor += len(chunk)
         schedule.append({"day": d, "new": chunk, "new_count": len(chunk)})
+    introduced = cursor
+    remaining = len(records) - introduced
     plan_path = mp_dir / "plan.json"
     _write_text_lf(
         plan_path,
         json.dumps(
             {
-                "schema": "cijie-miniprogram-plan-1.0",
+                "schema": "cijie-miniprogram-plan-1.1",
                 "source": manifest.get("source"),
                 "days": days,
-                "order_rule": "保留来源选词顺序（预设词表按学段与课程优先顺序）；7 天尽量均分，余数从第 1 天起分配",
-                "introduced_total": len(records),
+                "daily_new_limit": cap,
+                "total_words": len(records),
+                "introduced_total": introduced,
+                "remaining_count": remaining,
+                "truncated": remaining > 0,
+                "next_plan_day": (days + 1) if remaining > 0 else None,
+                "order_rule": (
+                    "保留来源选词顺序（预设词表按学段与课程优先顺序），每天最多安排 "
+                    f"{cap} 个新词；7 天先覆盖前 {days * cap} 个词，未排入的词按同一顺序留到下一轮计划，"
+                    "不把上千词硬塞进 7 天"
+                ),
                 "schedule": schedule,
                 "boundary": BOUNDARY_NOTE,
             },
@@ -686,49 +716,90 @@ def export_learning_pack(
     bundle: bool = True,
     generated_at: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """导出学习包到 ``out_dir``；返回 manifest 与绝对路径清单。"""
+    """导出学习包到 ``out_dir``；先在同级 staging 目录生成全部产物，成功后再替换旧产物。
+
+    任一格式写出失败都不会破坏上一次已成功导出的文件；用户放在目录里的其他文件会保留。
+    """
     fmt_list = normalize_formats(formats)
     records, unknown, source = resolve_export_records(words, preset=preset, include_content=include_content)
     out = Path(out_dir)
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.mkdir(parents=True, exist_ok=True)
-    _remove_generated_artifacts(out)
     manifest = build_export_manifest(records, source=source, unknown_words=unknown, generated_at=generated_at)
-    file_entries: Dict[str, Path] = {}
-    for fmt in fmt_list:
-        if fmt == "json":
-            file_entries["words.json"] = write_json_export(records, out, manifest)
-        elif fmt == "csv":
-            file_entries["words.csv"] = write_csv_export(records, out)
-        elif fmt == "anki":
-            file_entries["anki_import.tsv"] = write_anki_export(records, out, manifest)
-        elif fmt == "quizlet":
-            file_entries["quizlet_import.tsv"] = write_quizlet_export(records, out)
-        elif fmt == "xlsx":
-            file_entries["cijie_words.xlsx"] = write_xlsx_export(records, out, manifest)
-        elif fmt == "html":
-            file_entries["printable.html"] = write_html_export(records, out, manifest)
-        elif fmt == "miniprogram":
-            for p in write_miniprogram_export(records, out, manifest):
-                rel = p.relative_to(out).as_posix()
-                file_entries[rel] = p
-    manifest["files"] = {
-        rel: {"bytes": p.stat().st_size, "sha256": _sha256_file(p)}
-        for rel, p in sorted(file_entries.items())
-    }
-    manifest_path = out / "manifest.json"
-    _write_text_lf(manifest_path, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
-    bundle_path: Optional[Path] = None
-    if bundle:
-        bundle_path = out.parent / f"{out.name}.zip"
-        _write_bundle_zip(out, bundle_path, file_entries, manifest_path)
-    return {
-        "ok": True,
-        "schema": EXPORT_SCHEMA,
-        "out_dir": str(out.resolve()),
-        "bundle": str(bundle_path.resolve()) if bundle_path else None,
-        "formats": fmt_list,
-        "count": len(records),
-        "unknown_words": unknown,
-        "manifest": manifest,
-        "manifest_path": str(manifest_path.resolve()),
-    }
+    staging = Path(tempfile.mkdtemp(prefix=f".{out.name}.stage-", dir=str(out.parent)))
+    backup = Path(tempfile.mkdtemp(prefix=f".{out.name}.backup-", dir=str(out.parent)))
+    try:
+        file_entries: Dict[str, Path] = {}
+        for fmt in fmt_list:
+            if fmt == "json":
+                file_entries["words.json"] = write_json_export(records, staging, manifest)
+            elif fmt == "csv":
+                file_entries["words.csv"] = write_csv_export(records, staging)
+            elif fmt == "anki":
+                file_entries["anki_import.tsv"] = write_anki_export(records, staging, manifest)
+            elif fmt == "quizlet":
+                file_entries["quizlet_import.tsv"] = write_quizlet_export(records, staging)
+            elif fmt == "xlsx":
+                file_entries["cijie_words.xlsx"] = write_xlsx_export(records, staging, manifest)
+            elif fmt == "html":
+                file_entries["printable.html"] = write_html_export(records, staging, manifest)
+            elif fmt == "miniprogram":
+                for p in write_miniprogram_export(records, staging, manifest):
+                    rel = p.relative_to(staging).as_posix()
+                    file_entries[rel] = p
+        manifest["files"] = {
+            rel: {"bytes": p.stat().st_size, "sha256": _sha256_file(p)}
+            for rel, p in sorted(file_entries.items())
+        }
+        stage_manifest = staging / "manifest.json"
+        _write_text_lf(stage_manifest, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+
+        # 把旧的已知产物移到备份目录，再将 staging 中的新产物移入；任何一步失败都回滚。
+        moved_old: List[Tuple[Path, Path]] = []
+        moved_new: List[Path] = []
+        try:
+            for name in _GENERATED_FILES_V157:
+                p = out / name
+                if p.is_file():
+                    dst = backup / name
+                    shutil.move(str(p), str(dst))
+                    moved_old.append((p, dst))
+            for name in _GENERATED_DIRS_V157:
+                p = out / name
+                if p.is_dir():
+                    dst = backup / name
+                    shutil.move(str(p), str(dst))
+                    moved_old.append((p, dst))
+            for child in list(staging.iterdir()):
+                dst = out / child.name
+                shutil.move(str(child), str(dst))
+                moved_new.append(dst)
+        except Exception:
+            for p in moved_new:
+                if p.is_dir():
+                    shutil.rmtree(p, ignore_errors=True)
+                elif p.exists():
+                    p.unlink(missing_ok=True)
+            for orig, saved in moved_old:
+                if saved.exists():
+                    shutil.move(str(saved), str(orig))
+            raise
+        bundle_path: Optional[Path] = None
+        if bundle:
+            bundle_path = out.parent / f"{out.name}.zip"
+            final_entries = {rel: out / rel for rel in file_entries}
+            _write_bundle_zip(out, bundle_path, final_entries, out / "manifest.json")
+        return {
+            "ok": True,
+            "schema": EXPORT_SCHEMA,
+            "out_dir": str(out.resolve()),
+            "bundle": str(bundle_path.resolve()) if bundle_path else None,
+            "formats": fmt_list,
+            "count": len(records),
+            "unknown_words": unknown,
+            "manifest": manifest,
+            "manifest_path": str((out / "manifest.json").resolve()),
+        }
+    finally:
+        shutil.rmtree(staging, ignore_errors=True)
+        shutil.rmtree(backup, ignore_errors=True)

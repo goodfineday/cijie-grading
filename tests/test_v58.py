@@ -28,7 +28,7 @@ def _run_cli(argv):
 
 class TestV58Exporters(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.58.0")
+        self.assertEqual(cijie.__version__, "1.59.0")
         for name in (
             "export_learning_pack", "preset_word_list", "EXPORT_SCHEMA",
             "init_learner_state", "apply_responses", "build_daily_plan", "diagnose_state",
@@ -57,7 +57,7 @@ class TestV58Exporters(unittest.TestCase):
             self.assertEqual(set(res["formats"]), set(exporters.DEFAULT_FORMATS))
             manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual(manifest["schema"], "cijie-export-1.0")
-            self.assertEqual(manifest["version"], "1.58.0")
+            self.assertEqual(manifest["version"], "1.59.0")
             self.assertEqual(manifest["count"], 2)
             self.assertEqual(manifest["generated_at"], "2026-12-25")
             self.assertTrue(manifest["synthetic"])
@@ -178,7 +178,8 @@ class TestV58Exporters(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             out = Path(td) / "preset"
             res = exporters.export_learning_pack(preset="primary_basic", out_dir=out, formats=["json"], bundle=False)
-            self.assertEqual(res["count"], 500)
+            # be/is/am/are/was/were/been/being 等 13 个屈折形归并到基础词元后，导出 487 个唯一词元。
+            self.assertEqual(res["count"], 487)
             self.assertEqual(res["manifest"]["source"]["type"], "preset")
             self.assertEqual(res["manifest"]["source"]["preset"], "primary_basic")
             self.assertEqual(len(res["manifest"]["unknown_words"]), 0)
@@ -491,12 +492,18 @@ class TestV158DataAndPresets(unittest.TestCase):
             "stress", "sustainable", "innovation", "globalization", "assessment",
             "algorithm", "digital",
         }
-        for preset in ("junior_core", "senior_compulsory", "senior_basic",
+        # v1.59：现代主题词按学段梯度进入，而非一次性硬塞给所有初中/高中档。
+        for preset in ("junior_basic", "junior_core", "senior_compulsory", "senior_basic",
                        "senior_selective", "senior_core", "senior_elective",
                        "cet4_core", "cet6_core"):
             lst = preset_word_list(preset)
             self.assertEqual(len(lst), len(set(lst)), preset)
-            self.assertEqual(keywords - set(lst), set(), preset)
+        self.assertEqual(keywords - set(preset_word_list("junior_basic")),
+                         {"technology", "pollution", "innovation", "assessment", "algorithm",
+                          "globalization", "sustainable", "digital"})
+        self.assertEqual(keywords - set(preset_word_list("junior_core")), {"globalization", "sustainable"})
+        for preset in ("senior_elective", "cet4_core", "cet6_core"):
+            self.assertEqual(keywords - set(preset_word_list(preset)), set(), preset)
         senior_core = set(preset_word_list("senior_core"))
         for archaic in ("goodly", "wistful", "approbation", "hovel"):
             self.assertNotIn(archaic, senior_core)
@@ -537,8 +544,12 @@ class TestV158ExporterRegression(unittest.TestCase):
             exporters.export_learning_pack(words=words, out_dir=out, formats=["miniprogram"], bundle=False)
             plan = json.loads((out / "miniprogram" / "plan.json").read_text(encoding="utf-8"))
             counts = [d["new_count"] for d in plan["schedule"]]
-            self.assertEqual(counts, [3, 2, 2, 2, 2, 2, 2])
+            # v1.59：每日新词上限 20；15 词不超过上限，排在第 1 天，其余天为 0。
+            self.assertEqual(counts, [15, 0, 0, 0, 0, 0, 0])
             self.assertEqual(sum(counts), 15)
+            self.assertEqual(plan["daily_new_limit"], 20)
+            self.assertEqual(plan["total_words"], 15)
+            self.assertEqual(plan["remaining_count"], 0)
 
     def test_xlsx_bytes_deterministic(self):
         words = ["environment", "improve", "protect"]

@@ -24,7 +24,7 @@ from cijie.usage_notes import USAGE_BY_WORD, USAGE_PROVENANCE
 
 class TestV53(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(__version__, "1.58.0")
+        self.assertEqual(__version__, "1.59.0")
         self.assertIn("usage_notes_for_word", cijie.__all__)
         self.assertIn("validate_usage_notes", cijie.__all__)
 
@@ -97,9 +97,9 @@ class TestV53(unittest.TestCase):
         self.assertGreater(len({r["source_module"] for r in rows}), 50)
 
     def test_data_contract_v154(self):
-        out = ROOT / "dist_data" / "cijie-1.58.0"
+        out = ROOT / "dist_data" / "cijie-1.59.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.58.0")
+        self.assertEqual(manifest["lexicon_version"], "1.59.0")
         self.assertEqual(manifest["counts"]["usage_notes"], 758)
         self.assertEqual(manifest["counts"]["content_provenance"], 13907)
         self.assertEqual(manifest["counts"]["senses_phrases"], 3046)

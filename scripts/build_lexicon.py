@@ -34,6 +34,7 @@ from cijie.grade_alignment import grade_summary
 from cijie.provenance import CONTENT_LICENSE
 from cijie.semantics_extra import CURATED_WORDS
 from cijie.manual_ipa import MANUAL_IPA
+from cijie.ipa import batch_cmu_pronunciations, choose_cmu_pronunciation, cmu_line_to_ipa, normalize_ipa_style
 from cijie.scoring import analyze, estimate_uncertainty
 from cijie.senses_phrases import content_seed_summary
 from cijie.themes import theme_counts
@@ -184,14 +185,16 @@ def build_lexicon(
     # 对 CMUdict 未收录的词，优先使用 Misaki（Apache-2.0）英语词典及本项目
 # 词素组合规则生成 IPA（misaki_lexicon_ipa / cijie_morph_ipa / cijie_rule_ipa）；
 # 不再使用 eSpeak NG。若仍不可用，再回退到保守词缀合成。
+    # v1.59：直接读取 CMUdict ARPAbet 并按标准美式 IPA 映射（AH→ʌ/ə、ER→ɜr/ər、补主重音），
+    # 多读音词采用首个 citation 变体，修正旧版 eng_to_ipa 把重读 AH/ER 压成 ə 及取末尾变体的问题。
+    cmu_rows = batch_cmu_pronunciations(words)
     cmu_ipa: dict[str, str] = {}
-    for word in words:
-        try:
-            ipa_raw = eng_to_ipa.convert(word).strip()
-        except Exception:
-            ipa_raw = ""
-        if ipa_raw and "*" not in ipa_raw and " " not in ipa_raw:
-            cmu_ipa[word] = ipa_raw
+    for word, lines in zip(words, cmu_rows):
+        line = choose_cmu_pronunciation(lines or [])
+        if line:
+            converted = cmu_line_to_ipa(line)
+            if converted and " " not in converted and "*" not in converted:
+                cmu_ipa[word] = converted
 
     # 英式拼写 -> 美式拼写归一化（仅在归一词确实存在于 CMU 表时采用），
     # 用于恢复 authorise/calibre/flavour 等词的 CMU 音标。
@@ -249,7 +252,7 @@ def build_lexicon(
 
     g2p_lexicon = load_ipa_lexicon()
 
-    IPA_ALLOWED_RE = re.compile(r"[a-zʤʧəɪɛæʊɑɔˈˌŋθðʃʒɜ]+")
+    IPA_ALLOWED_RE = re.compile(r"[a-zʤʧəɪɛæʌʊɑɔˈˌŋθðʃʒɜ]+")
 
     affix_rules: list[tuple[str, str]] = [
         ("ability", "əˈbɪləti"),
@@ -324,8 +327,8 @@ def build_lexicon(
             frequency_evidence = "missing"
             zipf_confidence = "none"
         ipa_source = ""
-        if word in MANUAL_IPA:
-            ipa = MANUAL_IPA[word]
+        if word in MANUAL_IPA_OVERRIDES:
+            ipa = MANUAL_IPA_OVERRIDES[word]
             ipa_source = "cijie_manual_ipa"
         elif word in cmu_ipa:
             ipa = cmu_ipa[word]
@@ -333,10 +336,14 @@ def build_lexicon(
         elif word in cmu_variant:
             ipa = cmu_variant[word][1]
             ipa_source = "cmudict_spelling_variant"
+        elif word in MANUAL_IPA:
+            ipa = normalize_ipa_style(MANUAL_IPA[word])
+            ipa_source = "cijie_manual_ipa"
         else:
             ipa, ipa_source = generate_ipa(word, g2p_lexicon)
+            ipa = normalize_ipa_style(ipa)
             if not ipa:
-                ipa = compose_ipa(word)
+                ipa = normalize_ipa_style(compose_ipa(word))
                 ipa_source = "affix_composed_approx" if ipa else ""
         if ipa:
             ipa_available += 1
@@ -526,9 +533,16 @@ def main() -> int:
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=COLUMNS, delimiter="\t")
+        writer = csv.DictWriter(fh, fieldnames=COLUMNS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+    # 同步随包副本，避免根目录与 src/cijie/data 的字节漂移。
+    try:
+        pkg_copy = Path(__file__).resolve().parents[1] / "src" / "cijie" / "data" / "cijie_lexicon.tsv"
+        if pkg_copy.parent.exists() and pkg_copy.resolve() != out_path.resolve():
+            pkg_copy.write_bytes(out_path.read_bytes())
+    except OSError:
+        pass
     summary_path = Path(args.summary)
     summary_path.parent.mkdir(parents=True, exist_ok=True)
     summary_path.write_text(

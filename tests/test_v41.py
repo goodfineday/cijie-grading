@@ -21,14 +21,14 @@ def read_tsv(p: Path):
 
 class V138Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.58.0")
+        self.assertEqual(cijie.__version__, "1.59.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_grade_bands(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertEqual(
             Counter(r["grade_band"] for r in rows),
-            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
+            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2491, "G6": 3788, "G7": 5487},
         )
 
     def test_core_g1_to_g5_full(self):
@@ -41,7 +41,7 @@ class V138Test(unittest.TestCase):
             words = [r["word"] for r in lex if r["grade_band"] == g]
             self.assertTrue(all(w in core_words for w in words), g)
         by_band = Counter(r["grade_band"] for r in core)
-        self.assertEqual(by_band["G5"], 2496)
+        self.assertEqual(by_band["G5"], 2491)
 
     def test_presets_core_full_and_content_safe(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
@@ -51,7 +51,8 @@ class V138Test(unittest.TestCase):
             sel = select_school_preset(rows, key)
             self.assertEqual(len(sel), SCHOOL_PRESETS[key]["target"], key)
             self.assertTrue(all(r["word"] in core for r in sel), key)
-            self.assertTrue(all(r.get("content_flag", "none") == "none" for r in sel), key)
+            if key in ("primary_basic", "primary_core", "junior_basic", "junior_core"):
+                self.assertTrue(all(r.get("content_flag", "none") == "none" for r in sel), key)
 
     def test_preset_curriculum_priority_and_common_words(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")

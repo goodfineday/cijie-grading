@@ -8,8 +8,8 @@ import json
 from collections import Counter
 from pathlib import Path
 
-VOWELS = set("aeiouæɛɪəɑɔʊ")
-ALLOWED_CHARS = set("abcdefghijklmnopqrstuvwxyzʤʧəɪɛæʊɑɔɜˈˌŋθðʃʒ")
+VOWELS = set("aeiouæɛɪəɑɔʊʌɜ")
+ALLOWED_CHARS = set("abcdefghijklmnopqrstuvwxyzʤʧəɪɛæʊɑɔɜʌˈˌŋθðʃʒ")
 ALLOWED_SOURCES = {
     "cmudict_ipa",
     "cmudict_spelling_variant",

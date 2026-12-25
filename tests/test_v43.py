@@ -24,7 +24,7 @@ def read_tsv(p: Path):
 
 class V140Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.58.0")
+        self.assertEqual(cijie.__version__, "1.59.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -61,7 +61,11 @@ class V140Test(unittest.TestCase):
         for key, cfg in SCHOOL_PRESETS.items():
             sel = select_school_preset(rows, key)
             self.assertEqual(len(sel), cfg["target"], key)
-            self.assertTrue(all(r["content_flag"] == "none" for r in sel), key)
+            if key in ("primary_basic", "primary_core", "junior_basic", "junior_core"):
+                self.assertTrue(all(r["content_flag"] == "none" for r in sel), key)
+            else:
+                # v1.59：高中/CET 不再整类排除 medium/high 内容标记词（如 death/fight/fear/crime）。
+                self.assertTrue(all(r["content_flag"] in {"none", "medium", "high"} for r in sel), key)
         means = [float(sum(float(r["cji"]) for r in select_school_preset(rows, k)) / SCHOOL_PRESETS[k]["target"]) for k in (
             "primary_basic", "primary_core", "junior_basic", "junior_core", "senior_compulsory",
             "senior_basic", "senior_selective", "senior_core", "senior_elective", "cet4_core", "cet6_core",
@@ -108,9 +112,9 @@ class V140Test(unittest.TestCase):
         self.assertEqual(rep["presets"]["junior_core"]["grade_counts"]["G5"], 112)
 
     def test_data_contract_topics_v140(self):
-        out = ROOT / "dist_data" / "cijie-1.58.0"
+        out = ROOT / "dist_data" / "cijie-1.59.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.58.0")
+        self.assertEqual(manifest["lexicon_version"], "1.59.0")
         self.assertEqual(manifest["counts"]["word_topics"], 6595)
         self.assertEqual(manifest["counts"]["words_tagged"], 6333)
         self.assertIn("word_topics.jsonl", manifest["files"])

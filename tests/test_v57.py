@@ -54,7 +54,7 @@ def _request(url: str, payload=None, method=None, raw_body=None):
 
 class TestV57SDK(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.58.0")
+        self.assertEqual(cijie.__version__, "1.59.0")
         for name in ("lookup_word", "batch_grade", "analyze_wordlist", "analyze_text", "analyze_real_efficacy"):
             self.assertTrue(hasattr(cijie, name), name)
 
@@ -101,18 +101,18 @@ class TestV57SDK(unittest.TestCase):
 
     def test_analyze_wordlist_demo(self):
         rep = sdk.analyze_wordlist(DEMO_WORDS, target_preset="junior_core", days=7, include_markdown=True)
-        self.assertEqual(rep["version"], "1.58.0")
+        self.assertEqual(rep["version"], "1.59.0")
         self.assertEqual(rep["summary"]["n_matched"], 30)
         self.assertEqual(rep["summary"]["n_unknown"], 0)
         self.assertEqual(rep["recommended_preset"], "junior_core")
         self.assertEqual(rep["target_preset"], "junior_core")
-        self.assertEqual(rep["target_preset_covered"], 27)
-        self.assertEqual(rep["target_preset_need_learning"], 3)
-        self.assertAlmostEqual(rep["target_preset_coverage"], 27 / 30, places=4)
+        self.assertEqual(rep["target_preset_covered"], 28)
+        self.assertEqual(rep["target_preset_need_learning"], 2)
+        self.assertAlmostEqual(rep["target_preset_coverage"], 28 / 30, places=4)
         self.assertEqual(len(rep["preset_coverage"]), 11)
         self.assertEqual(len(rep["records"]), 30)
         self.assertEqual(len(rep["learning_plan"]["schedule"]), 7)
-        self.assertEqual(len(rep["learning_plan"]["words"]), 3)
+        self.assertEqual(len(rep["learning_plan"]["words"]), 2)
         self.assertTrue(rep["synthetic"])
         self.assertFalse(rep["human_review"])
         self.assertTrue(any("不是官方" in b for b in rep["boundaries"]))
@@ -120,7 +120,7 @@ class TestV57SDK(unittest.TestCase):
         for token in ("学段词表画像", "11 档原创学段预设", "7 天学习路径", "不是官方词表或考试范围"):
             self.assertIn(token, rep["markdown"])
         missing = [r["word"] for r in rep["records"] if not r["in_target_preset"]]
-        self.assertEqual(missing, ["decide", "explain", "experience"])
+        self.assertEqual(missing, ["decide", "explain"])
 
     def test_analyze_wordlist_errors_and_caps(self):
         with self.assertRaises(ValueError):
@@ -173,7 +173,7 @@ class TestV57API(unittest.TestCase):
     def test_health_presets_and_word(self):
         code, body, headers = _request(self.base + "/health")
         self.assertEqual(code, 200)
-        self.assertEqual(body["version"], "1.58.0")
+        self.assertEqual(body["version"], "1.59.0")
         self.assertEqual(body["service"], "cijie-api")
         self.assertEqual(headers.get("Access-Control-Allow-Origin"), "*")
         code, body, _ = _request(self.base + "/v1/presets")
@@ -282,7 +282,7 @@ class TestV57Pilot(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             man = pilot.write_pilot_kit(td, preset="primary_core", participants=6, items=12, seed=7)
             self.assertEqual(man["schema"], "cijie-pilot-kit-1.0")
-            self.assertEqual(man["version"], "1.58.0")
+            self.assertEqual(man["version"], "1.59.0")
             self.assertFalse(man["contains_real_data"])
             self.assertEqual(man["participants"], 6)
             self.assertEqual(man["items"], 12)
