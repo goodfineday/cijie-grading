@@ -5,8 +5,8 @@
     "n_rows": 15753,
     "tier_counts": {
       "P0_early_grades": 3961,
-      "P3_content_backlog": 2341,
-      "P3_routine": 7744,
+      "P3_content_backlog": 1842,
+      "P3_routine": 8243,
       "P1_low_freq_evidence": 1010,
       "P2_high_freq": 541,
       "P0_content_sensitive": 93,
@@ -14,7 +14,7 @@
     }
   },
   "precheck": {
-    "n_checked": 13407,
+    "n_checked": 13907,
     "n_flagged": 0,
     "flagged_ratio": 0.0,
     "by_band_checked": {
@@ -23,8 +23,8 @@
       "G3": 1579,
       "G4": 1608,
       "G5": 2496,
-      "G6": 3395,
-      "G7": 3529
+      "G6": 3783,
+      "G7": 3641
     },
     "flag_counts": {},
     "samples": []

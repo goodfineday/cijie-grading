@@ -1,0 +1,705 @@
+{
+  "version": "1.51.0",
+  "core_entries": 13907,
+  "core_unique_words": 13907,
+  "core_examples_unique": 13907,
+  "core_duplicate_examples": 0,
+  "senses_phrases_entries": 2365,
+  "sense_entries": 1071,
+  "phrase_entries": 1294,
+  "duplicate_sense_ids": [],
+  "duplicate_phrase_texts": [],
+  "exact_duplicate_examples_all": 0,
+  "exact_duplicate_examples_sample": [],
+  "ngram8_total": 19437,
+  "ngram8_unique": 19420,
+  "ngram8_repeated_gram_types": 17,
+  "ngram8_repeated_instance_ratio": 0.0017,
+  "ngram8_repeated_sample": [
+    [
+      "an eye on the soup for a minute",
+      2
+    ],
+    [
+      "arch stands at the entrance to the old",
+      2
+    ],
+    [
+      "contrast the second method uses much less water",
+      2
+    ],
+    [
+      "do not judge a book by its cover",
+      2
+    ],
+    [
+      "heavy rain can cause small rivers to rise",
+      2
+    ],
+    [
+      "is hard to conceive of a city without",
+      2
+    ],
+    [
+      "it is hard to conceive of a city",
+      2
+    ],
+    [
+      "keep an eye on the soup for a",
+      2
+    ],
+    [
+      "shoes were wet after the walk in the",
+      2
+    ],
+    [
+      "stands at the entrance to the old city",
+      2
+    ],
+    [
+      "the chief reason for the delay was the",
+      2
+    ],
+    [
+      "the old mill site is now a quiet",
+      2
+    ],
+    [
+      "we are short of chairs for the evening",
+      2
+    ],
+    [
+      "we sat on the bank and watched the",
+      2
+    ],
+    [
+      "write your name at the top of the",
+      2
+    ]
+  ],
+  "core_grade_mismatch_n": 0,
+  "core_grade_mismatch_sample": [],
+  "g7_high_zipf_watchlist": [
+    {
+      "word": "consequently",
+      "zipf": 4.27
+    },
+    {
+      "word": "unfortunately",
+      "zipf": 4.26
+    },
+    {
+      "word": "considerably",
+      "zipf": 4.24
+    },
+    {
+      "word": "comparatively",
+      "zipf": 4.23
+    },
+    {
+      "word": "deliberately",
+      "zipf": 4.23
+    },
+    {
+      "word": "unconsciously",
+      "zipf": 4.23
+    }
+  ],
+  "g6_low_zipf_watchlist": [
+    {
+      "word": "aerosol",
+      "zipf": 0.59
+    },
+    {
+      "word": "airfield",
+      "zipf": 0.59
+    },
+    {
+      "word": "antigen",
+      "zipf": 0.59
+    },
+    {
+      "word": "aphid",
+      "zipf": 0.59
+    },
+    {
+      "word": "aquifer",
+      "zipf": 0.59
+    },
+    {
+      "word": "artwork",
+      "zipf": 0.59
+    },
+    {
+      "word": "avian",
+      "zipf": 0.59
+    },
+    {
+      "word": "avocado",
+      "zipf": 0.59
+    },
+    {
+      "word": "bagel",
+      "zipf": 0.59
+    },
+    {
+      "word": "bailout",
+      "zipf": 0.59
+    },
+    {
+      "word": "banger",
+      "zipf": 0.59
+    },
+    {
+      "word": "batik",
+      "zipf": 0.59
+    },
+    {
+      "word": "bikini",
+      "zipf": 0.59
+    },
+    {
+      "word": "biomass",
+      "zipf": 0.59
+    },
+    {
+      "word": "biome",
+      "zipf": 0.59
+    },
+    {
+      "word": "bistro",
+      "zipf": 0.59
+    },
+    {
+      "word": "blogger",
+      "zipf": 0.59
+    },
+    {
+      "word": "bollard",
+      "zipf": 0.59
+    },
+    {
+      "word": "burnout",
+      "zipf": 0.59
+    },
+    {
+      "word": "burrito",
+      "zipf": 0.59
+    },
+    {
+      "word": "canola",
+      "zipf": 0.59
+    },
+    {
+      "word": "cashew",
+      "zipf": 0.59
+    },
+    {
+      "word": "catwalk",
+      "zipf": 0.59
+    },
+    {
+      "word": "combo",
+      "zipf": 0.59
+    },
+    {
+      "word": "crofter",
+      "zipf": 0.59
+    },
+    {
+      "word": "cupcake",
+      "zipf": 0.59
+    },
+    {
+      "word": "debunk",
+      "zipf": 0.59
+    },
+    {
+      "word": "dojo",
+      "zipf": 0.59
+    },
+    {
+      "word": "dopamine",
+      "zipf": 0.59
+    },
+    {
+      "word": "downtime",
+      "zipf": 0.59
+    }
+  ],
+  "coverage_by_band": {
+    "G1": {
+      "lexicon": 400,
+      "core": 400,
+      "coverage": 1.0
+    },
+    "G2": {
+      "lexicon": 400,
+      "core": 400,
+      "coverage": 1.0
+    },
+    "G3": {
+      "lexicon": 1579,
+      "core": 1579,
+      "coverage": 1.0
+    },
+    "G4": {
+      "lexicon": 1608,
+      "core": 1608,
+      "coverage": 1.0
+    },
+    "G5": {
+      "lexicon": 2496,
+      "core": 2496,
+      "coverage": 1.0
+    },
+    "G6": {
+      "lexicon": 3783,
+      "core": 3783,
+      "coverage": 1.0
+    },
+    "G7": {
+      "lexicon": 5487,
+      "core": 3641,
+      "coverage": 0.6636
+    }
+  },
+  "topn_coverage": {
+    "1750": {
+      "G6": {
+        "n": 1750,
+        "core": 1750,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 1750,
+        "core": 1750,
+        "coverage": 1.0
+      }
+    },
+    "2000": {
+      "G6": {
+        "n": 2000,
+        "core": 2000,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 2000,
+        "core": 2000,
+        "coverage": 1.0
+      }
+    },
+    "2250": {
+      "G6": {
+        "n": 2250,
+        "core": 2250,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 2250,
+        "core": 2250,
+        "coverage": 1.0
+      }
+    },
+    "2500": {
+      "G6": {
+        "n": 2500,
+        "core": 2500,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 2500,
+        "core": 2500,
+        "coverage": 1.0
+      }
+    },
+    "3000": {
+      "G6": {
+        "n": 3000,
+        "core": 3000,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 3000,
+        "core": 3000,
+        "coverage": 1.0
+      }
+    }
+  },
+  "gaps": {
+    "G6": {
+      "missing_n": 0,
+      "top60": []
+    },
+    "G7": {
+      "missing_n": 1846,
+      "top60": [
+        {
+          "word": "calamitous",
+          "zipf": 2.45,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "chamomile",
+          "zipf": 2.45,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "communism",
+          "zipf": 2.45,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "concomitant",
+          "zipf": 2.45,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "drumstick",
+          "zipf": 2.45,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "grapefruit",
+          "zipf": 2.45,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "infringe",
+          "zipf": 2.45,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "landslide",
+          "zipf": 2.45,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "neutralize",
+          "zipf": 2.45,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "persimmon",
+          "zipf": 2.45,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "reopening",
+          "zipf": 2.45,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "rereading",
+          "zipf": 2.45,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "separator",
+          "zipf": 2.45,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "spaceship",
+          "zipf": 2.45,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "summarise",
+          "zipf": 2.45,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "transcend",
+          "zipf": 2.45,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "transmute",
+          "zipf": 2.45,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "untangle",
+          "zipf": 2.45,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "apostrophe",
+          "zipf": 2.44,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "astrology",
+          "zipf": 2.44,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "captious",
+          "zipf": 2.44,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "compendium",
+          "zipf": 2.44,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "comprehensively",
+          "zipf": 2.44,
+          "pos": "adv",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "metaphorical",
+          "zipf": 2.44,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "passivity",
+          "zipf": 2.44,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "shareholder",
+          "zipf": 2.44,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "tolerantly",
+          "zipf": 2.44,
+          "pos": "adv",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "vegetarian",
+          "zipf": 2.44,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "zoologist",
+          "zipf": 2.44,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "acquittal",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "acrimonious",
+          "zipf": 2.43,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "augmentation",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "cockroach",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "compactness",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "congratulatory",
+          "zipf": 2.43,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "dethrone",
+          "zipf": 2.43,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "disenchantment",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "disproportionately",
+          "zipf": 2.43,
+          "pos": "adv",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "gravestone",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "headstone",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "immolation",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "improbably",
+          "zipf": 2.43,
+          "pos": "adv",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "incitement",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "informational",
+          "zipf": 2.43,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "misrepresentation",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "nastiness",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "professorship",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "reciprocity",
+          "zipf": 2.43,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "sulfuric",
+          "zipf": 2.43,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "unequally",
+          "zipf": 2.43,
+          "pos": "adv",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "avocation",
+          "zipf": 2.42,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "condiment",
+          "zipf": 2.42,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "embellish",
+          "zipf": 2.42,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "fractional",
+          "zipf": 2.42,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "horticulture",
+          "zipf": 2.42,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "implicate",
+          "zipf": 2.42,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "impressionist",
+          "zipf": 2.42,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "invalidate",
+          "zipf": 2.42,
+          "pos": "verb",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "legitimacy",
+          "zipf": 2.42,
+          "pos": "noun",
+          "frequency_evidence": "corpus_measured"
+        },
+        {
+          "word": "olfactory",
+          "zipf": 2.42,
+          "pos": "adj",
+          "frequency_evidence": "corpus_measured"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "n-gram 自检仅检查项目内部重复/模板化，不等同于外部查重或法律意见。",
+    "学段/词性异常清单只作下一轮校准线索，不修改 CGF-1.4/GAI-1.2 冻结模型。",
+    "词频为 CiJie-Original-Frequency-1.4，完全由本项目脚本统计公版+原创语料生成。"
+  ]
+}

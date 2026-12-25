@@ -1,14 +1,14 @@
 {
-  "n_entries": 13407,
-  "n_unique": 13407,
+  "n_entries": 13907,
+  "n_unique": 13907,
   "grade_counts": {
     "G1": 400,
     "G3": 1579,
     "G2": 400,
     "G4": 1608,
     "G5": 2496,
-    "G6": 3395,
-    "G7": 3529
+    "G6": 3783,
+    "G7": 3641
   },
   "issue_counts": {},
   "issues": [],
@@ -547,6 +547,11 @@
       "word": "holocaust",
       "type": "flagged_headword_in_core",
       "detail": "high"
+    },
+    {
+      "word": "nightshade",
+      "type": "flagged_headword_in_core",
+      "detail": "medium"
     }
   ],
   "ok": true,

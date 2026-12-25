@@ -22,7 +22,7 @@ def _lex(path: Path):
 
 class V130Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.50.0")
+        self.assertEqual(cijie.__version__, "1.51.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_default_lexicon_uses_own_frequency(self):
@@ -79,7 +79,7 @@ class V130Test(unittest.TestCase):
             build_lexicon.build_lexicon(["cat"], samples=1, seed=1, zipf_map={})
 
     def test_core_g1_g2_full_after_switch(self):
-        self.assertEqual(len(CORE_ENTRIES), 13407)
+        self.assertEqual(len(CORE_ENTRIES), 13907)
         rows = _lex(ROOT / "data" / "cijie_lexicon.tsv")
         for band in ("G1", "G2"):
             for row in rows:
