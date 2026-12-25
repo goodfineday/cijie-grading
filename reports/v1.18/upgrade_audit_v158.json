@@ -1,0 +1,555 @@
+{
+  "schema": "cijie-upgrade-audit-1.58",
+  "version": "1.58.0",
+  "generated_at": "2026-12-25",
+  "synthetic": true,
+  "human_review": false,
+  "is_official_curriculum": false,
+  "lexicon": {
+    "rows": 15753,
+    "columns": 60,
+    "ipa_nonempty": 15753,
+    "ipa_missing": []
+  },
+  "core_content": {
+    "entries": 13907,
+    "unique_words": 13907,
+    "examples": 13907,
+    "unique_core_examples": 13907,
+    "duplicate_core_examples": 0,
+    "unique_all_examples": 16953,
+    "duplicates_all": 0,
+    "by_band": {
+      "G1": 400,
+      "G2": 400,
+      "G3": 1579,
+      "G4": 1608,
+      "G5": 2496,
+      "G6": 3783,
+      "G7": 3641
+    }
+  },
+  "senses_phrases": {
+    "senses": 1331,
+    "phrases": 1715,
+    "total": 3046
+  },
+  "homographs": {
+    "checked": 17,
+    "passed": 17,
+    "rows": [
+      {
+        "word": "found",
+        "entry_type": "base",
+        "lemma": "found",
+        "meaning_zh": "建立；创办；find 的过去式",
+        "example_original": "They plan to found a school reading club this year.",
+        "ok": true
+      },
+      {
+        "word": "may",
+        "entry_type": "base",
+        "lemma": "may",
+        "meaning_zh": "可以；可能；五月（May）",
+        "example_original": "May I open the window after class?",
+        "ok": true
+      },
+      {
+        "word": "march",
+        "entry_type": "base",
+        "lemma": "march",
+        "meaning_zh": "行进；游行；三月（March）",
+        "example_original": "The students march in the school parade every spring.",
+        "ok": true
+      },
+      {
+        "word": "august",
+        "entry_type": "base",
+        "lemma": "august",
+        "meaning_zh": "八月（August）；威严的",
+        "example_original": "The new term begins in August.",
+        "ok": true
+      },
+      {
+        "word": "polish",
+        "entry_type": "base",
+        "lemma": "polish",
+        "meaning_zh": "擦亮；抛光；波兰的；波兰语",
+        "example_original": "Please polish your shoes before the ceremony.",
+        "ok": true
+      },
+      {
+        "word": "china",
+        "entry_type": "base",
+        "lemma": "china",
+        "meaning_zh": "中国；瓷器",
+        "example_original": "China is famous for fine china.",
+        "ok": true
+      },
+      {
+        "word": "saw",
+        "entry_type": "base",
+        "lemma": "saw",
+        "meaning_zh": "锯子；看见（see 的过去式）",
+        "example_original": "He used a saw to cut the wood.",
+        "ok": true
+      },
+      {
+        "word": "lay",
+        "entry_type": "base",
+        "lemma": "lay",
+        "meaning_zh": "放置；下蛋；lie 的过去式",
+        "example_original": "Please lay the books on the desk.",
+        "ok": true
+      },
+      {
+        "word": "rose",
+        "entry_type": "base",
+        "lemma": "rose",
+        "meaning_zh": "玫瑰；rise 的过去式",
+        "example_original": "A red rose is growing beside the gate.",
+        "ok": true
+      },
+      {
+        "word": "shot",
+        "entry_type": "base",
+        "lemma": "shot",
+        "meaning_zh": "射击；投篮；镜头；shoot 的过去式",
+        "example_original": "He took a shot at the basket.",
+        "ok": true
+      },
+      {
+        "word": "spoke",
+        "entry_type": "base",
+        "lemma": "spoke",
+        "meaning_zh": "辐条；说话（speak 的过去式）",
+        "example_original": "One spoke of the wheel was broken.",
+        "ok": true
+      },
+      {
+        "word": "thought",
+        "entry_type": "base",
+        "lemma": "thought",
+        "meaning_zh": "想法；思考；think 的过去式",
+        "example_original": "That is a useful thought for our project.",
+        "ok": true
+      },
+      {
+        "word": "bit",
+        "entry_type": "base",
+        "lemma": "bit",
+        "meaning_zh": "一点；少量；咬（bite 的过去式）",
+        "example_original": "Add a bit of salt to the soup.",
+        "ok": true
+      },
+      {
+        "word": "felt",
+        "entry_type": "base",
+        "lemma": "felt",
+        "meaning_zh": "感觉（feel 的过去式）；毛毡",
+        "example_original": "She felt happy after the good news.",
+        "ok": true
+      },
+      {
+        "word": "drunk",
+        "entry_type": "base",
+        "lemma": "drunk",
+        "meaning_zh": "喝醉的；喝（drink 的过去分词）",
+        "example_original": "He has drunk enough water for today.",
+        "ok": true
+      },
+      {
+        "word": "had",
+        "entry_type": "inflected",
+        "lemma": "have",
+        "meaning_zh": "有；吃（have 的过去式/过去分词）",
+        "example_original": "She had a red apple after lunch.",
+        "ok": true
+      },
+      {
+        "word": "was",
+        "entry_type": "inflected",
+        "lemma": "be",
+        "meaning_zh": "是（be 的过去式）",
+        "example_original": "The film was interesting from the first scene.",
+        "ok": true
+      }
+    ]
+  },
+  "provenance": {
+    "rows": 13907,
+    "override_rows": 17,
+    "human_review_true": 0
+  },
+  "presets": {
+    "primary_basic": {
+      "target": 500,
+      "count": 500,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 100
+      },
+      "modern_hits": [],
+      "modern_missing": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ]
+    },
+    "primary_core": {
+      "target": 800,
+      "count": 800,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400
+      },
+      "modern_hits": [],
+      "modern_missing": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ]
+    },
+    "junior_basic": {
+      "target": 1600,
+      "count": 1600,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 588,
+        "G4": 89,
+        "G5": 81,
+        "G6": 28,
+        "G7": 14
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    },
+    "junior_core": {
+      "target": 1800,
+      "count": 1800,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 708,
+        "G4": 122,
+        "G5": 106,
+        "G6": 44,
+        "G7": 20
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    },
+    "senior_compulsory": {
+      "target": 2100,
+      "count": 2100,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 872,
+        "G4": 168,
+        "G5": 158,
+        "G6": 78,
+        "G7": 24
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    },
+    "senior_basic": {
+      "target": 3000,
+      "count": 3000,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1293,
+        "G4": 331,
+        "G5": 311,
+        "G6": 235,
+        "G7": 30
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    },
+    "senior_selective": {
+      "target": 3100,
+      "count": 3100,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1321,
+        "G4": 353,
+        "G5": 329,
+        "G6": 257,
+        "G7": 40
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    },
+    "senior_core": {
+      "target": 3500,
+      "count": 3500,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1430,
+        "G4": 461,
+        "G5": 440,
+        "G6": 320,
+        "G7": 49
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    },
+    "senior_elective": {
+      "target": 4200,
+      "count": 4200,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1541,
+        "G4": 640,
+        "G5": 654,
+        "G6": 421,
+        "G7": 144
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    },
+    "cet4_core": {
+      "target": 4500,
+      "count": 4500,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1557,
+        "G4": 731,
+        "G5": 740,
+        "G6": 463,
+        "G7": 209
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    },
+    "cet6_core": {
+      "target": 6000,
+      "count": 6000,
+      "unique": true,
+      "core_coverage": 1.0,
+      "band_counts": {
+        "G1": 400,
+        "G2": 400,
+        "G3": 1579,
+        "G4": 1153,
+        "G5": 1089,
+        "G6": 788,
+        "G7": 591
+      },
+      "modern_hits": [
+        "technology",
+        "data",
+        "software",
+        "climate",
+        "pollution",
+        "volunteer",
+        "stress",
+        "sustainable",
+        "innovation",
+        "globalization",
+        "assessment",
+        "algorithm",
+        "digital"
+      ],
+      "modern_missing": []
+    }
+  },
+  "modern_keywords": [
+    "technology",
+    "data",
+    "software",
+    "climate",
+    "pollution",
+    "volunteer",
+    "stress",
+    "sustainable",
+    "innovation",
+    "globalization",
+    "assessment",
+    "algorithm",
+    "digital"
+  ],
+  "modern_preset_missing": {
+    "junior_core": [],
+    "senior_compulsory": [],
+    "senior_basic": [],
+    "senior_selective": [],
+    "senior_core": [],
+    "senior_elective": [],
+    "cet4_core": [],
+    "cet6_core": []
+  },
+  "modern_all_covered": true,
+  "senior_core_excludes_archaic": {
+    "goodly": true,
+    "wistful": true,
+    "approbation": true,
+    "hovel": true
+  },
+  "boundaries": [
+    "本审计为项目自检与规则校验，不是真人教师审校，也不构成真实学生学习效果证据。",
+    "11 档学段预设是原创可配置累计预设，不是官方课标、教材或考试范围。",
+    "主词库 IPA 按用户要求暂不追求完全自有版权；内容为 AI 辅助原创并标注 synthetic=true / human_review=false。",
+    "G7 核心内容覆盖仍非 100%，未覆盖词不编造释义。"
+  ]
+}

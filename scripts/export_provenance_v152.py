@@ -91,6 +91,24 @@ def collect_sources() -> Dict[str, Dict[str, str]]:
                 "human_review": "false",
                 "license": "CiJie-Original-Content-1.0",
             }
+    # v1.58：同形词/多义词核心释义与例句覆盖，来源以覆盖模块为准。
+    try:
+        from cijie.content_overrides_v158 import CORE_CONTENT_OVERRIDES_V158
+    except Exception:
+        CORE_CONTENT_OVERRIDES_V158 = []
+    for e in CORE_CONTENT_OVERRIDES_V158:
+        w = str(e.get("word", "")).strip().lower()
+        if not w:
+            continue
+        entries[w] = {
+            "word": w,
+            "source_module": "content_overrides_v158",
+            "batch_version": "1.58",
+            "origin": "cijie_original_authorship",
+            "ai_assisted": "true",
+            "human_review": "false",
+            "license": "CiJie-Original-Content-1.0",
+        }
     return entries
 
 

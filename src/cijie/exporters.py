@@ -21,6 +21,7 @@ import html
 import io
 import json
 import re
+import shutil
 import zipfile
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
@@ -76,6 +77,16 @@ def _clean_line(value: Any) -> str:
     return re.sub(r"\s+", " ", str(value if value is not None else "")).strip()
 
 
+def _write_text_lf(path: Path, text: str, *, encoding: str = "utf-8") -> Path:
+    """跨平台按 LF 写入并原子替换，避免 Windows/Linux 生成字节不一致。"""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    with tmp.open("w", encoding=encoding, newline="\n") as fh:
+        fh.write(text)
+    tmp.replace(path)
+    return path
+
+
 def _as_float(value: Any) -> Optional[float]:
     try:
         if value is None or str(value).strip() == "":
@@ -128,10 +139,11 @@ def resolve_export_records(
             raise ValueError(f"导出词表过大：最多 {max_words} 个词，当前 {len(raw_words)}")
         source = {"type": "wordlist", "preset": preset}
     elif preset:
-        raw_words = preset_word_list(preset)
-        if preset not in SCHOOL_PRESETS:
+        preset_key = str(preset).strip().lower()
+        if preset_key not in SCHOOL_PRESETS:
             raise ValueError(f"未知学段预设：{preset!r}")
-        source = {"type": "preset", "preset": preset, "label": SCHOOL_PRESETS[preset].get("label", preset)}
+        raw_words = preset_word_list(preset_key)
+        source = {"type": "preset", "preset": preset_key, "label": SCHOOL_PRESETS[preset_key].get("label", preset_key)}
     else:
         raise ValueError("必须提供 words 或 preset 之一")
 
@@ -243,7 +255,7 @@ def write_json_export(records: Sequence[Mapping[str, Any]], out_dir: Path, manif
         "boundary": BOUNDARY_NOTE,
         "words": [dict(r) for r in records],
     }
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    _write_text_lf(path, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     return path
 
 
@@ -449,14 +461,23 @@ def write_xlsx_export(records: Sequence[Mapping[str, Any]], out_dir: Path, manif
         '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>'
         '</Types>'
     )
-    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-        zf.writestr("[Content_Types].xml", content_types)
-        zf.writestr("_rels/.rels", root_rels)
-        zf.writestr("xl/workbook.xml", workbook)
-        zf.writestr("xl/_rels/workbook.xml.rels", workbook_rels)
-        zf.writestr("xl/styles.xml", _xlsx_styles_xml())
-        zf.writestr("xl/worksheets/sheet1.xml", sheet1)
-        zf.writestr("xl/worksheets/sheet2.xml", sheet2)
+    xlsx_parts = {
+        "[Content_Types].xml": content_types,
+        "_rels/.rels": root_rels,
+        "xl/workbook.xml": workbook,
+        "xl/_rels/workbook.xml.rels": workbook_rels,
+        "xl/styles.xml": _xlsx_styles_xml(),
+        "xl/worksheets/sheet1.xml": sheet1,
+        "xl/worksheets/sheet2.xml": sheet2,
+    }
+    tmp = path.with_name(path.name + ".tmp")
+    with zipfile.ZipFile(tmp, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for arcname in sorted(xlsx_parts):
+            info = zipfile.ZipInfo(arcname, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            zf.writestr(info, xlsx_parts[arcname].encode("utf-8"))
+    tmp.replace(path)
     return path
 
 
@@ -537,7 +558,7 @@ def write_html_export(records: Sequence[Mapping[str, Any]], out_dir: Path, manif
 </body>
 </html>
 """
-    path.write_text(doc, encoding="utf-8")
+    _write_text_lf(path, doc)
     return path
 
 
@@ -556,30 +577,34 @@ def write_miniprogram_export(records: Sequence[Mapping[str, Any]], out_dir: Path
             row["human_review"] = False
             fh.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
     days = 7
-    per_day = max(1, (len(records) + days - 1) // days) if records else 0
+    base, remainder = divmod(len(records), days)
     schedule = []
+    cursor = 0
     for d in range(1, days + 1):
-        chunk = [r["word"] for r in records[(d - 1) * per_day : d * per_day]]
+        size = base + (1 if d <= remainder else 0)
+        chunk = [r["word"] for r in records[cursor : cursor + size]]
+        cursor += size
         schedule.append({"day": d, "new": chunk, "new_count": len(chunk)})
     plan_path = mp_dir / "plan.json"
-    plan_path.write_text(
+    _write_text_lf(
+        plan_path,
         json.dumps(
             {
                 "schema": "cijie-miniprogram-plan-1.0",
                 "source": manifest.get("source"),
                 "days": days,
-                "order_rule": "保留来源选词顺序（预设词表按学段与课程优先顺序）；7 天均分",
+                "order_rule": "保留来源选词顺序（预设词表按学段与课程优先顺序）；7 天尽量均分，余数从第 1 天起分配",
                 "introduced_total": len(records),
                 "schedule": schedule,
                 "boundary": BOUNDARY_NOTE,
             },
             ensure_ascii=False,
             indent=2,
-        ),
-        encoding="utf-8",
+        ) + "\n",
     )
     mp_manifest = mp_dir / "manifest.json"
-    mp_manifest.write_text(
+    _write_text_lf(
+        mp_manifest,
         json.dumps(
             {
                 "schema": "cijie-miniprogram-offline-1.0",
@@ -595,10 +620,35 @@ def write_miniprogram_export(records: Sequence[Mapping[str, Any]], out_dir: Path
             },
             ensure_ascii=False,
             indent=2,
-        ),
-        encoding="utf-8",
+        ) + "\n",
     )
     return [words_path, plan_path, mp_manifest]
+
+
+_GENERATED_FILES_V157 = (
+    "words.json",
+    "words.csv",
+    "anki_import.tsv",
+    "quizlet_import.tsv",
+    "cijie_words.xlsx",
+    "printable.html",
+    "manifest.json",
+)
+_GENERATED_DIRS_V157 = ("miniprogram",)
+
+
+def _remove_generated_artifacts(out_dir: Path) -> None:
+    """清理上一次导出留下的已知产物，避免不同格式/词表混用。"""
+    if not out_dir.exists():
+        return
+    for name in _GENERATED_FILES_V157:
+        p = out_dir / name
+        if p.is_file():
+            p.unlink()
+    for name in _GENERATED_DIRS_V157:
+        p = out_dir / name
+        if p.is_dir():
+            shutil.rmtree(p)
 
 
 def _sha256_file(path: Path) -> str:
@@ -616,12 +666,14 @@ def _write_bundle_zip(out_dir: Path, bundle_path: Path, file_entries: Mapping[st
     for rel in sorted(file_entries):
         items.append((rel.replace("\\", "/"), file_entries[rel]))
     items.append(("manifest.json", manifest_path))
-    with zipfile.ZipFile(bundle_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    tmp_path = bundle_path.with_name(bundle_path.name + ".tmp")
+    with zipfile.ZipFile(tmp_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         for arcname, src in items:
             info = zipfile.ZipInfo(arcname, date_time=(1980, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
             zf.writestr(info, src.read_bytes())
+    tmp_path.replace(bundle_path)
 
 
 def export_learning_pack(
@@ -639,6 +691,7 @@ def export_learning_pack(
     records, unknown, source = resolve_export_records(words, preset=preset, include_content=include_content)
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
+    _remove_generated_artifacts(out)
     manifest = build_export_manifest(records, source=source, unknown_words=unknown, generated_at=generated_at)
     file_entries: Dict[str, Path] = {}
     for fmt in fmt_list:
@@ -663,7 +716,7 @@ def export_learning_pack(
         for rel, p in sorted(file_entries.items())
     }
     manifest_path = out / "manifest.json"
-    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    _write_text_lf(manifest_path, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     bundle_path: Optional[Path] = None
     if bundle:
         bundle_path = out.parent / f"{out.name}.zip"

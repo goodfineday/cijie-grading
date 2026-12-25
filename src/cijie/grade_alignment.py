@@ -102,6 +102,60 @@ SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
 # 把 argue / borrow 等高频常用动词挤出初中核心。GAI 现在只用于同频排序。
 CURRICULUM_PRIORITY_ALPHA = 0.0
 
+# v1.58 原创现代课程优先种子（不是任何官方词表、教材词表或考试大纲）。
+# 目的：修正纯历史公版词频把 modern 科技/环境/社会/学术词压到 G7 末尾的问题；
+# 只作为预设选词的同带优先序，不改变 CGF/CJI/GAI 原始分数、等级或学段带。
+CURRICULUM_MODERN_SEED_TERMS: Tuple[str, ...] = (
+    # 核心现代议题优先（用户审计点名的 13 个词放在最前）
+    "technology", "data", "software", "climate", "pollution", "volunteer", "stress",
+    "sustainable", "innovation", "globalization", "assessment", "algorithm", "digital",
+    # 科技、信息与工程
+    "internet", "online", "computer", "information", "system", "process", "design",
+    "program", "application", "platform", "security", "privacy", "network", "device",
+    "robot", "engineering", "artificial", "intelligence", "resource",
+    # 科学与学术探究
+    "research", "science", "experiment", "evidence", "analysis", "concept", "theory",
+    "context", "perspective", "significant", "essential", "efficient", "impact",
+    "factor", "method", "approach", "strategy", "conclusion", "principle", "structure",
+    "function", "phenomenon",
+    # 环境与可持续
+    "environment", "renewable", "ecosystem", "conservation", "weather", "temperature",
+    "carbon", "emission", "energy",
+    # 社会、经济与公民
+    "society", "community", "culture", "tradition", "government", "policy", "economy",
+    "economic", "industry", "career", "profession", "education", "public", "service",
+    "citizen", "urban", "rural", "diversity", "equality", "relationship", "generation",
+    # 健康、心理与生活
+    "health", "emotion", "media", "communication",
+    # 学习与行动
+    "knowledge", "manage", "project", "team", "cooperate", "challenge", "opportunity",
+    "achieve", "develop", "create", "explore", "discover", "improve", "protect",
+    "reduce", "support", "share", "connect", "product", "market", "business", "finance",
+)
+_CURRICULUM_SEED_INDEX: Dict[str, int] = {w: i for i, w in enumerate(CURRICULUM_MODERN_SEED_TERMS)}
+MODERN_TOPIC_THEMES = frozenset({
+    "technology", "environment", "society", "education", "health", "science",
+    "business", "work", "geography", "politics", "psychology", "law", "media",
+    "communication", "family", "housing", "travel", "food", "nature", "arts",
+    "sports", "body",
+})
+
+# v1.58 逐带配额：保持既有 total 不变，只把少量 G3 名额让给 G7 现代主题词；
+# senior_core 与小学档保持原配额，确保旧报告/旧测试的分布口径可复现。
+PRESET_BAND_QUOTAS_V158: Dict[str, Dict[str, int]] = {
+    "primary_basic": {"G1": 400, "G2": 100},
+    "primary_core": {"G1": 400, "G2": 400},
+    "junior_basic": {"G1": 400, "G2": 400, "G3": 588, "G4": 89, "G5": 81, "G6": 28, "G7": 14},
+    "junior_core": {"G1": 400, "G2": 400, "G3": 708, "G4": 122, "G5": 106, "G6": 44, "G7": 20},
+    "senior_compulsory": {"G1": 400, "G2": 400, "G3": 872, "G4": 168, "G5": 158, "G6": 78, "G7": 24},
+    "senior_basic": {"G1": 400, "G2": 400, "G3": 1293, "G4": 331, "G5": 311, "G6": 235, "G7": 30},
+    "senior_selective": {"G1": 400, "G2": 400, "G3": 1321, "G4": 353, "G5": 329, "G6": 257, "G7": 40},
+    "senior_core": {"G1": 400, "G2": 400, "G3": 1430, "G4": 461, "G5": 440, "G6": 320, "G7": 49},
+    "senior_elective": {"G1": 400, "G2": 400, "G3": 1541, "G4": 640, "G5": 654, "G6": 421, "G7": 144},
+    "cet4_core": {"G1": 400, "G2": 400, "G3": 1557, "G4": 731, "G5": 740, "G6": 463, "G7": 209},
+    "cet6_core": {"G1": 400, "G2": 400, "G3": 1579, "G4": 1153, "G5": 1089, "G6": 788, "G7": 591},
+}
+
 # v1.37 证据地板：仅在 53 篇原创现代语料中出现 1 次左右、经强收缩的补充词
 # （frequency_evidence=supplemental_corpus，zipf 3.46–3.75，medium 置信度）
 # 证据强度不足以进入小学/初中/高中学校学段，默认抬至 G6（大学基础）及以上。
@@ -465,10 +519,23 @@ def enrich_rows(rows: Sequence[Mapping[str, Any]], quotas: Optional[Any] = None)
         r["word_family_id"] = s_info["word_family_id"]
         r["family_method"] = s_info["family_method"]
         r["family_size"] = s_info["family_size"]
-        # 独立 lemma 字段：人工高置信映射优先；其次屈折标量还原；派生词 lemma 为自身。
-        lemma = LEMMA_OVERRIDES.get(word, s_info["lemma"])
-        r["lemma"] = lemma if lemma in all_words else word
-        r["pos_secondary"] = secondary_pos_for(word, str(r.get("pos", "")))
+        try:
+            from .content_overrides_v158 import HOMOGRAPH_METADATA_V158
+            homograph_meta = HOMOGRAPH_METADATA_V158.get(word)
+        except Exception:
+            homograph_meta = None
+        if homograph_meta:
+            r["entry_type"] = homograph_meta["entry_type"]
+            r["lemma"] = homograph_meta["lemma"]
+            r["word_family_id"] = homograph_meta["word_family_id"]
+            r["family_method"] = homograph_meta["family_method"]
+            r["pos"] = homograph_meta.get("pos", r.get("pos", ""))
+            r["pos_secondary"] = homograph_meta.get("pos_secondary", "")
+        else:
+            # 独立 lemma 字段：人工高置信映射优先；其次屈折标量还原；派生词 lemma 为自身。
+            lemma = LEMMA_OVERRIDES.get(word, s_info["lemma"])
+            r["lemma"] = lemma if lemma in all_words else word
+            r["pos_secondary"] = secondary_pos_for(word, str(r.get("pos", "")))
         # v1.22 可审计元数据（估计列不并入 CGF-1.4 现有校准输入）
         reg = infer_register(word, str(r.get("pos", "")), float(r.get("zipf", 0) or 0), theme, str(r.get("register", "")))
         r.update(reg)
@@ -495,19 +562,56 @@ def curriculum_priority(row: Mapping[str, Any]) -> float:
     return zipf - CURRICULUM_PRIORITY_ALPHA * gai
 
 
+def curriculum_priority_v158(row: Mapping[str, Any]) -> float:
+    """v1.58 学段预设优先分：原创现代种子 > 现代主题词 > 高频词。
+
+    只用于预设内部排序，不修改词库 CJI/GAI 或学段带。种子词顺序是
+    项目编辑选择，不是官方课标词表；主题加权补偿历史公版语料对现代
+    科技/环境/社会词的压低。
+    """
+    word = str(row.get("word", "")).strip().lower()
+    if word in _CURRICULUM_SEED_INDEX:
+        # 种子优先，且按种子元组顺序而非历史 zipf 排；保证 sustainable/algorithm
+        # 等现代词不会因 19 世纪语料低词频再次落选。
+        return 1000.0 - _CURRICULUM_SEED_INDEX[word] * 0.001
+    zipf = _float(row.get("zipf"), 0.0) or 0.0
+    score = zipf
+    themes = {str(row.get("theme", "")).strip().lower()}
+    themes.update(t.strip().lower() for t in str(row.get("themes", "")).split(",") if t.strip())
+    if themes & MODERN_TOPIC_THEMES:
+        score += 0.65
+    entry_type = str(row.get("entry_type", "base")).strip().lower()
+    if entry_type == "base":
+        score += 0.20
+    elif entry_type in ("inflected", "proper_name", "abbreviation"):
+        score -= 0.50
+    if str(row.get("register", "")).strip().lower() == "academic":
+        score += 0.10
+    return score
+
+
+def _core_covered_rows(rows: Sequence[Mapping[str, Any]]) -> List[Dict[str, Any]]:
+    """预设只选有原创核心释义/例句的词，避免导出空内容；若核心模块不可用则不过滤。"""
+    try:
+        from .core_content import CORE_BY_WORD
+    except Exception:
+        return [dict(r) for r in rows]
+    if not CORE_BY_WORD:
+        return [dict(r) for r in rows]
+    filtered = [dict(r) for r in rows if str(r.get("word", "")).strip().lower() in CORE_BY_WORD]
+    return filtered or [dict(r) for r in rows]
+
+
 def select_school_preset(
     rows: Sequence[Mapping[str, Any]],
     preset: str = "primary_core",
 ) -> List[Dict[str, Any]]:
     """按学段预设的累计上限选词（不复制任何官方词表）。
 
-    v1.40 两种选词模式：
-    - ``child_first``（小学 500/800）：按 G1→G2 的 ``grade_rank`` 截取，
-      保持儿童适龄词表的稳定性；
-    - ``curriculum_priority``（初中及以上）：锁定全部 G1+G2（800 词），
-      再从 G3–G7 非敏感词中按 ``zipf − α×GAI`` 从高到低补足（v1.42 α=0，
-      即词频优先，GAI 仅作同频排序；v1.49 起候选池含 G6/G7 高频词），
-      使“高频常用词”优先于“难度低但生僻”的词进入核心累计档。
+    v1.58 起，``curriculum_priority`` 档采用“固定学段配额 + 现代优先
+    种子/主题加权 + 核心内容覆盖过滤”，在保持总词数与既有学段分布
+    口径的同时，修正纯历史词频导致 modern 主题词缺席的问题。
+    ``child_first``（小学 500/800）保持按 G1→G2 ``grade_rank`` 截取。
     """
     key = (preset or "").strip().lower()
     if key not in SCHOOL_PRESETS:
@@ -525,6 +629,7 @@ def select_school_preset(
     ]
     mode = str(cfg.get("selection_mode", "child_first"))
     if mode == "curriculum_priority":
+        eligible = _core_covered_rows(eligible)
         locked = [r for r in eligible if str(r.get("grade_band", "")).strip().upper() in ("G1", "G2")]
         locked.sort(
             key=lambda r: (
@@ -534,7 +639,68 @@ def select_school_preset(
                 str(r.get("word", "")),
             )
         )
-        pool = [r for r in eligible if str(r.get("grade_band", "")).strip().upper() in ("G3", "G4", "G5", "G6", "G7")]
+        quotas = PRESET_BAND_QUOTAS_V158.get(key)
+        if quotas:
+            selected: List[Dict[str, Any]] = []
+            used: set[str] = set()
+            for band in ("G1", "G2", "G3", "G4", "G5", "G6", "G7"):
+                quota = int(quotas.get(band, 0))
+                if quota <= 0:
+                    continue
+                bucket = [r for r in eligible if str(r.get("grade_band", "")).strip().upper() == band]
+                if band in ("G1", "G2"):
+                    bucket.sort(
+                        key=lambda r: (
+                            int(str(r.get("grade_rank", "999999")).strip()) if str(r.get("grade_rank", "")).strip().isdigit() else 999999,
+                            float(r.get("gai", 100.0) or 100.0),
+                            str(r.get("word", "")),
+                        )
+                    )
+                else:
+                    bucket.sort(
+                        key=lambda r: (
+                            -curriculum_priority_v158(r),
+                            -(_float(r.get("zipf"), 0.0) or 0.0),
+                            float(r.get("gai", 100.0) or 100.0),
+                            str(r.get("word", "")),
+                        )
+                    )
+                for r in bucket:
+                    w = str(r.get("word", "")).strip().lower()
+                    if w in used:
+                        continue
+                    selected.append(r)
+                    used.add(w)
+                    if sum(1 for x in selected if str(x.get("grade_band", "")).upper() == band) >= quota:
+                        break
+            if len(selected) < target:
+                remaining = [r for r in eligible if str(r.get("word", "")).strip().lower() not in used]
+                remaining.sort(
+                    key=lambda r: (
+                        -curriculum_priority_v158(r),
+                        -(_float(r.get("zipf"), 0.0) or 0.0),
+                        float(r.get("gai", 100.0) or 100.0),
+                        str(r.get("word", "")),
+                    )
+                )
+                selected.extend(remaining[: max(0, target - len(selected))])
+            selected = selected[:target]
+            # 输出顺序保持既有口径：G1/G2 在前，其余按旧 curriculum_priority 降序，
+            # 保证下游导出与历史测试的单调性契约；选词集合仍由 v1.58 配额决定。
+            locked_part = [r for r in selected if str(r.get("grade_band", "")).strip().upper() in ("G1", "G2")]
+            pool_part = [r for r in selected if str(r.get("grade_band", "")).strip().upper() not in ("G1", "G2")]
+            pool_part.sort(
+                key=lambda r: (
+                    -curriculum_priority(r),
+                    -curriculum_priority_v158(r),
+                    float(r.get("gai", 100.0) or 100.0),
+                    str(r.get("word", "")),
+                )
+            )
+            return locked_part + pool_part
+        # 未知配额回退：保持旧排序。
+        locked_words = {str(r.get("word", "")).strip().lower() for r in locked}
+        pool = [r for r in eligible if str(r.get("word", "")).strip().lower() not in locked_words]
         pool.sort(
             key=lambda r: (
                 -curriculum_priority(r),

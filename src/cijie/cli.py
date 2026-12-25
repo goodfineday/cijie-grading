@@ -1539,6 +1539,8 @@ def cmd_review_update(args: argparse.Namespace) -> int:
     else:
         print(f"已更新学习者状态：{out_path}")
         print(f"  应用 {summary['applied']} 条；词卡 {summary['n_cards']} 张；未收录跳过 {len(summary['skipped_unknown'])} 个")
+        if summary.get("skipped_duplicates"):
+            print(f"  重复记录（同日期同词同结果）已跳过 {len(summary['skipped_duplicates'])} 条")
         if summary.get("error_counts"):
             print("  错因计数：" + "；".join(f"{k}={v}" for k, v in summary["error_counts"].items()))
     return 0
@@ -1563,11 +1565,11 @@ def cmd_review_plan(args: argparse.Namespace) -> int:
     if args.out:
         out = Path(args.out)
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(md, encoding="utf-8")
+        out.write_text(md, encoding="utf-8", newline="\n")
     if args.json_out:
         jp = Path(args.json_out)
         jp.parent.mkdir(parents=True, exist_ok=True)
-        jp.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
+        jp.write_text(json.dumps(plan, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     if args.json:
         print(json.dumps(plan, ensure_ascii=False, indent=2))
     elif args.quiet:

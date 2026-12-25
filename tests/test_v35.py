@@ -27,7 +27,7 @@ def _lex(path: Path):
 
 class V132Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.57.0")
+        self.assertEqual(cijie.__version__, "1.58.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -112,10 +112,10 @@ class V132Test(unittest.TestCase):
         self.assertIn("不是真人", rep["note"])
 
     def test_data_contract_export(self):
-        out = ROOT / "dist_data" / "cijie-1.57.0"
+        out = ROOT / "dist_data" / "cijie-1.58.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["schema_version"], "cijie-data-contract-1.1")
-        self.assertEqual(manifest["lexicon_version"], "1.57.0")
+        self.assertEqual(manifest["lexicon_version"], "1.58.0")
         self.assertEqual(manifest["counts"], {"lexicon": 15753, "lexicon_clean": 15753, "core_content": 13907, "senses_phrases": 3046, "word_topics": 6595, "words_tagged": 6333, "usage_notes": 758, "content_provenance": 13907})
         for name, meta in manifest["files"].items():
             data = (out / name).read_bytes()

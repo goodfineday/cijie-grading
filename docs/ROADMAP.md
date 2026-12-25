@@ -1,4 +1,4 @@
-# 词阶 CiJie 路线图（v1.57 → v2.0）
+# 词阶 CiJie 路线图（v1.58 → v2.0）
 
 > 原则：**不再以“词条更多”作为主要目标**。下一阶段的重点是真实学习效度、可信度收口、产品化接口与生态建设。状态标注：`已完成` / `进行中` / `待真实数据` / `待外部资源`。
 
@@ -9,7 +9,16 @@
 - **真实效度工具** `已完成`：`scripts/real_efficacy_v155.py`，把匿名作答日志转为 Rasch 难度、CJI 相关、bootstrap 置信区间与样本充分性报告；严格区分真实数据与合成演示。
 - **CI 加固** `已完成`：CI 增加文档一致性检查、全量内容审计、来源核验与真实效度工具自检。
 
-## v1.57 — 多端学习导出与复习闭环版（当前版本）
+## v1.58 — 正确性修复、现代主题学段覆盖与同形词原创内容（当前版本）
+
+- **复习闭环正确性修复** `已完成`：乱序作答稳定排序不回滚；重复导入幂等、冲突报错；拒绝早于创建日期/上次复习日期的记录；状态校验覆盖结构/阶段/计数/正确率/严格日期；`attempts` 封顶同步封顶 `correct`；薄弱词上限不再被诊断截断为 0；初高中及以上新词优先 G3+。
+- **导出确定性** `已完成`：JSON/HTML/计划/清单统一 LF 与原子写入；XLSX 固定时间戳与排序条目，重复导出字节一致；小程序 7 天计划均分余数（15 词 3/2/2/2/2/2/2）；导出前清理旧生成产物、保留用户自定义文件。
+- **学段预设现代主题覆盖** `已完成`：初高中及以上 9 档改为固定学段配额 + 原创现代种子/主题加权 + 核心内容覆盖过滤；`technology / data / software / climate / pollution / volunteer / stress / sustainable / innovation / globalization / assessment / algorithm / digital` 全部进入 `junior_basic`、`junior_core` 及高中各档、CET4、CET6；`senior_core` 不再被旧词频尾部词挤占；总量与既有学段口径保持，仍为原创可配置预设，不是官方课标。
+- **同形词元数据与原创内容** `已完成`：修正 `found / may / march / august / polish / china / saw / lay / rose / shot / spoke / thought / bit / felt / drunk / had / was` 共 17 个词条的 `entry_type / lemma / word_family_id / pos` 与原创核心释义/例句；来源台账标记 `content_overrides_v158`。
+- **验证与文档** `已完成`：新增 `scripts/quality_audit_v158.py`、`reports/v1.18/upgrade_audit_v158.json`、`docs/UPGRADE_NOTES_v1.58.md` 与 `reports/v1.18/RELEASE_REPORT_v1.58.0.md`；扩展 `tests/test_v58.py` 覆盖 v1.58 回归；重建 `dist_data/cijie-1.58.0/` 数据契约与 11 档学习包。
+- **仍待真实数据** `待真实数据`：真实学生匿名试点、真人教师双评、律师意见、软著、商标与 Zenodo DOI 尚未完成；G7 核心覆盖仍为 66.36%（3,641/5,487）；不宣称绝对零法律风险。
+
+## v1.57 — 多端学习导出与复习闭环版（历史版本）
 
 - **多端导出层** `已完成`：`cijie export` 支持 Anki TSV、Quizlet TSV、Excel XLSX、自包含 A4 打印 HTML、JSON、CSV 与小程序离线包（`manifest.json` + `words.jsonl` + 7 天 `plan.json`），并打包确定性 ZIP 与 SHA-256 清单；支持 11 档预设或自定义词表，单次最多 6,000 词。
 - **间隔复习与错词诊断** `已完成`：`cijie review init/update/plan/diagnose` 以本地匿名 JSON 状态记录作答，使用项目原创透明阶段表 1/3/7/14/30/60 天排程；输出错因分布、薄弱词风险分与建议动作、到期复习 + 薄弱词 + 新词每日计划及 Markdown/JSON 报告。

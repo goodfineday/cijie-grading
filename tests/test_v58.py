@@ -28,7 +28,7 @@ def _run_cli(argv):
 
 class TestV58Exporters(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.57.0")
+        self.assertEqual(cijie.__version__, "1.58.0")
         for name in (
             "export_learning_pack", "preset_word_list", "EXPORT_SCHEMA",
             "init_learner_state", "apply_responses", "build_daily_plan", "diagnose_state",
@@ -57,7 +57,7 @@ class TestV58Exporters(unittest.TestCase):
             self.assertEqual(set(res["formats"]), set(exporters.DEFAULT_FORMATS))
             manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual(manifest["schema"], "cijie-export-1.0")
-            self.assertEqual(manifest["version"], "1.57.0")
+            self.assertEqual(manifest["version"], "1.58.0")
             self.assertEqual(manifest["count"], 2)
             self.assertEqual(manifest["generated_at"], "2026-12-25")
             self.assertTrue(manifest["synthetic"])
@@ -374,6 +374,180 @@ class TestV58CLI(unittest.TestCase):
             rc, out, err = _run_cli(["export", "--out", str(root / "empty")])
             self.assertEqual(rc, 2)
             self.assertIn("错误", err)
+
+
+
+class TestV158ReviewRegression(unittest.TestCase):
+    def test_out_of_order_responses_do_not_rollback(self):
+        state = review.init_learner_state("student_01", preset="junior_core", created_at="2026-12-20")
+        # 故意乱序：12-22 的答对记录先出现，12-20 的答错记录最后出现。
+        rows = [
+            {"word": "environment", "correct": "1", "date": "2026-12-22"},
+            {"word": "environment", "correct": "0", "error_type": "meaning", "date": "2026-12-20"},
+            {"word": "environment", "correct": "1", "date": "2026-12-21"},
+        ]
+        res = review.apply_responses(state, rows)
+        card = res["state"]["cards"]["environment"]
+        self.assertEqual(card["attempts"], 3)
+        self.assertEqual(card["correct"], 2)
+        self.assertEqual(card["stage"], 2)
+        self.assertEqual(card["last_reviewed"], "2026-12-22")
+        self.assertEqual(card["next_due"], "2026-12-25")
+        self.assertEqual(res["state"]["updated_at"], "2026-12-22")
+
+    def test_duplicate_idempotency_conflict_and_date_order(self):
+        state = review.init_learner_state("student_01", preset="junior_core", created_at="2026-12-20")
+        rows = [
+            {"word": "improve", "correct": "1", "date": "2026-12-20"},
+            {"word": "protect", "correct": "0", "error_type": "spelling", "date": "2026-12-20"},
+        ]
+        first = review.apply_responses(state, rows)
+        second = review.apply_responses(first["state"], rows)
+        self.assertEqual(second["summary"]["applied"], 0)
+        self.assertEqual(len(second["summary"]["skipped_duplicates"]), 2)
+        self.assertEqual(second["state"]["cards"], first["state"]["cards"])
+        self.assertEqual(len(second["state"]["history"]), 2)
+        with self.assertRaises(ValueError):
+            review.apply_responses(state, [
+                {"word": "apple", "correct": "1", "date": "2026-12-20"},
+                {"word": "apple", "correct": "0", "error_type": "meaning", "date": "2026-12-20"},
+            ])
+        with self.assertRaises(ValueError):
+            review.apply_responses(state, [{"word": "apple", "correct": "1", "date": "2026-12-19"}])
+        with self.assertRaises(ValueError):
+            review.apply_responses(first["state"], [{"word": "improve", "correct": "0", "date": "2026-12-19"}])
+
+    def test_state_validation_and_schedule_cap(self):
+        state = review.init_learner_state("student_01", created_at="2026-12-20")
+        with self.assertRaises(ValueError):
+            review._as_date("2026-1-2")
+        bad = json.loads(json.dumps(state))
+        bad["cards"]["apple"] = {
+            "word": "apple", "stage": 7, "attempts": 1, "correct": 1, "lapses": 0,
+            "streak": 1, "accuracy": 1.0, "last_reviewed": "2026-12-20", "next_due": "2026-12-21",
+        }
+        with self.assertRaises(ValueError):
+            review.validate_state(bad)
+        bad["cards"]["apple"]["stage"] = 1
+        bad["cards"]["apple"]["accuracy"] = 0.5
+        with self.assertRaises(ValueError):
+            review.validate_state(bad)
+        cap_card = {"word": "apple", "stage": 6, "attempts": review.MAX_ATTEMPTS_PER_WORD,
+                    "correct": review.MAX_ATTEMPTS_PER_WORD, "lapses": 0, "streak": 10, "accuracy": 1.0}
+        out = review._schedule(cap_card, True, review._as_date("2026-12-20"), "")
+        self.assertEqual(out["attempts"], review.MAX_ATTEMPTS_PER_WORD)
+        self.assertEqual(out["correct"], review.MAX_ATTEMPTS_PER_WORD)
+        self.assertLessEqual(out["accuracy"], 1.0)
+        history_bad = json.loads(json.dumps(state))
+        history_bad["history"].append({"date": "2026-1-2", "word": "apple", "correct": 1, "error_type": ""})
+        with self.assertRaises(ValueError):
+            review.validate_state(history_bad)
+
+    def test_weak_limit_is_respected(self):
+        state = review.init_learner_state("student_01", preset="junior_core", created_at="2026-12-20")
+        words = ["apple", "book", "cat", "dog", "water", "school", "friend", "family",
+                 "morning", "garden", "protect", "improve"]
+        rows = [{"word": w, "correct": "0", "error_type": "meaning", "date": "2026-12-20"} for w in words]
+        state = review.apply_responses(state, rows)["state"]
+        plan = review.build_daily_plan(
+            state, as_of="2026-12-22", new_limit=0, review_limit=0, weak_limit=1, include_new=False,
+        )
+        self.assertEqual(len(plan["weak"]), 1)
+        self.assertEqual(plan["diagnosis"]["summary"]["weak_count"], len(words))
+        self.assertEqual(plan["counts"]["weak"], 1)
+
+
+class TestV158DataAndPresets(unittest.TestCase):
+    def test_homograph_metadata_and_content(self):
+        with (ROOT / "data" / "cijie_lexicon.tsv").open("r", encoding="utf-8-sig", newline="") as fh:
+            rows = {r["word"]: r for r in csv.DictReader(fh, delimiter="\t")}
+        expected = {
+            "found": ("base", "found", "建立"),
+            "may": ("base", "may", "五月"),
+            "march": ("base", "march", "三月"),
+            "august": ("base", "august", "八月"),
+            "china": ("base", "china", "瓷器"),
+            "saw": ("base", "saw", "锯子"),
+            "lay": ("base", "lay", "放置"),
+            "rose": ("base", "rose", "玫瑰"),
+            "felt": ("base", "felt", "毛毡"),
+            "had": ("inflected", "have", "有"),
+            "was": ("inflected", "be", "是"),
+        }
+        from cijie.core_content import CORE_BY_WORD
+        for word, (etype, lemma, token) in expected.items():
+            self.assertEqual(rows[word]["entry_type"], etype, word)
+            self.assertEqual(rows[word]["lemma"], lemma, word)
+            self.assertIn(token, CORE_BY_WORD[word]["meaning_zh"], word)
+        self.assertIn("波兰", CORE_BY_WORD["polish"]["meaning_zh"])
+        self.assertIn("过去式", CORE_BY_WORD["thought"]["meaning_zh"])
+        self.assertIn("投篮", CORE_BY_WORD["shot"]["meaning_zh"])
+        self.assertIn("喝醉", CORE_BY_WORD["drunk"]["meaning_zh"])
+
+    def test_modern_topics_enter_school_presets(self):
+        from cijie.exporters import preset_word_list
+        keywords = {
+            "technology", "data", "software", "climate", "pollution", "volunteer",
+            "stress", "sustainable", "innovation", "globalization", "assessment",
+            "algorithm", "digital",
+        }
+        for preset in ("junior_core", "senior_compulsory", "senior_basic",
+                       "senior_selective", "senior_core", "senior_elective",
+                       "cet4_core", "cet6_core"):
+            lst = preset_word_list(preset)
+            self.assertEqual(len(lst), len(set(lst)), preset)
+            self.assertEqual(keywords - set(lst), set(), preset)
+        senior_core = set(preset_word_list("senior_core"))
+        for archaic in ("goodly", "wistful", "approbation", "hovel"):
+            self.assertNotIn(archaic, senior_core)
+
+    def test_provenance_covers_overrides(self):
+        prov = {}
+        with (ROOT / "data" / "cijie_core_provenance.tsv").open("r", encoding="utf-8-sig", newline="") as fh:
+            for r in csv.DictReader(fh, delimiter="\t"):
+                prov[r["word"]] = r
+        for word in ("found", "may", "march", "august", "polish", "china", "had", "was"):
+            self.assertEqual(prov[word]["source_module"], "content_overrides_v158")
+            self.assertEqual(prov[word]["batch_version"], "1.58")
+            self.assertEqual(prov[word]["human_review"], "false")
+
+
+
+class TestV158ExporterRegression(unittest.TestCase):
+    def test_cleanup_stale_artifacts_and_lf(self):
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "pack"
+            exporters.export_learning_pack(words=["environment"], out_dir=out, formats=["json", "miniprogram"], bundle=False)
+            (out / "words.json").write_bytes(b"STALE\r\n")
+            (out / "keep_me.txt").write_text("user note", encoding="utf-8")
+            (out / "miniprogram" / "stale.txt").write_text("stale", encoding="utf-8")
+            exporters.export_learning_pack(words=["environment", "improve"], out_dir=out, formats=["json", "miniprogram"], bundle=False)
+            self.assertTrue((out / "keep_me.txt").exists())
+            self.assertFalse((out / "miniprogram" / "stale.txt").exists())
+            for rel in ("words.json", "manifest.json", "miniprogram/words.jsonl", "miniprogram/plan.json"):
+                data = (out / rel).read_bytes()
+                self.assertNotIn(b"\r\n", data, rel)
+                self.assertTrue(data.endswith(b"\n"), rel)
+
+    def test_miniprogram_seven_day_even_split(self):
+        words = ["apple", "book", "cat", "dog", "water", "school", "friend", "family",
+                 "morning", "garden", "protect", "improve", "environment", "culture", "travel"]
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "pack"
+            exporters.export_learning_pack(words=words, out_dir=out, formats=["miniprogram"], bundle=False)
+            plan = json.loads((out / "miniprogram" / "plan.json").read_text(encoding="utf-8"))
+            counts = [d["new_count"] for d in plan["schedule"]]
+            self.assertEqual(counts, [3, 2, 2, 2, 2, 2, 2])
+            self.assertEqual(sum(counts), 15)
+
+    def test_xlsx_bytes_deterministic(self):
+        words = ["environment", "improve", "protect"]
+        with tempfile.TemporaryDirectory() as td:
+            a = Path(td) / "a"
+            b = Path(td) / "b"
+            exporters.export_learning_pack(words=words, out_dir=a, formats=["xlsx"], bundle=False)
+            exporters.export_learning_pack(words=words, out_dir=b, formats=["xlsx"], bundle=False)
+            self.assertEqual((a / "cijie_words.xlsx").read_bytes(), (b / "cijie_words.xlsx").read_bytes())
 
 
 if __name__ == "__main__":

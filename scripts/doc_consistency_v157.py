@@ -37,10 +37,10 @@ def check() -> Dict[str, Any]:
             issues.append({"check": name, "detail": detail})
 
     ver = _version()
-    add("version_is_1_57_0", ver == "1.57.0", f"package version={ver}")
+    add("version_at_least_1_57_0", tuple(int(x) for x in ver.split(".")[:3]) >= (1, 57, 0), f"package version={ver}")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    current_lines = [ln for ln in readme.splitlines() if ln.startswith("> **v1.57 当前版本")]
-    add("readme_v157_current_block", bool(current_lines), "README 含 v1.57 当前版本块" if current_lines else "README 缺 v1.57 当前版本块")
+    current_lines = [ln for ln in readme.splitlines() if ln.startswith("> **v1.57 历史") or ln.startswith("> **v1.57 当前版本")]
+    add("readme_v157_block", bool(current_lines), "README 含 v1.57 历史/当前版本块" if current_lines else "README 缺 v1.57 版本块")
     cur = current_lines[0] if current_lines else ""
     needed_tokens = [
         "1.57.0", "docs/EXPORTERS_AND_REVIEW_v1.57.md", "docs/DEMO_EXPORT_REVIEW_v1.57.md",

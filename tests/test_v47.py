@@ -15,7 +15,7 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV47(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.57.0")
+        self.assertEqual(__version__, "1.58.0")
 
     def test_core_content_13907(self):
         self.assertEqual(len(CORE_ENTRIES), 13907)
@@ -48,9 +48,9 @@ class TestV47(unittest.TestCase):
         self.assertEqual(health["senses_phrases"]["n_entries"], 3046)
 
     def test_data_contract_v146(self):
-        out = ROOT / "dist_data" / "cijie-1.57.0"
+        out = ROOT / "dist_data" / "cijie-1.58.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.57.0")
+        self.assertEqual(manifest["lexicon_version"], "1.58.0")
         self.assertEqual(
             manifest["counts"],
             {

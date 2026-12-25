@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.58.0] — 2026-12-25
+
+### 正确性修复、现代主题学段覆盖与同形词原创内容
+
+- **复习闭环修复（`review.py` / `cli.py`）**：作答先按 `(date, 原始顺序)` 稳定排序，乱序 CSV 不再回滚阶段；重复 `(date, word)` 幂等跳过并计入 `skipped_duplicates`，内容冲突报错；拒绝早于创建日期或早于该词上次复习日期的记录；`attempts` 封顶时 `correct` 同步封顶，`accuracy` 保持 0–1；`validate_state` 校验 cards/history 结构、stage 0–6、计数非负、`correct <= attempts`、accuracy 与 `correct/attempts` 偏差 ≤ 0.02、严格 `YYYY-MM-DD` 日期；每日计划先取全部薄弱词再应用 `weak_limit`；初高中及以上预设的新词优先 G3+，用尽后再回退 G1/G2；状态与计划文件强制 LF、结尾换行、原子替换。
+- **导出确定性（`exporters.py`）**：JSON/HTML/manifest/计划/mp manifest 统一 LF + 原子替换；XLSX 固定 1980 时间戳与排序条目，重复导出字节一致；小程序 7 天计划 `divmod` 均分余数（15 词为 `3/2/2/2/2/2/2`）；导出前清理旧生成产物、保留用户自定义文件；`preset` 大小写归一。
+- **学段预设现代主题覆盖（`grade_alignment.py`）**：新增 `CURRICULUM_MODERN_SEED_TERMS`（110 词）、`MODERN_TOPIC_THEMES`、`PRESET_BAND_QUOTAS_V158` 与 `curriculum_priority_v158`；初高中及以上 9 档改为“固定学段配额 + 原创现代种子/主题优先 + 核心内容覆盖过滤”；`technology / data / software / climate / pollution / volunteer / stress / sustainable / innovation / globalization / assessment / algorithm / digital` 全部命中 `junior_basic`、`junior_core`、高中各档、CET4、CET6；`senior_core` 不再被 `goodly / wistful / approbation / hovel` 等旧词频尾部词挤占；11 档总量与既有学段配额口径保持、核心覆盖 1.0；CGF-1.4 / GAI-1.2 与 CJI/GAI 分数不变。
+- **同形词元数据与原创内容（`content_overrides_v158.py`）**：修正 `found / may / march / august / polish / china / saw / lay / rose / shot / spoke / thought / bit / felt / drunk / had / was` 共 17 个词条的 `entry_type / lemma / word_family_id / family_method / pos / pos_secondary / family_size` 与核心释义/原创例句（如 found 增“建立；创办”、may 增“五月”、china 增“瓷器”、lay 修“放置；下蛋”、had/was 归入 have/be 屈折）；`entry_structure.classify_word` 与 `grade_alignment.enrich_rows` 接入覆盖表保证未来重建一致；来源台账 17 行标记 `source_module=content_overrides_v158`、`batch_version=1.58`、`human_review=false`；词条总量 15,753、核心内容 13,907 条不变。
+- **验证、数据契约与文档**：`tests/test_v58.py` 扩展至 24 项（新增乱序/幂等/冲突/日期校验、状态校验与计数封顶、薄弱词上限、导出清理/LF、7 天均分、XLSX 字节确定性、同形词与现代词预设覆盖、来源台账）；新增 `scripts/quality_audit_v158.py` → `reports/v1.18/upgrade_audit_v158.json`（17/17 同形词通过、现代词覆盖 `modern_all_covered=true`、核心/全库精确重复例句 0）；新增 `docs/UPGRADE_NOTES_v1.58.md`、`reports/v1.18/RELEASE_REPORT_v1.58.0.md`、`scripts/doc_consistency_v158.py`；重建 `dist_data/cijie-1.58.0/`（7 个 JSONL + schema + manifest + NOTICE + 11 档 31,100 行学习包；shape totals：with_sense 7,531 / with_phrase 5,320 / with_usage 4,915）；包版本、`pyproject.toml`、`CITATION.cff`、`.zenodo.json` 统一为 `1.58.0`；更新 README、MODEL_CARD、SDK_AND_API、ROADMAP、CI 与既有测试版本/路径断言。
+- **版权与诚实边界**：本轮未新增词条、义项、短语、用法或 IPA 来源，未引入任何新的第三方词频、语料、词典、词表或模板；17 条覆盖释义/例句均为项目原创或 AI 辅助原创（`synthetic=true / human_review=false`）；11 档预设仍是原创可配置预设，**不是官方课标、教材或考试范围**；当前仍**没有真实学生数据**，真人教师双评、律师意见、软著、商标与 Zenodo DOI 尚未完成；不宣称绝对零法律风险；IPA 按用户要求暂不追求完全自有版权；G7 核心覆盖仍为 66.36%（3,641/5,487）。
+
 ## [1.57.0] — 2026-12-25
 
 ### 多端学习导出与复习闭环：Anki / Quizlet / XLSX / 打印 HTML / 小程序离线包 / 间隔复习 / 错词诊断

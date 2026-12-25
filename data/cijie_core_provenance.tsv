@@ -185,7 +185,7 @@ bed	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-
 best	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 bet	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 bill	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-bit	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+bit	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 board	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 box	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 break	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -233,7 +233,7 @@ fact	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original
 fall	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 fan	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 far	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-felt	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+felt	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 field	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 film	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 fire	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -263,7 +263,7 @@ great	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Origina
 ground	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 group	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 guess	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-had	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+had	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 hair	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 half	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 hall	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -318,7 +318,7 @@ low	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-
 luck	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 male	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 man	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-march	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+march	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 market	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 mass	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 match	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -393,11 +393,11 @@ risk	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original
 rock	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 role	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 room	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-rose	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+rose	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 rule	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 sale	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 same	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-saw	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+saw	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 say	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 scene	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 season	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -479,7 +479,7 @@ visit	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Origina
 vote	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 wall	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 want	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-was	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+was	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 watch	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 way	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 we	core_content_g1	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -510,7 +510,7 @@ amount	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-O
 any	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 app	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 attack	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-august	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+august	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 ban	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 bear	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 been	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -571,7 +571,7 @@ let	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Orig
 loan	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 look	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 mail	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-may	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+may	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 meat	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 member	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 mid	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -662,7 +662,7 @@ leader	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-O
 ah	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 april	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 canada	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-china	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+china	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 dr	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 europe	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 france	core_content_g1_plus	initial	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -1429,7 +1429,7 @@ again	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Origi
 each	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 without	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 against	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-found	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+found	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 must	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 ever	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 might	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -1439,7 +1439,7 @@ until	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Origi
 company	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 few	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 real	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-thought	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+thought	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 however	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 public	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 system	core_content_g3_v119	1.19	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -2060,7 +2060,7 @@ debate	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Ori
 escape	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 fault	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 fill	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-lay	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+lay	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 phase	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 pure	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 revenue	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -2093,7 +2093,7 @@ guilty	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Ori
 medium	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 seek	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 solo	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-spoke	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+spoke	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 upset	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 cycle	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 extreme	core_content_g3_v121a	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -2516,7 +2516,7 @@ fool	core_content_g3_v121c	1.21	cijie_original_authorship	true	false	CiJie-Origi
 jet	core_content_g3_v121c	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 loop	core_content_g3_v121c	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 mall	core_content_g3_v121c	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-polish	core_content_g3_v121c	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+polish	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 relax	core_content_g3_v121c	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 rely	core_content_g3_v121c	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 sole	core_content_g3_v121c	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -3390,7 +3390,7 @@ sometimes	core_content_g5_v121	1.21	cijie_original_authorship	true	false	CiJie-O
 experience	core_content_g5_v121	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 department	core_content_g5_v121	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 sex	core_content_g5_v121	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-shot	core_content_g5_v121	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+shot	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 security	core_content_g5_v121	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 dead	core_content_g5_v121	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 performance	core_content_g5_v121	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
@@ -3546,7 +3546,7 @@ selection	core_content_g5_v121b	1.21	cijie_original_authorship	true	false	CiJie-
 alcohol	core_content_g5_v121b	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 assembly	core_content_g5_v121b	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 capable	core_content_g5_v121b	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
-drunk	core_content_g5_v121b	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
+drunk	content_overrides_v158	1.58	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 recommend	core_content_g5_v121b	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 bomb	core_content_g5_v121b	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0
 creative	core_content_g5_v121b	1.21	cijie_original_authorship	true	false	CiJie-Original-Content-1.0

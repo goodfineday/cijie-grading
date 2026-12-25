@@ -11,7 +11,7 @@ from __future__ import annotations
 import csv
 import json
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
 
@@ -71,13 +71,17 @@ _PHONE_RE = re.compile(r"^\+?\d{11,}$")
 def _as_date(value: Optional[Any]) -> date:
     if value is None or str(value).strip() == "":
         return date.today()
+    if isinstance(value, datetime):
+        return value.date()
     if isinstance(value, date):
         return value
     text = str(value).strip()
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", text):
+        raise ValueError(f"日期格式应为严格的 YYYY-MM-DD：{value!r}")
     try:
-        return date.fromisoformat(text[:10])
+        return date.fromisoformat(text)
     except ValueError as exc:
-        raise ValueError(f"日期格式应为 YYYY-MM-DD：{value!r}") from exc
+        raise ValueError(f"日期格式应为严格的 YYYY-MM-DD：{value!r}") from exc
 
 
 def _iso(d: date) -> str:
@@ -138,21 +142,87 @@ def validate_state(state: Mapping[str, Any]) -> Dict[str, Any]:
     if state.get("schema") != REVIEW_SCHEMA:
         raise ValueError(f"不支持的学习者状态 schema：{state.get('schema')!r}")
     lid = validate_learner_id(str(state.get("learner_id", "")))
-    cards = state.get("cards")
-    if not isinstance(cards, Mapping):
+    cards_raw = state.get("cards")
+    if not isinstance(cards_raw, Mapping):
         raise ValueError("学习者状态缺少 cards 对象")
     preset = state.get("preset")
     if preset and preset not in SCHOOL_PRESETS:
         raise ValueError(f"未知学段预设：{preset!r}")
+    cards: Dict[str, Dict[str, Any]] = {}
+    for raw_key, raw_card in cards_raw.items():
+        key = str(raw_key).strip().lower()
+        if not key or not isinstance(raw_card, Mapping):
+            raise ValueError(f"词卡结构无效：{raw_key!r}")
+        card = dict(raw_card)
+        card_word = str(card.get("word") or key).strip().lower()
+        if card_word != key:
+            raise ValueError(f"词卡键与 word 不一致：key={key!r}, word={card_word!r}")
+        try:
+            stage = int(card.get("stage", 0))
+            attempts = int(card.get("attempts", 0))
+            correct = int(card.get("correct", 0))
+            lapses = int(card.get("lapses", 0))
+            streak = int(card.get("streak", 0))
+            accuracy = float(card.get("accuracy", 0.0) or 0.0)
+        except (TypeError, ValueError) as exc:
+            raise ValueError(f"词卡 {key!r} 含无法解析的数值字段") from exc
+        if not 0 <= stage <= 6:
+            raise ValueError(f"词卡 {key!r} 的 stage 必须在 0–6：{stage!r}")
+        if attempts < 0 or correct < 0 or lapses < 0 or streak < 0:
+            raise ValueError(f"词卡 {key!r} 的计数不能为负数")
+        if correct > attempts:
+            raise ValueError(f"词卡 {key!r} 的 correct 不能大于 attempts")
+        if not 0.0 <= accuracy <= 1.0:
+            raise ValueError(f"词卡 {key!r} 的 accuracy 必须在 0–1：{accuracy!r}")
+        # 允许历史版本四舍五入，但拒绝明显自相矛盾的 accuracy。
+        expected_accuracy = correct / max(1, attempts)
+        if attempts > 0 and abs(accuracy - expected_accuracy) > 0.02:
+            raise ValueError(f"词卡 {key!r} 的 accuracy 与 correct/attempts 不一致")
+        for field_name in ("last_reviewed", "next_due", "first_seen"):
+            if str(card.get(field_name, "")).strip():
+                _as_date(card[field_name])
+        card["word"] = card_word
+        card["stage"] = stage
+        card["attempts"] = attempts
+        card["correct"] = correct
+        card["lapses"] = lapses
+        card["streak"] = streak
+        card["accuracy"] = accuracy
+        cards[key] = card
+    history_raw = state.get("history") or []
+    if not isinstance(history_raw, list):
+        raise ValueError("学习者状态 history 必须是数组")
+    history: List[Dict[str, Any]] = []
+    for i, entry in enumerate(history_raw[-MAX_HISTORY:], start=1):
+        if not isinstance(entry, Mapping):
+            raise ValueError(f"history 第 {i} 条不是对象")
+        word = str(entry.get("word", "")).strip().lower()
+        if not word:
+            raise ValueError(f"history 第 {i} 条缺少 word")
+        try:
+            correct_val = int(entry.get("correct", 1))
+        except (TypeError, ValueError) as exc:
+            raise ValueError(f"history 第 {i} 条 correct 无法解析") from exc
+        if correct_val not in (0, 1):
+            raise ValueError(f"history 第 {i} 条 correct 必须为 0 或 1")
+        day_text = _iso(_as_date(entry.get("date")))
+        history.append({
+            "date": day_text,
+            "word": word,
+            "correct": correct_val,
+            "error_type": "" if correct_val else normalize_error_type(entry.get("error_type")),
+        })
+    created = _iso(_as_date(state.get("created_at"))) if str(state.get("created_at", "")).strip() else _iso(date.today())
+    updated = _iso(_as_date(state.get("updated_at"))) if str(state.get("updated_at", "")).strip() else created
     return {
         "schema": REVIEW_SCHEMA,
         "version": __version__,
         "learner_id": lid,
         "preset": preset,
-        "created_at": str(state.get("created_at") or _iso(date.today())),
-        "updated_at": str(state.get("updated_at") or _iso(date.today())),
-        "cards": {str(k): dict(v) for k, v in cards.items()},
-        "history": list(state.get("history") or [])[-MAX_HISTORY:],
+        "created_at": created,
+        "updated_at": updated,
+        "cards": cards,
+        "history": history,
         "synthetic": True,
         "human_review": False,
         "boundary": BOUNDARY_NOTE,
@@ -172,7 +242,7 @@ def save_learner_state(path: str | Path, state: Mapping[str, Any]) -> Path:
     p = Path(path)
     p.parent.mkdir(parents=True, exist_ok=True)
     tmp = p.with_suffix(p.suffix + ".tmp")
-    tmp.write_text(json.dumps(clean, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.write_text(json.dumps(clean, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     tmp.replace(p)
     return p
 
@@ -240,7 +310,8 @@ def _new_card(word: str, day: date) -> Dict[str, Any]:
 def _schedule(card: Dict[str, Any], correct: bool, day: date, error_type: str) -> Dict[str, Any]:
     card["attempts"] = min(MAX_ATTEMPTS_PER_WORD, int(card.get("attempts", 0)) + 1)
     if correct:
-        card["correct"] = int(card.get("correct", 0)) + 1
+        # attempts 有上限，correct 同步封顶，避免长周期学习后 accuracy > 1。
+        card["correct"] = min(int(card["attempts"]), int(card.get("correct", 0)) + 1)
         card["streak"] = int(card.get("streak", 0)) + 1
         stage = int(card.get("stage", 0))
         # 第一次答对从“未掌握(0)”进入“初识(1)”；之后逐级前进，最高 6。
@@ -265,19 +336,25 @@ def apply_responses(
     *,
     as_of: Optional[Any] = None,
 ) -> Dict[str, Any]:
-    """把作答记录合并进学习者状态；返回 ``{state, summary}``。"""
+    """把作答记录按日期稳定排序后合并进学习者状态；返回 ``{state, summary}``。
+
+    v1.58 起：
+    - 乱序 CSV 先按 (date, 原始顺序) 稳定排序，避免旧日期把新阶段回滚；
+    - 同一 (date, word) 重复且内容一致时跳过（幂等）；内容冲突时报错；
+    - 作答日期早于该词上次复习日期时拒绝写入，保护状态时间线；
+    - ``attempts`` 封顶时 ``correct`` 同步封顶，保证 accuracy 始终在 0–1。
+    """
     clean = validate_state(state)
     check = validate_response_rows(rows)
     if not check["ok"]:
         raise ValueError("；".join(check["errors"]))
     default_day = _as_date(as_of)
+    created_day = _as_date(clean["created_at"])
     cards = {str(k): dict(v) for k, v in clean["cards"].items()}
     history = list(clean["history"])
-    applied = 0
     skipped_unknown: List[str] = []
-    applied_dates: List[date] = []
-    error_counts: Dict[str, int] = {k: 0 for k in ERROR_TYPES}
-    for row in rows:
+    parsed: List[Tuple[date, int, str, bool, str]] = []
+    for idx, row in enumerate(rows):
         raw_word = str(row.get("word", "")).strip()
         rec = lookup_word(raw_word, include_content=False)
         if rec is None:
@@ -285,35 +362,72 @@ def apply_responses(
             if w not in skipped_unknown:
                 skipped_unknown.append(w)
             continue
-        word = rec["word"]
+        word = str(rec["word"]).strip().lower()
         correct = _parse_correct(row.get("correct"))
         if correct is None:
             continue
         day = _as_date(row.get("date")) if str(row.get("date", "")).strip() else default_day
         error_type = normalize_error_type(row.get("error_type")) if not correct else ""
+        parsed.append((day, idx, word, correct, error_type))
+    parsed.sort(key=lambda item: (item[0], item[1]))
+
+    # 历史中已有的 (date, word) 作为幂等键；历史被截断时只能检查可见部分。
+    existing: Dict[Tuple[str, str], Tuple[int, str]] = {}
+    for entry in history:
+        try:
+            key = (str(entry.get("date", "")), str(entry.get("word", "")).lower())
+            old_correct = int(entry.get("correct", 1))
+            existing[key] = (old_correct, "" if old_correct else normalize_error_type(entry.get("error_type")))
+        except (TypeError, ValueError):
+            continue
+    applied = 0
+    skipped_duplicates: List[str] = []
+    error_counts: Dict[str, int] = {k: 0 for k in ERROR_TYPES}
+    applied_dates: List[date] = []
+    for day, _idx, word, correct, error_type in parsed:
+        if day < created_day:
+            raise ValueError(f"作答日期 {day.isoformat()} 早于学习者创建日期 {created_day.isoformat()}")
+        day_iso = _iso(day)
+        key = (day_iso, word)
+        if key in existing:
+            old_correct, old_error = existing[key]
+            if old_correct == (1 if correct else 0) and old_error == error_type:
+                skipped_duplicates.append(f"{day_iso}:{word}")
+                continue
+            raise ValueError(f"同一日期、同一单词存在冲突作答：{day_iso}:{word}")
         card = cards.get(word)
+        if card is not None and str(card.get("last_reviewed", "")).strip():
+            last_day = _as_date(card["last_reviewed"])
+            if day < last_day:
+                raise ValueError(
+                    f"作答日期 {day.isoformat()} 早于 {word!r} 上次复习日期 {last_day.isoformat()}；"
+                    "请按时间顺序导入或先重建状态"
+                )
         if card is None:
             card = _new_card(word, day)
-            card["last_reviewed"] = _iso(day)
+            card["last_reviewed"] = day_iso
         card = _schedule(card, correct, day, error_type)
         card["word"] = word
         cards[word] = card
+        existing[key] = (1 if correct else 0, error_type)
         if not correct:
             error_counts[error_type] += 1
-        history.append({"date": _iso(day), "word": word, "correct": 1 if correct else 0, "error_type": error_type})
+        history.append({"date": day_iso, "word": word, "correct": 1 if correct else 0, "error_type": error_type})
         applied_dates.append(day)
         applied += 1
+    if applied == 0 and not skipped_duplicates:
+        raise ValueError("没有可应用的作答记录：请检查 word 是否在 CiJie 词库中")
     clean["cards"] = cards
     clean["history"] = history[-MAX_HISTORY:]
-    if applied_dates:
-        clean["updated_at"] = _iso(max(applied_dates))
-        clean["preset"] = clean.get("preset")
+    updated_candidates = [_as_date(clean["updated_at"])] + applied_dates
+    clean["updated_at"] = _iso(max(updated_candidates))
     return {
         "state": clean,
         "summary": {
             "ok": True,
             "applied": applied,
             "skipped_unknown": skipped_unknown,
+            "skipped_duplicates": skipped_duplicates,
             "n_cards": len(cards),
             "error_counts": {k: v for k, v in error_counts.items() if v > 0},
             "updated_at": clean["updated_at"],
@@ -331,7 +445,7 @@ def _card_strength(card: Mapping[str, Any]) -> float:
     return max(0.0, min(1.0, 0.18 * stage + 0.35 * accuracy + 0.08 * min(streak, 3) - 0.12 * min(lapses, 3)))
 
 
-def diagnose_state(state: Mapping[str, Any], *, top_n: int = 10) -> Dict[str, Any]:
+def diagnose_state(state: Mapping[str, Any], *, top_n: Optional[int] = 10) -> Dict[str, Any]:
     clean = validate_state(state)
     cards = clean["cards"]
     error_counts: Dict[str, int] = {k: 0 for k in ERROR_TYPES}
@@ -389,7 +503,7 @@ def diagnose_state(state: Mapping[str, Any], *, top_n: int = 10) -> Dict[str, An
         },
         "error_counts": {k: v for k, v in error_counts.items() if v > 0},
         "error_labels": ERROR_TYPES,
-        "weak_words": weak[: max(0, int(top_n))],
+        "weak_words": weak if top_n is None else weak[: max(0, int(top_n))],
         "note": "错因来自学习者/教师填写的 error_type，仅用于安排复习；不是临床或学术诊断。",
     }
 
@@ -461,7 +575,7 @@ def build_daily_plan(
             entry["overdue_days"] = max(0, (day - due_day).days)
             due.append(entry)
 
-    diagnosis = diagnose_state(clean, top_n=max(10, int(weak_limit) * 2))
+    diagnosis = diagnose_state(clean, top_n=None)
     due_words = {d["word"] for d in due}
     weak: List[Dict[str, Any]] = []
     for w in diagnosis["weak_words"]:
@@ -491,13 +605,24 @@ def build_daily_plan(
     new_entries: List[Dict[str, Any]] = []
     if include_new and effective_preset and int(new_limit) > 0:
         seen = set(cards)
-        for w in preset_word_list(effective_preset):
-            if w in seen:
-                continue
-            entry = _word_plan_entry(w, None)
-            if entry:
+        candidates = preset_word_list(effective_preset)
+        primary_mode = effective_preset in ("primary_basic", "primary_core")
+        # v1.58：初高中及以上预设优先安排 G3+ 新词，避免一上来把 the/and/was
+        # 这类低学段功能词当作初高中“新词”；若 G3+ 已学完再回退到 G1/G2。
+        phases = (0,) if primary_mode else (0, 1)
+        for phase in phases:
+            for w in candidates:
+                if w in seen:
+                    continue
+                entry = _word_plan_entry(w, None)
+                if not entry:
+                    continue
+                if phase == 0 and not primary_mode and str(entry.get("grade_band", "")).upper() in ("G1", "G2"):
+                    continue
                 new_entries.append(entry)
                 seen.add(w)
+                if len(new_entries) >= int(new_limit):
+                    break
             if len(new_entries) >= int(new_limit):
                 break
 

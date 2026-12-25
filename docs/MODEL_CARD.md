@@ -6,7 +6,7 @@
 |---|---|
 | 名称 | 词阶 CiJie Grading Framework（CGF） |
 | 版本 | CGF-1.4（核心六维分级，冻结）+ GAI-1.2（中国学段对齐层）+ 词频 CiJie-Original-Frequency-1.4 |
-| 软件版本 | 1.57.0（新增 SDK / 本地 API / Pilot Kit / 规则预检队列；数据与算法口径同 v1.55） |
+| 软件版本 | 1.58.0（复习/导出确定性修复、学段预设现代主题覆盖、17 个同形词元数据与原创内容修正；CGF-1.4/GAI-1.2 冻结） |
 | 开发者 | goodfineday（词阶 CiJie） |
 | 仓库 | https://github.com/goodfineday/cijie-grading |
 | 许可 | 代码 MIT；文档、词库、原创内容与学习包为 CiJie Original Content License 1.0 |

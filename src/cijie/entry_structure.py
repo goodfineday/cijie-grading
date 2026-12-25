@@ -148,6 +148,19 @@ def classify_word(word: str, pos: str, pos_map: Mapping[str, str]) -> Dict[str, 
     """返回单条词的结构信息（不计算 family_size）。"""
     w = (word or "").strip().lower()
     p = (pos or "").strip().lower()
+    # v1.58：同形词/月份词的显式结构修正优先于通用规则与 PROPER_NAMES。
+    try:
+        from .content_overrides_v158 import HOMOGRAPH_METADATA_V158
+        meta = HOMOGRAPH_METADATA_V158.get(w)
+    except Exception:
+        meta = None
+    if meta:
+        return {
+            "entry_type": meta["entry_type"],
+            "lemma": meta["lemma"],
+            "word_family_id": meta["word_family_id"],
+            "family_method": meta["family_method"],
+        }
     if w in PROPER_NAMES:
         return {"entry_type": "proper_name", "lemma": w, "word_family_id": w, "family_method": "proper"}
     if w in ABBREVIATIONS:

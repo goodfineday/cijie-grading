@@ -513,6 +513,19 @@ for _entry in CORE_V151_ENTRIES:
         CORE_ENTRIES.append(dict(_entry))
         _existing_words.add(_w)
 
+# v1.58：同形词/多义词核心释义与原创例句覆盖（原地替换，不改变条目总量）。
+try:
+    from .content_overrides_v158 import CORE_CONTENT_OVERRIDES_V158 as _OV_V158
+except Exception:  # pragma: no cover - 候选验证/裁剪环境
+    _OV_V158 = []
+_ov_map = {str(e.get("word", "")).strip().lower(): e for e in _OV_V158}
+for _entry in CORE_ENTRIES:
+    _ov = _ov_map.get(str(_entry.get("word", "")).strip().lower())
+    if _ov:
+        for _k in ("meaning_zh", "example_original"):
+            if _ov.get(_k):
+                _entry[_k] = _ov[_k]
+
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 
 
