@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V135Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.60.0")
+        self.assertEqual(cijie.__version__, "1.61.0")
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_zero_low_confidence_and_full_coverage(self):
@@ -75,10 +75,10 @@ class V135Test(unittest.TestCase):
         self.assertTrue(audit['ok'])
 
     def test_data_contract_v135(self):
-        out = ROOT / 'dist_data' / 'cijie-1.60.0'
+        out = ROOT / 'dist_data' / 'cijie-1.61.0'
         manifest = json.loads((out / 'manifest.json').read_text(encoding='utf-8'))
-        self.assertEqual(manifest['lexicon_version'], '1.60.0')
-        self.assertEqual(manifest['counts'], {'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 15753, 'senses_phrases': 3046, 'word_topics': 6595, 'words_tagged': 6333, 'usage_notes': 758, 'content_provenance': 15753})
+        self.assertEqual(manifest['lexicon_version'], '1.61.0')
+        self.assertEqual(manifest['counts'], {'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 15753, 'senses_phrases': 3046, 'word_topics': 6595, 'words_tagged': 6333, 'usage_notes': 1311, 'content_provenance': 15753})
         for name, meta in manifest['files'].items():
             self.assertEqual(hashlib.sha256((out / name).read_bytes()).hexdigest(), meta['sha256'], name)
 

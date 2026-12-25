@@ -1,0 +1,101 @@
+{
+  "version": "1.61.0",
+  "usage_layer": {
+    "notes": 1311,
+    "words_covered": 1079,
+    "new_notes": 553,
+    "new_unique_words": 553,
+    "new_overlap_with_old_words": 0,
+    "missing_new_keys_in_tsv": [],
+    "new_words_outside_lexicon": [],
+    "new_missing_fields": [],
+    "by_grade_band": {
+      "G1": 201,
+      "G2": 212,
+      "G3": 503,
+      "G4": 129,
+      "G5": 178,
+      "G6": 57,
+      "G7": 31
+    },
+    "by_register": {
+      "academic": 93,
+      "formal": 183,
+      "informal": 17,
+      "neutral": 1018
+    },
+    "validation_issues": [],
+    "duplicate_examples": [],
+    "example_len_min": 4,
+    "example_len_max": 13
+  },
+  "coverage_sla": {
+    "tiers": {
+      "top_500": {
+        "n": 500,
+        "covered": 500,
+        "ratio": 1.0,
+        "sla": 0.9,
+        "met": true
+      },
+      "top_1000": {
+        "n": 1000,
+        "covered": 998,
+        "ratio": 0.998,
+        "sla": 0.7,
+        "met": true
+      },
+      "top_2000": {
+        "n": 2000,
+        "covered": 1036,
+        "ratio": 0.518,
+        "sla": 0.5,
+        "met": true
+      },
+      "top_3000": {
+        "n": 3000,
+        "covered": 1050,
+        "ratio": 0.35,
+        "sla": 0.35,
+        "met": true
+      }
+    },
+    "all_met": true
+  },
+  "provenance": {
+    "origin": "cijie_original_synthetic_v1.52-v1.61",
+    "generation_method": "ai_assisted_original_authorship",
+    "synthetic": true,
+    "human_review": false,
+    "license": "CiJie-Original-Content-1.0",
+    "note": "AI 辅助原创并规则校验，未冒充真人研究；正式商用前建议教师抽检。"
+  },
+  "ai_simulated_review": {
+    "version": "1.61.0",
+    "kind": "ai_simulated_teacher_review",
+    "reviewer": "AI self-review with deterministic rubric (simulated teacher)",
+    "synthetic": true,
+    "human_review": false,
+    "sampling": "deterministic SHA-256 ordering, first 240 of 553 new v1.61 usage entries",
+    "population": 553,
+    "sample_size": 240,
+    "rubric": [
+      "搭配包含词头",
+      "中文搭配释义含汉字",
+      "中文 L1 负迁移提示含汉字",
+      "例句首字母大写且以句末标点结尾",
+      "例句 4–20 词",
+      "无占位符或网址",
+      "语域合法"
+    ],
+    "passed": 240,
+    "failed": 0,
+    "note": "仅为 AI 模拟规则审校，不替代真人教师逐条审读；不构成效度或法律意见。"
+  },
+  "files": {
+    "data/cijie_usage_notes.tsv": "97d4a9cca2417d69a2fdc1ed661c0819e15807b6ef5a2dafc58809a9b28284af",
+    "src/cijie/data/cijie_usage_notes.tsv": "97d4a9cca2417d69a2fdc1ed661c0819e15807b6ef5a2dafc58809a9b28284af",
+    "data/cijie_lexicon.tsv": "dc182f2272b5d700295a5ae0fd548f88fd52361dac8e2ec33bd07b7439ca2104"
+  },
+  "passed": true
+}

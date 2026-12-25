@@ -54,7 +54,7 @@ body|noun|body language|肢体语言|body language 是固定搭配，不用 body
 lady|noun|the lady in...|穿……的女士|lady 前常加 the，in 后接衣服表示穿着|neutral|The lady in blue is our new teacher.
 live|verb|live in/on/at|居住在某地|live in 大城市/国家，live on 街道/楼层，live at 具体门牌|neutral|They live on Green Street near the park.
 street|noun|on the street|在街上|street 前用 on，表示在街道上|neutral|The children played on the quiet street.
-early|adj|early in the morning|清早|early 作副词时不加 -ly，early in the morning 是固定搭配|neutral|We set off early in the morning.
+early|adverb|early in the morning|清早|early 作副词时不加 -ly，early in the morning 是固定搭配|neutral|She always wakes up early in the morning.
 master|noun|a master of...|……的主人/大师|master of 后接领域或技能，表示掌握者|neutral|She is a master of paper cutting.
 order|noun|in order to do|为了做某事|in order to 后接动词原形，不用 in order that doing|neutral|Speak slowly in order to be understood.
 table|noun|at the table|在桌旁/用餐|at the table 表示在桌旁或吃饭，on the table 表示在桌面上|neutral|The family sat at the table and talked.

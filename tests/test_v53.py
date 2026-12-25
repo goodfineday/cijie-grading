@@ -24,7 +24,7 @@ from cijie.usage_notes import USAGE_BY_WORD, USAGE_PROVENANCE
 
 class TestV53(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(__version__, "1.60.0")
+        self.assertEqual(__version__, "1.61.0")
         self.assertIn("usage_notes_for_word", cijie.__all__)
         self.assertIn("validate_usage_notes", cijie.__all__)
 
@@ -53,17 +53,17 @@ class TestV53(unittest.TestCase):
         self.assertEqual(len(examples), len(set(examples)))
 
     def test_usage_notes(self):
-        self.assertEqual(len(USAGE_NOTES), 758)
-        self.assertEqual(len(USAGE_BY_WORD), 526)
+        self.assertEqual(len(USAGE_NOTES), 1311)
+        self.assertEqual(len(USAGE_BY_WORD), 1079)
         self.assertEqual(validate_usage_notes(), [])
         rows = usage_notes_for_word("make")
         self.assertGreaterEqual(len(rows), 2)
         self.assertTrue(all(r["word"] == "make" for r in rows))
         summary = usage_note_summary()
-        self.assertEqual(summary["usage_notes"], 758)
-        self.assertEqual(summary["words_covered"], 526)
-        self.assertEqual(sum(summary["by_register"].values()), 758)
-        self.assertEqual(sum(summary["by_grade_band"].values()), 758)
+        self.assertEqual(summary["usage_notes"], 1311)
+        self.assertEqual(summary["words_covered"], 1079)
+        self.assertEqual(sum(summary["by_register"].values()), 1311)
+        self.assertEqual(sum(summary["by_grade_band"].values()), 1311)
         self.assertTrue(USAGE_PROVENANCE["synthetic"])
         self.assertFalse(USAGE_PROVENANCE["human_review"])
         self.assertEqual(USAGE_PROVENANCE["license"], "CiJie-Original-Content-1.0")
@@ -81,7 +81,7 @@ class TestV53(unittest.TestCase):
         ):
             with path.open("r", encoding="utf-8-sig", newline="") as fh:
                 rows = list(csv.DictReader(fh, delimiter="\t"))
-            self.assertEqual(len(rows), 758)
+            self.assertEqual(len(rows), 1311)
             self.assertEqual(sorted(rows[0].keys()), sorted(USAGE_NOTES[0].keys()))
 
     def test_provenance_ledger(self):
@@ -97,17 +97,17 @@ class TestV53(unittest.TestCase):
         self.assertGreater(len({r["source_module"] for r in rows}), 50)
 
     def test_data_contract_v154(self):
-        out = ROOT / "dist_data" / "cijie-1.60.0"
+        out = ROOT / "dist_data" / "cijie-1.61.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.60.0")
-        self.assertEqual(manifest["counts"]["usage_notes"], 758)
+        self.assertEqual(manifest["lexicon_version"], "1.61.0")
+        self.assertEqual(manifest["counts"]["usage_notes"], 1311)
         self.assertEqual(manifest["counts"]["content_provenance"], 15753)
         self.assertEqual(manifest["counts"]["senses_phrases"], 3046)
         self.assertIn("usage_notes.jsonl", manifest["files"])
         self.assertIn("content_provenance.jsonl", manifest["files"])
         with (out / "usage_notes.jsonl").open("r", encoding="utf-8") as fh:
             usage = [json.loads(line) for line in fh if line.strip()]
-        self.assertEqual(len(usage), 758)
+        self.assertEqual(len(usage), 1311)
         with (out / "content_provenance.jsonl").open("r", encoding="utf-8") as fh:
             prov = [json.loads(line) for line in fh if line.strip()]
         self.assertEqual(len(prov), 15753)
@@ -119,7 +119,7 @@ class TestV53(unittest.TestCase):
         self.assertFalse(v["human_review"])
         self.assertTrue(v["synthetic_teacher_panel"])
         self.assertEqual(v["content_summary"]["senses_phrases_total"], 3046)
-        self.assertEqual(v["content_summary"]["usage_notes"], 758)
+        self.assertEqual(v["content_summary"]["usage_notes"], 1311)
         ci = v["g2_g3_mean_inversion"]["bootstrap_ci95"]
         self.assertEqual(len(ci), 2)
         self.assertLess(ci[0], ci[1])

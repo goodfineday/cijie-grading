@@ -126,44 +126,44 @@
       "core_with_any_sense": 914,
       "core_with_multiple_senses": 330,
       "core_with_phrase": 912,
-      "core_with_usage_note": 526,
-      "core_with_all_three": 219,
+      "core_with_usage_note": 1079,
+      "core_with_all_three": 319,
       "sense_entries": 1331,
       "phrase_entries": 1715,
-      "usage_notes": 758,
+      "usage_notes": 1311,
       "core_with_any_sense_ratio": 0.058,
       "core_with_multiple_senses_ratio": 0.0209,
       "core_with_phrase_ratio": 0.0579,
-      "core_with_usage_note_ratio": 0.0334,
-      "core_with_all_three_ratio": 0.0139,
+      "core_with_usage_note_ratio": 0.0685,
+      "core_with_all_three_ratio": 0.0203,
       "top_frequency_tiers": {
         "top_500": {
           "n": 500,
           "with_sense": 0.48,
           "multiple_senses": 0.362,
           "with_phrase": 0.568,
-          "with_usage_note": 0.724
+          "with_usage_note": 1.0
         },
         "top_1000": {
           "n": 1000,
           "with_sense": 0.464,
           "multiple_senses": 0.249,
           "with_phrase": 0.446,
-          "with_usage_note": 0.445
+          "with_usage_note": 0.998
         },
         "top_2000": {
           "n": 2000,
           "with_sense": 0.3625,
           "multiple_senses": 0.154,
           "with_phrase": 0.3195,
-          "with_usage_note": 0.2415
+          "with_usage_note": 0.518
         },
         "top_3000": {
           "n": 3000,
           "with_sense": 0.2733,
           "multiple_senses": 0.1067,
           "with_phrase": 0.2403,
-          "with_usage_note": 0.1657
+          "with_usage_note": 0.35
         }
       }
     },
@@ -259,7 +259,7 @@
     "senses": 1331,
     "phrases": 1715,
     "senses_phrases_total": 3046,
-    "usage_notes": 758
+    "usage_notes": 1311
   },
   "honest_boundaries": [
     "仓库缺少外部 AoA 逐词原始表，无法计算真实逐词增量效度；本报告增量诊断来自 AI 模拟教师规则面板（synthetic=true / human_review=false）。",

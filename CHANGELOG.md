@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.61.0] — 2026-12-25
+
+### 用法易错层深度补齐：1,311 条 / 1,079 词，高频覆盖 SLA 全部达标
+
+- **用法易错层扩容**：面向词频前 1,000 名中全部 553 个尚无用法提示的缺口词，新增 `usage_notes_v161_a.py` … `usage_notes_v161_e.py` 五个模块（112/110/110/110/111 条）与聚合模块 `usage_notes_v161.py`；用法层由 758 条 / 526 词扩至 **1,311 条 / 1,079 词**。每条含词性、搭配、中文搭配释义、中文 L1 负迁移提示、语域与独立原创英文例句。
+- **高频 SLA**：top500 **500/500 = 100%**、top1000 **998/1000 = 99.8%**、top2000 **1,036/2000 = 51.8%**、top3000 **1,050/3000 = 35.0%**，全部达到或超过路线图目标 90%/70%/50%/35%；学段分布 G1 201 / G2 212 / G3 503 / G4 129 / G5 178 / G6 57 / G7 31；语域 academic 93 / formal 183 / informal 17 / neutral 1,018。
+- **质量与台账**：`validate_usage_notes` 0 问题；1,311 条例句精确重复 0、最长 13 词；同步修正 `sum`/`tree`/`early`/`off` 等历史重复例句；`origin=cijie_original_synthetic_v1.52-v1.61`、`synthetic=true / human_review=false`。
+- **AI 模拟审校**：确定性 SHA-256 抽样 240/553 条规则审校，0 失败（`reports/v1.18/ai_simulated_review_v161.json`），明确标注不是真人审校。
+- **数据与测试**：`scripts/export_usage_v161.py` 幂等同步 `data/cijie_usage_notes.tsv` 与包内副本；重建 `dist_data/cijie-1.61.0/` 数据契约与 11 档学习包（31,100 行，含用法 4,935→**10,172**）；新增 `scripts/quality_audit_v161.py`（`passed=true`）、`tests/test_v61.py`（7 项），全量 **446 项测试通过（skipped=2）**。
+- **文档**：README 当前版本块、`docs/UPGRADE_NOTES_v1.61.md`、`reports/v1.18/RELEASE_REPORT_v1.61.0.md`、`docs/DATA_CARD.md`、`docs/MODEL_CARD.md`、`docs/PROVENANCE.md`、`docs/ROADMAP.md` 同步至 1.61.0。
+- **诚实边界**：全部内容 `synthetic=true / human_review=false`；例句中文译文仍为 0 条；没有真实学生数据；真人教师双评、律师复核、软著、商标与 DOI 未完成；IPA 按用户要求暂不追求完全自有版权；11 档为原创可配置预设，不是官方课标词表；不宣称绝对零法律风险。
+
 ## [1.60.0] — 2026-12-25
 
 ### G7 原创核心内容全量补齐：核心释义/例句 15,753 条，G1–G7 覆盖 100%
@@ -126,7 +138,7 @@
 
 ### G6/G7 高频缺口各补 250 条、核心 13,407 条、词频前 2,750 覆盖率 100%
 
-- **高频缺口原创核心再扩充**：新增 `core_content_v150_g6a.py`、`g6b.py`、`g6c.py`（共 250 条 G6）与 `core_content_v150_g7a.py`、`g7b.py`、`g7c.py`（共 250 条 G7），以及聚合模块 `core_content_v150.py`；全部词条取自各自学段尚未覆盖的高频核心词（按 zipf 从高到低），共 **500 条**原创中文释义与英文例句。核心内容由 12,907 增至 **13,407 条**；G6 覆盖 **89.74%**（3,395/3,783）、G7 覆盖 **64.32%**（3,529/5,487），G1–G5 保持 100%。
+- **高频缺口原创核心再扩充**：新增 `core_content_v150_g6a.py`、`g6b.py`、`g6c.py`（共 250 条 G6）与 `core_content_v150_g7a.py`、`g7b.py`、`g7c.py`（共 250 条 G7），以及聚合模块 `core_content_v150.py`；全部词条取自各自学段尚未覆盖的高频核心词（按 zipf 从高到低），共 **500 条**原创中文释义与英文例句。核心内容由 12,907 增至 **13,407 条**；G6 覆盖 **89.74%**（3,396/3,783）、G7 覆盖 **64.32%**（3,529/5,487），G1–G5 保持 100%。
 - **高频分层覆盖**：G6/G7 词频前 1,750、2,000、2,250、2,500 与 **2,750** 覆盖率全部 **100%**；前 3,000 覆盖率为 G6 **95.43%**、G7 **100%**；新增 `scripts/content_quality_audit_v150.py` 输出 `reports/v1.18/content_quality_v150.json` 与 `docs/CONTENT_QUALITY_v1.50.md`。
 - **质量台账**：核心唯一例句 13,407/13,407，核心+义项/短语全库精确重复例句 0 条；内部 8-gram 重复实例占比由 0.20% 降至 **0.18%**；核心词学段与词库不一致 0 条；义项 1,071 / 短语 1,294 / 合计 2,365 条保持无重复。
 - **审计、对齐与验证**：`audit_core_content.py` 13,407 条 0 问题；`ai_editorial_review_v133.py` 核心 13,407 条 0 问题、义项/短语 2,365 条 0 问题（synthetic / human_review=false，非真人）；`verify_provenance_v133.py` 8/8 PASS；11 档预设仍全部达标、核心覆盖 100%、难度均值与中位数严格递增；四套原创探针覆盖保持小学 100% / 初中 58.17% / 高中 81.13% / 高中进阶 72.29%；新增 `curriculum_alignment_v150.py`、`external_validation_v150.py`、`export_curriculum_matrix_v150.py`、`project_health_v150.py`。

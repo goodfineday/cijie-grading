@@ -20,7 +20,7 @@ from cijie.usage_notes_v154 import USAGE_V154_ROWS
 
 class TestV55(unittest.TestCase):
     def test_version_and_modules(self):
-        self.assertEqual(__version__, "1.60.0")
+        self.assertEqual(__version__, "1.61.0")
         self.assertEqual(len(SENSE_V154_ENTRIES), 80)
         self.assertEqual(len(PHRASE_V154_ENTRIES), 100)
         self.assertEqual(len(USAGE_V154_ROWS), 240)
@@ -36,24 +36,24 @@ class TestV55(unittest.TestCase):
         self.assertEqual(len(examples), len(set(examples)))
 
     def test_usage_layer_expansion(self):
-        self.assertEqual(len(USAGE_NOTES), 758)
-        self.assertEqual(len(USAGE_BY_WORD), 526)
+        self.assertEqual(len(USAGE_NOTES), 1311)
+        self.assertEqual(len(USAGE_BY_WORD), 1079)
         self.assertEqual(validate_usage_notes(), [])
         keys_v154 = {(x["word"].lower(), x["collocation"].lower()) for x in USAGE_V154_ROWS}
         kept = sum(1 for r in USAGE_NOTES if (r["word"].lower(), r["collocation"].lower()) in keys_v154)
         self.assertEqual(kept, 240)
         self.assertTrue(USAGE_PROVENANCE["synthetic"])
         self.assertFalse(USAGE_PROVENANCE["human_review"])
-        self.assertIn("v1.54", USAGE_PROVENANCE["origin"])
+        self.assertIn("v1.52-v1.61", USAGE_PROVENANCE["origin"])
         self.assertEqual(USAGE_PROVENANCE["license"], "CiJie-Original-Content-1.0")
 
     def test_usage_grade_balance(self):
         summary = usage_note_summary()
-        self.assertEqual(summary["usage_notes"], 758)
-        self.assertEqual(summary["words_covered"], 526)
+        self.assertEqual(summary["usage_notes"], 1311)
+        self.assertEqual(summary["words_covered"], 1079)
         bands = summary["by_grade_band"]
-        self.assertEqual(bands, {"G1": 145, "G2": 126, "G3": 299, "G4": 74, "G5": 66, "G6": 28, "G7": 20})
-        self.assertEqual(sum(bands[g] for g in ("G4", "G5", "G6", "G7")), 188)
+        self.assertEqual(bands, {"G1": 201, "G2": 212, "G3": 503, "G4": 129, "G5": 178, "G6": 57, "G7": 31})
+        self.assertEqual(sum(bands[g] for g in ("G4", "G5", "G6", "G7")), 395)
         self.assertGreaterEqual(summary["by_register"].get("academic", 0), 60)
 
     def test_usage_tsv_sync(self):
@@ -63,7 +63,7 @@ class TestV55(unittest.TestCase):
         ):
             with path.open("r", encoding="utf-8-sig", newline="") as fh:
                 rows = list(csv.DictReader(fh, delimiter="\t"))
-            self.assertEqual(len(rows), 758)
+            self.assertEqual(len(rows), 1311)
             self.assertEqual([r["word"] for r in rows], [r["word"] for r in USAGE_NOTES])
             self.assertEqual(path.read_bytes(), (ROOT / "data" / "cijie_usage_notes.tsv").read_bytes())
 
@@ -76,26 +76,26 @@ class TestV55(unittest.TestCase):
         self.assertGreaterEqual(tiers["top_500"]["multiple_senses"], 0.35)
 
     def test_data_contract_v154(self):
-        out = ROOT / "dist_data" / "cijie-1.60.0"
+        out = ROOT / "dist_data" / "cijie-1.61.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.60.0")
+        self.assertEqual(manifest["lexicon_version"], "1.61.0")
         self.assertEqual(manifest["counts"]["senses_phrases"], 3046)
-        self.assertEqual(manifest["counts"]["usage_notes"], 758)
+        self.assertEqual(manifest["counts"]["usage_notes"], 1311)
         self.assertEqual(manifest["counts"]["content_provenance"], 15753)
         with (out / "senses_phrases.jsonl").open("r", encoding="utf-8") as fh:
             sp = [json.loads(line) for line in fh if line.strip()]
         self.assertEqual(len(sp), 3046)
         with (out / "usage_notes.jsonl").open("r", encoding="utf-8") as fh:
             usage = [json.loads(line) for line in fh if line.strip()]
-        self.assertEqual(len(usage), 758)
+        self.assertEqual(len(usage), 1311)
 
     def test_stage_packs(self):
-        root = ROOT / "dist_data" / "cijie-1.60.0" / "stage_packs"
+        root = ROOT / "dist_data" / "cijie-1.61.0" / "stage_packs"
         manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["version"], "1.60.0")
+        self.assertEqual(manifest["version"], "1.61.0")
         self.assertEqual(manifest["totals"], {
             "presets": 11, "rows": 31100, "with_core": 31100,
-            "with_sense": 7556, "with_phrase": 5319, "with_usage": 4935,
+            "with_sense": 7556, "with_phrase": 5319, "with_usage": 10172,
         })
         self.assertEqual(len(manifest["presets"]), 11)
         for preset, cfg in manifest["presets"].items():
@@ -128,8 +128,8 @@ class TestV55(unittest.TestCase):
         h = json.loads((ROOT / "reports" / "v1.18" / "project_health_v154.json").read_text(encoding="utf-8"))
         self.assertEqual(h["version"], "1.54.0")
         self.assertEqual(h["senses_phrases"]["n_entries"], 3046)
-        self.assertEqual(h["usage_layer"]["n_notes"], 758)
-        self.assertEqual(h["usage_layer"]["words_covered"], 526)
+        self.assertEqual(h["usage_layer"]["n_notes"], 1311)
+        self.assertEqual(h["usage_layer"]["words_covered"], 1079)
         self.assertTrue(h["curriculum_matrix"]["ok"])
         self.assertTrue(h["stage_packs"]["available"])
         self.assertEqual(h["stage_packs"]["rows"], 31100)
@@ -141,7 +141,7 @@ class TestV55(unittest.TestCase):
         self.assertIn("usage_notes_for_word", cijie.__all__)
         self.assertIn("validate_usage_notes", cijie.__all__)
         self.assertEqual(cijie.usage_notes_for_word("process")[0]["word"], "process")
-        self.assertEqual(cijie.usage_note_summary()["usage_notes"], 758)
+        self.assertEqual(cijie.usage_note_summary()["usage_notes"], 1311)
 
 
 if __name__ == "__main__":

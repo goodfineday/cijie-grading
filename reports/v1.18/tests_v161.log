@@ -1,0 +1,678 @@
+test_auto_annotate_structure (test_autolabel.TestAutolabel.test_auto_annotate_structure) ... ok
+test_concreteness_range_and_convention (test_autolabel.TestAutolabel.test_concreteness_range_and_convention) ... ok
+test_evaluate_autolabel_on_anchor (test_autolabel.TestAutolabel.test_evaluate_autolabel_on_anchor) ... ok
+test_function_words_and_suffixes (test_autolabel.TestAutolabel.test_function_words_and_suffixes) ... ok
+test_register_uses_frequency_when_given (test_autolabel.TestAutolabel.test_register_uses_frequency_when_given) ... ok
+test_anchor_with_wordfreq (test_calibration.TestAnchorBenchmark.test_anchor_with_wordfreq) ... skipped '未安装 wordfreq'
+test_anchor_without_wordfreq (test_calibration.TestAnchorBenchmark.test_anchor_without_wordfreq) ... ok
+test_bradley_terry_bootstrap_ci (test_calibration.TestCalibration.test_bradley_terry_bootstrap_ci) ... ok
+test_bradley_terry_no_data (test_calibration.TestCalibration.test_bradley_terry_no_data) ... ok
+test_bradley_terry_order (test_calibration.TestCalibration.test_bradley_terry_order) ... ok
+test_classify_with_boundaries (test_calibration.TestCalibration.test_classify_with_boundaries) ... ok
+test_corpus_frequency (test_calibration.TestCalibration.test_corpus_frequency) ... ok
+test_midpoint_boundaries (test_calibration.TestCalibration.test_midpoint_boundaries) ... ok
+test_midpoint_requires_six_stages (test_calibration.TestCalibration.test_midpoint_requires_six_stages) ... ok
+test_spearman (test_calibration.TestCalibration.test_spearman) ... ok
+test_autolabel_eval_json (test_cli.TestCli.test_autolabel_eval_json) ... ok
+test_batch_interval_columns (test_cli.TestCli.test_batch_interval_columns) ... ok
+test_batch_txt_and_csv (test_cli.TestCli.test_batch_txt_and_csv) ... ok
+test_benchmark_auto_json (test_cli.TestCli.test_benchmark_auto_json) ... ok
+test_benchmark_json (test_cli.TestCli.test_benchmark_json) ... ok
+test_corpus_command (test_cli.TestCli.test_corpus_command) ... ok
+test_demo (test_cli.TestCli.test_demo) ... ok
+test_fit_weights_command (test_cli.TestCli.test_fit_weights_command) ... ok
+test_irr_and_dif_commands (test_cli.TestCli.test_irr_and_dif_commands) ... ok
+test_rasch_command (test_cli.TestCli.test_rasch_command) ... ok
+test_score_auto_and_profile (test_cli.TestCli.test_score_auto_and_profile) ... ok
+test_score_bad_input (test_cli.TestCli.test_score_bad_input) ... ok
+test_score_interval_and_metadata (test_cli.TestCli.test_score_interval_and_metadata) ... ok
+test_score_json (test_cli.TestCli.test_score_json) ... ok
+test_validate_json (test_cli.TestCli.test_validate_json) ... ok
+test_validate_nested_json (test_cli.TestCli.test_validate_nested_json) ... skipped '未安装 wordfreq'
+test_cohen_kappa (test_irr.TestIRR.test_cohen_kappa) ... ok
+test_icc_2_1 (test_irr.TestIRR.test_icc_2_1) ... ok
+test_krippendorff_alpha (test_irr.TestIRR.test_krippendorff_alpha) ... ok
+test_bad_lexicon_reports_errors (test_irr.TestLexiconValidation.test_bad_lexicon_reports_errors) ... ok
+test_check_lexicon_cli (test_irr.TestLexiconValidation.test_check_lexicon_cli) ... ok
+test_load_anchor_rejects_duplicates (test_irr.TestLexiconValidation.test_load_anchor_rejects_duplicates) ... ok
+test_repo_lexicons_pass (test_irr.TestLexiconValidation.test_repo_lexicons_pass) ... ok
+test_complex_word_is_clipped (test_morphology.TestMorphology.test_complex_word_is_clipped) ... ok
+test_inflection (test_morphology.TestMorphology.test_inflection) ... ok
+test_invalid (test_morphology.TestMorphology.test_invalid) ... ok
+test_monomorphemic (test_morphology.TestMorphology.test_monomorphemic) ... ok
+test_opaque_words_not_over_stripped (test_morphology.TestMorphology.test_opaque_words_not_over_stripped) ... ok
+test_prefix_guard_short_word (test_morphology.TestMorphology.test_prefix_guard_short_word) ... ok
+test_prefix_suffix_chain (test_morphology.TestMorphology.test_prefix_suffix_chain) ... ok
+test_rewrite (test_morphology.TestMorphology.test_rewrite) ... ok
+test_double_letters_and_length (test_orthography.TestOrthography.test_double_letters_and_length) ... ok
+test_invalid_input (test_orthography.TestOrthography.test_invalid_input) ... ok
+test_rare_letters (test_orthography.TestOrthography.test_rare_letters) ... ok
+test_score_is_clipped_to_one (test_orthography.TestOrthography.test_score_is_clipped_to_one) ... ok
+test_short_word_low_load (test_orthography.TestOrthography.test_short_word_low_load) ... ok
+test_silent_pattern_and_punctuation (test_orthography.TestOrthography.test_silent_pattern_and_punctuation) ... ok
+test_apple_stress_on_first_syllable (test_phonology.TestPhonology.test_apple_stress_on_first_syllable) ... ok
+test_banana_three_syllables_stress_shift (test_phonology.TestPhonology.test_banana_three_syllables_stress_shift) ... ok
+test_cat_has_zero_phonological_load (test_phonology.TestPhonology.test_cat_has_zero_phonological_load) ... ok
+test_cluster_and_marked_phones (test_phonology.TestPhonology.test_cluster_and_marked_phones) ... ok
+test_invalid_ipa (test_phonology.TestPhonology.test_invalid_ipa) ... ok
+test_spelling_fallback (test_phonology.TestPhonology.test_spelling_fallback) ... ok
+test_tokenizer_keeps_stress_and_affricates (test_phonology.TestPhonology.test_tokenizer_keeps_stress_and_affricates) ... ok
+test_dif_invalid_and_missing (test_psychometrics.TestDIF.test_dif_invalid_and_missing) ... ok
+test_mantel_haenszel_detects_uniform_dif (test_psychometrics.TestDIF.test_mantel_haenszel_detects_uniform_dif) ... ok
+test_learn_dimension_weights_recovers_signal (test_psychometrics.TestLinearAlgebraAndRidge.test_learn_dimension_weights_recovers_signal) ... ok
+test_learn_dimension_weights_rejects_bad_data (test_psychometrics.TestLinearAlgebraAndRidge.test_learn_dimension_weights_rejects_bad_data) ... ok
+test_ridge_linear_fit_and_intercept (test_psychometrics.TestLinearAlgebraAndRidge.test_ridge_linear_fit_and_intercept) ... ok
+test_ridge_validation_and_r2 (test_psychometrics.TestLinearAlgebraAndRidge.test_ridge_validation_and_r2) ... ok
+test_solve_linear_system (test_psychometrics.TestLinearAlgebraAndRidge.test_solve_linear_system) ... ok
+test_rasch_drops_degenerate_items_and_handles_missing (test_psychometrics.TestRasch.test_rasch_drops_degenerate_items_and_handles_missing) ... ok
+test_rasch_fit_statistics_and_reliability (test_psychometrics.TestRasch.test_rasch_fit_statistics_and_reliability) ... ok
+test_rasch_invalid_inputs (test_psychometrics.TestRasch.test_rasch_invalid_inputs) ... ok
+test_rasch_recovers_parameters (test_psychometrics.TestRasch.test_rasch_recovers_parameters) ... ok
+test_auto_annotate_reduces_reliability (test_scoring.TestScoring.test_auto_annotate_reduces_reliability) ... ok
+test_auto_mode_bottleneck_not_dominated_by_unreliable (test_scoring.TestScoring.test_auto_mode_bottleneck_not_dominated_by_unreliable) ... ok
+test_baseline_structure (test_scoring.TestScoring.test_baseline_structure) ... ok
+test_contributions_sum_to_mean (test_scoring.TestScoring.test_contributions_sum_to_mean) ... ok
+test_deterministic (test_scoring.TestScoring.test_deterministic) ... ok
+test_format_explanation (test_scoring.TestScoring.test_format_explanation) ... ok
+test_full_evidence (test_scoring.TestScoring.test_full_evidence) ... ok
+test_invalid_inputs (test_scoring.TestScoring.test_invalid_inputs) ... ok
+test_lemma_sense_echo (test_scoring.TestScoring.test_lemma_sense_echo) ... ok
+test_missing_dimensions_renormalize (test_scoring.TestScoring.test_missing_dimensions_renormalize) ... ok
+test_profile_changes_weights_and_boundaries (test_scoring.TestScoring.test_profile_changes_weights_and_boundaries) ... ok
+test_shrunk_bottleneck_and_axes (test_scoring.TestScoring.test_shrunk_bottleneck_and_axes) ... ok
+test_uncertainty_interval (test_scoring.TestScoring.test_uncertainty_interval) ... ok
+test_zero_available_weight_raises (test_scoring.TestScoring.test_zero_available_weight_raises) ... ok
+test_boundaries_and_length (test_scoring.TestStages.test_boundaries_and_length) ... ok
+test_stage_lookup_left_closed (test_scoring.TestStages.test_stage_lookup_left_closed) ... ok
+test_boundary_bootstrap_and_uncertainty_propagation (test_v13.TestV13.test_boundary_bootstrap_and_uncertainty_propagation) ... ok
+test_cli_new_commands (test_v13.TestV13.test_cli_new_commands) ... ok
+test_diagnostics_dimensions_ablation_and_probabilities (test_v13.TestV13.test_diagnostics_dimensions_ablation_and_probabilities) ... ok
+test_package_data_matches_root_and_resolves_from_other_cwd (test_v13.TestV13.test_package_data_matches_root_and_resolves_from_other_cwd) ... ok
+test_reliability_calibration_reports_empirical_estimates (test_v13.TestV13.test_reliability_calibration_reports_empirical_estimates) ... ok
+test_repeated_nested_cv_and_paired_bootstrap (test_v13.TestV13.test_repeated_nested_cv_and_paired_bootstrap) ... ok
+test_simulation_suite_known_truth (test_v13.TestV13.test_simulation_suite_known_truth) ... ok
+test_cli_score_calibrated_and_decomposed (test_v14.TestV14.test_cli_score_calibrated_and_decomposed) ... ok
+test_model_variants_and_subgroups (test_v14.TestV14.test_model_variants_and_subgroups) ... ok
+test_probability_transform_is_monotone_and_normalized (test_v14.TestV14.test_probability_transform_is_monotone_and_normalized) ... ok
+test_rating_sheet_kit_generation (test_v14.TestV14.test_rating_sheet_kit_generation) ... ok
+test_uncertainty_attribution (test_v14.TestV14.test_uncertainty_attribution) ... ok
+test_uncertainty_calibrated_probabilities_keep_raw (test_v14.TestV14.test_uncertainty_calibrated_probabilities_keep_raw) ... ok
+test_bundled_lexicon_is_valid_and_synced (test_v15.TestLexiconV15.test_bundled_lexicon_is_valid_and_synced) ... ok
+test_cli_check_graded_lexicon (test_v15.TestLexiconV15.test_cli_check_graded_lexicon) ... ok
+test_invalid_rows_are_reported (test_v15.TestLexiconV15.test_invalid_rows_are_reported) ... ok
+test_missing_file_and_columns (test_v15.TestLexiconV15.test_missing_file_and_columns) ... ok
+test_valid_graded_lexicon_passes (test_v15.TestLexiconV15.test_valid_graded_lexicon_passes) ... ok
+test_curated_core_pos_fixes_suffix_false_positives (test_v16.TestV16.test_curated_core_pos_fixes_suffix_false_positives) ... ok
+test_curated_pos_does_not_change_register_abstention (test_v16.TestV16.test_curated_pos_does_not_change_register_abstention) ... ok
+test_lexicon_has_full_curated_pos_coverage (test_v16.TestV16.test_lexicon_has_full_curated_pos_coverage) ... ok
+test_review_priority_puts_weak_high_frequency_boundary_words_first (test_v16.TestV16.test_review_priority_puts_weak_high_frequency_boundary_words_first) ... ok
+test_review_queue_artifact (test_v16.TestV16.test_review_queue_artifact) ... ok
+test_advanced_humanities_check_set (test_v17.TestV17.test_advanced_humanities_check_set) ... ok
+test_advanced_word_pos_and_register_fixes (test_v17.TestV17.test_advanced_word_pos_and_register_fixes) ... ok
+test_derived_word_spot_check_fix (test_v17.TestV17.test_derived_word_spot_check_fix) ... ok
+test_ipa_audit_has_no_structural_errors (test_v17.TestV17.test_ipa_audit_has_no_structural_errors) ... ok
+test_ipa_coverage_and_source_transparency (test_v17.TestV17.test_ipa_coverage_and_source_transparency) ... ok
+test_low_confidence_is_controlled (test_v17.TestV17.test_low_confidence_is_controlled) ... ok
+test_polysemy_collocation_not_inflated (test_v17.TestV17.test_polysemy_collocation_not_inflated) ... ok
+test_scale_and_pos_coverage (test_v17.TestV17.test_scale_and_pos_coverage) ... ok
+test_advanced_check_bar_raised (test_v18.TestV18.test_advanced_check_bar_raised) ... ok
+test_curated_advanced_layer_transparency (test_v18.TestV18.test_curated_advanced_layer_transparency) ... ok
+test_espeak_normalization_fixes_syllabic_consonants (test_v18.TestV18.test_espeak_normalization_fixes_syllabic_consonants) ... ok
+test_ipa_audit_still_clean_after_normalization (test_v18.TestV18.test_ipa_audit_still_clean_after_normalization) ... ok
+test_missing_x_component_is_renormalized_not_zero_filled (test_v18.TestV18.test_missing_x_component_is_renormalized_not_zero_filled) ... ok
+test_grade_map_and_materials_cli (test_v19.TestCliAndProvenance.test_grade_map_and_materials_cli) ... ok
+test_license_audit_actual_lexicon (test_v19.TestCliAndProvenance.test_license_audit_actual_lexicon) ... ok
+test_default_quotas_match_declared_total (test_v19.TestGradeAlignment.test_default_quotas_match_declared_total) ... ok
+test_gai_orders_known_easy_and_hard_words (test_v19.TestGradeAlignment.test_gai_orders_known_easy_and_hard_words) ... ok
+test_missing_fields_are_reported_not_hidden (test_v19.TestGradeAlignment.test_missing_fields_are_reported_not_hidden) ... ok
+test_quota_assignment_is_complete_and_deterministic (test_v19.TestGradeAlignment.test_quota_assignment_is_complete_and_deterministic) ... ok
+test_spelling_fallback (test_v19.TestL2Profile.test_spelling_fallback) ... ok
+test_zh_load_phoneme_contrast (test_v19.TestL2Profile.test_zh_load_phoneme_contrast) ... ok
+test_selection_by_band_and_theme (test_v19.TestMaterials.test_selection_by_band_and_theme) ... ok
+test_write_and_validate_materials (test_v19.TestMaterials.test_write_and_validate_materials) ... ok
+test_invalid_known_band (test_v19.TestTextProfile.test_invalid_known_band) ... ok
+test_profile_and_new_words (test_v19.TestTextProfile.test_profile_and_new_words) ... ok
+test_deterministic (test_v20.TestAIValidation.test_deterministic) ... ok
+test_run_ai_validation_outputs_and_labels (test_v20.TestAIValidation.test_run_ai_validation_outputs_and_labels) ... ok
+test_core_and_senses (test_v20.TestCoreContent.test_core_and_senses) ... ok
+test_materials_exclude_filters (test_v20.TestCoreContent.test_materials_exclude_filters) ... ok
+test_materials_fill_original_gloss_and_example (test_v20.TestCoreContent.test_materials_fill_original_gloss_and_example) ... ok
+test_pii_rejected (test_v20.TestFeedbackLoop.test_pii_rejected) ... ok
+test_validation_and_report (test_v20.TestFeedbackLoop.test_validation_and_report) ... ok
+test_write_report (test_v20.TestFeedbackLoop.test_write_report) ... ok
+test_irregular_and_regular (test_v20.TestLemmatize.test_irregular_and_regular) ... ok
+test_profile_uses_lemmas (test_v20.TestLemmatize.test_profile_uses_lemmas) ... ok
+test_sensitive_word_deferred (test_v20.TestMaturityAndGrades.test_sensitive_word_deferred) ... ok
+test_core_entries_original_fields (test_v21.TestCoreContentV116.test_core_entries_original_fields) ... ok
+test_core_summary (test_v21.TestCoreContentV116.test_core_summary) ... ok
+test_g1_full_coverage (test_v21.TestCoreContentV116.test_g1_full_coverage) ... ok
+test_evaluate_on_synthetic_subset (test_v21.TestExternalCriterionV116.test_evaluate_on_synthetic_subset) ... ok
+test_report_if_present (test_v21.TestExternalCriterionV116.test_report_if_present) ... ok
+test_spearman_direction (test_v21.TestExternalCriterionV116.test_spearman_direction) ... ok
+test_license_audit_no_espeak_warning (test_v21.TestG2PAndProvenanceV116.test_license_audit_no_espeak_warning) ... ok
+test_no_espeak_and_ipa_complete (test_v21.TestG2PAndProvenanceV116.test_no_espeak_and_ipa_complete) ... ok
+test_build_passages (test_v21.TestPassagesV116.test_build_passages) ... ok
+test_cli_parser_has_v116_commands (test_v21.TestPassagesV116.test_cli_parser_has_v116_commands) ... ok
+test_library_shape (test_v21.TestPassagesV116.test_library_shape) ... ok
+test_education_not_collapsed (test_v21.TestThemesV116.test_education_not_collapsed) ... ok
+test_stored_theme_matches_function (test_v21.TestThemesV116.test_stored_theme_matches_function) ... ok
+test_theme_count_and_coverage (test_v21.TestThemesV116.test_theme_count_and_coverage) ... ok
+test_child_pool_layers (test_v22.TestChildBandsV118.test_child_pool_layers) ... ok
+test_g1_g2_original_core_full (test_v22.TestChildBandsV118.test_g1_g2_original_core_full) ... ok
+test_g1_is_child_appropriate (test_v22.TestChildBandsV118.test_g1_is_child_appropriate) ... ok
+test_g2_is_child_pool_only (test_v22.TestChildBandsV118.test_g2_is_child_pool_only) ... ok
+test_level_cuts (test_v22.TestLevelsAndPresetsV118.test_level_cuts) ... ok
+test_quota_total (test_v22.TestLevelsAndPresetsV118.test_quota_total) ... ok
+test_school_presets (test_v22.TestLevelsAndPresetsV118.test_school_presets) ... ok
+{
+  "primary_core": {
+    "label": "小学核心（累计约 800）",
+    "target": 800,
+    "selected": 2,
+    "file": "F:\\闪念单词\\outputs\\TMP~1\\tmpb7jxjp8o\\presets\\primary_core.tsv"
+  }
+}
+test_school_presets_cli (test_v22.TestLevelsAndPresetsV118.test_school_presets_cli) ... ok
+test_content_flags_with_inflections (test_v22.TestPosAndMaturityV118.test_content_flags_with_inflections) ... ok
+test_high_bands_floor (test_v22.TestPosAndMaturityV118.test_high_bands_floor) ... ok
+test_known_pos_fixes (test_v22.TestPosAndMaturityV118.test_known_pos_fixes) ... ok
+test_core_entries_extended_to_1595 (test_v23.V120Test.test_core_entries_extended_to_1595) ... ok
+test_g1_g2_full_core_coverage (test_v23.V120Test.test_g1_g2_full_core_coverage) ... ok
+test_g3_g4_original_coverage_thresholds (test_v23.V120Test.test_g3_g4_original_coverage_thresholds) ... ok
+test_phrase_and_sense_growth (test_v23.V120Test.test_phrase_and_sense_growth) ... ok
+test_pos_suffix_fixes (test_v23.V120Test.test_pos_suffix_fixes) ... ok
+test_core_content_total (test_v24.V121Test.test_core_content_total) ... ok
+test_inflection_forms (test_v24.V121Test.test_inflection_forms) ... ok
+test_pos_review_v121 (test_v24.V121Test.test_pos_review_v121) ... ok
+test_secondary_pos_from_senses (test_v24.V121Test.test_secondary_pos_from_senses) ... ok
+test_senses_and_phrases_extended (test_v24.V121Test.test_senses_and_phrases_extended) ... ok
+test_entry_structure_basic (test_v25.V122Test.test_entry_structure_basic) ... ok
+test_metadata_inference (test_v25.V122Test.test_metadata_inference) ... ok
+test_new_lexicon_columns_and_coverage (test_v25.V122Test.test_new_lexicon_columns_and_coverage) ... ok
+test_version (test_v25.V122Test.test_version) ... ok
+test_core_content_total_and_bands (test_v26.V123Test.test_core_content_total_and_bands) ... ok
+test_shadow_model_range_and_order (test_v26.V123Test.test_shadow_model_range_and_order) ... ok
+test_v123_reports_exist_and_are_honest (test_v26.V123Test.test_v123_reports_exist_and_are_honest) ... ok
+test_core_content_total_and_bands (test_v27.V124Test.test_core_content_total_and_bands) ... ok
+test_own_corpus_gate_blocks_external_replacement (test_v27.V124Test.test_own_corpus_gate_blocks_external_replacement) ... ok
+test_study_v2_is_synthetic_and_complete (test_v27.V124Test.test_study_v2_is_synthetic_and_complete) ... ok
+test_core_content_total_and_full_g1_g5 (test_v28.V125Test.test_core_content_total_and_full_g1_g5) ... ok
+test_corpus_manifest_audit_valid_and_invalid (test_v28.V125Test.test_corpus_manifest_audit_valid_and_invalid) ... ok
+test_kit_and_gate_exist (test_v28.V125Test.test_kit_and_gate_exist) ... ok
+test_multiseed_study_is_synthetic (test_v28.V125Test.test_multiseed_study_is_synthetic) ... ok
+test_corpus_report (test_v29.V126Test.test_corpus_report) ... ok
+test_original_corpus_pack (test_v29.V126Test.test_original_corpus_pack) ... ok
+test_pilot_is_synthetic (test_v29.V126Test.test_pilot_is_synthetic) ... ok
+test_version_and_core (test_v29.V126Test.test_version_and_core) ... ok
+test_analyzer_rejects_single_rater (test_v30.V127Test.test_analyzer_rejects_single_rater) ... ok
+test_clean_frequency_experiment_not_adopted (test_v30.V127Test.test_clean_frequency_experiment_not_adopted) ... ok
+test_pilot_v127_multi_rater_and_bootstrap (test_v30.V127Test.test_pilot_v127_multi_rater_and_bootstrap) ... ok
+test_version_and_core (test_v30.V127Test.test_version_and_core) ... ok
+test_decision_record (test_v31.V128Test.test_decision_record) ... ok
+test_mit_profile_data_withdrawn (test_v31.V128Test.test_mit_profile_data_withdrawn) ... ok
+test_mit_profile_report (test_v31.V128Test.test_mit_profile_report) ... ok
+test_version (test_v31.V128Test.test_version) ... ok
+test_distribution_audit_and_samples (test_v32.V129Test.test_distribution_audit_and_samples) ... ok
+test_own_pd_frequency_files (test_v32.V129Test.test_own_pd_frequency_files) ... ok
+test_own_pd_frequency_report (test_v32.V129Test.test_own_pd_frequency_report) ... ok
+test_own_pd_profile_report (test_v32.V129Test.test_own_pd_profile_report) ... ok
+test_version (test_v32.V129Test.test_version) ... ok
+test_build_requires_own_zipf_map (test_v33.V130Test.test_build_requires_own_zipf_map) ... ok
+test_core_g1_g2_full_after_switch (test_v33.V130Test.test_core_g1_g2_full_after_switch) ... ok
+test_default_lexicon_uses_own_frequency (test_v33.V130Test.test_default_lexicon_uses_own_frequency) ... ok
+test_frequency_module_reads_own_lexicon (test_v33.V130Test.test_frequency_module_reads_own_lexicon) ... ok
+test_own_default_report (test_v33.V130Test.test_own_default_report) ... ok
+test_version (test_v33.V130Test.test_version) ... ok
+test_core_content_v131_expansion (test_v34.V131Test.test_core_content_v131_expansion) ... ok
+test_migration_and_v131_reports (test_v34.V131Test.test_migration_and_v131_reports) ... ok
+test_notice_file_and_audit (test_v34.V131Test.test_notice_file_and_audit) ... ok
+test_reproducibility_inputs (test_v34.V131Test.test_reproducibility_inputs) ... ok
+test_senses_and_phrases_v131 (test_v34.V131Test.test_senses_and_phrases_v131) ... ok
+test_version (test_v34.V131Test.test_version) ... ok
+test_zipf_source_column_and_values (test_v34.V131Test.test_zipf_source_column_and_values) ... ok
+test_core_content_and_senses_v132 (test_v35.V132Test.test_core_content_and_senses_v132) ... ok
+test_data_contract_export (test_v35.V132Test.test_data_contract_export) ... ok
+test_frequency_evidence_tiers (test_v35.V132Test.test_frequency_evidence_tiers) ... ok
+test_gai_margin (test_v35.V132Test.test_gai_margin) ... ok
+test_modern_corpus_and_manifest (test_v35.V132Test.test_modern_corpus_and_manifest) ... ok
+test_review_queue_and_ai_precheck (test_v35.V132Test.test_review_queue_and_ai_precheck) ... ok
+test_version (test_v35.V132Test.test_version) ... ok
+test_clean_room_lexicon (test_v36.V133Test.test_clean_room_lexicon) ... ok
+test_data_contract_v133 (test_v36.V133Test.test_data_contract_v133) ... ok
+test_frequency_shrinkage_applied (test_v36.V133Test.test_frequency_shrinkage_applied) ... ok
+test_gai_level_posterior (test_v36.V133Test.test_gai_level_posterior) ... ok
+test_new_content_and_review (test_v36.V133Test.test_new_content_and_review) ... ok
+test_provenance_report (test_v36.V133Test.test_provenance_report) ... ok
+test_study_plan (test_v36.V133Test.test_study_plan) ... ok
+test_version (test_v36.V133Test.test_version) ... ok
+test_clean_room_updated (test_v37.V134Test.test_clean_room_updated) ... ok
+test_core_content_and_grades (test_v37.V134Test.test_core_content_and_grades) ... ok
+test_corpus_44_docs (test_v37.V134Test.test_corpus_44_docs) ... ok
+test_data_contract_v134 (test_v37.V134Test.test_data_contract_v134) ... ok
+test_full_own_frequency_coverage (test_v37.V134Test.test_full_own_frequency_coverage) ... ok
+test_migration_report (test_v37.V134Test.test_migration_report) ... ok
+test_version (test_v37.V134Test.test_version) ... ok
+test_core_and_senses_expansion (test_v38.V135Test.test_core_and_senses_expansion) ... ok
+test_corpus_65_docs (test_v38.V135Test.test_corpus_65_docs) ... ok
+test_data_contract_v135 (test_v38.V135Test.test_data_contract_v135) ... ok
+test_frequency_v14_report_and_migration (test_v38.V135Test.test_frequency_v14_report_and_migration) ... ok
+test_version (test_v38.V135Test.test_version) ... ok
+test_zero_low_confidence_and_full_coverage (test_v38.V135Test.test_zero_low_confidence_and_full_coverage) ... ok
+test_core_coverage_g1_g2_full (test_v39.V136Test.test_core_coverage_g1_g2_full) ... ok
+test_curriculum_alignment_presets (test_v39.V136Test.test_curriculum_alignment_presets) ... ok
+test_extension_curation_and_ai_teacher_review (test_v39.V136Test.test_extension_curation_and_ai_teacher_review) ... ok
+test_g1_g2_balanced_and_child_pool_800 (test_v39.V136Test.test_g1_g2_balanced_and_child_pool_800) ... ok
+test_grade_migration_v135_to_v136 (test_v39.V136Test.test_grade_migration_v135_to_v136) ... ok
+test_version (test_v39.V136Test.test_version) ... ok
+test_core_coverage_g1_to_g4_full (test_v40.V137Test.test_core_coverage_g1_to_g4_full) ... ok
+test_curriculum_alignment_v137 (test_v40.V137Test.test_curriculum_alignment_v137) ... ok
+test_grade_bands_and_evidence_floor (test_v40.V137Test.test_grade_bands_and_evidence_floor) ... ok
+test_migration_v136_to_v137 (test_v40.V137Test.test_migration_v136_to_v137) ... ok
+test_pos_corrections (test_v40.V137Test.test_pos_corrections) ... ok
+test_version (test_v40.V137Test.test_version) ... ok
+test_core_g1_to_g5_full (test_v41.V138Test.test_core_g1_to_g5_full) ... ok
+test_curriculum_alignment_v138 (test_v41.V138Test.test_curriculum_alignment_v138) ... ok
+test_grade_bands (test_v41.V138Test.test_grade_bands) ... ok
+test_migration_v137_to_v138 (test_v41.V138Test.test_migration_v137_to_v138) ... ok
+test_pos_corrections (test_v41.V138Test.test_pos_corrections) ... ok
+test_preset_curriculum_priority_and_common_words (test_v41.V138Test.test_preset_curriculum_priority_and_common_words) ... ok
+test_presets_core_full_and_content_safe (test_v41.V138Test.test_presets_core_full_and_content_safe) ... ok
+test_version (test_v41.V138Test.test_version) ... ok
+test_11_presets_full_core_and_safe (test_v42.V139Test.test_11_presets_full_core_and_safe) ... ok
+test_core_g1_to_g5_full (test_v42.V139Test.test_core_g1_to_g5_full) ... ok
+test_curriculum_alignment_v139 (test_v42.V139Test.test_curriculum_alignment_v139) ... ok
+test_early_function_words_in_g1_and_no_auto_theme (test_v42.V139Test.test_early_function_words_in_g1_and_no_auto_theme) ... ok
+test_grade_bands (test_v42.V139Test.test_grade_bands) ... ok
+test_migration_v138_to_v139 (test_v42.V139Test.test_migration_v138_to_v139) ... ok
+test_pos_corrections (test_v42.V139Test.test_pos_corrections) ... ok
+test_version (test_v42.V139Test.test_version) ... ok
+test_curriculum_alignment_v140 (test_v43.V140Test.test_curriculum_alignment_v140) ... ok
+test_data_contract_topics_v140 (test_v43.V140Test.test_data_contract_topics_v140) ... ok
+test_foundational_sets_in_g2 (test_v43.V140Test.test_foundational_sets_in_g2) ... ok
+test_pos_corrections_v140 (test_v43.V140Test.test_pos_corrections_v140) ... ok
+test_presets_curriculum_first (test_v43.V140Test.test_presets_curriculum_first) ... ok
+test_topic_index (test_v43.V140Test.test_topic_index) ... ok
+test_version (test_v43.V140Test.test_version) ... ok
+test_academic_topic (test_v44.TestV44.test_academic_topic) ... ok
+test_core_content_v143 (test_v44.TestV44.test_core_content_v143) ... ok
+test_data_contract_v143 (test_v44.TestV44.test_data_contract_v143) ... ok
+test_high_frequency_core_and_topics (test_v44.TestV44.test_high_frequency_core_and_topics) ... ok
+test_senses_phrases_v143 (test_v44.TestV44.test_senses_phrases_v143) ... ok
+test_version (test_v44.TestV44.test_version) ... ok
+test_core_content_15753 (test_v45.TestV45.test_core_content_15753) ... ok
+test_data_contract_v144 (test_v45.TestV45.test_data_contract_v144) ... ok
+test_health_v144 (test_v45.TestV45.test_health_v144) ... ok
+test_senses_phrases_1200 (test_v45.TestV45.test_senses_phrases_1200) ... ok
+test_version (test_v45.TestV45.test_version) ... ok
+test_core_content_15753 (test_v46.TestV46.test_core_content_15753) ... ok
+test_data_contract_v145 (test_v46.TestV46.test_data_contract_v145) ... ok
+test_health_v145 (test_v46.TestV46.test_health_v145) ... ok
+test_senses_phrases_1400 (test_v46.TestV46.test_senses_phrases_1400) ... ok
+test_version (test_v46.TestV46.test_version) ... ok
+test_core_content_15753 (test_v47.TestV47.test_core_content_15753) ... ok
+test_data_contract_v146 (test_v47.TestV47.test_data_contract_v146) ... ok
+test_health_v146 (test_v47.TestV47.test_health_v146) ... ok
+test_senses_phrases_1600 (test_v47.TestV47.test_senses_phrases_1600) ... ok
+test_version (test_v47.TestV47.test_version) ... ok
+test_core_content_15753 (test_v48.TestV48.test_core_content_15753) ... ok
+test_health_and_editorial (test_v48.TestV48.test_health_and_editorial) ... ok
+test_quality_report (test_v48.TestV48.test_quality_report) ... ok
+test_senses_phrases_3046 (test_v48.TestV48.test_senses_phrases_3046) ... ok
+test_version (test_v48.TestV48.test_version) ... ok
+test_core_content_15753 (test_v49.TestV49.test_core_content_15753) ... ok
+test_examples_unique (test_v49.TestV49.test_examples_unique) ... ok
+test_health_and_editorial_v151 (test_v49.TestV49.test_health_and_editorial_v151) ... ok
+test_quality_report_v151 (test_v49.TestV49.test_quality_report_v151) ... ok
+test_version (test_v49.TestV49.test_version) ... ok
+test_alignment_and_health_v151 (test_v50.TestV50.test_alignment_and_health_v151) ... ok
+test_core_content_15753 (test_v50.TestV50.test_core_content_15753) ... ok
+test_examples_unique (test_v50.TestV50.test_examples_unique) ... ok
+test_quality_report_v151 (test_v50.TestV50.test_quality_report_v151) ... ok
+test_school_preset_pool_expanded (test_v50.TestV50.test_school_preset_pool_expanded) ... ok
+test_version (test_v50.TestV50.test_version) ... ok
+test_alignment_and_health_v151 (test_v51.TestV51.test_alignment_and_health_v151) ... ok
+test_core_content_15753 (test_v51.TestV51.test_core_content_15753) ... ok
+test_quality_and_topn_v151 (test_v51.TestV51.test_quality_and_topn_v151) ... ok
+test_version (test_v51.TestV51.test_version) ... ok
+test_alignment_and_health_v151 (test_v52.TestV52.test_alignment_and_health_v151) ... ok
+test_core_content_15753 (test_v52.TestV52.test_core_content_15753) ... ok
+test_editorial_and_provenance_reports (test_v52.TestV52.test_editorial_and_provenance_reports) ... ok
+test_quality_and_topn_v151 (test_v52.TestV52.test_quality_and_topn_v151) ... ok
+test_version (test_v52.TestV52.test_version) ... ok
+test_data_contract_v154 (test_v53.TestV53.test_data_contract_v154) ... ok
+test_licenses_split (test_v53.TestV53.test_licenses_split) ... ok
+test_phrases_v154 (test_v53.TestV53.test_phrases_v154) ... ok
+test_provenance_ledger (test_v53.TestV53.test_provenance_ledger) ... ok
+test_quality_and_health_v154 (test_v53.TestV53.test_quality_and_health_v154) ... ok
+test_senses_v154 (test_v53.TestV53.test_senses_v154) ... ok
+test_usage_notes (test_v53.TestV53.test_usage_notes) ... ok
+test_usage_tsv_matches_module (test_v53.TestV53.test_usage_tsv_matches_module) ... ok
+test_validity_evidence_boundaries (test_v53.TestV53.test_validity_evidence_boundaries) ... ok
+test_version_and_exports (test_v53.TestV53.test_version_and_exports) ... ok
+test_data_contract_v154 (test_v54.TestV54.test_data_contract_v154) ... ok
+test_exports (test_v54.TestV54.test_exports) ... ok
+test_high_frequency_usage_depth (test_v54.TestV54.test_high_frequency_usage_depth) ... ok
+test_quality_health_and_alignment (test_v54.TestV54.test_quality_health_and_alignment) ... ok
+test_senses_and_phrases_totals (test_v54.TestV54.test_senses_and_phrases_totals) ... ok
+test_usage_grade_balance (test_v54.TestV54.test_usage_grade_balance) ... ok
+test_usage_layer_expansion (test_v54.TestV54.test_usage_layer_expansion) ... ok
+test_usage_tsv_sync (test_v54.TestV54.test_usage_tsv_sync) ... ok
+test_version_and_modules (test_v54.TestV54.test_version_and_modules) ... ok
+test_data_contract_v154 (test_v55.TestV55.test_data_contract_v154) ... ok
+test_exports (test_v55.TestV55.test_exports) ... ok
+test_high_frequency_usage_depth (test_v55.TestV55.test_high_frequency_usage_depth) ... ok
+test_quality_health_and_alignment (test_v55.TestV55.test_quality_health_and_alignment) ... ok
+test_senses_and_phrases_totals (test_v55.TestV55.test_senses_and_phrases_totals) ... ok
+test_stage_packs (test_v55.TestV55.test_stage_packs) ... ok
+test_usage_grade_balance (test_v55.TestV55.test_usage_grade_balance) ... ok
+test_usage_layer_expansion (test_v55.TestV55.test_usage_layer_expansion) ... ok
+test_usage_tsv_sync (test_v55.TestV55.test_usage_tsv_sync) ... ok
+test_version_and_modules (test_v55.TestV55.test_version_and_modules) ... ok
+test_doc_consistency_v155 (test_v56.TestV56.test_doc_consistency_v155) ... F:\词汇分级\scripts\doc_consistency_v155.py:24: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_core_content.tsv' mode='r' encoding='utf-8-sig'>
+  core = sum(1 for _ in (ROOT / "data" / "cijie_core_content.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_senses_phrases.tsv' mode='r' encoding='utf-8-sig'>
+  sp = sum(1 for _ in (ROOT / "data" / "cijie_senses_phrases.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:26: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_usage_notes.tsv' mode='r' encoding='utf-8-sig'>
+  usage = sum(1 for _ in (ROOT / "data" / "cijie_usage_notes.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:24: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_core_content.tsv' mode='r' encoding='utf-8-sig'>
+  core = sum(1 for _ in (ROOT / "data" / "cijie_core_content.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_senses_phrases.tsv' mode='r' encoding='utf-8-sig'>
+  sp = sum(1 for _ in (ROOT / "data" / "cijie_senses_phrases.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\scripts\doc_consistency_v155.py:26: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\data\\cijie_usage_notes.tsv' mode='r' encoding='utf-8-sig'>
+  usage = sum(1 for _ in (ROOT / "data" / "cijie_usage_notes.tsv").open("r", encoding="utf-8-sig")) - 1
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_model_and_data_cards (test_v56.TestV56.test_model_and_data_cards) ... ok
+test_real_cohort_requires_attestation (test_v56.TestV56.test_real_cohort_requires_attestation) ... ok
+test_sample_adequacy_thresholds (test_v56.TestV56.test_sample_adequacy_thresholds) ... ok
+{
+  "ok": true,
+  "data_origin": "synthetic_demo",
+  "synthetic": true,
+  "real_evidence": false,
+  "sample": {
+    "n_participants": 60,
+    "n_items": 30,
+    "n_responses": 1800,
+    "n_active_items": 30,
+    "n_active_participants": 60,
+    "dropped_items": [],
+    "sample_adequacy": "insufficient",
+    "thresholds": {
+      "pilot": {
+        "participants": 50,
+        "items": 100,
+        "responses": 1000
+      },
+      "formal": {
+        "participants": 100,
+        "items": 300,
+        "responses": 10000
+      }
+    }
+  },
+  "validity": {
+    "n_matched": 30,
+    "matched_item_ids": [
+      "ancient",
+      "apple",
+      "book",
+      "bridge",
+      "cat",
+      "dog",
+      "efficient",
+      "environment",
+      "evidence",
+      "family",
+      "friend",
+      "garden",
+      "happy",
+      "holiday",
+      "jump",
+      "market",
+      "morning",
+      "necessary",
+      "perspective",
+      "run",
+      "school",
+      "significant",
+      "strategy",
+      "teacher",
+      "technology",
+      "tradition",
+      "travel",
+      "water",
+      "weather",
+      "window"
+    ],
+    "spearman_rasch_vs_cji": 0.8242,
+    "spearman_rasch_vs_cji_ci95": [
+      0.6222,
+      0.9156
+    ],
+    "interpretation": "正相关（强）；相关不等于因果，需结合样本设计与置信区间解读",
+    "spearman_rasch_vs_gai": 0.8003,
+    "spearman_rasch_vs_gai_ci95": [
+      0.5707,
+      0.9037
+    ],
+    "spearman_rasch_vs_zipf": -0.6369,
+    "spearman_rasch_vs_zipf_ci95": [
+      -0.818,
+      -0.3228
+    ]
+  }
+}
+{
+  "ok": false,
+  "data_origin": "real",
+  "synthetic": false,
+  "real_evidence": false,
+  "error": "real cohort requires --attest-real confirmation"
+}
+{
+  "ok": true,
+  "data_origin": "real",
+  "synthetic": false,
+  "real_evidence": false,
+  "sample": {
+    "n_participants": 60,
+    "n_items": 30,
+    "n_responses": 1800,
+    "n_active_items": 30,
+    "n_active_participants": 60,
+    "dropped_items": [],
+    "sample_adequacy": "insufficient",
+    "thresholds": {
+      "pilot": {
+        "participants": 50,
+        "items": 100,
+        "responses": 1000
+      },
+      "formal": {
+        "participants": 100,
+        "items": 300,
+        "responses": 10000
+      }
+    }
+  },
+  "validity": {
+    "n_matched": 30,
+    "matched_item_ids": [
+      "ancient",
+      "apple",
+      "book",
+      "bridge",
+      "cat",
+      "dog",
+      "efficient",
+      "environment",
+      "evidence",
+      "family",
+      "friend",
+      "garden",
+      "happy",
+      "holiday",
+      "jump",
+      "market",
+      "morning",
+      "necessary",
+      "perspective",
+      "run",
+      "school",
+      "significant",
+      "strategy",
+      "teacher",
+      "technology",
+      "tradition",
+      "travel",
+      "water",
+      "weather",
+      "window"
+    ],
+    "spearman_rasch_vs_cji": 0.8242,
+    "spearman_rasch_vs_cji_ci95": [
+      0.6222,
+      0.9156
+    ],
+    "interpretation": "正相关（强）；相关不等于因果，需结合样本设计与置信区间解读",
+    "spearman_rasch_vs_gai": 0.8003,
+    "spearman_rasch_vs_gai_ci95": [
+      0.5707,
+      0.9037
+    ],
+    "spearman_rasch_vs_zipf": -0.6369,
+    "spearman_rasch_vs_zipf_ci95": [
+      -0.818,
+      -0.3228
+    ]
+  }
+}
+test_synthetic_demo_end_to_end (test_v56.TestV56.test_synthetic_demo_end_to_end) ... ok
+test_zenodo_and_citation_versions (test_v56.TestV56.test_zenodo_and_citation_versions) ... ok
+test_grade_analyze_and_profile_text (test_v57.TestV57API.test_grade_analyze_and_profile_text) ... ok
+test_health_presets_and_word (test_v57.TestV57API.test_health_presets_and_word) ... ok
+test_response_store_limits (test_v57.TestV57API.test_response_store_limits) ... ok
+test_responses_privacy_dedupe_and_summary (test_v57.TestV57API.test_responses_privacy_dedupe_and_summary) ... ok
+test_analyze_pilot_synthetic_and_real_guard (test_v57.TestV57Pilot.test_analyze_pilot_synthetic_and_real_guard) ... ok
+{
+  "schema": "cijie-pilot-kit-1.0",
+  "version": "1.61.0",
+  "algorithm_version": "CGF-1.4",
+  "preset": "primary_core",
+  "preset_label": "小学核心（累计约 800）",
+  "participants": 4,
+  "items": 8,
+  "seed": 42,
+  "contains_real_data": false,
+  "note": "空白采集模板，不含真实学生作答；p001... 为占位匿名 ID。",
+  "strata_counts": {
+    "Q1_easy": 3,
+    "Q2_low_mid": 2,
+    "Q3_high_mid": 2,
+    "Q4_hard": 1
+  },
+  "files": {
+    "items": "pilot_items.tsv",
+    "responses_template": "responses_template.csv",
+    "protocol": "pilot_protocol.md",
+    "preregistration": "preregistration_template.md"
+  },
+  "thresholds": {
+    "pilot": {
+      "participants": 50,
+      "items": 100,
+      "responses": 1000
+    },
+    "formal": {
+      "participants": 100,
+      "items": 300,
+      "responses": 10000
+    }
+  },
+  "out_dir": "F:\\闪念单词\\outputs\\TMP~1\\tmp6nfio4kb\\kit"
+}
+matched=3 unknown=0 target=primary_basic coverage=0.6667 need=1
+test_cli_pilot_and_analyze (test_v57.TestV57Pilot.test_cli_pilot_and_analyze) ... ok
+test_sampling_stratified_and_deterministic (test_v57.TestV57Pilot.test_sampling_stratified_and_deterministic) ... ok
+test_write_kit_is_blank_and_honest (test_v57.TestV57Pilot.test_write_kit_is_blank_and_honest) ... ok
+test_queue_generated_artifacts_are_honest (test_v57.TestV57ReviewQueue.test_queue_generated_artifacts_are_honest) ... ok
+test_script_build_queue_small (test_v57.TestV57ReviewQueue.test_script_build_queue_small) ... ok
+test_analyze_text (test_v57.TestV57SDK.test_analyze_text) ... ok
+test_analyze_wordlist_demo (test_v57.TestV57SDK.test_analyze_wordlist_demo) ... ok
+test_analyze_wordlist_errors_and_caps (test_v57.TestV57SDK.test_analyze_wordlist_errors_and_caps) ... ok
+test_batch_grade_reports_unknown (test_v57.TestV57SDK.test_batch_grade_reports_unknown) ... ok
+test_list_presets_contract (test_v57.TestV57SDK.test_list_presets_contract) ... ok
+test_lookup_inflected_word_and_unknown (test_v57.TestV57SDK.test_lookup_inflected_word_and_unknown) ... ok
+test_version_and_exports (test_v57.TestV57SDK.test_version_and_exports) ... ok
+test_homograph_metadata_and_content (test_v58.TestV158DataAndPresets.test_homograph_metadata_and_content) ... ok
+test_modern_topics_enter_school_presets (test_v58.TestV158DataAndPresets.test_modern_topics_enter_school_presets) ... ok
+test_provenance_covers_overrides (test_v58.TestV158DataAndPresets.test_provenance_covers_overrides) ... ok
+test_cleanup_stale_artifacts_and_lf (test_v58.TestV158ExporterRegression.test_cleanup_stale_artifacts_and_lf) ... ok
+test_miniprogram_seven_day_even_split (test_v58.TestV158ExporterRegression.test_miniprogram_seven_day_even_split) ... ok
+test_xlsx_bytes_deterministic (test_v58.TestV158ExporterRegression.test_xlsx_bytes_deterministic) ... ok
+test_duplicate_idempotency_conflict_and_date_order (test_v58.TestV158ReviewRegression.test_duplicate_idempotency_conflict_and_date_order) ... ok
+test_out_of_order_responses_do_not_rollback (test_v58.TestV158ReviewRegression.test_out_of_order_responses_do_not_rollback) ... ok
+test_state_validation_and_schedule_cap (test_v58.TestV158ReviewRegression.test_state_validation_and_schedule_cap) ... ok
+test_weak_limit_is_respected (test_v58.TestV158ReviewRegression.test_weak_limit_is_respected) ... ok
+test_export_and_review_cli (test_v58.TestV58CLI.test_export_and_review_cli) ... ok
+test_all_formats_manifest_and_bundle (test_v58.TestV58Exporters.test_all_formats_manifest_and_bundle) ... ok
+test_export_errors_and_subset (test_v58.TestV58Exporters.test_export_errors_and_subset) ... ok
+test_file_contents (test_v58.TestV58Exporters.test_file_contents) ... ok
+test_preset_export_json (test_v58.TestV58Exporters.test_preset_export_json) ... ok
+test_preset_word_list (test_v58.TestV58Exporters.test_preset_word_list) ... ok
+test_version_and_exports (test_v58.TestV58Exporters.test_version_and_exports) ... ok
+test_xlsx_is_valid_zip_and_xml (test_v58.TestV58Exporters.test_xlsx_is_valid_zip_and_xml) ... ok
+test_apply_responses_errors (test_v58.TestV58Review.test_apply_responses_errors) ... ok
+test_apply_responses_schedule (test_v58.TestV58Review.test_apply_responses_schedule) ... ok
+test_diagnose_and_plan (test_v58.TestV58Review.test_diagnose_and_plan) ... ok
+test_init_and_state_roundtrip (test_v58.TestV58Review.test_init_and_state_roundtrip) ... ok
+test_learner_id_validation (test_v58.TestV58Review.test_learner_id_validation) ... ok
+test_response_validation_and_loading (test_v58.TestV58Review.test_response_validation_and_loading) ... ok
+test_csv_lf_and_export_plan_cap (test_v59.TestV159Exports.test_csv_lf_and_export_plan_cap) ... ok
+test_failed_export_keeps_previous_pack (test_v59.TestV159Exports.test_failed_export_keeps_previous_pack) ... ok
+test_all_rows_full_coverage_and_single_primary (test_v59.TestV159IPA.test_all_rows_full_coverage_and_single_primary) ... ok
+test_expected_standard_ipa (test_v59.TestV159IPA.test_expected_standard_ipa) ... ok
+test_normalize_demotes_extra_primary (test_v59.TestV159IPA.test_normalize_demotes_extra_primary) ... ok
+test_content_flag_policy_and_modern_gradient (test_v59.TestV159Presets.test_content_flag_policy_and_modern_gradient) ... ok
+test_counts_and_seed_ceiling (test_v59.TestV159Presets.test_counts_and_seed_ceiling) ... ok
+test_same_day_attempt_id_idempotency (test_v59.TestV159Review.test_same_day_attempt_id_idempotency) ... ok
+test_wrong_at_high_stage_due_next_day_and_dates (test_v59.TestV159Review.test_wrong_at_high_stage_due_next_day_and_dates) ... ok
+test_lookup_canonical_and_fields (test_v59.TestV159SDKAndMetadata.test_lookup_canonical_and_fields) ... ok
+test_metadata_invariants (test_v59.TestV159SDKAndMetadata.test_metadata_invariants) ... ok
+test_missing_content_is_explicit (test_v59.TestV159SDKAndMetadata.test_missing_content_is_explicit) ... ok
+test_examples_unique_across_whole_core (test_v60.TestV160CoreCoverage.test_examples_unique_across_whole_core) ... ok
+test_full_core_coverage_all_bands (test_v60.TestV160CoreCoverage.test_full_core_coverage_all_bands) ... ok
+test_new_g7_entries_quality (test_v60.TestV160CoreCoverage.test_new_g7_entries_quality) ... ok
+test_provenance_complete_and_honest (test_v60.TestV160CoreCoverage.test_provenance_complete_and_honest) ... ok
+test_version (test_v60.TestV160CoreCoverage.test_version) ... ok
+test_audit_report_passed (test_v60.TestV160SDKAndAudit.test_audit_report_passed) ... ok
+test_sdk_returns_full_content_for_new_g7_words (test_v60.TestV160SDKAndAudit.test_sdk_returns_full_content_for_new_g7_words) ... ok
+test_audit_and_ai_review (test_v61.TestV161UsageLayer.test_audit_and_ai_review) ... ok
+test_batch_totals (test_v61.TestV161UsageLayer.test_batch_totals) ... ok
+test_examples_unique (test_v61.TestV161UsageLayer.test_examples_unique) ... ok
+test_high_frequency_sla (test_v61.TestV161UsageLayer.test_high_frequency_sla) ... ok
+test_tsv_sync_and_data_contract (test_v61.TestV161UsageLayer.test_tsv_sync_and_data_contract) ... ok
+test_usage_layer_totals_and_validation (test_v61.TestV161UsageLayer.test_usage_layer_totals_and_validation) ... ok
+test_version (test_v61.TestV161UsageLayer.test_version) ... ok
+test_bootstrap_invalid (test_validation.TestValidation.test_bootstrap_invalid) ... ok
+test_bootstrap_reproducible_and_ordered (test_validation.TestValidation.test_bootstrap_reproducible_and_ordered) ... ok
+test_classification_metrics (test_validation.TestValidation.test_classification_metrics) ... ok
+test_classify_helper_consistency (test_validation.TestValidation.test_classify_helper_consistency) ... ok
+test_cross_validate_boundaries_perfect_separation (test_validation.TestValidation.test_cross_validate_boundaries_perfect_separation) ... ok
+test_cross_validate_rejects_bad_lengths (test_validation.TestValidation.test_cross_validate_rejects_bad_lengths) ... ok
+test_nested_cross_validation_rejects_missing_dim (test_validation.TestValidation.test_nested_cross_validation_rejects_missing_dim) ... ok
+test_nested_cross_validation_structure (test_validation.TestValidation.test_nested_cross_validation_structure) ... ok
+test_paired_bootstrap_comparison (test_validation.TestValidation.test_paired_bootstrap_comparison) ... ok
+test_stratified_kfold_balanced_and_disjoint (test_validation.TestValidation.test_stratified_kfold_balanced_and_disjoint) ... ok
+test_stratified_kfold_invalid (test_validation.TestValidation.test_stratified_kfold_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 446 tests in 114.754s
+
+OK (skipped=2)

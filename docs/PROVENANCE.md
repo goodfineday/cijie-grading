@@ -1,8 +1,8 @@
-# 词阶 CiJie 来源台账与商业合规说明（v1.55）
+# 词阶 CiJie 来源台账与商业合规说明（v1.61）
 
 > 结论先行：**算法、选词、标注、学段配额、原创释义/例句/短文/对话/听力脚本、义项/短语、用法提示与学段学习包归作者所有，采用可商用的 CiJie Original Content License 1.0；代码为 MIT。商业小程序可以使用。** 但本文件不构成法律意见：CMUdict、Misaki、Wang & Chen (2020) 等第三方成分仍受各自许可约束，未人工复核的自动标注仍是“预标注”，律师复核、软著与商标尚未办理。
 
-## 1. 来源矩阵（v1.55 当前状态）
+## 1. 来源矩阵（v1.61 当前状态）
 
 | 内容 | 位置/字段 | 来源 | 许可/状态 | 商业使用提示 |
 |---|---|---|---|---|
@@ -12,20 +12,20 @@
 | 学段配额 G1–G7 与 11 档学段预设 | `grade_alignment.py` | 本项目原创可配置预设 | `CiJie-Original-Content-1.0` | 是“建议配额/累计预设”，不是官方课标 |
 | 原创核心内容 | `core_content*.py`、`data/cijie_core_content.tsv` | 本项目独立撰写（AI 辅助 + 规则审计） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 15,753 条；G1–G7 全部 100%（v1.60 新增 1,846 条 G7，批次 1.60） |
 | 原创义项/短语 | `senses_*.py`、`phrases_*.py`、`senses_phrases.py`、`data/cijie_senses_phrases.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 1,331 义项 + 1,715 短语 = 3,046 条 |
-| 原创用法易错提示 | `usage_notes*.py`、`data/cijie_usage_notes.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 758 条 / 526 词 |
+| 原创用法易错提示 | `usage_notes*.py`、`data/cijie_usage_notes.tsv` | 本项目独立撰写（AI 辅助 + 规则审计） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 1,311 条 / 1,079 词；top500/1000/2000/3000 覆盖 100%/99.8%/51.8%/35.0% |
 | 学段学习包 | `dist_data/cijie-*/stage_packs/` | 由上述原创数据按预设派生 | `CiJie-Original-Content-1.0` | 11 档 / 31,100 行；非官方课标词表 |
 | 原创分级短文/对话/听力脚本、词卡/练习纸模板 | `passages.py`、`materials.py`、`reports/v1.17/passages/**` | 本项目独立创作 | `CiJie-Original-Content-1.0` | 不对应任何教材单元/课文 |
 | 话题索引与规则 | `curriculum_topics.py`、`themes.py`、`data/cijie_word_topics.tsv` | 本项目原创规则与人工整理 | `CiJie-Original-Content-1.0` | 6,595 行 / 6,333 词；规则为启发式 |
 | 词频画像 | `zipf`、`data/own_corpus/**`、`data/cijie_lexicon.tsv` | `CiJie-Original-Frequency-1.4`：Project Gutenberg 版权到期文本（977 本，文本未分发）+ 65 篇项目原创语料 | `CiJie-Original-Content-1.0`（聚合统计值）；不引入第三方频率表 | 无 wordfreq；公版文本存在时代偏差 |
-| CMUdict IPA | `ipa_source=cmudict_ipa`（14,494 词） | CMU Pronouncing Dictionary（构建时经 `eng-to-ipa`） | CMUdict 通知条款；仓库不分发原始词典 | 保留 Carnegie Mellon University 致谢并复核当期条款 |
+| CMUdict IPA | `ipa_source=cmudict_ipa`（14,609 词）+ `cmudict_spelling_variant`（37 词） | CMU Pronouncing Dictionary（构建时经 `eng-to-ipa` / 拼写变体规则） | CMUdict 通知条款；仓库不分发原始词典 | 保留 Carnegie Mellon University 致谢并复核当期条款 |
 | Misaki IPA 参考 | `ipa_source=misaki_lexicon_ipa`（1,055 词） | Misaki 英语 gold/silver 发音词典（Apache-2.0，仅构建时读取） | Apache-2.0；仓库不分发原始词典，仅保存音素串 | 保留上游 NOTICE；按 Apache-2.0 条款复核 |
-| 人工校订 IPA | `ipa_source=cijie_manual_ipa`（204 词，`manual_ipa.py`） | 本项目人工校订标准美式 IPA | `CiJie-Original-Content-1.0` | 可商用；建议产品上线前继续抽审 |
+| 人工校订 IPA | `ipa_source=cijie_manual_ipa`（52 词，`manual_ipa.py`） | 本项目人工校订标准美式 IPA | `CiJie-Original-Content-1.0` | 可商用；建议产品上线前继续抽审 |
 | 外部效标常模 | `reports/v1.17/external_aoa_validation.json` | Wang & Chen (2020), Frontiers in Psychology 11:554785, DOI 10.3389/fpsyg.2020.554785 | CC BY 4.0；仓库不分发原始补充数据，只保留聚合统计与署名 | 可商用；保留完整引用与许可证声明 |
 | 用户输入词表 | `batch/grade-map/make-materials` 输入 | 用户提供 | 由用户自行确保权利 | 算法只计算，不改变输入权属 |
 
 ## 2. 音标（IPA）许可边界
 
-- 当前主词库 15,753 词 IPA 覆盖 100%：`cmudict_ipa` 14,494 / `misaki_lexicon_ipa` 1,055 / `cijie_manual_ipa` 204。
+- 当前主词库 15,753 词 IPA 覆盖 100%：`cmudict_ipa` 14,609 / `misaki_lexicon_ipa` 1,055 / `cijie_manual_ipa` 52 / `cmudict_spelling_variant` 37。
 - 早期版本使用过的 eSpeak NG 音标已从数据层完全移除（当前 `espeak_ng_ipa` 为 0）。
 - `data/cijie_lexicon_clean.tsv` 为不含任何第三方 IPA 字符串的 clean-room 对照词库（`ipa` 为空，P 维改用本项目拼写估计），按设计仅作敏感性对照，不能替代带 IPA 的学习词库。
 - 按项目当前决策，**暂不追求 IPA 完全自有版权**；项目不宣称 IPA 从零原创，也不宣称绝对零法律风险。
@@ -34,7 +34,7 @@
 
 - **许可层面**：原创内容采用可商用许可，作者自用不受限制；第三方成分各自保留许可。
 - **事实层面**：当前 15,753 词中 `auto_assisted_unreviewed` 15,441 词、`curated_overrides_unreviewed` 312 词；`pos` 覆盖 100%，但仍是自动辅助 + 人工核定混合层；IPA 为词典参考 + 人工校订 + 规则生成。
-- **内容层面**：核心 15,753 条（G1–G7 全覆盖）；义项/短语 3,046 条、用法 758 条，全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
+- **内容层面**：核心 15,753 条（G1–G7 全覆盖）；义项/短语 3,046 条、用法 1,311 条 / 1,079 词，全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
 - **发布层面**：面向用户时保留 `review_status`、`ipa_source` 与“自动辅助/参考分级”说明；儿童内容优先抽审；高 stakes 分班前对低置信 GAI 词复核。
 
 ## 4. 第三方署名文本（可直接放入 About / 版权页）
@@ -80,7 +80,7 @@ $env:PYTHONPATH = "src"
 python -m cijie license-audit data/cijie_lexicon.tsv
 python -m cijie license-audit data/cijie_lexicon.tsv --json
 python scripts/verify_provenance_v133.py
-python scripts/doc_consistency_v155.py
+python scripts/doc_consistency_v161.py
 ```
 
 输出会列出 `ipa_source`、`review_status`、`grade_counts`、警告和第三方声明。它是工程自查，不构成法律意见。

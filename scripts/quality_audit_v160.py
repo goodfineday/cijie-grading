@@ -9,8 +9,9 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from cijie import __version__
 from cijie.core_content import CORE_BY_WORD, CORE_ENTRIES
+
+AUDIT_VERSION = "1.60.0"
 from cijie.core_content_v160 import CORE_V160_ENTRIES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,7 +78,7 @@ def main() -> int:
         review_rows.append({"word": e["word"], "meaning_zh": e["meaning_zh"], "example_original": e["example_original"], "checks": checks, "pass": all(checks.values())})
     review_fail = [r for r in review_rows if not r["pass"]]
     review = {
-        "version": __version__,
+        "version": AUDIT_VERSION,
         "kind": "ai_simulated_teacher_review",
         "reviewer": "AI self-review with deterministic rubric (simulated teacher)",
         "synthetic": True,
@@ -93,7 +94,7 @@ def main() -> int:
     }
 
     report = {
-        "version": __version__,
+        "version": AUDIT_VERSION,
         "core": {
             "entries": len(CORE_ENTRIES),
             "unique_words": len(CORE_BY_WORD),
@@ -136,7 +137,7 @@ def main() -> int:
     OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     REVIEW_OUT.write_text(json.dumps(review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({
-        "version": __version__, "passed": report["passed"], "core_entries": len(CORE_ENTRIES),
+        "version": AUDIT_VERSION, "passed": report["passed"], "core_entries": len(CORE_ENTRIES),
         "missing": len(missing), "coverage_by_band": coverage_by_band,
         "duplicate_examples": len(duplicate_examples), "new_entries": len(CORE_V160_ENTRIES),
         "provenance_rows": len(provenance), "review_sample": review["sample_size"], "review_failed": review["failed"],

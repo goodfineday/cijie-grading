@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V134Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.60.0")
+        self.assertEqual(cijie.__version__, "1.61.0")
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_full_own_frequency_coverage(self):

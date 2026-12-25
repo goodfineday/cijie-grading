@@ -1,0 +1,554 @@
+﻿rank	word	pos	grade_band	zipf	meaning_zh	example_original
+3	of	prep	G1	7.45	……的；属于	The cover of the book is torn.
+7	he	pron	G1	7.13	他	He carried his little sister's bag upstairs.
+9	was	aux	G1	7.08	是（be 的过去式）	The film was interesting from the first scene.
+10	i	pron	G1	7.07	我	I wrote a short poem about the sea.
+12	his	pron	G1	6.98	他的	His notebook has a green cover.
+13	you	pron	G1	6.92	你；你们	You can borrow my blue pen.
+17	had	aux	G1	6.86	有；吃（have 的过去式/过去分词）	She had a red apple after lunch.
+18	is	aux	G1	6.85	是（be 的第三人称单数现在式）	The soup is hot, so stir it slowly.
+23	not	adv	G1	6.76	不；没有	The store is not open on Sunday mornings.
+24	they	pron	G1	6.74	他们；她们；它们	They planted six trees along the path.
+25	her	pron	G1	6.71	她的；她（宾格）	I gave her a map so she would not get lost.
+26	him	pron	G1	6.68	他（宾格）	The teacher asked him to read the last line.
+27	she	pron	G1	6.67	她	She paints pictures of birds and flowers.
+33	were	aux	G1	6.58	是（be 的复数过去式）	The cookies were still warm from the oven.
+36	we	pron	G1	6.55	我们	We made paper boats and raced them.
+39	are	aux	G1	6.51	是（be 的复数或第二人称现在式）	The keys are on the hook by the door.
+40	my	pron	G1	6.51	我的	My umbrella is the one with yellow stripes.
+44	me	pron	G1	6.48	我（宾格）	Please pass me the blue cup.
+45	their	pron	G1	6.48	他们的；她们的	The children placed their bags under the tree.
+46	them	pron	G1	6.48	他们；她们；它们（宾格）	The guide led them through the quiet garden.
+65	very	adv	G1	6.27	非常	The soup is very hot.
+68	your	pron	G1	6.22	你的；你们的	Put your coat on the hook.
+69	did	aux	G1	6.20	做（do 的过去式）	She did her homework before dinner.
+81	has	aux	G1	6.15	有（have 的第三人称单数现在式）	The garden has a small apple tree.
+84	two	num	G1	6.14	二	Two yellow birds sat on the wire.
+88	go	verb	G1	6.12	去；走；进行	We go to the park after school on Fridays.
+90	our	pron	G1	6.11	我们的	Our garden is full of yellow flowers.
+91	upon	prep	G3	6.10	在……上；一……就	The bird landed upon the fence.
+93	us	pron	G1	6.09	我们（宾格）	The guide showed us the secret garden.
+94	way	noun	G3	6.09	方法；道路	Can you show me the way to the station?
+101	boy	noun	G1	6.06	男孩	The boy carries a blue bag.
+103	its	pron	G1	6.05	它的	The tree lost its leaves in the autumn wind.
+104	first	num	G2	6.04	第一；首先	She was the first to finish the puzzle.
+110	children	noun	G3	6.03	孩子们	The children sang songs in the classroom.
+120	mr	noun	G3	5.97	先生（称谓）	Mr Wang teaches us how to plant tomatoes.
+124	men	noun	G3	5.95	男人们	Two men repaired the road outside our school.
+125	thought	noun	G3	5.95	想法；思考；think 的过去式	That is a useful thought for our project.
+135	young	adj	G1	5.92	年轻的；年幼的	A young calf slept beside its mother.
+150	found	verb	G3	5.85	建立；创办；find 的过去式	They plan to found a school reading club this year.
+155	am	aux	G1	5.84	是（be 的第一人称单数现在式）	I am ready to carry the box upstairs.
+159	saw	noun	G2	5.84	锯子；看见（see 的过去式）	He used a saw to cut the wood.
+164	three	num	G1	5.82	三	Three ducks swam across the pond.
+176	mrs	noun	G3	5.77	夫人；太太（称谓）	Mrs Green reads us a story every Friday.
+186	yes	adv	G1	5.75	是的	Yes, I would like some tea.
+190	oh	interj	G3	5.74	哦；啊（表示惊讶或明白）	Oh, the moon looks so bright tonight!
+196	white	adj	G1	5.71	白色的；白色	The white board is clean now.
+197	also	adv	G1	5.68	也；而且	She likes apples, and I also like them.
+212	felt	verb	G3	5.64	感觉（feel 的过去式）；毛毡	She felt happy after the good news.
+223	big	adj	G1	5.61	大的	A big cloud moved over the hill.
+227	perhaps	adv	G3	5.59	也许	Perhaps we can meet after school.
+232	does	aux	G1	5.57	做（第三人称单数）	She does her homework after school.
+240	sir	noun	G3	5.56	先生	"""Excuse me, sir,"" said the boy, ""you dropped your glove."""
+241	till	prep	G3	5.56	直到	Wait till the bell rings.
+259	red	adj	G1	5.52	红色的；红色	She wore a red scarf in winter.
+261	four	num	G1	5.51	四	Four cats slept in a row on the fence.
+266	god	noun	G5	5.50	神	The old story speaks of a kind god.
+270	nor	conj	G3	5.48	也不	Neither Tom nor I was late.
+272	really	adv	G3	5.48	真的；确实	I really like this picture.
+275	lay	verb	G3	5.47	放置；下蛋；lie 的过去式	Please lay the books on the desk.
+278	five	num	G1	5.46	五	Five birds landed on the wire.
+279	indeed	verb	G3	5.46	确实；的确	The story is indeed very funny.
+280	king	noun	G3	5.46	国王	The king lived in a tall stone castle.
+281	suddenly	adv	G5	5.46	突然	The light suddenly went out.
+282	tree	noun	G1	5.46	树	A tall tree shades the bench.
+299	herself	pron	G3	5.44	她自己	She made the dress herself.
+303	thus	adv	G3	5.44	因此；这样	The road was closed; thus, we took another way.
+312	pretty	adj	G2	5.42	漂亮的	She wore a pretty blue dress.
+314	son	noun	G1	5.42	儿子	Their son plays the trumpet in the school band.
+317	cannot	modal	G3	5.41	不能；不会	You cannot enter the lab without an adult.
+319	dead	adj	G5	5.41	死的；不动的	The plant looked dead after the frost.
+320	fellow	noun	G3	5.41	同伴；家伙	My fellow students helped me.
+321	several	det	G3	5.41	几个	Several birds sat on the wire.
+342	beautiful	adj	G1	5.38	美丽的	The garden looks beautiful in spring.
+343	blue	adj	G1	5.38	蓝色的；蓝色	The sky is deep blue today.
+344	death	noun	G5	5.38	死亡	The old story tells of a king's death.
+345	everything	pron	G5	5.38	一切；所有事物	Everything in the box is clean.
+351	either	det	G3	5.37	两者之一；也	You can take either seat.
+358	strong	adj	G1	5.37	强壮的	The strong horse pulls the cart.
+360	brother	noun	G1	5.36	兄弟	Her brother builds small boats from paper.
+361	cut	verb	G2	5.36	切；剪；削减	Cut the paper along the dotted line.
+362	else	adv	G3	5.36	别的；其他	Do you want something else to eat?
+363	evening	noun	G1	5.36	傍晚；晚上	We take a walk in the evening.
+366	sun	noun	G1	5.36	太阳	The sun came out after the rain.
+368	whether	conj	G3	5.36	是否	I do not know whether it will rain.
+369	wife	noun	G3	5.36	妻子	His wife is a doctor at the village clinic.
+375	suppose	verb	G3	5.35	假设；认为	I suppose the shop is open.
+377	ten	num	G1	5.35	十	Ten small lanterns hung along the garden path.
+381	glad	adj	G3	5.34	高兴的	I am glad to see you again.
+385	women	noun	G3	5.34	女人们	Two women sold flowers at the market.
+389	age	noun	G3	5.32	年龄	At the age of six, she started school.
+393	horse	noun	G1	5.32	马	A brown horse trotted along the fence.
+395	lord	noun	G3	5.32	领主；主人；勋爵	The old story tells of a kind lord and his castle.
+399	rose	noun	G2	5.32	玫瑰；rise 的过去式	A red rose is growing beside the gate.
+401	war	noun	G4	5.32	战争	The museum tells stories about the war.
+406	frank	noun	G3	5.31	坦率的	To be frank, I prefer tea.
+410	twenty	num	G2	5.31	二十	Twenty children sit in the hall.
+414	low	adj	G2	5.30	低的；低声的	The bench is too low for the tall table.
+415	nearly	adv	G3	5.30	几乎；差不多	We have nearly finished the work.
+416	six	num	G1	5.30	六	There are six eggs in the basket.
+418	spoke	noun	G3	5.30	辐条；说话（speak 的过去式）	One spoke of the wheel was broken.
+420	deep	adj	G2	5.29	深的	The lake is deep and blue.
+421	dog	noun	G1	5.29	狗	Our dog waits by the garden gate.
+423	real	adj	G3	5.29	真实的	The story is about a real place.
+427	baby	noun	G1	5.28	婴儿	The baby laughs at the soft toy.
+428	bit	noun	G2	5.28	一点；少量；咬（bite 的过去式）	Add a bit of salt to the soup.
+430	itself	pron	G3	5.28	它自己	The cat washed itself by the fire.
+433	camp	noun	G2	5.27	营地	Our camp sits beside a quiet stream.
+435	top	noun	G2	5.27	顶部；最高的	A flag flies at the top of the hill.
+436	uncle	noun	G1	5.27	叔叔；舅舅	My uncle fixes bikes on Sundays.
+441	except	prep	G3	5.26	除……之外	Everyone came to the party except Tom.
+442	eye	noun	G1	5.26	眼睛	Keep an eye on the soup for a minute.
+443	feeling	noun	G3	5.26	感觉；感受	A warm feeling filled the room.
+444	illustration	noun	G6	5.26	插图；例证	The book uses one illustration per chapter.
+449	window	noun	G1	5.26	窗户	Open the window for fresh air.
+450	english	adj	G3	5.25	英语；英国的	She reads an English story every night.
+452	past	prep	G3	5.25	过去；经过	He walked past the bakery.
+454	quickly	adv	G3	5.25	快速地	She quickly finished her homework.
+457	guess	verb	G3	5.24	猜测	Can you guess which box holds the gift?
+460	arm	noun	G1	5.23	手臂	He carried the box under his right arm.
+461	bright	adj	G3	5.23	明亮的；聪明的	The room is bright in the morning.
+462	certainly	adv	G5	5.23	当然；确实	I certainly agree with you.
+467	outside	prep	G3	5.23	外面	The children played outside.
+468	slowly	adv	G3	5.23	缓慢地	The turtle walked slowly along the path.
+469	thinking	noun	G4	5.23	思考；想法	Quiet thinking helps me solve problems.
+472	ago	adv	G3	5.22	以前	We moved to this town two years ago.
+473	beyond	prep	G3	5.22	超过；在……那边	The shop is beyond the bridge.
+478	none	pron	G1	5.22	没有一个；毫无	None of the cookies are left.
+481	eat	verb	G1	5.21	吃	Eat some fruit before you go outside.
+486	further	verb	G3	5.20	更远的；进一步	We walked further into the forest.
+489	mouth	noun	G1	5.20	嘴；口	He opened his mouth to speak.
+490	necessary	adj	G4	5.20	必要的	A coat is necessary in winter.
+491	towards	prep	G3	5.20	朝；向	The dog ran towards its owner.
+493	below	prep	G3	5.19	在……下面	The keys are below the letters.
+494	dinner	noun	G2	5.19	晚餐	We had fish and rice for dinner.
+495	hardly	adv	G3	5.19	几乎不	I hardly know him.
+497	living	noun	G3	5.19	生活；活着的	The living room is bright and warm.
+499	sweet	adj	G2	5.19	甜的	The ripe peach tasted sweet and juicy.
+500	walk	verb	G1	5.19	走；步行	We walk to the library every Wednesday.
+501	week	noun	G1	5.19	星期；周	We have art class twice a week.
+502	afternoon	noun	G1	5.18	下午	We read a short story in the afternoon.
+504	chief	noun	G3	5.18	首领；主要的	The chief reason for the delay was the storm.
+505	church	noun	G3	5.18	教堂	An old stone church stands at the end of the lane.
+506	easy	adj	G1	5.18	容易的	This puzzle is easy for my sister.
+507	fast	adj	G1	5.18	快的；快地	The little car is very fast.
+508	fight	verb	G4	5.18	打斗；比赛	The two teams fight for the ball.
+510	minute	noun	G2	5.18	分钟	Please wait one minute while I find the key.
+512	summer	noun	G1	5.18	夏天	We swim every summer afternoon.
+513	beside	noun	G3	5.17	在……旁边	Please sit beside me at lunch.
+516	cry	verb	G3	5.17	哭；喊叫	The baby began to cry.
+517	fall	verb	G2	5.17	落下；秋天	Yellow leaves fall from the trees in autumn.
+518	send	verb	G2	5.17	发送；寄	Please send this card to your friend.
+519	straight	adj	G4	5.17	直的；直接	Draw a straight line on the paper.
+520	brown	adj	G1	5.16	棕色的；棕色	The bear has brown fur.
+521	fair	adj	G3	5.16	公平的；集市	The game rules must be fair to all.
+522	gold	noun	G2	5.16	金；黄金；金色的	The ring is made of gold, not brass.
+523	mine	pron	G3	5.16	我的；矿井	The blue bag is mine.
+524	neither	det	G3	5.16	两者都不	Neither answer is correct.
+525	please	interj	G1	5.16	请	Please open the book to page five.
+527	self	noun	G3	5.16	自我；本人	A short rest helped him feel like his old self again.
+530	stone	noun	G2	5.16	石头	A flat stone made a good stepping spot.
+532	thousand	num	G2	5.16	一千	The stadium can hold a thousand people.
+533	winter	noun	G1	5.16	冬天	Winter mornings are dark and quiet.
+534	bird	noun	G1	5.15	鸟	A small bird sings on the windowsill.
+539	hot	adj	G1	5.15	热的	The soup is too hot to drink now.
+540	lot	noun	G3	5.15	许多；一块地	There is a lot of snow on the roof.
+542	ship	noun	G2	5.15	船；运送	The ship carried tea and spices across the sea.
+544	yourself	pron	G4	5.15	你自己	Please make the card yourself.
+545	aunt	noun	G1	5.14	姑妈；阿姨	My aunt brings us fresh bread.
+549	quick	adj	G2	5.14	快的；迅速的	We took a quick walk to the corner shop.
+551	sister	noun	G1	5.14	姐妹	My sister paints bright flowers on old boxes.
+555	broken	adj	G3	5.13	坏掉的；破碎的	The blue cup is broken.
+560	unless	conj	G3	5.13	除非	We will stay home unless the rain stops.
+563	american	adj	G4	5.12	美国的；美国人	The American visitor asked for a map.
+564	box	noun	G2	5.12	盒子；箱子	Please put the old toys in this box.
+568	learned	adj	G3	5.12	学会（learn 的过去式）	She learned to swim last summer.
+569	library	noun	G2	5.12	图书馆	We borrow books from the library.
+570	pass	verb	G2	5.12	传递；通过；经过	Please pass the bread to your aunt.
+571	presently	adv	G5	5.12	目前；不久	Presently, the station records rainfall every fifteen minutes.
+574	sky	noun	G1	5.12	天空	The sky turned orange at sunset.
+576	act	noun	G3	5.11	行动；行为；表演	One small act of kindness changed her morning.
+578	die	verb	G5	5.11	死亡；枯萎	Plants die without water.
+579	england	noun	G3	5.11	英格兰	My pen friend lives in England.
+581	ill	adj	G3	5.11	生病的；坏的	He stayed home because he felt ill.
+585	spring	noun	G2	5.11	春天；泉水	In spring, the garden fills with birds.
+588	beginning	noun	G5	5.10	开始；开端	The beginning of the book is slow.
+590	clothes	noun	G3	5.10	衣服	He packed his clothes for the trip.
+591	dr	noun	G3	5.10	博士；医生（称谓）	Dr Lin checked the children's eyes in the school clinic.
+596	nice	adj	G1	5.10	友好的；令人愉快的	Our neighbors are nice to every new family.
+597	north	noun	G3	5.10	北方；北部	A cold wind blows from the north in winter.
+598	pleasure	noun	G3	5.10	快乐；荣幸	Reading gives me great pleasure.
+604	chair	noun	G1	5.09	椅子	Please pull the chair closer to the table.
+606	easily	adv	G3	5.09	容易地	She easily solved the puzzle.
+613	reading	noun	G3	5.09	阅读；读物	Reading before bed helps me relax.
+614	sit	verb	G2	5.09	坐	Please sit on the chair.
+616	sudden	adj	G3	5.09	突然的	The sudden rain stopped the game.
+617	whatever	noun	G3	5.09	无论什么	Take whatever you need for the trip.
+618	wonderful	adj	G5	5.09	精彩的；极好的	We had a wonderful time.
+620	christmas	noun	G4	5.08	圣诞节	We decorate the tree at Christmas.
+621	class	noun	G3	5.08	班级；课	Our class meets in the bright room upstairs.
+622	decided	adj	G3	5.08	决定（decide 的过去式）	We decided to visit the museum.
+624	hill	noun	G2	5.08	小山；山丘	We rolled down the grassy hill and laughed.
+625	important	adj	G2	5.08	重要的	It is important to brush your teeth.
+626	indian	adj	G3	5.08	印度的；印度人	We ate Indian food at the restaurant.
+627	inside	prep	G3	5.08	在里面	The keys are inside my school bag.
+628	instant	adj	G3	5.08	瞬间；立即的	The photo appeared in an instant.
+629	london	noun	G3	5.08	伦敦	The red double-decker bus is a familiar sight in London.
+632	besides	prep	G3	5.07	除……之外	Besides math, she enjoys music.
+633	french	adj	G3	5.07	法国的；法语的	We learned a short French song in music class.
+634	hall	noun	G2	5.07	大厅；礼堂	The concert will begin in the main hall.
+636	plain	noun	G2	5.07	平原；朴素的	The plain is covered with grass.
+637	sorry	adj	G1	5.07	抱歉的；对不起	I am sorry I lost your pen.
+638	south	noun	G3	5.07	南方；南部	They grew oranges in the warm south.
+639	spot	noun	G2	5.07	地点；斑点；发现	We found a shady spot under the tree.
+641	tired	adj	G1	5.07	疲倦的	I feel tired after the long walk.
+642	tone	noun	G3	5.07	语气；音调	She spoke in a calm tone.
+643	visit	verb	G2	5.07	参观；拜访	We plan to visit our cousins next weekend.
+644	yellow	adj	G1	5.07	黄色的；黄色	A yellow leaf fell on the path.
+645	ah	interj	G3	5.06	啊（表示惊讶或想起）	Ah, I left my umbrella on the bus.
+646	charge	verb	G3	5.06	充电；收费	Please charge the lamp before we leave.
+647	enemy	noun	G3	5.06	敌人	The story tells of a brave enemy.
+648	future	noun	G3	5.06	未来	She wants to be a doctor in the future.
+649	gentleman	noun	G4	5.06	先生；绅士	A gentleman offered her his seat.
+650	grass	noun	G1	5.06	草；草地	The grass is wet with morning dew.
+651	news	noun	G3	5.06	新闻；消息	The news about the school play spread quickly.
+652	seven	num	G1	5.06	七	Seven kites danced above the beach.
+653	sharp	adj	G3	5.06	锋利的；敏锐的	The knife is sharp.
+654	simple	adj	G3	5.06	简单的	The recipe is simple and quick.
+655	step	noun	G3	5.06	步骤；台阶；迈步	One step at a time will get you to the top.
+656	surprise	verb	G4	5.06	惊喜；惊讶	The party was a big surprise for her.
+658	west	noun	G3	5.06	西方；西部	The sun sets in the west.
+659	colonel	noun	G3	5.05	上校	The colonel led the parade.
+660	desire	verb	G3	5.05	愿望；渴望	She has a strong desire to learn.
+661	eight	num	G1	5.05	八	Eight birds landed on the fence at once.
+662	gun	noun	G4	5.05	枪	The old gun is kept in a glass case.
+663	joy	noun	G3	5.05	快乐	The good news brought us joy.
+664	laugh	verb	G2	5.05	笑；大笑	The funny story makes us laugh.
+665	milk	noun	G1	5.05	牛奶	Warm milk tastes good on a cold night.
+666	third	num	G2	5.05	第三；三分之一	Our house is the third one on the left.
+668	art	noun	G3	5.04	艺术；美术；技艺	The wall is covered with art made by local children.
+669	battle	noun	G4	5.04	战斗；斗争	The story tells of a long battle against the storm.
+670	bound	verb	G3	5.04	必然的；受约束的	The train is bound for the city.
+671	carefully	adv	G5	5.04	仔细地	Read the instructions carefully before starting.
+672	figure	noun	G3	5.04	数字；人物；图形	The final figure on the board was ninety-two.
+674	lake	noun	G2	5.04	湖	We rowed a small boat across the quiet lake.
+675	move	verb	G2	5.04	移动；搬家	We move to a new house next month.
+676	music	noun	G2	5.04	音乐	Soft music played in the hall.
+677	picture	noun	G2	5.04	图画；照片	A picture of the sea hangs by the door.
+678	rich	adj	G2	5.04	富有的；丰富的	The soil is rich and dark.
+679	secret	adj	G3	5.04	秘密	She kept the birthday plan secret.
+680	usual	adj	G3	5.04	通常的	We met at the usual place.
+681	begin	verb	G2	5.03	开始	Our class will begin at eight o'clock.
+682	edge	noun	G2	5.03	边缘	A row of flowers grew along the edge of the path.
+685	grow	verb	G2	5.03	生长；种植	These flowers grow quickly in spring.
+686	immediately	adv	G6	5.03	立即	Please reply immediately after reading the notice.
+687	information	noun	G6	5.03	信息	The website gives useful information.
+688	middle	noun	G3	5.03	中间；中部	The table stands in the middle of the room.
+689	pleasant	adj	G4	5.03	令人愉快的	We had a pleasant afternoon.
+690	silent	adj	G3	5.03	沉默的；安静的	The room was silent.
+691	train	noun	G1	5.03	火车；训练	The train arrived five minutes late.
+692	usually	adv	G1	5.03	通常	We usually walk to school.
+693	ahead	adv	G3	5.02	在前面；向前；提前	The road curves ahead, so please drive slowly.
+694	catch	verb	G3	5.02	抓住；赶上	Hurry, or we will not catch the bus.
+695	note	noun	G2	5.02	笔记；便条；注意	He left a note on the table to remind us.
+696	notice	noun	G3	5.02	注意；通知	Did you notice the new sign?
+697	rock	noun	G2	5.02	岩石；石头；摇滚	A smooth rock skipped across the water.
+698	single	adj	G3	5.02	单个的；单身的	She chose a single red flower.
+699	sunday	noun	G2	5.02	星期日	We visit our grandparents on Sunday.
+700	tall	adj	G1	5.02	高的	A tall tree stands by the gate.
+701	write	verb	G1	5.02	写；书写	I write three sentences in my diary each night.
+702	breath	noun	G3	5.01	呼吸；气息	Take a deep breath before you speak.
+704	electronic	adj	G5	5.01	电子的	Please keep your electronic devices off during the talk.
+705	fish	noun	G1	5.01	鱼；钓鱼	Five fish swim near the quiet rocks.
+706	heaven	noun	G3	5.01	天空；天堂	The stars filled the heaven.
+707	neck	noun	G2	5.01	脖子	A warm scarf wrapped around her neck.
+708	pocket	noun	G1	5.01	口袋	A small key is in my pocket.
+709	tea	noun	G1	5.01	茶	Grandma poured hot tea into two cups.
+710	training	noun	G4	5.01	训练	The team has training every Tuesday.
+712	car	noun	G1	5.00	汽车	Their car is parked beside the gate.
+713	dry	adj	G2	5.00	干的；干燥的	Hang the towel outside until it is dry.
+714	glass	noun	G2	5.00	玻璃；玻璃杯	He poured water into a tall glass.
+715	hat	noun	G1	5.00	帽子	Her straw hat shaded her face from the sun.
+716	hole	noun	G2	5.00	洞；孔	Rainwater filled the small hole near the fence.
+717	latter	adj	G3	5.00	后者的；后面的	The latter plan is better.
+719	lie	verb	G3	5.00	躺；说谎	Do not lie to your friends.
+720	object	noun	G3	5.00	物体；反对	A small object lay on the floor.
+721	officer	noun	G3	5.00	官员；警官	The police officer helped the lost child.
+722	page	noun	G3	5.00	页	The story fills every page with lively drawings.
+723	song	noun	G2	5.00	歌曲	This song makes me think of summer.
+724	touch	verb	G2	5.00	触摸	Do not touch the hot pan.
+725	appearance	noun	G5	4.99	外表；出现	The garden changed appearance with the seasons.
+726	cross	verb	G3	4.99	穿过；十字	Look both ways before you cross the road.
+727	darkness	noun	G5	4.99	黑暗	A candle broke the darkness.
+728	expression	noun	G6	4.99	表达；表情	Her calm expression hid her surprise.
+729	impossible	adj	G6	4.99	不可能的	It is impossible to see the stars at noon.
+730	journey	noun	G3	4.99	旅程	The train journey took three hours.
+731	nurse	noun	G2	4.99	护士	The nurse checked the boy's temperature.
+732	particular	adj	G5	4.99	特定的；特别的	She has a particular love of birds.
+733	peace	noun	G3	4.99	和平；平静	Everyone hoped for peace and quiet after the storm.
+734	pleased	adj	G3	4.99	高兴的	The teacher was pleased with us.
+735	remain	verb	G3	4.99	保持；剩下	Please remain in your seat.
+736	reply	verb	G3	4.99	回答	Please reply to my email.
+738	sand	noun	G2	4.99	沙子	The children built a castle in the sand.
+739	shoulder	noun	G2	4.99	肩膀	She carries a bag on her shoulder.
+740	shut	verb	G3	4.99	关闭	Please shut the gate when you leave.
+741	simply	adv	G3	4.99	简单地；仅仅	She simply forgot her umbrella.
+742	working	noun	G3	4.99	工作的；运作	My mother is working in the garden.
+743	worse	adj	G3	4.99	更差的；更糟的	The second path was worse than the first.
+744	animal	noun	G3	4.98	动物	The zebra is my favorite animal at the zoo.
+745	ball	noun	G1	4.98	球	The ball bounced off the garden wall.
+746	breakfast	noun	G2	4.98	早餐	We eat breakfast at seven.
+747	cloth	noun	G3	4.98	布；布料	She wiped the table with a clean cloth.
+748	crowd	noun	G3	4.98	人群	A crowd gathered near the stage.
+749	dress	noun	G1	4.98	连衣裙；穿衣	She wears a green dress to the party.
+750	effort	noun	G3	4.98	努力	Success comes from daily effort.
+751	exactly	adv	G4	4.98	确切地；正是	The box holds exactly ten apples.
+752	foundation	noun	G5	4.98	基础；基金会	Reading is the foundation of learning.
+753	hurt	verb	G3	4.98	伤害；疼	My knee hurt after the long walk.
+755	nobody	pron	G3	4.98	没有人	Nobody was in the classroom after school.
+756	pain	noun	G3	4.98	疼痛；痛苦	He felt a sharp pain in his ankle after the fall.
+757	pale	adj	G3	4.98	苍白的；浅色的	The pale moon rose above the hill.
+758	path	noun	G2	4.98	小路；路径	A narrow path leads through the apple trees.
+759	quietly	adv	G4	4.98	安静地	She read quietly by the window.
+760	scarcely	adv	G4	4.98	几乎不；勉强	We had scarcely sat down when the bell rang.
+761	sick	adj	G3	4.98	生病的；不适的	He felt sick after the long bus ride.
+762	various	adj	G4	4.98	各种各样的	The shop sells various kinds of bread.
+763	action	noun	G3	4.97	行动；动作	The team made a plan and put it into action.
+764	beauty	noun	G3	4.97	美；美景	We enjoyed the beauty of the lake.
+765	break	noun	G3	4.97	休息；中断；打破	Let's take a short break after the next page.
+766	cabin	noun	G3	4.97	小屋；船舱	We stayed in a small cabin.
+767	difficult	adj	G5	4.97	困难的	The last question is difficult.
+768	fifty	num	G2	4.97	五十	Fifty students joined the school walk.
+769	generally	adv	G5	4.97	一般地；通常	We generally eat lunch at noon.
+770	teacher	noun	G1	4.97	教师；老师	The teacher drew a simple map on the board.
+771	terrible	adj	G5	4.97	可怕的；糟糕的	The traffic was terrible this morning.
+772	thick	adj	G2	4.97	厚的；粗的	The book has a thick cover.
+773	wise	adj	G3	4.97	明智的	It is wise to save money.
+774	anxious	adj	G4	4.96	焦虑的	She felt anxious before the trip.
+775	beneath	prep	G3	4.96	在……下面	The cat hid beneath the table.
+776	coat	noun	G1	4.96	外套	Put on your coat before you go out.
+777	conversation	noun	G6	4.96	对话	Our conversation lasted through the whole bus ride.
+778	court	noun	G3	4.96	法院；球场；宫廷	The children played basketball on the outdoor court.
+779	entirely	adv	G5	4.96	完全地	The garden is entirely covered in snow.
+780	golden	adj	G3	4.96	金色的	The golden leaves fell from the tree.
+781	kill	verb	G5	4.96	杀死	Do not kill the spider; take it outside.
+782	mountain	noun	G1	4.96	山；山脉	The mountain looks blue from far away.
+783	race	noun	G2	4.96	比赛；赛跑；种族	The school race starts at nine in the morning.
+784	tail	noun	G2	4.96	尾巴	The dog wags its tail.
+785	thirty	num	G2	4.96	三十	There are thirty children in my class.
+786	bank	noun	G2	4.95	银行；河岸	We sat on the bank and watched the ducks.
+787	bread	noun	G1	4.95	面包	We shared warm bread after the walk.
+788	presence	noun	G5	4.95	出席；存在	The presence of the teacher calmed the class.
+789	promise	verb	G4	4.95	承诺	I promise to return your book tomorrow.
+790	rain	noun	G1	4.95	雨；下雨	The rain tapped softly on the window.
+791	remarked	verb	G4	4.95	评论；说起	She remarked that the garden looked lovely in spring.
+792	rough	adj	G3	4.95	粗糙的；艰难的	The path is rough and steep.
+793	serious	adj	G4	4.95	严肃的；严重的	This is a serious problem.
+794	silver	noun	G3	4.95	银色的；银	The moon looks silver tonight.
+795	speech	noun	G3	4.95	演讲	He gave a short speech at the party.
+796	supper	noun	G2	4.95	晚饭	We had bread and milk for supper.
+797	surely	adv	G3	4.95	确实；必定	Surely you remember the song.
+798	surprised	adj	G5	4.95	感到惊讶的	We were surprised by the early snow.
+799	asleep	adj	G3	4.94	睡着的	The baby is asleep in bed.
+800	bottom	noun	G3	4.94	底部；最下面	The key is at the bottom of the bag.
+801	brave	adj	G2	4.94	勇敢的	The brave girl helps the lost cat.
+802	clean	adj	G1	4.94	干净的；打扫	Please keep the kitchen clean after cooking.
+803	delight	noun	G3	4.94	喜悦；使高兴	The gift brought her delight.
+804	everybody	pron	G5	4.94	每个人	Everybody enjoyed the concert.
+805	german	adj	G3	4.94	德语的；德国的	The German student wrote us a letter.
+806	group	noun	G3	4.94	小组；群体	Each group will present one page on Friday.
+807	meeting	noun	G3	4.94	会议；集会	The meeting starts at nine.
+808	opportunity	noun	G6	4.94	机会	The contest offers an opportunity to practice speaking.
+809	plenty	noun	G3	4.94	大量；充足	There is plenty of time to read.
+810	proper	adj	G3	4.94	适当的；正确的	Wear proper shoes for the hike.
+811	sign	noun	G2	4.94	标志；签名；迹象	"A sign near the pond says, ""Do not feed the ducks."""
+812	society	noun	G3	4.94	社会	Reading connects people in our society.
+813	somewhat	adv	G4	4.94	有点	The exam was somewhat easier.
+814	tiny	adj	G2	4.94	极小的	A tiny bird sits on the wire.
+815	twelve	num	G2	4.94	十二	The clock struck twelve.
+816	weather	noun	G1	4.94	天气	The weather changed during our walk.
+817	angry	adj	G1	4.93	生气的	She was angry for a moment, then smiled.
+818	attempt	verb	G3	4.93	尝试；企图	She made a brave attempt to climb.
+819	blow	verb	G3	4.93	吹；打击	The wind will blow the leaves.
+820	building	noun	G4	4.93	建筑物；大楼	The new building has six floors.
+821	condition	noun	G5	4.93	条件；状况	The car is in good condition.
+822	dream	noun	G2	4.93	梦；梦想	My dream is to sail across the bay.
+823	government	noun	G5	4.93	政府	The government built a new road.
+824	interesting	adj	G5	4.93	有趣的	The museum is very interesting.
+825	merely	adv	G3	4.93	仅仅	It was merely a small mistake.
+826	noise	noun	G2	4.93	噪音	The noise came from the street.
+828	search	verb	G3	4.93	搜索；寻找	We will search the room for the missing key.
+829	seat	noun	G2	4.93	座位；使就座	Please take a seat near the window.
+830	special	adj	G2	4.93	特别的	Today is a special day for our class.
+831	store	noun	G2	4.93	商店；储存	We bought bread at the corner store.
+832	bent	noun	G3	4.92	弯曲的	The old nail is bent.
+833	command	verb	G3	4.92	命令；指挥	The captain gave a clear command.
+834	determined	adj	G5	4.92	坚定的	She remained determined to finish the project.
+835	dozen	noun	G2	4.92	一打；十二个	She bought a dozen eggs.
+836	drawing	noun	G3	4.92	绘画；图画	The drawing hangs on the wall.
+837	drink	verb	G1	4.92	喝；饮料	Drink water after the long race.
+838	farm	noun	G1	4.92	农场	A small farm grows corn behind the school.
+839	fly	verb	G2	4.92	飞；苍蝇	Birds fly over the lake in the morning.
+840	glance	verb	G3	4.92	一瞥	He took a quick glance at the clock.
+841	moon	noun	G1	4.92	月亮	A thin moon hung above the trees.
+842	moral	adj	G3	4.92	道德的；寓意	The story has a clear moral.
+843	sing	verb	G1	4.92	唱歌	We sing a short song at the end of the party.
+844	stick	noun	G2	4.92	棍；枝	He used a thin stick to support the seedling.
+845	system	noun	G3	4.92	系统	The bus system is easy to use.
+846	trail	noun	G2	4.92	小径；足迹	We walked along the trail.
+847	writing	noun	G3	4.92	写作；文字	Her writing is clear and tidy.
+848	afterwards	adv	G6	4.91	之后	We walked home afterwards in the cool air.
+849	appear	verb	G3	4.91	出现；似乎	A rainbow may appear after the rain.
+850	curious	adj	G5	4.91	好奇的	The child is curious about stars.
+851	ear	noun	G1	4.91	耳朵	The rabbit's long ear moved slightly.
+852	evidently	adv	G5	4.91	显然；明显地	The road was muddy, so evidently it had rained during the night.
+853	evil	noun	G3	4.91	邪恶；恶	The story shows how kindness can defeat evil.
+854	excitement	noun	G5	4.91	兴奋	The children watched the launch with excitement.
+855	fairy	noun	G3	4.91	仙女；童话的	The fairy left a small gift by the bed.
+856	frightened	adj	G5	4.91	害怕的	The loud bang left the puppy frightened.
+857	fun	noun	G3	4.91	乐趣；有趣的	We had a lot of fun at the beach.
+858	gate	noun	G2	4.91	大门	Please close the gate.
+859	mark	verb	G3	4.91	标记；分数	Please mark the correct answer.
+860	nose	noun	G1	4.91	鼻子	The cold air made my nose red.
+862	ourselves	pron	G5	4.91	我们自己	We made the model ourselves.
+863	pair	noun	G2	4.91	一双；一对	I found a pair of gloves on the bench.
+864	perfectly	adv	G5	4.91	完美地	The old clock still keeps perfectly good time.
+865	scene	noun	G3	4.91	场景；现场	The last scene of the play takes place at a train station.
+866	skin	noun	G2	4.91	皮肤；果皮	The lemon's yellow skin smells fresh.
+867	smoke	noun	G4	4.91	烟	The smoke rose from the chimney.
+868	success	noun	G3	4.91	成功	The science fair was a great success.
+869	america	noun	G3	4.90	美国；美洲	We learned about America in our geography lesson.
+871	buy	verb	G3	4.90	购买	I want to buy a notebook and two pens.
+872	childhood	noun	G5	4.90	童年	She spent her childhood by the sea.
+873	difficulty	noun	G5	4.90	困难	The difficulty of the task surprised the new team.
+875	fancy	verb	G3	4.90	精致的；想要	She wore a fancy dress.
+876	gray	adj	G1	4.90	灰色的；灰色	The sky looks gray before rain.
+877	guard	noun	G3	4.90	守卫；保护	A dog will guard the front gate.
+878	loud	adj	G1	4.90	大声的；响亮的	The drum makes a loud sound.
+879	machine	noun	G3	4.90	机器	This machine makes fresh orange juice.
+880	perfect	adj	G3	4.90	完美的；非常适合的	The weather is perfect for a picnic.
+881	proud	adj	G3	4.90	自豪的	My parents are proud of me.
+882	sad	adj	G1	4.90	难过的；悲伤的	He looked sad when the bird flew away.
+883	speed	noun	G3	4.90	速度	The train picks up speed after the station.
+884	stream	verb	G3	4.90	小溪；流	A clear stream runs past the farm.
+885	thin	adj	G1	4.90	薄的；瘦的	The ice is thin near the bank.
+886	agreement	noun	G5	4.89	协议；同意	They reached an agreement after lunch.
+887	careful	adj	G2	4.89	小心的；仔细的	Be careful when you cross the road.
+888	cat	noun	G1	4.89	猫	The cat sleeps under the wooden chair.
+889	creature	noun	G3	4.89	生物	A small creature hid under the rock.
+890	directly	adv	G5	4.89	直接地	The road goes directly to the station.
+891	happen	verb	G3	4.89	发生	What will happen after the show?
+892	kitchen	noun	G1	4.89	厨房	The kitchen smells of fresh bread.
+893	lower	verb	G3	4.89	较低的；下面的	The lower shelf holds the heavy books.
+894	major	adj	G3	4.89	主要的；重大的	The major street is wide and busy.
+895	meal	noun	G2	4.89	一餐；一顿饭	Breakfast is the first meal of the day.
+896	narrow	adj	G3	4.89	窄的	The street is narrow but clean.
+897	rate	noun	G3	4.89	比率；速度；评价	The bus moves at a slow rate in heavy traffic.
+898	ring	verb	G2	4.89	戒指；铃声	She wears a silver ring.
+899	situation	noun	G5	4.89	情况；形势	The situation is better today.
+900	space	noun	G2	4.89	空间；太空	Leave some space between the chairs.
+901	spread	noun	G3	4.89	传播；展开	The news spread through the school.
+902	square	noun	G3	4.89	正方形；广场	We drew a square on the paper.
+903	storm	noun	G2	4.89	暴风雨	The storm broke a branch from the tree.
+904	attack	verb	G4	4.88	攻击；进攻	The team practiced a simple attack during practice.
+905	broad	noun	G3	4.88	宽的；广泛的	The river is broad here.
+906	club	noun	G2	4.88	俱乐部；社团	Our reading club meets every Wednesday afternoon.
+907	copyright	noun	G4	4.88	版权	The note explains copyright.
+908	drive	verb	G2	4.88	驾驶	My uncle will drive us to the station.
+909	east	noun	G3	4.88	东方；东部	The sun rises in the east.
+910	enter	verb	G3	4.88	进入；参加	Please enter the room quietly.
+911	iron	noun	G2	4.88	铁；熨斗	The old gate was made of heavy iron.
+912	language	noun	G4	4.88	语言	English is a useful language.
+913	lose	verb	G3	4.88	丢失；输掉	Do not lose your ticket.
+914	maybe	adv	G3	4.88	也许	Maybe we can go to the park.
+915	memory	noun	G3	4.88	记忆力；回忆	The song brings back a happy memory.
+916	month	noun	G1	4.88	月；月份	We will visit Grandma next month.
+917	nine	num	G1	4.88	九	Nine students carried the chairs to the hall.
+918	opening	noun	G3	4.88	开幕；开口	The opening of the new library is today.
+919	rapidly	adv	G4	4.88	快速地	The plant grew rapidly.
+920	respect	noun	G3	4.88	尊重	We should respect other people's time.
+922	according	prep	G5	4.87	根据（according to）	According to the map, the lake is east.
+923	anyone	pron	G3	4.87	任何人	Is anyone at home?
+924	companion	noun	G4	4.87	同伴	Her dog is a loyal companion.
+925	courage	noun	G3	4.87	勇气	She showed courage in the race.
+926	cousin	noun	G1	4.87	堂/表兄弟姐妹	My cousin visits us in summer.
+927	fit	verb	G3	4.87	合适；健康的	These shoes fit me well.
+928	fond	noun	G3	4.87	喜爱的	She is fond of old songs.
+929	grave	noun	G3	4.87	坟墓；严重的	The old grave stands under a tree.
+930	ice	noun	G3	4.87	冰	The lake is covered with ice.
+931	interested	adj	G5	4.87	感兴趣的	She is interested in space.
+932	main	adj	G3	4.87	主要的	The main door is on the left.
+933	nest	noun	G2	4.87	鸟巢；巢	Two eggs lie in the nest.
+934	opposite	prep	G4	4.87	相反的；对面的	The bank is opposite the park.
+935	receive	verb	G4	4.87	收到	You will receive a letter next week.
+936	shop	noun	G2	4.87	商店；购物	The shop closes at six on Sundays.
+937	station	noun	G2	4.87	车站	The train stopped at the station.
+938	task	noun	G3	4.87	任务	Our first task is to sort the colored paper.
+939	trust	verb	G3	4.87	信任	Good friends trust each other.
+940	yard	noun	G2	4.87	院子	The dog runs around the yard.
+941	british	adj	G3	4.86	英国的；英国人的	The British writer visited our school.
+942	burst	verb	G3	4.86	爆裂；突然发生	The balloon will burst if you press it.
+943	complete	verb	G4	4.86	完成；完整的	Please complete the form in blue ink.
+944	empty	verb	G2	4.86	空的	The glass is empty now.
+945	example	noun	G3	4.86	例子	Can you give me an example?
+946	fortune	noun	G3	4.86	运气；财富	The old man told my fortune.
+947	grey	adj	G1	4.86	灰色的；灰色	He wears a grey hat in winter.
+948	habit	noun	G3	4.86	习惯	Reading is a good habit.
+949	lovely	adj	G2	4.86	可爱的；美好的	We had a lovely day at the lake.
+950	mile	noun	G2	4.86	英里	The race begins one mile from the park.
+951	occasion	noun	G5	4.86	场合	Wear a tie for the occasion.
+952	prince	noun	G3	4.86	王子	The young prince rode a white horse.
+953	ride	verb	G2	4.86	骑；乘坐	I ride my bike to school.
+954	size	noun	G3	4.86	尺寸；大小	What size are your new shoes?
+955	spite	noun	G3	4.86	恶意；尽管	We went out in spite of the rain.
+956	stranger	noun	G3	4.86	陌生人	Do not talk to a stranger.
+957	twice	noun	G3	4.86	两次；两倍	I visit my aunt twice a week.
+958	weight	noun	G3	4.86	重量；体重	The box has a weight of two kilos.
+960	due	adj	G3	4.85	到期的；应有的	The library book is due on Friday.
+961	eager	adj	G3	4.85	渴望的	The children were eager to open the box.
+962	fashion	verb	G3	4.85	时尚；方式	Bright colors are in fashion this year.
+963	finding	noun	G3	4.85	发现；调查结果	The finding surprised the whole class.
+964	forty	num	G2	4.85	四十	My father is forty this year.
+965	health	noun	G3	4.85	健康	Good sleep is important for your health.
+966	individual	adj	G6	4.85	个人；个体的	Each individual receives a small notebook.
+967	queen	noun	G3	4.85	女王；王后	The queen in the story invited the villagers to a feast.
+968	social	adj	G3	4.85	社会的；社交的	The club has many social activities.
+969	suit	noun	G2	4.85	套装；西装	He wore a blue suit to the ceremony.
+970	welcome	verb	G3	4.85	欢迎	Welcome to our school science show.
+971	alive	adj	G3	4.84	活着的	The old tree is still alive.
+972	altogether	noun	G5	4.84	总共；完全	The trip cost altogether less than we expected.
+973	anybody	pron	G4	4.84	任何人	Anybody can join the reading club.
+974	aside	noun	G3	4.84	在旁边；到一边	She stepped aside to let us pass.
+975	breast	noun	G5	4.84	乳房；胸部	The mother held the baby to her breast.
+976	cap	noun	G2	4.84	帽子；盖子	A red cap hung on the hook by the door.
+977	considerable	adj	G6	4.84	相当的	The project required considerable patience.
+978	copy	noun	G3	4.84	复制；副本	Please copy the words into your book.
+979	drop	noun	G2	4.84	滴；下降；落下	A single drop of rain fell on my nose.
+980	faith	noun	G3	4.84	信任；信念	She kept faith in her team even after a loss.
+981	hidden	adj	G3	4.84	隐藏的	A hidden door stood behind the shelf.
+982	hit	verb	G3	4.84	击打；碰撞；热门	The ball hit the fence and bounced back.
+983	hungry	adj	G1	4.84	饥饿的	The hungry puppy waits by the bowl.
+984	hunt	noun	G3	4.84	寻找；打猎	They hunt for shells on the beach.
+986	knife	noun	G4	4.84	刀	The knife is sharp and clean.
+988	physical	adj	G5	4.84	身体的；物理的	Physical exercise keeps us strong.
+989	rise	verb	G2	4.84	上升；升起	We watched the sun rise behind the hills.
+990	rule	noun	G3	4.84	规则；统治	Follow the rule of raising your hand before speaking.
+991	sake	noun	G3	4.84	缘故；理由	For the sake of safety, wear a helmet.
+992	stairs	noun	G2	4.84	楼梯	She walked up the stairs quietly.
+993	weak	adj	G2	4.84	虚弱的；弱的	The weak bird rests in the nest.
+994	wet	adj	G2	4.84	湿的	My shoes were wet after the walk in the rain.
+995	yours	pron	G3	4.84	你的（东西）	The blue pencil is yours.
+996	allow	verb	G3	4.83	允许	The rules allow us to read outside.
+997	brain	noun	G3	4.83	大脑	A puzzle can make your brain work in new ways.
+998	comfort	verb	G3	4.83	安慰；舒适	Her kind words gave me comfort.

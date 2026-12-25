@@ -93,8 +93,16 @@ def main() -> int:
     ipa_audit = load_json("ipa_standard_v142.json")
     clean = load_json("clean_room_sensitivity_v133.json")
     matrix = load_json("curriculum_matrix_v154.json")
-    stage_manifest_path = ROOT / "dist_data" / "cijie-1.54.0" / "stage_packs" / "manifest.json"
+    stage_candidates = sorted((ROOT / "dist_data").glob("cijie-*/stage_packs/manifest.json"))
+    stage_manifest_path = stage_candidates[-1] if stage_candidates else ROOT / "dist_data" / "cijie-1.61.0" / "stage_packs" / "manifest.json"
     stage_manifest = json.loads(stage_manifest_path.read_text(encoding="utf-8")) if stage_manifest_path.exists() else {}
+    usage_words = {r["word"].lower() for r in usage if r.get("word")}
+    ranked_lex = sorted(lex, key=lambda r: float(r.get("zipf") or 0), reverse=True)
+    usage_tiers = {
+        f"top_{n}": pct(sum(1 for r in ranked_lex[:n] if r["word"].lower() in usage_words), n)
+        for n in (500, 1000, 2000, 3000, 5000)
+    }
+    usage_coverage_top3000 = usage_tiers["top_3000"]
     matrix_presets = matrix.get("presets") or {}
     matrix_ok = bool(matrix_presets) and all(
         int(v.get("selected", 0)) >= int(v.get("target", 0)) for v in matrix_presets.values()
@@ -131,7 +139,8 @@ def main() -> int:
         },
         "usage_layer": {
             "n_notes": len(usage),
-            "words_covered": len({r.get("word", "").lower() for r in usage if r.get("word")}),
+            "words_covered": len(usage_words),
+            "top_frequency_tiers": usage_tiers,
             "human_review": False,
             "synthetic": True,
         },
@@ -188,9 +197,9 @@ def main() -> int:
         },
         "honest_boundaries": [
             "主词库 IPA 100% 覆盖，但来源仍为 CMUdict/Misaki 开放许可 + 204 词人工校订；clean-room 版无 IPA，仅作敏感性对照。",
-            "G1–G6 原创核心内容 100%，G7 66.36%；G6/G7 词频前 2,750 覆盖率均 100%，G7 剩余主要是中低频/高阶词，未追求全量 100%。",
-            "义项/短语扩至 3,046 条（义项 1,331 / 短语 1,715），用法易错层 758 条覆盖 526 词；高频前 500 词用法覆盖 72.4%、前 1,000 词 44.5%、前 2,000 词 24.2%，全库摊薄深度仍低，深度资源优先覆盖高频与学术搭配。",
-            "逐条来源台账覆盖核心内容 13,907/13,907；human_review=false，AI 辅助生成必须如实标注。",
+            f"G1–G7 原创核心内容 100%（{len(core):,}/{len(lex):,}）；词频前 2,750 覆盖率均 100%。",
+            f"义项/短语扩至 {len(senses):,} 条（义项 1,331 / 短语 1,715），用法易错层 {len(usage):,} 条覆盖 {len(usage_words):,} 词；高频前 500/1,000/2,000/3,000 词用法覆盖 {usage_tiers['top_500']*100:.1f}%/{usage_tiers['top_1000']*100:.1f}%/{usage_tiers['top_2000']*100:.1f}%/{usage_tiers['top_3000']*100:.1f}%，全库摊薄深度仍低，深度资源优先覆盖高频与学术搭配。",
+            f"逐条来源台账覆盖核心内容 {len(prov):,}/{len(core):,}；human_review=false，AI 辅助生成必须如实标注。",
             "缺少外部 AoA 逐词原始表，真实逐词增量效度暂不可计算；报告中的增量诊断来自 AI 模拟教师面板（synthetic=true / human_review=false）。",
             "四套学段探针与 500 词 AI 面板均为原创方向性自检，不是官方课标词表或真人金标准。",
             "初中及以上 9 档预设的候选池为 G3–G7、按词频优先选词；11 档预设仍是本项目原创可配置累计档，不是官方课标词表。",

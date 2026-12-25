@@ -1,4 +1,4 @@
-"""v1.52-v1.54 用法易错层：高频搭配 + 中国学生 L1 负迁移提示 + 语域标记。
+"""v1.52-v1.61 用法易错层：高频搭配 + 中国学生 L1 负迁移提示 + 语域标记。
 
 数据文件：``data/cijie_usage_notes.tsv``（包内同名副本随 wheel 分发）。
 每条均为本项目原创撰写，AI 辅助生成且尚未经真人逐条审读，
@@ -23,7 +23,7 @@ USAGE_COLUMNS = [
 ]
 
 USAGE_PROVENANCE: Dict[str, Any] = {
-    "origin": "cijie_original_synthetic_v1.52-v1.54",
+    "origin": "cijie_original_synthetic_v1.52-v1.61",
     "generation_method": "ai_assisted_original_authorship",
     "synthetic": True,
     "human_review": False,

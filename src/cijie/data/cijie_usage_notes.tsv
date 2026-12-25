@@ -551,7 +551,7 @@ body	noun	body language	肢体语言	body language 是固定搭配，不用 body
 lady	noun	the lady in...	穿……的女士	lady 前常加 the，in 后接衣服表示穿着	neutral	G3	The lady in blue is our new teacher.
 live	verb	live in/on/at	居住在某地	live in 大城市/国家，live on 街道/楼层，live at 具体门牌	neutral	G2	They live on Green Street near the park.
 street	noun	on the street	在街上	street 前用 on，表示在街道上	neutral	G2	The children played on the quiet street.
-early	adj	early in the morning	清早	early 作副词时不加 -ly，early in the morning 是固定搭配	neutral	G2	We set off early in the morning.
+early	adverb	early in the morning	清早	early 作副词时不加 -ly，early in the morning 是固定搭配	neutral	G2	She always wakes up early in the morning.
 master	noun	a master of...	……的主人/大师	master of 后接领域或技能，表示掌握者	neutral	G3	She is a master of paper cutting.
 order	noun	in order to do	为了做某事	in order to 后接动词原形，不用 in order that doing	neutral	G3	Speak slowly in order to be understood.
 table	noun	at the table	在桌旁/用餐	at the table 表示在桌旁或吃饭，on the table 表示在桌面上	neutral	G1	The family sat at the table and talked.
@@ -757,3 +757,556 @@ need	noun	in need of	需要	in need of 后接名词，表示需要某物	formal	
 opinion	noun	in one's opinion	在某人看来	in one's opinion 中用物主代词，不用 the	neutral	G3	In my opinion, the film is worth seeing.
 purpose	noun	for the purpose of	为了……目的	for the purpose of 后接名词或 doing	formal	G3	The meeting was held for the purpose of planning the trip.
 depend	verb	depend upon	依靠	depend upon 与 depend on 同义，正式语体更常用 upon	formal	G4	The village depends upon the river for water.
+of	preposition	a friend of mine	我的一个朋友	of 后接名词或名词性物主代词，不说 a friend of me	neutral	G3	She is a friend of mine.
+he	pronoun	he + verb	他（主格）	作主语用 he，不说 Him is my brother	neutral	G4	He walks to school every day.
+was	auxiliary	was born	出生	be 的过去式单数用于 I/he/she/it，不说 I were born	neutral	G3	She was born in a small town.
+i	pronoun	I + verb	我（主格）	作主语用 I，不说 Me am ready；I 在任何位置都大写	neutral	G4	I read for twenty minutes every night.
+his	pronoun	his + noun	他的	形容词性物主代词后接名词，不说 he book	neutral	G5	His bike is outside the gate.
+you	pronoun	you + verb	你；你们	you 单复数同形，谓语随语境用复数形式	neutral	G4	You can ask the teacher for help.
+had	auxiliary	had better	最好	had better 后接动词原形，不说 had better to do	neutral	G3	You had better take an umbrella today.
+is	auxiliary	is + adjective	是	第三人称单数用 is，不说 He are busy	neutral	G7	The soup is ready.
+not	adverb	not + verb	不；没有	实义动词否定用 do/does/did + not，不直接加 not	neutral	G4	He does not like cold weather.
+they	pronoun	they + verb	他们；她们；它们	作主语用 they，不说 Them are playing	neutral	G4	They play football after class.
+her	pronoun	her + noun	她的；她	her 作定语后接名词，作宾语时也指“她”	neutral	G5	Her mother is a nurse.
+him	pronoun	give him	给他	作宾语用 him，不说 give he the book	neutral	G1	Please give him the notebook.
+she	pronoun	she + verb	她	作主语用 she，不说 Her is a teacher	neutral	G4	She writes a short diary every night.
+were	auxiliary	were born	出生（复数或 you）	复数主语或 you 用 were，不说 They was born	neutral	G3	They were born in the same year.
+we	pronoun	we + verb	我们	作主语用 we，不说 Us are ready	neutral	G4	We clean the classroom every Friday.
+are	auxiliary	are + adjective	是	复数主语或 you 用 are，第一人称单数用 am	neutral	G7	The books are on the desk.
+my	pronoun	my + noun	我的	形容词性物主代词后接名词，不说 my is new	neutral	G5	My brother likes drawing.
+me	pronoun	help me	帮助我	作宾语用 me，不说 help I	neutral	G1	Can you help me carry the box?
+their	pronoun	their + noun	他们的；她们的	形容词性物主代词后接名词，不说 they books	neutral	G5	Their garden is full of flowers.
+them	pronoun	invite them	邀请他们	作宾语用 them，不说 invite they	neutral	G5	We invited them to the party.
+very	adverb	very + adjective	非常	very 修饰形容词或副词，不直接修饰动词	neutral	G7	The story is very interesting.
+your	pronoun	your + noun	你的；你们的	后接名词，不说 your is wrong	neutral	G5	Your answer is correct.
+did	auxiliary	did + base verb	做（过去式助动词）	过去时疑问和否定用 did + 动词原形，不说 did went	neutral	G4	Did you finish the homework?
+has	auxiliary	has + past participle	已经	第三人称单数用 has，后接过去分词构成完成时	neutral	G3	She has finished her lunch.
+two	numeral	two + plural noun	两个	基数词 two 后接复数名词，不说 two book	neutral	G6	Two birds sat on the wall.
+go	verb	go to school	去上学	去某地用 go to + 地点，home/here/there 前不加 to	neutral	G1	We go to school by bus.
+our	pronoun	our + noun	我们的	形容词性物主代词后接名词，不说 us teacher	neutral	G5	Our teacher speaks slowly.
+upon	preposition	once upon a time	从前	故事开头固定用 once upon a time，upon 不换成 on	neutral	G3	Once upon a time, a girl lived by the river.
+us	pronoun	let us	让我们	作宾语用 us，不说 let we begin	neutral	G3	Let us begin the meeting now.
+way	noun	on the way	在路上	on the way 后接地点时用 to + 地点	neutral	G3	I met him on the way home.
+boy	noun	a boy of ten	十岁的男孩	表达年龄用 a boy of ten，不说 a boy ten years	neutral	G1	A boy of ten carried the box.
+its	pronoun	its + noun	它的	its 是物主代词，it's 是 it is 的缩写	neutral	G5	The dog wagged its tail.
+first	numeral	first of all	首先	first of all 是固定短语，first 前不加 the	neutral	G2	First of all, read the question carefully.
+children	noun	children + plural verb	孩子们	children 是 child 的复数，不说 childrens	neutral	G6	The children are singing in the hall.
+mr	noun	Mr + surname	先生	Mr 后接姓氏，不加点，也不单独使用	neutral	G3	Mr Green teaches us English.
+men	noun	men + plural verb	男人们	men 是 man 的复数，不说 mans	neutral	G6	Two men repaired the road.
+thought	noun	have a thought	有个想法	thought 作名词指想法，作动词是 think 的过去式	neutral	G3	She had a sudden thought about the answer.
+young	adjective	young + noun	年轻的；年幼的	young 的比较级是 younger，不说 more young	neutral	G5	A young girl offered her seat.
+found	verb	found a school	创办学校	find 的过去式是 found；found 作动词原形意为建立、创办	neutral	G3	They founded a small library in the village.
+am	auxiliary	I am	我是	第一人称单数用 am，不说 I is ready	neutral	G1	I am ready to help you.
+saw	noun	a saw	一把锯子	saw 作名词是锯子，作动词是 see 的过去式	neutral	G2	He cut the wood with a saw.
+three	numeral	three + plural noun	三个	基数词后接复数名词，不说 three book	neutral	G6	Three students answered the question.
+mrs	noun	Mrs + surname	夫人；太太	Mrs 用于已婚女性姓氏前，不加点	neutral	G3	Mrs Brown runs a small shop.
+yes	adverb	yes, please	好的，请	肯定回答用 yes，否定用 no，回答事实与问句形式无关	neutral	G1	Yes, please. I would like some tea.
+oh	interjection	Oh dear!	哎呀	oh 独立成句或后接感叹词，不与动词直接连用	neutral	G3	Oh dear! I forgot my keys.
+white	adjective	white + noun	白色的	颜色形容词直接修饰名词，不说 white color shirt	neutral	G5	She wore a white dress.
+also	adverb	also + verb	也	also 多用于肯定句，位于 be 或助动词后、实义动词前	neutral	G4	He also plays the piano.
+felt	verb	felt tired	感到累	feel 的过去式是 felt，后接形容词，不说 felt tiredly	neutral	G3	I felt tired after the long walk.
+big	adjective	big + noun	大的	big 的比较级是 bigger，最高级是 biggest	neutral	G5	They live in a big house.
+perhaps	adverb	Perhaps + clause	也许	perhaps 表示不确定，常放句首，后接完整句子	neutral	G4	Perhaps she will come later.
+does	auxiliary	does + base verb	做（第三人称单数助动词）	第三人称单数疑问和否定用 does + 动词原形	neutral	G4	Does he play basketball?
+sir	noun	Dear Sir	先生	sir 作称呼语单独使用；信函开头 Dear Sir 首字母大写	neutral	G3	Excuse me, sir, where is the station?
+till	preposition	till + time	直到	till 与 until 同义，后接时间点或从句	neutral	G3	The shop stays open till nine.
+red	adjective	red + noun	红色的	颜色词作定语直接修饰名词	neutral	G5	A red bus stopped at the corner.
+four	numeral	four + plural noun	四个	基数词后接复数名词，不说 four book	neutral	G6	Four children shared the cake.
+god	noun	believe in God	信仰上帝	专指一神教的上帝时首字母大写，泛指神时小写	neutral	G5	Many people believe in God.
+nor	conjunction	neither...nor...	既不……也不……	neither...nor... 连接并列成分，谓语遵循就近原则	neutral	G3	Neither Tom nor his sisters were at home.
+really	adverb	really + adjective	真的；非常	really 修饰形容词或副词，口语中也可单独回应	neutral	G7	The film is really moving.
+lay	verb	lay the table	摆放餐具	lay 作“放置”讲时过去式是 laid；lie 的过去式才是 lay	neutral	G3	Please lay the table for dinner.
+five	numeral	five + plural noun	五个	基数词 five 后接复数名词	neutral	G6	Five students joined the club.
+indeed	adverb	Indeed.	的确	indeed 用来肯定或加强语气，不是动词	neutral	G3	Indeed, the task was harder than expected.
+king	noun	the king	国王	指具体国王时常用 the king，称呼时首字母可大写	neutral	G3	The king listened to the old man.
+suddenly	adverb	suddenly + verb	突然	suddenly 修饰动词或整个句子，不修饰名词	neutral	G5	Suddenly, the lights went out.
+tree	noun	in the tree	在树上	外来物在树上用 in the tree，树本身长出的用 on the tree	neutral	G1	A cat climbed the tree and looked around.
+herself	pronoun	by herself	她独自	反身代词 herself 与主语 she 对应，不说 by she	neutral	G3	She finished the project by herself.
+thus	adverb	thus + clause	因此	thus 较正式，后接结果，不用于日常口语回答	neutral	G4	He saved enough money; thus he could buy the bike.
+pretty	adverb	pretty + adjective	相当；漂亮的	pretty 作副词意为“相当”，作形容词意为“漂亮”	neutral	G7	The test was pretty easy for us.
+son	noun	my son	我的儿子	son 指儿子，sun 指太阳，注意拼写	neutral	G1	Their son is in Grade Three.
+cannot	modal	cannot + base verb	不能	cannot 合写，后接动词原形；can not 分开多用于对比	neutral	G4	We cannot finish the work today.
+dead	adjective	be dead	死了	dead 是形容词表示状态，die 是动词，不说 He is died	neutral	G5	The old tree is dead.
+fellow	noun	a fellow student	同学；同伴	fellow 作定语意为同伴的，作名词意为同伴或家伙	neutral	G3	He shared notes with a fellow student.
+several	determiner	several + plural noun	几个	several 后接复数可数名词，谓语用复数	neutral	G6	Several books are missing from the shelf.
+beautiful	adjective	beautiful + noun	美丽的	beautiful 修饰人或事物，比较级用 more beautiful	neutral	G5	The garden looks beautiful in spring.
+blue	adjective	blue + noun	蓝色的	blue 作形容词或名词，作名词指蓝色	neutral	G5	The sky is clear and blue.
+death	noun	the death of	……的死	death 是名词，die 是动词，dead 是形容词	neutral	G5	The death of the old tree saddened the village.
+everything	pronoun	everything + singular verb	一切	everything 作主语时谓语用单数，不说 everything are ready	neutral	G5	Everything is ready for the trip.
+either	determiner	either...or...	要么……要么……	either...or... 连接并列成分，谓语遵循就近原则	neutral	G3	Either you or he has to go.
+strong	adjective	strong + noun	强壮的	strong 的比较级是 stronger，不说 more strong	neutral	G5	The strong wind blew all night.
+brother	noun	my brother	我的兄弟	brother 可指哥哥或弟弟，英语不区分长幼	neutral	G1	My brother is taller than me.
+cut	verb	cut down	砍倒；削减	cut 的过去式仍是 cut，不写 cutted	neutral	G2	They cut down the old tree.
+else	adverb	something else	别的；其他	else 放在不定代词或疑问词之后，不说 else something	neutral	G4	Do you need anything else?
+evening	noun	in the evening	在晚上	in the evening 泛指晚上，具体某天晚上用 on	neutral	G1	We take a walk in the evening.
+sun	noun	the sun	太阳	世界上独一无二的事物前加 the，不说 Sun rises	neutral	G1	The sun warms the garden in spring.
+whether	conjunction	whether or not	是否	whether 可接从句或 to do，介词后只能用 whether	neutral	G3	I wonder whether he will join us.
+wife	noun	his wife	他的妻子	wife 的复数是 wives，注意 f 变 v 加 es	neutral	G3	His wife teaches at a primary school.
+suppose	verb	be supposed to	应该	be supposed to 后接动词原形，表示按计划或规定应该	neutral	G1	We are supposed to hand in the form today.
+ten	numeral	ten + plural noun	十个	基数词 ten 后接复数名词	neutral	G6	Ten minutes is enough for a short break.
+glad	adjective	be glad to	高兴做某事	glad 后接 to do 或从句，不说 glad for do	neutral	G3	I am glad to meet you.
+women	noun	women + plural verb	女人们	women 是 woman 的复数，不说 womans	neutral	G6	The women are talking by the gate.
+age	noun	at the age of	在……岁时	at the age of 后接数词，不用 in the age of	neutral	G3	She learned to swim at the age of six.
+horse	noun	ride a horse	骑马	horse 可数，ride a horse 中不加 the	neutral	G2	He rides a horse on Sundays.
+lord	noun	the lord	领主；勋爵	lord 作称谓置于姓名前首字母大写，泛指领主时小写	neutral	G3	The lord lived in a stone castle.
+rose	noun	a red rose	一朵红玫瑰	rose 作名词是玫瑰，作动词是 rise 的过去式	neutral	G2	He gave her a red rose.
+war	noun	in the war	在战争中	war 指具体战争时加 the，泛指战争概念常不加冠词	neutral	G4	Many families moved away during the war.
+frank	adjective	to be frank	坦白说	Frank 作人名首字母大写；frank 作形容词意为坦率的	neutral	G3	To be frank, I do not agree with the plan.
+twenty	numeral	twenty + plural noun	二十	twenty 后接复数名词，注意 twenty 的拼写	neutral	G6	Twenty students joined the reading club.
+low	adjective	low + noun	低的	low 作形容词，lowly 多作副词表示“卑贱地”	neutral	G5	The chair is too low for the desk.
+nearly	adverb	nearly + number	几乎；差不多	nearly 表示接近，注意与 almost 的否定搭配	neutral	G3	Nearly half of the class finished early.
+six	numeral	six + plural noun	六个	基数词 six 后接复数名词	neutral	G6	Six eggs are in the box.
+spoke	verb	spoke to	对……说话	speak 的过去式是 spoke；作名词指轮辐，需看语境	neutral	G3	She spoke to the new student kindly.
+deep	adjective	deep + noun	深的	deep 形容深度，deeply 多用于抽象意义的“深深地”	neutral	G5	The lake is too deep for children.
+dog	noun	walk the dog	遛狗	walk the dog 表示遛狗，不说 go the dog	neutral	G1	He walks the dog every morning.
+real	adjective	real + noun	真实的	real 作形容词，really 作副词	neutral	G5	This is a real story from the village.
+baby	noun	a baby	婴儿	baby 可数，复数是 babies，注意 y 变 i	neutral	G1	The baby is sleeping quietly.
+bit	noun	a bit	一点儿	a bit 修饰形容词，a bit of 后接不可数名词	neutral	G2	I am a bit tired after the trip.
+itself	pronoun	by itself	它自己	反身代词 itself 指物，不与 themselves 混用	neutral	G3	The cat opened the door by itself.
+camp	noun	at the camp	在营地	camp 作名词指营地，go camping 用动名词	neutral	G2	We sang songs at the camp.
+top	noun	on top of	在……顶部	on top of 指表面之上，at the top of 指空间顶部	neutral	G2	The book is on top of the desk.
+uncle	noun	my uncle	我的叔叔；舅舅	uncle 可指叔伯姑舅，英语不细分	neutral	G1	My uncle lives near the river.
+except	preposition	except + noun	除……之外	except 后接排除对象，besides 表示包括在内	neutral	G5	Everyone came except Tom.
+eye	noun	in my eye	在我眼里	eye 可数，复数 eyes 表示双眼	neutral	G1	She has a bright look in her eye.
+feeling	noun	a feeling of	一种……的感觉	feeling 可数，表示整体感受时常用 feelings	neutral	G3	A feeling of joy filled the room.
+illustration	noun	an illustration of	一幅……插图	illustration 可数，指具体插图或例证	academic	G6	The book opens with an illustration of a leaf.
+window	noun	look out of the window	从窗户向外看	窗外用 out of the window，不用 through the window	neutral	G1	She looked out of the window at the rain.
+english	noun	in English	用英语	表示用某种语言用 in，不用 with	neutral	G3	Please answer the question in English.
+past	preposition	walk past	走过	past 作介词直接接宾语，不说 walk pass the shop	neutral	G3	We walk past the library every day.
+quickly	adverb	quickly + verb	快速地	quickly 修饰动词，quick 是形容词	neutral	G4	She quickly found the right page.
+guess	verb	guess what	猜猜看	guess 后接宾语从句或 what，口语中可单独使用	neutral	G3	Guess what happened at school today?
+arm	noun	arm in arm	臂挽臂	arm 可数，in one's arms 表示在某人怀里	neutral	G1	The two friends walked arm in arm.
+bright	adjective	bright + noun	明亮的；聪明的	bright 可指光线亮，也可指人聪明	neutral	G5	The room is bright in the morning.
+certainly	adverb	certainly + clause	当然；确实	certainly 多用于肯定回答，不用于否定猜测	neutral	G5	Certainly, I can help you with that.
+outside	preposition	outside the door	在门外	outside 作介词直接接名词，美式可加 of	neutral	G3	Someone is waiting outside the door.
+slowly	adverb	slowly + verb	缓慢地	slowly 修饰动词，slow 作形容词	neutral	G4	The old man walked slowly along the path.
+thinking	noun	critical thinking	批判性思维	thinking 作名词指思考，think 是动词	academic	G5	The teacher encourages critical thinking in class.
+ago	adverb	three days ago	三天前	ago 放在时间表达之后，与一般过去时连用	neutral	G3	We met three days ago.
+beyond	preposition	beyond the river	河那边；超出	beyond 作介词直接接宾语，不加 to	neutral	G3	The village lies beyond the river.
+none	pronoun	none of	一个也没有	none of 后接复数名词或代词，谓语可用单复数	neutral	G1	None of the answers are correct.
+eat	verb	eat breakfast	吃早餐	eat 后直接接三餐名称，不加 the	neutral	G2	I eat breakfast at seven.
+further	adjective	further study	进一步学习	further 作形容词指进一步的，far 的比较级可表距离	neutral	G3	She plans to go abroad for further study.
+mouth	noun	open your mouth	张开嘴	mouth 的复数是 mouths，注意 th 发音	neutral	G1	Open your mouth and say ah.
+necessary	adjective	it is necessary to	有必要做	necessary 后接 to do，不说 necessary for do	neutral	G4	It is necessary to check your answers.
+towards	preposition	towards the door	朝门	towards 与 toward 同义，英式更常用 towards	neutral	G3	He walked towards the door slowly.
+below	preposition	below zero	零度以下	below 表示位置或温度低于，under 强调正下方	neutral	G3	The temperature is below zero today.
+dinner	noun	have dinner	吃晚饭	三餐前不加冠词，have dinner 中不加 the	neutral	G2	We usually have dinner at six.
+hardly	adverb	hardly ever	几乎从不	hardly 表示否定“几乎不”，不是 hard 的副词	neutral	G3	He hardly ever watches television.
+living	noun	make a living	谋生	make a living 后接 by doing，表示靠……谋生	neutral	G3	She makes a living by teaching piano.
+sweet	adjective	sweet + noun	甜的	sweet 可指味道甜，也可指人温柔	neutral	G5	The soup tastes a little sweet.
+walk	verb	walk to school	步行去学校	walk 后接地点用 to，home 前不加 to	neutral	G1	We walk to school when it is fine.
+week	noun	last week	上周	last week 前不加介词，谓语用一般过去时	neutral	G3	Last week we visited a farm.
+afternoon	noun	in the afternoon	在下午	in the afternoon 泛指下午，具体某天下午用 on	neutral	G1	We have art in the afternoon.
+chief	adjective	chief + noun	主要的；首领	chief 作形容词指主要的，作名词指首领	neutral	G5	The chief reason is lack of time.
+church	noun	go to church	去教堂礼拜	go to church 指做礼拜不加 the，指去教堂建筑可加 the	neutral	G3	They go to church on Sunday mornings.
+easy	adjective	easy to do	容易做	easy 后接 to do，不说 easy doing	neutral	G1	This question is easy to answer.
+fast	adverb	fast + verb	快地	fast 形容词和副词同形，不说 fastly	neutral	G4	The train runs fast.
+fight	verb	fight for	为……而战	fight for 后接目标，fight against 后接对手	neutral	G4	They fought for better working conditions.
+minute	noun	in a minute	马上；一会儿	minute 可数，in a minute 表示很快	neutral	G2	The bus will arrive in a minute.
+summer	noun	in summer	在夏天	季节前用 in，不加 the	neutral	G1	We often swim in summer.
+beside	preposition	beside the window	在窗边	beside 表示在旁边，besides 表示除……之外	neutral	G3	She sat beside the window.
+cry	verb	cry for	哭着要；呼喊	cry for 表示哭着要某物，cry over 表示为……哭泣	neutral	G3	The baby cried for his mother.
+fall	verb	fall down	跌倒；落下	fall 的过去式是 fell，过去分词是 fallen	neutral	G2	Be careful not to fall down.
+send	verb	send for	派人去请	send for a doctor 表示派人请医生	neutral	G2	They sent for a doctor at once.
+straight	adverb	go straight	直走	straight 作副词不加 -ly，不说 go straightly	neutral	G4	Go straight and turn left at the corner.
+brown	adjective	brown + noun	棕色的	颜色词直接修饰名词，不加 color	neutral	G5	He wore a brown coat.
+fair	adjective	a fair race	公平的比赛	fair 可指公平或集市，注意语境	neutral	G3	The teacher made a fair rule for the game.
+gold	noun	a gold ring	一枚金戒指	gold 作定语指金制的，golden 指金色的	neutral	G2	She wore a gold ring.
+mine	pronoun	a friend of mine	我的一个朋友	mine 是名词性物主代词，后不加名词	neutral	G3	This seat is mine.
+neither	determiner	neither of	两者都不	neither of 后接复数名词，谓语常用单数	neutral	G3	Neither of the two answers is right.
+please	interjection	please + imperative	请	please 可放句首或句末，不改变祈使句结构	neutral	G7	Please close the window.
+self	noun	self-confidence	自信	self 作前缀表示自我，单用较少	neutral	G3	Self-confidence helps you speak in class.
+stone	noun	a stone bridge	一座石桥	stone 作定语指石制的，不用 stonen	neutral	G3	They crossed a stone bridge.
+thousand	numeral	two thousand	两千	thousand 前有具体数字时不加 s，加 of 时用 thousands of	neutral	G2	Two thousand people joined the event.
+winter	noun	in winter	在冬天	季节前用 in，不加 the	neutral	G1	The lake freezes in winter.
+bird	noun	a bird in the tree	树上的鸟	鸟在树上用 in the tree，不用 on the tree	neutral	G1	A bird is singing in the tree.
+hot	adjective	hot + noun	热的	hot 的比较级是 hotter，注意双写 t	neutral	G5	It is hot today.
+lot	noun	a lot of	许多	a lot of 后接可数复数或不可数名词	neutral	G3	A lot of students like the club.
+ship	noun	by ship	乘船	交通方式用 by + 交通工具单数，不加冠词	neutral	G2	They travelled to the island by ship.
+yourself	pronoun	by yourself	你自己；独自	反身代词 yourself 与主语 you 对应	neutral	G4	Can you finish it by yourself?
+aunt	noun	my aunt	我的姑妈；阿姨	aunt 可指姑姨舅母，英语不细分	neutral	G1	My aunt sends me a card every year.
+quick	adjective	a quick look	快速看一眼	quick 是形容词，quickly 是副词	neutral	G2	She took a quick look at the note.
+sister	noun	my sister	我的姐妹	sister 可指姐姐或妹妹，英语不区分长幼	neutral	G1	My sister plays the violin.
+broken	adjective	a broken window	一扇破窗户	broken 是形容词，表示破碎的	neutral	G3	The broken window was repaired yesterday.
+unless	conjunction	unless + clause	除非	unless 相当于 if...not，不与否定动词连用	neutral	G4	You will miss the bus unless you hurry.
+american	adjective	American English	美式英语	American 作形容词或指美国人，首字母大写	neutral	G4	He speaks American English clearly.
+box	noun	a box of	一盒	box 可数，复数是 boxes	neutral	G2	She bought a box of pencils.
+learned	verb	learned a lot	学到了很多	learned 是 learn 的过去式，也可作形容词表示博学的	neutral	G3	We learned a lot from the visit.
+library	noun	in the library	在图书馆	library 可数，注意与 bookshop 区分	neutral	G2	We read quietly in the library.
+pass	verb	pass by	经过	pass 是动词，表示传递或经过，不是 past	neutral	G2	I pass by the park on my way home.
+presently	adverb	presently + verb	目前；不久	presently 可指现在或不久，需看语境	neutral	G5	The manager will be back presently.
+sky	noun	in the sky	在天空中	sky 通常加 the，表示天空整体	neutral	G1	The moon is bright in the sky.
+act	verb	act as	担任；充当	act as 后接身份或角色	neutral	G3	She acted as the guide for the visitors.
+die	verb	die of	死于（疾病等）	die of 后接内因，die from 后接外因	neutral	G5	The old tree died of lack of water.
+england	noun	in England	在英格兰	England 是专有名词，首字母大写	neutral	G3	They live in England.
+ill	adjective	feel ill	感到不舒服	ill 作表语表示生病，sick 可作定语	neutral	G3	She felt ill after lunch.
+spring	noun	in spring	在春天	季节前用 in，不加 the	neutral	G2	The flowers open in spring.
+beginning	noun	at the beginning of	在……开始时	at the beginning of 后接时间或事件，不用 in	neutral	G5	We read a story at the beginning of class.
+clothes	noun	wear clothes	穿衣服	clothes 是复数名词，谓语用复数	neutral	G3	She wears warm clothes in winter.
+dr	noun	Dr + surname	博士；医生	Dr 后接姓氏，可指医生或博士	neutral	G3	Dr Li checked the patient carefully.
+nice	adjective	nice to meet you	很高兴见到你	初次见面用 nice to meet you，不说 nice meeting you	neutral	G2	Nice to meet you.
+north	noun	in the north of	在……北部	内部北部用 in the north of，境外用 to the north of	neutral	G3	The city is in the north of the province.
+pleasure	noun	with pleasure	乐意地	with pleasure 用于愉快答应请求	neutral	G3	I will help you with pleasure.
+chair	noun	on the chair	在椅子上	chair 可数，on the chair 指放在椅面	neutral	G1	The bag is on the chair.
+easily	adverb	easily + verb	容易地	easily 修饰动词，easy 是形容词	neutral	G4	She easily passed the test.
+reading	noun	reading room	阅览室	reading 作名词或动名词，reading room 是固定搭配	neutral	G3	We studied in the reading room.
+sit	verb	sit down	坐下	sit 的过去式是 sat，不写 sitted	neutral	G2	Please sit down and wait.
+sudden	adjective	all of a sudden	突然	all of a sudden 是固定短语，不说 all of sudden	neutral	G3	All of a sudden, it began to rain.
+whatever	pronoun	whatever + clause	无论什么	whatever 引导让步或名词性从句，相当于 anything that	neutral	G4	Whatever you decide, I will support you.
+wonderful	adjective	wonderful + noun	精彩的；极好的	wonderful 是形容词，wonderfully 是副词	neutral	G5	We had a wonderful time at the museum.
+christmas	noun	at Christmas	在圣诞节	节日用 at Christmas，具体当天用 on Christmas Day	neutral	G4	The family gets together at Christmas.
+class	noun	in class	在课堂上	in class 指上课时，in the class 指班级里	neutral	G3	Please speak English in class.
+decided	verb	decided to	决定做	decide 的过去式是 decided，后接 to do	neutral	G3	She decided to join the reading club.
+hill	noun	on the hill	在山上	hill 指小山，on the hill 指在坡面	neutral	G2	They flew a kite on the hill.
+important	adjective	it is important to	做……很重要	important 后接 to do，不说 important for do	neutral	G2	It is important to review every day.
+indian	adjective	Indian food	印度食物	Indian 首字母大写，可指印度人或印度人的	neutral	G3	We tried Indian food last night.
+inside	preposition	inside the room	在房间里面	inside 作介词直接接宾语，不加 in	neutral	G3	It is warm inside the room.
+instant	adjective	in an instant	瞬间	in an instant 是固定短语，表示立刻	neutral	G3	The cat disappeared in an instant.
+london	noun	in London	在伦敦	London 是专有名词，首字母大写	neutral	G3	My cousin studies in London.
+besides	preposition	besides + noun	除……之外（还有）	besides 表示包括，except 表示排除	neutral	G5	Besides English, she speaks French.
+french	noun	French + noun	法国的；法语的	French 首字母大写，指语言时不可数	neutral	G5	She is learning French.
+hall	noun	in the hall	在大厅	hall 可数，in the hall 指在室内大厅	neutral	G2	The meeting will be held in the hall.
+plain	noun	plain + noun	平原；朴素的	plain 作名词指平原，作形容词指朴素的	neutral	G5	The river runs across the plain.
+sorry	adjective	be sorry for	为……感到抱歉	sorry 后接 for 或 about，不说 sorry to sth	neutral	G1	I am sorry for being late.
+south	noun	in the south of	在……南部	内部南部用 in the south of，境外用 to the south of	neutral	G3	The village is in the south of the county.
+spot	noun	on the spot	当场；现场	on the spot 是固定短语，表示立刻或现场	neutral	G2	The teacher answered the question on the spot.
+tired	adjective	be tired of	厌烦	be tired of 表示厌倦，be tired from 表示因……累	neutral	G1	I am tired of waiting.
+tone	noun	in a tone of	以……语气	tone 可数，in a ... tone 表示用某种语气	neutral	G3	She spoke in a gentle tone.
+visit	verb	visit + place	参观某地	visit 是及物动词，不接 to	neutral	G2	We visited the science museum.
+yellow	adjective	yellow + noun	黄色的	颜色词直接修饰名词，不加 color	neutral	G5	She picked a yellow flower.
+ah	interjection	Ah, I see.	啊，我明白了	ah 独立成句，表示恍然或惊讶	neutral	G3	Ah, I see what you mean.
+charge	verb	charge for	收取……费用	charge sb for sth 表示向某人收取某物费用	neutral	G3	They charge ten yuan for the repair.
+enemy	noun	a former enemy	从前的敌人	enemy 可数，复数是 enemies；make enemies 表示树敌	neutral	G3	The two friends talked about a former enemy.
+future	noun	in the future	在未来	in the future 指将来，in future 英式指从今以后	neutral	G3	I hope to visit the island in the future.
+gentleman	noun	a gentleman	一位绅士	gentleman 的复数是 gentlemen	neutral	G4	A gentleman offered to carry the bag.
+grass	noun	on the grass	在草地上	grass 通常不可数，不说 on the grasses	neutral	G1	The children sat on the grass.
+news	noun	a piece of news	一条新闻	news 不可数，不说 a news 或 two news	neutral	G3	She shared a piece of news with us.
+seven	numeral	seven + plural noun	七个	基数词 seven 后接复数名词	neutral	G6	Seven students passed the test.
+sharp	adjective	sharp + noun	锋利的；敏锐的	sharp 可指刀刃锋利或感官敏锐	neutral	G5	The knife is sharp enough to cut bread.
+simple	adjective	simple + noun	简单的	simple 的比较级是 simpler，不说 more simple	neutral	G5	The task looks simple at first.
+step	noun	step by step	一步一步地	step by step 是固定短语，作状语	neutral	G3	Learn the words step by step.
+surprise	noun	to one's surprise	令某人惊讶的是	to one's surprise 用所有格，不用 to one surprise	neutral	G4	To our surprise, the old map proved useful.
+west	noun	in the west of	在……西部	内部西部用 in the west of，境外用 to the west of	neutral	G3	The town is in the west of the province.
+colonel	noun	Colonel + surname	上校	colonel 拼写与读音不对应，注意读作 /ˈkɜːnl/	neutral	G3	Colonel Smith led the parade.
+desire	noun	a desire to	做……的愿望	desire 后接 to do 或 for sth，不说 desire doing	neutral	G3	She had a desire to learn another language.
+eight	numeral	eight + plural noun	八个	基数词 eight 后接复数名词	neutral	G6	Eight books fit on the shelf.
+gun	noun	a toy gun	一把玩具枪	gun 可数，注意与 water gun 等复合词搭配	neutral	G4	The boy played with a toy gun.
+joy	noun	with joy	高兴地	joy 多不可数，表示具体乐事时可数	neutral	G3	The children jumped with joy.
+laugh	verb	laugh at	嘲笑；因……笑	laugh at 表示嘲笑，laugh with 表示与某人一起笑	neutral	G2	Do not laugh at others by mistake.
+milk	noun	a glass of milk	一杯牛奶	milk 不可数，计量用 a glass of 等	neutral	G2	She drinks a glass of milk every morning.
+third	numeral	the third + noun	第三个	序数词前通常加 the，third 表示第三	neutral	G5	The third question is harder.
+art	noun	art class	美术课	art 指艺术时不可数，art class 前通常不加 the	neutral	G3	We painted leaves in art class.
+battle	noun	win a battle	赢得一场战斗	battle 可数，常与 win/lose 搭配	neutral	G4	The team won an important battle in the game.
+bound	adjective	be bound to	一定会	be bound to 后接动词原形，表示必然	neutral	G3	Hard work is bound to help.
+carefully	adverb	carefully + verb	仔细地	carefully 修饰动词，careful 是形容词	neutral	G5	Please read the instructions carefully.
+figure	noun	a figure of	一个……的形象	figure 可指人物、数字或图形，需看语境	neutral	G3	The figure on the wall is a simple circle.
+lake	noun	by the lake	在湖边	lake 可数，by the lake 指湖边	neutral	G2	We had a picnic by the lake.
+move	verb	move to	搬到；移动到	move to 后接地点，move in 表示搬入	neutral	G2	They will move to a new house next month.
+music	noun	listen to music	听音乐	music 不可数，不说 listen to a music	neutral	G2	He likes to listen to music before bed.
+picture	noun	draw a picture	画画	picture 可数，draw a picture of 表示画……的图	neutral	G2	She drew a picture of her family.
+rich	adjective	rich in	富含……的	rich in 后接营养或资源，不接 with	neutral	G2	This fruit is rich in vitamin C.
+secret	noun	keep a secret	保守秘密	secret 作名词可数，keep a secret 不加 the	neutral	G3	Can you keep a secret?
+usual	adjective	as usual	照常	as usual 是固定短语，usual 前不加 the	neutral	G3	As usual, he arrived early.
+begin	verb	begin with	从……开始	begin 后接 to do 或 doing，begin with 表示以……开始	neutral	G2	The lesson will begin with a short review.
+edge	noun	at the edge of	在……边缘	at the edge of 后接具体事物，不用 in	neutral	G2	A small boat stayed at the edge of the lake.
+grow	verb	grow into	长成；成长为	grow 的过去式是 grew，过去分词是 grown	neutral	G2	The small plant grew into a strong tree.
+immediately	adverb	immediately + verb	立刻	immediately 修饰动词或句子，不修饰名词	academic	G6	She immediately answered the question.
+information	noun	a piece of information	一条信息	information 不可数，不说 an information	academic	G6	Here is a piece of information you need.
+middle	noun	in the middle of	在……中间	in the middle of 指空间或过程中央	neutral	G3	A desk stands in the middle of the room.
+pleasant	adjective	pleasant + noun	令人愉快的	pleasant 修饰事物，pleased 修饰人的感受	neutral	G5	We had a pleasant walk in the park.
+silent	adjective	keep silent	保持安静	silent 是形容词，silently 是副词	neutral	G3	Please keep silent during the reading time.
+train	noun	by train	乘火车	交通方式用 by + 交通工具单数，不加冠词	neutral	G1	They travelled to the city by train.
+usually	adverb	usually + verb	通常	usually 位于实义动词前、be 动词后	neutral	G4	She usually walks to school.
+ahead	adverb	ahead of	在……前面；领先	ahead of 是固定搭配，后接宾语	neutral	G3	The guide walked ahead of the group.
+catch	verb	catch up with	赶上	catch 的过去式是 caught，catch up with 后接人或事物	neutral	G3	Hurry, or you will not catch up with them.
+note	noun	take notes	记笔记	note 可数，take notes 用复数	neutral	G1	Please take notes during the talk.
+notice	verb	notice that	注意到	notice 后接 that 从句或宾语，不接 to do	neutral	G3	I noticed that the door was open.
+rock	noun	a big rock	一块大石头	rock 可数，指石头；也可作不可数名词指岩石	neutral	G2	The child sat on a big rock.
+single	adjective	a single + noun	一个	single 强调只有一个，后接单数名词	neutral	G5	She did not make a single mistake.
+sunday	noun	on Sunday	在星期日	星期几前用 on，专有名词首字母大写	neutral	G2	We visit our grandparents on Sunday.
+tall	adjective	tall + noun	高的	tall 多形容人、树或建筑，high 多形容位置	neutral	G5	The tall boy helped reach the book.
+write	verb	write to	给……写信	write to sb 表示给某人写信，write down 表示写下	neutral	G1	She writes to her friend every month.
+breath	noun	take a deep breath	深呼吸	breath 是名词，breathe 是动词	neutral	G3	Take a deep breath before you speak.
+electronic	adjective	electronic + noun	电子的	electronic 是形容词，electricity 是名词	neutral	G5	The electronic clock needs a new battery.
+fish	noun	a fish	一条鱼	fish 作鱼肉时不可数，作活鱼时复数可用 fish	neutral	G1	We saw a fish jump out of the water.
+heaven	noun	in heaven	在天堂；在天上	heaven 作宗教或文学用语，通常不加 the	neutral	G3	The old song speaks of peace in heaven.
+neck	noun	around the neck	围着脖子	neck 可数，around one's neck 表示围绕颈部	neutral	G2	She wore a scarf around her neck.
+pocket	noun	in the pocket	在口袋里	pocket 可数，in one's pocket 不加 the	neutral	G1	He put the key in his pocket.
+tea	noun	a cup of tea	一杯茶	tea 通常不可数，计量用 a cup of	neutral	G2	Would you like a cup of tea?
+training	noun	training course	培训课程	training 作名词指训练，常作定语	neutral	G4	She joined a training course for new teachers.
+car	noun	by car	乘汽车	by car 不加冠词，in the car 指在车内	neutral	G1	They went to the seaside by car.
+dry	adjective	dry + noun	干的	dry 的比较级是 drier，注意 y 变 i	neutral	G5	The towel is dry now.
+glass	noun	a glass of	一杯	glass 指玻璃杯可数，指玻璃材料时不可数	neutral	G2	Please bring me a glass of water.
+hat	noun	wear a hat	戴帽子	英语中帽子用 wear，不用 put on a hat 表示状态	neutral	G2	He wears a hat in strong sunlight.
+hole	noun	a hole in	一个洞	hole 可数，in the wall 表示墙上有个洞	neutral	G2	There is a small hole in the wall.
+latter	adjective	the latter	后者	the latter 指两者中的后者，与 the former 相对	academic	G3	Of the two plans, the latter seems simpler.
+lie	verb	lie down	躺下	lie 表示躺时过去式是 lay，表示撒谎时过去式是 lied	neutral	G3	She felt tired and decided to lie down.
+object	noun	a small object	一件小物件	object 可数，作动词时重音在后表示反对	neutral	G3	The museum showed a small stone object.
+officer	noun	a police officer	一名警察	officer 可指军官或警官，police officer 更常用	neutral	G3	A police officer helped the child cross the road.
+page	noun	on page ten	第十页	页码表达用 on page + 数字，不加 the	neutral	G3	Open your book on page ten.
+song	noun	sing a song	唱一首歌	song 可数，sing a song 不加 the	neutral	G2	The class sang a song together.
+touch	verb	touch + noun	触摸	touch 是及物动词，不接 to，keep in touch 表示保持联系	neutral	G5	Please do not touch the paintings.
+appearance	noun	in appearance	在外表上	appearance 指外观时不可数，指出现时可数	neutral	G5	In appearance, the two stones look alike.
+cross	verb	cross the road	过马路	cross 是动词，across 是介词，不说 cross across	neutral	G3	Look both ways before you cross the road.
+darkness	noun	in the darkness	在黑暗中	darkness 不可数，in the darkness 不加 the	neutral	G5	The stars shone in the darkness.
+expression	noun	an expression of	一种……的表情	expression 可数，指表情或表达方式	neutral	G6	Her face wore an expression of calm.
+impossible	adjective	impossible to	不可能做	impossible 后接 to do，不用 impossible doing	neutral	G6	It is impossible to finish the work in an hour.
+journey	noun	on a journey	在旅途中	journey 可数，on a journey 表示在旅行中	neutral	G3	They met a kind family on a journey.
+nurse	noun	a nurse	一名护士	nurse 可数，复数是 nurses	neutral	G2	A nurse took the child's temperature.
+particular	adjective	in particular	尤其；特别	in particular 是固定短语，后接被强调内容	academic	G5	I like fruit, in particular apples.
+peace	noun	in peace	平静地；和平地	peace 不可数，in peace 不加 the	neutral	G3	They lived in peace by the sea.
+pleased	adjective	be pleased with	对……满意	pleased 修饰人的感受，pleasant 修饰事物	neutral	G3	The teacher was pleased with our work.
+remain	verb	remain silent	保持沉默	remain 作系动词后接形容词，不用 remain to be silent	neutral	G3	He chose to remain silent.
+reply	verb	reply to	回复	reply 是不及物动词，接对象要用 reply to	neutral	G3	Please reply to this message before Friday.
+sand	noun	on the sand	在沙滩上	sand 通常不可数，复数 sands 指大片沙地	neutral	G2	The children played on the sand.
+shoulder	noun	on one's shoulder	在某人肩上	shoulder 可数，on one's shoulder 不加 the	neutral	G2	The bird sat on his shoulder.
+shut	verb	shut the door	关门	shut 的过去式仍是 shut，不写 shutted	neutral	G3	Please shut the door quietly.
+simply	adverb	simply + verb	简单地；只是	simply 修饰动词或整个句子，simple 是形容词	neutral	G4	She simply forgot to bring her book.
+working	adjective	working day	工作日	working 作形容词指工作的，也可作动名词	neutral	G3	Monday is a busy working day for us.
+worse	adjective	worse than	比……更差	worse 是 bad 的比较级，不与 more 连用	neutral	G3	The weather today is worse than yesterday.
+animal	noun	a wild animal	一只野生动物	animal 可数，an animal 不用 a	neutral	G3	A wild animal appeared near the field.
+ball	noun	play ball	打球；玩球	play ball 中 ball 不加冠词，play with a ball 指玩球	neutral	G1	The children went out to play ball.
+breakfast	noun	have breakfast	吃早餐	三餐前不加冠词，have breakfast 不加 the	neutral	G2	We have breakfast together at seven.
+cloth	noun	a piece of cloth	一块布	cloth 指布料时不可数，指抹布时可数	neutral	G3	She wiped the table with a piece of cloth.
+crowd	noun	a crowd of	一群	crowd 可数，a crowd of 后接复数名词	neutral	G3	A crowd of people waited at the gate.
+dress	noun	a red dress	一条红裙子	dress 作连衣裙可数，作衣服统称不可数	neutral	G1	She wore a red dress to the party.
+effort	noun	make an effort	努力	effort 可数，make an effort to do 表示努力做	neutral	G3	Please make an effort to arrive on time.
+exactly	adverb	exactly + adjective	恰好；完全	exactly 修饰形容词或动词，也可表示同意	neutral	G7	The box is exactly the right size.
+foundation	noun	the foundation of	……的基础	foundation 指基础可数，指基金会可数	neutral	G5	Reading is the foundation of learning.
+hurt	verb	hurt oneself	伤到自己	hurt 的过去式仍是 hurt，不写 hurted	neutral	G3	Be careful not to hurt yourself.
+nobody	pronoun	nobody + singular verb	没有人	nobody 作主语谓语用单数，不说 nobody are	neutral	G4	Nobody knows the answer.
+pain	noun	a pain in	……疼痛	pain 可数或不可数，in the leg 表示疼痛部位	neutral	G3	She felt a pain in her knee.
+pale	adjective	pale + noun	苍白的	pale 可形容脸色或颜色浅，比较级 paler	neutral	G5	He looked pale after the long ride.
+path	noun	along the path	沿着小路	path 可数，along the path 表示沿路	neutral	G3	We walked along the path to the lake.
+quietly	adverb	quietly + verb	安静地	quietly 修饰动词，quiet 是形容词	neutral	G4	The students read quietly in class.
+scarcely	adverb	scarcely + verb	几乎不；刚……就	scarcely 表示否定“几乎不”，常与 when 连用	neutral	G4	He had scarcely arrived when the bell rang.
+sick	adjective	be sick	生病；恶心	sick 可作表语或定语，ill 多作表语	neutral	G3	She stayed home because she felt sick.
+various	adjective	various + plural noun	各种各样的	various 后接复数名词，不说 various of	neutral	G6	Various books are on the display table.
+action	noun	take action	采取行动	action 作行为可数，take action 不加 the	neutral	G3	We must take action to protect the trees.
+beauty	noun	the beauty of	……的美	beauty 指美通常不可数，指美人或美物可数	neutral	G3	We enjoyed the beauty of the lake.
+break	verb	break down	出故障；分解	break 的过去式是 broke，过去分词是 broken	neutral	G3	The old bike broke down on the way.
+cabin	noun	a small cabin	一间小木屋	cabin 可数，常指小木屋或船舱	neutral	G3	They stayed in a small cabin near the forest.
+difficult	adjective	difficult to	难以……	difficult 后接 to do，不说 difficult doing	neutral	G5	The question is difficult to answer.
+fifty	numeral	fifty + plural noun	五十	fifty 后接复数名词，注意 y 变 ie 加 ty 的拼写	neutral	G6	Fifty students joined the clean-up.
+generally	adverb	generally speaking	一般来说	generally speaking 是独立短语，修饰整句	academic	G5	Generally speaking, the plan works well.
+teacher	noun	a teacher of	一位……老师	teacher 可数，a teacher of 后接学科或学生	neutral	G1	She is a teacher of English.
+terrible	adjective	terrible + noun	可怕的；糟糕的	terrible 是形容词，terribly 是副词	neutral	G5	We heard terrible news about the storm.
+thick	adjective	thick + noun	厚的；浓的	thick 可形容厚度或液体浓度	neutral	G5	The walls are thick and warm.
+wise	adjective	wise + noun	明智的	wise 的比较级是 wiser，注意与 wisely 区分	neutral	G5	It was a wise choice to save the money.
+anxious	adjective	anxious about	为……担心	anxious about 表示对某事担忧，anxious to do 表示渴望	neutral	G4	She felt anxious about the exam.
+beneath	preposition	beneath the tree	在树下	beneath 比 under 正式，多用于书面语	neutral	G3	They rested beneath the tree.
+coat	noun	put on a coat	穿上外套	coat 可数，put on 表示穿的动作	neutral	G1	Put on a coat before you go out.
+conversation	noun	have a conversation	谈话	conversation 可数，have a conversation with 表示与某人交谈	neutral	G6	We had a short conversation after class.
+court	noun	in the court	在球场；在法庭	court 可指球场或法庭，需看语境	neutral	G3	The boys played ball in the court.
+entirely	adverb	entirely + adjective	完全地	entirely 修饰形容词或动词，不修饰名词	academic	G7	The plan is entirely different from before.
+golden	adjective	golden + noun	金色的；黄金般的	golden 多作比喻或颜色，gold 指金制的	neutral	G5	The field turned golden in autumn.
+kill	verb	kill time	消磨时间	kill 是及物动词，kill time 为固定搭配	neutral	G5	He read a magazine to kill time.
+mountain	noun	climb a mountain	爬山	mountain 可数，climb a mountain 不加 the	neutral	G2	They plan to climb a mountain this summer.
+race	noun	win a race	赢得比赛	race 可数，指赛跑或竞争	neutral	G2	She won a race at the sports meeting.
+tail	noun	a tail of	一条……尾巴	tail 可数，注意与 tale 区分拼写	neutral	G2	The dog wagged a tail of curly hair.
+thirty	numeral	thirty + plural noun	三十	thirty 后接复数名词	neutral	G6	Thirty pupils joined the choir.
+bank	noun	on the bank of	在……岸上	bank 可指河岸或银行，需看语境	neutral	G2	We sat on the bank of the river.
+bread	noun	a piece of bread	一片面包	bread 不可数，计量用 a piece of	neutral	G2	She ate a piece of bread for breakfast.
+presence	noun	in the presence of	在……面前	presence 不可数，in the presence of 是固定搭配	formal	G5	He spoke calmly in the presence of the class.
+promise	verb	promise to	承诺做	promise 后接 to do 或 that 从句	neutral	G4	I promise to return the book tomorrow.
+rain	noun	heavy rain	大雨	rain 不可数，修饰用 heavy，不用 big	neutral	G3	Heavy rain stopped the game.
+remarked	verb	remarked that	评论说	remark 后接 that 从句或 on sth	formal	G4	She remarked that the garden looked fresh.
+rough	adjective	rough + noun	粗糙的；粗略的	rough 可指表面粗糙或估算粗略	neutral	G5	The path is rough and hard to walk.
+serious	adjective	serious + noun	严重的；认真的	serious 是形容词，seriously 是副词	neutral	G5	We should take the warning seriously.
+silver	noun	silver + noun	银制的；银色的	silver 作定语指银制的，silvery 指银色的	neutral	G5	She keeps her keys on a silver ring.
+speech	noun	give a speech	发表演讲	speech 可数，give a speech 不加 the	neutral	G3	He gave a short speech at the meeting.
+supper	noun	have supper	吃晚饭	supper 不可数，三餐前不加冠词	neutral	G2	We usually have supper at seven.
+surely	adverb	surely + clause	想必；确实	surely 表示推断或强调，不用于否定猜测	neutral	G4	Surely you can find a better way.
+surprised	adjective	be surprised at	对……感到惊讶	surprised 修饰人，surprising 修饰事物	neutral	G5	We were surprised at the news.
+asleep	adjective	fall asleep	睡着	asleep 是表语形容词，不说 He is asleeping	neutral	G3	The baby fell asleep in the car.
+bottom	noun	at the bottom of	在……底部	at the bottom of 指底部位置，不用 in	neutral	G3	The key is at the bottom of the bag.
+brave	adjective	brave + noun	勇敢的	brave 是形容词，bravely 是副词	neutral	G5	The brave boy helped the lost child.
+clean	verb	clean up	打扫干净	clean 可作动词或形容词，clean up 表示清理	neutral	G1	Please clean up the desk before you leave.
+delight	noun	with delight	高兴地	delight 多不可数，with delight 作状语	neutral	G3	The children clapped with delight.
+everybody	pronoun	everybody + singular verb	每个人	everybody 作主语谓语用单数，不说 everybody are	neutral	G5	Everybody is ready for the trip.
+german	noun	learn German	学习德语	German 指语言或德国人时首字母必须大写	neutral	G3	She is learning German at school.
+group	noun	a group of	一群	group 可数，a group of 后接复数名词	neutral	G3	A group of students visited the museum.
+meeting	noun	at the meeting	在会上	meeting 可数，at the meeting 指会议现场	neutral	G3	He spoke at the meeting.
+opportunity	noun	an opportunity to	做……的机会	opportunity 可数，后接 to do 或 for sth	neutral	G6	This is an opportunity to learn new skills.
+plenty	pronoun	plenty of	许多；足够的	plenty of 后接可数和不可数名词，谓语随名词变化	neutral	G3	There is plenty of water in the bottle.
+proper	adjective	proper + noun	合适的；恰当的	proper 是形容词，properly 是副词	neutral	G5	Wear proper shoes for the walk.
+sign	noun	a sign of	……的迹象	sign 可数，a sign of 表示迹象或标牌	neutral	G2	Dark clouds are a sign of rain.
+society	noun	in society	在社会中	society 指社会时通常不加 the	academic	G3	Reading plays an important role in society.
+somewhat	adverb	somewhat + adjective	有点；稍微	somewhat 修饰形容词或动词，比 a little 正式	formal	G7	The result was somewhat better than expected.
+tiny	adjective	tiny + noun	极小的	tiny 是形容词，比较级 tinier	neutral	G5	A tiny bird landed on the wire.
+twelve	numeral	twelve + plural noun	十二	基数词 twelve 后接复数名词	neutral	G6	Twelve months make a year.
+weather	noun	the weather	天气	weather 通常不可数，不说 a weather	neutral	G1	The weather is fine today.
+angry	adjective	angry with	生……的气	angry with sb 表示对人生气，angry at sth 表示对事生气	neutral	G1	She was angry with herself for being late.
+attempt	noun	make an attempt	尝试	attempt 可数，make an attempt to do 表示尝试做	formal	G3	He made an attempt to fix the chair.
+blow	verb	blow out	吹灭；吹出	blow 的过去式是 blew，过去分词是 blown	neutral	G3	Please blow out the candles.
+building	noun	a tall building	一栋高楼	building 可数，指建筑物或楼房	neutral	G4	A tall building stands near the station.
+condition	noun	in good condition	状况良好	condition 可数，in ... condition 表示状态	academic	G5	The old bike is still in good condition.
+dream	noun	a dream of	……的梦	dream 可数，a dream of 表示关于……的梦	neutral	G2	She had a dream of flying over the sea.
+government	noun	the government	政府	government 作机构时常用 the government，谓语可用单复数	academic	G5	The government built a new library.
+interesting	adjective	interesting + noun	有趣的	interesting 修饰事物，interested 修饰人	neutral	G5	We visited an interesting museum.
+merely	adverb	merely + verb	仅仅	merely 修饰动词或句子，比 only 正式	formal	G4	He merely smiled and said nothing.
+noise	noun	make a noise	发出声音；制造噪音	noise 可数或不可数，make a noise 为固定搭配	neutral	G2	Try not to make a noise in the library.
+search	verb	search for	寻找	search 是及物动词，search for 表示寻找某物	neutral	G3	They searched for the lost key.
+seat	noun	take a seat	坐下	seat 可数，take a seat 表示请坐	neutral	G2	Please take a seat by the window.
+special	adjective	special + noun	特别的	special 是形容词，specially 是副词	neutral	G5	We prepared a special dinner for her.
+store	noun	in the store	在商店里	store 可数，in the store 指在店内	neutral	G2	They bought the book in the store.
+bent	adjective	be bent on	一心想要	bent 是 bend 的过去式，be bent on 表示决心做	neutral	G3	He was bent on finishing the model.
+command	noun	under one's command	由……指挥	command 作名词指命令或指挥，作动词指命令	formal	G3	The team worked under her command.
+determined	adjective	be determined to	决心做	determined 后接 to do，不说 determined doing	neutral	G5	She was determined to improve her handwriting.
+dozen	numeral	a dozen of	一打	dozen 前有具体数字时不加 s，复数 dozens of 表示许多	neutral	G2	She bought a dozen of fresh eggs.
+drawing	noun	a drawing of	一幅……的画	drawing 可数，a drawing of 表示画某物	neutral	G3	The child made a drawing of a cat.
+drink	verb	drink water	喝水	drink 的过去式是 drank，过去分词是 drunk	neutral	G1	Remember to drink water during exercise.
+farm	noun	on the farm	在农场	farm 可数，on the farm 不加 the	neutral	G1	They grew vegetables on the farm.
+fly	verb	fly a kite	放风筝	fly 的过去式是 flew，fly a kite 不加 the	neutral	G2	We fly a kite in the park on windy days.
+glance	verb	glance at	瞥一眼	glance at 后接对象，表示快速看一下	neutral	G3	She glanced at the clock and hurried out.
+moon	noun	the moon	月亮	世界上独一无二的事物前加 the	neutral	G1	The moon is full tonight.
+moral	adjective	moral + noun	道德的	moral 作形容词指道德的，作名词指寓意	academic	G5	The story has a clear moral lesson.
+sing	verb	sing a song	唱歌	sing 的过去式是 sang，过去分词是 sung	neutral	G2	They sing a song at the start of class.
+stick	noun	a stick	一根棍子	stick 可数，作动词意为粘贴，过去式 stuck	neutral	G2	He used a stick to draw in the sand.
+system	noun	a system of	一套……系统	system 可数，a system of 后接复数名词	academic	G3	The school has a system of weekly reviews.
+trail	noun	on the trail	在小路上	trail 可数，on the trail 指沿小路	neutral	G2	We saw small prints on the trail.
+writing	noun	in writing	以书面形式	writing 指写作时不可数，指作品时可数	academic	G3	Please confirm the plan in writing.
+afterwards	adverb	afterwards + clause	之后	afterwards 是副词，不作介词，后不直接接名词	neutral	G6	We had lunch and went for a walk afterwards.
+appear	verb	appear to	似乎；出现	appear 作系动词后接形容词，appear to do 表示似乎	neutral	G3	She appears to know the answer.
+curious	adjective	curious about	对……好奇	curious about 表示对某事好奇，curious to do 表示渴望知道	neutral	G5	The children are curious about the stars.
+ear	noun	in one's ear	在耳边	ear 可数，in one's ear 不加 the	neutral	G1	He whispered a joke in my ear.
+evidently	adverb	evidently + clause	显然	evidently 修饰整句，表示根据迹象判断	formal	G5	He was evidently tired after the journey.
+evil	adjective	evil + noun	邪恶的	evil 作形容词或名词，注意语境庄重	neutral	G5	The story warns against evil deeds.
+excitement	noun	with excitement	兴奋地	excitement 通常不可数，with excitement 作状语	neutral	G5	The students shouted with excitement.
+fairy	noun	a fairy tale	童话故事	fairy 可数，fairy tale 是固定搭配	neutral	G3	Grandma told us a fairy tale.
+frightened	adjective	be frightened of	害怕	frightened 修饰人，frightening 修饰事物	neutral	G5	The little girl was frightened of the dark.
+fun	noun	have fun	玩得开心	fun 不可数，不说 have a fun	neutral	G3	We had fun at the beach.
+gate	noun	at the gate	在门口	gate 可数，at the gate 指在入口处	neutral	G2	My father waited at the gate.
+mark	noun	a mark on	……上的痕迹	mark 可数，a mark on 表示表面痕迹	neutral	G3	There is a mark on the wall.
+nose	noun	on one's nose	在鼻子上	nose 可数，on one's nose 不加 the	neutral	G1	He put a little paint on his nose.
+ourselves	pronoun	by ourselves	我们自己	反身代词 ourselves 与主语 we 对应	neutral	G5	We built the model by ourselves.
+pair	noun	a pair of	一双；一副	pair 可数，a pair of 后接复数名词	neutral	G2	She bought a pair of shoes.
+perfectly	adverb	perfectly + adjective	完全地；完美地	perfectly 修饰形容词或动词，perfect 是形容词	neutral	G7	The plan fits perfectly with our needs.
+scene	noun	at the scene	在现场	scene 可数，at the scene 指现场	neutral	G3	The police arrived at the scene quickly.
+skin	noun	on the skin	在皮肤上	skin 可指皮肤时不可数，指外皮时可数	neutral	G2	The cream left a cool feel on the skin.
+smoke	noun	a cloud of smoke	一团烟雾	smoke 多不可数，cloud of smoke 表示数量	neutral	G4	A cloud of smoke rose from the fire.
+success	noun	a great success	巨大的成功	success 指成功时不可数，指成功的事时可数	neutral	G3	The school play was a great success.
+america	noun	in America	在美洲；在美国	America 首字母大写，注意与 American 区分	neutral	G3	They travelled across America by train.
+buy	verb	buy for	给……买	buy sb sth 或 buy sth for sb	neutral	G3	She bought a gift for her friend.
+childhood	noun	in childhood	在童年	childhood 通常不可数，in childhood 不加 the	neutral	G5	He learned to swim in childhood.
+difficulty	noun	have difficulty in	做……有困难	have difficulty in doing 或 have difficulty with sth	neutral	G5	She had difficulty in solving the problem.
+fancy	adjective	fancy + noun	精致的；花哨的	fancy 作形容词指精致的，作动词指想要	neutral	G5	They stayed in a fancy hotel by the sea.
+gray	adjective	gray + noun	灰色的	gray 是美式拼写，英式写作 grey	neutral	G5	He wore a gray sweater.
+guard	noun	a guard at	一名……警卫	guard 可数，a guard at 表示某处警卫	neutral	G3	A guard at the gate checked our tickets.
+loud	adjective	loud + noun	响亮的	loud 是形容词，loudly 是副词	neutral	G5	We heard a loud knock at the door.
+machine	noun	a machine for	一台……机器	machine 可数，a machine for doing 表示用途	neutral	G3	The factory bought a machine for cutting wood.
+perfect	adjective	perfect + noun	完美的	perfect 本身已含“完全”，一般不与 very 连用	neutral	G5	The weather is perfect for a picnic.
+proud	adjective	be proud of	为……骄傲	proud of 后接人或事物，proud to do 表示自豪做	neutral	G3	Her parents are proud of her progress.
+sad	adjective	sad + noun	悲伤的	sad 的比较级是 sadder，注意双写 d	neutral	G5	The ending of the story made us sad.
+speed	noun	at a speed of	以……速度	at a speed of 后接具体速度	neutral	G3	The train runs at a speed of two hundred kilometres an hour.
+stream	noun	a stream of	一股……；一条……溪流	stream 可数，a stream of 可指溪流或连续流动	neutral	G3	A small stream runs through the village.
+thin	adjective	thin + noun	薄的；瘦的	thin 的比较级是 thinner，注意双写 n	neutral	G5	The paper is thin enough to fold.
+agreement	noun	in agreement with	与……一致；同意	agreement 不可数，in agreement with 是固定搭配	academic	G5	Her answer is in agreement with the facts.
+careful	adjective	be careful with	小心对待	careful with 后接事物，careful of 表示提防	neutral	G2	Be careful with the hot cup.
+cat	noun	a cat	一只猫	cat 可数，复数是 cats	neutral	G1	A cat slept under the chair.
+creature	noun	a small creature	一只小生物	creature 可数，常指动物或特指生物	neutral	G3	A small creature hid under the leaf.
+directly	adverb	directly + verb	直接地	directly 修饰动词或句子，direct 是形容词	neutral	G5	Please speak directly to the teacher.
+happen	verb	happen to	发生在……身上	happen 是不及物动词，不说 was happened	neutral	G3	What happened to your bike?
+kitchen	noun	in the kitchen	在厨房	kitchen 可数，in the kitchen 指在厨房里	neutral	G1	Mother is cooking in the kitchen.
+lower	adjective	lower + noun	较低的；降低	lower 可作形容词或动词，表示更低或放下	neutral	G5	The lower shelf holds the heavy books.
+major	adjective	major + noun	主要的；重大的	major 作形容词指主要的，作名词指专业	academic	G5	Time is a major factor in the plan.
+meal	noun	a meal	一顿饭	meal 可数，三餐统称 meal	neutral	G2	We shared a simple meal after school.
+narrow	adjective	narrow + noun	狭窄的	narrow 的比较级是 narrower，注意与 narrowly 区分	neutral	G5	The street is too narrow for two buses.
+rate	noun	at a rate of	以……速率	rate 可数，at a rate of 后接速度或比例	academic	G3	The water flows at a rate of two litres a minute.
+ring	verb	ring up	打电话	ring 的过去式是 rang，ring up 表示打电话	neutral	G2	I will ring up my cousin tonight.
+situation	noun	in a situation	在某种情况下	situation 可数，in a ... situation 表示处于某种处境	academic	G5	She stayed calm in a difficult situation.
+space	noun	in space	在太空中	space 指太空时不可数，不加 the	neutral	G2	The stars look bright in space.
+spread	verb	spread out	展开；铺开	spread 的过去式仍是 spread，不写 spreaded	neutral	G3	They spread out a map on the table.
+square	noun	a square of paper	一张方形纸	square 可数，a square of paper 表示一张方形纸	neutral	G3	She folded a square of paper into a bird.
+storm	noun	a storm	一场风暴	storm 可数，a storm 表示具体一场暴风雨	neutral	G2	A storm kept the boats in the harbour.
+attack	verb	attack a problem	着手解决问题	attack 可指攻击，也可指积极着手处理问题	neutral	G4	Let us attack the problem together.
+broad	adjective	broad + noun	宽阔的；广泛的	broad 多指宽度或范围，wide 更常用	neutral	G5	The river is broad near the bridge.
+club	noun	a club for	一个……俱乐部	club 可数，a club for 后接人群或目的	neutral	G2	She joined a club for young readers.
+copyright	noun	copyright of	……的著作权	copyright 作名词可数或不可数，注意与 copy 区分	formal	G4	The author holds the copyright of the book.
+drive	verb	drive to	开车去	drive 的过去式是 drove，过去分词是 driven	neutral	G2	We drive to the countryside on Sundays.
+east	noun	in the east of	在……东部	内部东部用 in the east of，境外用 to the east of	neutral	G3	The shop is in the east of the town.
+enter	verb	enter + place	进入某地	enter 是及物动词，不接 into；enter into 多指参与讨论	neutral	G3	Please enter the room quietly.
+iron	noun	iron + noun	铁制的；熨斗	iron 作材料不可数，作熨斗可数	neutral	G5	The gate is made of iron.
+language	noun	a language	一门语言	language 可数，a language 表示一种语言	neutral	G4	Learning a language takes time.
+lose	verb	lose to	输给	win 后接对手，lose 后接 to + 对手	neutral	G3	Our team lost to a stronger side.
+maybe	adverb	maybe + clause	也许	maybe 是副词，常放句首；may be 是情态动词加 be	neutral	G4	Maybe she forgot the time.
+memory	noun	a memory of	一段……的记忆	memory 指记忆可数，指记忆力不可数	neutral	G3	I have a happy memory of that summer.
+month	noun	in a month	一个月后；在一个月内	month 可数，复数是 months	neutral	G1	The bridge will be ready in a month.
+nine	numeral	nine + plural noun	九个	基数词 nine 后接复数名词	neutral	G6	Nine students shared the books.
+opening	noun	at the opening of	在……开幕时	opening 可数，at the opening of 表示开幕场合	formal	G3	The mayor spoke at the opening of the library.
+rapidly	adverb	rapidly + verb	迅速地	rapidly 修饰动词，rapid 是形容词	academic	G4	The town has grown rapidly in ten years.
+respect	noun	show respect for	尊重	respect 不可数，show respect for 后接对象	neutral	G3	We should show respect for others.
+according	preposition	according to	根据	according to 是介词短语，后接名词或代词	academic	G5	According to the map, the lake is nearby.
+anyone	pronoun	anyone + singular verb	任何人	anyone 作主语谓语用单数，不说 anyone are	neutral	G4	Anyone can join the reading club.
+companion	noun	a companion to	……的同伴	companion 可数，a companion to sb 表示某人的同伴	formal	G4	The old dog was a companion to the boy.
+courage	noun	have the courage	有勇气	courage 不可数，have the courage to do 表示有勇气做	neutral	G3	She had the courage to speak in front of the class.
+cousin	noun	my cousin	我的堂/表兄弟姐妹	cousin 不区分堂表或男女	neutral	G1	My cousin lives in a small town.
+fit	verb	fit into	适合；放入	fit 指合身或合适，fit into 后接空间或类别	neutral	G3	The box does not fit into the shelf.
+fond	adjective	be fond of	喜欢	fond of 后接名词或 doing，不接 to do	neutral	G3	She is fond of reading science stories.
+grave	noun	a grave	一座坟墓	grave 作名词指坟墓，作形容词指严重的	neutral	G3	They placed flowers near the old grave.
+ice	noun	a piece of ice	一块冰	ice 不可数，计量用 a piece of	neutral	G3	A piece of ice floated in the glass.
+interested	adjective	be interested in	对……感兴趣	interested 修饰人，interesting 修饰事物	neutral	G5	He is interested in space science.
+main	adjective	main + noun	主要的	main 作形容词，不用作副词，大部分用 mainly	neutral	G5	The main road leads to the station.
+nest	noun	a nest in	……里的巢	nest 可数，a nest in the tree 表示树上的鸟巢	neutral	G2	A bird built a nest in the tree.
+opposite	adjective	opposite to	与……相反	opposite to 后接对象，opposite 作介词可直接接名词	neutral	G4	The result is opposite to what we expected.
+receive	verb	receive a letter	收到一封信	receive 是及物动词，不说 receive to a letter	neutral	G4	I received a letter from my friend.
+shop	noun	in the shop	在商店里	shop 可数，in the shop 指店内	neutral	G2	They bought fruit in the shop.
+station	noun	at the station	在车站	station 可数，at the station 指在站点	neutral	G2	We met at the station at noon.
+task	noun	a task of	一项……任务	task 可数，a task of doing 表示任务内容	formal	G3	Finishing the poster was a task of patience.
+trust	verb	trust in	信任	trust 是及物动词，trust in 多指信赖或信仰	neutral	G3	You can trust in your own efforts.
+yard	noun	in the yard	在院子里	yard 可数，in the yard 指院子内部	neutral	G2	The children played in the yard.
+british	adjective	British English	英式英语	British 首字母大写，指英国的或英国人	neutral	G3	She studies British English at college.
+burst	verb	burst into	突然进入；突然发出	burst 的过去式仍是 burst，burst into 后接 tears/laughter 等	neutral	G3	The room burst into applause.
+complete	verb	complete + noun	完成某物	complete 是及物动词，不接 to；complete 也可作形容词	academic	G5	Please complete the form in ink.
+empty	adjective	empty + noun	空的	empty 作形容词，动词意为倒空	neutral	G5	The bottle is empty now.
+example	noun	for example	例如	for example 是固定短语，后接例子	neutral	G3	Some fruits, for example apples, are easy to store.
+fortune	noun	make a fortune	发财	fortune 可指财富或运气，make a fortune 为固定搭配	neutral	G3	He made a fortune from a small idea.
+grey	adjective	grey + noun	灰色的	grey 是英式拼写，美式写作 gray	neutral	G5	The sky turned grey before the rain.
+habit	noun	a habit of	……的习惯	habit 可数，a habit of doing 表示习惯做	neutral	G3	She has a habit of reading before bed.
+lovely	adjective	lovely + noun	可爱的；美好的	lovely 是形容词，比较级 lovelier	neutral	G5	What a lovely garden you have!
+mile	noun	a mile away	一英里外	mile 可数，距离表达用 miles away	neutral	G3	The station is a mile away from here.
+occasion	noun	on this occasion	在这次场合	occasion 可数，on an occasion 表示在某个场合	formal	G5	He wore a suit on this occasion.
+prince	noun	a young prince	一位年轻的王子	prince 可数，指王子，注意与 princess 区分	neutral	G3	The story is about a young prince.
+ride	verb	ride a bike	骑自行车	ride 的过去式是 rode，ride a bike 不加 the	neutral	G2	I ride a bike to school every day.
+size	noun	the size of	……的大小	size 可数，the size of 表示尺寸	neutral	G3	The two boxes are the same size.
+spite	noun	in spite of	尽管	in spite of 是介词短语，后接名词或 doing	neutral	G3	In spite of the rain, we walked home.
+stranger	noun	a stranger to	陌生人	stranger 可数，a stranger to sb 表示某人的陌生人	neutral	G3	A stranger asked me the way.
+twice	adverb	twice a week	每周两次	twice 表示两次，频率用 twice a week，twice 后接时间范围	neutral	G3	We have music twice a week.
+weight	noun	the weight of	……的重量	weight 是名词，weigh 是动词	neutral	G3	The weight of the box is two kilos.
+due	adjective	due to	由于	due to 后接名词或动名词，不作连词直接接从句	academic	G3	The game was delayed due to heavy rain.
+eager	adjective	be eager to	渴望做	eager 后接 to do，不说 eager for do	neutral	G3	She is eager to learn the piano.
+fashion	noun	in fashion	流行	in fashion 表示流行，out of fashion 表示过时	neutral	G3	Short coats are in fashion this year.
+finding	noun	a finding of	一项……发现	finding 可数，常用复数表示研究结果	academic	G3	The finding of the study surprised the class.
+forty	numeral	forty + plural noun	四十	forty 的拼写不含 u，后接复数名词	neutral	G6	Forty students joined the trip.
+health	noun	in good health	身体健康	health 不可数，in good health 是固定搭配	neutral	G3	Grandpa is still in good health.
+individual	adjective	individual + noun	个人的；个体的	individual 作形容词指个体的，作名词指个人	academic	G6	Each individual student gets a card.
+queen	noun	the queen	女王；王后	queen 可数，指具体女王时常用 the queen	neutral	G3	The queen visited the new school.
+social	adjective	social + noun	社会的；社交的	social 是形容词，society 是名词	academic	G5	The club organizes social activities for students.
+suit	verb	suit + sb	适合某人	suit 是及物动词，不说 suit to sb；suit 也可作名词指西装	neutral	G2	This colour suits you well.
+welcome	interjection	You are welcome.	不客气	道谢回答用 You are welcome， welcoming 是形容词	neutral	G3	You are welcome. I am glad to help.
+alive	adjective	keep alive	保持活着	alive 是表语形容词，不说 an alive fish	neutral	G3	The plant stayed alive with little water.
+altogether	adverb	altogether + adjective	完全；总共	altogether 是副词，表示总共或完全	neutral	G7	The trip cost fifty yuan altogether.
+anybody	pronoun	anybody + singular verb	任何人	anybody 作主语谓语用单数，不说 anybody are	neutral	G4	Anybody can join the singing group.
+aside	adverb	aside from	除……之外	aside from 是介词短语，美式常用	neutral	G3	Aside from math, she likes history.
+breast	noun	breast pocket	胸袋	breast 可指胸部或胸袋，注意语境得体	neutral	G5	He keeps a pen in his breast pocket.
+cap	noun	wear a cap	戴帽子	cap 可数，常指有帽檐的帽子	neutral	G2	The boy wears a blue cap.
+considerable	adjective	considerable + noun	相当大的	considerable 是形容词，considerably 是副词	academic	G6	The project needs considerable time.
+copy	noun	a copy of	一份……副本	copy 可数，a copy of 表示一本或一份	neutral	G3	She bought a copy of the magazine.
+drop	verb	drop by	顺便拜访	drop 是动词，drop by 表示顺便来访	neutral	G2	Please drop by our shop when you are free.
+faith	noun	have faith in	信任	faith 不可数，have faith in 后接对象	neutral	G3	She has faith in her own judgement.
+hidden	adjective	hidden + noun	隐藏的	hidden 是形容词，表示隐蔽的	neutral	G5	The key was in a hidden corner.
+hit	verb	hit the ball	击球	hit 的过去式仍是 hit，不写 hitted	neutral	G3	He hit the ball over the net.
+hungry	adjective	be hungry	饥饿的	hungry 是形容词，hunger 是名词	neutral	G1	The children are hungry after school.
+hunt	verb	hunt for	寻找	hunt for 表示寻找，hunt 也可指打猎	neutral	G3	They hunted for the missing page.
+knife	noun	cut with a knife	用刀切	knife 的复数是 knives，注意 f 变 v	neutral	G4	Please cut the cake with a knife.
+physical	adjective	physical + noun	身体的；物理的	physical 是形容词，physics 是名词	neutral	G5	Physical exercise keeps us healthy.
+rise	verb	rise up	上升；升起	rise 是不及物动词，过去式 rose，过去分词 risen	neutral	G2	The sun will rise up soon.
+rule	noun	a rule for	一条……规则	rule 可数，a rule for doing 表示规则	neutral	G3	The teacher made a rule for group work.
+sake	noun	for the sake of	为了……的缘故	for the sake of 是固定短语，后接名词或 doing	formal	G3	We repeated the words for the sake of memory.
+stairs	noun	on the stairs	在楼梯上	stairs 是复数名词，on the stairs 指在楼梯处	neutral	G2	I met her on the stairs.
+weak	adjective	weak + noun	弱的	weak 是形容词，weakness 是名词	neutral	G5	The weak light made reading hard.
+wet	adjective	wet + noun	湿的	wet 的比较级是 wetter，注意双写 t	neutral	G5	The ground is wet after the rain.
+yours	pronoun	a friend of yours	你的一个朋友	yours 是名词性物主代词，后不加名词	neutral	G3	This notebook is yours.
+allow	verb	allow sb to do	允许某人做	allow 后接 sb to do，不说 allow sb do	neutral	G3	The teacher allowed us to choose a topic.
+brain	noun	the brain	大脑	brain 可数，指人体器官时常用 the brain	neutral	G3	The brain needs enough sleep to work well.
+comfort	noun	in comfort	舒适地	comfort 不可数，作动词指安慰	neutral	G3	They travelled in comfort by train.
