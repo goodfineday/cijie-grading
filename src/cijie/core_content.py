@@ -256,6 +256,7 @@ from .core_content_v146 import ENTRIES as CORE_V146_ENTRIES
 from .core_content_v147 import ENTRIES as CORE_V147_ENTRIES
 from .core_content_v148 import CORE_V148_ENTRIES
 from .core_content_v149 import CORE_V149_ENTRIES
+from .core_content_v150 import CORE_V150_ENTRIES
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
 for _w, _meaning, _example in list(G1_ENTRIES) + list(G1_PLUS_ENTRIES) + list(G1_V118_ENTRIES) + list(CORE_V118_ENTRIES):
@@ -494,6 +495,12 @@ for _entry in CORE_V148_ENTRIES:
         _existing_words.add(_w)
 
 for _entry in CORE_V149_ENTRIES:
+    _w = str(_entry.get("word", "")).strip().lower()
+    if _w and _w not in _existing_words:
+        CORE_ENTRIES.append(dict(_entry))
+        _existing_words.add(_w)
+
+for _entry in CORE_V150_ENTRIES:
     _w = str(_entry.get("word", "")).strip().lower()
     if _w and _w not in _existing_words:
         CORE_ENTRIES.append(dict(_entry))

@@ -18,9 +18,9 @@ import corpus_manifest_audit  # noqa: E402
 
 class V126Test(unittest.TestCase):
     def test_version_and_core(self) -> None:
-        self.assertEqual(cijie.__version__, "1.49.0")
+        self.assertEqual(cijie.__version__, "1.50.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
-        self.assertEqual(len(CORE_ENTRIES), 12907)
+        self.assertEqual(len(CORE_ENTRIES), 13407)
         for w in ("aggregate", "optimization", "validation"):
             self.assertIn(w, CORE_BY_WORD)
 

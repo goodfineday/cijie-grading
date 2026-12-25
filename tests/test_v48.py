@@ -16,11 +16,11 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV48(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.49.0")
+        self.assertEqual(__version__, "1.50.0")
 
-    def test_core_content_12907(self):
-        self.assertEqual(len(CORE_ENTRIES), 12907)
-        self.assertEqual(len(CORE_BY_WORD), 12907)
+    def test_core_content_13407(self):
+        self.assertEqual(len(CORE_ENTRIES), 13407)
+        self.assertEqual(len(CORE_BY_WORD), 13407)
         words = {e["word"] for e in CORE_ENTRIES}
         for w in ("discreetly", "detestable", "disperse", "applaud"):
             self.assertIn(w, words)
@@ -42,25 +42,25 @@ class TestV48(unittest.TestCase):
             self.assertIn(p, phrases)
 
     def test_quality_report(self):
-        q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v149.json").read_text(encoding="utf-8"))
-        self.assertEqual(q["version"], "1.49.0")
+        q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v150.json").read_text(encoding="utf-8"))
+        self.assertEqual(q["version"], "1.50.0")
         self.assertEqual(q["core_grade_mismatch_n"], 0)
         self.assertEqual(q["duplicate_sense_ids"], [])
         self.assertEqual(q["duplicate_phrase_texts"], [])
         self.assertLess(q["ngram8_repeated_instance_ratio"], 0.01)
-        self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3145)
-        self.assertEqual(q["coverage_by_band"]["G7"]["core"], 3279)
+        self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3395)
+        self.assertEqual(q["coverage_by_band"]["G7"]["core"], 3529)
         self.assertGreaterEqual(q["topn_coverage"]["2000"]["G6"]["coverage"], 0.98)
         self.assertGreaterEqual(q["topn_coverage"]["2000"]["G7"]["coverage"], 0.99)
 
     def test_health_and_editorial(self):
-        health = json.loads((ROOT / "reports" / "v1.18" / "project_health_v149.json").read_text(encoding="utf-8"))
-        self.assertEqual(health["core_content"]["n_entries"], 12907)
-        self.assertEqual(health["core_content"]["g6_coverage"], 0.8314)
-        self.assertEqual(health["core_content"]["g7_coverage"], 0.5976)
+        health = json.loads((ROOT / "reports" / "v1.18" / "project_health_v150.json").read_text(encoding="utf-8"))
+        self.assertEqual(health["core_content"]["n_entries"], 13407)
+        self.assertEqual(health["core_content"]["g6_coverage"], 0.8974)
+        self.assertEqual(health["core_content"]["g7_coverage"], 0.6432)
         self.assertEqual(health["senses_phrases"]["n_entries"], 2365)
         ed = json.loads((ROOT / "reports" / "v1.18" / "ai_editorial_review_v133.json").read_text(encoding="utf-8"))
-        self.assertEqual(ed["core_checked"], 12907)
+        self.assertEqual(ed["core_checked"], 13407)
         self.assertEqual(ed["core_issues"], 0)
         self.assertEqual(ed["senses_phrases_checked"], 2365)
         self.assertEqual(ed["senses_phrases_issues"], 0)
