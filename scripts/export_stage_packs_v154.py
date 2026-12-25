@@ -19,12 +19,12 @@ import re
 from pathlib import Path
 from typing import Any, Dict, List
 
+from cijie import __version__ as VERSION
 from cijie.grade_alignment import SCHOOL_PRESETS, select_school_preset
 from cijie.senses_phrases import PHRASE_ENTRIES
 from cijie.usage_notes import USAGE_COLUMNS
 
 ROOT = Path(__file__).resolve().parent.parent
-VERSION = "1.54.0"
 
 FLAT_FIELDS = [
     "rank",

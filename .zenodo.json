@@ -1,0 +1,32 @@
+{
+  "title": "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法、原创词库与学段学习包",
+  "description": "CiJie is an original, reproducible six-dimension, six-stage English vocabulary difficulty grading framework (CGF-1.4) with a Chinese learner grade-alignment layer (GAI-1.2), a 15,753-word original graded lexicon with 100% standard IPA, 13,907 original core gloss/example entries, 3,046 senses/phrases, 758 usage notes, 11 school-stage learning packs (31,100 rows), data contracts, model card and data card. It uses an original frequency profile computed from public-domain Project Gutenberg texts and original CiJie corpora; no wordfreq or third-party frequency table is used. External criterion: Wang & Chen (2020) L2 age-of-acquisition norms (CC BY 4.0), aggregate statistics only. AI-assisted content is labeled synthetic=true / human_review=false; real student efficacy data has not yet been collected.",
+  "creators": [
+    {
+      "name": "goodfineday"
+    }
+  ],
+  "version": "1.55.0",
+  "publication_date": "2026-12-25",
+  "license": "other-open",
+  "access_right": "open",
+  "language": "zho",
+  "keywords": [
+    "vocabulary",
+    "word difficulty",
+    "lexical grading",
+    "psychometrics",
+    "English learning",
+    "Chinese learners",
+    "curriculum alignment",
+    "original content"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/goodfineday/cijie-grading",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Code is MIT-licensed; original documents, lexicon, content and learning packs use CiJie Original Content License 1.0. Third-party pronunciation references (CMUdict, Misaki) and the external criterion (Wang & Chen, 2020) retain their own terms; see NOTICE and docs/PROVENANCE.md. This metadata is prepared for Zenodo deposition; a DOI has not yet been minted."
+}

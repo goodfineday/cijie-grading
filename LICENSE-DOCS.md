@@ -18,7 +18,7 @@ Copyright (c) 2026 goodfineday（词阶 CiJie）
 
 1. **允许使用**：可以免费使用、复制、修改、合并、发布、分发、再许可和/或销售上述原创内容的副本，包括用于小程序、付费课程、会员服务、出版物和 SaaS 产品。
 2. **署名**：使用或改编时须保留版权声明，并注明来源「词阶 CiJie（CiJie Grading Framework / CGF）· goodfineday」，不得暗示作者为你的产品背书。
-3. **不约束第三方**：本许可只覆盖本项目作者的原创内容。CMU Pronouncing Dictionary、wordfreq、eSpeak NG 等第三方组件及其生成物仍受各自条款约束，详见 `docs/PROVENANCE.md`；本许可不授予任何第三方内容的额外权利。
+3. **不约束第三方**：本许可只覆盖本项目作者的原创内容。CMU Pronouncing Dictionary、Misaki 发音词典（Apache-2.0）及 Wang & Chen (2020) 外部常模（CC BY 4.0）等第三方组件及其生成物仍受各自条款约束，详见 `docs/PROVENANCE.md` 与 `NOTICE`；本许可不授予任何第三方内容的额外权利。本项目默认路径不使用 wordfreq，也不包含 eSpeak 音标。
 4. **商标**：本许可不授予「词阶」「CiJie」「CGF」等名称或标识的商标权。
 5. **无担保**：内容按“现状”提供，不附带任何明示或暗示担保；作者不对使用后果承担法律责任。
 

@@ -4,7 +4,9 @@
 
 它的目标很明确：**让词库/单词表分级不再依赖任何教材目录、词典释义或商业词表**——算法、规范、锚点词表与示例文本全部原创，版权清晰；处理你自己的合法词表时，只做数学计算，不复制不分发输入数据。
 
-> **v1.54 当前版本（学习深度再扩容 + 11 档中国学段学习包落地：义项/短语 3,046 条 / 用法 758 条 / 核心 13,907 条）**：① 用法易错层新增 **240 条**（`usage_notes_v154.py`，`origin=cijie_original_synthetic_v1.54`），累计 **758 条**、覆盖 **526 词**（+240 条 / +186 词）；学段分布 G1 145 / G2 126 / G3 299 / G4 74 / G5 66 / G6 28 / G7 20（G4–G7 合计 **188 条**）；语域 neutral 504 / formal 170 / academic 67 / informal 17；新增内容聚焦高频多义动词、抽象名词与学术搭配。② 义项新增 **80 条**（`senses_v154.py`，know / think / find / want / use / miss / story / air / nature / business / reason / chance / power / trouble / interest / company / doubt / sense / law / spirit / truth / human / sort / try / learn / carry / course / moment / voice / report / offer / serve / direct / support / value / process / wonder / experience / control / trade 等 40 个高频多义/多词性词各 2 条），义项累计 **1,331 条**。③ 短语新增 **100 条**（`phrases_v154.py`，含 advocate for / attach importance to / have an impact on / be conducive to / be consistent with / be susceptible to / in conjunction with / shed light on / take account of / be aware that / set the pace / make a point of 等学术与固定表达），短语累计 **1,715 条**；义项/短语合计 **3,046 条**（+180），3,046 条英文例句全部唯一。④ 高频分层深度：top500 词有义项 **48.0%** / 多义 **36.2%** / 短语 **56.8%** / 用法 **72.4%**；top1000 为 46.4% / 24.9% / 44.6% / 44.5%；top2000 为 36.25% / 15.4% / 31.95% / 24.15%；top3000 为 27.33% / 10.67% / 24.03% / 16.57%；核心全库摊薄为有义项 914（6.57%）/ 多义 330（2.37%）/ 有短语 910（6.54%）/ 有用法 526（3.78%）/ 三者兼备 219（1.57%）。⑤ **11 档中国学段学习包**：新增 `scripts/export_stage_packs_v154.py`，把 `primary_basic` 500、`primary_core` 800、`junior_basic` 1,600、`junior_core` 1,800、`senior_compulsory` 2,100、`senior_basic` 3,000、`senior_selective` 3,100、`senior_core` 3,500、`senior_elective` 4,200、`cet4_core` 4,500、`cet6_core` 6,000 导出为每档一份完整 `.jsonl` + 一份扁平 `.tsv` + `manifest.json`，共 **31,100 行**，核心释义/例句 100%、IPA 100%，其中含义项 7,550 行、含短语 5,379 行、含用法 4,883 行；随数据契约与独立压缩包发布。⑥ 质量与边界：核心 13,907 条审计 0 问题；义项/短语 3,046 条与用法 758 条规则校验 0 问题，AI 编辑复审 0 问题（synthetic）；全库精确重复例句 **0 条**、内部 8-gram 重复实例占比 **0.17%**；G1–G6 核心覆盖 100%、G7 66.36%，11 档预设全部达标且核心覆盖 100%、难度均值与中位数严格递增，四套原创探针保持 100% / 58.17% / 81.13% / 72.29%；新增 `tests/test_v55.py`，全量 **373 项测试通过（skipped=2）**。⑦ 全部新增内容为原创撰写并经规则校验（`synthetic=true / human_review=false`），**未使用 wordfreq，未引入任何新的第三方词频、词典、词表或语料**；主词库 15,753 词与 IPA 100% 不变（CMUdict/Misaki + 204 词人工校订，按用户要求暂不追求 IPA 完全自有版权，不宣称绝对零法律风险）。**诚实保留**：G7 仍余 1,846 词未覆盖核心；全库摊薄深度仍低，深度资源优先覆盖高频段；学习包是原创可配置学段预设的导出，不是官方课标词表；真实逐词增量效度仍不可得。
+> **v1.55 当前版本（可信度收口：文档真实性清洗、Model Card / Data Card、真实效度分析工具与路线图）**：① **文档与来源清洗**：重写 README 当前状态章节，修正 `LICENSE-DOCS.md` 与 `docs/PROVENANCE.md` 中已废弃的 `wordfreq` / `eSpeak` 表述，保留历史声明存档；新增 `scripts/doc_consistency_v155.py` 自动校验计数、版本、链接、第三方声明与诚实边界，并接入 CI。② **可信度资产**：新增 `docs/MODEL_CARD.md`（用途/不适用、因素与公平性、35.8% 低置信、高利害边界）、`docs/DATA_CARD.md`（规模、来源、标注、隐私、许可）、`docs/REAL_VALIDATION_PLAYBOOK.md`（真实作答采集协议、隐私要求、指标解读与结论写法）、`docs/ROADMAP.md`（v1.55 → v2.0，列明当前未完成事项）与 `.zenodo.json`（1.55.0 归档元数据，DOI 尚未生成）。③ **真实效度工具**：新增 `scripts/real_efficacy_v155.py`，将匿名作答日志（`participant_id,item_id,correct`）转为 Rasch 词项难度、CJI/GAI/zipf 相关、2,000 次 bootstrap 95% CI、题项拟合与样本充分性报告；`--cohort real` 必须带 `--attest-real`，否则拒绝运行；`--cohort synthetic_demo` 强制标记 `synthetic=true / real_evidence=false`，合成演示（60 人×30 词）仅用于工具自检，不构成真实验证。④ **版本与数据契约**：包版本、`CITATION.cff`、`.zenodo.json` 统一为 `1.55.0`；数据契约 `dist_data/cijie-1.55.0/`（8 个 JSONL + schema + manifest + 11 档学习包 31,100 行，文献计数与 v1.54 一致）。⑤ **测试与诚实边界**：新增 `tests/test_v56.py`，全量 **379 项测试通过（skipped=2）**；项目当前仍**没有真实学生数据**，AI 辅助内容一律标注 `synthetic=true / human_review=false`；IPA 为 CMUdict / Misaki + 204 词人工校订，按用户要求暂不追求 IPA 完全自有版权，不宣称绝对零法律风险；11 档学习包是原创可配置预设，不是官方课标词表；真实学生试测、真人教师双评、律师复核、软著、商标与 Zenodo DOI 仍未完成。
+
+> **v1.54 历史（学习深度再扩容 + 11 档中国学段学习包落地：义项/短语 3,046 条 / 用法 758 条 / 核心 13,907 条）**：① 用法易错层新增 **240 条**（`usage_notes_v154.py`，`origin=cijie_original_synthetic_v1.54`），累计 **758 条**、覆盖 **526 词**（+240 条 / +186 词）；学段分布 G1 145 / G2 126 / G3 299 / G4 74 / G5 66 / G6 28 / G7 20（G4–G7 合计 **188 条**）；语域 neutral 504 / formal 170 / academic 67 / informal 17；新增内容聚焦高频多义动词、抽象名词与学术搭配。② 义项新增 **80 条**（`senses_v154.py`，know / think / find / want / use / miss / story / air / nature / business / reason / chance / power / trouble / interest / company / doubt / sense / law / spirit / truth / human / sort / try / learn / carry / course / moment / voice / report / offer / serve / direct / support / value / process / wonder / experience / control / trade 等 40 个高频多义/多词性词各 2 条），义项累计 **1,331 条**。③ 短语新增 **100 条**（`phrases_v154.py`，含 advocate for / attach importance to / have an impact on / be conducive to / be consistent with / be susceptible to / in conjunction with / shed light on / take account of / be aware that / set the pace / make a point of 等学术与固定表达），短语累计 **1,715 条**；义项/短语合计 **3,046 条**（+180），3,046 条英文例句全部唯一。④ 高频分层深度：top500 词有义项 **48.0%** / 多义 **36.2%** / 短语 **56.8%** / 用法 **72.4%**；top1000 为 46.4% / 24.9% / 44.6% / 44.5%；top2000 为 36.25% / 15.4% / 31.95% / 24.15%；top3000 为 27.33% / 10.67% / 24.03% / 16.57%；核心全库摊薄为有义项 914（6.57%）/ 多义 330（2.37%）/ 有短语 910（6.54%）/ 有用法 526（3.78%）/ 三者兼备 219（1.57%）。⑤ **11 档中国学段学习包**：新增 `scripts/export_stage_packs_v154.py`，把 `primary_basic` 500、`primary_core` 800、`junior_basic` 1,600、`junior_core` 1,800、`senior_compulsory` 2,100、`senior_basic` 3,000、`senior_selective` 3,100、`senior_core` 3,500、`senior_elective` 4,200、`cet4_core` 4,500、`cet6_core` 6,000 导出为每档一份完整 `.jsonl` + 一份扁平 `.tsv` + `manifest.json`，共 **31,100 行**，核心释义/例句 100%、IPA 100%，其中含义项 7,550 行、含短语 5,379 行、含用法 4,883 行；随数据契约与独立压缩包发布。⑥ 质量与边界：核心 13,907 条审计 0 问题；义项/短语 3,046 条与用法 758 条规则校验 0 问题，AI 编辑复审 0 问题（synthetic）；全库精确重复例句 **0 条**、内部 8-gram 重复实例占比 **0.17%**；G1–G6 核心覆盖 100%、G7 66.36%，11 档预设全部达标且核心覆盖 100%、难度均值与中位数严格递增，四套原创探针保持 100% / 58.17% / 81.13% / 72.29%；新增 `tests/test_v55.py`，全量 **373 项测试通过（skipped=2）**。⑦ 全部新增内容为原创撰写并经规则校验（`synthetic=true / human_review=false`），**未使用 wordfreq，未引入任何新的第三方词频、词典、词表或语料**；主词库 15,753 词与 IPA 100% 不变（CMUdict/Misaki + 204 词人工校订，按用户要求暂不追求 IPA 完全自有版权，不宣称绝对零法律风险）。**诚实保留**：G7 仍余 1,846 词未覆盖核心；全库摊薄深度仍低，深度资源优先覆盖高频段；学习包是原创可配置学段预设的导出，不是官方课标词表；真实逐词增量效度仍不可得。
 
 > **v1.53 历史（学习效用深度扩容与学段均衡：用法 518 条 / 义项+短语 2,866 条 / 核心 13,907 条）**：① 用法易错层由 216 条扩至 **518 条**（覆盖 340 个高频词，+302 条 / +243 词），重点补齐冠词、介词、情态动词、代词、连词、限定词等高频功能词与 23 条学术搭配；G4–G7 用法由 52 条增至 **141 条**（G1 122 / G2 83 / G3 172 / G4 47 / G5 51 / G6 23 / G7 20），语域 neutral 338 / formal 135 / academic 32 / informal 13。② 高频义项新增 **80 条**（40 个高频多义词各 2 条，`senses_v153.py`），义项 **1,251 条**；补齐 **106 条**缺失固定表达与学术短语（`phrases_v153.py`，含 a pair of / on the way / be used to / compared with / be committed to / in no way 等），短语 **1,615 条**，义项/短语合计 **2,866 条**（+186）。③ 高频分层深度显著提升：top500 词用法覆盖由 8.20% 升至 **51.20%**、义项覆盖 41.80%→**48.00%**、多义 23.00%→**30.80%**、短语 53.80%→**56.60%**；top1000 用法 6.00%→**27.60%**，top2000 3.95%→**15.15%**，top3000 2.87%→**10.53%**。④ 质量与边界：核心 13,907 条审计 0 问题；义项/短语 2,866 条与用法 518 条规则校验 0 问题；全库精确重复例句 **0 条**、内部 8-gram 重复实例占比 **0.17%**；核心来源台账 13,907/13,907；G1–G6 核心覆盖 100%、G7 66.36%，11 档预设与四套原创探针保持稳定（100% / 58.17% / 81.13% / 72.29%）；新增 `tests/test_v54.py`，全量 **363 项测试通过（skipped=2）**。⑤ 全部新增内容为原创撰写并经规则校验（`synthetic=true / human_review=false`），**未使用 wordfreq，未引入任何新的第三方词频、词典或词表**；主词库 15,753 词与 IPA 100% 不变（CMUdict/Misaki + 204 词人工校订，按用户要求暂不追求 IPA 完全自有版权，不宣称绝对零法律风险）。
 >
@@ -167,46 +169,55 @@ B=\max_{k\in\mathcal{A}}\left[0.5+q_k\,(d_k-0.5)\right],\qquad
 
 完整公式、规则边界与设计论证见 [`docs/ALGORITHM.md`](docs/ALGORITHM.md)。
 
-## 实测表现（全部可由 `python -m cijie` 复现，历史原始 JSON 在 `reports/v1.3/`，v1.4 诊断在 `reports/v1.4/`）
+## 当前实测表现（v1.54 体系）
 
-### 开发集：150 词原创锚点（权重与边界在此确定）
+> 以下数字来自 `reports/v1.18/*_v154.json` 与 `docs/*_v1.54.md`，可用对应 `scripts/*_v154.py` 复现。算法自 v1.4 起冻结为 CGF-1.4，学段框架为 GAI-1.2；词频为项目自建画像 CiJie-Original-Frequency-1.4。
 
-| 证据配置 | 可用维度 | Spearman ρ | 精确命中 | 相邻阶以内 | 平均证据充分度 |
-|---|---|---|---|---|---|
-| 六维完整（IPA + 人工标注 + wordfreq 3.1.1） | F P O M C X | **0.967** | **78.7%** | **99.3%** | 0.964（全为高置信） |
-| 五维无词频（IPA + 人工标注） | P O M C X | 0.960 | 66.7% | 100% | 0.664（中） |
-| 自动标注 + wordfreq（无 IPA、无人工标注） | F P O M C X，C/X 折减 | 0.807 | 40.0% | 78.0% | 0.740（中） |
-| 仅词频（无 IPA、无标注） | F P O | 0.808 | 29.3% | 78.7% | 0.485（低） |
-| 零标注（仅拼写出分） | P O M | 0.751 | 44.0% | 70.7% | 0.185（低） |
+### 词库与内容规模
 
-- **分层 5 折 CV**（每折只用训练折重拟合边界）：精确 **78.0% ± 3.8%**，相邻 **99.3% ± 1.5%**。
-- **Bootstrap 95% CI**（1000 次）：ρ **[0.954, 0.974]**，精确 **[72.0%, 85.3%]**，相邻 **[98.0%, 100.0%]**。
-- **嵌套 5 折 CV**（训练折内重学权重 + 选 λ + 拟合边界，需 wordfreq）：精确 **76.0% ± 6.0%**、相邻 **99.3% ± 1.5%**；对照固定先验权重 + 仅重拟合边界为 78.0%，**Δ = −2.0 个百分点**；配对 Bootstrap（1000 次）Δ 95% CI **[−13.0, +1.3] pp、p=0.172**；5 次重复嵌套 CV：嵌套 76.1% ± 1.5% vs 对照 77.1% ± 0.8%。当前样本规模下保留先验权重更稳，如实披露。
-- **不确定性示例**（*ambiguous* 完整六维）：CJI 74.6，95% 区间 **[74.1, 75.9]**，S6 概率 1.0；v1.3 可用 `boundary_samples` 把 Bootstrap 边界抽样纳入阶段概率；区间传播输入测量误差，不含标签体系/模型结构偏差。
-- **自动标注器**（150 词）：词性覆盖 80.0%、覆盖内准确率 70.0%；语域（保守弃权）覆盖 62.0%、覆盖内准确率 69.9%；具象度 MAE 1.03、ρ 0.64——只作低可靠性预标注（C 0.46、X 子字段合成）。
-- **维度诊断**（150 锚点，`diagnostics`）：VIF 全部 <5（P 4.48、O 4.42、C 3.94、X 4.00）；逐一删除维度后，F/C/X 的精确命中下降显著（分别 Δ +12.0 / +33.3 / +20.7 pp，配对 Bootstrap p<0.001），P/O/M 不显著（M Δ 0.0 pp，p=1.000）——诚实表明 M 在当前锚点上缺少可检出独立增量，P/O 与词长拼写复杂度高度相关。
-- **阶段概率校准**（5 折折外，`diagnostics.json`）：原始 MC 概率 Brier 0.393 / ECE 0.190 / log loss 3.73，校准后 **Brier 0.355 / ECE 0.074 / log loss 0.77**；原始概率系统性过度自信。v1.4 已提供生产开关 `--calibrate-probabilities`，默认仍保留原始 MC 概率，便于审计。
-- **影子结构实验**（v1.4，`reports/v1.4/diagnostics.json`）：去 M 的五维 `core_5d_no_M` 精确 78.7%、ρ 0.968（与完整六维 Δ 95% CI [−2.0, +2.0] pp）；P/O 合并为 78.0%、ρ 0.965（CI [−2.4, +3.3] pp）；四维核心 78.0%。结果提示 M 在当前锚点缺少独立增量、P/O 高度重叠，但仅为冻结边界下的影子实验，**不自动替换默认六维模型**。
-- **分组公平性**（v1.4，150 锚点）：精确命中差距为阶段 28.0 pp（S4 64.0% 最低、S6 92.0% 最高）、词长 25.8 pp（5–6 字母 69.0% vs 1–4 字母 94.7%）、词频段 10.8 pp（仅统计 n≥5 的组，≥5 段 73.8% 最低）；组内样本仍偏小，差距用于暴露潜在偏差，不是因果结论。
-- **不确定性来源**（v1.4，示例词 `cat`，2000 抽样，权重/λ 扰动 SD 0.15）：CJI 方差约 **74.4% 来自输入测量误差、25.6% 来自权重/λ**（顺序分解）；边界误差不影响连续 CJI，单独以阶段翻转率报告。
-- **统计工具自证**（`simulate`，合成数据）：Rasch 难度恢复 ρ=0.970、SE 95% 覆盖率 95.8%、分离信度 0.937；MH DIF 零效应误报 2.5%、1.2 logit 信号目标题检出率 100%；BT 能力 RMSE=0.132；IRR ICC(2,1)=0.819——只验证实现与区间行为，不代表真实效度。
-- **岭回归对照**（150 锚点，ridge=0.1）：原始系数 F 3.23、P 0.80、O 0.82、M −0.23、C 1.42、X 3.24；留一 ρ=0.963、R²=0.934。负的 M 系数与消融结果一致。
+| 项目 | 数值 |
+|---|---:|
+| 主词库词条 | 15,753（60 列） |
+| 学段分布 | G1 400 / G2 400 / G3 1,579 / G4 1,608 / G5 2,496 / G6 3,783 / G7 5,487 |
+| 标准 IPA 覆盖 | **100%**（CMUdict 14,494 / Misaki 1,055 / 本项目人工校订 204） |
+| 词频来源 | 100% 自有（`own_profile` 14,743 / `own_modern_supplement` 1,010） |
+| 原创核心释义/例句 | **13,907 条**（G1–G6 100%，G7 66.36%） |
+| 义项 / 短语 / 合计 | **1,331 / 1,715 / 3,046 条** |
+| 用法易错提示 | **758 条**，覆盖 526 词 |
+| 话题索引 | 6,595 行 / 6,333 词（40.20%） |
+| 逐条来源台账 | 13,907 / 13,907（100%） |
+| 学段学习包 | **11 档 / 31,100 行**（核心与 IPA 100%） |
 
-### 留出集复评：60 词（v1.1 首次评估，v1.2/v1.3 复评；非预注册盲测）
+- **G1–G6 核心覆盖 100%**；G6/G7 词频前 3,000 覆盖率 100%；G7 剩余 1,846 词以中低频/高阶词为主，未追求全量 100%。
+- **高频深度**：top500 词有义项 48.0% / 多义 36.2% / 短语 56.8% / 用法 72.4%；top1000 为 46.4% / 24.9% / 44.6% / 44.5%；top2000 用法 24.15%；top3000 用法 16.57%。
+- **质量**：全库精确重复例句 0；内部 8-gram 重复实例占比 0.17%；3,046 条义项/短语例句全部唯一；核心审计 0 问题；AI 编辑复审 0 问题（规则化复审，非真人）。
+- **学段预设**：`primary_basic` 500、`primary_core` 800、`junior_basic` 1,600、`junior_core` 1,800、`senior_compulsory` 2,100、`senior_basic` 3,000、`senior_selective` 3,100、`senior_core` 3,500、`senior_elective` 4,200、`cet4_core` 4,500、`cet6_core` 6,000；全部达到目标、核心覆盖 100%、难度均值与中位数严格递增。
+- **四套原创探针**（方向性自检，非官方词表）：小学 100% / 初中 58.17% / 高中 81.13% / 高中进阶 72.29%。
 
-| 证据配置 | Spearman ρ | 精确命中 | 相邻阶以内 | 各阶均值严格递增 |
-|---|---|---|---|---|
-| 六维完整 + wordfreq | **0.953** | **63.3%** | **100%** | 是 |
-| 五维无词频 | 0.956 | 53.3% | 98.3% | 是 |
-| 自动标注 + wordfreq（无 IPA、无人工标注） | 0.856 | 45.0% | 86.7% | 是 |
+### 效度证据（含诚实边界）
 
-留出集 `validate`（5 折、Bootstrap 1000 次）：CV 精确 56.7% ± 14.9%、相邻 100%；Bootstrap 95% CI：ρ [0.920, 0.968]，精确 [50.0%, 75.0%]。留出集仅用于复评，v1.3 未据此调参。
+| 证据 | 结果 | 说明 |
+|---|---|---|
+| 真实人类 L2 AoA 外部效标 | n=1,740，ρ(CJI, AoA)=**0.469**（95% CI [0.4286, 0.5033]）；ρ(GAI, AoA)=0.4758 | Wang & Chen (2020)，CC BY 4.0，仅聚合统计 |
+| 真实逐词增量效度 | **不可得** | 缺少外部逐词原始表；未伪造 |
+| AI 模拟教师面板增量 | R² 0.6531 → 0.6970，ΔR²=0.0439 | `synthetic=true / human_review=false`，存在循环性，不能替代真人研究 |
+| 学段 CJI 均值 | G1 33.86 / G2 37.88 / G3 37.13 / G4 45.53 / G5 51.69 / G6 60.34 / G7 76.63 | G2−G3 均值差 0.7558，bootstrap 95% CI 跨 0；中位数方向正常 |
+| GAI 后验低置信（<0.8） | 5,639 / 15,753 = 35.8% | 低置信词不宜单独用于高 stakes 分班 |
+| 真实学生作答 / 教师双评 | **尚未实施** | 工具已就绪，见 `docs/REAL_VALIDATION_PLAYBOOK.md` |
 
-> 留出集由同一作者独立编写，属于「同一标注体系的伪留出集」，只能说明排序与相邻阶在大方向上的可复现性；精确命中的主要误差集中在 S2/S3 与 S5/S6 边界。详细分布、混淆矩阵与误差词表见 [`docs/CALIBRATION.md`](docs/CALIBRATION.md)。
+### 算法开发期冻结实验（v1.3 / v1.4，历史基线）
+
+以下实验在 150 词原创锚点与 60 词留出集上完成，权重与边界自 v1.4 起冻结；历史版本早期实验使用过 `wordfreq` 适配路径，v1.30 起默认已切换为自有词频画像，旧 JSON 保留在 `reports/v1.3/`、`reports/v1.4/` 供复核。
+
+- 六维完整证据：锚点 Spearman ρ 0.967、精确命中 78.7%、相邻阶以内 99.3%；分层 5 折 CV 精确 78.0% ± 3.8%。
+- 留出集复评：ρ 0.953、精确 63.3%、相邻阶以内 100%；属于同一作者体系的“伪留出集”，不是预注册盲测。
+- 阶段概率校准：5 折折外 ECE 0.190 → 0.074；默认仍输出原始 MC 概率，需显式 `--calibrate-probabilities`。
+- 维度诊断：P–O、C–X 相关较高；M 维度在锚点上无显著独立增量（影子实验），但默认六维模型不变。
+- 统计工具自证（`simulate`，合成数据）：Rasch 难度恢复 ρ=0.970、DIF 误报 2.5%、ICC(2,1)=0.819；只验证实现，不代表真实效度。
 
 ## 快速开始
 
-要求 Python 3.9+，**核心功能零第三方依赖**（仅标准库）。`wordfreq`（固定 `==3.1.1`，Apache-2.0）为可选词频适配器。
+要求 Python 3.9+，**核心功能零第三方依赖**（仅标准库）。默认路径不依赖 `wordfreq`；`--use-wordfreq` 仅为历史兼容选项，需自行安装，不在默认依赖中。
 
 ```powershell
 # 在仓库根目录直接运行（无需安装）
@@ -225,35 +236,36 @@ python -m cijie benchmark
 python -m cijie benchmark --auto
 python -m cijie autolabel-eval
 
-# 4) 交叉验证 + Bootstrap；嵌套交叉验证（需 wordfreq）
+# 4) 交叉验证 + Bootstrap；嵌套交叉验证（使用随包自有词频画像）
 python -m cijie validate
 python -m cijie validate --data data/holdout_lexicon.tsv
 python -m cijie validate --nested --repeats 5 --bootstrap 1000
 
-# 5) v1.3/v1.4 可靠性校准 / 维度诊断 / 统计工具自检
+# 5) 可靠性校准 / 维度诊断 / 统计工具自检
 python -m cijie calibrate-reliability
 python -m cijie diagnostics
 python -m cijie simulate --reps 20 --persons 80 --items 12
 
-# 6) v1.14 学段对齐、原创学习资料、文本画像与许可审计
+# 6) 学段对齐、原创学习资料、文本画像、学段预设与许可审计
 python -m cijie grade-map --input data/cijie_lexicon.tsv --out data/cijie_grade_aligned.tsv --summary reports/v1.14/grade_alignment.json --json
 python -m cijie make-materials --input data/cijie_lexicon.tsv --out reports/materials/G1 --band G1 --limit 12
 python -m cijie profile-text examples/sample_corpus.txt --lexicon data/cijie_lexicon.tsv --known-band G3 --json
+python -m cijie school-presets --input data/cijie_lexicon.tsv --out reports/school_presets
 python -m cijie license-audit data/cijie_lexicon.tsv --json
 
-# 7) 外部验证工具包与词表校验、演示
+# 7) 外部验证工具包、词表校验、演示与测试
 python scripts/make_rating_sheets.py --input data/anchor_lexicon.tsv --out reports/external_kit --raters 3 --seed 42
 python -m cijie check-lexicon data/anchor_lexicon.tsv
 python -m cijie check-graded-lexicon data/cijie_lexicon.tsv
 python -m cijie demo
 python -m unittest discover -s tests
-PYTHONPATH=src python scripts/check_baseline.py
+python scripts/check_baseline.py
 ```
 
 也可安装为命令行工具（可选）：
 
 ```powershell
-pip install -e ".[freq]"
+pip install -e .
 cijie score cat
 ```
 
@@ -265,49 +277,70 @@ cijie score cat
 # 仅有单词的清单：零标注基线（置信度「低」，适合初筛/排序）
 python -m cijie batch words.txt --out scored.csv
 
-# 有词频但没有任何标注：自动标注器补齐（低可靠性）+ wordfreq；附校准后不确定性区间
-python -m cijie batch words.txt --out scored.csv --use-wordfreq --auto-annotate --interval --calibrate-probabilities --samples 500
+# 用自有合法语料生成 zipf 列，再合并进词表
+python -m cijie corpus my_texts/*.txt --out freq.tsv
+
+# 有词频但没有任何标注：自动标注器补齐（低可靠性）+ 不确定性区间
+python -m cijie batch words_with_zipf.csv --out scored.csv --auto-annotate --interval --calibrate-probabilities --samples 500
 ```
 
 输出在原始列后追加：
 
-`cji, stage_code, stage_name_zh, profile, evidence_ratio, confidence, auto_annotated, cji_low, cji_high, stage_probability, stage_probability_raw, probability_model, lemma, sense, score_F, score_P, score_O, score_M, score_C, score_X, error`。其中 `cji_low / cji_high / stage_probability*` 仅在 `--interval` 时填充；启用 `--calibrate-probabilities` 时 `stage_probability` 为校准值、`stage_probability_raw` 为原始 MC 值，未启用时 `probability_model=raw_monte_carlo_sensitivity`。
+`cji, stage_code, stage_name_zh, profile, evidence_ratio, confidence, auto_annotated, cji_low, cji_high, stage_probability, stage_probability_raw, probability_model, lemma, sense, score_F, score_P, score_O, score_M, score_C, score_X, error`。其中 `cji_low / cji_high / stage_probability*` 仅在 `--interval` 时填充；启用 `--calibrate-probabilities` 时 `stage_probability` 为校准值、`stage_probability_raw` 为原始 MC 值。
 
 **没有标注数据怎么办？**
 
-1. 词频：`pip install "wordfreq==3.1.1"` 后加 `--use-wordfreq`；或用自有合法语料 `python -m cijie corpus my_texts/*.txt --out freq.tsv` 生成自己的 `zipf` 列再合并进词表。
+1. 词频：默认使用词库自带的自有 `zipf`；自有文本可用 `python -m cijie corpus` 生成；`--use-wordfreq` 仅为旧工作流兼容，不建议作为默认来源。
 2. 语义/语域：可批量补充 `pos / register / concreteness` 三列，或使用 `--auto-annotate`；也可只补充部分词、其余自动降级。
 3. IPA：有最好；没有则由拼写规则估计，输出中 `score_P` 仍可用但可靠性按经验校准折减为 0.76。
 
-## 分级词库 v1（轻量自动标注版）
+## 分级词库（v1.54，60 列）
 
-仓库内置一份**原创选词**的分级词库：`data/cijie_lexicon.tsv`（**15,745 词**，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, pos, register, concreteness, opacity, zipf, stage_code, cji, cji_low, cji_high, stage_probability, confidence, evidence_ratio, review_status, gai, grade_band, theme, lemma_id` 等。选词由项目自拟/派生并人工筛选，未复制教材词表、词典释义、考纲或商业词库；IPA 优先由 CMUdict 经 `eng-to-ipa` 转写并致谢 CMU（14,601 词）；英式拼写归一化复用 CMU 37 词（`cmudict_spelling_variant`）；其余由 Misaki 发音词典（Apache-2.0，构建期参考，1,055 词，`misaki_lexicon_ipa`）与本项目原创规则（52 词，`cijie_morph_ipa` / `cijie_rule_ipa`）补齐，**已无 eSpeak 音标**；词频仅用 `wordfreq==3.1.1` 数值特征。
+仓库内置一份**原创选词**的分级词库：`data/cijie_lexicon.tsv`（**15,753 词**，`src/cijie/data/` 有随包副本），字段包括 `word, ipa, ipa_source, pos, register, concreteness, opacity, zipf, zipf_source, frequency_evidence, zipf_confidence, stage_code, cji, gai, gai_margin, grade_band, topics, lemma_id, review_status` 等。
+
+- **选词与编排**：由项目自拟候选并独立整理，未复制教材词表、词典释义、考纲或商业词库。
+- **IPA**：CMUdict 14,494 词 + Misaki 1,055 词 + 本项目人工校订 204 词（`cijie_manual_ipa`）；无 eSpeak；覆盖 100%。
+- **词频**：`CiJie-Original-Frequency-1.4`，由 Project Gutenberg 版权到期英文文本（977 本，文本未随库分发）与 65 篇项目原创语料统计；`own_profile` 14,743 + `own_modern_supplement` 1,010；无第三方频率表。
+- **标注状态**：`review_status` 为 `auto_assisted_unreviewed` 15,441 / `curated_overrides_unreviewed` 312；`pos` 覆盖 100%，但仍是自动辅助 + 人工核定混合层，不是纸质词典级精校。
 
 ```powershell
 # 质检（列、重复、字符、阶段、置信度、数值范围）
 python -m cijie check-graded-lexicon data/cijie_lexicon.tsv --json
 
-# 用固定随机种子复现构建（需 pip install "wordfreq==3.1.1" eng-to-ipa）
+# 用固定随机种子复现构建（依赖见 pyproject.toml 可选组）
 python scripts/build_lexicon.py --src-dir data/lexicon_src --out data/cijie_lexicon.tsv --summary reports/lexicon_v1/summary.json --samples 300 --seed 42
 ```
 
-**重要边界**：这是自动辅助词库，不是精校词典。`pos` 采用原创常见词白名单 + G1 全量复核层 + 补词显式核定表 + 扩充形态规则（整体覆盖 95.09%，只给一个首要词性），`register` 覆盖率 49.72%（其中 312 个高阶词为归类），`concreteness` 多为粗估、312 个高阶词有 curated 语义标注，`opacity` 仅 312 个高阶词提供；15,433 词为 `auto_assisted_unreviewed`，312 个高阶词为 `curated_overrides_unreviewed`（G1 400 词另做专项词性/释义/例句核定）。阶段分布 S1 181 / S2 2,183 / S3 5,089 / S4 2,459 / S5 1,922 / S6 3,911，IPA 100%（CMU 14,601 词 + 拼写变体 37 词 + Misaki 1,055 词 + 本项目规则 52 词）。已生成 800 条优先复核队列 `reports/lexicon_v1/review_queue.tsv` 与 G1–G4 定向队列 `reports/v1.17/review_queue_g1_g4.tsv`，应按队列逐词人工核对后再标记为已复核。完整字段、覆盖率、目标规模评估、许可与复核路线见 [`docs/LEXICON.md`](docs/LEXICON.md)。
+完整字段、覆盖与许可见 [`docs/LEXICON.md`](docs/LEXICON.md)、[`docs/DATA_CARD.md`](docs/DATA_CARD.md) 与 [`docs/PROVENANCE.md`](docs/PROVENANCE.md)。
+
+## 学段学习包（v1.54 新增）
+
+`dist_data/cijie-1.54.0/stage_packs/` 提供 11 档学段学习包，每档包含完整 `.jsonl`（含 ipa / topics / meaning_zh / example_original / senses / phrases / usage_notes）与扁平 `.tsv`，另有 `manifest.json`。生成脚本：
+
+```powershell
+python scripts/export_stage_packs_v154.py
+```
+
+学习包是原创可配置学段预设的导出，不是官方课标词表；各档目标词量与覆盖见 [`docs/CURRICULUM_MATRIX_v1.54.md`](docs/CURRICULUM_MATRIX_v1.54.md)。
 
 ## 校准、验证与心理测量工具
 
 ```powershell
 # 用自有标签重算边界（锚点应复现 [29.6, 42.2, 56.0, 64.8, 72.7]）
-python -m cijie calibrate data/anchor_lexicon.tsv --use-wordfreq
+python -m cijie calibrate data/anchor_lexicon.tsv
 
 # 分层 K 折交叉验证 + Bootstrap / 嵌套交叉验证
 python -m cijie validate --folds 5 --bootstrap 1000 --out validation.json
 python -m cijie validate --nested --bootstrap 1000 --out nested.json
 
 # 岭回归学习维度权重（研究/对照）
-python -m cijie fit-weights data/anchor_lexicon.tsv --use-wordfreq --ridge 0.1
+python -m cijie fit-weights data/anchor_lexicon.tsv --ridge 0.1
 
 # 对 0/1 作答矩阵拟合 Rasch 1PL（表头为词项，每行一名学习者）
 python -m cijie rasch responses.csv --json
+
+# 匿名作答日志 → Rasch/CJI 真实效度分析（需真实数据，详见 docs/REAL_VALIDATION_PLAYBOOK.md）
+python scripts/real_efficacy_v155.py --input responses.csv --out reports/real_efficacy
 
 # 独立评分者一致性（Krippendorff α / 加权 κ / ICC(2,1)）
 python -m cijie irr ratings.csv --level ordinal
@@ -319,7 +352,7 @@ python -m cijie dif responses.csv
 python -m cijie check-lexicon data/holdout_lexicon.tsv --json
 ```
 
-Python 库还提供：`cijie.irr.cohen_kappa / krippendorff_alpha / icc_2_1`、`cijie.psychometrics.mantel_haenszel_dif`、`cijie.psychometrics.fit_rasch`、`cijie.calibration.bradley_terry_bootstrap_ci`、`cijie.validation.nested_cross_validate / repeated_nested_cv / paired_bootstrap_comparison / bootstrap_boundary_samples`、`cijie.estimate_uncertainty`、`cijie.reliability.calibrate_reliability`、`cijie.diagnostics.dimension_correlations / ablation_analysis / evaluate_stage_probabilities`、`cijie.simulation.run_simulation_suite` 等，详见 [`docs/ALGORITHM.md`](docs/ALGORITHM.md)、[`docs/CALIBRATION.md`](docs/CALIBRATION.md) 与 [`docs/VALIDATION_PROTOCOL.md`](docs/VALIDATION_PROTOCOL.md)。
+Python 库还提供：`cijie.irr`、`cijie.psychometrics`、`cijie.calibration`、`cijie.validation`、`cijie.reliability`、`cijie.diagnostics`、`cijie.simulation`、`cijie.feedback`、`cijie.estimate_uncertainty` 等，详见 [`docs/ALGORITHM.md`](docs/ALGORITHM.md)、[`docs/CALIBRATION.md`](docs/CALIBRATION.md) 与 [`docs/VALIDATION_PROTOCOL.md`](docs/VALIDATION_PROTOCOL.md)。
 
 ## 作为 Python 库使用
 
@@ -349,109 +382,63 @@ print(full["uncertainty"]["stage_probability"])       # 校准后各阶概率
 print(full["uncertainty"]["stage_probability_raw"])   # 原始 MC 概率
 ```
 
-## 仓库结构
+## 仓库结构（当前主干）
 
 ```text
 cijie-grading/
 ├── README.md                    本文件
 ├── LICENSE                      MIT（代码）
-├── LICENSE-DOCS.md              CiJie Original Content License 1.0（原创文档/词表/模板，可商用须署名）
+├── LICENSE-DOCS.md              CiJie Original Content License 1.0（原创文档/词表/数据/学习包）
 ├── CHANGELOG.md                 版本记录
-├── CITATION.cff                 引用元数据
+├── CITATION.cff / .zenodo.json  引用与归档元数据
 ├── CONTRIBUTING.md              贡献与版权规范
-├── pyproject.toml               打包与 cijie 命令行入口；freq 可选依赖固定 wordfreq==3.1.1
-├── scripts/check_baseline.py    CI 冻结指标回归断言
-├── scripts/make_rating_sheets.py 外部盲评评分表生成器
-├── reports/v1.4/                v1.4 诊断、外部工具包与复现报告
-├── reports/v1.3/                v1.3 全量评估 JSON（基准/验证/诊断/模拟/可靠性）
-├── reports/v1.2/                v1.2 历史评估 JSON（可复现对照）
+├── pyproject.toml               打包与 cijie 命令行入口
 ├── src/cijie/
-│   ├── orthography.py           维度 O：正字法负荷
-│   ├── phonology.py             维度 P：语音负荷（IPA / 拼写估计）
-│   ├── morphology.py            维度 M：形态负荷（不透明词保护 + 词首合法性校验）
-│   ├── autolabel.py             低可靠性自动标注启发式（v1.3 语域保守弃权）
 │   ├── scoring.py               六维、可靠性折减、收缩瓶颈、双轴、不确定性、聚合
 │   ├── stages.py                六阶与冻结边界
-│   ├── profiles.py              学习画像（balanced / receptive / productive）
-│   ├── grade_alignment.py       v1.15 GAI-1.1 学段对齐与 G1–G7 配额（内容敏感词后置）
-│   ├── l2_profile.py            v1.14 中文母语迁移负荷（辅助列）
-│   ├── lemmatize.py             v1.15 轻量词形还原（屈折/不规则）
-│   ├── maturity.py              v1.15 内容敏感性标记（medium/high）
-│   ├── themes.py                v1.16 41 个原创轻量主题标签（含屈折/派生/复合启发式）
-│   ├── text_profile.py          v1.15 文本级阶段覆盖、新词与词形还原画像
-│   ├── core_content.py          v1.17 678 条原创释义与例句（G1 400/400 全覆盖）
-│   ├── core_content_g1.py       v1.16 G1 344 词原创释义与例句补全
-│   ├── core_content_g1_plus.py  v1.17 G1 扩充/边界词原创释义与例句补全
-│   ├── pos_core_g1.py            v1.17 G1 400 词词性复核层与具象度修正
-│   ├── pos_supplement.py         v1.17 补词与低置信词显式词性核定
-│   ├── passages.py              v1.16 G1–G6 原创短文、对话与听力脚本
-│   ├── senses_phrases.py        v1.15 32 条多义项+30 条短语原创种子
-│   ├── materials.py             v1.15 CGM-1.1 原创词卡/练习纸/答案页生成与质检
-│   ├── ai_validation.py         v1.15 合成 AI 教师盲评与学生 Rasch 预验证
-│   ├── external_validation.py   v1.16 真实人类 L2 AoA 外部效标验证
-│   ├── g2p.py                   v1.16 自研 G2P 桥：Misaki 参考 + 原创形态/例外规则
-│   ├── feedback.py              v1.15 匿名作答日志→Rasch 词项校准闭环
-│   ├── provenance.py            v1.16 来源台账与许可审计
-│   ├── lexicon.py               词表加载与结构校验
-│   ├── pos_lexicon.py           原创常见词词性白名单
-│   ├── lexicon_review.py        词库人工复核优先级
-│   ├── corpus.py                自有语料词频（zipf）估计
-│   ├── irr.py                   评分者一致性（Krippendorff α / Cohen κ / ICC）
-│   ├── calibration.py           Spearman / 阈值校准 / Bradley–Terry / 概率校准变换
-│   ├── validation.py            分层 K 折 / 嵌套 CV / 重复嵌套 / Bootstrap / 配对 Bootstrap
-│   ├── psychometrics.py         岭回归 / Rasch 1PL（SE、MNSQ、分离信度）/ MH DIF
-│   ├── reliability.py           v1.3 经验可靠性校准
-│   ├── diagnostics.py           v1.3/v1.4 维度诊断、消融、概率校准、影子模型、公平性、不确定性归因
-│   ├── simulation.py            v1.3 Rasch/DIF/BT/IRR 蒙特卡洛自检
-│   ├── benchmark.py             锚点基准与自动标注器评估
-│   ├── data/                    随包内置的锚点/留出词表（与仓库 data/ 同步）
-│   └── cli.py                   命令行工具
-├── data/
-│   ├── anchor_lexicon.tsv       150 词原创锚点词表（开发/校准用）
-│   ├── holdout_lexicon.tsv      60 词原创留出集（v1.1 首次评估、v1.2–v1.4 复评）
-│   ├── cijie_lexicon.tsv        15,745 词原创分级词库（自动标注辅助版）
-│   ├── cijie_core_content.tsv   678 条原创中文释义+例句
-│   ├── cijie_senses_phrases.tsv 32 条多义项+30 条短语原创种子
-│   └── lexicon_src/             原创候选词源（part1–part38.txt）
-├── docs/
-│   ├── ALGORITHM.md             算法规范与公式（CGF-1.4）
-│   ├── LEXICON.md               分级词库 v1：字段、覆盖、已知局限与许可
-│   ├── CALIBRATION.md           校准、验证结果与误差分析
-│   ├── VALIDATION_PROTOCOL.md   外部评分者/学习者/DIF 验证协议
-│   ├── EXTERNAL_VALIDATION_KIT.md 外部盲评/Rasch 导入工具包说明
-│   ├── PREREGISTRATION_TEMPLATE.md 外部验证预注册模板
-│   ├── AI_VALIDATION.md         v1.15 AI 模拟预验证（非真人外部效度）
-│   ├── EXTERNAL_VALIDATION.md   v1.16 真实人类 L2 AoA 外部效标验证与边界
-│   ├── DATA_LOOP.md             v1.15 小程序匿名作答数据闭环
-│   └── COPYRIGHT.md             版权与合规白皮书
-├── examples/                    原创示例文本、示例词表、评分/Rasch 模板
-├── tests/                       单元测试（纯标准库，v1.16 新增外部效标/原创/CLI 回归）
-└── .github/workflows/ci.yml     GitHub Actions（3.9/3.11/3.13：测试、基线、嵌套 CV、打包）
+│   ├── grade_alignment.py       GAI-1.2 学段对齐、G1–G7、11 档学段预设
+│   ├── grade_alignment / child_language / lexicon.py  词库加载、儿童适龄池与预设
+│   ├── core_content*.py         13,907 条原创核心释义/例句
+│   ├── senses_*.py / phrases_*.py / senses_phrases.py  3,046 条义项/短语（v1.52–v1.54）
+│   ├── usage_notes*.py          758 条用法易错提示（v1.52–v1.54）
+│   ├── curriculum_topics.py / themes.py  话题索引与主题标签
+│   ├── materials.py / passages.py / study_plan.py  原创学习资料生成
+│   ├── feedback.py              匿名作答日志 → Rasch 词项校准
+│   ├── external_validation.py   Wang & Chen (2020) 外部效标
+│   ├── g2p.py / manual_ipa.py   IPA 规则与人工校订层
+│   ├── provenance.py / lexicon_review.py  来源与复核工具
+│   ├── cli.py                   命令行入口
+│   └── data/                    随包内置的词库、核心内容、义项/短语、用法、NOTICE
+├── data/                        词库、原创核心内容、义项/短语、用法、话题、来源台账
+├── scripts/                     构建、导出、审计、报告与发布脚本（v1.54 为 *_v154.py）
+├── reports/v1.18/               当前版本诊断与发布报告
+├── docs/                        算法、合规、Model Card、Data Card、路线图与各版本报告
+├── dist_data/cijie-1.54.0/      数据契约（8 JSONL + schema + manifest + NOTICE + stage_packs）
+├── examples/                    原创示例文本与外部验证模板
+├── tests/                       单元与回归测试（纯标准库）
+└── .github/workflows/ci.yml     GitHub Actions
 ```
 
 ## 版权与合规
 
-- **算法、代码、规范、锚点词表、留出词表、分级词库选词、GAI 学段对齐、原创释义/例句/短文/对话/听力脚本与学习资料模板均为原创**；仓库不含任何教材词表/目录/课文/角色名、词典释义或考纲原文。词库 IPA 由 CMU Pronouncing Dictionary 转写并致谢 CMU；其余音标在构建期参考 Misaki 发音词典（Apache-2.0）并由本项目规则补齐，已无 eSpeak；词频仅用 `wordfreq` 数值特征；外部效标只保留 Wang & Chen (2020) 聚合统计与 CC BY 4.0 署名。
-- 代码：MIT；原创文档、词表、标注、学段配额与学习资料模板：**CiJie Original Content License 1.0**（见 `LICENSE-DOCS.md`）——作者保留版权，允许含商业用途的使用并须署名；作者本人可不受限制地用于自己的小程序与商业产品。第三方组件条款与商业发布清单见 `docs/PROVENANCE.md`。
-- 你输入词表的权利状态不因使用本算法而改变；请自行确保其来源合法。详见 [`docs/COPYRIGHT.md`](docs/COPYRIGHT.md)。
+- **算法、代码、规范、锚点词表、留出词表、分级词库选词、GAI 学段对齐、原创释义/例句/短文/对话/听力脚本、义项/短语/用法提示与学段学习包均为项目原创或由原创数据派生**；仓库不含任何教材词表/目录/课文/角色名、词典释义或考纲原文。
+- **IPA**：由 CMU Pronouncing Dictionary 转写（14,494 词）、构建期参考 Misaki 发音词典（Apache-2.0，1,055 词）并由本项目人工校订（204 词）与规则补齐；无 eSpeak。按当前项目决策，暂不追求 IPA 完全自有版权，项目不宣称 IPA 从零原创或绝对零法律风险。
+- **词频**：`CiJie-Original-Frequency-1.4`，自建公版 + 原创语料画像，无 `wordfreq`，无第三方频率表。
+- **外部效标**：仅保留 Wang & Chen (2020) 聚合统计与 CC BY 4.0 署名，不再分发原始数据。
+- **许可分层**：代码 MIT；原创文档、词表、标注、学段配额、原创内容与学习包为 **CiJie Original Content License 1.0**（见 `LICENSE-DOCS.md`）——作者保留版权，允许含商业用途的使用并须署名；作者本人可不受限制地用于自己的小程序与商业产品。第三方组件条款见 `docs/PROVENANCE.md`。
+- 你输入词表的权利状态不因使用本算法而改变；请自行确保其来源合法。详见 [`docs/COPYRIGHT.md`](docs/COPYRIGHT.md) 与 [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md)。
 
 ## 局限与诚实的边界
 
-- 一维分数无法穷尽多义词、词形变化、短语与习语；建议按 `lemma` + `sense` 分条打分。形态切分与拼写语音估计是启发式代理，可靠性已折减而非「精确测量」。
-- **自动标注模式只适合预标注与粗排**：锚点上精确命中 40.0%、留出集 45.0%，明显弱于人工标注模式；语域自动标注覆盖仅 62%，不应把它当成答案。
-- **分级词库 v1 是自动辅助未复核版**：`pos/register/concreteness` 为启发式候选，存在误判；全部 15,745 词仍为 `auto_assisted_unreviewed` / `curated_overrides_unreviewed`，不应未经人工复核直接作为权威词典或官方学段对应发布。
-- **AI 模拟验证不是外部效度**：v1.15 的教师盲评与学生试测由本项目合成模型生成（`synthetic_ai_validation`、`external_validity=false`），只能证明流程可运行、指标可复现。v1.16 新增的 Wang & Chen (2020) 验证是**真实人类 L2 AoA 方向性外部效标**，不是中国课程标准效度、不是真人教师盲评，也不是直接难度评分；完整边界见 `docs/EXTERNAL_VALIDATION.md`。
-- **原创内容已大幅补强但仍是内容包，不是全库词典**：678 条原创中文释义与例句，G1 400/400 全覆盖；G2–G7 仅部分覆盖，其余词不编造释义。主题标签 41 个、覆盖 4,321/15,745（27.44%），仍是种子启发式而非完整语义分类；18 篇 G1–G6 原创短文/对话/听力脚本是可直接使用的样库，不是每个主题/学段的无限生成器。
-- **词形还原是轻量启发式**：覆盖常见屈折与不规则表，不处理全部派生词、短语动词或词性歧义；文本画像仍不能替代人工审读。
-- **音标已去 eSpeak，但仍是机器/规则预标注**：CMU 14,601 词 + Misaki 参考 1,055 词 + 本项目规则 52 词；未逐词由母语者人工听审，不能宣称达到纸质词典精校等级。
-- **G1–G4 复核队列不等于人工复核完成**：`reports/v1.17/review_queue_g1_g4.tsv` 只是按风险排序的待审入口；产品上线前仍需真人抽审并保留 `review_status`。
-- **维度并非正交**：P–O 相关 0.849、C–X 相关 0.822，VIF 虽均 <5 但提示部分维度共享词长/语义方差；消融显示 M 在当前锚点无显著独立增量。
-- **默认仍保留原始阶段概率**：`estimate_uncertainty(..., calibrate_probabilities=True)` / `--calibrate-probabilities` 才输出锚点拟合的温度缩放+均匀混合校准概率（ECE 0.074）；默认参数来自作者锚点，高 stakes 决策前应在自有独立数据上重新拟合。
-- **不确定性区间只传播输入测量误差**（独立、正态、由可靠性近似）；可选传播 Bootstrap 边界，但不包含词频领域偏差、标签体系或模型结构偏差。
-- **嵌套 CV 显示重学权重在小样本上不如先验权重**（76.0% vs 78.0%）；默认权重未改动。
-- 词频随语料领域变化；`wordfreq` 为第三方开源数据源（Apache-2.0），固定 `==3.1.1`，不随本仓库分发。
-- 开发锚点与留出集均由同一作者编写，仍是「作者体系内」验证；v1.16 已补真实人类 L2 AoA 方向性效标，但**仍无独立教师盲评、真实学生常模或中国课程标准效度**——工具与协议已就绪，不等于全面效度已被验证。
-- 六阶的「参考学段」只是阅读体感参考，不是任何教材或课标的官方对应。
+- **词库是自动辅助 + 人工核定层，不是精校词典**：`review_status` 15,441 词为 `auto_assisted_unreviewed`、312 词为 `curated_overrides_unreviewed`；不应未经抽审直接作为权威词典发布。
+- **原创内容不是全库词典**：核心 13,907 条，G1–G6 100%、G7 66.36%（余 1,846 词未覆盖）；义项/短语 3,046 条、用法 758 条，全库摊薄深度仍低（核心词有义项 6.57%、有用法 3.78%），深度资源优先覆盖高频段。
+- **真实效度证据有限**：真实人类 L2 AoA 外部效标 ρ=0.469（n=1,740），是方向性相关而非中国课程标准效度；真实逐词增量效度因缺少外部原始表不可得；真人教师双评、学生试测与 IRT 尚未实施。AI 模拟结果一律标注 `synthetic=true / human_review=false`，不得宣传为真人研究。
+- **学段预设与探针是原创可配置工具**：11 档预设与四套探针不是官方课标词表，不能对外表述为“官方覆盖率”或“同步课标”。
+- **模型结构局限**：P–O、C–X 相关较高；M 维度在锚点上无显著独立增量；G2–G3 均值轻微倒挂（中位数方向正常）；GAI 后验低置信 35.8%，低置信词不宜单独用于高 stakes 分班。
+- **词频与语料局限**：公版文本存在时代偏差，现代补充词 1,010 个多为短文本单次出现 + 经验贝叶斯收缩（`zipf_confidence=medium`），不等同大池实测。
+- **音标是机器/规则 + 人工校订混合层**：未逐词由母语者听审，不能宣称达到纸质词典精校等级。
+- **不确定性区间只传播输入测量误差**（独立、正态、由可靠性近似），不包含词频领域偏差、标签体系或模型结构偏差。
+- 六阶的「参考学段」只是阅读体感参考，不是任何教材或课标的官方对应。完整边界见 [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md) 与 [`docs/DATA_CARD.md`](docs/DATA_CARD.md)。
 
 ## 引用
 
@@ -460,10 +447,12 @@ cijie-grading/
   title  = {词阶 CiJie: 六维六阶词汇难度分级算法 (CGF-1.4)},
   author = {goodfineday},
   year   = {2026},
-  version = {1.16.0},
+  version = {1.55.0},
   url    = {https://github.com/goodfineday/cijie-grading}
 }
 ```
+
+归档 DOI 待 Zenodo 首次归档后写入 `CITATION.cff`；`CITATION.cff` 与 `.zenodo.json` 已准备好归档元数据。
 
 ## 联系与商业授权
 

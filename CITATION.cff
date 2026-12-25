@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.54.0
+version: 1.55.0
 date-released: "2026-12-25"
 license: MIT
 authors:
@@ -16,22 +16,21 @@ keywords:
   - education
 abstract: >-
   CiJie Grading Framework (CGF) is an original, reproducible six-dimension,
-  six-stage English vocabulary difficulty grading algorithm with empirical
-  reliability calibration, conservative autolabel abstention, shrunk-bottleneck
-  aggregation, uncertainty estimation, probability calibration, diagnostics and
-  psychometric validation tools. CiJie-2.2 adds the Grade Alignment Index
-  (GAI-1.2) for Chinese learner stage suggestions with child-appropriateness pool,
-  stable absolute levels, content-safety floors, a Chinese-L1 transfer load
-  profile, lightweight lemmatization, text-level profiling, original
-  learning-material generation, 8,193 original core gloss/example entries,
-  AI-simulated internal pre-validation (not human external validity), an
-  anonymous feedback-to-Rasch data loop, a commercial-friendly original-content
-  license, real-human L2 age-of-acquisition external criterion validation
-  (Wang & Chen, 2020, CC BY 4.0, aggregate statistics only), build-time
-  Misaki-referenced plus original-rule G2P without eSpeak, full G1–G4 original
-  gloss/example coverage, G5 60.04%, G6/G7 pilot entries, 41 themes, a
-  15,753-word original graded lexicon with deep-audit fixes, and 18 original
-  graded passages/dialogues/listening scripts.
-
-
-
+  six-stage English vocabulary difficulty grading framework (CGF-1.4) with a
+  Chinese learner grade-alignment layer (GAI-1.2), a 15,753-word original
+  graded lexicon with 100% standard IPA, 13,907 original core gloss/example
+  entries (G1-G6 100%, G7 66.36%), 3,046 senses/phrases, 758 usage notes,
+  6,595 topic rows, 13,907 per-entry provenance records, and 11 school-stage
+  learning packs (31,100 rows). It uses an original frequency profile
+  (CiJie-Original-Frequency-1.4) computed from public-domain Project Gutenberg
+  texts and 65 original CiJie corpus texts; no wordfreq or third-party
+  frequency table is used. The package includes uncertainty estimation,
+  probability calibration, psychometric validation tools, an anonymous
+  feedback-to-Rasch data loop, real-data efficacy tooling, a model card, a
+  data card, and a commercial-friendly CiJie Original Content License 1.0 for
+  original content. External criterion: Wang & Chen (2020) L2
+  age-of-acquisition norms (CC BY 4.0, aggregate statistics only). AI-assisted
+  content is labeled synthetic=true / human_review=false; real student
+  efficacy data has not yet been collected. IPA sources: CMUdict (14,494),
+  Misaki (1,055, Apache-2.0) and CiJie manual revisions (204); IPA is not
+  claimed to be fully original or risk-free.

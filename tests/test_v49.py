@@ -17,7 +17,7 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV49(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.54.0")
+        self.assertEqual(__version__, "1.55.0")
 
     def test_core_content_13907(self):
         self.assertEqual(len(CORE_ENTRIES), 13907)

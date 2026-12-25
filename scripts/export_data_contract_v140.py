@@ -14,10 +14,10 @@ import shutil
 from pathlib import Path
 from typing import Any, Dict, List
 
+from cijie import __version__ as LEXICON_VERSION
 from cijie.grade_alignment import gai_level_posterior
 
 ROOT = Path(__file__).resolve().parent.parent
-LEXICON_VERSION = "1.54.0"
 SCHEMA_VERSION = "cijie-data-contract-1.1"
 
 FLOAT_FIELDS = {"zipf", "cji", "cji_low", "cji_high", "gai", "gai_ease", "gai_margin", "l2_zh_load", "child_score"}
@@ -76,7 +76,7 @@ def sha256_file(path: Path) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / "cijie-1.54.0")
+    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / f"cijie-{LEXICON_VERSION}")
     args = ap.parse_args()
     out_dir = args.out_dir
     out_dir.mkdir(parents=True, exist_ok=True)

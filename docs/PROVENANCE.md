@@ -1,61 +1,65 @@
-# 词阶 CiJie 来源台账与商业合规说明（v1.23）
+# 词阶 CiJie 来源台账与商业合规说明（v1.55）
 
-> 结论先行：**算法、选词、标注、学段配额、原创释义/例句/短文/对话/听力脚本归作者所有，采用可商用的 CiJie Original Content License 1.0；代码为 MIT。商业小程序可以使用。** 但这不构成法律意见：第三方词典/词频/外部常模仍受各自许可约束，未人工复核的自动标注也仍是“预标注”。
+> 结论先行：**算法、选词、标注、学段配额、原创释义/例句/短文/对话/听力脚本、义项/短语、用法提示与学段学习包归作者所有，采用可商用的 CiJie Original Content License 1.0；代码为 MIT。商业小程序可以使用。** 但本文件不构成法律意见：CMUdict、Misaki、Wang & Chen (2020) 等第三方成分仍受各自许可约束，未人工复核的自动标注仍是“预标注”，律师复核、软著与商标尚未办理。
 
-## 1. 来源矩阵
+## 1. 来源矩阵（v1.55 当前状态）
 
 | 内容 | 位置/字段 | 来源 | 许可/状态 | 商业使用提示 |
 |---|---|---|---|---|
-| 六维算法、GAI、CGM、G2P 规则 | `src/cijie/**`、`docs/**` | 本项目原创 | 代码 MIT；文档/内容是 `CiJie-Original-Content-1.0` | 可商用；保留版权与署名 |
+| 六维算法、GAI、G2P 规则、评分与诊断代码 | `src/cijie/**`、`docs/**` | 本项目原创 | 代码 MIT；文档/内容是 `CiJie-Original-Content-1.0` | 可商用；保留版权与署名 |
 | 选词与词库编排 | `data/lexicon_src/**`、`data/cijie_lexicon.tsv` | 本项目原创候选与整理 | `CiJie-Original-Content-1.0` | 可商用；不复制教材/词典/考纲词表 |
 | 锚点/留出集 | `data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv` | 本项目原创 | `CiJie-Original-Content-1.0` | 可商用 |
-| 学段配额 G1–G7 | `grade_alignment.py` | 本项目原创默认配额 | `CiJie-Original-Content-1.0` | 是“建议配额”，不是官方大纲 |
-| 原创核心内容 | `core_content.py`、`core_content_g1.py`、`core_content_g1_plus.py`、`senses_phrases.py`、`data/cijie_core_content.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 678 条原创中文释义+例句；G1 400/400 全覆盖 |
-| 原创分级短文/对话/听力脚本 | `passages.py`、`reports/v1.17/passages/**` | 本项目独立创作 | `CiJie-Original-Content-1.0` | 18 篇 G1–G6 文本；不对应任何教材单元/课文 |
-| 补词与显式词性核定 | `pos_core_g1.py`、`pos_supplement.py`、`data/lexicon_src/part37.txt`、`part38.txt` | 本项目独立整理；其中星期/月份/国籍/国家/城市/节日等为公有领域词汇与事实性名称 | `CiJie-Original-Content-1.0` | 可商用；不复制教材/词典/考纲编排 |
-| CMUdict IPA | `ipa_source=cmudict_ipa` / `cmudict_spelling_variant` | CMU Pronouncing Dictionary（构建时经 `eng-to-ipa`） | CMUdict 通知条款；仓库不分发原始词典 | 保留 Carnegie Mellon University 致谢并复核当期条款 |
+| 学段配额 G1–G7 与 11 档学段预设 | `grade_alignment.py` | 本项目原创可配置预设 | `CiJie-Original-Content-1.0` | 是“建议配额/累计预设”，不是官方课标 |
+| 原创核心内容 | `core_content*.py`、`data/cijie_core_content.tsv` | 本项目独立撰写（AI 辅助 + 规则审计） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 13,907 条；G1–G6 100%、G7 66.36% |
+| 原创义项/短语 | `senses_*.py`、`phrases_*.py`、`senses_phrases.py`、`data/cijie_senses_phrases.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 1,331 义项 + 1,715 短语 = 3,046 条 |
+| 原创用法易错提示 | `usage_notes*.py`、`data/cijie_usage_notes.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 758 条 / 526 词 |
+| 学段学习包 | `dist_data/cijie-*/stage_packs/` | 由上述原创数据按预设派生 | `CiJie-Original-Content-1.0` | 11 档 / 31,100 行；非官方课标词表 |
+| 原创分级短文/对话/听力脚本、词卡/练习纸模板 | `passages.py`、`materials.py`、`reports/v1.17/passages/**` | 本项目独立创作 | `CiJie-Original-Content-1.0` | 不对应任何教材单元/课文 |
+| 话题索引与规则 | `curriculum_topics.py`、`themes.py`、`data/cijie_word_topics.tsv` | 本项目原创规则与人工整理 | `CiJie-Original-Content-1.0` | 6,595 行 / 6,333 词；规则为启发式 |
+| 词频画像 | `zipf`、`data/own_corpus/**`、`data/cijie_lexicon.tsv` | `CiJie-Original-Frequency-1.4`：Project Gutenberg 版权到期文本（977 本，文本未分发）+ 65 篇项目原创语料 | `CiJie-Original-Content-1.0`（聚合统计值）；不引入第三方频率表 | 无 wordfreq；公版文本存在时代偏差 |
+| CMUdict IPA | `ipa_source=cmudict_ipa`（14,494 词） | CMU Pronouncing Dictionary（构建时经 `eng-to-ipa`） | CMUdict 通知条款；仓库不分发原始词典 | 保留 Carnegie Mellon University 致谢并复核当期条款 |
 | Misaki IPA 参考 | `ipa_source=misaki_lexicon_ipa`（1,055 词） | Misaki 英语 gold/silver 发音词典（Apache-2.0，仅构建时读取） | Apache-2.0；仓库不分发原始词典，仅保存音素串 | 保留上游 NOTICE；按 Apache-2.0 条款复核 |
-| 自研规则 IPA | `ipa_source=cijie_morph_ipa` / `cijie_rule_ipa` | 本项目拼写变体、词缀组合、复合词与手写标准 IPA 规则 | `CiJie-Original-Content-1.0` | 可商用；仍建议对低资源词人工抽审 |
-| wordfreq zipf | `zipf` 字段 | `wordfreq==3.1.1`（仅构建时读取数值） | Apache-2.0 上游条款；仓库不分发包与语料 | 保留通知并按上游条款复核 |
+| 人工校订 IPA | `ipa_source=cijie_manual_ipa`（204 词，`manual_ipa.py`） | 本项目人工校订标准美式 IPA | `CiJie-Original-Content-1.0` | 可商用；建议产品上线前继续抽审 |
 | 外部效标常模 | `reports/v1.17/external_aoa_validation.json` | Wang & Chen (2020), Frontiers in Psychology 11:554785, DOI 10.3389/fpsyg.2020.554785 | CC BY 4.0；仓库不分发原始补充数据，只保留聚合统计与署名 | 可商用；保留完整引用与许可证声明 |
 | 用户输入词表 | `batch/grade-map/make-materials` 输入 | 用户提供 | 由用户自行确保权利 | 算法只计算，不改变输入权属 |
 
-## 2. eSpeak 许可边界已从数据层移除
+## 2. 音标（IPA）许可边界
 
-v1.16 不再使用 `piper-tts`/eSpeak NG。原 1,104 个 `espeak_ng_ipa` 词已按以下顺序重建：
-
-1. Misaki gold/silver 词典命中 1,055 词（`misaki_lexicon_ipa`）；
-2. 英式拼写变体、派生前缀/后缀、复合词由本项目 `cijie.g2p` 规则组合 43 词（`cijie_morph_ipa`）；
-3. 少量极端拼写/词典异常读法用手写标准 IPA 例外表 9 词（`cijie_rule_ipa`，含 `cod`、`tv`）。
-
-当前 `ipa_source` 中 eSpeak 为 0；IPA 覆盖仍为 100%。这些音标仍是**机器/规则预标注**，未逐词由母语者人工听审，不能宣称达到纸质词典精校等级。
+- 当前主词库 15,753 词 IPA 覆盖 100%：`cmudict_ipa` 14,494 / `misaki_lexicon_ipa` 1,055 / `cijie_manual_ipa` 204。
+- 早期版本使用过的 eSpeak NG 音标已从数据层完全移除（当前 `espeak_ng_ipa` 为 0）。
+- `data/cijie_lexicon_clean.tsv` 为不含任何第三方 IPA 字符串的 clean-room 对照词库（`ipa` 为空，P 维改用本项目拼写估计），按设计仅作敏感性对照，不能替代带 IPA 的学习词库。
+- 按项目当前决策，**暂不追求 IPA 完全自有版权**；项目不宣称 IPA 从零原创，也不宣称绝对零法律风险。
 
 ## 3. 为什么“可商用”不等于“可以不再复核”
 
 - **许可层面**：原创内容采用可商用许可，作者自用不受限制；第三方成分各自保留许可。
-- **事实层面**：15,745 词仍为 `auto_assisted_unreviewed`，312 个高阶词为 `curated_overrides_unreviewed`；音标为词典参考或规则生成。许可是“授权”，不是“内容准确率保证”。
-- **发布层面**：面向用户时保留 `review_status`、`ipa_source` 与“自动辅助/参考分级”说明；按 `review_queue.tsv` 与 G1–G4 定向队列做人工抽审，儿童内容优先。
+- **事实层面**：当前 15,753 词中 `auto_assisted_unreviewed` 15,441 词、`curated_overrides_unreviewed` 312 词；`pos` 覆盖 100%，但仍是自动辅助 + 人工核定混合层；IPA 为词典参考 + 人工校订 + 规则生成。
+- **内容层面**：核心 13,907 条（G7 余 1,846 词未覆盖）；义项/短语 3,046 条、用法 758 条，全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
+- **发布层面**：面向用户时保留 `review_status`、`ipa_source` 与“自动辅助/参考分级”说明；儿童内容优先抽审；高 stakes 分班前对低置信 GAI 词复核。
 
 ## 4. 第三方署名文本（可直接放入 About / 版权页）
 
 ```text
 Pronunciation data includes conversions from the CMU Pronouncing Dictionary
 (Carnegie Mellon University), build-time reference to the Misaki English
-pronunciation lexicon (Apache-2.0), and original CiJie morphological/rule
-transcriptions. Frequency features were computed at build time with
-wordfreq 3.1.1. External L2 age-of-acquisition norms are from Wang & Chen
-(2020), Frontiers in Psychology, 11, 554785 (CC BY 4.0). Third-party components
-remain under their own licenses; no third-party source code or raw dictionary
-is bundled.
+pronunciation lexicon (Apache-2.0), and original CiJie manual/rule
+transcriptions. Frequency values are computed by CiJie's own profile from
+public-domain Project Gutenberg texts (977 books, not redistributed) and 65
+original CiJie corpus texts; no third-party frequency table is used. External
+L2 age-of-acquisition norms are from Wang & Chen (2020), Frontiers in
+Psychology, 11, 554785 (CC BY 4.0); only aggregate statistics are reported.
+Third-party components remain under their own licenses; no third-party source
+code or raw dictionary is bundled.
 ```
 
 中文版：
 
 ```text
 本产品的音标部分包含由 CMU Pronouncing Dictionary（卡内基梅隆大学）转写的结果，
-构建时参考了 Misaki 英语发音词典（Apache-2.0），并使用词阶 CiJie 自研形态/规则转写。
-词频特征在构建时使用 wordfreq 3.1.1 计算。外部二语习得年龄常模来自
-Wang & Chen (2020), Frontiers in Psychology, 11, 554785（CC BY 4.0）。
+构建时参考了 Misaki 英语发音词典（Apache-2.0），并使用词阶 CiJie 人工校订与规则转写。
+词频由词阶 CiJie 自建画像计算（Project Gutenberg 版权到期文本 977 本，文本未随库分发；
+以及 65 篇本项目原创语料），未使用第三方频率表。外部二语习得年龄常模来自
+Wang & Chen (2020), Frontiers in Psychology, 11, 554785（CC BY 4.0），仅报告聚合统计。
 第三方组件仍受其各自许可约束，本产品不分发其源代码或原始词典/原始数据。
 ```
 
@@ -65,8 +69,9 @@ Wang & Chen (2020), Frontiers in Psychology, 11, 554785（CC BY 4.0）。
 - [ ] 在应用“关于/许可”页放置第 4 节第三方声明与 Wang & Chen (2020) 引用；
 - [ ] 确认未把教材单元标题、目录、课文、例句、角色名或词典释义放进产品；
 - [ ] 核心词表完成人工抽审，或明确标注“自动辅助/参考分级”；
-- [ ] 上线前让律师核对 CMUdict、Misaki、wordfreq、CC BY 4.0 当期许可原文；
-- [ ] 如使用用户自有词表，保留其来源与授权记录。
+- [ ] 上线前让律师核对 CMUdict、Misaki、CC BY 4.0 当期许可原文与 `NOTICE`；
+- [ ] 如使用用户自有词表，保留其来源与授权记录；
+- [ ] 另行办理软著、商标检索与律师意见（当前均未完成）。
 
 ## 6. 工程审计命令
 
@@ -74,11 +79,13 @@ Wang & Chen (2020), Frontiers in Psychology, 11, 554785（CC BY 4.0）。
 $env:PYTHONPATH = "src"
 python -m cijie license-audit data/cijie_lexicon.tsv
 python -m cijie license-audit data/cijie_lexicon.tsv --json
+python scripts/verify_provenance_v133.py
+python scripts/doc_consistency_v155.py
 ```
 
 输出会列出 `ipa_source`、`review_status`、`grade_counts`、警告和第三方声明。它是工程自查，不构成法律意见。
 
-## 7. v1.16 新增声明
+## 7. 历史声明存档（v1.16–v1.27，已被后续版本取代，仅供审计追溯）
 
 - **真实人类外部效标**：仅使用 Wang & Chen (2020) 的聚合统计，验证 CJI/GAI 与二语 AoA 的方向一致性；不是中国课程标准效度，也不是真人试测。原始 `Table_1.xlsx` 仅本地留档，不随仓库分发。
 - **AI 模拟预验证**：`reports/v1.15/ai_*.csv` 等仍为合成数据（`synthetic_ai_validation`、`external_validity=false`），不得宣传为真实教师/学生验证。

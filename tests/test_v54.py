@@ -20,7 +20,7 @@ from cijie.usage_notes_v153 import USAGE_V153_ROWS
 
 class TestV54(unittest.TestCase):
     def test_version_and_modules(self):
-        self.assertEqual(__version__, "1.54.0")
+        self.assertEqual(__version__, "1.55.0")
         self.assertEqual(len(SENSE_V153_ENTRIES), 80)
         self.assertEqual(len(PHRASE_V153_ENTRIES), 106)
         self.assertEqual(len(USAGE_V153_ROWS), 302)
@@ -75,9 +75,9 @@ class TestV54(unittest.TestCase):
         self.assertGreaterEqual(tiers["top_2000"]["with_usage_note"], 0.15)
 
     def test_data_contract_v154(self):
-        out = ROOT / "dist_data" / "cijie-1.54.0"
+        out = ROOT / "dist_data" / "cijie-1.55.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.54.0")
+        self.assertEqual(manifest["lexicon_version"], "1.55.0")
         self.assertEqual(manifest["counts"]["senses_phrases"], 3046)
         self.assertEqual(manifest["counts"]["usage_notes"], 758)
         self.assertEqual(manifest["counts"]["content_provenance"], 13907)

@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.55.0] — 2026-12-25
+
+### 可信度收口：文档真实性清洗、Model Card / Data Card、真实效度分析工具与路线图
+
+- **文档真实性清洗**：重写 `README.md` 当前状态章节，清除 v1.15 时代的旧计数与旧实验口径；修正 `LICENSE-DOCS.md` 第 3 条第三方范围（移除 `wordfreq`、`eSpeak NG`，改为 CMUdict、Misaki、Wang & Chen 2020）；重写 `docs/PROVENANCE.md` 前 6 节为 v1.55 当前来源矩阵、IPA 边界、复核边界与审计命令，原 v1.16–v1.27 声明降为历史存档。新增 `scripts/doc_consistency_v155.py`，自动校验 README 当前计数（15,753 / 13,907 / 3,046 / 758 / 31,100 / 1,331 / 1,715）、过期表述、相对链接、许可文档、PROVENANCE 当前矩阵、CITATION / Zenodo 版本、NOTICE 双份一致性与四份新文档存在性，已接入 `.github/workflows/ci.yml`。
+- **可信度资产**：新增 `docs/MODEL_CARD.md`（用途/不适用、因素与公平性、评估指标、35.8% GAI 低置信、高利害边界）、`docs/DATA_CARD.md`（规模、来源、标注、质量验证、隐私、许可与引用）、`docs/REAL_VALIDATION_PLAYBOOK.md`（CSV/TSV 格式、隐私要求、正式 ≥100 人 / ≥300 词 / ≥10,000 次与初试 ≥50 人 / ≥100 词 / ≥1,000 次门槛、运行命令、指标解读与结论写法）、`docs/ROADMAP.md`（v1.55 → v2.0 及当前未完成事项）与 `.zenodo.json`（1.55.0 归档元数据；DOI 尚未生成）。
+- **真实效度分析工具**：新增 `scripts/real_efficacy_v155.py`，读取匿名作答日志 `participant_id,item_id,correct`（可选 `group/grade`），调用 `validate_response_log`、`build_response_matrices` 与 `fit_rasch`，输出 `real_efficacy_report.json`、`item_calibration.tsv` 与 `real_efficacy_report.md`；包含 Rasch 分离信度、infit/outfit、Spearman(Rasch, CJI/GAI/zipf)、2,000 次 bootstrap 95% CI 与样本充分性判断。`--cohort real` 必须带 `--attest-real` 确认，否则返回 `ok=false` 并退出码 2；`--cohort synthetic_demo` 强制标记 `synthetic=true / real_evidence=false`。合成演示（60 人 × 30 词）仅用于工具自检：ρ(Rasch, CJI)=0.8242，95% CI [0.6222, 0.9156]，`sample_adequacy=insufficient`，`real_evidence=false`。
+- **版本、元数据与数据契约**：`src/cijie/__init__.py`、`pyproject.toml`、`CITATION.cff`、`.zenodo.json` 统一升至 `1.55.0`；`CITATION.cff` 摘要重写为当前 v1.54 数据（15,753 词 / 13,907 核心 / 3,046 义项短语 / 758 用法 / 31,100 行学习包 / IPA 100% / 真实学生数据尚未采集）；`scripts/export_stage_packs_v154.py` 与 `scripts/export_data_contract_v140.py` 改为读取包版本，重建 `dist_data/cijie-1.55.0/`（8 个 JSONL + schema + manifest + 11 档 31,100 行学习包，manifest `lexicon_version=1.55.0`、stage manifest `version=1.55.0`）。
+- **测试与 CI**：新增 `tests/test_v56.py`（文档一致性、Model/Data Card 边界、Zenodo/CITATION、样本充分性阈值、真实队列未确认拒绝、合成演示端到端、声明真实但样本不足时 `real_evidence=false`），更新既有测试的版本号与数据契约路径断言；CI 增加“v1.55 credibility, docs consistency and real-efficacy self-check”步骤；全量 **379 项测试通过（skipped=2）**。
+- **版权与诚实边界**：本轮未新增词条、释义、例句、义项、短语或用法，未引入任何新的第三方词频、词典、词表或语料；主词库 15,753 词、IPA 100% 与核心 13,907 条内容保持不变。项目当前**没有真实学生数据**，AI 辅助内容一律 `synthetic=true / human_review=false`；IPA 为 CMUdict / Misaki + 204 词人工校订，按用户要求暂不追求 IPA 完全自有版权，不宣称绝对零法律风险；11 档学习包为原创可配置预设，不是官方课标词表；真实学生试测、真人教师双评、律师复核、软著、商标与 Zenodo DOI 仍未完成。
+
 ## [1.54.0] — 2026-12-25
 
 ### 学习深度继续扩容 + 11 档中国学段学习包落地：义项/短语 3,046 条、用法 758 条、核心 13,907 条
