@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V135Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, '1.44.0')
+        self.assertEqual(cijie.__version__, '1.45.0')
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_zero_low_confidence_and_full_coverage(self):
@@ -60,25 +60,25 @@ class V135Test(unittest.TestCase):
 
     def test_core_and_senses_expansion(self):
         core = read_tsv(ROOT / 'data' / 'cijie_core_content.tsv')
-        self.assertEqual(len(core), 10597)
+        self.assertEqual(len(core), 11002)
         by_band = Counter(r['grade_band'] for r in core)
         self.assertEqual(by_band['G1'], 400)
         self.assertEqual(by_band['G2'], 400)
-        self.assertEqual(by_band['G6'], 2293)
-        self.assertEqual(by_band['G7'], 1821)
-        self.assertEqual(len({r['word'] for r in core}), 10597)
+        self.assertEqual(by_band['G6'], 2496)
+        self.assertEqual(by_band['G7'], 2023)
+        self.assertEqual(len({r['word'] for r in core}), 11002)
         sp = read_tsv(ROOT / 'data' / 'cijie_senses_phrases.tsv')
         self.assertEqual(sum(1 for r in sp if r['type'] == 'sense'), 446)
-        self.assertEqual(sum(1 for r in sp if r['type'] == 'phrase'), 754)
-        self.assertEqual(len(sp), 1200)
+        self.assertEqual(sum(1 for r in sp if r['type'] == 'phrase'), 954)
+        self.assertEqual(len(sp), 1400)
         audit = json.loads((ROOT / 'reports' / 'v1.18' / 'core_content_audit.json').read_text(encoding='utf-8'))
         self.assertTrue(audit['ok'])
 
     def test_data_contract_v135(self):
-        out = ROOT / 'dist_data' / 'cijie-1.44.0'
+        out = ROOT / 'dist_data' / 'cijie-1.45.0'
         manifest = json.loads((out / 'manifest.json').read_text(encoding='utf-8'))
-        self.assertEqual(manifest['lexicon_version'], '1.44.0')
-        self.assertEqual(manifest['counts'], {'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 10597, 'senses_phrases': 1200, 'word_topics': 6595, 'words_tagged': 6333})
+        self.assertEqual(manifest['lexicon_version'], '1.45.0')
+        self.assertEqual(manifest['counts'], {'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 11002, 'senses_phrases': 1400, 'word_topics': 6595, 'words_tagged': 6333})
         for name, meta in manifest['files'].items():
             self.assertEqual(hashlib.sha256((out / name).read_bytes()).hexdigest(), meta['sha256'], name)
 

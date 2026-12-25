@@ -2,10 +2,10 @@
   "review_mode": "synthetic_ai_editorial_review_v1.33",
   "human_review": false,
   "modifies_review_status": false,
-  "core_checked": 10597,
+  "core_checked": 11002,
   "core_issues": 0,
   "core_issue_samples": [],
-  "senses_phrases_checked": 1200,
+  "senses_phrases_checked": 1400,
   "senses_phrases_issues": 0,
   "senses_phrases_issue_samples": [],
   "gai_posterior": {

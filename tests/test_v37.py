@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V134Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, '1.44.0')
+        self.assertEqual(cijie.__version__, '1.45.0')
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_full_own_frequency_coverage(self):
@@ -63,10 +63,10 @@ class V134Test(unittest.TestCase):
 
     def test_core_content_and_grades(self):
         core = read_tsv(ROOT / 'data' / 'cijie_core_content.tsv')
-        self.assertEqual(len(core), 10597)
+        self.assertEqual(len(core), 11002)
         by_band = Counter(r['grade_band'] for r in core)
-        self.assertEqual(by_band['G6'], 2293)
-        self.assertEqual(by_band['G7'], 1821)
+        self.assertEqual(by_band['G6'], 2496)
+        self.assertEqual(by_band['G7'], 2023)
 
     def test_data_contract_v134(self):
         out = ROOT / 'dist_data' / 'cijie-1.34.0'
