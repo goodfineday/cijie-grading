@@ -15,11 +15,11 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV47(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.48.0")
+        self.assertEqual(__version__, "1.49.0")
 
-    def test_core_content_12507(self):
-        self.assertEqual(len(CORE_ENTRIES), 12507)
-        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 12507)
+    def test_core_content_12907(self):
+        self.assertEqual(len(CORE_ENTRIES), 12907)
+        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 12907)
         words = {e["word"] for e in CORE_ENTRIES}
         for w in ("prevalent", "monastery", "coronation", "rhinoceros"):
             self.assertIn(w, words)
@@ -35,10 +35,10 @@ class TestV47(unittest.TestCase):
 
     def test_health_v146(self):
         health = json.loads(
-            (ROOT / "reports" / "v1.18" / "project_health_v148.json").read_text(encoding="utf-8")
+            (ROOT / "reports" / "v1.18" / "project_health_v149.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(health["version"], "1.48.0")
-        self.assertEqual(health["core_content"]["n_entries"], 12507)
+        self.assertEqual(health["version"], "1.49.0")
+        self.assertEqual(health["core_content"]["n_entries"], 12907)
         self.assertEqual(health["core_content"]["probe_core_missing_n"], 0)
         for g in ("G1", "G2", "G3", "G4", "G5", "G6", "G7"):
             self.assertEqual(health["core_content"]["high_frequency_core_coverage"][g], 1.0)
@@ -48,15 +48,15 @@ class TestV47(unittest.TestCase):
         self.assertEqual(health["senses_phrases"]["n_entries"], 2365)
 
     def test_data_contract_v146(self):
-        out = ROOT / "dist_data" / "cijie-1.48.0"
+        out = ROOT / "dist_data" / "cijie-1.49.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.48.0")
+        self.assertEqual(manifest["lexicon_version"], "1.49.0")
         self.assertEqual(
             manifest["counts"],
             {
                 "lexicon": 15753,
                 "lexicon_clean": 15753,
-                "core_content": 12507,
+                "core_content": 12907,
                 "senses_phrases": 2365,
                 "word_topics": 6595,
                 "words_tagged": 6333,

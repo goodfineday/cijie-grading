@@ -24,7 +24,7 @@ def read_tsv(p: Path):
 
 class V140Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.48.0")
+        self.assertEqual(cijie.__version__, "1.49.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -56,8 +56,8 @@ class V140Test(unittest.TestCase):
         self.assertGreater(jc["G5"], 0)
         senior = select_school_preset(rows, "senior_core")
         sc = Counter(r["grade_band"] for r in senior)
-        self.assertEqual(sc["G5"], 600)
-        self.assertNotIn("G6", sc)
+        self.assertEqual(sc["G5"], 440)
+        self.assertGreater(sc["G6"], 0)
         for key, cfg in SCHOOL_PRESETS.items():
             sel = select_school_preset(rows, key)
             self.assertEqual(len(sel), cfg["target"], key)
@@ -108,9 +108,9 @@ class V140Test(unittest.TestCase):
         self.assertEqual(rep["presets"]["junior_core"]["grade_counts"]["G5"], 112)
 
     def test_data_contract_topics_v140(self):
-        out = ROOT / "dist_data" / "cijie-1.48.0"
+        out = ROOT / "dist_data" / "cijie-1.49.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.48.0")
+        self.assertEqual(manifest["lexicon_version"], "1.49.0")
         self.assertEqual(manifest["counts"]["word_topics"], 6595)
         self.assertEqual(manifest["counts"]["words_tagged"], 6333)
         self.assertIn("word_topics.jsonl", manifest["files"])
