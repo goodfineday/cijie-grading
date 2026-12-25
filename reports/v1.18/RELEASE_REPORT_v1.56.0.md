@@ -115,7 +115,7 @@
 | 资产 | 字节数 | SHA256 |
 |---|---:|---|
 | `cijie_grading-1.56.0-py3-none-any.whl` | 3,352,337 | `a6e918f2b669237c3b47619918eb2ac5b3f9b330476d08af919ccb0db8fdfee4` |
-| `cijie_grading-1.56.0.tar.gz` | 3,278,887 | `1155820ce1cde99f8e2b7c44c2d62e321deae10ba0c35f224ff7cf375cb9c4bd` |
+| `cijie_grading-1.56.0.tar.gz` | 3,278,888 | `ec8a6017007e723693f9047c228df1a7d4842749d44d7766293cf3fa00018911` |
 | `cijie-1.56.0-data-contract.zip` | 9,956,866 | `e4a4efcc550fe4e1f23a23a671f9ab8eb7104f04a6e5db0d27946522546cbda5` |
 | `cijie-1.56.0-stage-packs.zip` | 4,525,613 | `ffa0cfc052f2bd66d9704b6995c074cc28e054172b008dafd7f40fdffda15392` |
 - 干净 venv 安装 wheel（`pip install --no-deps`，Python 3.13）后实测：`cijie --version` 输出 `cijie 1.56.0 (CGF-1.4)`；`lookup environment` 返回 IPA/CJI；`analyze` 返回 `matched=3 unknown=0 ...`；`pilot init` 输出 `schema=cijie-pilot-kit-1.0 / version=1.56.0`；SDK 返回 `match_form=environment / CJI 63.7`；进程内启动 API 后 `/health` 返回 `1.56.0 / CGF-1.4`，`/v1/word/environments` 返回 `environment 63.7`，`POST /v1/responses` 返回 `accepted=1`。
