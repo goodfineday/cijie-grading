@@ -24,15 +24,15 @@ from cijie.usage_notes import USAGE_BY_WORD, USAGE_PROVENANCE
 
 class TestV53(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(__version__, "1.52.0")
+        self.assertEqual(__version__, "1.53.0")
         self.assertIn("usage_notes_for_word", cijie.__all__)
         self.assertIn("validate_usage_notes", cijie.__all__)
 
-    def test_senses_v152(self):
-        self.assertEqual(len(SENSE_ENTRIES), 1171)
+    def test_senses_v153(self):
+        self.assertEqual(len(SENSE_ENTRIES), 1251)
         new = [e for e in SENSE_ENTRIES if ".v152." in e["sense_id"]]
         self.assertEqual(len(new), 100)
-        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1171)
+        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1251)
         ids = {e["sense_id"] for e in SENSE_ENTRIES}
         self.assertIn("see.v152.1", ids)
         self.assertIn("take.v152.1", ids)
@@ -41,10 +41,10 @@ class TestV53(unittest.TestCase):
                 sum(1 for e in new if e.get("word") == word), 1, word
             )
 
-    def test_phrases_v152(self):
-        self.assertEqual(len(PHRASE_ENTRIES), 1509)
-        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 2680)
-        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1509)
+    def test_phrases_v153(self):
+        self.assertEqual(len(PHRASE_ENTRIES), 1615)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 2866)
+        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1615)
         phrases = {e["phrase"] for e in PHRASE_ENTRIES}
         for p in ("go shopping", "have breakfast", "take a photo", "make the bed", "be afraid of", "take part", "take measures", "be capable of"):
             self.assertIn(p, phrases)
@@ -53,17 +53,17 @@ class TestV53(unittest.TestCase):
         self.assertEqual(len(examples), len(set(examples)))
 
     def test_usage_notes(self):
-        self.assertEqual(len(USAGE_NOTES), 216)
-        self.assertEqual(len(USAGE_BY_WORD), 97)
+        self.assertEqual(len(USAGE_NOTES), 518)
+        self.assertEqual(len(USAGE_BY_WORD), 340)
         self.assertEqual(validate_usage_notes(), [])
         rows = usage_notes_for_word("make")
         self.assertGreaterEqual(len(rows), 2)
         self.assertTrue(all(r["word"] == "make" for r in rows))
         summary = usage_note_summary()
-        self.assertEqual(summary["usage_notes"], 216)
-        self.assertEqual(summary["words_covered"], 97)
-        self.assertEqual(sum(summary["by_register"].values()), 216)
-        self.assertEqual(sum(summary["by_grade_band"].values()), 216)
+        self.assertEqual(summary["usage_notes"], 518)
+        self.assertEqual(summary["words_covered"], 340)
+        self.assertEqual(sum(summary["by_register"].values()), 518)
+        self.assertEqual(sum(summary["by_grade_band"].values()), 518)
         self.assertTrue(USAGE_PROVENANCE["synthetic"])
         self.assertFalse(USAGE_PROVENANCE["human_review"])
         self.assertEqual(USAGE_PROVENANCE["license"], "CiJie-Original-Content-1.0")
@@ -81,7 +81,7 @@ class TestV53(unittest.TestCase):
         ):
             with path.open("r", encoding="utf-8-sig", newline="") as fh:
                 rows = list(csv.DictReader(fh, delimiter="\t"))
-            self.assertEqual(len(rows), 216)
+            self.assertEqual(len(rows), 518)
             self.assertEqual(sorted(rows[0].keys()), sorted(USAGE_NOTES[0].keys()))
 
     def test_provenance_ledger(self):
@@ -96,30 +96,30 @@ class TestV53(unittest.TestCase):
         self.assertTrue(all(r["license"] == "CiJie-Original-Content-1.0" for r in rows))
         self.assertGreater(len({r["source_module"] for r in rows}), 50)
 
-    def test_data_contract_v152(self):
-        out = ROOT / "dist_data" / "cijie-1.52.0"
+    def test_data_contract_v153(self):
+        out = ROOT / "dist_data" / "cijie-1.53.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.52.0")
-        self.assertEqual(manifest["counts"]["usage_notes"], 216)
+        self.assertEqual(manifest["lexicon_version"], "1.53.0")
+        self.assertEqual(manifest["counts"]["usage_notes"], 518)
         self.assertEqual(manifest["counts"]["content_provenance"], 13907)
-        self.assertEqual(manifest["counts"]["senses_phrases"], 2680)
+        self.assertEqual(manifest["counts"]["senses_phrases"], 2866)
         self.assertIn("usage_notes.jsonl", manifest["files"])
         self.assertIn("content_provenance.jsonl", manifest["files"])
         with (out / "usage_notes.jsonl").open("r", encoding="utf-8") as fh:
             usage = [json.loads(line) for line in fh if line.strip()]
-        self.assertEqual(len(usage), 216)
+        self.assertEqual(len(usage), 518)
         with (out / "content_provenance.jsonl").open("r", encoding="utf-8") as fh:
             prov = [json.loads(line) for line in fh if line.strip()]
         self.assertEqual(len(prov), 13907)
         self.assertTrue(all(r["license"] == "CiJie-Original-Content-1.0" for r in prov))
 
     def test_validity_evidence_boundaries(self):
-        v = json.loads((ROOT / "reports" / "v1.18" / "validity_evidence_v152.json").read_text(encoding="utf-8"))
-        self.assertEqual(v["version"], "1.52.0")
+        v = json.loads((ROOT / "reports" / "v1.18" / "validity_evidence_v153.json").read_text(encoding="utf-8"))
+        self.assertEqual(v["version"], "1.53.0")
         self.assertFalse(v["human_review"])
         self.assertTrue(v["synthetic_teacher_panel"])
-        self.assertEqual(v["content_summary"]["senses_phrases_total"], 2680)
-        self.assertEqual(v["content_summary"]["usage_notes"], 216)
+        self.assertEqual(v["content_summary"]["senses_phrases_total"], 2866)
+        self.assertEqual(v["content_summary"]["usage_notes"], 518)
         ci = v["g2_g3_mean_inversion"]["bootstrap_ci95"]
         self.assertEqual(len(ci), 2)
         self.assertLess(ci[0], ci[1])
@@ -130,16 +130,16 @@ class TestV53(unittest.TestCase):
         self.assertEqual(v["coverage"]["core_entries"], 13907)
         self.assertEqual(v["coverage"]["lexicon_words"], 15753)
 
-    def test_quality_and_health_v152(self):
-        q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v152.json").read_text(encoding="utf-8"))
-        self.assertEqual(q["version"], "1.52.0")
+    def test_quality_and_health_v153(self):
+        q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v153.json").read_text(encoding="utf-8"))
+        self.assertEqual(q["version"], "1.53.0")
         self.assertEqual(q["duplicate_sense_ids"], [])
         self.assertEqual(q["duplicate_phrase_texts"], [])
         self.assertEqual(q["core_grade_mismatch_n"], 0)
-        h = json.loads((ROOT / "reports" / "v1.18" / "project_health_v152.json").read_text(encoding="utf-8"))
-        self.assertEqual(h["version"], "1.52.0")
+        h = json.loads((ROOT / "reports" / "v1.18" / "project_health_v153.json").read_text(encoding="utf-8"))
+        self.assertEqual(h["version"], "1.53.0")
         self.assertEqual(h["core_content"]["n_entries"], 13907)
-        self.assertEqual(h["senses_phrases"]["n_entries"], 2680)
+        self.assertEqual(h["senses_phrases"]["n_entries"], 2866)
 
     def test_licenses_split(self):
         content = (ROOT / "LICENSE-CONTENT.md").read_text(encoding="utf-8")

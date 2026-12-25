@@ -16,18 +16,18 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV44(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.52.0")
+        self.assertEqual(__version__, "1.53.0")
 
     def test_core_content_v143(self):
         self.assertEqual(len(CORE_ENTRIES), 13907)
         self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 13907)
 
     def test_senses_phrases_v143(self):
-        self.assertEqual(len(SENSE_ENTRIES), 1171)
-        self.assertEqual(len(PHRASE_ENTRIES), 1509)
-        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1171)
-        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1509)
-        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 2680)
+        self.assertEqual(len(SENSE_ENTRIES), 1251)
+        self.assertEqual(len(PHRASE_ENTRIES), 1615)
+        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1251)
+        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1615)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 2866)
 
     def test_academic_topic(self):
         self.assertEqual(len(TOPIC_DEFS), 18)
@@ -37,29 +37,29 @@ class TestV44(unittest.TestCase):
 
     def test_high_frequency_core_and_topics(self):
         health = json.loads(
-            (ROOT / "reports" / "v1.18" / "project_health_v152.json").read_text(encoding="utf-8")
+            (ROOT / "reports" / "v1.18" / "project_health_v153.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(health["version"], "1.52.0")
+        self.assertEqual(health["version"], "1.53.0")
         self.assertEqual(health["core_content"]["high_frequency_core_coverage"]["G6"], 1.0)
         self.assertEqual(health["core_content"]["high_frequency_core_coverage"]["G7"], 1.0)
-        self.assertEqual(health["senses_phrases"]["n_entries"], 2680)
+        self.assertEqual(health["senses_phrases"]["n_entries"], 2866)
         self.assertEqual(health["topics"]["n_rows"], 6595)
         self.assertEqual(health["topics"]["n_words"], 6333)
 
     def test_data_contract_v143(self):
-        out = ROOT / "dist_data" / "cijie-1.52.0"
+        out = ROOT / "dist_data" / "cijie-1.53.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.52.0")
+        self.assertEqual(manifest["lexicon_version"], "1.53.0")
         self.assertEqual(
             manifest["counts"],
             {
                 "lexicon": 15753,
                 "lexicon_clean": 15753,
                 "core_content": 13907,
-                "senses_phrases": 2680,
+                "senses_phrases": 2866,
                 "word_topics": 6595,
                 "words_tagged": 6333,
-                "usage_notes": 216,
+                "usage_notes": 518,
                 "content_provenance": 13907,
             },
         )

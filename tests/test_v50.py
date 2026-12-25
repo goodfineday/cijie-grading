@@ -17,7 +17,7 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV50(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.52.0")
+        self.assertEqual(__version__, "1.53.0")
 
     def test_core_content_13907(self):
         self.assertEqual(len(CORE_ENTRIES), 13907)
@@ -45,8 +45,8 @@ class TestV50(unittest.TestCase):
         self.assertEqual(len(set(combined)), len(combined))
 
     def test_quality_report_v151(self):
-        q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v152.json").read_text(encoding="utf-8"))
-        self.assertEqual(q["version"], "1.52.0")
+        q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v153.json").read_text(encoding="utf-8"))
+        self.assertEqual(q["version"], "1.53.0")
         self.assertEqual(q["core_entries"], 13907)
         self.assertEqual(q["core_examples_unique"], 13907)
         self.assertEqual(q["core_duplicate_examples"], 0)
@@ -71,7 +71,7 @@ class TestV50(unittest.TestCase):
         self.assertGreater(sum(1 for r in cet6 if r["grade_band"] == "G6"), 0)
 
     def test_alignment_and_health_v151(self):
-        rep = json.loads((ROOT / "reports" / "v1.18" / "curriculum_alignment_v152.json").read_text(encoding="utf-8"))
+        rep = json.loads((ROOT / "reports" / "v1.18" / "curriculum_alignment_v153.json").read_text(encoding="utf-8"))
         self.assertTrue(rep["ok"])
         self.assertEqual(rep["presets"]["cet6_core"]["selected"], 6000)
         self.assertEqual(rep["presets"]["junior_core"]["grade_counts"]["G5"], 106)
@@ -80,8 +80,8 @@ class TestV50(unittest.TestCase):
         self.assertEqual(rep["probes"]["sets"]["junior"]["relevant_preset_coverage"], 0.5817)
         self.assertEqual(rep["probes"]["sets"]["senior"]["relevant_preset_coverage"], 0.8113)
         self.assertEqual(rep["probes"]["sets"]["senior_advanced"]["relevant_preset_coverage"], 0.7229)
-        health = json.loads((ROOT / "reports" / "v1.18" / "project_health_v152.json").read_text(encoding="utf-8"))
-        self.assertEqual(health["version"], "1.52.0")
+        health = json.loads((ROOT / "reports" / "v1.18" / "project_health_v153.json").read_text(encoding="utf-8"))
+        self.assertEqual(health["version"], "1.53.0")
         self.assertEqual(health["core_content"]["n_entries"], 13907)
         self.assertEqual(health["core_content"]["g7_coverage"], 0.6636)
         self.assertEqual(health["curriculum_alignment"]["probe_coverage"]["senior"], 0.8113)

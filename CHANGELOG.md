@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.53.0] — 2026-12-25
+
+### 学习效用深度扩容与学段均衡：用法 518 条、义项/短语 2,866 条、高频覆盖显著提升
+
+- **用法易错层大扩容**：新增 `src/cijie/usage_notes_v153.py`（302 条原创用法提示，覆盖 243 个新词）与 `scripts/export_usage_v153.py`，并入 v1.52 的 216 条后达到 **518 条 / 340 词**；重点补齐冠词、介词、情态动词、代词、连词、限定词等高频功能词及高频内容词、23 条学术搭配；学段分布 G1 122 / G2 83 / G3 172 / G4 47 / G5 51 / G6 23 / G7 20，G4–G7 由 52 条增至 **141 条**；语域 neutral 338 / formal 135 / academic 32 / informal 13；`validate_usage_notes()` 0 问题，`synthetic=true / human_review=false / CiJie-Original-Content-1.0`。
+- **高频义项 +80 条**：新增 `src/cijie/senses_v153.py`（40 个高频多义词各 2 条，`word.v153.N`），义项由 1,171 增至 **1,251 条**；并入 `senses_phrases.py` 时按 `sense_id` 与词/词性/释义去重，重复/同义项已改写为不同义项。
+- **缺失短语/固定表达 +106 条**：新增 `src/cijie/phrases_v153.py`（a pair of / a piece of / on the way / at the age of / be used to / compared with / be committed to / be exposed to / have no choice but to / on the grounds of / out of the question 等），短语由 1,509 增至 **1,615 条**；义项/短语合计由 2,680 增至 **2,866 条**。全部新增例句通过 `ai_editorial_review_v133.py` 规则校验，且全库精确重复例句为 0。
+- **高频分层深度**：top500 词用法覆盖 8.20%→**51.20%**、义项 41.80%→**48.00%**、多义 23.00%→**30.80%**、短语 53.80%→**56.60%**；top1000 用法 6.00%→**27.60%**；top2000 用法 3.95%→**15.15%**；top3000 用法 2.87%→**10.53%**。全库摊薄深度仍低（有用法 340/13,907 = 2.44%），但高频段学习效用明显增强。
+- **报告与数据契约**：新增 v1.53 系列脚本 `validity_evidence_v153.py`、`content_quality_audit_v153.py`、`curriculum_alignment_v153.py`、`external_validation_v153.py`、`export_curriculum_matrix_v153.py`、`project_health_v153.py`；导出 `dist_data/cijie-1.53.0/`，manifest counts 更新为 senses_phrases 2,866 / usage_notes 518；`content_quality_v153.json` 全库重复例句 0、8-gram 重复实例占比 0.17%。
+- **测试与文档**：版本升至 `1.53.0`（`__init__.py`、`pyproject.toml`、`CITATION.cff`）；更新旧测试版本/计数断言，新增 `tests/test_v54.py`，全量 **363 项测试通过（skipped=2）**；同步 README、NOTICE 双份、`docs/COMPLIANCE_AND_CONTENT_v1.53.md`、`reports/v1.18/RELEASE_REPORT_v1.53.0.md` 与 v1.53 四份诊断文档。
+- **版权与诚实边界**：新增内容均为原创撰写并经规则校验（AI 辅助，未逐条真人审读）；未使用 wordfreq，未引入任何新的第三方词频、词典或词表；主词库 15,753 词与 IPA 100% 不变（CMUdict/Misaki + 204 词人工校订，按用户要求暂不追求 IPA 完全自有版权），不宣称绝对零法律风险；真实逐词增量效度仍不可得，AI 模拟不得冒充真人。
+
 ## [1.52.0] — 2026-12-25
 
 ### 科学效度证据、用法易错层与逐条来源台账：义项/短语 2,680 条、用法 216 条、核心 13,907 条

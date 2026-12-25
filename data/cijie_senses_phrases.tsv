@@ -1170,6 +1170,86 @@ sense	send.v152.1	send	verb	发送；寄出	Please send the letter before Friday
 sense	send.v152.2	send	verb	派遣；使前往	The school will send two students to the contest.	G2
 sense	speak.v152.1	speak	verb	说话；讲话	Please speak slowly so everyone can follow.	G1
 sense	speak.v152.2	speak	verb	演讲；发言	She will speak about ocean protection tomorrow.	G1
+sense	little.v153.1	little	adjective	小的；年幼的	A little bird landed on the windowsill.	G2
+sense	little.v153.2	little	determiner	少量的（修饰不可数名词）	There is little milk left in the bottle.	G2
+sense	man.v153.1	man	noun	成年男子	The old man walked slowly along the river.	G3
+sense	man.v153.2	man	noun	人类（总称）	Man has learned to live in many places.	G3
+sense	school.v153.1	school	noun	学校	Our school has a large playground.	G1
+sense	school.v153.2	school	noun	学院；专科学校	She studies art at a famous school.	G1
+sense	part.v153.1	part	noun	部分	The first part of the story is funny.	G3
+sense	part.v153.2	part	noun	角色；作用	He played the part of a doctor in the play.	G3
+sense	heart.v153.1	heart	noun	心脏；内心	Her heart was beating fast after the race.	G1
+sense	heart.v153.2	heart	noun	中心；核心	The museum lies in the heart of the city.	G1
+sense	poor.v153.1	poor	adjective	贫穷的	The poor family lived in a small house.	G2
+sense	poor.v153.2	poor	adjective	不擅长的；差的	I am poor at remembering long numbers.	G2
+sense	next.v153.1	next	adjective	下一个的；紧接着的	We will visit the Science Museum next Monday.	G3
+sense	next.v153.2	next	adverb	接下来；随后	First wash the fruit, and next cut it up.	G3
+sense	sure.v153.1	sure	adjective	确信的；肯定的	I am sure that he will come on time.	G3
+sense	sure.v153.2	sure	adverb	当然；的确（口语）	Sure, I can lend you my umbrella.	G3
+sense	country.v153.1	country	noun	国家	China is a country with a long history.	G3
+sense	country.v153.2	country	noun	乡村；农村	My grandmother enjoys the quiet country life.	G3
+sense	second.v153.1	second	ordinal	第二的	She lives on the second floor of that building.	G2
+sense	second.v153.2	second	noun	秒；片刻	Please wait a second while I find my key.	G2
+sense	sight.v153.1	sight	noun	视力	The old man lost his sight many years ago.	G3
+sense	sight.v153.2	sight	noun	景象；风景	The sunset was a beautiful sight from the hill.	G3
+sense	body.v153.1	body	noun	身体	Exercise keeps the body strong and healthy.	G1
+sense	body.v153.2	body	noun	大片（水域）；主体	A large body of water lies behind the hill.	G1
+sense	number.v153.1	number	noun	数字；号码	Please write your phone number at the top.	G2
+sense	number.v153.2	number	verb	给……编号；总计	The teacher asked us to number the pages.	G2
+sense	sleep.v153.1	sleep	verb	睡觉	The baby usually sleeps for ten hours.	G1
+sense	sleep.v153.2	sleep	noun	睡眠	A short sleep after lunch helps me relax.	G1
+sense	found.v153.1	found	verb	建立；创立	They founded a small library in the village.	G3
+sense	found.v153.2	found	verb	find 的过去式和过去分词	She found her lost wallet under the desk.	G3
+sense	saw.v153.1	saw	verb	see 的过去式	We saw a rainbow over the river yesterday.	G2
+sense	saw.v153.2	saw	noun	锯子；锯	The worker cut the wood with a new saw.	G2
+sense	felt.v153.1	felt	verb	feel 的过去式和过去分词	She felt tired after the long walk.	G3
+sense	felt.v153.2	felt	noun	毛毡；毡制品	The little hat is made of soft felt.	G3
+sense	used.v153.1	used	verb	use 的过去式和过去分词	He used a map to find the old bridge.	G3
+sense	used.v153.2	used	adjective	习惯于……的	The students are used to getting up early.	G3
+sense	while.v153.1	while	conjunction	当……的时候；而	She read a book while I was cooking.	G1
+sense	while.v153.2	while	noun	一段时间；一会儿	Let us rest for a while before we leave.	G1
+sense	off.v153.1	off	adverb	离开；关着（电器）	The lights are off, so everyone is asleep.	G1
+sense	off.v153.2	off	preposition	从……脱离；从……落下	The cup fell off the table and broke.	G1
+sense	through.v153.1	through	preposition	穿过；通过（空间）	The path goes through the forest to the lake.	G1
+sense	through.v153.2	through	preposition	通过；凭借（方式）	We learned about the festival through the internet.	G1
+sense	under.v153.1	under	preposition	在……下面	The small boat passed under the old bridge.	G1
+sense	under.v153.2	under	preposition	少于；在……之下	All the children in the group are under ten.	G1
+sense	over.v153.1	over	preposition	在……上方；越过	A plane flew over the tall buildings.	G1
+sense	over.v153.2	over	preposition	超过；多于	He is over eighty but still very healthy.	G1
+sense	down.v153.1	down	adverb	向下；下降	The temperature went down quickly at night.	G1
+sense	down.v153.2	down	preposition	沿着……向下	They walked down the hill to the village.	G1
+sense	up.v153.1	up	adverb	向上；起来	The little boy looked up at the bright moon.	G1
+sense	up.v153.2	up	adjective	结束的；用完的	Time is up, so please stop writing now.	G1
+sense	out.v153.1	out	adverb	出去；在外	The children went out to play after dinner.	G1
+sense	out.v153.2	out	adverb	出版；发表	The new magazine comes out every month.	G1
+sense	each.v153.1	each	determiner	每个；各自的	Each student received a small notebook.	G1
+sense	each.v153.2	each	pronoun	每个（人或物）	Each of the children has a new pencil.	G1
+sense	few.v153.1	few	determiner	很少的；几乎没有的	Few people know the name of that small river.	G3
+sense	few.v153.2	few	pronoun	少数人；少数物	Few of us could answer the last question.	G3
+sense	far.v153.1	far	adverb	远；遥远地	The little bird flew far above the trees.	G2
+sense	far.v153.2	far	adjective	较远的；远端的	He sat at the far end of the long table.	G2
+sense	half.v153.1	half	noun	一半	Half of the cake was left on the plate.	G3
+sense	half.v153.2	half	determiner	一半的	Half the students in our class walk to school.	G3
+sense	door.v153.1	door	noun	门	Please close the door when you leave the room.	G1
+sense	door.v153.2	door	noun	途径；门路（比喻）	Reading opens the door to a wider world.	G1
+sense	water.v153.1	water	noun	水域；水面	The boat moved slowly across the quiet water.	G1
+sense	water.v153.2	water	noun	饮用水	Please bring enough water for the long walk.	G1
+sense	time.v153.1	time	noun	时间	We do not have enough time to finish the test.	G3
+sense	time.v153.2	time	noun	次；回	I have seen this film three times.	G3
+sense	way.v153.1	way	noun	方法；方式	Talking is the best way to solve the problem.	G3
+sense	way.v153.2	way	noun	道路；路线	This road is the shortest way to the old lake.	G3
+sense	back.v153.1	back	adverb	回；向后	He came back to school after a week.	G2
+sense	back.v153.2	back	verb	支持；资助	The local bank backed the school project.	G2
+sense	home.v153.1	home	noun	家；住所	Their new home is near the park.	G1
+sense	home.v153.2	home	adverb	回家；在家	We usually go home together after school.	G1
+sense	end.v153.1	end	noun	末端；尽头	The little shop is at the end of the street.	G3
+sense	end.v153.2	end	noun	结局；结尾	The end of the film surprised everyone.	G3
+sense	name.v153.1	name	noun	名字；名称	Please write your name on the cover.	G2
+sense	name.v153.2	name	verb	给……命名；说出名称	They named the new library after a famous writer.	G2
+sense	world.v153.1	world	noun	世界	The internet connects people around the world.	G2
+sense	world.v153.2	world	noun	领域；界	She is famous in the world of music.	G2
+sense	word.v153.1	word	noun	单词；词	I learned five new words from the story.	G3
+sense	word.v153.2	word	noun	消息；诺言	Word came that the sports meeting was put off.	G3
 phrase		get up	phrase	起床	I get up at six on school days.	G1
 phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
@@ -2679,3 +2759,109 @@ phrase		be expected to	phrase	被期望……	Each visitor is expected to sign i
 phrase		be required to	phrase	被要求……	All players are required to follow the rules.	G4
 phrase		be forced to	phrase	被迫……	The travelers were forced to wait for the storm.	G4
 phrase		catch a glimpse of	phrase	瞥见……	We managed to catch a glimpse of the deer in the woods.	G5
+phrase		a pair of	phrase	一双；一对	She bought a pair of new shoes for the trip.	G1
+phrase		a piece of	phrase	一块；一片；一张	He wrote his name on a piece of paper.	G1
+phrase		a bit of	phrase	一点儿（修饰不可数名词）	Add a bit of sugar to the hot milk.	G2
+phrase		a few	phrase	一些；几个	A few students stayed in the classroom after class.	G2
+phrase		a little	phrase	一点儿（修饰不可数名词）	There is still a little water in the cup.	G2
+phrase		all the time	phrase	一直；始终	The little dog follows its owner all the time.	G2
+phrase		be fond of	phrase	喜欢；爱好	The children are fond of playing in the snow.	G3
+phrase		be satisfied with	phrase	对……感到满意	The teacher was satisfied with our group work.	G3
+phrase		on sale	phrase	出售；减价出售	All the winter coats are on sale this week.	G2
+phrase		on the way	phrase	在路上；在途中	We met an old friend on the way to the park.	G2
+phrase		at the age of	phrase	在……岁时	He learned to swim at the age of six.	G3
+phrase		fall asleep	phrase	入睡；睡着	The tired boy fell asleep in the car.	G2
+phrase		in need	phrase	在危难中；需要帮助	We should always help people in need.	G3
+phrase		in space	phrase	在太空中	Chinese astronauts have worked in space for months.	G3
+phrase		in surprise	phrase	惊讶地	The girl looked at the gift in surprise.	G3
+phrase		in the future	phrase	在未来	I hope to visit the moon in the future.	G2
+phrase		in the past	phrase	在过去	People traveled by horse in the past.	G3
+phrase		on show	phrase	展出；展览	Many old photos are on show at the museum.	G3
+phrase		out of date	phrase	过时的；陈旧的	This dictionary is out of date and needs replacing.	G3
+phrase		out of sight	phrase	看不见；在视线之外	The small boat soon went out of sight.	G3
+phrase		out of work	phrase	失业	The factory closed and many workers are out of work.	G3
+phrase		so that	phrase	以便；为了	She spoke loudly so that everyone could hear her.	G3
+phrase		how about	phrase	……怎么样？	How about going for a walk after dinner?	G2
+phrase		why not	phrase	为什么不呢？	Why not join our reading club this term?	G2
+phrase		would like to	phrase	想要；愿意	I would like to visit your school someday.	G2
+phrase		be used to	phrase	习惯于	The new students are used to the school life.	G4
+phrase		take a look	phrase	看一看	Please take a look at my new drawing.	G2
+phrase		take a rest	phrase	休息一下	We stopped under a tree to take a rest.	G2
+phrase		have a meeting	phrase	开会	The teachers will have a meeting this afternoon.	G2
+phrase		have a headache	phrase	头痛	Many students have a headache before a big exam.	G2
+phrase		have a conversation	phrase	进行一次交谈	We often have a conversation about our future.	G3
+phrase		have a good trip	phrase	旅途愉快	I hope you will have a good trip to the coast.	G2
+phrase		have a chance	phrase	有机会	You will have a chance to show your talent.	G3
+phrase		have an idea	phrase	想到一个主意	I have an idea for the class project.	G2
+phrase		have a dream	phrase	有梦想	Every child should have a dream for the future.	G2
+phrase		have a problem	phrase	遇到问题	I have a problem with my maths homework.	G2
+phrase		have a lesson	phrase	上课	We have a music lesson on Wednesday afternoon.	G2
+phrase		have a test	phrase	参加测验	We will have a test on the last unit tomorrow.	G2
+phrase		to sum up	phrase	总之；概括地说	To sum up, the trip was both fun and educational.	G5
+phrase		for one thing	phrase	一方面；首先	For one thing, the plan is too expensive.	G4
+phrase		as well	phrase	也；还	She speaks English and French as well.	G3
+phrase		in a word	phrase	总之；简言之	In a word, hard work leads to success.	G3
+phrase		compared with	phrase	与……相比	Compared with last year, our city is much cleaner.	G5
+phrase		at the beginning of	phrase	在……开始时	At the beginning of the term, we made a study plan.	G4
+phrase		for the moment	phrase	目前；暂时	The road is closed for the moment.	G4
+phrase		for a moment	phrase	片刻；一会儿	The hall was quiet for a moment.	G3
+phrase		in a moment	phrase	马上；立刻	The doctor will be here in a moment.	G3
+phrase		day and night	phrase	日夜；夜以继日	The workers repaired the road day and night.	G3
+phrase		year after year	phrase	年复一年	The farmers work in the fields year after year.	G4
+phrase		by and by	phrase	不久；过一会儿	By and by, the rain stopped and the sun came out.	G4
+phrase		face to face	phrase	面对面	We had a friendly talk face to face.	G4
+phrase		heart to heart	phrase	贴心地；推心置腹地	The mother had a heart to heart talk with her son.	G4
+phrase		here and there	phrase	到处；各处	Small flowers grew here and there on the hill.	G4
+phrase		far and wide	phrase	广泛地；到处	The story of the hero spread far and wide.	G5
+phrase		safe and sound	phrase	安然无恙	The missing children returned home safe and sound.	G4
+phrase		keep in touch with	phrase	与……保持联系	We keep in touch with our old classmates online.	G4
+phrase		keep your promise	phrase	遵守诺言	You should always keep your promise to others.	G3
+phrase		lose touch with	phrase	与……失去联系	People may lose touch with old friends after moving away.	G4
+phrase		run after	phrase	追逐；追求	The puppy ran after the ball across the lawn.	G2
+phrase		send up	phrase	发射；把……送上去	The country plans to send up a new satellite.	G4
+phrase		a great deal of	phrase	大量的（不可数）	The project took a great deal of time and effort.	G5
+phrase		a variety of	phrase	各种各样的	The library offers a variety of books for readers.	G5
+phrase		a wide range of	phrase	广泛的；各种各样的	The camp offers a wide range of outdoor activities.	G5
+phrase		as far as I know	phrase	据我所知	As far as I know, the meeting is on Friday.	G4
+phrase		at all	phrase	根本；全然	I do not mind the noise at all.	G3
+phrase		at the risk of	phrase	冒着……的风险	He saved the child at the risk of his own life.	G5
+phrase		be committed to	phrase	致力于；投入于	The team is committed to protecting the river.	G6
+phrase		be curious about	phrase	对……好奇	Young children are curious about everything around them.	G4
+phrase		be engaged in	phrase	忙于；从事于	She is engaged in writing a report on air quality.	G6
+phrase		be equipped with	phrase	配备有	Each classroom is equipped with a new computer.	G5
+phrase		be exposed to	phrase	暴露于；接触到	Children should not be exposed to too much screen time.	G6
+phrase		be familiar with	phrase	熟悉	The students are familiar with the new library rules.	G4
+phrase		be sensitive to	phrase	对……敏感	Some plants are sensitive to changes in temperature.	G6
+phrase		be subject to	phrase	可能受……影响；服从	The outdoor plan is subject to the weather.	G6
+phrase		be supposed to	phrase	应该；按理应	Students are supposed to finish the reading before Friday.	G5
+phrase		be willing to	phrase	愿意	She is willing to help her classmates with maths.	G4
+phrase		believe it or not	phrase	信不信由你	Believe it or not, the little dog won the race.	G4
+phrase		by mistake	phrase	错误地；不小心	I took your umbrella by mistake this morning.	G3
+phrase		by the time	phrase	到……的时候	By the time we arrived, the film had begun.	G5
+phrase		carry on with	phrase	继续做	Please carry on with your work after a short break.	G4
+phrase		compared to	phrase	与……相比	Compared to last winter, this one is much warmer.	G5
+phrase		end up with	phrase	以……结束	The meeting ended up with a group photo.	G4
+phrase		from then on	phrase	从那以后	From then on, he never forgot his teacher's words.	G4
+phrase		go bad	phrase	变质；变坏	The milk will go bad if you leave it out.	G3
+phrase		go wrong	phrase	出错；出故障	Something went wrong with the old machine.	G3
+phrase		have access to	phrase	可以使用；能够接触	Every student should have access to the online library.	G5
+phrase		have difficulty in	phrase	做……有困难	The old man may have difficulty in climbing the stairs.	G5
+phrase		have no choice but to	phrase	别无选择，只能	We have no choice but to leave early tomorrow.	G6
+phrase		have trouble with	phrase	在……方面有困难	Some students have trouble with long grammar exercises.	G4
+phrase		in honour of	phrase	为了纪念；向……表示敬意	The school held a concert in honour of the old teacher.	G6
+phrase		in memory of	phrase	为了纪念	They planted a tree in memory of the famous scientist.	G5
+phrase		in no way	phrase	绝不；一点也不	The result is in no way satisfactory to us.	G6
+phrase		in order that	phrase	为了；以便	She left early in order that she could catch the train.	G5
+phrase		in preparation for	phrase	为……作准备	The students are working hard in preparation for the exam.	G5
+phrase		in the sense of	phrase	在……意义上	He is a teacher in the sense of helping others learn.	G6
+phrase		keep pace with	phrase	跟上……的步伐	Schools should keep pace with new technology.	G6
+phrase		lost track of	phrase	失去……的线索；忘记	I lost track of time while reading the novel.	G6
+phrase		not to mention	phrase	更不用说	He can speak French, not to mention English.	G6
+phrase		now that	phrase	既然；由于	Now that you are here, let us start the discussion.	G4
+phrase		on the grounds of	phrase	以……为理由	The match was put off on the grounds of heavy rain.	G7
+phrase		only if	phrase	只有……才	You can join the team only if you pass the test.	G5
+phrase		out of curiosity	phrase	出于好奇	The boy opened the box out of curiosity.	G4
+phrase		out of the question	phrase	不可能的；不予考虑的	Going camping in such weather is out of the question.	G6
+phrase		to start with	phrase	首先；作为开始	To start with, we need to make a clear plan.	G4
+phrase		under pressure	phrase	处于压力之下	Many students feel nervous when they study under pressure.	G5
+phrase		what if	phrase	要是……怎么办	What if we miss the last bus home?	G3

@@ -23,8 +23,8 @@ class V121Test(unittest.TestCase):
             self.assertEqual(guess_pos(w), "verb", w)
 
     def test_senses_and_phrases_extended(self):
-        self.assertEqual(len(SENSE_ENTRIES), 1171)
-        self.assertEqual(len(PHRASE_ENTRIES), 1509)
+        self.assertEqual(len(SENSE_ENTRIES), 1251)
+        self.assertEqual(len(PHRASE_ENTRIES), 1615)
         self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), len(SENSE_ENTRIES))
         self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), len(PHRASE_ENTRIES))
 

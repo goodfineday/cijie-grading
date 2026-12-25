@@ -1,0 +1,270 @@
+{
+  "version": "1.53.0",
+  "generated_by": "scripts/validity_evidence_v153.py",
+  "human_review": false,
+  "synthetic_teacher_panel": true,
+  "grade_cji": {
+    "G1": {
+      "n": 400,
+      "mean": 33.8593,
+      "median": 32.7,
+      "sd": 6.853,
+      "p25": 29.7,
+      "p75": 36.2
+    },
+    "G2": {
+      "n": 400,
+      "mean": 37.8843,
+      "median": 35.3,
+      "sd": 9.4275,
+      "p25": 30.7,
+      "p75": 43.725
+    },
+    "G3": {
+      "n": 1579,
+      "mean": 37.1285,
+      "median": 37.4,
+      "sd": 3.6269,
+      "p25": 34.4,
+      "p75": 40.2
+    },
+    "G4": {
+      "n": 1608,
+      "mean": 45.5276,
+      "median": 45.7,
+      "sd": 2.5316,
+      "p25": 43.9,
+      "p75": 47.4
+    },
+    "G5": {
+      "n": 2496,
+      "mean": 51.6929,
+      "median": 51.8,
+      "sd": 2.6978,
+      "p25": 50.1,
+      "p75": 53.4
+    },
+    "G6": {
+      "n": 3783,
+      "mean": 60.3425,
+      "median": 59.8,
+      "sd": 4.7367,
+      "p25": 56.7,
+      "p75": 64.1
+    },
+    "G7": {
+      "n": 5487,
+      "mean": 76.6257,
+      "median": 76.0,
+      "sd": 6.1143,
+      "p25": 71.7,
+      "p75": 81.1
+    }
+  },
+  "g2_g3_mean_inversion": {
+    "g2_mean": 37.8843,
+    "g3_mean": 37.1285,
+    "mean_diff_g2_minus_g3": 0.7558,
+    "bootstrap_ci95": [
+      -0.1425,
+      1.7274
+    ],
+    "g2_median": 35.3,
+    "g3_median": 37.4,
+    "interpretation": "均值差异的 95% bootstrap 区间跨 0 时为抽样波动；中位数与 P25/P75 仍需单独核查。"
+  },
+  "gai_posterior": {
+    "source": "reports/v1.18/ai_editorial_review_v133.json",
+    "human_review": false,
+    "low_certainty_lt_0_8": 5639,
+    "low_certainty_ratio": 0.358,
+    "mean_entropy_nats": 0.3501
+  },
+  "coverage": {
+    "lexicon_words": 15753,
+    "core_entries": 13907,
+    "core_in_coverage_ratio": 0.8828,
+    "by_grade": {
+      "G1": {
+        "n": 400,
+        "word_coverage": 1.0,
+        "frequency_weighted_coverage": 1.0
+      },
+      "G7": {
+        "n": 5487,
+        "word_coverage": 0.6636,
+        "frequency_weighted_coverage": 0.9814
+      },
+      "G6": {
+        "n": 3783,
+        "word_coverage": 1.0,
+        "frequency_weighted_coverage": 1.0
+      },
+      "G5": {
+        "n": 2496,
+        "word_coverage": 1.0,
+        "frequency_weighted_coverage": 1.0
+      },
+      "G4": {
+        "n": 1608,
+        "word_coverage": 1.0,
+        "frequency_weighted_coverage": 1.0
+      },
+      "G3": {
+        "n": 1579,
+        "word_coverage": 1.0,
+        "frequency_weighted_coverage": 1.0
+      },
+      "G2": {
+        "n": 400,
+        "word_coverage": 1.0,
+        "frequency_weighted_coverage": 1.0
+      }
+    },
+    "depth": {
+      "core_words": 13907,
+      "core_with_any_sense": 913,
+      "core_with_multiple_senses": 290,
+      "core_with_phrase": 862,
+      "core_with_usage_note": 340,
+      "core_with_all_three": 144,
+      "sense_entries": 1251,
+      "phrase_entries": 1615,
+      "usage_notes": 518,
+      "core_with_any_sense_ratio": 0.0657,
+      "core_with_multiple_senses_ratio": 0.0209,
+      "core_with_phrase_ratio": 0.062,
+      "core_with_usage_note_ratio": 0.0244,
+      "core_with_all_three_ratio": 0.0104,
+      "top_frequency_tiers": {
+        "top_500": {
+          "n": 500,
+          "with_sense": 0.48,
+          "multiple_senses": 0.308,
+          "with_phrase": 0.566,
+          "with_usage_note": 0.512
+        },
+        "top_1000": {
+          "n": 1000,
+          "with_sense": 0.464,
+          "multiple_senses": 0.215,
+          "with_phrase": 0.442,
+          "with_usage_note": 0.276
+        },
+        "top_2000": {
+          "n": 2000,
+          "with_sense": 0.362,
+          "multiple_senses": 0.134,
+          "with_phrase": 0.312,
+          "with_usage_note": 0.1515
+        },
+        "top_3000": {
+          "n": 3000,
+          "with_sense": 0.273,
+          "multiple_senses": 0.0933,
+          "with_phrase": 0.234,
+          "with_usage_note": 0.1053
+        }
+      }
+    },
+    "rare_tail": {
+      "zipf_lt_2_5_core_count": 1282,
+      "zipf_lt_2_5_core_ratio": 0.0922,
+      "zipf_median_core": 3.46,
+      "g6_core_zipf_lt_2_5": 909,
+      "g6_core_zipf_lt_2_5_ratio": 0.2403
+    }
+  },
+  "provenance": {
+    "rows": 13907,
+    "unique_words": 13907,
+    "core_coverage": 1.0,
+    "by_ai_assisted": {
+      "true": 13907
+    },
+    "by_human_review": {
+      "false": 13907
+    },
+    "by_license": {
+      "CiJie-Original-Content-1.0": 13907
+    },
+    "source_modules": 71
+  },
+  "external_real_aoa": {
+    "source": "reports/v1.17/external_aoa_validation.json",
+    "citation": {
+      "authors": "Wang, J., & Chen, B.",
+      "year": 2020,
+      "title": "A Database of Chinese-English Bilingual Speakers: Ratings of the Age of Acquisition and Familiarity",
+      "journal": "Frontiers in Psychology",
+      "volume": "11",
+      "article": "554785",
+      "doi": "10.3389/fpsyg.2020.554785",
+      "dataset_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7530938/",
+      "article_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.554785/full",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modification_notice": "仅计算聚合统计；未修改原始评分，未在仓库中再分发原始表格。"
+    },
+    "is_real_human_data": true,
+    "direct_human_difficulty_rating": false,
+    "official_curriculum_alignment": false,
+    "n_matched": 1740,
+    "match_rate": 0.9482,
+    "spearman_l2aoa_vs_cji": 0.469,
+    "spearman_l2aoa_vs_cji_ci95": [
+      0.4286,
+      0.5033
+    ],
+    "p_value_l2aoa_vs_cji_approx": 3.654480527062199e-85,
+    "spearman_l2aoa_vs_gai": 0.4758,
+    "spearman_l2aoa_vs_gai_ci95": [
+      0.4355,
+      0.5096
+    ],
+    "aggregation_only": true,
+    "raw_data_redistributed": false
+  },
+  "real_incremental_validity": {
+    "available": false,
+    "reason": "仓库只保存外部 AoA 聚合统计，缺少逐词原始表，无法计算控制词频/词长后的真实增量效度。"
+  },
+  "synthetic_incremental_validity": {
+    "synthetic": true,
+    "human_review": false,
+    "n": 15753,
+    "teacher_panel": "规则化 AI 模拟教师难度面板（grade_rank/词长/音节/opacity/L2 负荷/concreteness + 微小扰动）",
+    "baseline_features": [
+      "zipf",
+      "word_length",
+      "syllable_count"
+    ],
+    "full_features": [
+      "zipf",
+      "word_length",
+      "syllable_count",
+      "cji"
+    ],
+    "baseline_r2": 0.6531,
+    "full_r2": 0.697,
+    "delta_r2": 0.0439,
+    "baseline_adj_r2": 0.653,
+    "full_adj_r2": 0.6969,
+    "delta_adj_r2": 0.0439,
+    "cji_beta": 0.0461,
+    "note": "仅为模拟诊断，存在循环性，不能替代真实教师双评或逐词 AoA 增量效度。"
+  },
+  "content_summary": {
+    "core": 13907,
+    "senses": 1251,
+    "phrases": 1615,
+    "senses_phrases_total": 2866,
+    "usage_notes": 518
+  },
+  "honest_boundaries": [
+    "仓库缺少外部 AoA 逐词原始表，无法计算真实逐词增量效度；本报告增量诊断来自 AI 模拟教师规则面板（synthetic=true / human_review=false）。",
+    "AI 模拟面板使用词库已有特征，存在循环性，不能替代真人教师双评、学生试测或 IRT。",
+    "四套探针为原创方向性自检，不能宣称官方课标覆盖率。",
+    "逐条来源台账覆盖核心内容 13,907/13,907，但 human_review=false，且 IPA 仍来自 CMUdict/Misaki + 人工校订，不宣称 IPA 完全自创。"
+  ]
+}
