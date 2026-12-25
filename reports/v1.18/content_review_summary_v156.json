@@ -1,0 +1,307 @@
+{
+  "version": "1.56.0",
+  "origin": "cijie_rule_queue_v1.56_synthetic_rule_precheck",
+  "synthetic": true,
+  "human_review": false,
+  "reviewed_count": 0,
+  "top_n": 3000,
+  "n_queue": 3000,
+  "flag_counts": {
+    "gai_boundary_margin_small": 2859,
+    "no_usage_note": 2234,
+    "gai_low_confidence": 1830,
+    "meaning_long_or_multi": 1406,
+    "cji_interval_wide": 624,
+    "polysemy_ge3": 84,
+    "content_flag_high": 24,
+    "content_flag_medium": 20,
+    "example_short": 11,
+    "example_multiple_sentences": 3
+  },
+  "score_counts": {
+    "0": 1241,
+    "1": 317,
+    "2": 1038,
+    "3": 340,
+    "4": 31,
+    "5": 24,
+    "6": 2,
+    "7": 5,
+    "8": 2
+  },
+  "high_priority_n": 33,
+  "medium_priority_n": 371,
+  "low_priority_n": 2596,
+  "top_priority_examples": [
+    {
+      "priority_rank": 1,
+      "risk_score": 8,
+      "risk_flags": "meaning_long_or_multi;cji_interval_wide;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "dead",
+      "grade_band": "G5",
+      "meaning_zh": "死的；不动的",
+      "example_original": "The plant looked dead after the frost."
+    },
+    {
+      "priority_rank": 2,
+      "risk_score": 8,
+      "risk_flags": "meaning_long_or_multi;cji_interval_wide;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "die",
+      "grade_band": "G5",
+      "meaning_zh": "死亡；枯萎",
+      "example_original": "Plants die without water."
+    },
+    {
+      "priority_rank": 3,
+      "risk_score": 7,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;content_flag_high",
+      "word": "shot",
+      "grade_band": "G5",
+      "meaning_zh": "镜头；射击；注射",
+      "example_original": "The nurse gave him a flu shot."
+    },
+    {
+      "priority_rank": 4,
+      "risk_score": 7,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "breast",
+      "grade_band": "G5",
+      "meaning_zh": "乳房；胸部",
+      "example_original": "The mother held the baby to her breast."
+    },
+    {
+      "priority_rank": 5,
+      "risk_score": 7,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;no_usage_note;content_flag_high",
+      "word": "shoot",
+      "grade_band": "G5",
+      "meaning_zh": "射击；拍摄",
+      "example_original": "The students shoot arrows at the target."
+    },
+    {
+      "priority_rank": 6,
+      "risk_score": 7,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "hell",
+      "grade_band": "G5",
+      "meaning_zh": "地狱；痛苦",
+      "example_original": "The old tale speaks of heaven and hell."
+    },
+    {
+      "priority_rank": 7,
+      "risk_score": 7,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;no_usage_note;content_flag_high",
+      "word": "naked",
+      "grade_band": "G5",
+      "meaning_zh": "赤裸的；光秃的",
+      "example_original": "The naked branch looked sharp against the sky."
+    },
+    {
+      "priority_rank": 8,
+      "risk_score": 6,
+      "risk_flags": "meaning_long_or_multi;cji_interval_wide;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_medium",
+      "word": "fight",
+      "grade_band": "G4",
+      "meaning_zh": "打斗；比赛",
+      "example_original": "The two teams fight for the ball."
+    },
+    {
+      "priority_rank": 9,
+      "risk_score": 6,
+      "risk_flags": "cji_interval_wide;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "prisoner",
+      "grade_band": "G5",
+      "meaning_zh": "囚犯",
+      "example_original": "The prisoner read in his cell."
+    },
+    {
+      "priority_rank": 10,
+      "risk_score": 5,
+      "risk_flags": "no_usage_note;content_flag_high",
+      "word": "god",
+      "grade_band": "G5",
+      "meaning_zh": "神",
+      "example_original": "The old story speaks of a kind god."
+    },
+    {
+      "priority_rank": 11,
+      "risk_score": 5,
+      "risk_flags": "no_usage_note;content_flag_high",
+      "word": "death",
+      "grade_band": "G5",
+      "meaning_zh": "死亡",
+      "example_original": "The old story tells of a king's death."
+    },
+    {
+      "priority_rank": 12,
+      "risk_score": 5,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_medium",
+      "word": "battle",
+      "grade_band": "G4",
+      "meaning_zh": "战斗；斗争",
+      "example_original": "The story tells of a long battle against the storm."
+    },
+    {
+      "priority_rank": 13,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "kill",
+      "grade_band": "G5",
+      "meaning_zh": "杀死",
+      "example_original": "Do not kill the spider; take it outside."
+    },
+    {
+      "priority_rank": 14,
+      "risk_score": 5,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;no_usage_note;content_flag_medium",
+      "word": "attack",
+      "grade_band": "G4",
+      "meaning_zh": "攻击；进攻",
+      "example_original": "The team practiced a simple attack during practice."
+    },
+    {
+      "priority_rank": 15,
+      "risk_score": 5,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_medium",
+      "word": "mad",
+      "grade_band": "G4",
+      "meaning_zh": "生气；疯狂的",
+      "example_original": "Do not be mad at your brother."
+    },
+    {
+      "priority_rank": 16,
+      "risk_score": 5,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_medium",
+      "word": "gang",
+      "grade_band": "G4",
+      "meaning_zh": "一伙；团伙",
+      "example_original": "The story tells of a small gang."
+    },
+    {
+      "priority_rank": 17,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "rifle",
+      "grade_band": "G5",
+      "meaning_zh": "步枪",
+      "example_original": "The museum shows an old rifle."
+    },
+    {
+      "priority_rank": 18,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "prison",
+      "grade_band": "G5",
+      "meaning_zh": "监狱",
+      "example_original": "The old prison is now a museum."
+    },
+    {
+      "priority_rank": 19,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "slave",
+      "grade_band": "G5",
+      "meaning_zh": "奴隶",
+      "example_original": "The story follows a slave who gains freedom."
+    },
+    {
+      "priority_rank": 20,
+      "risk_score": 5,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_medium",
+      "word": "gay",
+      "grade_band": "G4",
+      "meaning_zh": "同性恋的；快乐的",
+      "example_original": "We should treat gay people with kindness."
+    },
+    {
+      "priority_rank": 21,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "wine",
+      "grade_band": "G5",
+      "meaning_zh": "葡萄酒",
+      "example_original": "The shop sells grape wine."
+    },
+    {
+      "priority_rank": 22,
+      "risk_score": 5,
+      "risk_flags": "meaning_long_or_multi;gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_medium",
+      "word": "wound",
+      "grade_band": "G4",
+      "meaning_zh": "伤口；伤",
+      "example_original": "The small wound is healing."
+    },
+    {
+      "priority_rank": 23,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "sex",
+      "grade_band": "G5",
+      "meaning_zh": "性别",
+      "example_original": "The form asks for age and sex."
+    },
+    {
+      "priority_rank": 24,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;no_usage_note;content_flag_high",
+      "word": "slavery",
+      "grade_band": "G5",
+      "meaning_zh": "奴隶制",
+      "example_original": "The book explains the history of slavery."
+    },
+    {
+      "priority_rank": 25,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "weapon",
+      "grade_band": "G5",
+      "meaning_zh": "武器",
+      "example_original": "The old weapon hung on the wall."
+    },
+    {
+      "priority_rank": 26,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "drunk",
+      "grade_band": "G5",
+      "meaning_zh": "醉的",
+      "example_original": "The drunk man slept on the bench."
+    },
+    {
+      "priority_rank": 27,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;no_usage_note;content_flag_high",
+      "word": "deadly",
+      "grade_band": "G5",
+      "meaning_zh": "致命的",
+      "example_original": "The snake's bite can be deadly."
+    },
+    {
+      "priority_rank": 28,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "murder",
+      "grade_band": "G5",
+      "meaning_zh": "谋杀",
+      "example_original": "The novel begins with a murder."
+    },
+    {
+      "priority_rank": 29,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;gai_low_confidence;no_usage_note;content_flag_high",
+      "word": "tobacco",
+      "grade_band": "G5",
+      "meaning_zh": "烟草",
+      "example_original": "The farm stopped growing tobacco."
+    },
+    {
+      "priority_rank": 30,
+      "risk_score": 5,
+      "risk_flags": "gai_boundary_margin_small;no_usage_note;content_flag_high",
+      "word": "violence",
+      "grade_band": "G5",
+      "meaning_zh": "暴力",
+      "example_original": "The story speaks against violence."
+    }
+  ]
+}

@@ -1,0 +1,2526 @@
+{
+  "schema": "cijie-wordlist-report-1.0",
+  "version": "1.56.0",
+  "algorithm_version": "CGF-1.4",
+  "generated_for": "wordlist",
+  "summary": {
+    "n_input_unique": 30,
+    "n_matched": 30,
+    "n_unknown": 0,
+    "mean_cji": 40.01,
+    "median_cji": 38.65,
+    "mean_gai": 39.84,
+    "grade_counts": {
+      "G1": 9,
+      "G2": 3,
+      "G3": 13,
+      "G4": 1,
+      "G5": 1,
+      "G6": 3,
+      "G7": 0
+    },
+    "stage_counts": {
+      "S1": 3,
+      "S2": 20,
+      "S3": 4,
+      "S4": 2,
+      "S5": 1,
+      "S6": 0
+    },
+    "low_gai_confidence_n": 18,
+    "low_gai_confidence_share": 0.6
+  },
+  "unknown_words": [],
+  "recommended_preset": "senior_basic",
+  "target_preset": "junior_core",
+  "target_preset_label": "初中核心（累计约 1,800）",
+  "target_preset_covered": 23,
+  "target_preset_coverage": 0.7667,
+  "target_preset_need_learning": 7,
+  "preset_coverage": [
+    {
+      "preset": "primary_basic",
+      "label": "小学基础（累计约 500）",
+      "target": 500,
+      "covered": 10,
+      "coverage": 0.3333,
+      "meets_90pct": false
+    },
+    {
+      "preset": "primary_core",
+      "label": "小学核心（累计约 800）",
+      "target": 800,
+      "covered": 12,
+      "coverage": 0.4,
+      "meets_90pct": false
+    },
+    {
+      "preset": "junior_basic",
+      "label": "初中基础（累计约 1,600）",
+      "target": 1600,
+      "covered": 22,
+      "coverage": 0.7333,
+      "meets_90pct": false
+    },
+    {
+      "preset": "junior_core",
+      "label": "初中核心（累计约 1,800）",
+      "target": 1800,
+      "covered": 23,
+      "coverage": 0.7667,
+      "meets_90pct": false
+    },
+    {
+      "preset": "senior_compulsory",
+      "label": "高中必修（累计约 2,100）",
+      "target": 2100,
+      "covered": 26,
+      "coverage": 0.8667,
+      "meets_90pct": false
+    },
+    {
+      "preset": "senior_basic",
+      "label": "高中基础（累计约 3,000）",
+      "target": 3000,
+      "covered": 28,
+      "coverage": 0.9333,
+      "meets_90pct": true
+    },
+    {
+      "preset": "senior_selective",
+      "label": "高中选择性必修（累计约 3,100）",
+      "target": 3100,
+      "covered": 28,
+      "coverage": 0.9333,
+      "meets_90pct": true
+    },
+    {
+      "preset": "senior_core",
+      "label": "高中核心（累计约 3,500）",
+      "target": 3500,
+      "covered": 29,
+      "coverage": 0.9667,
+      "meets_90pct": true
+    },
+    {
+      "preset": "senior_elective",
+      "label": "高中选修提高（累计约 4,200）",
+      "target": 4200,
+      "covered": 30,
+      "coverage": 1.0,
+      "meets_90pct": true
+    },
+    {
+      "preset": "cet4_core",
+      "label": "CET4 核心（累计约 4,500）",
+      "target": 4500,
+      "covered": 30,
+      "coverage": 1.0,
+      "meets_90pct": true
+    },
+    {
+      "preset": "cet6_core",
+      "label": "CET6 核心（累计约 6,000）",
+      "target": 6000,
+      "covered": 30,
+      "coverage": 1.0,
+      "meets_90pct": true
+    }
+  ],
+  "grade_counts": {
+    "G1": 9,
+    "G2": 3,
+    "G3": 13,
+    "G4": 1,
+    "G5": 1,
+    "G6": 3,
+    "G7": 0
+  },
+  "stage_counts": {
+    "S1": 3,
+    "S2": 20,
+    "S3": 4,
+    "S4": 2,
+    "S5": 1,
+    "S6": 0
+  },
+  "records": [
+    {
+      "word": "apple",
+      "ipa": "ˈæpəl",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 34.0,
+      "cji_low": 30.6,
+      "cji_high": 51.7,
+      "cji_interval": [
+        30.6,
+        51.7
+      ],
+      "gai": 33.9,
+      "gai_margin": 1.9,
+      "gai_level": "L2",
+      "gai_confidence": 0.7684,
+      "gai_posterior": {
+        "L1": 0.1711,
+        "L2": 0.7684,
+        "L3": 0.0606,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 4.54,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.5758,
+        "S3": 0.2639,
+        "S4": 0.0853,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "food",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "苹果",
+      "example_original": "I put a red apple in my lunch box.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "apple",
+      "matched_form": "apple",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "library",
+      "ipa": "ˈlaɪbrɛˌri",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 41.0,
+      "cji_low": 33.2,
+      "cji_high": 54.6,
+      "cji_interval": [
+        33.2,
+        54.6
+      ],
+      "gai": 41.0,
+      "gai_margin": 2.5,
+      "gai_level": "L3",
+      "gai_confidence": 0.8716,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0227,
+        "L3": 0.8716,
+        "L4": 0.1056,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G2",
+      "grade_band_zh": "小学中段",
+      "zipf": 5.12,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.3873,
+        "S3": 0.4012,
+        "S4": 0.0933,
+        "S5": 0.0683,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 3,
+      "themes": "school",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "图书馆",
+      "example_original": "We borrow books from the library.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "抽象度较高"
+      ],
+      "query": "library",
+      "matched_form": "library",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "friend",
+      "ipa": "frɛnd",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 28.3,
+      "cji_low": 24.8,
+      "cji_high": 48.4,
+      "cji_interval": [
+        24.8,
+        48.4
+      ],
+      "gai": 27.7,
+      "gai_margin": 4.3,
+      "gai_level": "L1",
+      "gai_confidence": 0.9842,
+      "gai_posterior": {
+        "L1": 0.9842,
+        "L2": 0.0158,
+        "L3": 0.0,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 5.45,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S1",
+      "stage_name_zh": "萌发阶",
+      "stage_probability": {
+        "S1": 0.3173,
+        "S2": 0.3914,
+        "S3": 0.1759,
+        "S4": 0.0654,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 1,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "朋友",
+      "example_original": "A good friend listens before giving advice.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 1,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "有易错搭配提示"
+      ],
+      "query": "friend",
+      "matched_form": "friend",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": [
+        {
+          "collocation": "make friends with",
+          "collocation_zh": "与……交朋友",
+          "l1_pitfall_zh": "make friends with 中 friends 用复数",
+          "register": "neutral",
+          "grade_band": "G1",
+          "example_original": "It is easy to make friends with her."
+        }
+      ]
+    },
+    {
+      "word": "family",
+      "ipa": "ˈfæməli",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 38.1,
+      "cji_low": 28.0,
+      "cji_high": 51.8,
+      "cji_interval": [
+        28.0,
+        51.8
+      ],
+      "gai": 37.6,
+      "gai_margin": 0.6,
+      "gai_level": "L3",
+      "gai_confidence": 0.6163,
+      "gai_posterior": {
+        "L1": 0.0026,
+        "L2": 0.3795,
+        "L3": 0.6163,
+        "L4": 0.0016,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 5.44,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.1494,
+        "S2": 0.4261,
+        "S3": 0.3079,
+        "S4": 0.0666,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 3,
+      "themes": "family",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "家庭；家人",
+      "example_original": "My family plays cards on rainy evenings.",
+      "senses_n": 2,
+      "phrases_n": 0,
+      "usage_notes_n": 1,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "抽象度较高",
+        "多义词（2 个义项）",
+        "有易错搭配提示"
+      ],
+      "query": "family",
+      "matched_form": "family",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "家庭",
+          "example_original": "Every family has its own small traditions.",
+          "grade_band": "G1"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "家人；家庭成员",
+          "example_original": "My family often walks together after supper.",
+          "grade_band": "G1"
+        }
+      ],
+      "phrases": [],
+      "usage_notes": [
+        {
+          "collocation": "family members",
+          "collocation_zh": "家庭成员",
+          "l1_pitfall_zh": "family 作“家人”整体时可接复数动词，作“家庭”时多接单数",
+          "register": "neutral",
+          "grade_band": "G1",
+          "example_original": "My family members all like hiking."
+        }
+      ]
+    },
+    {
+      "word": "water",
+      "ipa": "ˈwɔtər",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 25.9,
+      "cji_low": 20.8,
+      "cji_high": 46.4,
+      "cji_interval": [
+        20.8,
+        46.4
+      ],
+      "gai": 24.6,
+      "gai_margin": 7.4,
+      "gai_level": "L1",
+      "gai_confidence": 0.9999,
+      "gai_posterior": {
+        "L1": 0.9999,
+        "L2": 0.0001,
+        "L3": 0.0,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 5.76,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S1",
+      "stage_name_zh": "萌发阶",
+      "stage_probability": {
+        "S1": 0.3968,
+        "S2": 0.345,
+        "S3": 0.1418,
+        "S4": 0.0664,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "food",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "水",
+      "example_original": "Please bring a bottle of water to the park.",
+      "senses_n": 4,
+      "phrases_n": 2,
+      "usage_notes_n": 1,
+      "difficulty_notes": [
+        "难度区间较宽，建议结合真实作答复核",
+        "多义词（4 个义项）",
+        "有易错搭配提示"
+      ],
+      "query": "water",
+      "matched_form": "water",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "水",
+          "example_original": "Please drink a glass of water.",
+          "grade_band": "G1"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "浇水",
+          "example_original": "We water the flowers after school.",
+          "grade_band": "G2"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "水域；水面",
+          "example_original": "The boat moved slowly across the quiet water.",
+          "grade_band": "G1"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "water down",
+          "meaning_zh": "稀释；淡化",
+          "example_original": "Please water down the juice for the younger children.",
+          "grade_band": "G5"
+        },
+        {
+          "phrase": "water the flowers",
+          "meaning_zh": "给花浇水",
+          "example_original": "My sister likes to water the flowers.",
+          "grade_band": "G1"
+        }
+      ],
+      "usage_notes": [
+        {
+          "collocation": "a glass of water",
+          "collocation_zh": "一杯水",
+          "l1_pitfall_zh": "water 不可数，不说 a water，用 a glass of water",
+          "register": "neutral",
+          "grade_band": "G2",
+          "example_original": "Please give me a glass of water."
+        }
+      ]
+    },
+    {
+      "word": "school",
+      "ipa": "skul",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 28.5,
+      "cji_low": 25.0,
+      "cji_high": 47.5,
+      "cji_interval": [
+        25.0,
+        47.5
+      ],
+      "gai": 26.7,
+      "gai_margin": 5.3,
+      "gai_level": "L1",
+      "gai_confidence": 0.996,
+      "gai_posterior": {
+        "L1": 0.996,
+        "L2": 0.004,
+        "L3": 0.0,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 5.75,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S1",
+      "stage_name_zh": "萌发阶",
+      "stage_probability": {
+        "S1": 0.3331,
+        "S2": 0.3884,
+        "S3": 0.1628,
+        "S4": 0.0657,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 1,
+      "themes": "school",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "学校",
+      "example_original": "Our school has a small garden behind it.",
+      "senses_n": 2,
+      "phrases_n": 1,
+      "usage_notes_n": 2,
+      "difficulty_notes": [
+        "多义词（2 个义项）",
+        "有易错搭配提示"
+      ],
+      "query": "school",
+      "matched_form": "school",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "学校",
+          "example_original": "Our school has a large playground.",
+          "grade_band": "G1"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "学院；专科学校",
+          "example_original": "She studies art at a famous school.",
+          "grade_band": "G1"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "at school",
+          "meaning_zh": "在学校",
+          "example_original": "Lunch is free for all pupils at school.",
+          "grade_band": "G1"
+        }
+      ],
+      "usage_notes": [
+        {
+          "collocation": "at school",
+          "collocation_zh": "在校求学",
+          "l1_pitfall_zh": "at school 表示在校上课，不加 the",
+          "register": "neutral",
+          "grade_band": "G1",
+          "example_original": "My brother is at school now."
+        },
+        {
+          "collocation": "after school",
+          "collocation_zh": "放学后",
+          "l1_pitfall_zh": "after school 不加 the，表示放学后",
+          "register": "neutral",
+          "grade_band": "G1",
+          "example_original": "We often play basketball after school."
+        }
+      ]
+    },
+    {
+      "word": "morning",
+      "ipa": "ˈmɔrnɪŋ",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 38.6,
+      "cji_low": 30.8,
+      "cji_high": 52.2,
+      "cji_interval": [
+        30.8,
+        52.2
+      ],
+      "gai": 37.7,
+      "gai_margin": 0.7,
+      "gai_level": "L3",
+      "gai_confidence": 0.635,
+      "gai_posterior": {
+        "L1": 0.0022,
+        "L2": 0.361,
+        "L3": 0.635,
+        "L4": 0.0019,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 5.64,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.077,
+        "S2": 0.4467,
+        "S3": 0.3194,
+        "S4": 0.077,
+        "S5": 0.0549,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "time",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "早晨；上午",
+      "example_original": "I drink tea every morning.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 1,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "抽象度较高",
+        "有易错搭配提示"
+      ],
+      "query": "morning",
+      "matched_form": "morning",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": [
+        {
+          "collocation": "in the morning",
+          "collocation_zh": "在上午",
+          "l1_pitfall_zh": "in the morning 表示在上午，具体某天上午用 on",
+          "register": "neutral",
+          "grade_band": "G1",
+          "example_original": "We have four classes in the morning."
+        }
+      ]
+    },
+    {
+      "word": "animal",
+      "ipa": "ˈænəməl",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 32.7,
+      "cji_low": 29.0,
+      "cji_high": 52.6,
+      "cji_interval": [
+        29.0,
+        52.6
+      ],
+      "gai": 32.0,
+      "gai_margin": 0.0,
+      "gai_level": "L1",
+      "gai_confidence": 0.5,
+      "gai_posterior": {
+        "L1": 0.5,
+        "L2": 0.4938,
+        "L3": 0.0062,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.98,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.1631,
+        "S2": 0.477,
+        "S3": 0.2423,
+        "S4": 0.0677,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 3,
+      "themes": "animals",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "动物",
+      "example_original": "The zebra is my favorite animal at the zoo.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "animal",
+      "matched_form": "animal",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "teacher",
+      "ipa": "ˈtiʧər",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 34.6,
+      "cji_low": 30.9,
+      "cji_high": 52.7,
+      "cji_interval": [
+        30.9,
+        52.7
+      ],
+      "gai": 33.7,
+      "gai_margin": 1.7,
+      "gai_level": "L2",
+      "gai_confidence": 0.7529,
+      "gai_posterior": {
+        "L1": 0.1977,
+        "L2": 0.7529,
+        "L3": 0.0495,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 4.97,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.5676,
+        "S3": 0.2831,
+        "S4": 0.0743,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "school",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "教师；老师",
+      "example_original": "The teacher drew a simple map on the board.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "teacher",
+      "matched_form": "teacher",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "garden",
+      "ipa": "ˈgɑrdən",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 30.6,
+      "cji_low": 27.2,
+      "cji_high": 50.5,
+      "cji_interval": [
+        27.2,
+        50.5
+      ],
+      "gai": 30.2,
+      "gai_margin": 1.8,
+      "gai_level": "L1",
+      "gai_confidence": 0.8159,
+      "gai_posterior": {
+        "L1": 0.8159,
+        "L2": 0.1837,
+        "L3": 0.0003,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G2",
+      "grade_band_zh": "小学中段",
+      "zipf": 5.14,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.2504,
+        "S2": 0.4332,
+        "S3": 0.2005,
+        "S4": 0.0659,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "花园",
+      "example_original": "We plant flowers in the garden.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 1,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "有易错搭配提示"
+      ],
+      "query": "garden",
+      "matched_form": "garden",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": [
+        {
+          "collocation": "in the garden",
+          "collocation_zh": "在花园里",
+          "l1_pitfall_zh": "garden 前用 in，表示在花园内部",
+          "register": "neutral",
+          "grade_band": "G2",
+          "example_original": "We planted tomatoes in the garden."
+        }
+      ]
+    },
+    {
+      "word": "weather",
+      "ipa": "ˈwɛðər",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 34.6,
+      "cji_low": 31.2,
+      "cji_high": 52.2,
+      "cji_interval": [
+        31.2,
+        52.2
+      ],
+      "gai": 33.8,
+      "gai_margin": 1.8,
+      "gai_level": "L2",
+      "gai_confidence": 0.7611,
+      "gai_posterior": {
+        "L1": 0.1841,
+        "L2": 0.7611,
+        "L3": 0.0548,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 4.94,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.5584,
+        "S3": 0.2821,
+        "S4": 0.0845,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "nature",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "天气",
+      "example_original": "The weather changed during our walk.",
+      "senses_n": 1,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "weather",
+      "matched_form": "weather",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "天气；气候",
+          "example_original": "The weather changes quickly in the mountains.",
+          "grade_band": "G3"
+        }
+      ],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "holiday",
+      "ipa": "ˈhɑlɪˌdeɪ",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 43.0,
+      "cji_low": 35.3,
+      "cji_high": 56.6,
+      "cji_interval": [
+        35.3,
+        56.6
+      ],
+      "gai": 44.5,
+      "gai_margin": 1.0,
+      "gai_level": "L4",
+      "gai_confidence": 0.6885,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0001,
+        "L3": 0.3084,
+        "L4": 0.6885,
+        "L5": 0.003,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G2",
+      "grade_band_zh": "小学中段",
+      "zipf": 4.47,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S3",
+      "stage_name_zh": "情境阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.3394,
+        "S3": 0.4372,
+        "S4": 0.1053,
+        "S5": 0.0681,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 3,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "假日；节日",
+      "example_original": "The holiday passed too quickly.",
+      "senses_n": 1,
+      "phrases_n": 1,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "抽象度较高"
+      ],
+      "query": "holiday",
+      "matched_form": "holiday",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "假日；节日",
+          "example_original": "The holiday gave everyone time to rest.",
+          "grade_band": "G1"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "on holiday",
+          "meaning_zh": "度假",
+          "example_original": "The family was on holiday in the mountains last week.",
+          "grade_band": "G3"
+        }
+      ],
+      "usage_notes": []
+    },
+    {
+      "word": "environment",
+      "ipa": "ɪnˈvaɪrənmənt",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 63.7,
+      "cji_low": 55.0,
+      "cji_high": 75.4,
+      "cji_interval": [
+        55.0,
+        75.4
+      ],
+      "gai": 63.2,
+      "gai_margin": 4.8,
+      "gai_level": "L6",
+      "gai_confidence": 0.9908,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0,
+        "L3": 0.0,
+        "L4": 0.0,
+        "L5": 0.001,
+        "L6": 0.9908,
+        "L7": 0.0082
+      },
+      "grade_band": "G6",
+      "grade_band_zh": "大学基础",
+      "zipf": 4.25,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S4",
+      "stage_name_zh": "结构阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.025,
+        "S3": 0.1309,
+        "S4": 0.3793,
+        "S5": 0.2956,
+        "S6": 0.1441
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 4,
+      "themes": "environment",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "环境",
+      "example_original": "We can protect the environment by saving paper.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 1,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "音节较多（4 个）",
+        "抽象度较高",
+        "有易错搭配提示",
+        "学术语域"
+      ],
+      "query": "environment",
+      "matched_form": "environment",
+      "in_target_preset": false,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": [
+        {
+          "collocation": "protect the environment",
+          "collocation_zh": "保护环境",
+          "l1_pitfall_zh": "environment 前通常加 the，表示自然环境",
+          "register": "neutral",
+          "grade_band": "G6",
+          "example_original": "Everyone should do something to protect the environment."
+        }
+      ]
+    },
+    {
+      "word": "protect",
+      "ipa": "prəˈtɛkt",
+      "ipa_source": "cmudict_ipa",
+      "pos": "verb",
+      "cji": 42.2,
+      "cji_low": 35.0,
+      "cji_high": 58.2,
+      "cji_interval": [
+        35.0,
+        58.2
+      ],
+      "gai": 43.4,
+      "gai_margin": 0.1,
+      "gai_level": "L3",
+      "gai_confidence": 0.5193,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0007,
+        "L3": 0.5193,
+        "L4": 0.4796,
+        "L5": 0.0005,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.54,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S3",
+      "stage_name_zh": "情境阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.3532,
+        "S3": 0.4145,
+        "S4": 0.1149,
+        "S5": 0.0675,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "environment",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "保护",
+      "example_original": "We should protect the wild birds.",
+      "senses_n": 1,
+      "phrases_n": 1,
+      "usage_notes_n": 1,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "有易错搭配提示"
+      ],
+      "query": "protect",
+      "matched_form": "protect",
+      "in_target_preset": false,
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_zh": "保护；防护",
+          "example_original": "A fence will protect the young trees from rabbits.",
+          "grade_band": "G4"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "protect from",
+          "meaning_zh": "保护……免受",
+          "example_original": "The thick wall protects the house from the north wind.",
+          "grade_band": "G4"
+        }
+      ],
+      "usage_notes": [
+        {
+          "collocation": "protect from",
+          "collocation_zh": "保护……免受",
+          "l1_pitfall_zh": "免受伤害用 protect from，不说 protect of",
+          "register": "formal",
+          "grade_band": "G3",
+          "example_original": "A helmet can protect you from injury."
+        }
+      ]
+    },
+    {
+      "word": "improve",
+      "ipa": "ˌɪmˈpruv",
+      "ipa_source": "cmudict_ipa",
+      "pos": "verb",
+      "cji": 52.3,
+      "cji_low": 40.6,
+      "cji_high": 70.5,
+      "cji_interval": [
+        40.6,
+        70.5
+      ],
+      "gai": 53.5,
+      "gai_margin": 3.5,
+      "gai_level": "L5",
+      "gai_confidence": 0.9199,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0,
+        "L3": 0.0,
+        "L4": 0.0401,
+        "L5": 0.9199,
+        "L6": 0.0401,
+        "L7": 0.0
+      },
+      "grade_band": "G5",
+      "grade_band_zh": "高中",
+      "zipf": 4.13,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S3",
+      "stage_name_zh": "情境阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.116,
+        "S3": 0.3634,
+        "S4": 0.2756,
+        "S5": 0.1689,
+        "S6": 0.0511
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "改进；提高",
+      "example_original": "Practice will improve your writing.",
+      "senses_n": 1,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "难度区间较宽，建议结合真实作答复核",
+        "学段边界余量较小"
+      ],
+      "query": "improve",
+      "matched_form": "improve",
+      "in_target_preset": false,
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_zh": "改善；提高",
+          "example_original": "Daily practice will improve your handwriting.",
+          "grade_band": "G4"
+        }
+      ],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "decide",
+      "ipa": "ˌdɪˈsaɪd",
+      "ipa_source": "cmudict_ipa",
+      "pos": "verb",
+      "cji": 41.5,
+      "cji_low": 34.3,
+      "cji_high": 57.4,
+      "cji_interval": [
+        34.3,
+        57.4
+      ],
+      "gai": 42.7,
+      "gai_margin": 0.8,
+      "gai_level": "L3",
+      "gai_confidence": 0.6532,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0022,
+        "L3": 0.6532,
+        "L4": 0.3444,
+        "L5": 0.0001,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.48,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.3738,
+        "S3": 0.3987,
+        "S4": 0.11,
+        "S5": 0.0676,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "决定",
+      "example_original": "We must decide before noon.",
+      "senses_n": 0,
+      "phrases_n": 2,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "decide",
+      "matched_form": "decide",
+      "in_target_preset": false,
+      "senses": [],
+      "phrases": [
+        {
+          "phrase": "decide against",
+          "meaning_zh": "决定不做",
+          "example_original": "We decided against hiking because of the icy path.",
+          "grade_band": "G5"
+        },
+        {
+          "phrase": "decide on",
+          "meaning_zh": "决定；选定",
+          "example_original": "They decided on a quiet beach for the trip.",
+          "grade_band": "G4"
+        }
+      ],
+      "usage_notes": []
+    },
+    {
+      "word": "make",
+      "ipa": "meɪk",
+      "ipa_source": "cmudict_ipa",
+      "pos": "verb",
+      "cji": 31.1,
+      "cji_low": 20.3,
+      "cji_high": 47.1,
+      "cji_interval": [
+        20.3,
+        47.1
+      ],
+      "gai": 30.0,
+      "gai_margin": 2.0,
+      "gai_level": "L1",
+      "gai_confidence": 0.8413,
+      "gai_posterior": {
+        "L1": 0.8413,
+        "L2": 0.1584,
+        "L3": 0.0002,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G1",
+      "grade_band_zh": "小学低段",
+      "zipf": 6.0,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.3196,
+        "S2": 0.3988,
+        "S3": 0.1659,
+        "S4": 0.0658,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 1,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "制作；使成为",
+      "example_original": "We make fresh juice every Sunday.",
+      "senses_n": 3,
+      "phrases_n": 41,
+      "usage_notes_n": 6,
+      "difficulty_notes": [
+        "难度区间较宽，建议结合真实作答复核",
+        "学段边界余量较小",
+        "多义词（3 个义项）",
+        "有易错搭配提示"
+      ],
+      "query": "make",
+      "matched_form": "make",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_zh": "制作；做",
+          "example_original": "We make paper flowers in art class.",
+          "grade_band": "G1"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "使；让",
+          "example_original": "The funny story can make us laugh.",
+          "grade_band": "G2"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "赚得；获得",
+          "example_original": "The club will make enough money for new books.",
+          "grade_band": "G1"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "make sure",
+          "meaning_zh": "确保；查明",
+          "example_original": "Make sure the door is closed.",
+          "grade_band": "G2"
+        },
+        {
+          "phrase": "make up",
+          "meaning_zh": "编造；组成；弥补",
+          "example_original": "The children make up a funny story.",
+          "grade_band": "G3"
+        },
+        {
+          "phrase": "make friends with",
+          "meaning_zh": "与……交朋友",
+          "example_original": "She wants to make friends with the new student.",
+          "grade_band": "G2"
+        }
+      ],
+      "usage_notes": [
+        {
+          "collocation": "make a decision",
+          "collocation_zh": "做决定",
+          "l1_pitfall_zh": "不要说 do a decision，英语固定搭配是 make a decision",
+          "register": "neutral",
+          "grade_band": "G5",
+          "example_original": "We need to make a decision before noon."
+        },
+        {
+          "collocation": "make progress",
+          "collocation_zh": "取得进步",
+          "l1_pitfall_zh": "progress 不可数，不说 make a progress，也不与 do 搭配",
+          "register": "neutral",
+          "grade_band": "G3",
+          "example_original": "Daily practice helps you make progress."
+        },
+        {
+          "collocation": "make an effort",
+          "collocation_zh": "作出努力",
+          "l1_pitfall_zh": "表示“作出努力”用 make an effort，不说 take an effort",
+          "register": "neutral",
+          "grade_band": "G3",
+          "example_original": "Please make an effort to speak clearly."
+        }
+      ]
+    },
+    {
+      "word": "problem",
+      "ipa": "ˈprɑbləm",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 41.8,
+      "cji_low": 34.1,
+      "cji_high": 55.5,
+      "cji_interval": [
+        34.1,
+        55.5
+      ],
+      "gai": 43.0,
+      "gai_margin": 0.5,
+      "gai_level": "L3",
+      "gai_confidence": 0.5974,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0014,
+        "L3": 0.5974,
+        "L4": 0.4011,
+        "L5": 0.0002,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.7,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.3724,
+        "S3": 0.4102,
+        "S4": 0.0994,
+        "S5": 0.068,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "问题",
+      "example_original": "We solved the math problem together.",
+      "senses_n": 1,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "抽象度较高"
+      ],
+      "query": "problem",
+      "matched_form": "problem",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "问题；难题",
+          "example_original": "The class worked together to solve the problem.",
+          "grade_band": "G3"
+        }
+      ],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "future",
+      "ipa": "fˈjuʧər",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 41.7,
+      "cji_low": 30.6,
+      "cji_high": 54.2,
+      "cji_interval": [
+        30.6,
+        54.2
+      ],
+      "gai": 42.1,
+      "gai_margin": 1.4,
+      "gai_level": "L3",
+      "gai_confidence": 0.7527,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0054,
+        "L3": 0.7527,
+        "L4": 0.2419,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 5.06,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.0834,
+        "S2": 0.3923,
+        "S3": 0.3619,
+        "S4": 0.0834,
+        "S5": 0.0541,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "未来",
+      "example_original": "She wants to be a doctor in the future.",
+      "senses_n": 1,
+      "phrases_n": 1,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "抽象度较高"
+      ],
+      "query": "future",
+      "matched_form": "future",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "未来；将来",
+          "example_original": "We planted the trees for the future of the town.",
+          "grade_band": "G4"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "in the future",
+          "meaning_zh": "在未来",
+          "example_original": "I hope to visit the moon in the future.",
+          "grade_band": "G2"
+        }
+      ],
+      "usage_notes": []
+    },
+    {
+      "word": "culture",
+      "ipa": "ˈkəlʧər",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 38.3,
+      "cji_low": 34.9,
+      "cji_high": 55.0,
+      "cji_interval": [
+        34.9,
+        55.0
+      ],
+      "gai": 38.4,
+      "gai_margin": 1.4,
+      "gai_level": "L3",
+      "gai_confidence": 0.7527,
+      "gai_posterior": {
+        "L1": 0.0007,
+        "L2": 0.2413,
+        "L3": 0.7527,
+        "L4": 0.0054,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.26,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.4651,
+        "S3": 0.3275,
+        "S4": 0.1014,
+        "S5": 0.056,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "society",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "文化",
+      "example_original": "Food is an important part of culture.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "culture",
+      "matched_form": "culture",
+      "in_target_preset": false,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "habit",
+      "ipa": "ˈhæbət",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 31.2,
+      "cji_low": 27.7,
+      "cji_high": 50.1,
+      "cji_interval": [
+        27.7,
+        50.1
+      ],
+      "gai": 31.1,
+      "gai_margin": 0.9,
+      "gai_level": "L1",
+      "gai_confidence": 0.6736,
+      "gai_posterior": {
+        "L1": 0.6736,
+        "L2": 0.3248,
+        "L3": 0.0016,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.86,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.2348,
+        "S2": 0.4548,
+        "S3": 0.1938,
+        "S4": 0.0667,
+        "S5": 0.025,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "psychology",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "习惯",
+      "example_original": "Reading is a good habit.",
+      "senses_n": 1,
+      "phrases_n": 1,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "habit",
+      "matched_form": "habit",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "习惯；习性",
+          "example_original": "Reading before bed is a healthy habit.",
+          "grade_band": "G4"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "in the habit of",
+          "meaning_zh": "有……的习惯",
+          "example_original": "She is in the habit of checking her notes twice.",
+          "grade_band": "G6"
+        }
+      ],
+      "usage_notes": []
+    },
+    {
+      "word": "explain",
+      "ipa": "ɪkˈspleɪn",
+      "ipa_source": "cmudict_ipa",
+      "pos": "verb",
+      "cji": 43.7,
+      "cji_low": 37.6,
+      "cji_high": 59.6,
+      "cji_interval": [
+        37.6,
+        59.6
+      ],
+      "gai": 43.5,
+      "gai_margin": 0.0,
+      "gai_level": "L3",
+      "gai_confidence": 0.4994,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0006,
+        "L3": 0.4994,
+        "L4": 0.4994,
+        "L5": 0.0006,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G4",
+      "grade_band_zh": "初中",
+      "zipf": 4.76,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S3",
+      "stage_name_zh": "情境阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.2943,
+        "S3": 0.4513,
+        "S4": 0.137,
+        "S5": 0.0674,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "解释",
+      "example_original": "Can you explain the rule again?",
+      "senses_n": 1,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "explain",
+      "matched_form": "explain",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_zh": "解释；说明",
+          "example_original": "Can you explain the last step again?",
+          "grade_band": "G4"
+        }
+      ],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "opinion",
+      "ipa": "əˈpɪnjən",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 36.4,
+      "cji_low": 33.0,
+      "cji_high": 54.0,
+      "cji_interval": [
+        33.0,
+        54.0
+      ],
+      "gai": 35.0,
+      "gai_margin": 2.0,
+      "gai_level": "L2",
+      "gai_confidence": 0.7745,
+      "gai_posterior": {
+        "L1": 0.0668,
+        "L2": 0.7745,
+        "L3": 0.1586,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.91,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.501,
+        "S3": 0.3029,
+        "S4": 0.0891,
+        "S5": 0.0569,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 3,
+      "themes": "politics",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "意见；看法",
+      "example_original": "Please share your opinion about the story.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 1,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "有易错搭配提示"
+      ],
+      "query": "opinion",
+      "matched_form": "opinion",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": [
+        {
+          "collocation": "in one's opinion",
+          "collocation_zh": "在某人看来",
+          "l1_pitfall_zh": "in one's opinion 中用物主代词，不用 the",
+          "register": "neutral",
+          "grade_band": "G3",
+          "example_original": "In my opinion, the film is worth seeing."
+        }
+      ]
+    },
+    {
+      "word": "experience",
+      "ipa": "ɪkˈspɪriəns",
+      "ipa_source": "cmudict_ipa",
+      "pos": "verb",
+      "cji": 63.6,
+      "cji_low": 51.5,
+      "cji_high": 73.9,
+      "cji_interval": [
+        51.5,
+        73.9
+      ],
+      "gai": 60.5,
+      "gai_margin": 3.5,
+      "gai_level": "L6",
+      "gai_confidence": 0.9599,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0,
+        "L3": 0.0,
+        "L4": 0.0,
+        "L5": 0.0401,
+        "L6": 0.9599,
+        "L7": 0.0001
+      },
+      "grade_band": "G6",
+      "grade_band_zh": "大学基础",
+      "zipf": 5.03,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S4",
+      "stage_name_zh": "结构阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.025,
+        "S3": 0.1847,
+        "S4": 0.3477,
+        "S5": 0.2782,
+        "S6": 0.1394
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 4,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "经验；经历",
+      "example_original": "Travel gives us new experience.",
+      "senses_n": 3,
+      "phrases_n": 0,
+      "usage_notes_n": 2,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "音节较多（4 个）",
+        "抽象度较高",
+        "多义词（3 个义项）",
+        "有易错搭配提示"
+      ],
+      "query": "experience",
+      "matched_form": "experience",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_zh": "经验；经历",
+          "example_original": "The trip gave us valuable experience of working together.",
+          "grade_band": "G4"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "经历；体验",
+          "example_original": "She experienced life in a mountain village.",
+          "grade_band": "G6"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "遭受；历经（困难）",
+          "example_original": "The town experienced heavy losses after the flood.",
+          "grade_band": "G6"
+        }
+      ],
+      "phrases": [],
+      "usage_notes": [
+        {
+          "collocation": "experience difficulty",
+          "collocation_zh": "经历困难",
+          "l1_pitfall_zh": "experience 作动词表示经历，直接接名词",
+          "register": "academic",
+          "grade_band": "G6",
+          "example_original": "The team experienced difficulty in finding a guide."
+        },
+        {
+          "collocation": "work experience",
+          "collocation_zh": "工作经验",
+          "l1_pitfall_zh": "experience 表示经验时不可数，表示经历时可数",
+          "register": "neutral",
+          "grade_band": "G6",
+          "example_original": "She has three years of work experience."
+        }
+      ]
+    },
+    {
+      "word": "travel",
+      "ipa": "ˈtrævəl",
+      "ipa_source": "cmudict_ipa",
+      "pos": "verb",
+      "cji": 40.1,
+      "cji_low": 32.3,
+      "cji_high": 56.1,
+      "cji_interval": [
+        32.3,
+        56.1
+      ],
+      "gai": 41.3,
+      "gai_margin": 2.2,
+      "gai_level": "L3",
+      "gai_confidence": 0.8486,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0158,
+        "L3": 0.8486,
+        "L4": 0.1357,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.64,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.4026,
+        "S3": 0.38,
+        "S4": 0.0993,
+        "S5": 0.068,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "travel",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "旅行；行进",
+      "example_original": "They travel by train every summer.",
+      "senses_n": 0,
+      "phrases_n": 1,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "travel",
+      "matched_form": "travel",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [
+        {
+          "phrase": "travel light",
+          "meaning_zh": "轻装旅行",
+          "example_original": "Hikers should travel light and carry only what they need.",
+          "grade_band": "G6"
+        }
+      ],
+      "usage_notes": []
+    },
+    {
+      "word": "healthy",
+      "ipa": "ˈhɛlθi",
+      "ipa_source": "cmudict_ipa",
+      "pos": "adj",
+      "cji": 40.3,
+      "cji_low": 34.9,
+      "cji_high": 58.0,
+      "cji_interval": [
+        34.9,
+        58.0
+      ],
+      "gai": 41.2,
+      "gai_margin": 2.3,
+      "gai_level": "L3",
+      "gai_confidence": 0.8571,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0179,
+        "L3": 0.8571,
+        "L4": 0.1251,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.49,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.3775,
+        "S3": 0.395,
+        "S4": 0.1099,
+        "S5": 0.0675,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "health",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "健康的",
+      "example_original": "Walking daily helps me stay healthy.",
+      "senses_n": 1,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "healthy",
+      "matched_form": "healthy",
+      "in_target_preset": false,
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_zh": "健康的；有益健康的",
+          "example_original": "Vegetables and fruit keep us healthy and strong.",
+          "grade_band": "G3"
+        }
+      ],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "respect",
+      "ipa": "rɪˈspɛkt",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 36.3,
+      "cji_low": 32.6,
+      "cji_high": 54.4,
+      "cji_interval": [
+        32.6,
+        54.4
+      ],
+      "gai": 35.0,
+      "gai_margin": 2.0,
+      "gai_level": "L2",
+      "gai_confidence": 0.7745,
+      "gai_posterior": {
+        "L1": 0.0668,
+        "L2": 0.7745,
+        "L3": 0.1586,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.88,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.5025,
+        "S3": 0.3013,
+        "S4": 0.0892,
+        "S5": 0.057,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "general",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "尊重",
+      "example_original": "We should respect other people's time.",
+      "senses_n": 1,
+      "phrases_n": 2,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "respect",
+      "matched_form": "respect",
+      "in_target_preset": true,
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_zh": "尊重；遵守",
+          "example_original": "We should respect the rules of the public library.",
+          "grade_band": "G5"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "with respect to",
+          "meaning_zh": "关于；至于",
+          "example_original": "With respect to safety, every room has two exits.",
+          "grade_band": "G6"
+        },
+        {
+          "phrase": "in respect of",
+          "meaning_zh": "关于；就……而言",
+          "example_original": "In respect of cost, the first plan wins.",
+          "grade_band": "G6"
+        }
+      ],
+      "usage_notes": []
+    },
+    {
+      "word": "courage",
+      "ipa": "kərɪʤ",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 41.1,
+      "cji_low": 33.2,
+      "cji_high": 54.7,
+      "cji_interval": [
+        33.2,
+        54.7
+      ],
+      "gai": 41.9,
+      "gai_margin": 1.6,
+      "gai_level": "L3",
+      "gai_confidence": 0.781,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0071,
+        "L3": 0.781,
+        "L4": 0.2118,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.87,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.3848,
+        "S3": 0.4037,
+        "S4": 0.0933,
+        "S5": 0.0683,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "emotions",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "勇气",
+      "example_original": "She showed courage in the race.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "抽象度较高"
+      ],
+      "query": "courage",
+      "matched_form": "courage",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "ancient",
+      "ipa": "ˈeɪnʧənt",
+      "ipa_source": "cmudict_ipa",
+      "pos": "adj",
+      "cji": 38.7,
+      "cji_low": 33.2,
+      "cji_high": 56.4,
+      "cji_interval": [
+        33.2,
+        56.4
+      ],
+      "gai": 39.4,
+      "gai_margin": 2.4,
+      "gai_level": "L3",
+      "gai_confidence": 0.8647,
+      "gai_posterior": {
+        "L1": 0.0001,
+        "L2": 0.115,
+        "L3": 0.8647,
+        "L4": 0.0202,
+        "L5": 0.0,
+        "L6": 0.0,
+        "L7": 0.0
+      },
+      "grade_band": "G3",
+      "grade_band_zh": "小学高段",
+      "zipf": 4.73,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S2",
+      "stage_name_zh": "具象阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.4169,
+        "S3": 0.3603,
+        "S4": 0.1049,
+        "S5": 0.0679,
+        "S6": 0.025
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 2,
+      "themes": "history",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "古代的",
+      "example_original": "We saw an ancient wall.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小"
+      ],
+      "query": "ancient",
+      "matched_form": "ancient",
+      "in_target_preset": true,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": []
+    },
+    {
+      "word": "tradition",
+      "ipa": "trəˈdɪʃən",
+      "ipa_source": "cmudict_ipa",
+      "pos": "noun",
+      "cji": 66.3,
+      "cji_low": 53.2,
+      "cji_high": 75.8,
+      "cji_interval": [
+        53.2,
+        75.8
+      ],
+      "gai": 66.6,
+      "gai_margin": 1.4,
+      "gai_level": "L6",
+      "gai_confidence": 0.758,
+      "gai_posterior": {
+        "L1": 0.0,
+        "L2": 0.0,
+        "L3": 0.0,
+        "L4": 0.0,
+        "L5": 0.0,
+        "L6": 0.758,
+        "L7": 0.242
+      },
+      "grade_band": "G6",
+      "grade_band_zh": "大学基础",
+      "zipf": 4.0,
+      "frequency_evidence": "corpus_measured",
+      "stage_code": "S5",
+      "stage_name_zh": "概念阶",
+      "stage_probability": {
+        "S1": 0.025,
+        "S2": 0.025,
+        "S3": 0.1187,
+        "S4": 0.2939,
+        "S5": 0.3061,
+        "S6": 0.2313
+      },
+      "confidence": "中",
+      "review_status": "auto_assisted_unreviewed",
+      "content_flag": "none",
+      "syllable_count": 3,
+      "themes": "society",
+      "source": "cijie_lexicon_v1.56.0",
+      "synthetic": true,
+      "human_review": false,
+      "meaning_zh": "传统",
+      "example_original": "Tea time is a family tradition.",
+      "senses_n": 0,
+      "phrases_n": 0,
+      "usage_notes_n": 0,
+      "difficulty_notes": [
+        "学段边界余量较小",
+        "抽象度较高",
+        "学术语域"
+      ],
+      "query": "tradition",
+      "matched_form": "tradition",
+      "in_target_preset": false,
+      "senses": [],
+      "phrases": [],
+      "usage_notes": []
+    }
+  ],
+  "learning_plan": {
+    "days": 7,
+    "daily_new": 1,
+    "order_rule": "按 GAI 由易到难，同 GAI 按词频降序，再按字母序；复习间隔 1/3/7 天（短计划）",
+    "introduced_total": 7,
+    "words": [
+      "culture",
+      "healthy",
+      "decide",
+      "protect",
+      "improve",
+      "environment",
+      "tradition"
+    ],
+    "schedule": [
+      {
+        "day": 1,
+        "new": [
+          "culture"
+        ],
+        "new_count": 1,
+        "review": [],
+        "review_count": 0
+      },
+      {
+        "day": 2,
+        "new": [
+          "healthy"
+        ],
+        "new_count": 1,
+        "review": [
+          "culture"
+        ],
+        "review_count": 1
+      },
+      {
+        "day": 3,
+        "new": [
+          "decide"
+        ],
+        "new_count": 1,
+        "review": [
+          "healthy"
+        ],
+        "review_count": 1
+      },
+      {
+        "day": 4,
+        "new": [
+          "protect"
+        ],
+        "new_count": 1,
+        "review": [
+          "decide",
+          "culture"
+        ],
+        "review_count": 2
+      },
+      {
+        "day": 5,
+        "new": [
+          "improve"
+        ],
+        "new_count": 1,
+        "review": [
+          "protect",
+          "healthy"
+        ],
+        "review_count": 2
+      },
+      {
+        "day": 6,
+        "new": [
+          "environment"
+        ],
+        "new_count": 1,
+        "review": [
+          "improve",
+          "decide"
+        ],
+        "review_count": 2
+      },
+      {
+        "day": 7,
+        "new": [
+          "tradition"
+        ],
+        "new_count": 1,
+        "review": [
+          "environment",
+          "protect"
+        ],
+        "review_count": 2
+      }
+    ]
+  },
+  "boundaries": [
+    "CJI 是相对难度排序指标，不是精确测量或官方课标；学段与 11 档学习包为原创可配置预设，不是官方词表或考试范围；释义/例句/用法为 AI 辅助原创内容（synthetic=true / human_review=false）。",
+    "未收录词不参与统计；如需评估新词可改用零标注 analyze 接口并注明无词频证据。"
+  ],
+  "synthetic": true,
+  "human_review": false
+}

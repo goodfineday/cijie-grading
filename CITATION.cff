@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.55.0
+version: 1.56.0
 date-released: "2026-12-25"
 license: MIT
 authors:
@@ -24,13 +24,16 @@ abstract: >-
   learning packs (31,100 rows). It uses an original frequency profile
   (CiJie-Original-Frequency-1.4) computed from public-domain Project Gutenberg
   texts and 65 original CiJie corpus texts; no wordfreq or third-party
-  frequency table is used. The package includes uncertainty estimation,
+  frequency table is used. Version 1.56 adds a high-level Python SDK, a local
+  HTTP API with anonymous response collection, a stratified pilot kit, a
+  real-data efficacy analysis entry point, and a transparent rule-based
+  content review queue. The package includes uncertainty estimation,
   probability calibration, psychometric validation tools, an anonymous
-  feedback-to-Rasch data loop, real-data efficacy tooling, a model card, a
-  data card, and a commercial-friendly CiJie Original Content License 1.0 for
-  original content. External criterion: Wang & Chen (2020) L2
-  age-of-acquisition norms (CC BY 4.0, aggregate statistics only). AI-assisted
-  content is labeled synthetic=true / human_review=false; real student
-  efficacy data has not yet been collected. IPA sources: CMUdict (14,494),
-  Misaki (1,055, Apache-2.0) and CiJie manual revisions (204); IPA is not
-  claimed to be fully original or risk-free.
+  feedback-to-Rasch data loop, a model card, a data card, and a
+  commercial-friendly CiJie Original Content License 1.0 for original content.
+  External criterion: Wang & Chen (2020) L2 age-of-acquisition norms (CC BY
+  4.0, aggregate statistics only). AI-assisted content and rule prechecks are
+  labeled synthetic=true / human_review=false; real student efficacy data has
+  not yet been collected. IPA sources: CMUdict (14,494), Misaki (1,055,
+  Apache-2.0) and CiJie manual revisions (204); IPA is not claimed to be fully
+  original or risk-free.

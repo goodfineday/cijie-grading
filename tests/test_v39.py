@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V136Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.55.0")
+        self.assertEqual(cijie.__version__, "1.56.0")
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_g1_g2_balanced_and_child_pool_800(self):

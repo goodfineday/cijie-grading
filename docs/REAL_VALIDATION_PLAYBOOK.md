@@ -27,6 +27,8 @@ CSV / TSV，至少三列：
 
 ## 3. 运行分析
 
+> v1.56 起推荐优先使用 **Pilot Kit**：`python -m cijie pilot init --out var/pilot_kit` 生成分层题项、空白模板、协议与预注册模板；采集完成后运行 `python -m cijie pilot analyze --input responses.csv --out reports/pilot --cohort real --attest-real`。也可以直接调用本地 API `POST /v1/responses`（字段白名单、PII 拒绝、去重）。详见 [`docs/PILOT_KIT_v1.56.md`](PILOT_KIT_v1.56.md) 与 [`docs/SDK_AND_API.md`](SDK_AND_API.md)。旧入口仍可直接使用：
+
 ```powershell
 $env:PYTHONPATH = "src"
 python scripts/real_efficacy_v155.py `

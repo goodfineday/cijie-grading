@@ -1,28 +1,29 @@
-# 词阶 CiJie 路线图（v1.55 → v2.0）
+# 词阶 CiJie 路线图（v1.56 → v2.0）
 
 > 原则：**不再以“词条更多”作为主要目标**。下一阶段的重点是真实学习效度、可信度收口、产品化接口与生态建设。状态标注：`已完成` / `进行中` / `待真实数据` / `待外部资源`。
 
-## v1.55 — 可信度收口版（当前版本）
+## v1.55 — 可信度收口版（历史版本）
 
 - **文档真实性清洗** `已完成`：重写 README 当前状态章节；修正 `LICENSE-DOCS.md` 与 `docs/PROVENANCE.md` 中已废弃的 `wordfreq`/`eSpeak` 表述；新增自动一致性检查 `scripts/doc_consistency_v155.py`。
 - **可信度资产** `已完成`：发布 `docs/MODEL_CARD.md`、`docs/DATA_CARD.md`、`docs/REAL_VALIDATION_PLAYBOOK.md` 与本路线图；准备 `.zenodo.json` 归档元数据。
 - **真实效度工具** `已完成`：`scripts/real_efficacy_v155.py`，把匿名作答日志转为 Rasch 难度、CJI 相关、bootstrap 置信区间与样本充分性报告；严格区分真实数据与合成演示。
 - **CI 加固** `已完成`：CI 增加文档一致性检查、全量内容审计、来源核验与真实效度工具自检。
 
-## v1.56 — 真实效度版（待真实数据）
+## v1.56 — 产品化接口与真实数据采集启动版（当前版本）
 
-- 在“闪念单词”小程序接入 11 档学段学习包与用法提示，采集匿名作答日志（`participant_id, item_id, correct`）。
-- 目标样本：≥100 名学生、≥300 个词项、≥10,000 次作答；覆盖小学高段至高中。
-- 预注册分析计划：Rasch 词项难度 vs CJI 的 Spearman 相关、bootstrap 95% CI、题目拟合 MNSQ、分学段 DIF。
-- 产出 `reports/real/` 第一份真实学习效度报告；在此之前所有 AI 模拟继续标注 `synthetic=true / human_review=false`。
-- `待真实数据`：不得用合成数据替代或伪造样本量。
+- **高层 SDK 与 CLI** `已完成`：`cijie.sdk` 提供单词查询、批量分级、11 档词表画像、7 天学习路径、文本画像与 Markdown 报告；CLI 新增 `lookup`、`analyze`、`serve`、`pilot init/analyze`。
+- **本地 HTTP API** `已完成`：仅标准库、默认 `127.0.0.1`；查询/分级/画像端点与匿名作答端点；字段白名单、PII 拒绝、去重、限额与聚合摘要；无鉴权，不面向公网。
+- **Pilot Kit 与真实效度入口** `已完成`：`pilot init` 生成 50 人 × 100 词空白模板、协议、预注册模板与分层 manifest；`efficacy.py` 承接 Rasch/CJI 分析；`--cohort real` 必须 `--attest-real`，样本不足不标记真实证据。
+- **规则预检审校队列** `已完成`：词频前 3,000 词，高优先 33 / 中优先 371 / 低优先 2,596；`human_review=false / reviewed_count=0`，不修改内容与 `review_status`。
+- **真实数据采集** `待真实数据`：目标 pilot ≥50 人 / ≥100 词 / ≥1,000 作答，formal ≥100 人 / ≥300 词 / ≥10,000 作答；覆盖小学高段至高中，须知情同意与预注册。
+- **产出** `待真实数据`：`reports/real/` 第一份真实学习效度报告；在此之前所有 AI 模拟、规则预检与合成演示继续标注 `synthetic=true / human_review=false`，不得用合成数据替代或伪造样本量。
 
 ## v1.60 — 产品化版
 
 - 发布 Python SDK / REST API：单词查询、批量分级、文本难度画像、学段学习包读取。
 - 导出格式：Anki、Quizlet、Excel、PDF 默写本、小程序离线包。
 - 接入自适应间隔复习与错词诊断，让分级结果直接驱动“今天学什么、怎么复习”。
-- `进行中`：数据契约已稳定；API/SDK 待设计实现。
+- `部分提前完成`：SDK 与本机 HTTP API 已在 v1.56 落地；Anki/Quizlet/Excel/PDF 导出、自适应间隔复习与错词诊断仍待 v1.60 及以后实现。
 
 ## v1.70 — 知识结构版
 

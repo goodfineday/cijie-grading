@@ -32,6 +32,10 @@ jobs:
         run: |
           python scripts/doc_consistency_v155.py
           python tests/test_v56.py
+      - name: v1.56 SDK, API, pilot kit and review-queue self-check
+        run: |
+          python scripts/doc_consistency_v156.py
+          python -m unittest tests.test_v57
       - name: Verify wordfreq is not installed and default path is owned
         run: |
           python -c "import importlib.util,sys; sys.exit(1 if importlib.util.find_spec('wordfreq') else 0)"

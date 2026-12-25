@@ -1,0 +1,259 @@
+# 词阶 CiJie SDK 与本地 API（v1.56）
+
+> 版本：`1.56.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
+> 这是面向老师、家长与开发者的**最小可用接入层**：把 15,753 词的原创分级词库、11 档学段预设、3,046 条义项/短语、758 条用法提示与匿名作答采集，收敛成少量函数与端点。
+>
+> **边界先行**：CJI 是相对难度排序指标，不是精确测量；11 档预设是原创可配置累计预设，**不是官方课标词表或考试范围**；释义、例句、义项、短语与用法为 AI 辅助原创内容（`synthetic=true / human_review=false`）；真实学生效度数据尚未采集。IPA 来自 CMUdict / Misaki + 204 词人工校订，按项目当前决策暂不追求 IPA 完全自有版权，本项目不宣称绝对零法律风险。
+
+---
+
+## 1. 安装与导入
+
+```powershell
+cd F:\词汇分级
+python -m pip install -e .
+$env:PYTHONUTF8 = "1"
+python -m cijie --version
+```
+
+在源码目录直接开发时，确保 `PYTHONPATH` 指向 `F:\词汇分级\src`，避免导入 site-packages 中的旧版本：
+
+```powershell
+$env:PYTHONPATH = "F:\词汇分级\src"
+python -m cijie lookup environment
+```
+
+Python 导入：
+
+```python
+from cijie import lookup_word, batch_grade, list_presets, analyze_wordlist, analyze_text
+```
+
+`cijie.__all__` 同时导出 `analyze_real_efficacy`（真实效度文件分析入口）、`sample_pilot_items`、`write_pilot_kit` 与 `analyze_pilot`。
+
+---
+
+## 2. Python SDK
+
+### 2.1 单词查询 `lookup_word(word, include_content=True)`
+
+```python
+from cijie import lookup_word
+
+rec = lookup_word("environments")   # 常见屈折会自动还原
+print(rec["matched_form"], rec["word"], rec["ipa"], rec["cji"], rec["grade_band"])
+print(rec["meaning_zh"], rec["example_original"])
+print(rec["difficulty_notes"])
+print(rec["usage_notes"][0]["collocation"])
+```
+
+已实测（`python -m cijie lookup environment` 同源）：
+
+| 字段 | 示例值 |
+|---|---|
+| `matched_form` | `environment`（查询 `environments` 时） |
+| `ipa` | `/ɪnˈvaɪrənmənt/` |
+| `cji` / `cji_interval` | `63.7` / `[55.0, 75.4]` |
+| `gai` / `gai_level` | `63.2` / `L6` |
+| `grade_band` / `grade_band_zh` | `G6` / `大学基础` |
+| `meaning_zh` / `example_original` | `环境` / 原创例句 |
+| `senses` / `phrases` / `usage_notes` | 义项、短语、易错搭配（`include_content=True` 时） |
+| `review_status` | `auto_assisted_unreviewed` |
+| `synthetic` / `human_review` | `true` / `false` |
+
+未收录返回 `None`。`include_content=False` 时只返回词库字段，不加载释义/例句/义项/短语/用法。
+
+> 说明：`lookup_word` 使用词库中已经预计算好的 CJI（带自建词频证据）；不要用零标注 `analyze("environment")` 代替，后者会得到偏高的 77.4 且缺少词频证据。
+
+### 2.2 批量分级 `batch_grade(words, include_content=False, target_preset=None)`
+
+```python
+out = batch_grade(["apple", "zzzznotaword", "banana"], target_preset="junior_core")
+print(out["summary"])
+print(out["unknown"])
+print(out["results"][0]["in_target_preset"])
+```
+
+- 返回 `results`（已匹配记录，含 `in_target_preset`）、`unknown`（未收录词）与 `summary`（去重后的 `n_input_unique`、`n_matched`、`n_unknown`、CJI/GAI 统计、学段/阶段分布、GAI 低置信计数）。
+- `words` 可为字符串（逗号/换行/分号/空格等分隔）或字符串列表；同一词形（还原后）只保留一次。
+- 非法 `target_preset` 抛出 `ValueError`。
+- `include_content=True` 时返回完整内容层，适合小批量；2,000 词以上请改用本地 API 的批量端点并分批。
+
+### 2.3 11 档原创学段预设 `list_presets()`
+
+| 预设 | 说明 | 目标量 |
+|---|---|---:|
+| `primary_basic` | 小学基础 | 500 |
+| `primary_core` | 小学核心 | 800 |
+| `junior_basic` | 初中基础 | 1,600 |
+| `junior_core` | 初中核心 | 1,800 |
+| `senior_compulsory` | 高中必修 | 2,100 |
+| `senior_basic` | 高中基础 | 3,000 |
+| `senior_selective` | 高中选择性必修 | 3,100 |
+| `senior_core` | 高中核心 | 3,500 |
+| `senior_elective` | 高中选修提高 | 4,200 |
+| `cet4_core` | CET4 核心 | 4,500 |
+| `cet6_core` | CET6 核心 | 6,000 |
+
+每项返回 `name / label / target / selected / max_band / selection_mode / reference / core_coverage / is_official_curriculum / note`。当前 11 档均 `selected == target`、`core_coverage == 1.0`、`is_official_curriculum == False`。课标数字只作量级参考，**不逐词照搬任何官方词表**。
+
+### 2.4 学段词表画像 `analyze_wordlist(...)`
+
+```python
+report = analyze_wordlist(
+    "apple, library, friend, environment, protect, tradition",
+    target_preset="junior_core",
+    days=7,
+    include_markdown=True,
+)
+print(report["recommended_preset"])
+print(report["target_preset_coverage"], report["target_preset_need_learning"])
+print(report["learning_plan"]["schedule"][0])
+```
+
+参数：
+
+- `target_preset`：目标学段预设；不传时使用“推荐预设”（首个覆盖率达到 90% 的预设），若均未达到 90% 则回退 `cet6_core`。
+- `days`：学习路径天数，合法范围 1–30。
+- `include_content`：是否附带释义/例句/义项/短语/用法（默认 `True`）。
+- `include_markdown`：是否生成 `report["markdown"]`。
+- `max_records`：输入词表上限，超过会抛出 `ValueError`（默认 2,000）。
+
+主要返回字段：
+
+- `recommended_preset`：首个覆盖 ≥90% 的预设；词表跨度过大时为 `None`。
+- `target_preset` / `target_preset_label` / `target_preset_covered` / `target_preset_coverage` / `target_preset_need_learning`。
+- `preset_coverage`：11 档逐档覆盖数与覆盖率。
+- `records`：按输入顺序的记录，含 `in_target_preset` 与内容层。
+- `learning_plan`：仅针对目标预设外需补学词；排序为 GAI 由易到难 → 同 GAI 按 zipf 降序 → 字母序；复习间隔 1/3/7 天（短计划）。
+- `unknown_words`、`summary`、`grade_counts`、`stage_counts`、`boundaries`、`synthetic=true`、`human_review=false`。
+
+演示样例见 [`docs/DEMO_WORDLIST_REPORT_v1.56.md`](DEMO_WORDLIST_REPORT_v1.56.md) 与 `reports/v1.18/demo_wordlist_v156.json`：30 词，推荐 `senior_basic`，目标 `junior_core` 覆盖 23/30（76.7%），需补学 7 词。
+
+### 2.5 文本画像 `analyze_text(text, known_preset=None, days=7)`
+
+```python
+rep = analyze_text(
+    "Our teacher asked us to protect the environment. We decided to explain the problem to younger children.",
+    known_preset="primary_core",
+)
+print(rep["profile"]["n_tokens"], rep["profile"]["new_word_token_ratio"])
+print(rep["difficult_words"][:3])
+```
+
+- 先对文本 tokenize、词形还原，再匹配词库；返回 `profile`（token 数、已知词覆盖率、CJI/GAI 均值、学段分布、新词比例等）、`preset_coverage`、`recommended_preset`、`difficult_words`（按 GAI 降序取前 10）与 `learning_plan`。
+- **不处理**语义消歧、短语级难度、句法复杂度或篇章推断；只适合作为“文本难度初筛”。
+
+---
+
+## 3. 命令行入口
+
+```powershell
+# 单词查询
+python -m cijie lookup environment
+python -m cijie lookup environments --no-content
+python -m cijie lookup environment --json > environment.json
+
+# 词表/文本画像
+python -m cijie analyze --words "apple, library, environment" --preset junior_core --days 7 --out report.md --json-out report.json
+python -m cijie analyze --input words.txt --preset senior_core --quiet
+
+# 启动本地 API
+python -m cijie serve --host 127.0.0.1 --port 8787 --data-dir var/pilot
+
+# 真实数据采集包
+python -m cijie pilot init --out var/pilot_kit --preset junior_core --participants 50 --items 100 --seed 42
+python -m cijie pilot analyze --input responses.csv --out reports/pilot --cohort real --attest-real
+```
+
+- `--words` 与 `--input` 二选一；`--out` 写入 Markdown，`--json-out` 写入 JSON；`--quiet` 只输出一行摘要。
+- `cijie pilot analyze --cohort real` 未同时提供 `--attest-real` 时返回码为 2，并写出 `ok=false / real_evidence=false` 的报告，不接受“默认真实”。
+- 完整 Pilot 流程见 [`docs/PILOT_KIT_v1.56.md`](PILOT_KIT_v1.56.md)。
+
+---
+
+## 4. 本地 HTTP API
+
+启动：
+
+```powershell
+$env:PYTHONUTF8 = "1"
+python -m cijie serve --port 8787 --data-dir var/pilot
+```
+
+默认绑定 `127.0.0.1`，**没有鉴权**，仅用于本机或受控内网；如需跨设备/公网访问，必须自行加反向代理、HTTPS、鉴权与限流。
+
+### 4.1 端点总览
+
+| 方法 | 路径 | 用途 | 主要入参 |
+|---|---|---|---|
+| GET | `/health` | 健康检查与版本 | — |
+| GET | `/v1/presets` | 11 档预设元数据 | — |
+| GET | `/v1/word/<word>` | 单词查询 | `?content=0` 可关闭内容层 |
+| POST | `/v1/grade` | 批量分级 | `words`（列表或字符串）、`target_preset`、`include_content` |
+| POST | `/v1/analyze` | 学段词表画像 | `words`、`target_preset`、`days`、`markdown`、`include_content` |
+| POST | `/v1/profile-text` | 文本画像 | `text`、`known_preset`、`days` |
+| POST | `/v1/responses` | 追加匿名作答 | 单条对象或 `{"records": [...]}` |
+| GET | `/v1/responses/summary` | 作答聚合摘要 | — |
+
+`/v1/grade` 返回 `{"ok": true, "results": [...], "unknown": [...], "summary": {...}}`；`/v1/analyze` 与 `/v1/profile-text` 返回 `{"ok": true, "report": {...}}`；`/v1/word/environments` 返回 `{"ok": true, "word": {...}}`。所有响应带 `Cache-Control: no-store` 与 `X-Content-Type-Options: nosniff`。
+
+### 4.2 curl / PowerShell 示例
+
+```powershell
+# 健康检查
+curl.exe http://127.0.0.1:8787/health
+
+# 单词查询
+curl.exe http://127.0.0.1:8787/v1/word/environment
+
+# 词表画像
+curl.exe -X POST http://127.0.0.1:8787/v1/analyze ^
+  -H "Content-Type: application/json" ^
+  -d "{\"words\":[\"apple\",\"environment\",\"tradition\"],\"target_preset\":\"junior_core\",\"days\":7}"
+
+# 提交一条匿名作答
+curl.exe -X POST http://127.0.0.1:8787/v1/responses ^
+  -H "Content-Type: application/json" ^
+  -d "{\"participant_id\":\"p001\",\"item_id\":\"apple\",\"correct\":1,\"group\":\"classA\",\"grade\":\"5\"}"
+
+# 查看聚合摘要
+curl.exe http://127.0.0.1:8787/v1/responses/summary
+```
+
+### 4.3 作答采集隐私与校验规则
+
+- **字段白名单**：只接受 `participant_id, item_id, correct, group, grade`；出现任何额外字段（如 `name`）整条拒绝。
+- **匿名 ID**：`participant_id` 必须匹配 `^[A-Za-z0-9_-]{3,64}$`，且拒绝邮箱与 11 位以上纯数字/带 `+` 的号码；建议使用 `p001` 这类占位 ID，姓名映射表只留本地。
+- **题项校验**：`item_id` 转小写后必须是词库内单词/短语（`response store` 使用 `lookup_word` 校验）。
+- **正确值**：`correct` 接受 `0/1`、`true/false`、`"0"/"1"`、`"yes"/"no"`；其余拒绝。
+- **去重**：按 `(participant_id, item_id)` 只保留首次写入；重复计入 `duplicates`，不计入 `accepted`。
+- **限额**：请求体 ≤2 MB；每请求单词 ≤2,000、记录 ≤2,000。
+- **日志**：默认不输出访问日志（仅当存在 `CIJIE_API_LOG` 环境变量时开启）；原始记录只写入 `--data-dir` 指定目录下的 `responses.csv`，不写入上游任何服务器。
+- **CORS**：默认关闭；仅在 `--cors-origin` 显式指定时返回 `Access-Control-Allow-Origin`。不要在公网使用 `--cors-origin "*"`。
+
+### 4.4 错误约定
+
+- 400：JSON 格式错误、缺字段、类型错误、非法/未知预设、超出限额、`words` 非法等。
+- 404：未知端点或词库未收录单词。
+- 500：未预期内部错误，仅返回错误类型，不泄露堆栈。
+
+---
+
+## 5. 接入建议（以“闪念单词”类学习工具为例）
+
+1. **默认本地或离线**：小程序/客户端优先调用随包 SDK；服务端场景用本地 API + 反向代理。
+2. **不采集 PII**：只传匿名 `participant_id`；不要传姓名、手机号、学号、身份证号、自由文本、录音、IP 或设备指纹。
+3. **先展示不确定性**：界面同时展示 CJI 95% 区间、GAI 置信度与“学段边界余量较小”等提示，避免把 63.7 当成精确测量。
+4. **预设不是考纲**：对家长/学生说明 11 档为原创可配置预设，不是官方课标、教材同步或考试范围。
+5. **真实数据需另行同意**：开始采集前使用 Pilot Kit 的协议与预注册模板，取得监护人/学校同意；未达样本门槛不得宣称“经真实学生验证”。
+
+---
+
+## 6. 已知限制与版本
+
+- 词形还原是规则 + 词库候选，不保证覆盖所有专有名词、缩略语与罕见派生词；未收录词直接计入 `unknown`。
+- 内容层全部是 AI 辅助原创并经规则校验（`synthetic=true / human_review=false`）；`review_status` 仍为 `auto_assisted_unreviewed`。
+- 规则预检审校队列见 [`docs/CONTENT_REVIEW_QUEUE_v1.56.md`](CONTENT_REVIEW_QUEUE_v1.56.md)，它不修改核心内容，也不等于真人审校。
+- 报告 schema：`cijie-wordlist-report-1.0`、`cijie-text-report-1.0`、`cijie-pilot-kit-1.0`；SDK 字段在 1.x 内保持向后兼容，新增字段只追加不删除。
+- 数据与许可边界见 [`LICENSE-CONTENT.md`](../LICENSE-CONTENT.md)、[`NOTICE`](../NOTICE)、[`docs/DATA_CARD.md`](DATA_CARD.md)、[`docs/MODEL_CARD.md`](MODEL_CARD.md)。

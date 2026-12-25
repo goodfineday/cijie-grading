@@ -19,6 +19,7 @@ import argparse
 import csv
 import io
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -36,6 +37,9 @@ from .calibration import classify_with_boundaries, midpoint_boundaries
 from .corpus import build_frequency_table, write_frequency_tsv
 from .external_validation import write_external_validation_report
 from .feedback import write_feedback_report
+from .pilot import analyze_pilot, write_pilot_kit
+from .sdk import analyze_wordlist, batch_grade, lookup_word, render_wordlist_markdown
+from .api_server import create_server
 from .diagnostics import (
     ablation_analysis,
     dimension_correlations,
@@ -1320,6 +1324,149 @@ def cmd_feedback_report(args: argparse.Namespace) -> int:
     return 0 if report.get("ok") else 1
 
 
+def _read_words_for_analyze(args: argparse.Namespace) -> List[str]:
+    if args.words:
+        return [w.strip() for w in re.split(r"[,\n\r;，、\t ]+", args.words) if w.strip()]
+    if args.input:
+        path = Path(args.input)
+        if not path.exists():
+            raise ValueError(f"找不到文件 {path}")
+        text = path.read_text(encoding="utf-8-sig")
+        if path.suffix.lower() in (".csv", ".tsv"):
+            delim = "\t" if path.suffix.lower() == ".tsv" else ","
+            rows = list(csv.DictReader(io.StringIO(text), delimiter=delim))
+            if rows and "word" in rows[0]:
+                return [str(r.get("word", "")).strip() for r in rows if str(r.get("word", "")).strip()]
+        return [w.strip() for w in re.split(r"[,\n\r;，、\t ]+", text) if w.strip()]
+    raise ValueError("请提供 --words 或 --input")
+
+
+def cmd_lookup(args: argparse.Namespace) -> int:
+    rec = lookup_word(args.word, include_content=not args.no_content)
+    if rec is None:
+        print(f"错误：词库未收录 {args.word!r}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(rec, ensure_ascii=False, indent=2))
+    else:
+        print(f"{rec['word']}  /{rec['ipa']}/  {rec['pos']}")
+        print(f"  CJI {rec['cji']}  95%区间 {rec['cji_interval']}  GAI {rec['gai']}（{rec['gai_level']}，置信 {rec['gai_confidence']}）")
+        print(f"  学段 {rec['grade_band']} {rec['grade_band_zh']}  词频 zipf {rec['zipf']}  阶段 {rec['stage_code']} {rec['stage_name_zh']}")
+        if rec.get("meaning_zh"):
+            print(f"  释义：{rec['meaning_zh']}")
+            print(f"  例句：{rec['example_original']}")
+        if rec.get("senses"):
+            print("  义项：" + "；".join(f"{s['pos']} {s['meaning_zh']}" for s in rec["senses"]))
+        if rec.get("usage_notes"):
+            print("  易错：" + "；".join(f"{u['collocation']}（{u['collocation_zh']}）" for u in rec["usage_notes"]))
+        if rec.get("difficulty_notes"):
+            print("  难度提示：" + "；".join(rec["difficulty_notes"]))
+        print("  边界：CJI 为排序指标，不是官方课标或精确测量；AI 辅助原创内容 synthetic=true / human_review=false。")
+    return 0
+
+
+def cmd_analyze(args: argparse.Namespace) -> int:
+    try:
+        words = _read_words_for_analyze(args)
+        report = analyze_wordlist(
+            words,
+            target_preset=args.preset,
+            days=args.days,
+            include_content=not args.no_content,
+            include_markdown=True,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    md = report.get("markdown", "")
+    if args.out:
+        out = Path(args.out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(md, encoding="utf-8")
+    if args.json_out:
+        jp = Path(args.json_out)
+        jp.parent.mkdir(parents=True, exist_ok=True)
+        clean = {k: v for k, v in report.items() if k != "markdown"}
+        jp.write_text(json.dumps(clean, ensure_ascii=False, indent=2), encoding="utf-8")
+    if args.json:
+        print(json.dumps({k: v for k, v in report.items() if k != "markdown"}, ensure_ascii=False, indent=2))
+    elif args.quiet:
+        s = report["summary"]
+        print(f"matched={s['n_matched']} unknown={s['n_unknown']} target={report['target_preset']} coverage={report['target_preset_coverage']} need={report['target_preset_need_learning']}")
+    else:
+        print(md)
+    if args.out:
+        print(f"\n[已写入] {args.out}", file=sys.stderr)
+    return 0
+
+
+def cmd_serve(args: argparse.Namespace) -> int:
+    if args.host not in ("127.0.0.1", "localhost", "::1"):
+        print("[警告] 当前服务无鉴权；绑定非本机地址时请自行加反向代理、鉴权、限流与 HTTPS。", file=sys.stderr)
+    srv = create_server(args.host, args.port, args.data_dir, args.cors_origin)
+    host, port = srv.server_address[:2]
+    print(f"CiJie API v{__version__} 已启动：http://{host}:{port}")
+    print("端点：/health  /v1/presets  /v1/word/<word>  /v1/grade  /v1/analyze  /v1/profile-text  /v1/responses  /v1/responses/summary")
+    print(f"匿名作答日志目录：{Path(args.data_dir).resolve()}（仅本地；不复制原始日志到报告）")
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        print("\n正在关闭服务…", file=sys.stderr)
+    finally:
+        srv.server_close()
+    return 0
+
+
+def cmd_pilot_init(args: argparse.Namespace) -> int:
+    try:
+        manifest = write_pilot_kit(
+            args.out,
+            preset=args.preset,
+            participants=args.participants,
+            items=args.items,
+            seed=args.seed,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(manifest, ensure_ascii=False, indent=2))
+    else:
+        print(f"Pilot Kit 已生成：{manifest['out_dir']}")
+        print(f"  预设 {manifest['preset']}（{manifest['preset_label']}）")
+        print(f"  模板：{manifest['participants']} 人 × {manifest['items']} 词；分层：{manifest['strata_counts']}")
+        print(f"  文件：{', '.join(manifest['files'].values())} + manifest.json")
+        print("  注意：这是空白模板，不含真实学生作答；真实采集后请用 `cijie pilot analyze ... --cohort real --attest-real`。")
+    return 0
+
+
+def cmd_pilot_analyze(args: argparse.Namespace) -> int:
+    try:
+        report = analyze_pilot(
+            args.input,
+            args.out,
+            cohort=args.cohort,
+            attested=bool(args.attest_real),
+            lexicon_path=args.lexicon or None,
+            min_matched=args.min_matched,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps({k: report.get(k) for k in ("ok", "data_origin", "synthetic", "real_evidence", "sample", "validity", "error") if k in report}, ensure_ascii=False, indent=2))
+    else:
+        s = report.get("sample", {})
+        v = report.get("validity", {})
+        print(f"ok={report.get('ok')}  data_origin={report.get('data_origin')}  synthetic={report.get('synthetic')}  real_evidence={report.get('real_evidence')}")
+        print(f"样本：{s.get('n_participants')} 人 / {s.get('n_items')} 词 / {s.get('n_responses')} 次；充分性 {s.get('sample_adequacy')}")
+        print(f"Rasch 收敛={report.get('rasch', {}).get('converged')}；ρ(Rasch,CJI)={v.get('spearman_rasch_vs_cji')}，95% CI {v.get('spearman_rasch_vs_cji_ci95')}")
+        if report.get("error"):
+            print(f"错误：{report['error']}")
+        print(f"报告目录：{args.out}")
+    return 0 if report.get("ok") else 2
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="cijie",
@@ -1538,6 +1685,51 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--lexicon", help="可选：词库 TSV，用于比较 Rasch 难度与 CJI")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_feedback_report)
+
+    p = sub.add_parser("lookup", help="查询单词的标准 IPA、CJI 区间、GAI、学段、释义、例句与易错提示")
+    p.add_argument("word")
+    p.add_argument("--no-content", action="store_true", help="不加载释义/例句/义项/用法")
+    p.add_argument("--json", action="store_true", help="输出 JSON")
+    p.set_defaults(func=cmd_lookup)
+
+    p = sub.add_parser("analyze", help="对一份词表做学段画像、11 档预设覆盖与学习路径（Markdown/JSON）")
+    p.add_argument("--words", help="逗号/换行/空格分隔的词表")
+    p.add_argument("--input", help="词表文件（TXT 或含 word 列的 CSV/TSV）")
+    p.add_argument("--preset", choices=list(SCHOOL_PRESETS), help="目标学段预设；省略则自动推荐")
+    p.add_argument("--days", type=int, default=7, help="学习路径天数（默认 7，最大 30）")
+    p.add_argument("--no-content", action="store_true", help="不加载释义/例句等内容")
+    p.add_argument("--out", help="输出 Markdown 报告路径")
+    p.add_argument("--json-out", help="输出完整 JSON 路径")
+    p.add_argument("--json", action="store_true", help="仅在标准输出打印 JSON")
+    p.add_argument("--quiet", action="store_true", help="仅打印一行摘要")
+    p.set_defaults(func=cmd_analyze)
+
+    p = sub.add_parser("serve", help="启动本地 HTTP API（查询/批量分级/学段画像/匿名作答采集）")
+    p.add_argument("--host", default="127.0.0.1", help="监听地址（默认仅本机 127.0.0.1）")
+    p.add_argument("--port", type=int, default=8787)
+    p.add_argument("--data-dir", default="var/pilot", help="匿名作答日志目录（仅本地）")
+    p.add_argument("--cors-origin", default="", help="可选 CORS 允许来源；默认不开放跨域")
+    p.set_defaults(func=cmd_serve)
+
+    p = sub.add_parser("pilot", help="真实效度 Pilot Kit：生成空白采集模板、运行 Rasch/CJI 分析")
+    psub = p.add_subparsers(dest="pilot_command", required=True)
+    q = psub.add_parser("init", help="生成 Pilot Kit（题项表、空白作答模板、协议与预注册模板）")
+    q.add_argument("--out", default="pilot_kit", help="输出目录")
+    q.add_argument("--preset", default="junior_core", choices=list(SCHOOL_PRESETS))
+    q.add_argument("--participants", type=int, default=50)
+    q.add_argument("--items", type=int, default=100)
+    q.add_argument("--seed", type=int, default=42)
+    q.add_argument("--json", action="store_true")
+    q.set_defaults(func=cmd_pilot_init)
+    q = psub.add_parser("analyze", help="对采集到的匿名作答 CSV/TSV 运行 Rasch/CJI 效度分析")
+    q.add_argument("--input", required=True, help="CSV/TSV：participant_id,item_id,correct（可选 group/grade）")
+    q.add_argument("--out", required=True, help="输出目录")
+    q.add_argument("--cohort", choices=["real", "synthetic_demo"], default="real")
+    q.add_argument("--attest-real", action="store_true", help="确认输入为已获同意、去标识化的真实作答")
+    q.add_argument("--lexicon", help="可选：自定义词库 TSV")
+    q.add_argument("--min-matched", type=int, default=20)
+    q.add_argument("--json", action="store_true")
+    q.set_defaults(func=cmd_pilot_analyze)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)
