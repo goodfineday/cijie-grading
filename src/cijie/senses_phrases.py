@@ -19,6 +19,8 @@ from .senses_phrases_v144 import PHRASE_V144_ENTRIES
 from .senses_phrases_v145 import PHRASE_V145_ENTRIES
 from .senses_phrases_v146 import PHRASE_V146_ENTRIES
 from .senses_v143 import ENTRIES as SENSE_V143_ENTRIES
+from .senses_v147 import SENSE_V147_ENTRIES
+from .phrases_v147 import PHRASE_V147_ENTRIES
 
 SENSE_ENTRIES: List[Dict[str, str]] = [
     {"word": "bank", "sense_id": "bank.1", "pos": "noun", "meaning_zh": "银行", "example_original": "The bank opens at nine in the morning.", "grade_band": "G1"},
@@ -90,6 +92,26 @@ PHRASE_ENTRIES: List[Dict[str, str]] = [
 
 SENSE_ENTRIES = SENSE_ENTRIES + SENSE_V120_ENTRIES + SENSE_V121_ENTRIES + SENSE_V131_ENTRIES + SENSE_V132_ENTRIES + SENSE_V135_ENTRIES + SENSE_V143_ENTRIES
 PHRASE_ENTRIES = PHRASE_ENTRIES + PHRASE_V120_ENTRIES + PHRASE_V121_ENTRIES + PHRASE_V131_ENTRIES + PHRASE_V132_ENTRIES + PHRASE_V135_ENTRIES + PHRASE_V143_ENTRIES + PHRASE_V144_ENTRIES + PHRASE_V145_ENTRIES + PHRASE_V146_ENTRIES
+
+# v1.47：按 sense_id 与“词+词性+释义”双重去重后并入，避免不同批次重复解释同一义项。
+_sense_ids = {e["sense_id"] for e in SENSE_ENTRIES}
+_sense_keys = {(e["word"].lower(), e["pos"], e["meaning_zh"]) for e in SENSE_ENTRIES}
+for _e in SENSE_V147_ENTRIES:
+    _key = (_e["word"].lower(), _e["pos"], _e["meaning_zh"])
+    if _e["sense_id"] in _sense_ids or _key in _sense_keys:
+        continue
+    SENSE_ENTRIES.append(_e)
+    _sense_ids.add(_e["sense_id"])
+    _sense_keys.add(_key)
+
+# v1.47：按短语文本小写去重后并入。
+_phrase_keys = {e["phrase"].strip().lower() for e in PHRASE_ENTRIES}
+for _e in PHRASE_V147_ENTRIES:
+    _pk = _e["phrase"].strip().lower()
+    if _pk in _phrase_keys:
+        continue
+    PHRASE_ENTRIES.append(_e)
+    _phrase_keys.add(_pk)
 
 SENSE_BY_ID: Dict[str, Dict[str, str]] = {e["sense_id"]: e for e in SENSE_ENTRIES}
 PHRASE_BY_TEXT: Dict[str, Dict[str, str]] = {e["phrase"]: e for e in PHRASE_ENTRIES}

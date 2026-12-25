@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.47.0] — 2026-12-25
+
+### 内容深度扩展、学段缺口台账与内部原创性自检
+
+- **原创核心内容再扩充**：新增 `core_content_v147_g6a.py`、`core_content_v147_g6b.py`、`core_content_v147_g7a.py`、`core_content_v147_g7b.py` 与聚合模块 `core_content_v147.py`；按词库成员与既有核心双重去重，剔除 11 个不在主词库的候选词，净增 **670 条**原创中文释义与英文例句（G6 +313、G7 +357）；核心内容由 11,387 增至 **12,057 条**；G6 覆盖 **79.17%**（2,995/3,783）、G7 **47.00%**（2,579/5,487），G1–G5 保持 100%。
+- **义项与短语扩充**：新增 `senses_v147.py`（625 条去重后的原创多义义项，覆盖常用名词/动词/形容词的多义与词性转换）与 `phrases_v147.py`（140 条去重后的原创高频短语/搭配/习语）；并入时按 `sense_id`、词+词性+释义、短语小写文本三重去重。义项由 446 增至 **1,071 条**，短语由 1,154 增至 **1,294 条**，合计 **2,365 条**。
+- **学段缺口与原创性台账**：新增 `scripts/content_quality_audit_v147.py`，输出 `reports/v1.18/content_quality_v147.json` 与 `docs/CONTENT_QUALITY_v1.47.md`：G6/G7 词频前 2,000 分学段覆盖分别达 98.65% / 99.70%；内部 8-gram 重复实例占比 0.41%；核心词学段与词库学段不一致 0 条；并列出 G7 高频待复判、G6 低频待复判清单（仅诊断，不修改冻结的 CGF-1.4/GAI-1.2）。
+- **审计与验证**：`audit_core_content.py` 12,057 条 0 问题；`ai_editorial_review_v133.py` 核心 12,057 条 0 问题、义项/短语 2,365 条 0 问题（synthetic / human_review=false，非真人）；`verify_provenance_v133.py` 8/8 PASS；新增 `curriculum_alignment_v147.py`、`external_validation_v147.py`、`export_curriculum_matrix_v147.py`、`project_health_v147.py`，11 档预设核心覆盖 100%，四套原创探针覆盖保持小学 100% / 初中 57.52% / 高中 77.83% / 高中进阶 54.98%。
+- **数据契约与发布**：`dist_data/cijie-1.47.0/`（lexicon 15,753 / lexicon_clean 15,753 / core_content 12,057 / senses_phrases 2,365 / word_topics 6,595 / words_tagged 6,333）；版本号升至 `1.47.0`，新增 `tests/test_v48.py` 回归测试；同步 README、CITATION、pyproject、NOTICE 双份文件、合规与发布报告。
+- **版权与诚实边界**：全部新增中文释义、英文例句与短语均为独立撰写，未使用 wordfreq，未引入任何新的第三方词频、词典或词表；主词库 IPA 仍为 CMUdict/Misaki 开放许可 + 204 词人工校订（本轮暂不追求 IPA 完全自有版权）。G6/G7 整体核心仍未 100%，剩余以低频/高阶词为主；义项/短语已超过 2,000 条目标但高阶多义仍可继续扩充；20 条历史跨条目重复例句仍在台账中，8-gram 自检只代表内部重复参考、不等同于外部查重；AI 编辑复审与学段探针均为 synthetic / 原创方向性自检，不是真人研究或官方课标词表。
+
 ## [1.46.0] — 2026-12-25
 
 ### G6/G7 词频前 1,750 核心补齐与义项/短语 1,600 条

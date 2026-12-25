@@ -445,6 +445,631 @@ sense	master.v143	master	verb	掌握；精通	It takes years to master a musical
 sense	material.v143	material	noun	材料；素材	This bag is made from recycled material.	G3
 sense	meal.v143	meal	noun	一餐；饭	We shared a simple meal after the hike.	G2
 sense	nature.v143	nature	noun	自然；本质	A long walk helps him feel close to nature.	G3
+sense	account.v147.1	account	noun	账户；账目	She opened a savings account at the local bank.	G4
+sense	account.v147.2	account	verb	解释；占（比例）	We must account for every missing book.	G5
+sense	act.v147.3	act	noun	行为；法案	A kind act can brighten a stranger's day.	G4
+sense	adopt.v147.4	adopt	verb	采用；收养	The school will adopt a new lunch routine.	G5
+sense	advance.v147.5	advance	verb	前进；提前	The team advanced to the next round of the contest.	G5
+sense	afford.v147.6	afford	verb	买得起；承受得起	We cannot afford to waste this clean water.	G4
+sense	aim.v147.7	aim	noun	目标；目的	Our main aim is to finish the garden before June.	G4
+sense	aim.v147.8	aim	verb	瞄准；旨在	The campaign aims to plant one hundred trees.	G5
+sense	apply.v147.9	apply	verb	申请；应用	You can apply for a library card at the desk.	G5
+sense	approach.v147.10	approach	verb	接近；靠近	The bus began to approach the quiet village.	G4
+sense	approach.v147.11	approach	noun	方法；途径	Her gentle approach made the new pupil feel safe.	G6
+sense	arrange.v147.12	arrange	verb	安排；摆放	Let us arrange the chairs in a wide circle.	G4
+sense	assume.v147.13	assume	verb	假定；承担	Do not assume that every old map is exact.	G6
+sense	band.v147.14	band	noun	乐队；带子	A brass band played in the town square.	G3
+sense	base.v147.15	base	noun	基础；基地	The lamp stands on a heavy wooden base.	G4
+sense	beat.v147.16	beat	verb	敲打；（心脏）跳动	We could hear the drums beat across the lake.	G3
+sense	bend.v147.17	bend	verb	弯曲；弯腰	The path begins to bend beside the old oak.	G4
+sense	benefit.v147.18	benefit	noun	好处；益处	One benefit of walking is better sleep.	G5
+sense	bill.v147.19	bill	noun	账单；钞票	The waiter brought the bill after our meal.	G4
+sense	block.v147.20	block	verb	阻挡；堵塞	A fallen branch may block the narrow road.	G4
+sense	board.v147.21	board	noun	木板；董事会	The notice is pinned to the board near the door.	G4
+sense	boil.v147.22	boil	verb	煮沸；沸腾	Let the water boil before you add the noodles.	G3
+sense	border.v147.23	border	noun	边界；边缘	Wild flowers grow along the border of the field.	G5
+sense	break.v147.24	break	verb	打破；中断	Do not break the seal until you read the note.	G3
+sense	brief.v147.25	brief	adj	简短的；短暂的	The teacher gave a brief talk about safety.	G5
+sense	bright.v147.26	bright	adj	明亮的；聪明的	The bright pupil solved the puzzle quickly.	G3
+sense	broad.v147.27	broad	adj	宽阔的；广泛的	A broad river runs through the center of the city.	G4
+sense	burn.v147.28	burn	verb	燃烧；灼伤	The campfire will burn slowly through the night.	G4
+sense	burst.v147.29	burst	verb	爆裂；突然发生	The balloon may burst if you blow too hard.	G4
+sense	business.v147.30	business	noun	生意；事务	The family business sells bread and tea.	G4
+sense	call.v147.31	call	verb	打电话；称呼	Please call me when the train arrives.	G3
+sense	calm.v147.32	calm	adj	平静的；镇静的	The sea looked calm before the storm.	G4
+sense	camp.v147.33	camp	noun	营地；帐篷	We set up camp beside the clear stream.	G4
+sense	capital.v147.34	capital	noun	首都；资本	The capital is known for its wide avenues.	G5
+sense	care.v147.35	care	noun	照料；小心	Handle the old photographs with care.	G3
+sense	catch.v147.36	catch	verb	抓住；赶上	Run fast if you want to catch the last bus.	G3
+sense	cause.v147.37	cause	verb	导致；引起	Heavy rain can cause small rivers to rise.	G4
+sense	certain.v147.38	certain	adj	确定的；某个	I am certain that I locked the door.	G4
+sense	chain.v147.39	chain	noun	链条；连锁	The old gate hangs on a heavy iron chain.	G4
+sense	charge.v147.40	charge	verb	收费；充电	The hotel will charge a small fee for parking.	G5
+sense	charge.v147.41	charge	noun	费用；电荷	The phone needs a full charge before the trip.	G5
+sense	chief.v147.42	chief	adj	主要的；首席的	The chief reason for the delay was the fog.	G5
+sense	choice.v147.43	choice	noun	选择；选项	You have a choice between two short books.	G4
+sense	claim.v147.44	claim	verb	声称；索取	The letter claims that the road will reopen soon.	G6
+sense	climb.v147.45	climb	verb	攀登；上升	We plan to climb the hill before sunrise.	G3
+sense	cloud.v147.46	cloud	noun	云；阴影	A dark cloud moved slowly over the valley.	G3
+sense	coast.v147.47	coast	noun	海岸；海滨	Several small boats rested along the coast.	G4
+sense	coat.v147.48	coat	noun	外套；涂层	A thin coat of paint protected the wooden gate.	G4
+sense	collect.v147.49	collect	verb	收集；聚集	The children collect leaves for the class display.	G3
+sense	combine.v147.50	combine	verb	结合；联合	The recipe combines sweet fruit with fresh cream.	G5
+sense	comfort.v147.51	comfort	noun	舒适；安慰	A warm cup of tea brought her comfort.	G5
+sense	command.v147.52	command	noun	命令；指挥	The captain gave the command to lower the sail.	G6
+sense	common.v147.53	common	adj	常见的；共同的	Dandelions are common along this quiet road.	G4
+sense	compare.v147.54	compare	verb	比较；对照	Let us compare the two maps before we choose.	G4
+sense	complete.v147.55	complete	verb	完成；填写	Please complete the form in blue ink.	G4
+sense	concern.v147.56	concern	noun	担忧；关心	Clean air is a concern for every family.	G6
+sense	condition.v147.57	condition	noun	条件；状况	The old book is still in good condition.	G5
+sense	conduct.v147.58	conduct	verb	进行；引导	The class will conduct a simple water test.	G6
+sense	confirm.v147.59	confirm	verb	确认；证实	Please confirm your seat by email.	G6
+sense	connect.v147.60	connect	verb	连接；联系	A new path will connect the two villages.	G4
+sense	consider.v147.61	consider	verb	考虑；认为	Please consider the cost before you decide.	G5
+sense	contain.v147.62	contain	verb	包含；容纳	This box can contain all our art supplies.	G4
+sense	content.v147.63	content	noun	内容；目录	The content of the report was clear and short.	G5
+sense	continue.v147.64	continue	verb	继续；延续	The rain will continue until late at night.	G4
+sense	control.v147.65	control	verb	控制；管理	She learned to control the small puppet with strings.	G4
+sense	cook.v147.66	cook	verb	烹饪；煮	My father will cook noodles for dinner tonight.	G3
+sense	cool.v147.67	cool	adj	凉爽的；冷静的	The cellar stays cool even in summer.	G4
+sense	cost.v147.68	cost	verb	花费；使付出代价	The repair will cost less than a new bicycle.	G4
+sense	count.v147.69	count	verb	计数；重要	Please count the chairs before the guests arrive.	G3
+sense	cover.v147.70	cover	verb	覆盖；包括	A white cloth will cover the table during dinner.	G3
+sense	crack.v147.71	crack	noun	裂缝；噼啪声	A thin crack appeared in the old cup.	G5
+sense	crash.v147.72	crash	verb	碰撞；坠毁	The waves crash against the rocks at high tide.	G5
+sense	crowd.v147.73	crowd	noun	人群；群众	A cheerful crowd gathered near the town hall.	G4
+sense	cure.v147.74	cure	verb	治愈；解决	A good rest may cure a simple headache.	G5
+sense	curious.v147.75	curious	adj	好奇的；奇怪的	The curious kitten peered into every box.	G3
+sense	current.v147.76	current	noun	水流；电流；趋势	The river current is strong after heavy rain.	G5
+sense	damage.v147.77	damage	verb	损害；破坏	Heavy wind may damage the young trees.	G4
+sense	dark.v147.78	dark	adj	黑暗的；深色的	The room grew dark as the sun went down.	G3
+sense	deal.v147.79	deal	verb	处理；应付	We need to deal with the leaking roof first.	G5
+sense	debate.v147.80	debate	noun	辩论；讨论	The class held a short debate about school uniforms.	G6
+sense	declare.v147.81	declare	verb	宣布；声明	The mayor will declare the new park open.	G6
+sense	decline.v147.82	decline	verb	下降；婉拒	I must decline the invitation because I am ill.	G6
+sense	defeat.v147.83	defeat	noun	失败；击败	The team learned more from defeat than from victory.	G6
+sense	defend.v147.84	defend	verb	防御；辩护	The thick wall helped defend the town for centuries.	G5
+sense	define.v147.85	define	verb	定义；界定	The teacher asked us to define the word clearly.	G6
+sense	degree.v147.86	degree	noun	程度；学位；度数	The temperature fell by five degrees overnight.	G6
+sense	demand.v147.87	demand	noun	需求；要求	There is a growing demand for clean water.	G6
+sense	deny.v147.88	deny	verb	否认；拒绝给予	He chose to deny his part in the mistake.	G6
+sense	depend.v147.89	depend	verb	依靠；取决于	Young plants depend on sunlight and rain.	G4
+sense	describe.v147.90	describe	verb	描述；形容	Please describe the scene in three sentences.	G4
+sense	desert.v147.91	desert	verb	抛弃；离开	The hot sun made the hikers desert the open path.	G5
+sense	detail.v147.92	detail	noun	细节；详情	The painting shows every detail of the village market.	G5
+sense	develop.v147.93	develop	verb	发展；培养	Daily reading will develop a strong vocabulary.	G4
+sense	direct.v147.94	direct	verb	指导；指向	A kind guide will direct visitors to the garden.	G5
+sense	discover.v147.95	discover	verb	发现；发觉	We discover new birds whenever we walk by the lake.	G4
+sense	distance.v147.96	distance	noun	距离；远处	The mountain looked blue in the distance.	G4
+sense	divide.v147.97	divide	verb	分开；划分	Please divide the cake into eight equal pieces.	G4
+sense	double.v147.98	double	adj	两倍的；双人的	The room has a double window facing the sea.	G5
+sense	doubt.v147.99	doubt	noun	怀疑；疑问	There is no doubt that the team worked hard.	G5
+sense	draft.v147.100	draft	noun	草稿；草案	The first draft of the letter was too long.	G6
+sense	drag.v147.101	drag	verb	拖拽；缓慢移动	They had to drag the heavy box up the steps.	G5
+sense	drift.v147.102	drift	verb	漂流；飘移	The small boat began to drift toward the shore.	G5
+sense	drop.v147.103	drop	verb	掉落；放弃	Please do not drop the glass on the stone floor.	G3
+sense	due.v147.104	due	adj	到期的；应得的	The report is due on Friday afternoon.	G5
+sense	earn.v147.105	earn	verb	赚得；赢得	The team worked hard to earn the respect of the town.	G5
+sense	ease.v147.106	ease	noun	安逸；容易	The new stairs brought ease to the older visitors.	G6
+sense	edge.v147.107	edge	noun	边缘；刀刃	A small flower grew on the edge of the path.	G4
+sense	effect.v147.108	effect	noun	影响；效果	The new lights had a calm effect on the square.	G5
+sense	effort.v147.109	effort	noun	努力；成效	Her effort to learn the poem impressed everyone.	G4
+sense	elect.v147.110	elect	verb	选举；选择	The club will elect a new secretary next week.	G6
+sense	employ.v147.111	employ	verb	雇用；采用	The workshop will employ two local students this summer.	G6
+sense	empty.v147.112	empty	adj	空的；空虚的	The old hall stood empty after the festival.	G3
+sense	engage.v147.113	engage	verb	参与；吸引	A good story can engage children for hours.	G6
+sense	enjoy.v147.114	enjoy	verb	享受；喜爱	We enjoy a quiet walk after Friday dinner.	G3
+sense	enter.v147.115	enter	verb	进入；参加	Please knock before you enter the teacher's office.	G3
+sense	equal.v147.116	equal	adj	相等的；平等的	The two rooms are equal in size and light.	G4
+sense	escape.v147.117	escape	verb	逃脱；逸出	The steam began to escape from the old kettle.	G5
+sense	event.v147.118	event	noun	事件；活动	The school fair is our biggest event of the year.	G4
+sense	evidence.v147.119	evidence	noun	证据；迹象	The footprints are evidence that a fox passed by.	G6
+sense	exact.v147.120	exact	adj	准确的；确切的	Give me the exact number of chairs needed.	G5
+sense	examine.v147.121	examine	verb	检查；细看	The doctor will examine your throat and ears.	G4
+sense	example.v147.122	example	noun	例子；榜样	Her careful work is an example to the whole class.	G3
+sense	exchange.v147.123	exchange	verb	交换；调换	We can exchange books at the little cabinet.	G5
+sense	excuse.v147.124	excuse	noun	借口；理由	A late bus is not a good excuse for missing the test.	G4
+sense	exercise.v147.125	exercise	noun	锻炼；练习题	Morning exercise helps us stay awake in class.	G4
+sense	exist.v147.126	exist	verb	存在；生存	Some old farms still exist along the valley.	G5
+sense	expect.v147.127	expect	verb	预料；期待	We expect the package to arrive on Monday.	G4
+sense	expert.v147.128	expert	noun	专家；行家	A local expert explained how the old clock works.	G5
+sense	explain.v147.129	explain	verb	解释；说明	Can you explain the last step again?	G4
+sense	express.v147.130	express	verb	表达；表现	Writing poems helps her express her feelings.	G5
+sense	extend.v147.131	extend	verb	延伸；延长	The school plans to extend the reading room.	G6
+sense	extra.v147.132	extra	adj	额外的；多余的	We brought extra water for the long hike.	G4
+sense	fail.v147.133	fail	verb	失败；未能	Do not fail to lock the door when you leave.	G4
+sense	familiar.v147.134	familiar	adj	熟悉的；常见的	The song sounded familiar to everyone in the room.	G4
+sense	fault.v147.135	fault	noun	过错；缺点	The broken window was not the boy's fault.	G4
+sense	favor.v147.136	favor	noun	帮助；赞同	Could you do me a favor and carry this bag?	G5
+sense	fear.v147.137	fear	noun	害怕；担忧	The dark forest filled the child with fear.	G4
+sense	feed.v147.138	feed	verb	喂养；供给	We feed the birds in the garden every winter.	G3
+sense	figure.v147.139	figure	noun	数字；人物；身形	A tall figure stood at the end of the bridge.	G5
+sense	finance.v147.140	finance	noun	财政；金融	The club keeps its finance records in a small book.	G6
+sense	firm.v147.141	firm	adj	坚定的；稳固的	The old table is firm enough for the machine.	G6
+sense	fit.v147.142	fit	verb	适合；装得下	These boots fit my brother very well.	G3
+sense	flat.v147.143	flat	adj	平坦的；扁平的	A flat stone made a good table for the picnic.	G4
+sense	float.v147.144	float	verb	漂浮；飘动	A few leaves float slowly down the stream.	G4
+sense	flow.v147.145	flow	verb	流动；畅通	The river flows quietly past the old mill.	G4
+sense	focus.v147.146	focus	verb	集中；聚焦	Please focus on the main idea of the passage.	G5
+sense	form.v147.147	form	verb	形成；组成	The children form a line beside the gate.	G4
+sense	forward.v147.148	forward	adv	向前；今后	The little boat moved slowly forward.	G4
+sense	friendly.v147.149	friendly	adj	友好的；亲切的	The friendly librarian helped us find the right shelf.	G3
+sense	fund.v147.150	fund	noun	基金；资金	The school fund bought new books for the library.	G6
+sense	future.v147.151	future	noun	未来；将来	We planted the trees for the future of the town.	G4
+sense	gain.v147.152	gain	verb	获得；增加	Reading widely will help you gain confidence.	G5
+sense	gather.v147.153	gather	verb	聚集；收集	The family gathers in the kitchen every Sunday.	G4
+sense	general.v147.154	general	adj	一般的；总的	The general idea of the book is easy to follow.	G5
+sense	gentle.v147.155	gentle	adj	温和的；轻柔的	A gentle rain fell on the garden all night.	G4
+sense	glad.v147.156	glad	adj	高兴的；乐意的	I am glad to hear that your trip went well.	G3
+sense	glass.v147.157	glass	noun	玻璃；杯子	He poured milk into a tall glass.	G3
+sense	grade.v147.158	grade	noun	年级；成绩；等级	She worked hard to improve her grade in English.	G4
+sense	grant.v147.159	grant	verb	授予；准予	The town will grant permission for the street market.	G6
+sense	grasp.v147.160	grasp	verb	抓住；理解	It took him a moment to grasp the whole idea.	G6
+sense	great.v147.161	great	adj	伟大的；非常好的	A great oak stood beside the village school.	G3
+sense	ground.v147.162	ground	noun	地面；场地	The children played on the soft ground near the river.	G3
+sense	group.v147.163	group	noun	小组；群体	Each group chose a different bird to study.	G3
+sense	guard.v147.164	guard	verb	守卫；保护	The thick walls guard the town from the north wind.	G5
+sense	habit.v147.165	habit	noun	习惯；习性	Reading before bed is a healthy habit.	G4
+sense	handle.v147.166	handle	verb	处理；操作	Please handle the old glass carefully.	G5
+sense	hang.v147.167	hang	verb	悬挂；垂下	We will hang the painting above the fireplace.	G4
+sense	happen.v147.168	happen	verb	发生；碰巧	The accident happened at the corner of the street.	G3
+sense	harvest.v147.169	harvest	noun	收获；收成	The farmers celebrated a good harvest in October.	G4
+sense	healthy.v147.170	healthy	adj	健康的；有益健康的	Vegetables and fruit keep us healthy and strong.	G3
+sense	heavy.v147.171	heavy	adj	沉重的；大量的	The heavy box was hard to lift alone.	G3
+sense	height.v147.172	height	noun	高度；身高	The tower reaches a height of thirty meters.	G5
+sense	hold.v147.173	hold	verb	握住；举行	Please hold the door open for the visitor.	G3
+sense	honest.v147.174	honest	adj	诚实的；正直的	An honest answer is better than a clever excuse.	G4
+sense	honor.v147.175	honor	noun	荣誉；荣幸	It is an honor to speak at the school ceremony.	G5
+sense	hope.v147.176	hope	verb	希望；期盼	I hope the rain stops before the match.	G3
+sense	huge.v147.177	huge	adj	巨大的；庞大的	A huge shadow fell across the garden path.	G3
+sense	hunt.v147.178	hunt	verb	打猎；寻找	We had to hunt for the missing key in the dark.	G4
+sense	hurt.v147.179	hurt	verb	伤害；疼痛	The sharp edge may hurt your hand.	G4
+sense	ignore.v147.180	ignore	verb	忽视；不理睬	Do not ignore the small warning sign by the river.	G4
+sense	image.v147.181	image	noun	图片；形象	The poem gives a clear image of the winter sea.	G5
+sense	imagine.v147.182	imagine	verb	想象；设想	Imagine a quiet town with no cars at all.	G4
+sense	improve.v147.183	improve	verb	改善；提高	Daily practice will improve your handwriting.	G4
+sense	include.v147.184	include	verb	包括；包含	The price will include breakfast and a city map.	G4
+sense	industry.v147.185	industry	noun	工业；行业	Tea farming is an important industry in the hills.	G5
+sense	influence.v147.186	influence	noun	影响；作用	A good teacher can have a lasting influence.	G5
+sense	inform.v147.187	inform	verb	通知；告知	Please inform the office if you change your address.	G5
+sense	inside.v147.188	inside	noun	内部；里面	The inside of the old clock was full of small wheels.	G4
+sense	inspire.v147.189	inspire	verb	激励；启发	The story will inspire young readers to explore nature.	G6
+sense	invent.v147.190	invent	verb	发明；编造	The students tried to invent a simple water filter.	G4
+sense	invite.v147.191	invite	verb	邀请；招致	We invite you to join our weekend reading circle.	G3
+sense	involve.v147.192	involve	verb	涉及；使参与	The project will involve every class in the school.	G5
+sense	journey.v147.193	journey	noun	旅程；行程	The train journey through the mountains was beautiful.	G4
+sense	judge.v147.194	judge	verb	判断；评判	Do not judge a book by its cover alone.	G5
+sense	keep.v147.195	keep	verb	保持；保存	Please keep the door closed while the class reads.	G3
+sense	kick.v147.196	kick	verb	踢；踢动	The boy learned to kick the ball straight.	G3
+sense	knock.v147.197	knock	verb	敲；碰撞	Please knock before entering the music room.	G4
+sense	land.v147.198	land	verb	着陆；降落	The small plane will land at the old airport.	G4
+sense	language.v147.199	language	noun	语言；表达方式	Music is a language that everyone can enjoy.	G3
+sense	large.v147.200	large	adj	大的；大量的	A large crowd waited outside the station.	G3
+sense	laugh.v147.201	laugh	verb	笑；发笑	The funny story made the whole class laugh.	G3
+sense	launch.v147.202	launch	verb	发射；发起	The school will launch a recycling campaign next week.	G6
+sense	lead.v147.203	lead	verb	带领；通向	This narrow path will lead you to the waterfall.	G4
+sense	least.v147.204	least	adj	最少的；最小的	The least expensive bag was also the strongest.	G4
+sense	legal.v147.205	legal	adj	合法的；法律的	The shop needs a legal permit to sell medicine.	G6
+sense	level.v147.206	level	noun	水平；层次	The water level rose after three days of rain.	G4
+sense	limit.v147.207	limit	verb	限制；限定	Please limit your answer to two short sentences.	G5
+sense	link.v147.208	link	verb	连接；联系	A new road will link the port to the market.	G5
+sense	list.v147.209	list	noun	清单；列表	She made a list of books for the summer.	G4
+sense	live.v147.210	live	verb	居住；生活	His grandparents live in a small village by the sea.	G3
+sense	load.v147.211	load	noun	负载；货物	The cart carried a heavy load of hay.	G5
+sense	local.v147.212	local	adj	本地的；当地的	The local library holds old maps of the town.	G4
+sense	lose.v147.213	lose	verb	丢失；输掉	Do not lose your ticket before the show begins.	G3
+sense	loud.v147.214	loud	adj	响亮的；吵闹的	The loud thunder woke the whole village.	G3
+sense	low.v147.215	low	adj	低的；低沉的	The low wall kept the sheep away from the flowers.	G3
+sense	luck.v147.216	luck	noun	运气；幸运	We had good luck with the weather on our trip.	G4
+sense	manage.v147.217	manage	verb	管理；设法做到	She can manage the small shop on her own.	G5
+sense	mark.v147.218	mark	verb	标记；打分	A red mark shows the most important line.	G4
+sense	market.v147.219	market	noun	市场；集市	The Saturday market sells fresh vegetables and bread.	G3
+sense	mass.v147.220	mass	noun	大量；群众	A mass of dark clouds covered the valley.	G6
+sense	measure.v147.221	measure	verb	测量；衡量	Please measure the window before buying curtains.	G4
+sense	medical.v147.222	medical	adj	医疗的；医学的	The clinic offers free medical advice on Fridays.	G5
+sense	meet.v147.223	meet	verb	遇见；满足	The team will meet near the library steps.	G3
+sense	member.v147.224	member	noun	成员；会员	Every member of the club planted one tree.	G4
+sense	memory.v147.225	memory	noun	记忆；回忆	The old song brought back a happy memory.	G4
+sense	mention.v147.226	mention	verb	提到；提及	Did the teacher mention the change of date?	G4
+sense	message.v147.227	message	noun	消息；信息	Please leave a short message on the desk.	G4
+sense	metal.v147.228	metal	noun	金属	The bridge is made of strong gray metal.	G4
+sense	method.v147.229	method	noun	方法；办法	The teacher showed a simple method for taking notes.	G5
+sense	middle.v147.230	middle	noun	中间；中部	A small island sits in the middle of the lake.	G3
+sense	might.v147.231	might	noun	力量；武力	The old tree stood with all its might against the wind.	G5
+sense	mile.v147.232	mile	noun	英里	The village is about one mile from the main road.	G4
+sense	mind.v147.233	mind	verb	介意；照顾	Would you mind closing the window for a moment?	G4
+sense	mine.v147.234	mine	noun	矿；矿山	The old mine is now a quiet visitor site.	G5
+sense	minute.v147.235	minute	noun	分钟；片刻	Wait a minute while I find the right key.	G3
+sense	miss.v147.236	miss	verb	错过；想念	We will miss the country air when we go home.	G4
+sense	mistake.v147.237	mistake	noun	错误；失误	A small mistake can be fixed with care.	G3
+sense	mix.v147.238	mix	verb	混合；调制	Mix the flour and water until smooth.	G4
+sense	model.v147.239	model	noun	模型；榜样；型号	The students built a model of the old bridge.	G4
+sense	moment.v147.240	moment	noun	时刻；片刻	For a moment, nobody spoke in the hall.	G4
+sense	mood.v147.241	mood	noun	心情；气氛	The soft music matched the calm mood of the evening.	G4
+sense	moral.v147.242	moral	noun	寓意；道德	Every fable has a simple moral at the end.	G6
+sense	motion.v147.243	motion	noun	运动；动作；动议	The slow motion of the waves calmed the child.	G6
+sense	move.v147.244	move	verb	移动；感动	The story moved many readers to write to the author.	G4
+sense	name.v147.245	name	verb	命名；说出	Can you name the three longest rivers in the region?	G4
+sense	narrow.v147.246	narrow	adj	狭窄的；勉强的	A narrow lane leads to the old tea shop.	G4
+sense	nation.v147.247	nation	noun	国家；民族	The whole nation celebrated the festival.	G5
+sense	natural.v147.248	natural	adj	自然的；天生的	The park is famous for its natural springs.	G4
+sense	necessary.v147.249	necessary	adj	必要的；必需的	Warm clothes are necessary for the winter trip.	G4
+sense	notice.v147.250	notice	verb	注意到；通知	Did you notice the new sign beside the gate?	G4
+sense	obey.v147.251	obey	verb	服从；遵守	Drivers should obey the speed limit near schools.	G4
+sense	object.v147.252	object	verb	反对；物体	Several parents object to the early start time.	G5
+sense	observe.v147.253	observe	verb	观察；遵守	We can observe birds from the wooden platform.	G5
+sense	obtain.v147.254	obtain	verb	获得；取得	You can obtain a map from the visitor center.	G6
+sense	occur.v147.255	occur	verb	发生；出现	The heaviest rain tends to occur in July.	G6
+sense	offer.v147.256	offer	verb	提供；主动提出	The bookstore will offer a small discount today.	G4
+sense	operate.v147.257	operate	verb	操作；运行	The pump can operate without electricity.	G5
+sense	ordinary.v147.258	ordinary	adj	普通的；平常的	An ordinary walk can become a small adventure.	G4
+sense	organize.v147.259	organize	verb	组织；整理	The students organize a book sale every spring.	G5
+sense	original.v147.260	original	adj	原始的；原创的	The museum keeps the original drawing in a dark room.	G5
+sense	pack.v147.261	pack	verb	打包；装满	Please pack your books before the bell rings.	G4
+sense	pain.v147.262	pain	noun	疼痛；痛苦	A warm bath eased the pain in her back.	G4
+sense	paint.v147.263	paint	verb	绘画；涂漆	They will paint the old fence white.	G3
+sense	pair.v147.264	pair	noun	一双；一对	A pair of boots stood beside the door.	G3
+sense	pale.v147.265	pale	adj	苍白的；淡淡的	The pale blue sky promised a clear day.	G4
+sense	paper.v147.266	paper	noun	纸；报纸；论文	The report was printed on recycled paper.	G3
+sense	particular.v147.267	particular	adj	特定的；特别的	This particular book has a map inside the cover.	G5
+sense	party.v147.268	party	noun	聚会；政党	The class held a small party after the concert.	G3
+sense	pass.v147.269	pass	verb	通过；经过；传递	Please pass the salt to your neighbor.	G3
+sense	past.v147.270	past	noun	过去；往事	The old photographs remind us of the past.	G4
+sense	path.v147.271	path	noun	小路；路径	A stone path leads through the garden.	G3
+sense	patience.v147.272	patience	noun	耐心；忍耐	Teaching young children takes patience and humor.	G4
+sense	patient.v147.273	patient	noun	病人	The young patient waited calmly for the doctor.	G4
+sense	pattern.v147.274	pattern	noun	图案；模式	The curtain has a simple blue pattern.	G4
+sense	peace.v147.275	peace	noun	和平；宁静	The village enjoyed a quiet peace after sunset.	G4
+sense	perfect.v147.276	perfect	adj	完美的；理想的	A clear evening was perfect for the walk.	G3
+sense	period.v147.277	period	noun	时期；一段时间；句号	The library was quiet during the exam period.	G5
+sense	personal.v147.278	personal	adj	个人的；私人的	Please keep your personal books in your desk.	G5
+sense	phase.v147.279	phase	noun	阶段；时期	The first phase of the garden project is finished.	G6
+sense	pick.v147.280	pick	verb	挑选；采摘	We pick apples in the orchard every October.	G3
+sense	piece.v147.281	piece	noun	一块；一件	She cut a small piece of cake for her brother.	G3
+sense	pile.v147.282	pile	noun	堆；大量	A pile of dry leaves lay beside the gate.	G4
+sense	pilot.v147.283	pilot	noun	飞行员；试点	The pilot landed the small plane in strong wind.	G4
+sense	place.v147.284	place	verb	放置；下订单	Please place the chairs in a straight row.	G4
+sense	planet.v147.285	planet	noun	行星；星球	Earth is the only planet known to support life.	G4
+sense	plenty.v147.286	plenty	noun	大量；充足	There is plenty of time to finish the puzzle.	G4
+sense	pocket.v147.287	pocket	noun	口袋；小袋	He kept a small notebook in his coat pocket.	G3
+sense	poem.v147.288	poem	noun	诗；诗歌	The students read a short poem about autumn.	G3
+sense	point.v147.289	point	verb	指；指向；表明	The arrow points toward the north gate.	G4
+sense	popular.v147.290	popular	adj	受欢迎的；流行的	The new reading corner is popular with younger pupils.	G4
+sense	population.v147.291	population	noun	人口；族群	The population of the town grew slowly.	G5
+sense	port.v147.292	port	noun	港口；端口	Several fishing boats rested in the quiet port.	G5
+sense	position.v147.293	position	noun	位置；职位	Please put the lamp in the corner position.	G5
+sense	possible.v147.294	possible	adj	可能的；可行的	It is possible to finish the work before noon.	G4
+sense	post.v147.295	post	noun	邮政；职位；柱子	The letter arrived at the post office on Monday.	G4
+sense	power.v147.296	power	noun	力量；电力；权力	The storm cut the power to the whole village.	G4
+sense	practice.v147.297	practice	verb	练习；实践	She practices the piano for twenty minutes daily.	G4
+sense	praise.v147.298	praise	verb	表扬；赞扬	The teacher will praise careful work in front of the class.	G4
+sense	prefer.v147.299	prefer	verb	更喜欢；宁愿	I prefer tea to coffee in the morning.	G4
+sense	prepare.v147.300	prepare	verb	准备；预备	We need to prepare the room for the guests.	G4
+sense	presence.v147.301	presence	noun	出席；存在	Her calm presence made the meeting easier.	G6
+sense	press.v147.302	press	verb	按；压；紧迫	Press the green button to start the machine.	G4
+sense	pretty.v147.303	pretty	adj	漂亮的；可爱的	A pretty garden surrounds the small cottage.	G3
+sense	prevent.v147.304	prevent	verb	阻止；预防	Washing hands can prevent many common illnesses.	G5
+sense	price.v147.305	price	noun	价格；代价	The price of the notebook includes a small pencil.	G3
+sense	print.v147.306	print	verb	打印；印刷	Please print two copies of the timetable.	G4
+sense	private.v147.307	private	adj	私人的；私密的	The family has a private garden behind the house.	G5
+sense	prize.v147.308	prize	noun	奖品；奖励	The first prize was a set of story books.	G4
+sense	problem.v147.309	problem	noun	问题；难题	The class worked together to solve the problem.	G3
+sense	produce.v147.310	produce	verb	生产；产生	The farm produces fresh milk every morning.	G5
+sense	profit.v147.311	profit	noun	利润；收益	The book sale made a small profit for the library.	G6
+sense	program.v147.312	program	noun	节目；程序；计划	The school has a new reading program this term.	G5
+sense	project.v147.313	project	noun	项目；课题	Our science project is about saving rainwater.	G4
+sense	promise.v147.314	promise	verb	承诺；答应	I promise to return the book by Friday.	G4
+sense	promote.v147.315	promote	verb	促进；晋升；宣传	The campaign aims to promote healthy eating.	G6
+sense	pronounce.v147.316	pronounce	verb	发音；宣布	Can you pronounce this word slowly for us?	G5
+sense	proper.v147.317	proper	adj	适当的；正确的	Uniforms are required for the proper use of the lab.	G5
+sense	protect.v147.318	protect	verb	保护；防护	A fence will protect the young trees from rabbits.	G4
+sense	proud.v147.319	proud	adj	骄傲的；自豪的	The parents felt proud of the young musicians.	G4
+sense	prove.v147.320	prove	verb	证明；证实	The experiment may prove that the idea works.	G5
+sense	provide.v147.321	provide	verb	提供；供应	The library will provide free internet access.	G5
+sense	public.v147.322	public	adj	公共的；公开的	The public garden opens at six every morning.	G4
+sense	pull.v147.323	pull	verb	拉；拖	Please pull the rope gently to ring the bell.	G3
+sense	pump.v147.324	pump	noun	泵；抽水机	The old pump still brings water to the garden.	G5
+sense	punish.v147.325	punish	verb	惩罚；处罚	The school does not punish small honest mistakes.	G5
+sense	pure.v147.326	pure	adj	纯净的；纯粹的	Mountain streams are often clear and pure.	G5
+sense	purpose.v147.327	purpose	noun	目的；意图	The purpose of the trip was to collect soil samples.	G5
+sense	push.v147.328	push	verb	推；推动	Push the door gently and it will open.	G3
+sense	quality.v147.329	quality	noun	质量；品质	The quality of the paper is important for printing.	G5
+sense	quarter.v147.330	quarter	noun	四分之一；季度；一刻钟	The meeting starts a quarter past nine.	G4
+sense	raise.v147.331	raise	verb	举起；提高；筹集	The class plans to raise money for new books.	G4
+sense	range.v147.332	range	noun	范围；山脉	The shop sells a wide range of warm hats.	G5
+sense	rapid.v147.333	rapid	adj	迅速的；急促的	The river made a rapid turn around the rocks.	G5
+sense	rare.v147.334	rare	adj	稀有的；罕见的	A clear view of the mountain is rare in winter.	G5
+sense	reach.v147.335	reach	verb	到达；伸手够到	We hope to reach the village before dark.	G4
+sense	ready.v147.336	ready	adj	准备好的；乐意的	The soup will be ready in ten minutes.	G3
+sense	realize.v147.337	realize	verb	意识到；实现	He did not realize how late it had become.	G4
+sense	reason.v147.338	reason	noun	原因；理由；理性	The reason for the delay was the heavy snow.	G4
+sense	receive.v147.339	receive	verb	收到；接待	We receive the weekly newspaper every Thursday.	G4
+sense	recent.v147.340	recent	adj	最近的；近来的	The recent rain has filled the small pond.	G5
+sense	recognize.v147.341	recognize	verb	认出；承认	I did not recognize the old street after the repairs.	G5
+sense	recommend.v147.342	recommend	verb	推荐；建议	The librarian will recommend a good book for you.	G5
+sense	recover.v147.343	recover	verb	恢复；找回	It took him a week to recover from the cold.	G5
+sense	reduce.v147.344	reduce	verb	减少；降低	Using both sides of the paper can reduce waste.	G5
+sense	reflect.v147.345	reflect	verb	反射；反映；深思	The lake reflects the white clouds above it.	G5
+sense	refuse.v147.346	refuse	verb	拒绝；不肯	The old gate will refuse to open in the snow.	G4
+sense	regard.v147.347	regard	verb	看待；认为	Many students regard the library as their favorite place.	G5
+sense	region.v147.348	region	noun	地区；区域	The northern region is known for its cool summers.	G5
+sense	regular.v147.349	regular	adj	定期的；常规的	Regular exercise keeps the body strong.	G5
+sense	reject.v147.350	reject	verb	拒绝；驳回	The editor may reject a story that lacks clear detail.	G6
+sense	relate.v147.351	relate	verb	联系；叙述	Can you relate the poem to your own experience?	G6
+sense	relax.v147.352	relax	verb	放松；放宽	A short walk after dinner helps me relax.	G4
+sense	release.v147.353	release	verb	释放；发布	The factory will release less smoke after the repair.	G6
+sense	remain.v147.354	remain	verb	保持；剩余	Please remain in your seats until the bell rings.	G5
+sense	remark.v147.355	remark	noun	评论；话语	A kind remark from the teacher encouraged the boy.	G6
+sense	remind.v147.356	remind	verb	提醒；使想起	Please remind me to return the keys tomorrow.	G4
+sense	remove.v147.357	remove	verb	移除；脱掉	Please remove your shoes before entering the room.	G4
+sense	repeat.v147.358	repeat	verb	重复；再说一遍	Could you repeat the question a little slower?	G3
+sense	replace.v147.359	replace	verb	替换；取代	We need to replace the broken window before winter.	G4
+sense	reply.v147.360	reply	verb	回答；回复	She will reply to your letter by Friday.	G4
+sense	report.v147.361	report	noun	报告；报道	The science report included three simple charts.	G4
+sense	represent.v147.362	represent	verb	代表；表现	Each class will represent one country at the fair.	G5
+sense	request.v147.363	request	noun	请求；要求	The librarian answered our request for more books.	G5
+sense	require.v147.364	require	verb	需要；要求	The job will require patience and careful work.	G5
+sense	research.v147.365	research	noun	研究；调查	Their research explores how birds find their homes.	G6
+sense	reserve.v147.366	reserve	verb	预订；保留	We will reserve two seats for the evening talk.	G5
+sense	resist.v147.367	resist	verb	抵抗；抵制	The small tree could hardly resist the strong wind.	G5
+sense	respect.v147.368	respect	verb	尊重；遵守	We should respect the rules of the public library.	G5
+sense	respond.v147.369	respond	verb	回应；反应	The plant responds quickly to warm sunlight.	G5
+sense	result.v147.370	result	noun	结果；成果	The result of the experiment surprised us all.	G4
+sense	retire.v147.371	retire	verb	退休；退役	My grandfather will retire from the factory next year.	G5
+sense	reveal.v147.372	reveal	verb	揭示；显示	The old map reveals a path we never noticed.	G5
+sense	review.v147.373	review	verb	复习；评论	We review new words at the start of each lesson.	G4
+sense	reward.v147.374	reward	noun	奖励；回报	A quiet morning walk is a reward after a busy week.	G5
+sense	rich.v147.375	rich	adj	富有的；丰富的	The valley has rich soil for growing vegetables.	G3
+sense	ride.v147.376	ride	verb	骑；乘坐	We ride our bikes to school when the weather is clear.	G3
+sense	ring.v147.377	ring	verb	响铃；打电话	The school bell will ring at eight sharp.	G4
+sense	rise.v147.378	rise	verb	上升；升起	The sun will rise behind the eastern hills.	G4
+sense	risk.v147.379	risk	noun	风险；危险	Walking on wet rocks carries a real risk of slipping.	G6
+sense	road.v147.380	road	noun	道路；公路	A narrow road connects the farm to the town.	G3
+sense	roll.v147.381	roll	verb	滚动；翻滚	The ball can roll across the smooth floor.	G3
+sense	root.v147.382	root	noun	根；根源	One long root reached the water deep below.	G4
+sense	rough.v147.383	rough	adj	粗糙的；大致的	The rough path was difficult for the little cart.	G5
+sense	round.v147.384	round	adj	圆的；圆形的	They sat at a round table beside the window.	G4
+sense	route.v147.385	route	noun	路线；路程	This route passes the old mill and the lake.	G5
+sense	rule.v147.386	rule	noun	规则；统治	One simple rule keeps the reading room quiet.	G4
+sense	rush.v147.387	rush	verb	冲；匆忙	Do not rush through the test without checking your answers.	G4
+sense	safe.v147.388	safe	adj	安全的；可靠的	The bridge is safe for walkers and bicycles.	G3
+sense	sail.v147.389	sail	verb	航行；起航	The fishing boats sail early in the morning.	G4
+sense	sale.v147.390	sale	noun	销售；特卖	The school book sale raised money for the library.	G4
+sense	sample.v147.391	sample	noun	样本；样品	The teacher showed a small sample of river water.	G6
+sense	save.v147.392	save	verb	节省；拯救；保存	Please save your work before closing the computer.	G4
+sense	scene.v147.393	scene	noun	场景；现场	The painting shows a peaceful scene in the countryside.	G5
+sense	schedule.v147.394	schedule	noun	时间表；日程	The new schedule gives us more time for reading.	G5
+sense	scheme.v147.395	scheme	noun	计划；方案	The town approved a scheme to plant trees along the road.	G6
+sense	score.v147.396	score	verb	得分；评分	The team managed to score in the final minute.	G4
+sense	search.v147.397	search	verb	搜索；寻找	We search the shelves for the missing atlas.	G4
+sense	season.v147.398	season	noun	季节；时节	Spring is my favorite season in this valley.	G3
+sense	seat.v147.399	seat	verb	使坐下；容纳	The new hall can seat four hundred visitors.	G5
+sense	secret.v147.400	secret	noun	秘密；秘诀	The recipe's secret is a spoon of fresh honey.	G4
+sense	section.v147.401	section	noun	部分；区域	The children's section is on the second floor.	G5
+sense	secure.v147.402	secure	adj	安全的；牢固的	Make sure the rope is secure before you climb.	G6
+sense	seek.v147.403	seek	verb	寻找；寻求	The students seek help when the task is too hard.	G5
+sense	select.v147.404	select	verb	选择；挑选	Please select three books for the reading circle.	G5
+sense	sell.v147.405	sell	verb	出售；卖	The farm sells fresh eggs at the Saturday market.	G3
+sense	senior.v147.406	senior	adj	高级的；年长的	The senior students guide the younger ones at lunch.	G6
+sense	sense.v147.407	sense	noun	感觉；意义	A sense of calm filled the early morning garden.	G5
+sense	separate.v147.408	separate	verb	分开；分离	Please separate the paper and plastic into two boxes.	G4
+sense	serious.v147.409	serious	adj	严肃的；严重的	The doctor said the small injury was not serious.	G4
+sense	serve.v147.410	serve	verb	服务；端上；任职	The small cafe serves hot soup on cold days.	G4
+sense	service.v147.411	service	noun	服务；公共设施	The bus service to the village runs every hour.	G4
+sense	settle.v147.412	settle	verb	解决；定居；安顿	The two families settled the dispute over the fence.	G5
+sense	several.v147.413	several	adj	几个的；数个的	Several birds gathered on the telephone wire.	G4
+sense	shake.v147.414	shake	verb	摇动；握手	The strong wind began to shake the window frames.	G4
+sense	shape.v147.415	shape	noun	形状；状态	The cloud changed shape as the wind grew stronger.	G4
+sense	share.v147.416	share	verb	分享；共用	The two classes share the small garden behind the school.	G3
+sense	sharp.v147.417	sharp	adj	锋利的；敏锐的；急剧的	A sharp turn in the road surprised the driver.	G4
+sense	shelter.v147.418	shelter	noun	庇护所；遮蔽	The old shed gave the goats shelter from the rain.	G5
+sense	shift.v147.419	shift	verb	移动；转变	The wind began to shift toward the west.	G6
+sense	shine.v147.420	shine	verb	照耀；发光	The morning sun began to shine through the clouds.	G3
+sense	ship.v147.421	ship	verb	运输；装运	The company will ship the books to the school.	G5
+sense	shock.v147.422	shock	noun	震惊；冲击	The sudden news came as a shock to the whole town.	G5
+sense	short.v147.423	short	adj	短的；缺少的	We are short of chairs for the evening meeting.	G3
+sense	shoulder.v147.424	shoulder	noun	肩膀；路肩	He carried the heavy bag on one shoulder.	G4
+sense	shout.v147.425	shout	verb	喊叫；大声说	Please do not shout in the quiet reading room.	G3
+sense	shut.v147.426	shut	verb	关闭；合上	Please shut the window before the rain comes in.	G3
+sense	side.v147.427	side	noun	方面；侧面	The narrow path runs along the side of the hill.	G3
+sense	sign.v147.428	sign	noun	标志；迹象	A small sign marks the entrance to the garden.	G4
+sense	silent.v147.429	silent	adj	沉默的；安静的	The whole hall became silent as the lights went down.	G4
+sense	similar.v147.430	similar	adj	相似的；类似的	The two drawings look similar at first glance.	G4
+sense	simple.v147.431	simple	adj	简单的；朴素的	A simple meal of rice and vegetables was enough.	G3
+sense	single.v147.432	single	adj	单一的；单人的	A single lamp lit the narrow staircase.	G4
+sense	sink.v147.433	sink	verb	下沉；沉没	The heavy stone will sink to the bottom of the pond.	G4
+sense	sit.v147.434	sit	verb	坐；位于	We sit under the old tree when the sun is strong.	G3
+sense	site.v147.435	site	noun	地点；遗址	The old mill site is now a quiet picnic spot.	G5
+sense	size.v147.436	size	noun	大小；尺码	The size of the box surprised everyone.	G3
+sense	skill.v147.437	skill	noun	技能；技巧	Basket weaving is a useful skill in the village.	G4
+sense	skin.v147.438	skin	noun	皮肤；外皮	The skin of the apple is thin and bright red.	G3
+sense	sky.v147.439	sky	noun	天空	The sky turned pink and gold after sunset.	G3
+sense	slide.v147.440	slide	verb	滑动；滑倒	The wet leaves made the boy slide on the path.	G4
+sense	slight.v147.441	slight	adj	轻微的；微小的	There was a slight change in the wind before noon.	G5
+sense	slip.v147.442	slip	verb	滑倒；悄悄移动	Be careful not to slip on the wet stone steps.	G4
+sense	slow.v147.443	slow	verb	减速；放慢	The bus began to slow as it reached the school.	G5
+sense	smart.v147.444	smart	adj	聪明的；整洁的	She found a smart way to save water in the garden.	G4
+sense	smell.v147.445	smell	verb	闻；发出气味	The kitchen began to smell of fresh bread.	G3
+sense	smile.v147.446	smile	verb	微笑；露出笑容	The old teacher would smile at every small success.	G3
+sense	smooth.v147.447	smooth	adj	光滑的；顺利的	The smooth stones were warm under our feet.	G4
+sense	soft.v147.448	soft	adj	柔软的；柔和的	The soft light of evening filled the room.	G3
+sense	soil.v147.449	soil	noun	土壤；泥土	The soil in the valley is dark and rich.	G4
+sense	solar.v147.450	solar	adj	太阳的；太阳能的	The school installed solar panels on the roof.	G5
+sense	solid.v147.451	solid	adj	坚固的；固体的	The old bridge has a solid stone base.	G5
+sense	solve.v147.452	solve	verb	解决；解答	The class worked together to solve the puzzle.	G4
+sense	sort.v147.453	sort	verb	分类；整理	Please sort the books by size and subject.	G5
+sense	soul.v147.454	soul	noun	灵魂；心灵	The quiet music seemed to speak to the soul.	G6
+sense	sour.v147.455	sour	adj	酸的；馊的	The green apple tasted sharp and sour.	G3
+sense	space.v147.456	space	noun	空间；太空	There is enough space for a small reading corner.	G4
+sense	spare.v147.457	spare	adj	空闲的；备用的	He keeps a spare pencil in his school bag.	G5
+sense	speech.v147.458	speech	noun	演讲；言语	Her short speech thanked everyone who helped.	G5
+sense	speed.v147.459	speed	noun	速度；快速	The bicycle picked up speed on the downhill road.	G4
+sense	spell.v147.460	spell	verb	拼写；意味着	Can you spell the last name carefully?	G3
+sense	spend.v147.461	spend	verb	花费；度过	We spend Sunday mornings working in the garden.	G3
+sense	spirit.v147.462	spirit	noun	精神；情绪	The team showed a strong spirit after the loss.	G5
+sense	split.v147.463	split	verb	分裂；分开	The class will split into four small groups.	G5
+sense	sport.v147.464	sport	noun	运动；体育	Swimming is a popular sport in this coastal town.	G3
+sense	spot.v147.465	spot	noun	地点；斑点	A quiet spot by the river is perfect for reading.	G4
+sense	spread.v147.466	spread	verb	传播；铺开	The smell of soup began to spread through the house.	G4
+sense	square.v147.467	square	noun	广场；正方形	A small market fills the square on Saturdays.	G4
+sense	stage.v147.468	stage	noun	舞台；阶段	The choir stood on the stage under a warm light.	G4
+sense	stair.v147.469	stair	noun	楼梯；台阶	The wooden stair creaked under his feet.	G4
+sense	stand.v147.470	stand	verb	站立；忍受	The old lamp stands beside the reading chair.	G3
+sense	standard.v147.471	standard	noun	标准；水平	The school keeps a high standard of neat writing.	G6
+sense	star.v147.472	star	noun	星星；明星	One bright star appeared above the dark hills.	G3
+sense	start.v147.473	start	verb	开始；启动	The race will start at nine in the morning.	G3
+sense	state.v147.474	state	noun	状态；州；国家	The old house is in a poor state after the storm.	G5
+sense	station.v147.475	station	noun	车站；站点	The bus station is next to the public library.	G3
+sense	stay.v147.476	stay	verb	停留；保持	Please stay close to the group on the mountain path.	G3
+sense	steady.v147.477	steady	adj	稳定的；平稳的	A steady rain fell throughout the morning.	G5
+sense	steal.v147.478	steal	verb	偷窃；悄悄移动	The cat tried to steal a fish from the kitchen.	G4
+sense	steam.v147.479	steam	noun	蒸汽；水汽	Steam rose from the kettle on the stove.	G4
+sense	steel.v147.480	steel	noun	钢；钢铁	The bridge's steel beams held against the strong wind.	G5
+sense	step.v147.481	step	noun	步骤；台阶；脚步	The first step is to measure the garden carefully.	G4
+sense	stick.v147.482	stick	noun	棍子；枝条	He used a long stick to reach the fruit.	G3
+sense	still.v147.483	still	adj	静止的；平静的	The lake was still in the early morning air.	G4
+sense	stomach.v147.484	stomach	noun	胃；腹部	A warm drink settled his stomach after the long walk.	G4
+sense	stone.v147.485	stone	noun	石头；石料	A flat stone made a good seat by the stream.	G3
+sense	stop.v147.486	stop	verb	停止；阻止	The rain will stop before the evening show.	G3
+sense	storm.v147.487	storm	noun	暴风雨；风暴	The storm brought branches down across the road.	G3
+sense	story.v147.488	story	noun	故事；楼层	The teacher read a story about a clever fox.	G3
+sense	straight.v147.489	straight	adj	直的；正直的	A straight path runs from the gate to the well.	G4
+sense	strange.v147.490	strange	adj	奇怪的；陌生的	A strange sound came from the empty attic.	G4
+sense	street.v147.491	street	noun	街道；马路	The narrow street is lined with small shops.	G3
+sense	strength.v147.492	strength	noun	力量；优势	The team's greatest strength is its careful planning.	G5
+sense	stress.v147.493	stress	noun	压力；重音	Slow breathing can reduce stress before a test.	G6
+sense	stretch.v147.494	stretch	verb	伸展；延伸	The desert can stretch for miles beyond the town.	G5
+sense	strict.v147.495	strict	adj	严格的；严厉的	The teacher is strict about safety in the lab.	G4
+sense	strike.v147.496	strike	verb	敲击；罢工；侵袭	The clock will strike twelve at noon.	G6
+sense	string.v147.497	string	noun	细绳；一串	She tied the parcel with a thin cotton string.	G4
+sense	strong.v147.498	strong	adj	强壮的；强烈的	A strong wind blew across the open field.	G3
+sense	struggle.v147.499	struggle	verb	挣扎；努力	The small plant struggles to grow in dry soil.	G5
+sense	stuff.v147.500	stuff	noun	东西；材料	Please clear your stuff from the shared table.	G5
+sense	succeed.v147.501	succeed	verb	成功；继承	The team worked hard and managed to succeed.	G4
+sense	success.v147.502	success	noun	成功；成就	The book fair was a great success.	G4
+sense	sudden.v147.503	sudden	adj	突然的；意外的	A sudden change in the weather ended our picnic.	G4
+sense	suffer.v147.504	suffer	verb	遭受；受苦	Young plants suffer when the soil stays too wet.	G5
+sense	suit.v147.505	suit	verb	适合；相配	The blue curtain will suit the small window.	G5
+sense	supply.v147.506	supply	verb	供应；提供	The farm will supply fresh vegetables to the school.	G5
+sense	support.v147.507	support	verb	支持；支撑	The old wall supports the weight of the heavy roof.	G4
+sense	suppose.v147.508	suppose	verb	假设；认为	I suppose the train will be a few minutes late.	G5
+sense	surface.v147.509	surface	noun	表面；水面	The surface of the pond was covered with leaves.	G5
+sense	surprise.v147.510	surprise	noun	惊喜；意外	The small party was a lovely surprise for her.	G4
+sense	survive.v147.511	survive	verb	生存；幸存	Few flowers survive the first heavy frost.	G5
+sense	sweet.v147.512	sweet	adj	甜的；甜美的	The ripe melon tasted sweet and cool.	G3
+sense	swing.v147.513	swing	verb	摇摆；摆动	The old gate began to swing in the evening wind.	G4
+sense	system.v147.514	system	noun	系统；制度	The town has a simple system for collecting rainwater.	G5
+sense	talk.v147.515	talk	verb	谈话；说话	We talk about books during lunch on Fridays.	G3
+sense	taste.v147.516	taste	verb	品尝；有……味道	The soup tastes better with a little fresh herbs.	G4
+sense	teach.v147.517	teach	verb	教；教授	My aunt will teach music at the village school.	G3
+sense	tear.v147.518	tear	verb	撕裂；撕开	Be careful not to tear the old map along the fold.	G4
+sense	tell.v147.519	tell	verb	告诉；讲述	Please tell me how the story ends.	G3
+sense	tend.v147.520	tend	verb	倾向；照料	Students tend to read more when books are nearby.	G5
+sense	term.v147.521	term	noun	学期；术语；条件	The new term begins on the first Monday of September.	G4
+sense	terrible.v147.522	terrible	adj	可怕的；糟糕的	The traffic was terrible after the heavy rain.	G4
+sense	thank.v147.523	thank	verb	感谢	I thank my classmates for their patient help.	G3
+sense	thick.v147.524	thick	adj	厚的；浓密的	A thick fog covered the valley in the morning.	G4
+sense	thin.v147.525	thin	adj	薄的；瘦的	The thin ice was not safe for walking.	G4
+sense	thing.v147.526	thing	noun	东西；事情	The first thing we need is a clear plan.	G3
+sense	think.v147.527	think	verb	思考；认为	Think carefully before you choose the answer.	G3
+sense	thought.v147.528	thought	noun	想法；思想	A helpful thought came to him during the walk.	G4
+sense	threat.v147.529	threat	noun	威胁；危险	The dry weather is a threat to young crops.	G6
+sense	throat.v147.530	throat	noun	喉咙；咽喉	Warm honey tea soothed his sore throat.	G4
+sense	throughout.v147.531	throughout	prep	遍及；贯穿	The festival runs throughout the first week of May.	G5
+sense	throw.v147.532	throw	verb	扔；投掷	Please throw the ball gently to the little child.	G3
+sense	ticket.v147.533	ticket	noun	票；入场券	She bought a ticket for the evening concert.	G3
+sense	tidy.v147.534	tidy	adj	整洁的；整齐的	Keep your desk tidy before the class ends.	G4
+sense	tie.v147.535	tie	verb	系；绑；打平	Please tie the parcel with a strong string.	G4
+sense	tight.v147.536	tight	adj	紧的；严密的	The lid was tight and hard to open.	G4
+sense	time.v147.537	time	noun	时间；次数	We had a wonderful time in the mountain village.	G3
+sense	tiny.v147.538	tiny	adj	微小的；极小的	A tiny bird landed on the window ledge.	G3
+sense	tired.v147.539	tired	adj	疲倦的；厌倦的	The hikers felt tired after the long climb.	G3
+sense	title.v147.540	title	noun	标题；称号	The title of the book is hidden under the dust.	G4
+sense	tone.v147.541	tone	noun	语气；音调；色调	The soft tone of her voice calmed the child.	G6
+sense	tongue.v147.542	tongue	noun	舌头；语言	The cold ice made his tongue feel numb.	G4
+sense	tool.v147.543	tool	noun	工具；手段	A simple tool can make the work much easier.	G4
+sense	top.v147.544	top	noun	顶部；上方	Snow remained on the top of the mountain.	G3
+sense	total.v147.545	total	noun	总数；合计	The total of the three classes was ninety students.	G5
+sense	touch.v147.546	touch	verb	触摸；感动	Please do not touch the wet paint on the wall.	G4
+sense	tough.v147.547	tough	adj	艰难的；坚韧的	The team faced a tough match in the rain.	G5
+sense	tour.v147.548	tour	noun	旅行；参观	The morning tour visits the old mill and the harbor.	G5
+sense	tower.v147.549	tower	noun	塔；塔楼	The old clock tower can be seen from the station.	G4
+sense	track.v147.550	track	noun	轨道；小路；足迹	A narrow track leads from the farm to the river.	G5
+sense	trade.v147.551	trade	noun	贸易；行业	The town's main trade is fishing and boat repair.	G5
+sense	traffic.v147.552	traffic	noun	交通；车流	Traffic slows down near the school gate.	G4
+sense	trip.v147.553	trip	noun	旅行；短途出行	Our class trip to the museum was both fun and useful.	G3
+sense	trouble.v147.554	trouble	noun	麻烦；困难	The leaking tap caused trouble for the whole family.	G4
+sense	true.v147.555	true	adj	真实的；正确的	It is true that practice improves confidence.	G3
+sense	trust.v147.556	trust	verb	信任；信赖	I trust her to keep the secret safe.	G5
+sense	truth.v147.557	truth	noun	真相；事实	The simple truth was that we had misread the map.	G5
+sense	try.v147.558	try	verb	尝试；努力	Try to finish the first question before noon.	G3
+sense	turn.v147.559	turn	verb	转动；转弯；变成	The path turns left after the old bridge.	G3
+sense	twice.v147.560	twice	adv	两次；两倍	The little bell rang twice during the night.	G3
+sense	type.v147.561	type	noun	类型；种类	This type of paper is good for watercolor painting.	G5
+sense	ugly.v147.562	ugly	adj	丑陋的；难看的	The old fence looked ugly before the fresh paint.	G4
+sense	understand.v147.563	understand	verb	理解；明白	I did not understand the last line of the poem.	G3
+sense	unhappy.v147.564	unhappy	adj	不高兴的；不幸福的	The boy looked unhappy after losing his library card.	G3
+sense	uniform.v147.565	uniform	noun	制服；校服	The winter uniform includes a warm blue jacket.	G4
+sense	unit.v147.566	unit	noun	单位；单元	The class finished the first unit of the book.	G4
+sense	universe.v147.567	universe	noun	宇宙；世界	The telescope helps us study the universe.	G5
+sense	university.v147.568	university	noun	大学	Her sister plans to study medicine at the university.	G5
+sense	upset.v147.569	upset	adj	心烦的；难过的	The children were upset when the trip was canceled.	G4
+sense	use.v147.570	use	verb	使用；利用	We use rainwater to water the school garden.	G3
+sense	usual.v147.571	usual	adj	通常的；平常的	We took the usual road to the station.	G4
+sense	vacation.v147.572	vacation	noun	假期；休假	The family spent their vacation by the quiet lake.	G4
+sense	value.v147.573	value	noun	价值；意义	The old letters have great value for the family.	G5
+sense	variety.v147.574	variety	noun	多样性；种类	The market sells a wide variety of fresh fruit.	G5
+sense	various.v147.575	various	adj	各种各样的	The museum displays various tools from the old farm.	G5
+sense	vast.v147.576	vast	adj	广阔的；巨大的	A vast forest covers the northern part of the island.	G5
+sense	vehicle.v147.577	vehicle	noun	车辆；交通工具	No vehicle is allowed on the narrow footbridge.	G5
+sense	version.v147.578	version	noun	版本；说法	The library has an older version of the same map.	G5
+sense	victory.v147.579	victory	noun	胜利；成功	The team celebrated their victory with a quiet dinner.	G5
+sense	view.v147.580	view	noun	景色；看法	The hill offers a wide view of the harbor.	G4
+sense	village.v147.581	village	noun	村庄；乡村	A small village lies at the foot of the mountain.	G3
+sense	visit.v147.582	visit	verb	参观；拜访	We visit the old library every summer.	G3
+sense	voice.v147.583	voice	noun	声音；意见	Her clear voice carried to the back of the hall.	G4
+sense	volume.v147.584	volume	noun	音量；体积；卷	Please turn down the volume after nine.	G5
+sense	vote.v147.585	vote	verb	投票；表决	The class will vote for a new reading captain.	G5
+sense	wait.v147.586	wait	verb	等待；等候	We wait for the bus under the old tree.	G3
+sense	wake.v147.587	wake	verb	醒来；叫醒	The birds wake before the first light of day.	G4
+sense	wall.v147.588	wall	noun	墙；围墙	A low stone wall runs around the garden.	G3
+sense	want.v147.589	want	verb	想要；需要	I want to borrow a book about ancient ships.	G3
+sense	warm.v147.590	warm	verb	使温暖；变暖	The soup will warm you after the cold walk.	G4
+sense	warn.v147.591	warn	verb	警告；提醒	The sign warns travelers about the loose rocks.	G5
+sense	wash.v147.592	wash	verb	洗；冲刷	The waves wash the small shells onto the beach.	G3
+sense	waste.v147.593	waste	verb	浪费；损耗	Do not waste water while brushing your teeth.	G4
+sense	way.v147.594	way	noun	方法；道路；方式	There is more than one way to solve this problem.	G3
+sense	weak.v147.595	weak	adj	虚弱的；薄弱的	The weak light made reading difficult.	G4
+sense	wealth.v147.596	wealth	noun	财富；丰富	The library is a wealth of local stories and maps.	G6
+sense	wear.v147.597	wear	verb	穿戴；磨损	You should wear a hat on the sunny walk.	G3
+sense	weather.v147.598	weather	noun	天气；气候	The weather changes quickly in the mountains.	G3
+sense	weigh.v147.599	weigh	verb	称重；重达	Please weigh the parcel at the post office.	G4
+sense	weight.v147.600	weight	noun	重量；分量	The weight of the old box surprised him.	G4
+sense	welcome.v147.601	welcome	verb	欢迎；迎接	The villagers welcome visitors with tea and fruit.	G4
+sense	west.v147.602	west	noun	西方；西部	The sun sets in the west every evening.	G3
+sense	wet.v147.603	wet	adj	湿的；潮湿的	His shoes were wet after the walk in the grass.	G3
+sense	wheel.v147.604	wheel	noun	轮子；车轮	The old cart lost one wheel on the rough road.	G3
+sense	wide.v147.605	wide	adj	宽的；广泛的	A wide river slows the boat near the bridge.	G4
+sense	wild.v147.606	wild	adj	野生的；狂野的	Wild flowers grow along the quiet country road.	G3
+sense	win.v147.607	win	verb	赢得；获胜	Our class hopes to win the reading contest.	G3
+sense	wind.v147.608	wind	noun	风；气流	A cool wind blew across the top of the hill.	G3
+sense	window.v147.609	window	noun	窗户；窗口	She opened the window to hear the birds.	G3
+sense	wing.v147.610	wing	noun	翅膀；机翼	The bird spread its wing and flew over the wall.	G3
+sense	winter.v147.611	winter	noun	冬天；冬季	The lake freezes in winter, and children skate on it.	G3
+sense	wise.v147.612	wise	adj	明智的；有智慧的	It was wise to check the weather before leaving.	G4
+sense	wish.v147.613	wish	verb	希望；祝愿	I wish you a safe and happy journey.	G3
+sense	wonder.v147.614	wonder	verb	想知道；感到惊讶	We wonder how the old builders moved such heavy stones.	G4
+sense	wood.v147.615	wood	noun	木材；树林	The table is made of dark, polished wood.	G3
+sense	word.v147.616	word	noun	词；话语；消息	The teacher wrote each new word on the board.	G3
+sense	world.v147.617	world	noun	世界；领域	The book takes readers around the world in sixty pages.	G3
+sense	worry.v147.618	worry	verb	担心；担忧	Do not worry about the small delay.	G3
+sense	worse.v147.619	worse	adj	更坏的；更差的	The weather grew worse as we climbed higher.	G4
+sense	worth.v147.620	worth	adj	值得的；值……	The old book is worth a careful read.	G5
+sense	wound.v147.621	wound	noun	伤口；创伤	The nurse cleaned the small wound on his knee.	G5
+sense	wrap.v147.622	wrap	verb	包裹；缠绕	Please wrap the gift in brown paper.	G4
+sense	yard.v147.623	yard	noun	院子；场地	The children played in the yard after school.	G3
+sense	yet.v147.624	yet	adv	尚未；仍然；然而	The bus has not arrived yet.	G4
+sense	zone.v147.625	zone	noun	区域；地带	This quiet zone is reserved for reading.	G5
 phrase		get up	phrase	起床	I get up at six on school days.	G1
 phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
@@ -1599,3 +2224,143 @@ phrase		reckon with	phrase	处理；应对	The new team will have to reckon with
 phrase		reflect on	phrase	反思；回想	The journal helps students reflect on their own learning.	G6
 phrase		regard as	phrase	视为；认为	Many visitors regard the old bridge as the town's symbol.	G5
 phrase		run up	phrase	累积；迅速上升	The family began to run up a large bill for repairs.	G6
+phrase		a far cry from	phrase	与……相差很远	The quiet village is a far cry from the busy city.	G6
+phrase		a matter of course	phrase	理所当然的事	Checking the locks became a matter of course for him.	G6
+phrase		a stone's throw from	phrase	离……很近	The new library is a stone's throw from the school.	G6
+phrase		above all	phrase	最重要的是	Above all, keep calm during the test.	G5
+phrase		act as	phrase	担任；充当	A senior student will act as guide for the visitors.	G5
+phrase		all along	phrase	一直；始终	I knew all along that the key was in your bag.	G6
+phrase		all in all	phrase	总的来说	All in all, the trip was a happy success.	G5
+phrase		all the same	phrase	仍然；还是	The road was muddy, but we went all the same.	G6
+phrase		around the corner	phrase	就在附近；即将来临	A small bakery is around the corner from the station.	G5
+phrase		as a matter of fact	phrase	事实上；实际上	As a matter of fact, I finished the book last night.	G5
+phrase		as follows	phrase	如下	The plan is as follows: first read, then discuss.	G6
+phrase		as for	phrase	至于；关于	As for the tickets, I will collect them tomorrow.	G5
+phrase		as to	phrase	关于；至于	There is still some doubt as to the date.	G6
+phrase		ask after	phrase	问候；询问	My teacher asked after my grandmother's health.	G5
+phrase		ask around	phrase	四处打听	We asked around to find the best repair shop.	G5
+phrase		attach to	phrase	附在；把……归于	Please attach the label to the front of the box.	G5
+phrase		at a stretch	phrase	连续地；一口气	He can read for two hours at a stretch.	G6
+phrase		at any cost	phrase	无论如何；不惜代价	The team wanted to finish the task at any cost.	G6
+phrase		at intervals	phrase	不时；每隔一段距离	Lamps stood at intervals along the path.	G6
+phrase		at odds with	phrase	与……不一致；与……争吵	The story is at odds with the old record.	G6
+phrase		at sea	phrase	在海上；茫然	The small boat spent two days at sea.	G5
+phrase		at the cost of	phrase	以……为代价	He finished the race at the cost of a sore knee.	G6
+phrase		at the sight of	phrase	一看到……	The children cheered at the sight of the snow.	G5
+phrase		at times	phrase	有时；不时	At times, the busy road becomes very quiet.	G5
+phrase		back to front	phrase	前后颠倒	He put the map back to front on the wall.	G5
+phrase		beat down	phrase	暴晒；击倒	The summer sun beat down on the empty square.	G6
+phrase		become of	phrase	变成……的样子；发生于	What will become of the old cinema?	G6
+phrase		beg for	phrase	乞求；恳求	The kitten seemed to beg for a little milk.	G4
+phrase		behind the scenes	phrase	在幕后；暗中	Many volunteers worked behind the scenes to prepare the hall.	G6
+phrase		bend down	phrase	弯下腰	He had to bend down to pick up the paper.	G4
+phrase		better off	phrase	境况更好；更富裕	Families are better off with a clean water supply.	G6
+phrase		between the lines	phrase	字里行间；弦外之音	Reading between the lines, we saw that he was worried.	G6
+phrase		beyond doubt	phrase	无疑；毫无疑问	The quality of the old wood is beyond doubt.	G6
+phrase		beyond reach	phrase	够不着；力所不及	The apples hung high beyond reach.	G5
+phrase		bit by bit	phrase	一点一点地；逐渐地	Bit by bit, the garden began to look lovely.	G5
+phrase		break away from	phrase	脱离；摆脱	The young bird tried to break away from the nest.	G6
+phrase		brush up	phrase	复习；温习	I need to brush up my French before the trip.	G6
+phrase		call out	phrase	大声喊；叫出	The teacher called out each student's name.	G4
+phrase		cover up	phrase	掩盖；遮盖	He tried to cover up the mistake with a smile.	G5
+phrase		each other	phrase	互相；彼此	The two sisters help each other with homework.	G4
+phrase		either way	phrase	不管怎样	Either way, we need to leave before six.	G5
+phrase		even though	phrase	尽管；即使	Even though it was late, the lights were still on.	G5
+phrase		ever since	phrase	自从……一直	She has kept that notebook ever since college.	G5
+phrase		fit in	phrase	适应；融入；合得来	The new student soon began to fit in.	G5
+phrase		for a while	phrase	暂时；一会儿	Let us sit under the tree for a while.	G4
+phrase		free from	phrase	免于；没有	The new filter keeps the water free from dust.	G5
+phrase		get in	phrase	进入；收获	The farmers will get in the wheat before the rain.	G5
+phrase		give way to	phrase	让路；被……取代	The old road gave way to a wider path.	G6
+phrase		go back on	phrase	违背；反悔	He would never go back on a promise to a friend.	G6
+phrase		have a good time	phrase	玩得开心	We always have a good time at the school fair.	G4
+phrase		have in mind	phrase	想到；打算	Do you have any particular book in mind?	G6
+phrase		have no choice but	phrase	别无选择只能	We have no choice but to wait for the next bus.	G6
+phrase		head for	phrase	前往；朝……走去	The children headed for the playground after class.	G5
+phrase		in comparison with	phrase	与……相比	In comparison with last year, the river is cleaner.	G6
+phrase		in contact with	phrase	与……接触；与……联系	The school stays in contact with every family.	G5
+phrase		in danger	phrase	处于危险中	The small birds are in danger during a storm.	G5
+phrase		in debt	phrase	负债	The shop was in debt after the long closure.	G6
+phrase		in demand	phrase	需求量大	Clean water is always in demand here.	G6
+phrase		in earnest	phrase	认真地；诚挚地	The rainy season began in earnest in June.	G6
+phrase		in exchange for	phrase	作为交换	She gave him a pencil in exchange for a notebook.	G5
+phrase		in favor	phrase	受支持；有利	Most students were in favor of the reading corner.	G5
+phrase		in good time	phrase	及时；提前	The bus arrived in good time for the train.	G5
+phrase		in honor of	phrase	为向……表示敬意	The concert was held in honor of the old teacher.	G6
+phrase		in line	phrase	排队；一致	The visitors stood in line outside the museum.	G5
+phrase		in order	phrase	整齐；井然有序	Please keep your books in order on the shelf.	G4
+phrase		in place	phrase	在适当位置；就位	Make sure the ladder is in place before climbing.	G5
+phrase		in store	phrase	即将发生；储备着	A big surprise was in store for the class.	G6
+phrase		in vain	phrase	徒劳；白费	He waited in vain for the bus after midnight.	G6
+phrase		in the interest of	phrase	为了……的利益	The rule was made in the interest of safety.	G6
+phrase		in the open	phrase	在户外；公开地	They ate their lunch in the open.	G5
+phrase		in touch	phrase	有联系；接触	She stayed in touch with her old classmates.	G5
+phrase		in writing	phrase	以书面形式	Please confirm the booking in writing.	G6
+phrase		keep down	phrase	压低；控制	Please keep down the noise after nine.	G5
+phrase		know about	phrase	了解；知道	Do you know about the new reading program?	G4
+phrase		lay off	phrase	解雇；停止	The factory had to lay off some workers.	G6
+phrase		lay out	phrase	布置；展开	Please lay out the map on the table.	G5
+phrase		learn from	phrase	向……学习	We can learn from both mistakes and success.	G4
+phrase		leave alone	phrase	不打扰；让……独自待着	Please leave the sleeping baby alone.	G4
+phrase		let alone	phrase	更不用说	He can hardly walk, let alone climb the hill.	G6
+phrase		let go	phrase	放开；释放	The boy finally let go of the kite string.	G5
+phrase		look through	phrase	浏览；看穿	She began to look through the old photo album.	G5
+phrase		make certain	phrase	确保；弄清楚	Make certain that the door is locked.	G5
+phrase		make for	phrase	走向；有助于	The path makes for the old mill by the river.	G6
+phrase		make fun of	phrase	取笑；嘲弄	It is unkind to make fun of a classmate's accent.	G5
+phrase		name after	phrase	以……命名	The new hall was named after the old headmaster.	G5
+phrase		never mind	phrase	没关系；别介意	Never mind the small mistake; keep going.	G4
+phrase		no doubt	phrase	毫无疑问	No doubt, the garden will look lovely in spring.	G5
+phrase		no matter	phrase	无论；不管	No matter how hard it rains, the lesson will continue.	G5
+phrase		now and again	phrase	不时；偶尔	She visits the old market now and again.	G5
+phrase		on condition that	phrase	条件是；只要	You may borrow the book on condition that you return it.	G6
+phrase		on earth	phrase	究竟；到底	Why on earth did the gate stay open all night?	G6
+phrase		on end	phrase	连续地；竖着	It rained for three days on end.	G6
+phrase		on hand	phrase	在手边；在场	A teacher was on hand to answer questions.	G6
+phrase		on one's own	phrase	独自地；靠自己	One should learn to solve problems on one's own.	G5
+phrase		on the basis of	phrase	根据；在……基础上	The decision was made on the basis of the survey.	G6
+phrase		on the go	phrase	忙个不停；在活动中	The young parents are always on the go.	G6
+phrase		once upon a time	phrase	从前；很久以前	Once upon a time, a quiet river ran through the town.	G4
+phrase		or so	phrase	大约；左右	The walk takes an hour or so.	G5
+phrase		other than	phrase	除了；不同于	Other than a small scratch, the bike is perfect.	G5
+phrase		owing to	phrase	由于；因为	The game was canceled owing to the storm.	G6
+phrase		pay up	phrase	付清；付款	The customer agreed to pay up by Friday.	G6
+phrase		quite a few	phrase	相当多的	Quite a few visitors came to the spring fair.	G5
+phrase		regardless of	phrase	不管；不顾	Everyone may join regardless of age or background.	G6
+phrase		remind of	phrase	使想起	The old song reminds me of summer evenings.	G5
+phrase		run across	phrase	偶然遇到；穿过	We ran across an old friend at the market.	G5
+phrase		run out	phrase	用完；耗尽	The clock ran out of power before midnight.	G5
+phrase		run up to	phrase	跑到；累计达	The boy ran up to the gate to meet his friend.	G5
+phrase		send out	phrase	发出；派出	The school will send out the letters on Monday.	G5
+phrase		set back	phrase	推迟；阻碍；使花费	The storm set back the bridge repairs by a week.	G6
+phrase		set down	phrase	放下；记下	The driver set down the box beside the door.	G5
+phrase		settle for	phrase	勉强接受	We had to settle for a simpler design.	G6
+phrase		show off	phrase	炫耀	He likes to show off his new bicycle.	G5
+phrase		side by side	phrase	并排；并肩	The two runners crossed the line side by side.	G5
+phrase		so long as	phrase	只要	You may stay so long as you keep quiet.	G6
+phrase		speak for	phrase	代表……说话；证明	I cannot speak for the whole group, but I agree.	G6
+phrase		speak out	phrase	大胆说出；公开表达	The students speak out against wasting water.	G6
+phrase		spend on	phrase	在……上花费	The town will spend a large sum on the new library.	G4
+phrase		start over	phrase	重新开始	If the drawing goes wrong, we can start over.	G5
+phrase		stay away from	phrase	远离	Children should stay away from the deep pool.	G4
+phrase		step aside	phrase	让开；辞职	The crowd stepped aside to let the cart pass.	G6
+phrase		step by step	phrase	一步一步地	The guide explained the process step by step.	G4
+phrase		step down	phrase	辞职；走下	The old coach decided to step down after the season.	G6
+phrase		step up	phrase	走上前；增加	The school plans to step up its recycling program.	G6
+phrase		stick out	phrase	伸出；突出	A small branch can stick out over the path.	G5
+phrase		take away	phrase	拿走；带走	Please take away the empty cups.	G4
+phrase		take back	phrase	收回；退回；使回忆起	The shop will take back the broken lamp.	G5
+phrase		take down	phrase	取下；记下；拆除	He took down the old posters from the wall.	G5
+phrase		take pride in	phrase	为……自豪	The town takes pride in its old library.	G5
+phrase		take shelter	phrase	躲避；避难	We ran under the trees to take shelter from the rain.	G5
+phrase		take time	phrase	花费时间；慢慢来	Good work always takes time.	G5
+phrase		talk back	phrase	顶嘴；回嘴	Please do not talk back to your grandparents.	G5
+phrase		talk down to	phrase	以居高临下的口气说话	A good teacher never talks down to young children.	G6
+phrase		talk out	phrase	把事情谈清楚	The two friends decided to talk out their problem.	G6
+phrase		tear up	phrase	撕碎；拔掉	Please tear up the old menu and recycle it.	G5
+phrase		tell on	phrase	告发；揭发	He would never tell on a friend for a small mistake.	G5
+phrase		up to	phrase	到……为止；取决于；胜任	The river rises up to the old stone wall.	G5
+phrase		upside down	phrase	倒置；颠倒	The children turned the box upside down to look inside.	G5
+phrase		what about	phrase	……怎么样	What about holding the meeting in the library?	G4
+phrase		with ease	phrase	轻松地；轻易地	The small boat crossed the lake with ease.	G6
+phrase		year in and year out	phrase	年复一年；一年到头	The farmers work the same fields year in and year out.	G7
