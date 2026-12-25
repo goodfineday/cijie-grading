@@ -112,8 +112,11 @@ python -m build --wheel --sdist
 
 ## 六、发布记录
 
-- GitHub 主分支提交 / 标签 / Release：待发布后回读填充。
-- 资产上传状态（API 回读核验）：待发布后回读填充。
+- GitHub 主分支提交：`664757ad86551e01a9a7df73f934e5ca275f170b`（与本地提交 `f0c30933c603d1c99f56e87402b6327e08c88403` 同 tree `e7e6e20ef0b1595f385031bf438f469fb5bab300`）；本报告回读记录提交后主分支前进一提交（仅文档更新）。
+- 标签：`v1.58.0`（附注标签对象 `ddd5628ee1bd9b3aba9b296d9e01ac898b204e45`，指向上述提交）。
+- GitHub Release：`https://github.com/goodfineday/cijie-grading/releases/tag/v1.58.0`（release id `497310465`）；本机访问 `github.com:443` 不稳定，发布通过 GitHub REST API 完成。
+- 资产上传状态（API 回读核验）：`cijie_grading-1.58.0-py3-none-any.whl` 3,380,892 字节 / `uploaded` / digest `sha256:56d473a77cc46095d63c1365131168a60023ce0cee6ac1b3c8912a964946b590`；`cijie_grading-1.58.0.tar.gz` 3,316,515 字节 / `uploaded` / digest `sha256:41d0aa9b337f45140314e5daae7672d42291a32608e09267eed6c99cf98446a0`；`cijie-1.58.0-data-contract.zip` 10,382,794 字节 / `uploaded` / digest `sha256:948cedd7eda288d9d02bbacef947678aec69e4d6af8b154d6c2d731e9afc5f47`；`cijie-1.58.0-stage-packs.zip` 4,630,150 字节 / `uploaded` / digest `sha256:68068fcbcb42aa0d07ff06f5501f5e1978818131dc12771ddecd483db94f6c8f`（四者均与本地 SHA-256 一致）。
+- 说明：本机直连下载域 `objects.githubusercontent.com` 校验超时，资产完整性以 GitHub API 回读的 `state=uploaded`、字节数与服务端 `digest` 为准；发布后 GitHub Actions CI 结果尚待运行完成，不在本报告中预先宣称通过。
 - 说明：本机 `git fetch` 访问 `github.com:443` 不稳定，发布通过 GitHub REST API 完成；发布后 CI 结果尚待 GitHub Actions 运行完成，不在本报告中预先宣称通过。
 
 ## 七、诚实边界
