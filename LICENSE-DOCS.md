@@ -6,6 +6,7 @@ Copyright (c) 2026 goodfineday（词阶 CiJie）
 
 - `docs/` 目录下的算法规范、学段对齐说明、资料生成说明、许可与合规文档；
 - `data/` 目录下的原创锚点词表（`anchor_lexicon.tsv`）、留出词表（`holdout_lexicon.tsv`）、分级词库（`cijie_lexicon.tsv`）及其原创选词候选（`lexicon_src/`）；
+- `dist_data/cijie-*/stage_packs/` 学段学习包导出（由本项目原创词库、核心释义/例句、义项/短语与用法提示派生，采用同一许可）；
 - `data/cijie_core_content.tsv`、`data/cijie_senses_phrases.tsv`、`data/cijie_usage_notes.tsv`、`data/cijie_core_provenance.tsv` 及其源模块 `src/cijie/core_content*.py`、`src/cijie/senses_*.py`、`src/cijie/phrases_*.py`、`src/cijie/usage_notes*.py` 中的原创释义、例句、义项、短语、用法提示与来源台账；
 - `reports/` 中由本项目生成的评估报告与示例；
 - `examples/` 目录下的原创示例文本；

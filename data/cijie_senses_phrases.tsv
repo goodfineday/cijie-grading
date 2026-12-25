@@ -1250,6 +1250,86 @@ sense	world.v153.1	world	noun	世界	The internet connects people around the wor
 sense	world.v153.2	world	noun	领域；界	She is famous in the world of music.	G2
 sense	word.v153.1	word	noun	单词；词	I learned five new words from the story.	G3
 sense	word.v153.2	word	noun	消息；诺言	Word came that the sports meeting was put off.	G3
+sense	know.v154.1	know	verb	了解；熟悉	She knows the old streets very well.	G1
+sense	know.v154.2	know	verb	认出；辨认	You will know her voice at once on the phone.	G1
+sense	think.v154.1	think	verb	想要；打算	We think of visiting the museum next week.	G1
+sense	think.v154.2	think	verb	想起；想到	I cannot think of his name right now.	G1
+sense	find.v154.1	find	verb	认为；觉得	Many students find the rule hard to remember.	G1
+sense	find.v154.2	find	verb	裁决；判定	The judge will find the man innocent of the charge.	G1
+sense	want.v154.1	want	verb	缺乏；缺少	The old gate wants a fresh coat of paint.	G1
+sense	want.v154.2	want	verb	通缉；追捕	The police want him for questioning.	G1
+sense	use.v154.1	use	noun	用途；用处	This simple tool has many uses in the garden.	G2
+sense	use.v154.2	use	noun	使用；运用	The use of bright colours makes the poster clear.	G2
+sense	miss.v154.1	miss	verb	未击中；未赶上	He missed the target by a few inches.	G3
+sense	miss.v154.2	miss	noun	小姐；女士（称呼）	Miss Wang teaches us English this term.	G3
+sense	story.v154.1	story	noun	新闻报道	The newspaper ran a story about the rescue.	G3
+sense	story.v154.2	story	noun	经历；来历	The old chair has a long story behind it.	G3
+sense	air.v154.1	air	noun	天空；空中	A small plane rose into the air.	G2
+sense	air.v154.2	air	noun	神态；气质	The teacher spoke with a calm air.	G2
+sense	nature.v154.1	nature	noun	性格；天性	It is in her nature to help others.	G3
+sense	nature.v154.2	nature	noun	种类；类型	We discussed problems of this nature in class.	G3
+sense	business.v154.1	business	noun	商业；营业	The shop is open for business again.	G4
+sense	business.v154.2	business	noun	职责；分内事	It is my business to lock the door.	G4
+sense	reason.v154.1	reason	verb	推理；判断	Students learn to reason from clear evidence.	G3
+sense	reason.v154.2	reason	verb	说服；劝服	She reasoned with the angry boy calmly.	G3
+sense	chance.v154.1	chance	noun	偶然；巧合	Their meeting was a happy chance.	G3
+sense	chance.v154.2	chance	verb	冒险做；碰巧	We chanced a walk in the falling snow.	G3
+sense	power.v154.1	power	noun	能力；本领	The medicine has the power to ease pain.	G3
+sense	power.v154.2	power	noun	政权；势力	The new party came to power after the election.	G3
+sense	trouble.v154.1	trouble	verb	使烦恼；打扰	The loud noise troubled the sleeping child.	G3
+sense	trouble.v154.2	trouble	noun	疾病；不适	He has heart trouble and must rest.	G3
+sense	interest.v154.1	interest	verb	使感兴趣	The talk interested many young readers.	G3
+sense	interest.v154.2	interest	noun	利益；利害关系	The deal protected the interests of local farmers.	G3
+sense	company.v154.1	company	noun	同伴；客人	We had company for dinner last night.	G3
+sense	company.v154.2	company	noun	剧团；连队	A theatre company visited our school.	G3
+sense	doubt.v154.1	doubt	verb	怀疑；不相信	I doubt the accuracy of that report.	G3
+sense	doubt.v154.2	doubt	noun	疑虑；顾虑	Her doubts about the plan slowly disappeared.	G3
+sense	sense.v154.1	sense	verb	感觉到；意识到	He sensed danger and stepped back.	G3
+sense	sense.v154.2	sense	noun	判断力；见识	She has good sense about money.	G3
+sense	law.v154.1	law	noun	法学；律师业	He went to law school after college.	G3
+sense	law.v154.2	law	noun	法规；法令	The city passed a new law on recycling.	G3
+sense	spirit.v154.1	spirit	noun	灵魂；神灵	The story tells of a spirit in the lake.	G3
+sense	spirit.v154.2	spirit	noun	烈酒；酒精	The small bottle holds a strong spirit.	G3
+sense	truth.v154.1	truth	noun	真实性；正确性	They questioned the truth of his claim.	G3
+sense	truth.v154.2	truth	noun	真理；公认的道理	Time teaches us a simple truth.	G3
+sense	human.v154.1	human	adjective	人的；人类的	Food and shelter are basic human needs.	G3
+sense	human.v154.2	human	adjective	有人情味的；仁慈的	The old doctor was a kind and human person.	G3
+sense	sort.v154.1	sort	noun	种类；类别	This sort of paper is easy to write on.	G2
+sense	sort.v154.2	sort	noun	某种人；家伙（口语）	He is a quiet sort who reads a lot.	G2
+sense	try.v154.1	try	noun	尝试；努力	She had a try at the difficult puzzle.	G2
+sense	try.v154.2	try	verb	审判；审理	The court will try the case next month.	G2
+sense	learn.v154.1	learn	verb	记住；背会	We learned the short poem by heart.	G2
+sense	learn.v154.2	learn	verb	认识到；领悟	She soon learned that patience matters.	G2
+sense	carry.v154.1	carry	verb	支撑；承载	The thick walls carry the weight of the roof.	G2
+sense	carry.v154.2	carry	verb	传播；传染	Mosquitoes can carry disease to people.	G2
+sense	course.v154.1	course	noun	过程；进程	The course of the river changed over time.	G3
+sense	course.v154.2	course	noun	一道菜	Soup was the first course at dinner.	G3
+sense	moment.v154.1	moment	noun	时机；恰当时候	This is the right moment to speak up.	G3
+sense	moment.v154.2	moment	noun	重要性；分量	The decision is of great moment to the village.	G3
+sense	voice.v154.1	voice	verb	表达；吐露	Students voiced their concerns at the meeting.	G3
+sense	voice.v154.2	voice	noun	语态（语法）	We practiced the passive voice in class.	G3
+sense	report.v154.1	report	verb	报告；汇报	The captain reported the damage to the office.	G3
+sense	report.v154.2	report	verb	举报；投诉	She reported the broken streetlight to the city.	G3
+sense	offer.v154.1	offer	noun	提议；出价	The company accepted our offer for the old house.	G3
+sense	offer.v154.2	offer	noun	特价；优惠	The shop has a special offer on fruit.	G3
+sense	serve.v154.1	serve	verb	服役；服兵役	He served in the army for three years.	G3
+sense	serve.v154.2	serve	verb	充当；起……作用	The box serves as a small table.	G3
+sense	direct.v154.1	direct	adjective	直接的；直率的	She asked a direct question about the plan.	G3
+sense	direct.v154.2	direct	adjective	直达的；直航的	There is a direct train to the coast.	G3
+sense	support.v154.1	support	noun	支持；援助	The project received strong support from parents.	G3
+sense	support.v154.2	support	noun	证据；证实	There is clear support for the new theory.	G3
+sense	value.v154.1	value	verb	重视；珍视	Teachers value careful work and honest effort.	G3
+sense	value.v154.2	value	verb	给……估价	An expert valued the old painting.	G3
+sense	process.v154.1	process	noun	过程；进程	Learning a language is a slow process.	G3
+sense	process.v154.2	process	verb	加工；处理	The factory will process fresh fruit into juice.	G3
+sense	wonder.v154.1	wonder	noun	奇迹；奇观	The tall bridge is a wonder of modern design.	G3
+sense	wonder.v154.2	wonder	noun	惊讶；惊奇	The children watched the magic show in wonder.	G3
+sense	experience.v154.1	experience	verb	经历；体验	She experienced life in a mountain village.	G6
+sense	experience.v154.2	experience	verb	遭受；历经（困难）	The town experienced heavy losses after the flood.	G6
+sense	control.v154.1	control	noun	控制权；支配力	The group has control of the whole project.	G3
+sense	control.v154.2	control	noun	对照；对照实验	The experiment needs a control group.	G3
+sense	trade.v154.1	trade	verb	交换；交易	The two boys traded books for the weekend.	G3
+sense	trade.v154.2	trade	verb	从事贸易；做生意	The port trades with nearby islands.	G3
 phrase		get up	phrase	起床	I get up at six on school days.	G1
 phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
@@ -2865,3 +2945,103 @@ phrase		out of the question	phrase	不可能的；不予考虑的	Going camping 
 phrase		to start with	phrase	首先；作为开始	To start with, we need to make a clear plan.	G4
 phrase		under pressure	phrase	处于压力之下	Many students feel nervous when they study under pressure.	G5
 phrase		what if	phrase	要是……怎么办	What if we miss the last bus home?	G3
+phrase		advocate for	phrase	倡导；主张	The group advocates for cleaner parks.	G5
+phrase		argue with	phrase	与……争论	He argued with his brother about the game.	G3
+phrase		attach importance to	phrase	重视	Schools attach importance to reading habits.	G4
+phrase		have an impact on	phrase	对……有影响	New rules can have an impact on traffic.	G4
+phrase		make sense of	phrase	理解；弄懂	I cannot make sense of this long note.	G4
+phrase		put emphasis on	phrase	强调；重视	The course puts emphasis on speaking practice.	G4
+phrase		take into account	phrase	考虑到	We must take into account the cost of travel.	G4
+phrase		tend to	phrase	倾向于	Young trees tend to grow toward light.	G4
+phrase		the number of	phrase	……的数量	The number of readers is growing fast.	G3
+phrase		decide on	phrase	决定；选定	They decided on a quiet beach for the trip.	G4
+phrase		hear of	phrase	听说	I was glad to hear of your success.	G4
+phrase		play a role in	phrase	在……中起作用	Parents play a role in shaping reading habits.	G4
+phrase		be covered with	phrase	被……覆盖	The hills are covered with fresh snow.	G3
+phrase		be filled with	phrase	充满	The hall was filled with music and laughter.	G3
+phrase		be made of	phrase	由……制成（看得出材料）	The small boat is made of wood.	G2
+phrase		be made from	phrase	由……制成（看不出材料）	This paper is made from old cloth.	G3
+phrase		be known as	phrase	被称为	The old town is known as a quiet place.	G4
+phrase		be used for	phrase	被用于	This room is used for group meetings.	G3
+phrase		be based on	phrase	基于	The film is based on a true story.	G4
+phrase		be made up of	phrase	由……组成	The team is made up of eight students.	G4
+phrase		as a consequence	phrase	因此；结果	He missed the bus; as a consequence, he was late.	G5
+phrase		as regards	phrase	关于	As regards safety, the new rule is clear.	G5
+phrase		be attributed to	phrase	归因于	The delay was attributed to heavy rain.	G6
+phrase		be conducive to	phrase	有助于	Quiet rooms are conducive to careful study.	G6
+phrase		be consistent with	phrase	与……一致	Her story is consistent with the evidence.	G6
+phrase		be dependent on	phrase	依赖于	The village is dependent on spring water.	G5
+phrase		be derived from	phrase	源自	Many English words are derived from Latin.	G6
+phrase		be detrimental to	phrase	对……有害	Too much screen time is detrimental to sleep.	G7
+phrase		be distinguished from	phrase	与……区别开	These two species are distinguished from each other by size.	G6
+phrase		be equivalent to	phrase	等同于	One mile is equivalent to about 1.6 kilometres.	G6
+phrase		be inherent in	phrase	固有于	Risk is inherent in every new project.	G7
+phrase		be involved in	phrase	参与	Many students are involved in the music club.	G5
+phrase		be liable to	phrase	易于；可能	The road is liable to flooding after rain.	G6
+phrase		be prone to	phrase	易于	Tired drivers are prone to small mistakes.	G6
+phrase		be regarded as	phrase	被视为	The old bridge is regarded as a local treasure.	G5
+phrase		be relevant to	phrase	与……相关	The question is relevant to our discussion.	G5
+phrase		be susceptible to	phrase	易受……影响	Young plants are susceptible to cold winds.	G7
+phrase		in conjunction with	phrase	与……共同	The school acted in conjunction with local families.	G6
+phrase		in consequence	phrase	因此；结果	The road was icy; in consequence, the bus stopped.	G6
+phrase		in essence	phrase	本质上	In essence, the two plans are the same.	G6
+phrase		in excess of	phrase	超过	The cost was in excess of our budget.	G6
+phrase		in general terms	phrase	概括地说	In general terms, the result is encouraging.	G6
+phrase		in opposition to	phrase	反对	The group voted in opposition to the plan.	G6
+phrase		in respect of	phrase	关于；就……而言	In respect of cost, the first plan wins.	G6
+phrase		lend support to	phrase	支持	The data lend support to our earlier idea.	G6
+phrase		make a contribution to	phrase	对……作出贡献	Young volunteers make a contribution to the community.	G5
+phrase		make allowance for	phrase	考虑到；留出余地	We must make allowance for possible delays.	G6
+phrase		on the grounds that	phrase	理由是	The trip was canceled on the grounds that snow was heavy.	G6
+phrase		pave the way for	phrase	为……铺平道路	The new road paved the way for local trade.	G6
+phrase		prior to	phrase	在……之前	Please read the notes prior to the talk.	G5
+phrase		provided that	phrase	只要	You may borrow it provided that you return it Friday.	G5
+phrase		rather than	phrase	而不是	We chose to walk rather than wait for the bus.	G4
+phrase		resort to	phrase	诉诸；采用	The team did not resort to easy excuses.	G6
+phrase		shed light on	phrase	阐明；帮助理解	The new study sheds light on how children learn.	G6
+phrase		so as to	phrase	以便	She spoke slowly so as to be understood.	G4
+phrase		take account of	phrase	考虑到	The plan takes account of the weather.	G5
+phrase		take steps to	phrase	采取措施	The city took steps to protect the old trees.	G4
+phrase		cling to	phrase	紧握；坚持	The child will cling to his mother's hand.	G4
+phrase		in question	phrase	讨论中的；有疑问的	The road in question is closed for repair.	G6
+phrase		off guard	phrase	措手不及	The early frost caught the farmers off guard.	G6
+phrase		at a glance	phrase	一眼；乍一看	At a glance, the two maps look alike.	G5
+phrase		in force	phrase	生效	The new parking rule is now in force.	G6
+phrase		be aware that	phrase	意识到	We are aware that the test will be harder.	G4
+phrase		be confident of	phrase	对……有信心	She is confident of her final result.	G4
+phrase		be faithful to	phrase	忠于	The old guide is faithful to the original map.	G6
+phrase		be free from	phrase	没有……的	The room is free from smoke and dust.	G4
+phrase		be independent of	phrase	独立于	The test is independent of classroom teaching.	G6
+phrase		be indifferent to	phrase	对……漠不关心	He is indifferent to the loud noise.	G6
+phrase		be keen on	phrase	喜爱；热衷于	My cousin is keen on old trains.	G4
+phrase		be occupied with	phrase	忙于	The office is occupied with the new project.	G5
+phrase		be opposed to	phrase	反对	Most parents are opposed to the change.	G5
+phrase		be optimistic about	phrase	对……乐观	We are optimistic about the final result.	G5
+phrase		be patient with	phrase	对……有耐心	The coach is patient with younger players.	G4
+phrase		be pessimistic about	phrase	对……悲观	He is pessimistic about the road ahead.	G6
+phrase		be popular with	phrase	受……欢迎	The new reading room is popular with students.	G3
+phrase		be serious about	phrase	对……认真	She is serious about learning the violin.	G4
+phrase		be thankful for	phrase	感谢	We are thankful for your timely help.	G3
+phrase		be unaware of	phrase	没有意识到	He was unaware of the rule change.	G5
+phrase		make a complaint	phrase	投诉；抱怨	She will make a complaint about the noisy machine.	G5
+phrase		have a say	phrase	有发言权	Students should have a say in club activities.	G5
+phrase		have a point	phrase	有道理	You have a point about the time limit.	G4
+phrase		have a word with	phrase	与……谈谈	May I have a word with your teacher?	G4
+phrase		take effect	phrase	生效	The new rule will take effect next month.	G5
+phrase		take notice of	phrase	注意到	The teacher took notice of her quiet progress.	G5
+phrase		pay a visit to	phrase	拜访	We paid a visit to the old library.	G4
+phrase		bring into effect	phrase	使生效	The city brought the new law into effect.	G6
+phrase		come into use	phrase	开始使用	The new bridge came into use last spring.	G5
+phrase		come to a conclusion	phrase	得出结论	The group came to a conclusion after a long talk.	G5
+phrase		give an account of	phrase	描述；说明	Please give an account of what you saw.	G5
+phrase		lose touch	phrase	失去联系	Old friends should not lose touch so easily.	G4
+phrase		lose heart	phrase	灰心	Do not lose heart after one failure.	G4
+phrase		lose weight	phrase	减肥	He walks daily to lose weight safely.	G4
+phrase		play a trick on	phrase	捉弄	The boys played a trick on their coach.	G4
+phrase		put the blame on	phrase	把责任归于	They put the blame on the broken sign.	G5
+phrase		set a good example	phrase	树立榜样	Older students set a good example for newcomers.	G4
+phrase		set the pace	phrase	确定节奏；带头	The first runner set the pace for the team.	G5
+phrase		strike a balance	phrase	取得平衡	Farmers strike a balance between growth and nature.	G6
+phrase		take a stand	phrase	表明立场	The students took a stand against littering.	G5
+phrase		throw light on	phrase	阐明	The diary throws light on life a century ago.	G6
+phrase		make a point of	phrase	特意；重视	She makes a point of checking every answer.	G6

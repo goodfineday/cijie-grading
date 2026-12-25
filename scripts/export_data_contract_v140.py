@@ -1,7 +1,7 @@
-"""导出 v1.53 稳定数据契约（JSONL + manifest + JSON Schema），供小程序/资料管线使用。
+"""导出 v1.54 稳定数据契约（JSONL + manifest + JSON Schema），供小程序/资料管线使用。
 
 用法：
-    python scripts/export_data_contract_v140.py --out-dir dist_data/cijie-1.53.0
+    python scripts/export_data_contract_v140.py --out-dir dist_data/cijie-1.54.0
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ from typing import Any, Dict, List
 from cijie.grade_alignment import gai_level_posterior
 
 ROOT = Path(__file__).resolve().parent.parent
-LEXICON_VERSION = "1.53.0"
+LEXICON_VERSION = "1.54.0"
 SCHEMA_VERSION = "cijie-data-contract-1.1"
 
 FLOAT_FIELDS = {"zipf", "cji", "cji_low", "cji_high", "gai", "gai_ease", "gai_margin", "l2_zh_load", "child_score"}
@@ -42,7 +42,7 @@ FIELD_DOC = {
     "grade_band": "G1-G7 (own grade adaptation band, not official curriculum mapping)",
     "topics": "list of 0+ original curriculum topic keys (v1.40 multi-label index; see word_topics.jsonl)",
     "review_status": "auto_assisted_unreviewed | curated_overrides_unreviewed; AI precheck is separate and never labeled human_reviewed",
-    "usage_notes": "v1.53 original usage layer: collocation + collocation_zh + l1_pitfall_zh + register + grade_band + example_original; synthetic=true, human_review=false",
+    "usage_notes": "v1.54 original usage layer: collocation + collocation_zh + l1_pitfall_zh + register + grade_band + example_original; synthetic=true, human_review=false",
     "content_provenance": "v1.53 per-word core content provenance: source_module + batch_version + origin + ai_assisted + human_review + license",
 }
 
@@ -76,7 +76,7 @@ def sha256_file(path: Path) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / "cijie-1.53.0")
+    ap.add_argument("--out-dir", type=Path, default=ROOT / "dist_data" / "cijie-1.54.0")
     args = ap.parse_args()
     out_dir = args.out_dir
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -206,10 +206,19 @@ def main() -> None:
         },
         "stability": "schema_version 仅在破坏性字段变更时递增；新增字段保持向后兼容。",
     }
-    for p in (lex_path, clean_path, core_path, sp_path, topics_path, usage_path, provenance_path, schema_path):
-        manifest["files"][p.name] = {
-            "bytes": p.stat().st_size,
-            "sha256": sha256_file(p),
+    manifest["files"] = {
+        p.name: {"bytes": p.stat().st_size, "sha256": sha256_file(p)}
+        for p in (lex_path, clean_path, core_path, sp_path, topics_path, usage_path, provenance_path, schema_path)
+    }
+    stage_dir = out_dir / "stage_packs"
+    if stage_dir.exists():
+        manifest["stage_packs"] = {
+            "dir": "stage_packs",
+            "files_n": sum(1 for p in stage_dir.iterdir() if p.is_file()),
+            "files": {
+                p.name: {"bytes": p.stat().st_size, "sha256": sha256_file(p)}
+                for p in sorted(stage_dir.iterdir()) if p.is_file()
+            },
         }
     manifest_path = out_dir / "manifest.json"
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")

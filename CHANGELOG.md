@@ -2,6 +2,20 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.54.0] — 2026-12-25
+
+### 学习深度继续扩容 + 11 档中国学段学习包落地：义项/短语 3,046 条、用法 758 条、核心 13,907 条
+
+- **用法易错层 +240 条**：新增 `src/cijie/usage_notes_v154.py`（`USAGE_V154_ROWS`，7 字段、`origin=cijie_original_synthetic_v1.54`）与 `scripts/export_usage_v154.py`；累计 **758 条 / 526 词**（v1.53 为 518 条 / 340 词）。学段分布 G1 145 / G2 126 / G3 299 / G4 74 / G5 66 / G6 28 / G7 20，G4–G7 合计 188 条；语域 neutral 504 / formal 170 / academic 67 / informal 17。`data/cijie_usage_notes.tsv` 与包内副本同步为 758 行（UTF-8 BOM）。
+- **高频义项 +80 条**：新增 `src/cijie/senses_v154.py`（`SENSE_V154_ENTRIES`，40 个高频多义/多词性词各 2 条，`sense_id=word.v154.N`）；义项由 1,251 增至 **1,331 条**。
+- **学术/固定短语 +100 条**：新增 `src/cijie/phrases_v154.py`（`PHRASE_V154_ENTRIES`，含 advocate for / attach importance to / have an impact on / be conducive to / be consistent with / be susceptible to / in conjunction with / shed light on / take account of / be aware that / set the pace / make a point of 等）；短语由 1,615 增至 **1,715 条**；义项/短语合计 **3,046 条**（+180）。
+- **质量**：3,046 条义项/短语英文例句全部唯一；无重复 sense_id、无重复短语文本；核心 13,907 条审计 0 问题；义项/短语 3,046 条与用法 758 条规则校验 0 问题；`ai_editorial_review_v133.py` 修正 8 条例句词头缺失后核心与义项/短语均 0 问题（synthetic）；精确重复例句全库 0；8-gram 重复实例占比 0.17%。
+- **高频分层深度**：top500 词有义项 48.0% / 多义 36.2% / 短语 56.8% / 用法 72.4%；top1000 46.4% / 24.9% / 44.6% / 44.5%；top2000 36.25% / 15.4% / 31.95% / 24.15%；top3000 27.33% / 10.67% / 24.03% / 16.57%。核心全库摊薄：有义项 914（6.57%）/ 多义 330（2.37%）/ 有短语 910（6.54%）/ 有用法 526（3.78%）/ 三者兼备 219（1.57%）。
+- **11 档学段学习包**：新增 `scripts/export_stage_packs_v154.py`，输出 `dist_data/cijie-1.54.0/stage_packs/`，每档一份完整 `.jsonl`（字段含 rank / preset / word / ipa / ipa_source / pos / grade_band / zipf / cji / gai / topics / meaning_zh / example_original / senses / phrases / usage_notes）与一份扁平 `.tsv`，另有 `manifest.json`；共 11 档、31,100 行，核心释义/例句 100%、IPA 100%，含义项 7,550 行、含短语 5,379 行、含用法 4,883 行。`scripts/export_data_contract_v140.py` 升至 1.54.0 并生成数据契约（含 stage_packs）。
+- **报告**：新增 `content_quality_audit_v154.py`、`validity_evidence_v154.py`、`curriculum_alignment_v154.py`、`external_validation_v154.py`、`export_curriculum_matrix_v154.py`、`project_health_v154.py`；产出 `reports/v1.18/*_v154.json` 与 `docs/{CONTENT_QUALITY,VALIDITY_EVIDENCE,CURRICULUM_MATRIX,PROJECT_HEALTH}_v1.54.md`。学段 CJI 均值 G1 33.8593 / G2 37.8843 / G3 37.1285 / G4 45.5276 / G5 51.6929 / G6 60.3425 / G7 76.6257；G2−G3 差 0.7558，95% bootstrap CI [-0.1425, 1.7274]；11 档预设核心 100% 且均值/中位数严格递增；四套探针 100% / 58.17% / 81.13% / 72.29%；真实逐词增量效度仍不可得，AI 模拟 ΔR²=0.0439（synthetic）。
+- **测试与文档**：版本升至 `1.54.0`（`__init__.py`、`pyproject.toml`、`CITATION.cff`）；更新旧测试版本/计数断言并修复 `test_v54.py` 的 v153 模块导入与跨版本重叠断言；新增 `tests/test_v55.py`（含学习包完整性、示例唯一性、报告一致性与用法层断言），全量 **373 项测试通过（skipped=2）**；同步 README、NOTICE 双份、`LICENSE-DOCS.md`、`docs/COMPLIANCE_AND_CONTENT_v1.54.md` 与 `reports/v1.18/RELEASE_REPORT_v1.54.0.md`。
+- **版权与诚实边界**：新增义项、短语、例句与用法提示均为 AI 辅助独立撰写并经规则校验（`synthetic=true / human_review=false`），未复制词典、教材、教辅或第三方题库；未使用 wordfreq，未引入任何新的第三方词频、词典、词表或语料；主词库 15,753 词与 IPA 100% 不变（CMUdict/Misaki + 204 词人工校订，按用户要求暂不追求 IPA 完全自有版权），不宣称绝对零法律风险；学习包为原创可配置预设导出，不是官方课标词表；G7 仍余 1,846 词未覆盖核心。
+
 ## [1.53.0] — 2026-12-25
 
 ### 学习效用深度扩容与学段均衡：用法 518 条、义项/短语 2,866 条、高频覆盖显著提升
