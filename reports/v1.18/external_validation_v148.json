@@ -1,0 +1,58 @@
+{
+  "version": "1.48.0",
+  "review_type": "ai_simulated_panel_not_human",
+  "human_review": false,
+  "synthetic": true,
+  "gold_sample": {
+    "n": 500,
+    "seed": 20261224,
+    "note": "500 词分层样本来自四套原创方向性探针，不是官方课标词表，也不是真人标注金标准。"
+  },
+  "panel_correlations": {
+    "frequency_vs_cji": -0.7838,
+    "form_vs_cji": -0.8191,
+    "curriculum_vs_cji": 0.8735
+  },
+  "panel_interpretation": {
+    "note": "模拟面板相关性只用于内部一致性诊断；与 CJI 高相关不代表外部效度。",
+    "frequency_rater": "以自有词频 zipf 为主要线索",
+    "form_rater": "以音节数、词长、透明度为线索",
+    "curriculum_rater": "以学段带位为线索"
+  },
+  "probes": {
+    "primary": {
+      "n": 225,
+      "in_lexicon": 225,
+      "relevant_preset": "primary_core",
+      "in_relevant_preset": 225,
+      "coverage": 1.0
+    },
+    "junior": {
+      "n": 153,
+      "in_lexicon": 153,
+      "relevant_preset": "junior_core",
+      "in_relevant_preset": 88,
+      "coverage": 0.5752
+    },
+    "senior": {
+      "n": 212,
+      "in_lexicon": 212,
+      "relevant_preset": "senior_core",
+      "in_relevant_preset": 165,
+      "coverage": 0.7783
+    },
+    "senior_advanced": {
+      "n": 231,
+      "in_lexicon": 231,
+      "relevant_preset": "cet6_core",
+      "in_relevant_preset": 127,
+      "coverage": 0.5498
+    }
+  },
+  "presets_n": 11,
+  "honest_boundary": [
+    "不是真人研究，报告中的 synthetic=true 与 human_review=false 必须保留。",
+    "四套探针是原创方向性自检，不能宣称官方课标覆盖率。",
+    "模拟面板使用词库已有特征，存在循环性，不能替代独立外部效标。"
+  ]
+}

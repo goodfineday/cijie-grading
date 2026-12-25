@@ -11,7 +11,7 @@ sense	left.1	left	noun	左边	The library is on the left.	G1
 sense	left.2	left	verb	离开（leave 的过去式）	She left her umbrella on the bus.	G2
 sense	watch.1	watch	verb	观看；注视	We watch the birds from the window.	G1
 sense	watch.2	watch	noun	手表	My watch is five minutes fast.	G2
-sense	play.1	play	verb	玩；参加比赛	They play basketball after school.	G1
+sense	play.1	play	verb	玩；参加比赛	The children play tag in the yard at noon.	G1
 sense	play.2	play	noun	戏剧；剧本	Our class prepared a short play.	G3
 sense	set.1	set	verb	放置；设定	Please set the cups on the table.	G2
 sense	set.2	set	noun	一套；一组	He bought a set of coloured pencils.	G3
@@ -289,19 +289,19 @@ sense	balance.v143	balance	noun	平衡；余额	The rider kept her balance on th
 sense	beat.v143	beat	verb	打败；敲打	Our team managed to beat the visitors by one goal.	G2
 sense	bill.v143	bill	noun	账单；法案	The waiter brought the bill after we finished eating.	G3
 sense	block.v143	block	noun	街区；大块	The library is two blocks away from the station.	G2
-sense	board.v143	board	noun	木板；董事会；登机	The teacher wrote the new words on the board.	G2
+sense	board.v143	board	noun	木板；董事会；登机	The captain pinned a map to the board.	G2
 sense	branch.v143	branch	noun	树枝；分支	A bird sang from the top branch of the tree.	G2
 sense	brush.v143	brush	noun	刷子；画笔	She cleaned the shoes with a small brush.	G2
-sense	button.v143	button	noun	按钮；纽扣	Press the green button to start the machine.	G2
+sense	button.v143	button	noun	按钮；纽扣	The elevator button glowed softly in the dark.	G2
 sense	camp.v143	camp	noun	营地；露营	The class set up a camp beside the lake.	G2
 sense	can.v143	can	noun	罐头；金属罐	He opened a can of beans for lunch.	G2
-sense	captain.v143	captain	noun	船长；队长	The captain led the team onto the field.	G2
+sense	captain.v143	captain	noun	船长；队长	The captain checked the map before the long voyage.	G2
 sense	card.v143	card	noun	卡片；纸牌	She sent a card to her teacher on the last day.	G1
 sense	care.v143	care	noun	照顾；关心	The old dog needs special care during winter.	G2
 sense	carry.v143	carry	verb	携带；运送	The bridge can carry a small truck safely.	G2
 sense	cast.v143	cast	verb	投掷；投射	The tree cast a long shadow across the road.	G3
 sense	cause.v143	cause	verb	引起；导致	Heavy rain can cause small rivers to rise quickly.	G3
-sense	center.v143	center	noun	中心；中央	A fountain stands in the center of the square.	G2
+sense	center.v143	center	noun	中心；中央	The new library stands in the center of town.	G2
 sense	chance.v143	chance	noun	机会；可能性	This is a good chance to practice your English.	G2
 sense	charge.v143	charge	noun	费用；指控；充电	The bike needs a full charge before the trip.	G4
 sense	chest.v143	chest	noun	胸部；箱子	The old sailor kept his maps in a wooden chest.	G3
@@ -375,7 +375,7 @@ sense	grade.v143	grade	noun	年级；等级	The school gives each student a shor
 sense	grain.v143	grain	noun	谷物；颗粒	The farmer stores grain in a dry shed.	G3
 sense	grant.v143	grant	verb	授予；同意	The school granted the club permission to use the hall.	G4
 sense	grass.v143	grass	noun	草；草地	The children played on the soft grass.	G1
-sense	ground.v143	ground	noun	地面；理由	The ground was wet after the night rain.	G2
+sense	ground.v143	ground	noun	地面；理由	The ground stayed dry under the old pine tree.	G2
 sense	group.v143	group	noun	组；群体	Each group chose a different animal to study.	G2
 sense	grow.v143	grow	verb	生长；种植	We grow tomatoes in pots on the balcony.	G2
 sense	guard.v143	guard	noun	警卫；守卫	A guard stood at the entrance to the museum.	G3
@@ -385,7 +385,7 @@ sense	handle.v143	handle	verb	处理；应付	She knows how to handle a busy cla
 sense	hang.v143	hang	verb	悬挂；吊	We hang our coats behind the classroom door.	G2
 sense	harm.v143	harm	noun	伤害；损害	The new rule protects plants from harm.	G3
 sense	hate.v143	hate	verb	讨厌；憎恨	He hates waiting in long lines.	G2
-sense	heat.v143	heat	noun	热；温度	The heat from the stove warmed the kitchen.	G2
+sense	heat.v143	heat	noun	热；温度	The heat from the oven filled the small bakery.	G2
 sense	hit.v143	hit	noun	热门；碰撞	The new song became a hit among students.	G3
 sense	hold.v143	hold	verb	容纳；持有	The new hall can hold three hundred people.	G2
 sense	hole.v143	hole	noun	洞；孔	A small hole in the fence let the rabbit through.	G2
@@ -393,7 +393,7 @@ sense	holiday.v143	holiday	noun	假日；节日	The holiday gave everyone time t
 sense	home.v143	home	noun	家；家乡	The river is a favorite home for many birds.	G2
 sense	hope.v143	hope	noun	希望；期望	The new garden gives the town hope and beauty.	G2
 sense	house.v143	house	verb	容纳；收藏	The museum houses a large collection of maps.	G4
-sense	human.v143	human	noun	人；人类	Every human needs clean water and safe shelter.	G2
+sense	human.v143	human	noun	人；人类	Every human needs kind friends and a safe home.	G2
 sense	hunt.v143	hunt	verb	搜寻；猎取	The children love to hunt for shells on the beach.	G2
 sense	ice.v143	ice	noun	冰；冰镇	The pond turned to ice in late December.	G1
 sense	idea.v143	idea	noun	想法；主意	Her idea made the science project much simpler.	G1
@@ -499,7 +499,7 @@ sense	comfort.v147.51	comfort	noun	舒适；安慰	A warm cup of tea brought her
 sense	command.v147.52	command	noun	命令；指挥	The captain gave the command to lower the sail.	G6
 sense	common.v147.53	common	adj	常见的；共同的	Dandelions are common along this quiet road.	G4
 sense	compare.v147.54	compare	verb	比较；对照	Let us compare the two maps before we choose.	G4
-sense	complete.v147.55	complete	verb	完成；填写	Please complete the form in blue ink.	G4
+sense	complete.v147.55	complete	verb	完成；填写	Please complete the survey before Friday.	G4
 sense	concern.v147.56	concern	noun	担忧；关心	Clean air is a concern for every family.	G6
 sense	condition.v147.57	condition	noun	条件；状况	The old book is still in good condition.	G5
 sense	conduct.v147.58	conduct	verb	进行；引导	The class will conduct a simple water test.	G6
@@ -682,7 +682,7 @@ sense	mine.v147.234	mine	noun	矿；矿山	The old mine is now a quiet visitor s
 sense	minute.v147.235	minute	noun	分钟；片刻	Wait a minute while I find the right key.	G3
 sense	miss.v147.236	miss	verb	错过；想念	We will miss the country air when we go home.	G4
 sense	mistake.v147.237	mistake	noun	错误；失误	A small mistake can be fixed with care.	G3
-sense	mix.v147.238	mix	verb	混合；调制	Mix the flour and water until smooth.	G4
+sense	mix.v147.238	mix	verb	混合；调制	Mix the paint with a little water.	G4
 sense	model.v147.239	model	noun	模型；榜样；型号	The students built a model of the old bridge.	G4
 sense	moment.v147.240	moment	noun	时刻；片刻	For a moment, nobody spoke in the hall.	G4
 sense	mood.v147.241	mood	noun	心情；气氛	The soft music matched the calm mood of the evening.	G4
@@ -746,7 +746,7 @@ sense	praise.v147.298	praise	verb	表扬；赞扬	The teacher will praise carefu
 sense	prefer.v147.299	prefer	verb	更喜欢；宁愿	I prefer tea to coffee in the morning.	G4
 sense	prepare.v147.300	prepare	verb	准备；预备	We need to prepare the room for the guests.	G4
 sense	presence.v147.301	presence	noun	出席；存在	Her calm presence made the meeting easier.	G6
-sense	press.v147.302	press	verb	按；压；紧迫	Press the green button to start the machine.	G4
+sense	press.v147.302	press	verb	按；压；紧迫	Press the stamp firmly onto the envelope.	G4
 sense	pretty.v147.303	pretty	adj	漂亮的；可爱的	A pretty garden surrounds the small cottage.	G3
 sense	prevent.v147.304	prevent	verb	阻止；预防	Washing hands can prevent many common illnesses.	G5
 sense	price.v147.305	price	noun	价格；代价	The price of the notebook includes a small pencil.	G3
@@ -772,7 +772,7 @@ sense	pump.v147.324	pump	noun	泵；抽水机	The old pump still brings water to
 sense	punish.v147.325	punish	verb	惩罚；处罚	The school does not punish small honest mistakes.	G5
 sense	pure.v147.326	pure	adj	纯净的；纯粹的	Mountain streams are often clear and pure.	G5
 sense	purpose.v147.327	purpose	noun	目的；意图	The purpose of the trip was to collect soil samples.	G5
-sense	push.v147.328	push	verb	推；推动	Push the door gently and it will open.	G3
+sense	push.v147.328	push	verb	推；推动	Push the heavy box closer to the wall.	G3
 sense	quality.v147.329	quality	noun	质量；品质	The quality of the paper is important for printing.	G5
 sense	quarter.v147.330	quarter	noun	四分之一；季度；一刻钟	The meeting starts a quarter past nine.	G4
 sense	raise.v147.331	raise	verb	举起；提高；筹集	The class plans to raise money for new books.	G4
@@ -1037,7 +1037,7 @@ sense	want.v147.589	want	verb	想要；需要	I want to borrow a book about anci
 sense	warm.v147.590	warm	verb	使温暖；变暖	The soup will warm you after the cold walk.	G4
 sense	warn.v147.591	warn	verb	警告；提醒	The sign warns travelers about the loose rocks.	G5
 sense	wash.v147.592	wash	verb	洗；冲刷	The waves wash the small shells onto the beach.	G3
-sense	waste.v147.593	waste	verb	浪费；损耗	Do not waste water while brushing your teeth.	G4
+sense	waste.v147.593	waste	verb	浪费；损耗	Do not waste paper on tiny mistakes.	G4
 sense	way.v147.594	way	noun	方法；道路；方式	There is more than one way to solve this problem.	G3
 sense	weak.v147.595	weak	adj	虚弱的；薄弱的	The weak light made reading difficult.	G4
 sense	wealth.v147.596	wealth	noun	财富；丰富	The library is a wealth of local stories and maps.	G6
@@ -1075,8 +1075,8 @@ phrase		go to bed	phrase	上床睡觉	The children go to bed before nine.	G1
 phrase		look after	phrase	照看；照顾	Could you look after my cat this weekend?	G2
 phrase		take care of	phrase	照顾；处理	She takes care of the plants by the window.	G2
 phrase		pick up	phrase	捡起；接（人）	I will pick you up at the station.	G2
-phrase		put on	phrase	穿上；戴上	Put on your coat before you go out.	G1
-phrase		turn off	phrase	关掉（电器、灯）	Please turn off the light when you leave.	G2
+phrase		put on	phrase	穿上；戴上	Put on your boots before walking in the snow.	G1
+phrase		turn off	phrase	关掉（电器、灯）	Remember to turn off the fans after class.	G2
 phrase		turn on	phrase	打开（电器、灯）	Turn on the radio if you like.	G1
 phrase		look for	phrase	寻找	We are looking for a quiet place to read.	G2
 phrase		find out	phrase	查明；发现	Let's find out when the museum closes.	G3

@@ -47,7 +47,7 @@ england\t英格兰\tMy pen friend lives in England.
 forward\t向前\tPlease move forward two steps.
 hey\t嘿\tHey, wait for me at the gate!
 key\t钥匙；关键的\tI keep my house key in a small bag.
-page\t页\tPlease turn to page ten.
+page\t页\tThe story fills every page with lively drawings.
 upon\t在……上；一……就\tThe bird landed upon the fence.
 lower\t较低的；下面的\tThe lower shelf holds the heavy books.
 natural\t自然的\tThe park is full of natural beauty.

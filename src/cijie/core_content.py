@@ -45,7 +45,7 @@ CORE_ENTRIES += [
     {"word": "game", "meaning_zh": "游戏；比赛", "example_original": "We made a word game for the whole class.", "grade_band": "G1"},
     {"word": "play", "meaning_zh": "玩；演奏；比赛", "example_original": "They play chess after dinner on Fridays.", "grade_band": "G1"},
     {"word": "read", "meaning_zh": "读；阅读", "example_original": "I read one short story before bed.", "grade_band": "G1"},
-    {"word": "write", "meaning_zh": "写；书写", "example_original": "Write your name at the top of the page.", "grade_band": "G1"},
+    {"word": "write", "meaning_zh": "写；书写", "example_original": "I write three sentences in my diary each night.", "grade_band": "G1"},
     {"word": "listen", "meaning_zh": "听；倾听", "example_original": "Listen carefully to the second question.", "grade_band": "G1"},
     {"word": "speak", "meaning_zh": "说；讲话", "example_original": "She can speak clearly in front of the class.", "grade_band": "G1"},
     {"word": "walk", "meaning_zh": "走；步行", "example_original": "We walk to the library every Wednesday.", "grade_band": "G1"},
@@ -147,7 +147,7 @@ CORE_ENTRIES += [
     {"word": "open", "meaning_zh": "打开；开放的", "example_original": "Please open the window for some fresh air.", "grade_band": "G1"},
     {"word": "close", "meaning_zh": "关闭；接近的", "example_original": "Close the book and look at the board.", "grade_band": "G1"},
     {"word": "give", "meaning_zh": "给；提供", "example_original": "Give me a minute to find the key.", "grade_band": "G1"},
-    {"word": "take", "meaning_zh": "拿；带走；乘坐", "example_original": "Take an umbrella in case it rains.", "grade_band": "G1"},
+    {"word": "take", "meaning_zh": "拿；带走；乘坐", "example_original": "Please take this box to the reading room.", "grade_band": "G1"},
     {"word": "make", "meaning_zh": "制作；使成为", "example_original": "We make fresh juice every Sunday.", "grade_band": "G1"},
     {"word": "find", "meaning_zh": "找到；发现", "example_original": "I hope we find the missing glove.", "grade_band": "G1"},
     {"word": "think", "meaning_zh": "想；认为", "example_original": "I think the blue one looks better.", "grade_band": "G1"},
@@ -254,6 +254,7 @@ from .core_content_v144 import ENTRIES as CORE_V144_ENTRIES
 from .core_content_v145 import ENTRIES as CORE_V145_ENTRIES
 from .core_content_v146 import ENTRIES as CORE_V146_ENTRIES
 from .core_content_v147 import ENTRIES as CORE_V147_ENTRIES
+from .core_content_v148 import CORE_V148_ENTRIES
 
 _existing_words = {e["word"] for e in CORE_ENTRIES}
 for _w, _meaning, _example in list(G1_ENTRIES) + list(G1_PLUS_ENTRIES) + list(G1_V118_ENTRIES) + list(CORE_V118_ENTRIES):
@@ -480,6 +481,12 @@ for _entry in CORE_V146_ENTRIES:
 
 
 for _entry in CORE_V147_ENTRIES:
+    _w = str(_entry.get("word", "")).strip().lower()
+    if _w and _w not in _existing_words:
+        CORE_ENTRIES.append(dict(_entry))
+        _existing_words.add(_w)
+
+for _entry in CORE_V148_ENTRIES:
     _w = str(_entry.get("word", "")).strip().lower()
     if _w and _w not in _existing_words:
         CORE_ENTRIES.append(dict(_entry))

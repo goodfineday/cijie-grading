@@ -16,11 +16,11 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV44(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.47.0")
+        self.assertEqual(__version__, "1.48.0")
 
     def test_core_content_v143(self):
-        self.assertEqual(len(CORE_ENTRIES), 12057)
-        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 12057)
+        self.assertEqual(len(CORE_ENTRIES), 12507)
+        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 12507)
 
     def test_senses_phrases_v143(self):
         self.assertEqual(len(SENSE_ENTRIES), 1071)
@@ -37,9 +37,9 @@ class TestV44(unittest.TestCase):
 
     def test_high_frequency_core_and_topics(self):
         health = json.loads(
-            (ROOT / "reports" / "v1.18" / "project_health_v147.json").read_text(encoding="utf-8")
+            (ROOT / "reports" / "v1.18" / "project_health_v148.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(health["version"], "1.47.0")
+        self.assertEqual(health["version"], "1.48.0")
         self.assertEqual(health["core_content"]["high_frequency_core_coverage"]["G6"], 1.0)
         self.assertEqual(health["core_content"]["high_frequency_core_coverage"]["G7"], 1.0)
         self.assertEqual(health["senses_phrases"]["n_entries"], 2365)
@@ -47,15 +47,15 @@ class TestV44(unittest.TestCase):
         self.assertEqual(health["topics"]["n_words"], 6333)
 
     def test_data_contract_v143(self):
-        out = ROOT / "dist_data" / "cijie-1.47.0"
+        out = ROOT / "dist_data" / "cijie-1.48.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.47.0")
+        self.assertEqual(manifest["lexicon_version"], "1.48.0")
         self.assertEqual(
             manifest["counts"],
             {
                 "lexicon": 15753,
                 "lexicon_clean": 15753,
-                "core_content": 12057,
+                "core_content": 12507,
                 "senses_phrases": 2365,
                 "word_topics": 6595,
                 "words_tagged": 6333,

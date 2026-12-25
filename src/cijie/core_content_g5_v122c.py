@@ -194,7 +194,7 @@ swallow\t吞下；燕子\tA swallow flew over the river.
 uncommon\t不常见的\tSnow is uncommon here.
 underway\t在进行中\tPreparations are already underway.
 autonomy\t自主\tThe club has more autonomy now.
-coral\t珊瑚\tThe coral reef is full of fish.
+coral\t珊瑚\tBright coral grows along the warm, shallow coast.
 dentist\t牙医\tThe dentist checked my teeth.
 fragile\t易碎的\tThe glass cup is fragile.
 fulfill\t履行\tShe worked to fulfill her dream.

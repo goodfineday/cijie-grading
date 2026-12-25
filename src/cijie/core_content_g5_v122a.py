@@ -99,7 +99,7 @@ mortgage\t抵押贷款\tThey applied for a small mortgage.
 reduction\t减少\tThe shop announced a price reduction.
 visible\t看得见的\tA tower is visible from here.
 amendment\t修正\tThe club passed an amendment.
-arrive\t到达\tThe train will arrive soon.
+arrive\t到达\tThe hikers will arrive at the camp before dusk.
 commonly\t通常\tThis plant commonly grows here.
 occasion\t场合\tWear a tie for the occasion.
 passenger\t乘客\tThe passenger found her seat.

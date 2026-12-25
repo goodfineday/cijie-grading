@@ -33,7 +33,7 @@ ball	球	The ball bounced off the garden wall.	G1
 game	游戏；比赛	We made a word game for the whole class.	G1
 play	玩；演奏；比赛	They play chess after dinner on Fridays.	G1
 read	读；阅读	I read one short story before bed.	G1
-write	写；书写	Write your name at the top of the page.	G1
+write	写；书写	I write three sentences in my diary each night.	G1
 listen	听；倾听	Listen carefully to the second question.	G1
 speak	说；讲话	She can speak clearly in front of the class.	G1
 walk	走；步行	We walk to the library every Wednesday.	G1
@@ -129,7 +129,7 @@ answer	回答；答案	Write your answer in a full sentence.	G3
 open	打开；开放的	Please open the window for some fresh air.	G1
 close	关闭；接近的	Close the book and look at the board.	G1
 give	给；提供	Give me a minute to find the key.	G1
-take	拿；带走；乘坐	Take an umbrella in case it rains.	G1
+take	拿；带走；乘坐	Please take this box to the reading room.	G1
 make	制作；使成为	We make fresh juice every Sunday.	G1
 find	找到；发现	I hope we find the missing glove.	G1
 think	想；认为	I think the blue one looks better.	G1
@@ -1551,7 +1551,7 @@ england	英格兰	My pen friend lives in England.	G3
 forward	向前	Please move forward two steps.	G3
 hey	嘿	Hey, wait for me at the gate!	G4
 key	钥匙；关键的	I keep my house key in a small bag.	G3
-page	页	Please turn to page ten.	G3
+page	页	The story fills every page with lively drawings.	G3
 upon	在……上；一……就	The bird landed upon the fence.	G3
 lower	较低的；下面的	The lower shelf holds the heavy books.	G3
 natural	自然的	The park is full of natural beauty.	G3
@@ -4461,7 +4461,7 @@ truce	停战	The two sides agreed to a truce.	G4
 unfit	不合适的；不健康的	The old sofa is unfit for use.	G4
 uphold	维护	Judges uphold the law.	G5
 weir	堰	A low weir crosses the river.	G4
-aloud	大声地	Read the passage aloud.	G3
+aloud	大声地	She reads the poem aloud to her younger brother.	G3
 benign	温和的；良性的	The doctor said the growth is benign.	G5
 bleach	漂白剂	Bleach can remove color.	G6
 boast	吹嘘	He likes to boast about his team.	G5
@@ -4992,7 +4992,7 @@ mortgage	抵押贷款	They applied for a small mortgage.	G5
 reduction	减少	The shop announced a price reduction.	G7
 visible	看得见的	A tower is visible from here.	G5
 amendment	修正	The club passed an amendment.	G6
-arrive	到达	The train will arrive soon.	G5
+arrive	到达	The hikers will arrive at the camp before dusk.	G5
 commonly	通常	This plant commonly grows here.	G6
 occasion	场合	Wear a tie for the occasion.	G5
 passenger	乘客	The passenger found her seat.	G6
@@ -5487,7 +5487,7 @@ swallow	吞下；燕子	A swallow flew over the river.	G4
 uncommon	不常见的	Snow is uncommon here.	G5
 underway	在进行中	Preparations are already underway.	G7
 autonomy	自主	The club has more autonomy now.	G7
-coral	珊瑚	The coral reef is full of fish.	G4
+coral	珊瑚	Bright coral grows along the warm, shallow coast.	G4
 dentist	牙医	The dentist checked my teeth.	G6
 fragile	易碎的	The glass cup is fragile.	G5
 fulfill	履行	She worked to fulfill her dream.	G6
@@ -12056,3 +12056,453 @@ allocate	分配；拨出	The school will allocate more time to reading this term
 conserve	保护；节约	We should conserve water during the dry summer.	G6
 consolidate	巩固；合并	The students consolidate their notes before the test.	G7
 converge	汇聚；集中	Several small paths converge at the old gate.	G6
+anomaly	异常现象；反常的事物	The sudden drop in scores remained an anomaly for the whole term.	G6
+certify	证明；颁发证书	A qualified inspector must certify the building before opening.	G6
+demolish	拆除；推翻	Workers will demolish the old shed behind the library.	G6
+obstruct	阻挡；妨碍	Fallen branches obstruct the narrow path after a storm.	G6
+outlive	比……活得久；沿用得更久	Many old songs outlive the bands that first performed them.	G6
+surmount	克服；越过	The team worked together to surmount every technical problem.	G6
+agitate	使不安；搅动	The constant noise began to agitate the young patients.	G6
+entrust	委托；托付	We can entrust the spare keys to our next-door neighbor.	G6
+imprison	监禁；束缚	The thick walls seemed to imprison the sound inside the hall.	G6
+validity	有效性；合法性	Several teachers questioned the validity of the online survey.	G6
+glossary	词汇表；术语表	The glossary at the back explains each technical term clearly.	G6
+radiator	散热器；暖气片	A warm radiator keeps the small classroom comfortable in winter.	G6
+revisit	重访；重新考虑	We should revisit this plan after reviewing the new data.	G6
+shipment	装运；货物	The latest shipment of books arrived before the spring fair.	G6
+firstly	首先；第一	Firstly, check the address before sealing the envelope.	G6
+outweigh	超过；比……更重要	The long-term benefits outweigh the short-term cost of repair.	G6
+pervade	弥漫；遍及	The smell of fresh bread began to pervade the street.	G6
+bribery	贿赂；行贿	Strict rules against bribery protect fair competition in business.	G6
+comprise	包含；由……组成	The museum group will comprise six local history experts.	G6
+magnify	放大；夸大	A simple lens can magnify tiny letters on the map.	G6
+preclude	排除；阻止	Heavy rain may preclude an outdoor ceremony this afternoon.	G6
+thicken	变浓；变厚	Stir the soup slowly and let it thicken over low heat.	G6
+disprove	反驳；证明有误	One careful experiment can disprove a popular guess.	G6
+encircle	环绕；包围	A low stone wall will encircle the new garden pond.	G6
+estuary	河口；入海口	Birds gather at the estuary where the river meets the sea.	G6
+altruism	利他主义；无私	Her quiet altruism inspired many students to join the cleanup.	G6
+rectify	纠正；矫正	Please rectify the spelling errors before handing in the report.	G6
+smuggle	走私；偷偷携带	Customs officers stopped a traveler trying to smuggle rare seeds.	G6
+simulate	模拟；假装	The software can simulate a flood along the river valley.	G6
+hesitant	犹豫的；踌躇的	The hesitant speaker paused before answering the final question.	G6
+legible	清晰易读的	Use dark ink so that your address remains legible.	G6
+traction	牵引力；附着力	New tires give the bus better traction on wet roads.	G6
+endorse	赞成；背书	Local doctors endorse the plan to add school bike lanes.	G6
+degrade	使降级；使退化	Strong sunlight can slowly degrade the color of old posters.	G6
+displace	取代；使离开家园	The rising river may displace families from the low fields.	G6
+flatten	使平坦；压倒	A heavy roller can flatten the soil before planting grass.	G6
+perplex	使困惑；使为难	The unusual symbols continued to perplex the visiting researchers.	G6
+adhesive	粘合剂；有粘性的	A strong adhesive keeps the loose tile in place.	G6
+crumple	揉皱；压垮	Do not crumple the receipt before checking the total.	G6
+entitle	赋予权利；给……题名	This membership card will entitle you to borrow extra books.	G6
+radiate	辐射；散发	Warm stones radiate heat long after the sun goes down.	G6
+emigrate	移居国外	Some young workers emigrate to find better training opportunities.	G6
+imperil	危及；使陷入危险	Careless dumping can imperil fish in the nearby stream.	G6
+nominate	提名；任命	The class will nominate two students for the library award.	G6
+subtract	减去；扣除	Subtract the delivery fee from the total before paying.	G6
+deviate	偏离；违背	The pilot refused to deviate from the approved flight path.	G6
+broaden	拓宽；扩大	Reading travel essays can broaden a student's view of the world.	G6
+condone	宽恕；容忍	The coach will not condone late arrivals without a good reason.	G6
+depress	使沮丧；压下	Grey skies and steady rain often depress the mood of commuters.	G6
+organise	组织；整理	Volunteers will organise the donated books by reading level.	G6
+straddle	跨坐；横跨	A narrow bridge will straddle the creek near the campsite.	G6
+concoct	编造；调制	The children love to concoct fruit drinks for the summer fair.	G6
+misjudge	误判；判断错误	Drivers often misjudge the distance needed to stop on ice.	G6
+plummet	暴跌；急速下落	Temperatures can plummet overnight in the open desert.	G6
+perspire	出汗；流汗	Hikers perspire heavily when climbing steep hills in summer.	G6
+unearth	发掘；找出	Archaeologists unearth old coins beside the ancient well.	G6
+implant	植入；灌输	Doctors can implant a tiny sensor to monitor heart rhythm.	G6
+overload	使超载；使负担过重	Too many deadlines can overload even the most patient student.	G6
+curtail	削减；缩短	The city may curtail water use during the dry season.	G6
+heighten	提高；加剧	Bright stage lights heighten the drama of the final scene.	G6
+besiege	围攻；围住	Reporters besiege the gate after the team wins the cup.	G6
+compute	计算；估算	The lab computers compute the results in less than a minute.	G6
+diverge	分叉；分歧	The two trails diverge near the wooden bridge.	G6
+strangle	扼制；勒住	Thick weeds can strangle young plants in a crowded garden.	G6
+enslaved	被奴役的；受制于……的	The captured workers were enslaved for many difficult years.	G6
+finality	终结性；最终性质	The judge spoke with a quiet finality that silenced the room.	G6
+fatally	致命地；严重地	The plan was fatally weakened by a lack of clear funding.	G6
+fanatic	狂热者；入迷的人	As a chess fanatic, he studies openings every evening.	G6
+cynic	愤世嫉俗者；怀疑者	Even a cynic had to admit that the rescue plan worked.	G6
+nightgown	睡袍；睡衣	She packed a soft nightgown for the overnight train.	G6
+pillage	掠夺；洗劫	Invaders would pillage villages and then retreat to the hills.	G6
+cyclic	循环的；周期的	Migrating birds follow a cyclic pattern across the seasons.	G6
+laudable	值得赞美的；可嘉的	The students' effort to repair the trail was truly laudable.	G6
+quagmire	沼泽；困境	The truck sank into a quagmire beside the unfinished road.	G6
+ravage	毁坏；严重破坏	Storms can ravage coastal villages within a single night.	G6
+swindle	诈骗；骗取	Online sellers who swindle buyers face strict platform bans.	G6
+brusque	唐突的；粗鲁的	His brusque reply surprised the visitors at the front desk.	G6
+cupidity	贪欲；贪婪	Cupidity drove the clerk to approve the dishonest contract.	G6
+infusion	注入；浸泡液	The fresh infusion of local art drew many new visitors.	G6
+inshore	近岸的；向岸的	Fishing boats stayed inshore because of the strong wind.	G6
+inured	习惯的；适应的	Long-distance runners soon become inured to cold morning air.	G6
+kingship	王权；国王身份	The old chronicle describes the ceremonies around kingship.	G6
+openness	开放；坦诚	The mayor praised the openness of the public budget meeting.	G6
+portend	预示；预告	Dark clouds portend a heavy rain before the evening match.	G6
+archery	射箭；射箭运动	Archery requires steady hands, calm breathing, and patient practice.	G6
+etching	蚀刻版画；蚀刻术	An etching of the harbor hangs beside the museum entrance.	G6
+fruition	实现；成果	Years of planning finally brought the garden plan to fruition.	G6
+insipid	乏味的；淡而无味的	The soup tasted insipid until we added a little salt.	G6
+dwindle	减少；缩小	Food supplies dwindle quickly when the road stays closed.	G6
+defray	支付；承担费用	The school concert will help defray the cost of new instruments.	G6
+expound	详述；解释	The professor will expound on the topic in tomorrow's lecture.	G6
+idyllic	田园诗般的；宁静美好的	They spent an idyllic afternoon beside the quiet lake.	G6
+metrical	格律的；计量的	The poet kept a strict metrical pattern in every stanza.	G6
+thinness	稀薄；瘦削；单薄	The thinness of the paper made the print hard to read.	G6
+unsound	不可靠的；不稳固的	The bridge closed because its wooden supports were unsound.	G6
+ascetic	禁欲的；简朴的	The painter led an ascetic life in a small studio.	G6
+baleful	有害的；恶意的	The report warned about the baleful effects of polluted runoff.	G6
+contrite	悔悟的；懊悔的	The contrite student offered a sincere apology to the class.	G6
+disquiet	不安；忧虑	The strange delay caused some disquiet among the passengers.	G6
+dumpling	饺子；团子	Grandma folded each dumpling with a neat twist.	G6
+harbinger	预兆；先兆	The first swallows are a welcome harbinger of spring.	G6
+incisive	敏锐的；切中要害的	Her incisive questions forced the committee to revisit its assumptions.	G6
+instill	灌输；逐渐注入	Good coaches instill confidence through steady, patient practice.	G6
+alchemy	炼金术；魔力般的转变	Ancient alchemy mixed careful experiments with imaginative stories.	G6
+creditor	债权人；债主	The creditor agreed to wait until the shop reopened.	G6
+paragon	典范；完美榜样	The young engineer became a paragon of careful teamwork.	G6
+plural	复数的；多样的	Students often forget the plural ending when they write quickly.	G6
+filament	细丝；灯丝	A thin filament of glass glowed inside the old bulb.	G6
+glib	油嘴滑舌的；肤浅的	A glib answer cannot replace careful evidence in a debate.	G6
+heinous	极恶的；令人发指的	The court treated the fraud as a heinous breach of trust.	G6
+marital	婚姻的	The survey asked about marital status but kept names private.	G6
+monastic	修道院的；僧侣的	The monastic library preserves hundreds of hand-copied volumes.	G6
+panacea	万灵药；万能方案	Technology alone is no panacea for poor teaching habits.	G6
+requiem	安魂曲；挽歌	The choir sang a quiet requiem for the village founder.	G6
+assuage	缓和；减轻	A clear timeline helped assuage the parents' worries.	G6
+capsize	倾覆；使翻船	A sudden gust can capsize a small sailboat.	G6
+detract	减损；贬低	A few typos may detract from the report's overall quality.	G6
+eulogy	悼词；颂词	His warm eulogy recalled the teacher's patience and humor.	G6
+laconic	简洁的；话少的	The laconic captain explained the route in three sentences.	G6
+pianist	钢琴演奏者；钢琴家	The young pianist practiced the difficult passage until dusk.	G6
+polluted	受污染的	Volunteers collected plastic along the polluted riverbank.	G6
+stowaway	偷渡者；偷乘者	Crew members discovered a stowaway hiding below deck.	G6
+tangent	切线；话题岔开	The speaker went off on a tangent about ancient maps.	G6
+defunct	不再存在的；停办的	A defunct railway now serves as a walking path.	G6
+lyrical	抒情的；富有诗意的	The film captures the lyrical beauty of autumn fields.	G6
+miserly	吝啬的；小气的	The miserly landlord refused to fix the leaking tap.	G6
+starling	椋鸟	A starling perched on the roof and mimicked a whistle.	G6
+terse	简短的；生硬的	The manager sent a terse note asking for the missing file.	G6
+abysmal	糟透的；极差的	The team's first presentation was abysmal, but they improved.	G6
+apprise	告知；通知	Please apprise the office of any change in your address.	G6
+bearable	可忍受的；能承受的	A light breeze made the summer heat more bearable.	G6
+breakage	破损；破损物	The shop covers breakage during careful delivery and setup.	G6
+defraud	诈骗；骗取	Scammers defraud readers with fake prize notices.	G6
+envelop	包住；笼罩	Evening mist began to envelop the quiet harbor.	G6
+linguist	语言学家；通晓多种语言的人	The linguist recorded local proverbs before they disappeared.	G6
+bequeath	遗赠；留下	She chose to bequeath her rare maps to the town archive.	G6
+casualty	伤亡人员；受害者	The storm caused one casualty and damaged several roofs.	G6
+postmark	邮戳	The postmark shows the letter was mailed in May.	G6
+pigment	颜料；色素	Ancient painters mixed pigment with oil and crushed stone.	G6
+seedling	幼苗	Each student planted a seedling beside the classroom window.	G6
+causal	因果的；构成原因的	The study found no causal link between the two events.	G6
+choppy	波浪起伏的；不连贯的	Fishing boats returned early because the water looked choppy.	G6
+esoteric	深奥的；小众的	The lecture felt esoteric until the teacher added a simple example.	G6
+luminary	杰出人物；发光体	The science luminary answered questions from local students.	G6
+numbness	麻木；冷淡	Cold wind left a strange numbness in his fingers.	G6
+tasteful	有品味的；雅致的	The hallway feels calm and tasteful after the redesign.	G6
+washable	可水洗的	The art room uses washable paint for young learners.	G6
+workable	可行的；可操作的	The committee proposed a workable plan for weekend bus service.	G6
+entirety	全部；整体	We read the agreement in its entirety before signing.	G6
+straggle	散乱地走；零落分布	A few late walkers straggle back along the trail.	G6
+ingredient	原料；成分；要素	Fresh ginger is the key ingredient in this simple soup.	G7
+biologist	生物学家	The biologist recorded frog calls along the wetland at dusk.	G7
+implication	含义；影响；牵连	The new timetable has an obvious implication for after-school clubs.	G7
+evaporate	蒸发；消失	Shallow puddles evaporate quickly under a strong summer sun.	G7
+enumerate	列举；逐一说明	Please enumerate the steps clearly in your lab report.	G7
+originate	起源；发源	Many folk songs originate in small farming villages.	G7
+perpetuate	延续；使长久	Careless rumors can perpetuate misunderstanding between two communities.	G7
+eradicate	根除；消灭	Health workers hope to eradicate the disease within ten years.	G7
+embarrass	使尴尬；使窘迫	A sudden silence can embarrass even a confident speaker.	G7
+detrimental	有害的；不利的	Too much screen time is detrimental to quality sleep.	G7
+tenacious	顽强的；坚持不懈的	The tenacious team refused to quit after the first failure.	G7
+unreliable	不可靠的；不可信的	The old bridge becomes unreliable during heavy spring floods.	G7
+deprivation	剥夺；匮乏	Sleep deprivation makes it harder to concentrate in morning classes.	G7
+dissipate	消散；驱散	Morning fog will dissipate as soon as the sun rises.	G7
+retention	保留；记忆力	Regular review improves vocabulary retention over several weeks.	G7
+disapprove	不赞成；反对	Several residents disapprove of cutting down the old trees.	G7
+reconstruct	重建；重现	Historians reconstruct the old market from letters and maps.	G7
+retaliate	报复；反击	The team did not retaliate after a rough challenge.	G7
+congregate	聚集；集合	Students congregate near the fountain after the last bell.	G7
+distraught	心烦意乱的；极其苦恼的	The distraught traveler searched everywhere for the missing ticket.	G7
+competence	能力；胜任	The training program builds competence in practical first aid.	G7
+diffusion	扩散；传播	The diffusion of new tools changed how local farmers plan crops.	G7
+geologist	地质学家	A geologist explained how the river carved the canyon.	G7
+impractical	不切实际的；不实用的	Building a library on that narrow lot seems impractical.	G7
+persecute	迫害；骚扰	Historical records show how rulers persecute peaceful writers.	G7
+rigorously	严格地；严密地	Each sample was rigorously checked before the results were published.	G7
+adaptable	适应性强的；可调整的	An adaptable schedule helps working adults attend evening classes.	G7
+antithesis	对立面；对照	Careful listening is the antithesis of hasty judgment.	G7
+disparity	差距；不平等	The report describes a wide disparity in library access across towns.	G7
+indisputable	不可否认的；毫无疑问的	It is indisputable that clean water supports public health.	G7
+ubiquitous	无处不在的；普遍存在的	Foldable shopping bags have become ubiquitous in local markets.	G7
+adherence	遵守；坚持	Strict adherence to safety rules prevents many lab accidents.	G7
+applicant	申请人	Each applicant must submit a short writing sample.	G7
+camouflage	伪装；保护色	The insect uses camouflage to blend into green leaves.	G7
+congested	拥挤的；堵塞的	The congested road near the market slows every morning bus.	G7
+constituent	组成部分；选民	Water is a key constituent of every living cell.	G7
+distortion	扭曲；失真	The curved mirror caused a mild distortion of the reflection.	G7
+veterinarian	兽医	The veterinarian examined the rescued kitten with great care.	G7
+fascinate	使着迷；深深吸引	Ancient star maps fascinate both historians and young astronomers.	G7
+millennium	一千年；千年期	The old gate has stood for more than a millennium.	G7
+paraphrase	转述；意译	Try to paraphrase the main idea in your own words.	G7
+provocative	挑衅的；引发思考的	The professor raised a provocative question about urban growth.	G7
+affluence	富裕；富足	Rising affluence brought more cars and fewer quiet streets.	G7
+archipelago	群岛	Ferries connect the small towns across the archipelago.	G7
+computation	计算；计算结果	A simple computation revealed that the budget was short.	G7
+consulate	领事馆	The consulate issued new travel papers within two days.	G7
+handshake	握手	A firm handshake marked the start of the partnership.	G7
+transcript	文字稿；成绩单	The radio station posted a full transcript of the interview.	G7
+vindicate	证明无罪；证实	New evidence helped vindicate the driver after the review.	G7
+articulation	表达；清晰发音；关节	Clear articulation helps new speakers feel more confident.	G7
+cumulative	累积的；渐增的	The cumulative effect of small savings surprised the family.	G7
+dominance	支配地位；优势	The team's dominance in the second half decided the match.	G7
+propaganda	宣传；宣传手法	Students learned to spot propaganda in old newspaper posters.	G7
+austerity	紧缩；朴素	The library's austerity plan reduced new purchases for a year.	G7
+appliance	家用电器；器具	Each kitchen appliance comes with a simple repair guide.	G7
+contestant	参赛者；竞争者	Every contestant received a certificate after the speech event.	G7
+drugstore	药店；药房	The corner drugstore also sells bandages and writing pens.	G7
+frustrate	使沮丧；挫败	Repeated errors can frustrate beginners who are learning to code.	G7
+humiliate	羞辱；使丢脸	A good teacher must never humiliate a student for asking questions.	G7
+influenza	流感	The clinic offers free influenza shots every autumn.	G7
+necessitate	使成为必要；需要	Heavy snow may necessitate closing the mountain road.	G7
+pessimism	悲观；悲观主义	Her deep pessimism softened after the project finally succeeded.	G7
+segregation	隔离；分离	The museum exhibit explains how segregation shaped local schools.	G7
+auditorium	礼堂；观众席	The school auditorium filled quickly before the music night.	G7
+authenticity	真实性；可靠性	Experts checked the authenticity of the donated letters.	G7
+causation	因果关系；引起	The article warns against confusing correlation with causation.	G7
+assertive	自信的；坚定表达的	An assertive speaker states a view without attacking others.	G7
+barbarism	野蛮；粗野行为	The novel shows how harsh rule can push polite society toward barbarism.	G7
+contiguous	相邻的；接连的	Two contiguous plots were joined to make a school garden.	G7
+credulous	轻信的；易受骗的	A credulous reader may believe every claim without evidence.	G7
+denunciation	谴责；公开指责	The mayor's denunciation of the illegal dump drew wide support.	G7
+distracting	令人分心的；扰人的	A distracting notification popped up during the online exam.	G7
+downstream	下游的；在下游	Wastewater can damage downstream farms if it is untreated.	G7
+entanglement	纠葛；纠缠	The contract created a costly entanglement between the two firms.	G7
+inflexible	不灵活的；僵化的	An inflexible rule may punish students for honest mistakes.	G7
+intolerant	不宽容的；难以忍受的	A healthy community should not be intolerant of different opinions.	G7
+overcrowded	过度拥挤的	The overcrowded ferry left port ten minutes late.	G7
+playfulness	活泼；爱玩的天性	The playful puppy's playfulness brought laughter to the yard.	G7
+silhouette	轮廓；剪影	The mountain silhouette stood sharp against the orange sky.	G7
+anthology	选集；文集	The class published an anthology of short hometown stories.	G7
+dissimilar	不相似的；不同的	The twins have dissimilar tastes in music and books.	G7
+expansive	广阔的；广泛的	From the hill we saw an expansive plain of golden wheat.	G7
+fanatical	狂热的；入迷的	Fanatical fans arrived hours before the stadium gates opened.	G7
+generality	概括；一般性	The theory is useful, but its generality remains untested.	G7
+impervious	不受影响的；不透的	The new roof is impervious to heavy rain and strong wind.	G7
+marketplace	市场；交易场所	Small workshops sell handmade baskets at the weekend marketplace.	G7
+sardonic	讽刺的；冷笑的	His sardonic comment made the whole meeting room laugh.	G7
+adaptability	适应性；应变能力	Adaptability matters when a team faces unexpected changes.	G7
+avoidance	回避；避免	Repeated avoidance of hard tasks can weaken confidence.	G7
+barrister	出庭律师	The barrister explained the witness's duty in simple language.	G7
+circuitous	迂回的；绕圈的	A circuitous route around the lake kept our shoes dry.	G7
+embryonic	萌芽的；初期的	The plan is still embryonic and needs much testing.	G7
+honeycomb	蜂巢；蜂窝状结构	The honeycomb structure keeps the panel light yet strong.	G7
+illogical	不合逻辑的；不合理的	It seems illogical to lock the door and leave the window open.	G7
+loquacious	健谈的；话多的	The loquacious guide shared a story at every corner.	G7
+navigable	可通航的；可航行的	The river becomes navigable after the spring melt.	G7
+undercurrent	暗流；潜在情绪	An undercurrent of excitement ran through the waiting crowd.	G7
+consecrate	奉献；使神圣	The community chose to consecrate the old chapel as a gallery.	G7
+discolored	变色的；褪色的	The discolored walls were repainted during the summer break.	G7
+edification	启迪；教化	The little museum was built for the edification of young readers.	G7
+estrangement	疏远；隔阂	A long estrangement ended when the cousins met at the reunion.	G7
+genealogy	家谱；谱系学	She traced her family genealogy through old village records.	G7
+immutable	不可改变的；永恒的	The laws of physics treat the speed of light as immutable.	G7
+neglectful	疏忽的；漫不经心的	A neglectful owner left the garden without water for weeks.	G7
+nonchalant	漫不经心的；若无其事的	He gave a nonchalant shrug before answering the question.	G7
+patronize	光顾；以高人一等的态度对待	Local families patronize the bookstore on Saturday mornings.	G7
+pursuance	追求；执行	In pursuance of the new policy, fees were reduced for students.	G7
+changeable	易变的；多变的	Spring weather is changeable, so bring a light jacket.	G7
+collegiate	大学的；学院的	The collegiate debate drew teams from twelve different cities.	G7
+immersion	沉浸；浸泡	A month of full immersion helped him speak more naturally.	G7
+inattentive	不注意的；漫不经心的	The inattentive driver missed the turn into the station.	G7
+periwinkle	长春花；长春花色	A patch of periwinkle bloomed beside the garden gate.	G7
+quixotic	不切实际的；堂吉诃德式的	His quixotic plan to map every tree amused the council.	G7
+refutation	反驳；驳斥	The essay offers a careful refutation of the popular myth.	G7
+sacredness	神圣；庄严	The quiet ceremony honored the sacredness of the old forest.	G7
+unfeigned	真诚的；不假装的	Her unfeigned delight made the surprise party unforgettable.	G7
+acquiesce	默许；勉强同意	The committee refused to acquiesce in the unfair budget cut.	G7
+brainless	愚蠢的；没头脑的	A brainless prank delayed the whole morning routine.	G7
+clumsiness	笨拙；不灵巧	His early clumsiness on skates soon gave way to confidence.	G7
+conservatism	保守主义；守旧	The design reflects the conservatism of nineteenth-century banks.	G7
+cranberry	蔓越莓；小红莓	Dried cranberry adds a sharp, sweet taste to the salad.	G7
+gregarious	合群的；爱交际的	The gregarious student organized a study group in her dormitory.	G7
+hippopotamus	河马	A hippopotamus rested in the shallow water at noon.	G7
+interlude	插曲；幕间	A short musical interlude gave the actors time to change scenes.	G7
+materialism	物质主义；唯物论	The lecture compared consumer materialism with simpler ways of living.	G7
+melodramatic	夸张的；情节剧般的	His melodramatic sigh made the tiny delay sound like disaster.	G7
+microscopic	微观的；极小的	Microscopic organisms drift in every drop of pond water.	G7
+perversity	反常；乖戾	Some critics viewed the empty red room as pure perversity.	G7
+soliloquy	独白	The actor practiced the final soliloquy in a quiet room.	G7
+soundness	健全；稳固；合理性	Engineers checked the soundness of the bridge before reopening it.	G7
+sulphuric	硫酸的；含硫的	The old factory stored sulphuric acid in steel containers.	G7
+summarily	立即地；草率地；概括地	The referee summarily stopped the game when lightning appeared.	G7
+toothless	无牙的；无效的	A toothless rule cannot stop noisy trucks at midnight.	G7
+transitory	短暂的；转瞬即逝的	The fame of the summer hit proved transitory.	G7
+allowable	允许的；可容许的	The coach explained the allowable luggage size before the flight.	G7
+collapsible	可折叠的；可拆卸的	A collapsible table fits neatly behind the classroom door.	G7
+dumbfounded	目瞪口呆的；惊呆的	We were dumbfounded when the tiny startup won the national prize.	G7
+equatorial	赤道的；赤道附近的	Equatorial forests receive rain throughout most of the year.	G7
+espionage	间谍活动；谍报	The museum told the story of wartime espionage through letters.	G7
+extraneous	无关的；外加的	Remove extraneous details so the main argument remains clear.	G7
+graciousness	亲切；礼貌；优雅	The host welcomed every guest with genuine graciousness.	G7
+nonsensical	荒谬的；无意义的	The broken sign displayed a nonsensical string of letters.	G7
+ostentatious	炫耀的；铺张的	The ostentatious lobby felt far too grand for a small clinic.	G7
+overhearing	偶然听到；无意中听到	Overhearing the conversation, she realized the bus had changed.	G7
+precariously	危险地；不稳固地	The heavy frame hung precariously above the doorway.	G7
+sanctions	制裁；处罚措施	Trade sanctions forced the company to redesign its supply chain.	G7
+sisterhood	姐妹情谊；女性团体	The reading club became a quiet sisterhood among the neighbors.	G7
+spendthrift	挥霍者；乱花钱的人	A spendthrift may regret purchases long before the bills arrive.	G7
+tastefully	有品味地；雅致地	The small hall was tastefully decorated with paper lanterns.	G7
+uninterested	不感兴趣的；漠不关心的	He seemed uninterested until the discussion turned to rockets.	G7
+unrestricted	不受限制的；开放的	The archive offers unrestricted access to public maps.	G7
+elaboration	详述；细化；阐述	The proposal needs further elaboration before the final vote.	G7
+empowered	被赋权的；有能力的	Empowered by new training, the volunteers led their own workshops.	G7
+hermitage	隐居处；僻静住所	The hermitage stood alone at the edge of the pine forest.	G7
+musically	在音乐方面；悦耳地	The short film is musically rich despite its simple plot.	G7
+partisan	党派的；偏袒的；游击队员	The history lecture avoided a partisan reading of the election.	G7
+perfidious	背信弃义的；不忠的	The play turns on a perfidious friend who sells the secret.	G7
+spirituality	精神性；灵性	The poem explores spirituality through images of light and water.	G7
+tasteless	无味的；缺乏品味的	The soup was tasteless because the cook forgot the herbs.	G7
+ulterior	隐藏的；别有用心的	We suspected an ulterior motive behind the sudden gift.	G7
+denomination	面额；教派；名称	The cash machine offers bills of every common denomination.	G7
+omnipotent	全能的；无所不能的	No single leader should be treated as omnipotent.	G7
+remoteness	遥远；偏远	The remoteness of the island keeps its beaches quiet.	G7
+subsection	小节；分部	The report's second subsection explains the sampling method.	G7
+affirmation	肯定；确认；断言	A quiet affirmation from the teacher encouraged the shy reader.	G7
+blissfully	幸福地；极乐地	The kittens slept blissfully beside the warm kitchen stove.	G7
+centrifugal	离心的；离心力的	The spinning drum uses centrifugal force to separate the water.	G7
+concurrence	同时发生；同意	The plan won the concurrence of both the staff and the parents.	G7
+duplicity	欺骗；两面派行为	The audit exposed the duplicity behind the tidy account books.	G7
+giddiness	眩晕；轻率	A sudden giddiness made him sit down on the low bench.	G7
+oligarchy	寡头政治；寡头集团	The old port was once ruled by a wealthy oligarchy.	G7
+registrar	登记员；注册主管	The registrar checked each certificate before stamping it.	G7
+selfishly	自私地	He acted selfishly by taking the last seat without asking.	G7
+utilitarian	功利的；实用的	The utilitarian bench was plain but remarkably comfortable.	G7
+armistice	停战；休战协定	The museum displays letters written just before the armistice.	G7
+counselor	顾问；辅导员	The school counselor helped new students plan their study time.	G7
+distantly	遥远地；冷淡地	He nodded distantly and returned to his morning paper.	G7
+externally	外部地；表面上	Externally, the old house looked unchanged after the repairs.	G7
+immaturity	不成熟；幼稚	The coach blamed the loss on moments of genuine immaturity.	G7
+insertion	插入；插入物	The editor suggested the insertion of a short explanation.	G7
+phosphorus	磷	Phosphorus is an essential element for healthy plant growth.	G7
+silliness	愚蠢；荒唐	A little silliness at the party helped everyone relax.	G7
+sunflower	向日葵	A tall sunflower leaned over the garden fence.	G7
+uselessly	无用地；徒劳地	The broken clock spun uselessly as we watched it.	G7
+arbitrarily	任意地；武断地	Numbers were assigned arbitrarily rather than by class order.	G7
+beneficence	仁慈；善行	The scholarship fund was founded through the beneficence of a local doctor.	G7
+clerkship	文书职位；实习期	She began a summer clerkship at the county court.	G7
+counterpoint	对位；对照物	The quiet village is a useful counterpoint to the noisy capital.	G7
+exasperate	激怒；使恼火	Constant delays began to exasperate the waiting passengers.	G7
+impartiality	公正；不偏不倚	Judges must protect their impartiality in every public case.	G7
+inefficiency	低效；效率低下	The old filing system caused obvious inefficiency in the office.	G7
+parochial	狭隘的；教区的	A parochial outlook can blind leaders to wider opportunities.	G7
+purgatory	炼狱；苦难的等待	The long wait at the airport felt like purgatory.	G7
+subdivision	细分；分区	Each residential subdivision shares a small public park.	G7
+suffocate	使窒息；扼杀	Thick smoke can suffocate a fire before it spreads.	G7
+unrelated	无关的；不相关的	The second question is unrelated to the reading passage.	G7
+apathetic	冷漠的；无动于衷的	Apathetic voters often complain but skip local meetings.	G7
+colloquial	口语的；通俗的	The dictionary marks that phrase as colloquial and informal.	G7
+consecration	奉献；祝圣	The consecration of the new hall drew visitors from nearby towns.	G7
+culmination	顶点；最终结果	The autumn concert was the culmination of months of practice.	G7
+embarkation	登船；开始	The embarkation gate opened thirty minutes before the ferry left.	G7
+etymology	词源学；词源	Students explored the etymology of everyday food words.	G7
+exhortation	劝告；告诫	The coach's final exhortation sent the runners to the line.	G7
+financier	金融家；财政家	A retired financier funded the town's new science room.	G7
+inglorious	不光彩的；屈辱的	The campaign ended in an inglorious defeat for the home side.	G7
+intercession	调解；说情	The teacher's intercession helped the two classmates reconcile.	G7
+misadventure	意外事故；不幸遭遇	Their camping misadventure became a favorite family story.	G7
+pretension	自命不凡；借口	The plain café had no pretension and served excellent noodles.	G7
+deposition	沉积；证词	The river's deposition created a broad, fertile delta.	G7
+electrician	电工；电气技师	An electrician replaced the worn wiring behind the stage.	G7
+entrenched	根深蒂固的；牢固确立的	The entrenched habit of late meetings proved hard to change.	G7
+invocation	祈求；援引	The opening invocation asked for patience during the long debate.	G7
+recurrent	反复发生的；周期性的	Recurrent power cuts forced the clinic to test its generator.	G7
+substantiate	证实；用证据支持	Please substantiate your claim with figures from the survey.	G7
+transcendent	卓越的；超越的	The symphony ends with a transcendent moment of quiet.	G7
+abatement	减少；减轻	Noise abatement rules helped residents sleep better at night.	G7
+admittedly	诚然；不可否认地	Admittedly, the first draft was rough, but the idea was strong.	G7
+avaricious	贪婪的；贪财的	The avaricious merchant raised prices during the water shortage.	G7
+cluttered	杂乱的；塞满的	The cluttered desk left little room for the new monitor.	G7
+dreariness	沉闷；凄凉	Bright posters brought color to the dreariness of the hallway.	G7
+eavesdropper	偷听者；窃听者	An eavesdropper near the door heard only half the plan.	G7
+encrusted	结壳的；覆有硬层的	The old anchor was encrusted with shells and seaweed.	G7
+forefront	前沿；最前方	The clinic stands at the forefront of rural telemedicine.	G7
+formalism	形式主义；形式研究	Critics praised the novel for avoiding empty formalism.	G7
+fractious	易怒的；难驾驭的	The fractious debate lasted longer than the scheduled hour.	G7
+gentility	文雅；有教养	Her gentle voice and manners suggested quiet gentility.	G7
+innocuous	无害的；无恶意的	The innocuous remark was mistaken for a serious criticism.	G7
+insinuation	暗示；含沙射影	He ignored the insinuation and answered the question directly.	G7
+jocular	诙谐的；打趣的	The judge's jocular tone put the nervous witness at ease.	G7
+nomenclature	命名法；术语体系	The new nomenclature made the library labels easier to understand.	G7
+rationally	理性地；合理地	We should discuss the budget rationally rather than emotionally.	G7
+repressive	压抑的；镇压的	The novel describes life under a repressive regime.	G7
+sedentary	久坐的；定居的	A sedentary desk job can make back pain worse.	G7
+tiredness	疲倦；疲劳	Tiredness after the long hike sent everyone to bed early.	G7
+toughness	坚韧；强硬	The coach admired the toughness of the young defenders.	G7
+treadmill	跑步机；枯燥的例行工作	She walks on a treadmill while listening to the news.	G7
+unscientific	不科学的；违背科学的	The magazine retracted the unscientific claim after peer review.	G7
+aggravate	加重；使恶化	Dusty air can aggravate a cough during the dry season.	G7
+blindfold	眼罩；蒙住眼睛	A soft blindfold made the trust game more challenging.	G7
+custodian	保管人；管理人	The school custodian keeps the sports equipment in good order.	G7
+ostentation	炫耀；铺张	The ceremony combined simple food with surprising ostentation.	G7
+poignantly	辛酸地；深刻地	The final letter speaks poignantly of home and lost friends.	G7
+voiceless	无声的；无发言权的	The play gives a voice to voiceless workers of the old city.	G7
+circumspect	谨慎的；慎重的	A circumspect investor reads the whole contract first.	G7
+comeliness	秀美；端庄	The old poets praised both the comeliness and wisdom of the queen.	G7
+comically	滑稽地；可笑地	The oversized hat slipped comically over his eyes.	G7
+aloofness	冷淡；疏离	Guests mistook his shyness for cold aloofness.	G7
+bereavement	丧亲之痛；失去亲人	The community offered meals and company during her bereavement.	G7
+depravity	堕落；邪恶	The story's villain represents greed and moral depravity.	G7
+dissolute	放荡的；挥霍的	The novel traces a wealthy heir's dissolute years.	G7
+distilled	蒸馏的；浓缩的	The guide distilled years of research into a slim handbook.	G7
+flatulence	肠胃胀气；积气	Some beans can cause flatulence when eaten in large amounts.	G7
+undertaker	殡葬承办人	The local undertaker handled the arrangements with quiet care.	G7
+alcoholic	含酒精的；酗酒者	The menu clearly marks each alcoholic drink with its strength.	G7
+divination	占卜；预测	Ancient rulers consulted divination before important battles.	G7
+domineering	专横的；盛气凌人的	A domineering chairperson can silence quieter committee members.	G7
+emigration	移居国外；移民出境	The museum documents the family stories behind local emigration.	G7
+ferociously	凶猛地；猛烈地	The wind blew ferociously against the harbor shutters.	G7
+garrulous	健谈的；喋喋不休的	The garrulous guest kept the driver talking for hours.	G7
+illiterate	文盲的；不识字的	The old laws punished illiterate citizens who could not sign documents.	G7
+indiscretion	轻率；不明智的言行	One small indiscretion at lunch caused a week of rumors.	G7
+irregularly	不规则地；不定时地	The old clock chimed irregularly throughout the night.	G7
+misconduct	不当行为；失职	The referee reported the player's serious misconduct after the match.	G7
+obsequious	谄媚的；卑躬的	The obsequious waiter agreed with every word the guest said.	G7
+officious	好管闲事的；专横的	An officious clerk rejected the form for a tiny spacing error.	G7
+passively	被动地；消极地	Passively watching the lesson leaves little memory behind.	G7
+phlegmatic	冷静的；不动声色的	The phlegmatic captain stayed calm during the sudden storm.	G7
+sacrificial	牺牲的；献祭的	The sacrificial lamb appears only in the ancient story.	G7
+severally	分别地；各自地	The partners are severally responsible for their own accounts.	G7
+stubbornness	固执；顽固	His stubbornness made the simple change take three meetings.	G7
+thankless	吃力不讨好的；忘恩的	Cleaning the common room is a thankless but essential job.	G7
+tractable	易处理的；温顺的	The problem becomes tractable once we draw a clear diagram.	G7
+uselessness	无用处；无效	The experiment proved the uselessness of the old filter.	G7
+artificially	人工地；人为地	The lake is kept at a steady level artificially.	G7
+cavernous	洞穴般的；宽敞阴森的	The cavernous hall echoed with footsteps.	G7
+crystalline	结晶的；清澈的	Crystalline salt formed along the rim of the shallow pan.	G7
+degeneration	退化；恶化	The report warns of the degeneration of the old stone wall.	G7
+deterrent	威慑物；制止因素	Street lights act as a deterrent to late-night accidents.	G7
+dizziness	头晕；眩晕	Dizziness made him pause at the top of the stairs.	G7
+evangelical	福音派的；热忱的	Evangelical music filled the small wooden church.	G7
+intractable	难处理的；顽固的	The dispute seemed intractable until a neutral mediator arrived.	G7
+meadowlark	草地鹨	A meadowlark sang from the fence beside the hay field.	G7
+navigator	领航员；导航者	The navigator checked the stars before setting the ship's course.	G7
+practitioner	从业者；实践者	Each medical practitioner must renew the license every few years.	G7
+remonstrate	抗议；规劝	Parents chose to remonstrate politely at the school board meeting.	G7
+repertoire	保留曲目；全部本领	The young violinist added two folk songs to her repertoire.	G7
+shortness	短缺；简短	The shortness of the winter days made the trip feel rushed.	G7
+buttermilk	酪乳；白脱牛奶	The bakery uses buttermilk to make its pancakes tender.	G7
+closeness	亲近；接近	The closeness of the village shops makes daily errands easy.	G7
+diffident	缺乏自信的；羞怯的	The diffident student rarely raised a hand in class.	G7
+disjointed	不连贯的；脱节的	The first draft felt disjointed, so we reordered the paragraphs.	G7
+faultless	完美的；无过失的	Her faultless timing impressed the judges.	G7
+grotesquely	怪诞地；荒谬地	The mirror bent the room grotesquely out of shape.	G7
+insistently	坚持地；急切地	The alarm rang insistently until someone opened the door.	G7
+marvelously	奇妙地；极好地	The tiny courtyard was marvelously cool on hot afternoons.	G7
+moderator	主持人；调解人	The moderator kept the panel discussion calm and focused.	G7
+sacrament	圣礼；神圣仪式	The old chapel still holds a weekly sacrament for villagers.	G7
+altercation	争执；口角	A brief altercation over parking delayed the meeting.	G7
+capitulation	投降；屈服	The treaty recorded the city's capitulation after a long siege.	G7
+cheapness	廉价；低劣	The cheapness of the fabric showed after one wash.	G7

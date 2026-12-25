@@ -292,7 +292,7 @@ truce\t停战\tThe two sides agreed to a truce.
 unfit\t不合适的；不健康的\tThe old sofa is unfit for use.
 uphold\t维护\tJudges uphold the law.
 weir\t堰\tA low weir crosses the river.
-aloud\t大声地\tRead the passage aloud.
+aloud\t大声地\tShe reads the poem aloud to her younger brother.
 benign\t温和的；良性的\tThe doctor said the growth is benign.
 bleach\t漂白剂\tBleach can remove color.
 boast\t吹嘘\tHe likes to boast about his team.
