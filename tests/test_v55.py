@@ -20,7 +20,7 @@ from cijie.usage_notes_v154 import USAGE_V154_ROWS
 
 class TestV55(unittest.TestCase):
     def test_version_and_modules(self):
-        self.assertEqual(__version__, "1.59.0")
+        self.assertEqual(__version__, "1.60.0")
         self.assertEqual(len(SENSE_V154_ENTRIES), 80)
         self.assertEqual(len(PHRASE_V154_ENTRIES), 100)
         self.assertEqual(len(USAGE_V154_ROWS), 240)
@@ -76,12 +76,12 @@ class TestV55(unittest.TestCase):
         self.assertGreaterEqual(tiers["top_500"]["multiple_senses"], 0.35)
 
     def test_data_contract_v154(self):
-        out = ROOT / "dist_data" / "cijie-1.59.0"
+        out = ROOT / "dist_data" / "cijie-1.60.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.59.0")
+        self.assertEqual(manifest["lexicon_version"], "1.60.0")
         self.assertEqual(manifest["counts"]["senses_phrases"], 3046)
         self.assertEqual(manifest["counts"]["usage_notes"], 758)
-        self.assertEqual(manifest["counts"]["content_provenance"], 13907)
+        self.assertEqual(manifest["counts"]["content_provenance"], 15753)
         with (out / "senses_phrases.jsonl").open("r", encoding="utf-8") as fh:
             sp = [json.loads(line) for line in fh if line.strip()]
         self.assertEqual(len(sp), 3046)
@@ -90,9 +90,9 @@ class TestV55(unittest.TestCase):
         self.assertEqual(len(usage), 758)
 
     def test_stage_packs(self):
-        root = ROOT / "dist_data" / "cijie-1.59.0" / "stage_packs"
+        root = ROOT / "dist_data" / "cijie-1.60.0" / "stage_packs"
         manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["version"], "1.59.0")
+        self.assertEqual(manifest["version"], "1.60.0")
         self.assertEqual(manifest["totals"], {
             "presets": 11, "rows": 31100, "with_core": 31100,
             "with_sense": 7556, "with_phrase": 5319, "with_usage": 4935,

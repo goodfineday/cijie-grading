@@ -1,0 +1,13 @@
+primary_basic      selected=  500 core=  500 sense=  159 phrase=  135 usage=  194
+primary_core       selected=  800 core=  800 sense=  281 phrase=  218 usage=  255
+junior_basic       selected= 1600 core= 1600 sense=  595 phrase=  412 usage=  465
+junior_core        selected= 1800 core= 1800 sense=  641 phrase=  440 usage=  477
+senior_compulsory  selected= 2100 core= 2100 sense=  709 phrase=  482 usage=  489
+senior_basic       selected= 3000 core= 3000 sense=  822 phrase=  561 usage=  501
+senior_selective   selected= 3100 core= 3100 sense=  827 phrase=  568 usage=  502
+senior_core        selected= 3500 core= 3500 sense=  850 phrase=  582 usage=  505
+senior_elective    selected= 4200 core= 4200 sense=  879 phrase=  618 usage=  513
+cet4_core          selected= 4500 core= 4500 sense=  891 phrase=  631 usage=  514
+cet6_core          selected= 6000 core= 6000 sense=  902 phrase=  672 usage=  520
+wrote F:\词汇分级\dist_data\cijie-1.60.0\stage_packs\manifest.json
+totals= {'presets': 11, 'rows': 31100, 'with_core': 31100, 'with_sense': 7556, 'with_phrase': 5319, 'with_usage': 4935}

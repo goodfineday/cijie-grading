@@ -33,7 +33,7 @@ FIELDS = [
 ]
 
 # 聚合模块只是转发子模块条目，不作为来源模块。
-AGGREGATE_MODULES = {"core_content", "core_content_v151"}
+AGGREGATE_MODULES = {"core_content", "core_content_v151", "core_content_v160"}
 
 
 def _batch_version(module_name: str) -> str:

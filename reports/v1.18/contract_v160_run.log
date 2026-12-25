@@ -1,0 +1,47 @@
+{
+  "out_dir": "F:\\词汇分级\\dist_data\\cijie-1.60.0",
+  "counts": {
+    "lexicon": 15753,
+    "lexicon_clean": 15753,
+    "core_content": 15753,
+    "senses_phrases": 3046,
+    "word_topics": 6595,
+    "words_tagged": 6333,
+    "usage_notes": 758,
+    "content_provenance": 15753
+  },
+  "files": {
+    "lexicon.jsonl": {
+      "bytes": 29477210,
+      "sha256": "b21e79c3a96dded0f64f7484acbfb64be04cf22a67c640cb718165cbaeb73d25"
+    },
+    "lexicon_clean.jsonl": {
+      "bytes": 29433278,
+      "sha256": "060c88df6f487fed41182129ebd9546743d951b52f727e97de496782d98e9888"
+    },
+    "core_content.jsonl": {
+      "bytes": 2224131,
+      "sha256": "9c6b3ad18e4f62be91675c097389c5cc77df0e9654b37b7b418a338712d17937"
+    },
+    "senses_phrases.jsonl": {
+      "bytes": 608023,
+      "sha256": "3e9cb39815f3eced4435da1022b32e7cf4111f974632f58afa8e803b7efd00dd"
+    },
+    "word_topics.jsonl": {
+      "bytes": 737635,
+      "sha256": "9e738d2000d6687b63e929e69e60651c96c3ada2f86e945c84413da63e0508dd"
+    },
+    "usage_notes.jsonl": {
+      "bytes": 213182,
+      "sha256": "ffe3a61034a676aa931b2524889b488c4a4920bd0ad7e8a94fd9258b238564e8"
+    },
+    "content_provenance.jsonl": {
+      "bytes": 3378152,
+      "sha256": "4945fa5c258ca57d02e39f922e1bcff1ca09f280da4493ae9ed61cd8768cab57"
+    },
+    "schema.json": {
+      "bytes": 1806,
+      "sha256": "f4594a751bed8ce551b55738ed710a448a24c20441c02feae4c5c567d2665006"
+    }
+  }
+}

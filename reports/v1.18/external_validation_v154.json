@@ -9,9 +9,9 @@
     "note": "500 词分层样本来自四套原创方向性探针，不是官方课标词表，也不是真人标注金标准。"
   },
   "panel_correlations": {
-    "frequency_vs_cji": -0.7838,
-    "form_vs_cji": -0.8191,
-    "curriculum_vs_cji": 0.8735
+    "frequency_vs_cji": -0.7842,
+    "form_vs_cji": -0.8192,
+    "curriculum_vs_cji": 0.8738
   },
   "panel_interpretation": {
     "note": "模拟面板相关性只用于内部一致性诊断；与 CJI 高相关不代表外部效度。",
@@ -31,22 +31,22 @@
       "n": 153,
       "in_lexicon": 153,
       "relevant_preset": "junior_core",
-      "in_relevant_preset": 89,
-      "coverage": 0.5817
+      "in_relevant_preset": 95,
+      "coverage": 0.6209
     },
     "senior": {
       "n": 212,
       "in_lexicon": 212,
       "relevant_preset": "senior_core",
-      "in_relevant_preset": 172,
-      "coverage": 0.8113
+      "in_relevant_preset": 178,
+      "coverage": 0.8396
     },
     "senior_advanced": {
       "n": 231,
       "in_lexicon": 231,
       "relevant_preset": "cet6_core",
-      "in_relevant_preset": 167,
-      "coverage": 0.7229
+      "in_relevant_preset": 157,
+      "coverage": 0.6797
     }
   },
   "presets_n": 11,

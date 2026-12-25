@@ -1,8 +1,8 @@
 {
   "version": "1.54.0",
-  "core_entries": 13907,
-  "core_unique_words": 13907,
-  "core_examples_unique": 13907,
+  "core_entries": 15753,
+  "core_unique_words": 15753,
+  "core_examples_unique": 15753,
   "core_duplicate_examples": 0,
   "senses_phrases_entries": 3046,
   "sense_entries": 1331,
@@ -11,10 +11,10 @@
   "duplicate_phrase_texts": [],
   "exact_duplicate_examples_all": 0,
   "exact_duplicate_examples_sample": [],
-  "ngram8_total": 20279,
-  "ngram8_unique": 20262,
+  "ngram8_total": 22397,
+  "ngram8_unique": 22380,
   "ngram8_repeated_gram_types": 17,
-  "ngram8_repeated_instance_ratio": 0.0017,
+  "ngram8_repeated_instance_ratio": 0.0015,
   "ngram8_repeated_sample": [
     [
       "an eye on the soup for a minute",
@@ -249,19 +249,19 @@
       "coverage": 1.0
     },
     "G5": {
-      "lexicon": 2496,
-      "core": 2496,
+      "lexicon": 2491,
+      "core": 2491,
       "coverage": 1.0
     },
     "G6": {
-      "lexicon": 3783,
-      "core": 3783,
+      "lexicon": 3788,
+      "core": 3788,
       "coverage": 1.0
     },
     "G7": {
       "lexicon": 5487,
-      "core": 3641,
-      "coverage": 0.6636
+      "core": 5487,
+      "coverage": 1.0
     }
   },
   "topn_coverage": {
@@ -332,369 +332,8 @@
       "top60": []
     },
     "G7": {
-      "missing_n": 1846,
-      "top60": [
-        {
-          "word": "calamitous",
-          "zipf": 2.45,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "chamomile",
-          "zipf": 2.45,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "communism",
-          "zipf": 2.45,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "concomitant",
-          "zipf": 2.45,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "drumstick",
-          "zipf": 2.45,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "grapefruit",
-          "zipf": 2.45,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "infringe",
-          "zipf": 2.45,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "landslide",
-          "zipf": 2.45,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "neutralize",
-          "zipf": 2.45,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "persimmon",
-          "zipf": 2.45,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "reopening",
-          "zipf": 2.45,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "rereading",
-          "zipf": 2.45,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "separator",
-          "zipf": 2.45,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "spaceship",
-          "zipf": 2.45,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "summarise",
-          "zipf": 2.45,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "transcend",
-          "zipf": 2.45,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "transmute",
-          "zipf": 2.45,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "untangle",
-          "zipf": 2.45,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "apostrophe",
-          "zipf": 2.44,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "astrology",
-          "zipf": 2.44,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "captious",
-          "zipf": 2.44,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "compendium",
-          "zipf": 2.44,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "comprehensively",
-          "zipf": 2.44,
-          "pos": "adv",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "metaphorical",
-          "zipf": 2.44,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "passivity",
-          "zipf": 2.44,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "shareholder",
-          "zipf": 2.44,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "tolerantly",
-          "zipf": 2.44,
-          "pos": "adv",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "vegetarian",
-          "zipf": 2.44,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "zoologist",
-          "zipf": 2.44,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "acquittal",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "acrimonious",
-          "zipf": 2.43,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "augmentation",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "cockroach",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "compactness",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "congratulatory",
-          "zipf": 2.43,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "dethrone",
-          "zipf": 2.43,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "disenchantment",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "disproportionately",
-          "zipf": 2.43,
-          "pos": "adv",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "gravestone",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "headstone",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "immolation",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "improbably",
-          "zipf": 2.43,
-          "pos": "adv",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "incitement",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "informational",
-          "zipf": 2.43,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "misrepresentation",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "nastiness",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "professorship",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "reciprocity",
-          "zipf": 2.43,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "sulfuric",
-          "zipf": 2.43,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "unequally",
-          "zipf": 2.43,
-          "pos": "adv",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "avocation",
-          "zipf": 2.42,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "condiment",
-          "zipf": 2.42,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "embellish",
-          "zipf": 2.42,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "fractional",
-          "zipf": 2.42,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "horticulture",
-          "zipf": 2.42,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "implicate",
-          "zipf": 2.42,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "impressionist",
-          "zipf": 2.42,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "invalidate",
-          "zipf": 2.42,
-          "pos": "verb",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "legitimacy",
-          "zipf": 2.42,
-          "pos": "noun",
-          "frequency_evidence": "corpus_measured"
-        },
-        {
-          "word": "olfactory",
-          "zipf": 2.42,
-          "pos": "adj",
-          "frequency_evidence": "corpus_measured"
-        }
-      ]
+      "missing_n": 0,
+      "top60": []
     }
   },
   "notes": [

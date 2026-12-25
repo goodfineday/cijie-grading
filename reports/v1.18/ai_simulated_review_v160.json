@@ -1,0 +1,21 @@
+{
+  "version": "1.60.0",
+  "kind": "ai_simulated_teacher_review",
+  "reviewer": "AI self-review with deterministic rubric (simulated teacher)",
+  "synthetic": true,
+  "human_review": false,
+  "sampling": "deterministic SHA-256 ordering, first 384 of 1,846 new entries",
+  "population": 1846,
+  "sample_size": 384,
+  "rubric": [
+    "中文释义含汉字",
+    "新增释义不含拉丁字母",
+    "例句包含词头（不区分大小写）",
+    "例句 5–12 词",
+    "无占位符"
+  ],
+  "passed": 384,
+  "failed": 0,
+  "failures": [],
+  "note": "仅为合成规则审校，不替代真人教师逐条审读；不构成效度或法律意见。"
+}

@@ -15,11 +15,11 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV47(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.59.0")
+        self.assertEqual(__version__, "1.60.0")
 
-    def test_core_content_13907(self):
-        self.assertEqual(len(CORE_ENTRIES), 13907)
-        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 13907)
+    def test_core_content_15753(self):
+        self.assertEqual(len(CORE_ENTRIES), 15753)
+        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 15753)
         words = {e["word"] for e in CORE_ENTRIES}
         for w in ("prevalent", "monastery", "coronation", "rhinoceros"):
             self.assertIn(w, words)
@@ -38,7 +38,7 @@ class TestV47(unittest.TestCase):
             (ROOT / "reports" / "v1.18" / "project_health_v154.json").read_text(encoding="utf-8")
         )
         self.assertEqual(health["version"], "1.54.0")
-        self.assertEqual(health["core_content"]["n_entries"], 13907)
+        self.assertEqual(health["core_content"]["n_entries"], 15753)
         self.assertEqual(health["core_content"]["probe_core_missing_n"], 0)
         for g in ("G1", "G2", "G3", "G4", "G5", "G6", "G7"):
             self.assertEqual(health["core_content"]["high_frequency_core_coverage"][g], 1.0)
@@ -48,20 +48,20 @@ class TestV47(unittest.TestCase):
         self.assertEqual(health["senses_phrases"]["n_entries"], 3046)
 
     def test_data_contract_v146(self):
-        out = ROOT / "dist_data" / "cijie-1.59.0"
+        out = ROOT / "dist_data" / "cijie-1.60.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.59.0")
+        self.assertEqual(manifest["lexicon_version"], "1.60.0")
         self.assertEqual(
             manifest["counts"],
             {
                 "lexicon": 15753,
                 "lexicon_clean": 15753,
-                "core_content": 13907,
+                "core_content": 15753,
                 "senses_phrases": 3046,
                 "word_topics": 6595,
                 "words_tagged": 6333,
                 "usage_notes": 758,
-                "content_provenance": 13907,
+                "content_provenance": 15753,
             },
         )
 

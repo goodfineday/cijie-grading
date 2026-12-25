@@ -24,7 +24,7 @@ from cijie.usage_notes import USAGE_BY_WORD, USAGE_PROVENANCE
 
 class TestV53(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(__version__, "1.59.0")
+        self.assertEqual(__version__, "1.60.0")
         self.assertIn("usage_notes_for_word", cijie.__all__)
         self.assertIn("validate_usage_notes", cijie.__all__)
 
@@ -88,7 +88,7 @@ class TestV53(unittest.TestCase):
         path = ROOT / "data" / "cijie_core_provenance.tsv"
         with path.open("r", encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh, delimiter="\t"))
-        self.assertEqual(len(rows), 13907)
+        self.assertEqual(len(rows), 15753)
         self.assertEqual(len({r["word"] for r in rows}), len(CORE_ENTRIES))
         self.assertEqual({r["word"] for r in rows}, {e["word"] for e in CORE_ENTRIES})
         self.assertTrue(all(r["ai_assisted"] == "true" for r in rows))
@@ -97,11 +97,11 @@ class TestV53(unittest.TestCase):
         self.assertGreater(len({r["source_module"] for r in rows}), 50)
 
     def test_data_contract_v154(self):
-        out = ROOT / "dist_data" / "cijie-1.59.0"
+        out = ROOT / "dist_data" / "cijie-1.60.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.59.0")
+        self.assertEqual(manifest["lexicon_version"], "1.60.0")
         self.assertEqual(manifest["counts"]["usage_notes"], 758)
-        self.assertEqual(manifest["counts"]["content_provenance"], 13907)
+        self.assertEqual(manifest["counts"]["content_provenance"], 15753)
         self.assertEqual(manifest["counts"]["senses_phrases"], 3046)
         self.assertIn("usage_notes.jsonl", manifest["files"])
         self.assertIn("content_provenance.jsonl", manifest["files"])
@@ -110,7 +110,7 @@ class TestV53(unittest.TestCase):
         self.assertEqual(len(usage), 758)
         with (out / "content_provenance.jsonl").open("r", encoding="utf-8") as fh:
             prov = [json.loads(line) for line in fh if line.strip()]
-        self.assertEqual(len(prov), 13907)
+        self.assertEqual(len(prov), 15753)
         self.assertTrue(all(r["license"] == "CiJie-Original-Content-1.0" for r in prov))
 
     def test_validity_evidence_boundaries(self):
@@ -127,7 +127,7 @@ class TestV53(unittest.TestCase):
         self.assertTrue(v["synthetic_incremental_validity"]["synthetic"])
         self.assertFalse(v["synthetic_incremental_validity"]["human_review"])
         self.assertGreater(v["synthetic_incremental_validity"]["n"], 15000)
-        self.assertEqual(v["coverage"]["core_entries"], 13907)
+        self.assertEqual(v["coverage"]["core_entries"], 15753)
         self.assertEqual(v["coverage"]["lexicon_words"], 15753)
 
     def test_quality_and_health_v154(self):
@@ -138,7 +138,7 @@ class TestV53(unittest.TestCase):
         self.assertEqual(q["core_grade_mismatch_n"], 0)
         h = json.loads((ROOT / "reports" / "v1.18" / "project_health_v154.json").read_text(encoding="utf-8"))
         self.assertEqual(h["version"], "1.54.0")
-        self.assertEqual(h["core_content"]["n_entries"], 13907)
+        self.assertEqual(h["core_content"]["n_entries"], 15753)
         self.assertEqual(h["senses_phrases"]["n_entries"], 3046)
 
     def test_licenses_split(self):

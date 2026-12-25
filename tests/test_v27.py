@@ -13,13 +13,13 @@ ROOT = Path(__file__).resolve().parent.parent
 
 class V124Test(unittest.TestCase):
     def test_core_content_total_and_bands(self) -> None:
-        self.assertEqual(len(CORE_ENTRIES), 13907)
+        self.assertEqual(len(CORE_ENTRIES), 15753)
         counts = {}
         for e in CORE_ENTRIES:
             counts[e["grade_band"]] = counts.get(e["grade_band"], 0) + 1
         self.assertEqual(counts["G5"], 2491)
         self.assertEqual(counts["G6"], 3788)
-        self.assertEqual(counts["G7"], 3641)
+        self.assertEqual(counts["G7"], 5487)
         self.assertIn("gondola", CORE_BY_WORD)
         self.assertIn("correspondence", CORE_BY_WORD)
 

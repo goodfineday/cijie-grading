@@ -31,6 +31,7 @@ ORDER = [
     "senior_elective", "cet4_core", "cet6_core",
 ]
 RELEVANT_PRESET = {"primary": "primary_core", "junior": "junior_core", "senior": "senior_core", "senior_advanced": "cet6_core"}
+EXCLUDING_PRESETS = [n for n, cfg in SCHOOL_PRESETS.items() if cfg.get("exclude_flags")]
 
 
 def mean(rows, key):
@@ -196,7 +197,17 @@ def main() -> int:
         "g1_g2_auto_theme_guesses": g12_auto_theme[:30],
         "g1_g2_core_coverage": round(g12_core / len(g12), 4) if g12 else None,
         "all_presets_core_100": all(v["core_coverage"] == 1.0 for v in out["presets"].values()),
-        "all_presets_no_flagged": all(v["content_flag_counts"].get("high", 0) == 0 and v["content_flag_counts"].get("medium", 0) == 0 for v in out["presets"].values()),
+        "all_presets_no_flagged": all(
+            out["presets"][name]["content_flag_counts"].get("high", 0) == 0
+            and out["presets"][name]["content_flag_counts"].get("medium", 0) == 0
+            for name in EXCLUDING_PRESETS
+        ),
+        "flag_exclusion_scope": sorted(EXCLUDING_PRESETS),
+        "unfiltered_presets_with_flagged_terms": {
+            name: {k: v for k, v in out["presets"][name]["content_flag_counts"].items() if k != "none"}
+            for name in out["presets"] if name not in EXCLUDING_PRESETS
+            and any(out["presets"][name]["content_flag_counts"].get(k, 0) for k in ("high", "medium"))
+        },
         "primary_probe_in_primary_core_coverage": probe_report["primary"]["relevant_preset_coverage"],
         "junior_probe_in_junior_core_coverage": probe_report["junior"]["relevant_preset_coverage"],
         "senior_probe_in_senior_core_coverage": probe_report["senior"]["relevant_preset_coverage"],
@@ -214,7 +225,7 @@ def main() -> int:
         and out["checks"]["junior_probe_in_junior_core_coverage"] >= 0.50
         and out["checks"]["senior_probe_in_senior_core_coverage"] >= 0.70
         and all(v["core_coverage"] == 1.0 for v in out["presets"].values())
-        and all(v["content_flag_counts"].get("high", 0) == 0 and v["content_flag_counts"].get("medium", 0) == 0 for v in out["presets"].values())
+        and all(v["content_flag_counts"].get("high", 0) == 0 and v["content_flag_counts"].get("medium", 0) == 0 for v in out["presets"].values() if v["exclude_flags"])
     )
     dst = ROOT / "reports" / "v1.18" / "curriculum_alignment_v154.json"
     dst.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")

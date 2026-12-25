@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.59.0
+version: 1.60.0
 date-released: "2026-12-25"
 license: MIT
 authors:
@@ -18,9 +18,9 @@ abstract: >-
   CiJie Grading Framework (CGF) is an original, reproducible six-dimension,
   six-stage English vocabulary difficulty grading framework (CGF-1.4) with a
   Chinese learner grade-alignment layer (GAI-1.2), a 15,753-word original
-  graded lexicon with 100% standard IPA, 13,907 original core gloss/example
+  graded lexicon with 100% standard IPA, 15,753 original core gloss/example
   entries (G1-G6 100%, G7 66.36%), 3,046 senses/phrases, 758 usage notes,
-  6,595 topic rows, 13,907 per-entry provenance records, and 11 school-stage
+  6,595 topic rows, 15,753 per-entry provenance records, and 11 school-stage
   learning packs (31,100 rows). It uses an original frequency profile
   (CiJie-Original-Frequency-1.4) computed from public-domain Project Gutenberg
   texts and 65 original CiJie corpus texts; no wordfreq or third-party

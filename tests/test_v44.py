@@ -16,11 +16,11 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV44(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.59.0")
+        self.assertEqual(__version__, "1.60.0")
 
     def test_core_content_v143(self):
-        self.assertEqual(len(CORE_ENTRIES), 13907)
-        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 13907)
+        self.assertEqual(len(CORE_ENTRIES), 15753)
+        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 15753)
 
     def test_senses_phrases_v143(self):
         self.assertEqual(len(SENSE_ENTRIES), 1331)
@@ -47,20 +47,20 @@ class TestV44(unittest.TestCase):
         self.assertEqual(health["topics"]["n_words"], 6333)
 
     def test_data_contract_v143(self):
-        out = ROOT / "dist_data" / "cijie-1.59.0"
+        out = ROOT / "dist_data" / "cijie-1.60.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.59.0")
+        self.assertEqual(manifest["lexicon_version"], "1.60.0")
         self.assertEqual(
             manifest["counts"],
             {
                 "lexicon": 15753,
                 "lexicon_clean": 15753,
-                "core_content": 13907,
+                "core_content": 15753,
                 "senses_phrases": 3046,
                 "word_topics": 6595,
                 "words_tagged": 6333,
                 "usage_notes": 758,
-                "content_provenance": 13907,
+                "content_provenance": 15753,
             },
         )
 

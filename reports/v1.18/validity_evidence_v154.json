@@ -6,84 +6,84 @@
   "grade_cji": {
     "G1": {
       "n": 400,
-      "mean": 33.8593,
+      "mean": 33.864,
       "median": 32.7,
-      "sd": 6.853,
+      "sd": 6.867,
       "p25": 29.7,
       "p75": 36.2
     },
     "G2": {
       "n": 400,
-      "mean": 37.8843,
-      "median": 35.3,
-      "sd": 9.4275,
+      "mean": 37.8957,
+      "median": 35.35,
+      "sd": 9.4296,
       "p25": 30.7,
-      "p75": 43.725
+      "p75": 43.9
     },
     "G3": {
       "n": 1579,
-      "mean": 37.1285,
+      "mean": 37.1374,
       "median": 37.4,
-      "sd": 3.6269,
+      "sd": 3.6294,
       "p25": 34.4,
       "p75": 40.2
     },
     "G4": {
       "n": 1608,
-      "mean": 45.5276,
+      "mean": 45.5333,
       "median": 45.7,
-      "sd": 2.5316,
+      "sd": 2.534,
       "p25": 43.9,
       "p75": 47.4
     },
     "G5": {
-      "n": 2496,
-      "mean": 51.6929,
+      "n": 2491,
+      "mean": 51.6924,
       "median": 51.8,
-      "sd": 2.6978,
+      "sd": 2.6961,
       "p25": 50.1,
       "p75": 53.4
     },
     "G6": {
-      "n": 3783,
-      "mean": 60.3425,
+      "n": 3788,
+      "mean": 60.3432,
       "median": 59.8,
-      "sd": 4.7367,
+      "sd": 4.7355,
       "p25": 56.7,
       "p75": 64.1
     },
     "G7": {
       "n": 5487,
-      "mean": 76.6257,
+      "mean": 76.6278,
       "median": 76.0,
-      "sd": 6.1143,
+      "sd": 6.1107,
       "p25": 71.7,
       "p75": 81.1
     }
   },
   "g2_g3_mean_inversion": {
-    "g2_mean": 37.8843,
-    "g3_mean": 37.1285,
-    "mean_diff_g2_minus_g3": 0.7558,
+    "g2_mean": 37.8957,
+    "g3_mean": 37.1374,
+    "mean_diff_g2_minus_g3": 0.7584,
     "bootstrap_ci95": [
       -0.1425,
-      1.7274
+      1.7312
     ],
-    "g2_median": 35.3,
+    "g2_median": 35.35,
     "g3_median": 37.4,
     "interpretation": "均值差异的 95% bootstrap 区间跨 0 时为抽样波动；中位数与 P25/P75 仍需单独核查。"
   },
   "gai_posterior": {
     "source": "reports/v1.18/ai_editorial_review_v133.json",
     "human_review": false,
-    "low_certainty_lt_0_8": 5639,
-    "low_certainty_ratio": 0.358,
+    "low_certainty_lt_0_8": 5634,
+    "low_certainty_ratio": 0.3576,
     "mean_entropy_nats": 0.3501
   },
   "coverage": {
     "lexicon_words": 15753,
-    "core_entries": 13907,
-    "core_in_coverage_ratio": 0.8828,
+    "core_entries": 15753,
+    "core_in_coverage_ratio": 1.0,
     "by_grade": {
       "G1": {
         "n": 400,
@@ -92,16 +92,16 @@
       },
       "G7": {
         "n": 5487,
-        "word_coverage": 0.6636,
-        "frequency_weighted_coverage": 0.9814
+        "word_coverage": 1.0,
+        "frequency_weighted_coverage": 1.0
       },
       "G6": {
-        "n": 3783,
+        "n": 3788,
         "word_coverage": 1.0,
         "frequency_weighted_coverage": 1.0
       },
       "G5": {
-        "n": 2496,
+        "n": 2491,
         "word_coverage": 1.0,
         "frequency_weighted_coverage": 1.0
       },
@@ -122,20 +122,20 @@
       }
     },
     "depth": {
-      "core_words": 13907,
+      "core_words": 15753,
       "core_with_any_sense": 914,
       "core_with_multiple_senses": 330,
-      "core_with_phrase": 910,
+      "core_with_phrase": 912,
       "core_with_usage_note": 526,
       "core_with_all_three": 219,
       "sense_entries": 1331,
       "phrase_entries": 1715,
       "usage_notes": 758,
-      "core_with_any_sense_ratio": 0.0657,
-      "core_with_multiple_senses_ratio": 0.0237,
-      "core_with_phrase_ratio": 0.0654,
-      "core_with_usage_note_ratio": 0.0378,
-      "core_with_all_three_ratio": 0.0157,
+      "core_with_any_sense_ratio": 0.058,
+      "core_with_multiple_senses_ratio": 0.0209,
+      "core_with_phrase_ratio": 0.0579,
+      "core_with_usage_note_ratio": 0.0334,
+      "core_with_all_three_ratio": 0.0139,
       "top_frequency_tiers": {
         "top_500": {
           "n": 500,
@@ -168,27 +168,27 @@
       }
     },
     "rare_tail": {
-      "zipf_lt_2_5_core_count": 1282,
-      "zipf_lt_2_5_core_ratio": 0.0922,
-      "zipf_median_core": 3.46,
+      "zipf_lt_2_5_core_count": 3128,
+      "zipf_lt_2_5_core_ratio": 0.1986,
+      "zipf_median_core": 3.44,
       "g6_core_zipf_lt_2_5": 909,
-      "g6_core_zipf_lt_2_5_ratio": 0.2403
+      "g6_core_zipf_lt_2_5_ratio": 0.24
     }
   },
   "provenance": {
-    "rows": 13907,
-    "unique_words": 13907,
+    "rows": 15753,
+    "unique_words": 15753,
     "core_coverage": 1.0,
     "by_ai_assisted": {
-      "true": 13907
+      "true": 15753
     },
     "by_human_review": {
-      "false": 13907
+      "false": 15753
     },
     "by_license": {
-      "CiJie-Original-Content-1.0": 13907
+      "CiJie-Original-Content-1.0": 15753
     },
-    "source_modules": 71
+    "source_modules": 82
   },
   "external_real_aoa": {
     "source": "reports/v1.17/external_aoa_validation.json",
@@ -245,17 +245,17 @@
       "syllable_count",
       "cji"
     ],
-    "baseline_r2": 0.6531,
-    "full_r2": 0.697,
+    "baseline_r2": 0.6529,
+    "full_r2": 0.6968,
     "delta_r2": 0.0439,
-    "baseline_adj_r2": 0.653,
-    "full_adj_r2": 0.6969,
+    "baseline_adj_r2": 0.6529,
+    "full_adj_r2": 0.6968,
     "delta_adj_r2": 0.0439,
     "cji_beta": 0.0461,
     "note": "仅为模拟诊断，存在循环性，不能替代真实教师双评或逐词 AoA 增量效度。"
   },
   "content_summary": {
-    "core": 13907,
+    "core": 15753,
     "senses": 1331,
     "phrases": 1715,
     "senses_phrases_total": 3046,

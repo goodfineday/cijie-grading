@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.60.0] — 2026-12-25
+
+### G7 原创核心内容全量补齐：核心释义/例句 15,753 条，G1–G7 覆盖 100%
+
+- **G7 最后缺口补齐**：新增 `src/cijie/core_content_v160_g7a.py` … `core_content_v160_g7j.py` 十个模块（按原缺词表顺序 185×9 + 181 = 1,846 条）与聚合模块 `core_content_v160.py`；`core_content.py` 在 v1.51 条目之后、v1.58 覆盖之前追加，全部为独立原创中文释义与英文例句，未接外部词典、机器翻译或版权词表。
+- **全库内容**：核心释义/例句由 13,907 增至 **15,753/15,753**，G1–G7 每个学段覆盖率 **100%**（G1 400 / G2 400 / G3 1,579 / G4 1,608 / G5 2,491 / G6 3,788 / G7 5,487）；全库例句精确重复 **0**、每条均含词头、长度 4–15 词；新条目例句均 5–12 词、释义纯中文无拉丁字母。
+- **来源台账**：`scripts/export_provenance_v152.py` 的 `AGGREGATE_MODULES` 加入 `core_content_v160`；`data/cijie_core_content.tsv` 与 `data/cijie_core_provenance.tsv` 重导 15,753 条；新 1,846 条为 `batch_version=1.60`、`origin=cijie_original_authorship`、`ai_assisted=true`、`human_review=false`、`license=CiJie-Original-Content-1.0`。
+- **审计与 AI 模拟审校**：新增 `scripts/quality_audit_v160.py`，输出 `reports/v1.18/quality_audit_v160.json`（`passed=true`）与 `reports/v1.18/ai_simulated_review_v160.json`（确定性抽样 384 条，规则审校 0 失败；**AI 模拟，不是真人**）；刷新内容质量、学段对齐、外部方向性、效度证据与项目健康报告；对齐报告修正为只对配置了 `exclude_flags` 的 4 个小学/初中预设强制排除 `high/medium`，高中/CET 7 档按 v1.59 设计保留并逐档披露。
+- **数据契约与测试**：重建 `dist_data/cijie-1.60.0/` 数据契约与 11 档学习包（31,100 行、核心覆盖 100%）；新增 `tests/test_v60.py`（7 项），全量 **439 项测试通过（skipped=2）**。
+- **文档**：README 当前版本块、`docs/UPGRADE_NOTES_v1.60.md`、`reports/v1.18/RELEASE_REPORT_v1.60.0.md`、`docs/DATA_CARD.md`、`docs/MODEL_CARD.md`、`docs/PROVENANCE.md`、`docs/ROADMAP.md` 同步至 1.60.0。
+- **诚实边界**：全部内容 `synthetic=true / human_review=false`；13,907 条旧例句与新增例句的中文译文仍为 0 条（未接外部机翻）；没有真实学生数据；真人教师双评、律师复核、软著、商标与 DOI 未完成；IPA 按用户要求暂不追求完全自有版权；不宣称绝对零法律风险。
+
 ## [1.59.0] — 2026-12-25
 
 ### 正确性总收口：标准 IPA、复习闭环、学段梯度、词元/短语 SDK 与原子导出

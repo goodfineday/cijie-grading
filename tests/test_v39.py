@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V136Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.59.0")
+        self.assertEqual(cijie.__version__, "1.60.0")
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_g1_g2_balanced_and_child_pool_800(self):
@@ -52,7 +52,7 @@ class V136Test(unittest.TestCase):
     def test_core_coverage_g1_g2_full(self):
         lex = read_tsv(ROOT / 'data' / 'cijie_lexicon.tsv')
         core = read_tsv(ROOT / 'data' / 'cijie_core_content.tsv')
-        self.assertEqual(len(core), 13907)
+        self.assertEqual(len(core), 15753)
         by_band = Counter(r['grade_band'] for r in core)
         self.assertEqual(by_band['G1'], 400)
         self.assertEqual(by_band['G2'], 400)
@@ -60,7 +60,7 @@ class V136Test(unittest.TestCase):
         self.assertEqual(by_band['G4'], 1608)
         self.assertEqual(by_band['G5'], 2491)
         self.assertEqual(by_band['G6'], 3788)
-        self.assertEqual(by_band['G7'], 3641)
+        self.assertEqual(by_band['G7'], 5487)
         core_words = {r['word'] for r in core}
         g1 = [r['word'] for r in lex if r['grade_band'] == 'G1']
         g2 = [r['word'] for r in lex if r['grade_band'] == 'G2']

@@ -10,7 +10,7 @@
 | 选词与词库编排 | `data/lexicon_src/**`、`data/cijie_lexicon.tsv` | 本项目原创候选与整理 | `CiJie-Original-Content-1.0` | 可商用；不复制教材/词典/考纲词表 |
 | 锚点/留出集 | `data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv` | 本项目原创 | `CiJie-Original-Content-1.0` | 可商用 |
 | 学段配额 G1–G7 与 11 档学段预设 | `grade_alignment.py` | 本项目原创可配置预设 | `CiJie-Original-Content-1.0` | 是“建议配额/累计预设”，不是官方课标 |
-| 原创核心内容 | `core_content*.py`、`data/cijie_core_content.tsv` | 本项目独立撰写（AI 辅助 + 规则审计） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 13,907 条；G1–G6 100%、G7 66.36% |
+| 原创核心内容 | `core_content*.py`、`data/cijie_core_content.tsv` | 本项目独立撰写（AI 辅助 + 规则审计） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 15,753 条；G1–G7 全部 100%（v1.60 新增 1,846 条 G7，批次 1.60） |
 | 原创义项/短语 | `senses_*.py`、`phrases_*.py`、`senses_phrases.py`、`data/cijie_senses_phrases.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 1,331 义项 + 1,715 短语 = 3,046 条 |
 | 原创用法易错提示 | `usage_notes*.py`、`data/cijie_usage_notes.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 758 条 / 526 词 |
 | 学段学习包 | `dist_data/cijie-*/stage_packs/` | 由上述原创数据按预设派生 | `CiJie-Original-Content-1.0` | 11 档 / 31,100 行；非官方课标词表 |
@@ -34,7 +34,7 @@
 
 - **许可层面**：原创内容采用可商用许可，作者自用不受限制；第三方成分各自保留许可。
 - **事实层面**：当前 15,753 词中 `auto_assisted_unreviewed` 15,441 词、`curated_overrides_unreviewed` 312 词；`pos` 覆盖 100%，但仍是自动辅助 + 人工核定混合层；IPA 为词典参考 + 人工校订 + 规则生成。
-- **内容层面**：核心 13,907 条（G7 余 1,846 词未覆盖）；义项/短语 3,046 条、用法 758 条，全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
+- **内容层面**：核心 15,753 条（G1–G7 全覆盖）；义项/短语 3,046 条、用法 758 条，全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
 - **发布层面**：面向用户时保留 `review_status`、`ipa_source` 与“自动辅助/参考分级”说明；儿童内容优先抽审；高 stakes 分班前对低置信 GAI 词复核。
 
 ## 4. 第三方署名文本（可直接放入 About / 版权页）

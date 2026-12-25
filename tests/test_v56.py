@@ -41,7 +41,7 @@ class TestV56(unittest.TestCase):
         roadmap = (ROOT / "docs" / "ROADMAP.md").read_text(encoding="utf-8")
         for token in ("不是官方课标", "高利害", "35.8%", "synthetic=true", "human_review=false"):
             self.assertIn(token, model)
-        for token in ("15,753", "13,907", "3,046", "31,100", "100%"):
+        for token in ("15,753", "15,753", "3,046", "31,100", "100%"):
             self.assertIn(token, data)
         for token in ("`participant_id`", "`item_id`", "`correct`", "0 / 1"):
             self.assertIn(token, playbook)
@@ -51,11 +51,11 @@ class TestV56(unittest.TestCase):
 
     def test_zenodo_and_citation_versions(self):
         z = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
-        self.assertEqual(z["version"], "1.59.0")
+        self.assertEqual(z["version"], "1.60.0")
         self.assertEqual(z["license"], "other-open")
         self.assertIn("DOI has not yet been minted", z["notes"])
         cit = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertIn("version: 1.59.0", cit)
+        self.assertIn("version: 1.60.0", cit)
         for stale in ("8,193", "G5 60.04%", "41 themes"):
             self.assertNotIn(stale, cit)
         self.assertIn("15,753-word", cit)

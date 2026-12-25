@@ -16,11 +16,11 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV48(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.59.0")
+        self.assertEqual(__version__, "1.60.0")
 
-    def test_core_content_13907(self):
-        self.assertEqual(len(CORE_ENTRIES), 13907)
-        self.assertEqual(len(CORE_BY_WORD), 13907)
+    def test_core_content_15753(self):
+        self.assertEqual(len(CORE_ENTRIES), 15753)
+        self.assertEqual(len(CORE_BY_WORD), 15753)
         words = {e["word"] for e in CORE_ENTRIES}
         for w in ("discreetly", "detestable", "disperse", "applaud"):
             self.assertIn(w, words)
@@ -48,19 +48,19 @@ class TestV48(unittest.TestCase):
         self.assertEqual(q["duplicate_sense_ids"], [])
         self.assertEqual(q["duplicate_phrase_texts"], [])
         self.assertLess(q["ngram8_repeated_instance_ratio"], 0.01)
-        self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3783)
-        self.assertEqual(q["coverage_by_band"]["G7"]["core"], 3641)
+        self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3788)
+        self.assertEqual(q["coverage_by_band"]["G7"]["core"], 5487)
         self.assertGreaterEqual(q["topn_coverage"]["2000"]["G6"]["coverage"], 0.98)
         self.assertGreaterEqual(q["topn_coverage"]["2000"]["G7"]["coverage"], 0.99)
 
     def test_health_and_editorial(self):
         health = json.loads((ROOT / "reports" / "v1.18" / "project_health_v154.json").read_text(encoding="utf-8"))
-        self.assertEqual(health["core_content"]["n_entries"], 13907)
+        self.assertEqual(health["core_content"]["n_entries"], 15753)
         self.assertEqual(health["core_content"]["g6_coverage"], 1.0)
-        self.assertEqual(health["core_content"]["g7_coverage"], 0.6636)
+        self.assertEqual(health["core_content"]["g7_coverage"], 1.0)
         self.assertEqual(health["senses_phrases"]["n_entries"], 3046)
         ed = json.loads((ROOT / "reports" / "v1.18" / "ai_editorial_review_v133.json").read_text(encoding="utf-8"))
-        self.assertEqual(ed["core_checked"], 13907)
+        self.assertEqual(ed["core_checked"], 15753)
         self.assertEqual(ed["core_issues"], 0)
         self.assertEqual(ed["senses_phrases_checked"], 3046)
         self.assertEqual(ed["senses_phrases_issues"], 0)

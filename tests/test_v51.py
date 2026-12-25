@@ -1,4 +1,4 @@
-"""v1.50 回归测试：G6/G7 高频缺口各补 250 条、核心 13,907 条、词频前 2,750 覆盖 100%。"""
+"""v1.50 回归测试：G6/G7 高频缺口各补 250 条、核心 15,753 条、词频前 2,750 覆盖 100%。"""
 
 from __future__ import annotations
 
@@ -15,11 +15,11 @@ from cijie.core_content import CORE_BY_WORD, CORE_ENTRIES
 
 class TestV51(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.59.0")
+        self.assertEqual(__version__, "1.60.0")
 
-    def test_core_content_13907(self):
-        self.assertEqual(len(CORE_ENTRIES), 13907)
-        self.assertEqual(len(CORE_BY_WORD), 13907)
+    def test_core_content_15753(self):
+        self.assertEqual(len(CORE_ENTRIES), 15753)
+        self.assertEqual(len(CORE_BY_WORD), 15753)
         words = {e["word"] for e in CORE_ENTRIES}
         for w in ("epilepsy", "tally", "underwood", "hungarian", "dismissing", "reparation"):
             self.assertIn(w, words)
@@ -27,7 +27,7 @@ class TestV51(unittest.TestCase):
         for e in CORE_ENTRIES:
             grades[e["grade_band"]] = grades.get(e["grade_band"], 0) + 1
         self.assertEqual(grades["G6"], 3788)
-        self.assertEqual(grades["G7"], 3641)
+        self.assertEqual(grades["G7"], 5487)
         with (ROOT / "data" / "cijie_lexicon.tsv").open("r", encoding="utf-8-sig", newline="") as fh:
             lex = {r["word"].strip().lower(): r for r in csv.DictReader(fh, delimiter="\t")}
         self.assertEqual({w.lower() for w in words} - set(lex), set())
@@ -35,11 +35,11 @@ class TestV51(unittest.TestCase):
     def test_quality_and_topn_v151(self):
         q = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v154.json").read_text(encoding="utf-8"))
         self.assertEqual(q["version"], "1.54.0")
-        self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3783)
+        self.assertEqual(q["coverage_by_band"]["G6"]["core"], 3788)
         self.assertEqual(q["coverage_by_band"]["G6"]["coverage"], 1.0)
-        self.assertEqual(q["coverage_by_band"]["G7"]["core"], 3641)
-        self.assertEqual(q["coverage_by_band"]["G7"]["coverage"], 0.6636)
-        self.assertEqual(q["core_examples_unique"], 13907)
+        self.assertEqual(q["coverage_by_band"]["G7"]["core"], 5487)
+        self.assertEqual(q["coverage_by_band"]["G7"]["coverage"], 1.0)
+        self.assertEqual(q["core_examples_unique"], 15753)
         self.assertEqual(q["core_duplicate_examples"], 0)
         self.assertEqual(q["exact_duplicate_examples_all"], 0)
         self.assertEqual(q["core_grade_mismatch_n"], 0)
@@ -54,17 +54,17 @@ class TestV51(unittest.TestCase):
         rep = json.loads((ROOT / "reports" / "v1.18" / "curriculum_alignment_v154.json").read_text(encoding="utf-8"))
         self.assertTrue(rep["ok"])
         self.assertEqual(rep["presets"]["cet6_core"]["selected"], 6000)
-        self.assertEqual(rep["presets"]["junior_core"]["grade_counts"]["G5"], 106)
+        self.assertEqual(rep["presets"]["junior_core"]["grade_counts"]["G5"], 110)
         self.assertEqual(rep["presets"]["senior_core"]["grade_counts"]["G6"], 320)
         self.assertEqual(rep["presets"]["cet6_core"]["grade_counts"]["G7"], 591)
-        self.assertEqual(rep["probes"]["sets"]["junior"]["relevant_preset_coverage"], 0.5817)
-        self.assertEqual(rep["probes"]["sets"]["senior"]["relevant_preset_coverage"], 0.8113)
-        self.assertEqual(rep["probes"]["sets"]["senior_advanced"]["relevant_preset_coverage"], 0.7229)
+        self.assertEqual(rep["probes"]["sets"]["junior"]["relevant_preset_coverage"], 0.6209)
+        self.assertEqual(rep["probes"]["sets"]["senior"]["relevant_preset_coverage"], 0.8396)
+        self.assertEqual(rep["probes"]["sets"]["senior_advanced"]["relevant_preset_coverage"], 0.6797)
         health = json.loads((ROOT / "reports" / "v1.18" / "project_health_v154.json").read_text(encoding="utf-8"))
         self.assertEqual(health["version"], "1.54.0")
-        self.assertEqual(health["core_content"]["n_entries"], 13907)
+        self.assertEqual(health["core_content"]["n_entries"], 15753)
         self.assertEqual(health["core_content"]["g6_coverage"], 1.0)
-        self.assertEqual(health["core_content"]["g7_coverage"], 0.6636)
+        self.assertEqual(health["core_content"]["g7_coverage"], 1.0)
         hf = health["core_content"]["high_frequency_core_coverage_top2750"]
         self.assertEqual(hf["G6"], 1.0)
         self.assertEqual(hf["G7"], 1.0)

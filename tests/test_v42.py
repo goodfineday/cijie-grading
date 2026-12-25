@@ -22,7 +22,7 @@ def read_tsv(p: Path):
 
 class V139Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.59.0")
+        self.assertEqual(cijie.__version__, "1.60.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -52,8 +52,8 @@ class V139Test(unittest.TestCase):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         core = read_tsv(ROOT / "data" / "cijie_core_content.tsv")
         core_words = {r["word"] for r in core}
-        self.assertEqual(len(core), 13907)
-        self.assertEqual(len(core_words), 13907)
+        self.assertEqual(len(core), 15753)
+        self.assertEqual(len(core_words), 15753)
         for g in ("G1", "G2", "G3", "G4", "G5"):
             words = [r["word"] for r in rows if r["grade_band"] == g]
             self.assertTrue(all(w in core_words for w in words), g)
@@ -62,7 +62,7 @@ class V139Test(unittest.TestCase):
         self.assertEqual(by_band["G4"], 1608)
         self.assertEqual(by_band["G5"], 2491)
         self.assertEqual(by_band["G6"], 3788)
-        self.assertEqual(by_band["G7"], 3641)
+        self.assertEqual(by_band["G7"], 5487)
 
     def test_11_presets_full_core_and_safe(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")

@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V135Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.59.0")
+        self.assertEqual(cijie.__version__, "1.60.0")
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_zero_low_confidence_and_full_coverage(self):
@@ -60,13 +60,13 @@ class V135Test(unittest.TestCase):
 
     def test_core_and_senses_expansion(self):
         core = read_tsv(ROOT / 'data' / 'cijie_core_content.tsv')
-        self.assertEqual(len(core), 13907)
+        self.assertEqual(len(core), 15753)
         by_band = Counter(r['grade_band'] for r in core)
         self.assertEqual(by_band['G1'], 400)
         self.assertEqual(by_band['G2'], 400)
         self.assertEqual(by_band['G6'], 3788)
-        self.assertEqual(by_band['G7'], 3641)
-        self.assertEqual(len({r['word'] for r in core}), 13907)
+        self.assertEqual(by_band['G7'], 5487)
+        self.assertEqual(len({r['word'] for r in core}), 15753)
         sp = read_tsv(ROOT / 'data' / 'cijie_senses_phrases.tsv')
         self.assertEqual(sum(1 for r in sp if r['type'] == 'sense'), 1331)
         self.assertEqual(sum(1 for r in sp if r['type'] == 'phrase'), 1715)
@@ -75,10 +75,10 @@ class V135Test(unittest.TestCase):
         self.assertTrue(audit['ok'])
 
     def test_data_contract_v135(self):
-        out = ROOT / 'dist_data' / 'cijie-1.59.0'
+        out = ROOT / 'dist_data' / 'cijie-1.60.0'
         manifest = json.loads((out / 'manifest.json').read_text(encoding='utf-8'))
-        self.assertEqual(manifest['lexicon_version'], '1.59.0')
-        self.assertEqual(manifest['counts'], {'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 13907, 'senses_phrases': 3046, 'word_topics': 6595, 'words_tagged': 6333, 'usage_notes': 758, 'content_provenance': 13907})
+        self.assertEqual(manifest['lexicon_version'], '1.60.0')
+        self.assertEqual(manifest['counts'], {'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 15753, 'senses_phrases': 3046, 'word_topics': 6595, 'words_tagged': 6333, 'usage_notes': 758, 'content_provenance': 15753})
         for name, meta in manifest['files'].items():
             self.assertEqual(hashlib.sha256((out / name).read_bytes()).hexdigest(), meta['sha256'], name)
 

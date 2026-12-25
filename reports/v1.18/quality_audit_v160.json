@@ -1,0 +1,74 @@
+{
+  "version": "1.60.0",
+  "core": {
+    "entries": 15753,
+    "unique_words": 15753,
+    "missing": 0,
+    "extra": 0,
+    "band_counts": {
+      "G1": 400,
+      "G2": 400,
+      "G3": 1579,
+      "G4": 1608,
+      "G5": 2491,
+      "G6": 3788,
+      "G7": 5487
+    },
+    "coverage_by_band": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 1.0,
+      "G7": 1.0
+    },
+    "new_entries": 1846,
+    "new_unique": 1846,
+    "new_missing_word_in_example": [],
+    "new_latin_meanings": [],
+    "new_bad_length": [],
+    "examples_missing_word_all": [],
+    "duplicate_examples": [],
+    "example_len_min": 4,
+    "example_len_max": 15,
+    "no_cjk_meanings": []
+  },
+  "provenance": {
+    "rows": 15753,
+    "missing_words": [],
+    "extra_words": [],
+    "new_rows": 1846,
+    "new_batch_versions": {
+      "1.60": 1846
+    },
+    "non_synthetic": 0,
+    "human_reviewed_claims": 0
+  },
+  "ai_simulated_review": {
+    "version": "1.60.0",
+    "kind": "ai_simulated_teacher_review",
+    "reviewer": "AI self-review with deterministic rubric (simulated teacher)",
+    "synthetic": true,
+    "human_review": false,
+    "sampling": "deterministic SHA-256 ordering, first 384 of 1,846 new entries",
+    "population": 1846,
+    "sample_size": 384,
+    "rubric": [
+      "中文释义含汉字",
+      "新增释义不含拉丁字母",
+      "例句包含词头（不区分大小写）",
+      "例句 5–12 词",
+      "无占位符"
+    ],
+    "passed": 384,
+    "failed": 0,
+    "note": "仅为合成规则审校，不替代真人教师逐条审读；不构成效度或法律意见。"
+  },
+  "files": {
+    "data/cijie_core_content.tsv": "7d6955ee0de48ec66fc9f288df2ad4ce1e909260483ca972a02157a1c54d80ac",
+    "data/cijie_core_provenance.tsv": "478e2fdc62700c14455f242ec3db970c23582519d4c3646ebd910afc8af8a109",
+    "data/cijie_lexicon.tsv": "dc182f2272b5d700295a5ae0fd548f88fd52361dac8e2ec33bd07b7439ca2104"
+  },
+  "passed": true
+}

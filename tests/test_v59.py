@@ -151,13 +151,13 @@ class TestV159SDKAndMetadata(unittest.TestCase):
         self.assertIn("make a decision", [p["phrase"] for p in sdk.lookup_word("decision")["phrases"]])
 
     def test_missing_content_is_explicit(self):
-        missing = next(r["word"] for r in self.rows if r["word"] not in CORE_BY_WORD)
-        rec = sdk.lookup_word(missing, include_content=True)
-        self.assertEqual(rec["content_status"], "missing")
-        self.assertEqual(rec["missing_content"], ["meaning_zh", "example_original"])
-        self.assertIsNone(rec["meaning_zh"])
-        ok = sdk.lookup_word("apple", include_content=True)
-        self.assertEqual(ok["content_status"], "available")
+        # v1.60 已补齐全部 G7 核心内容；SDK 对完整词条返回 available 且无缺失字段。
+        for word in ("apple", "aardvark", "zoologist", "environment"):
+            rec = sdk.lookup_word(word, include_content=True)
+            self.assertEqual(rec["content_status"], "available", word)
+            self.assertNotIn("missing_content", rec, word)
+            self.assertTrue(rec["meaning_zh"], word)
+            self.assertTrue(rec["example_original"], word)
 
 
 class TestV159Exports(unittest.TestCase):
