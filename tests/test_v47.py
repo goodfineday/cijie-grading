@@ -1,0 +1,68 @@
+"""v1.46 回归测试：G6/G7 词频前 1,750 核心补齐、义项/短语 1,600 条与健康看板。"""
+
+from __future__ import annotations
+
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+from cijie import __version__
+from cijie.core_content import CORE_ENTRIES
+from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
+
+
+class TestV47(unittest.TestCase):
+    def test_version(self):
+        self.assertEqual(__version__, "1.46.0")
+
+    def test_core_content_11387(self):
+        self.assertEqual(len(CORE_ENTRIES), 11387)
+        self.assertEqual(len({e["word"] for e in CORE_ENTRIES}), 11387)
+        words = {e["word"] for e in CORE_ENTRIES}
+        for w in ("prevalent", "monastery", "coronation", "rhinoceros"):
+            self.assertIn(w, words)
+
+    def test_senses_phrases_1600(self):
+        self.assertEqual(len(SENSE_ENTRIES), 446)
+        self.assertEqual(len(PHRASE_ENTRIES), 1154)
+        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1154)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 1600)
+        phrases = {e["phrase"] for e in PHRASE_ENTRIES}
+        for p in ("take shape", "zero in on", "run up"):
+            self.assertIn(p, phrases)
+
+    def test_health_v146(self):
+        health = json.loads(
+            (ROOT / "reports" / "v1.18" / "project_health_v146.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(health["version"], "1.46.0")
+        self.assertEqual(health["core_content"]["n_entries"], 11387)
+        self.assertEqual(health["core_content"]["probe_core_missing_n"], 0)
+        for g in ("G1", "G2", "G3", "G4", "G5", "G6", "G7"):
+            self.assertEqual(health["core_content"]["high_frequency_core_coverage"][g], 1.0)
+            self.assertEqual(health["core_content"]["high_frequency_core_coverage_top1250"][g], 1.0)
+            self.assertEqual(health["core_content"]["high_frequency_core_coverage_top1500"][g], 1.0)
+            self.assertEqual(health["core_content"]["high_frequency_core_coverage_top1750"][g], 1.0)
+        self.assertEqual(health["senses_phrases"]["n_entries"], 1600)
+
+    def test_data_contract_v146(self):
+        out = ROOT / "dist_data" / "cijie-1.46.0"
+        manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["lexicon_version"], "1.46.0")
+        self.assertEqual(
+            manifest["counts"],
+            {
+                "lexicon": 15753,
+                "lexicon_clean": 15753,
+                "core_content": 11387,
+                "senses_phrases": 1600,
+                "word_topics": 6595,
+                "words_tagged": 6333,
+            },
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

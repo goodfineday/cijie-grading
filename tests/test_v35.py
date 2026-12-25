@@ -27,7 +27,7 @@ def _lex(path: Path):
 
 class V132Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.45.0")
+        self.assertEqual(cijie.__version__, "1.46.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -63,22 +63,22 @@ class V132Test(unittest.TestCase):
         self.assertGreater(summ["gai_margin_lt_1"], 2500)
 
     def test_core_content_and_senses_v132(self):
-        self.assertEqual(len(CORE_ENTRIES), 11002)
-        self.assertEqual(len(CORE_BY_WORD), 11002)
+        self.assertEqual(len(CORE_ENTRIES), 11387)
+        self.assertEqual(len(CORE_BY_WORD), 11387)
         counts = Counter(e["grade_band"] for e in CORE_ENTRIES)
         self.assertEqual(counts["G1"], 400)
         self.assertEqual(counts["G2"], 400)
         self.assertEqual(counts["G5"], 2496)
-        self.assertEqual(counts["G6"], 2496)
-        self.assertEqual(counts["G7"], 2023)
+        self.assertEqual(counts["G6"], 2682)
+        self.assertEqual(counts["G7"], 2222)
         for w in ("vaguely", "parental", "cautious"):
             self.assertIn(w, CORE_BY_WORD)
             self.assertTrue(CORE_BY_WORD[w]["meaning_zh"])
             self.assertTrue(CORE_BY_WORD[w]["example_original"])
         self.assertEqual(len(SENSE_ENTRIES), 446)
-        self.assertEqual(len(PHRASE_ENTRIES), 954)
+        self.assertEqual(len(PHRASE_ENTRIES), 1154)
         self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 446)
-        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 954)
+        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1154)
         # 123 个多词性词全部至少 2 条义项
         rows = _lex(ROOT / "data" / "cijie_lexicon.tsv")
         multi = [r["word"] for r in rows if r.get("pos_secondary", "").strip()]
@@ -107,16 +107,16 @@ class V132Test(unittest.TestCase):
         self.assertIn("review_tier", rows[0])
         self.assertTrue(all(r["review_status"] in ("auto_assisted_unreviewed", "curated_overrides_unreviewed") for r in rows))
         rep = json.loads((ROOT / "reports" / "v1.18" / "ai_pre_review_v132.json").read_text(encoding="utf-8"))
-        self.assertEqual(rep["precheck"]["n_checked"], 11002)
+        self.assertEqual(rep["precheck"]["n_checked"], 11387)
         self.assertEqual(rep["precheck"]["n_flagged"], 0)
         self.assertIn("不是真人", rep["note"])
 
     def test_data_contract_export(self):
-        out = ROOT / "dist_data" / "cijie-1.45.0"
+        out = ROOT / "dist_data" / "cijie-1.46.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["schema_version"], "cijie-data-contract-1.1")
-        self.assertEqual(manifest["lexicon_version"], "1.45.0")
-        self.assertEqual(manifest["counts"], {"lexicon": 15753, "lexicon_clean": 15753, "core_content": 11002, "senses_phrases": 1400, "word_topics": 6595, "words_tagged": 6333})
+        self.assertEqual(manifest["lexicon_version"], "1.46.0")
+        self.assertEqual(manifest["counts"], {"lexicon": 15753, "lexicon_clean": 15753, "core_content": 11387, "senses_phrases": 1600, "word_topics": 6595, "words_tagged": 6333})
         for name, meta in manifest["files"].items():
             data = (out / name).read_bytes()
             self.assertEqual(hashlib.sha256(data).hexdigest(), meta["sha256"], name)
