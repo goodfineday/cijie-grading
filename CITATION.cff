@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.56.0
+version: 1.57.0
 date-released: "2026-12-25"
 license: MIT
 authors:
@@ -24,9 +24,13 @@ abstract: >-
   learning packs (31,100 rows). It uses an original frequency profile
   (CiJie-Original-Frequency-1.4) computed from public-domain Project Gutenberg
   texts and 65 original CiJie corpus texts; no wordfreq or third-party
-  frequency table is used. Version 1.56 adds a high-level Python SDK, a local
-  HTTP API with anonymous response collection, a stratified pilot kit, a
-  real-data efficacy analysis entry point, and a transparent rule-based
+  frequency table is used. Version 1.57 adds a standard-library multi-format
+  export layer (Anki TSV, Quizlet TSV, XLSX, printable HTML, JSON/CSV and
+  mini-program offline packs with deterministic ZIP bundles) and a local
+  anonymous spaced-review and error-diagnosis loop with a transparent
+  1/3/7/14/30/60-day stage table. Version 1.56 added a high-level Python SDK,
+  a local HTTP API with anonymous response collection, a stratified pilot kit,
+  a real-data efficacy analysis entry point, and a transparent rule-based
   content review queue. The package includes uncertainty estimation,
   probability calibration, psychometric validation tools, an anonymous
   feedback-to-Rasch data loop, a model card, a data card, and a

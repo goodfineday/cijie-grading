@@ -37,7 +37,18 @@ from .calibration import classify_with_boundaries, midpoint_boundaries
 from .corpus import build_frequency_table, write_frequency_tsv
 from .external_validation import write_external_validation_report
 from .feedback import write_feedback_report
+from .exporters import DEFAULT_FORMATS as EXPORT_FORMATS, export_learning_pack
 from .pilot import analyze_pilot, write_pilot_kit
+from .review import (
+    apply_responses,
+    build_daily_plan,
+    diagnose_state,
+    init_learner_state,
+    load_learner_state,
+    load_response_rows,
+    render_plan_markdown,
+    save_learner_state,
+)
 from .sdk import analyze_wordlist, batch_grade, lookup_word, render_wordlist_markdown
 from .api_server import create_server
 from .diagnostics import (
@@ -1467,6 +1478,127 @@ def cmd_pilot_analyze(args: argparse.Namespace) -> int:
     return 0 if report.get("ok") else 2
 
 
+def cmd_export(args: argparse.Namespace) -> int:
+    try:
+        words = _read_words_for_analyze(args) if (args.words or args.input) else None
+        result = export_learning_pack(
+            words=words,
+            preset=args.preset,
+            out_dir=args.out,
+            formats=args.format or None,
+            include_content=not args.no_content,
+            bundle=not args.no_zip,
+            generated_at=args.date,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(f"学习包已导出：{result['out_dir']}")
+        print(f"  词数 {result['count']}；格式：{', '.join(result['formats'])}；未匹配 {len(result['unknown_words'])} 个")
+        for name, meta in result["manifest"]["files"].items():
+            print(f"  - {name}（{meta['bytes']} 字节）")
+        if result.get("bundle"):
+            print(f"  ZIP：{result['bundle']}")
+        print("  边界：11 档预设不是官方课标；释义/例句/用法为 AI 辅助原创内容（synthetic=true / human_review=false）。")
+    return 0
+
+
+def cmd_review_init(args: argparse.Namespace) -> int:
+    try:
+        state = init_learner_state(args.learner_id, preset=args.preset, created_at=args.date)
+        save_learner_state(args.state, state)
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps({"ok": True, "state": str(Path(args.state).resolve()), "learner_id": state["learner_id"], "preset": state["preset"]}, ensure_ascii=False, indent=2))
+    else:
+        print(f"已创建匿名学习者状态：{args.state}")
+        print(f"  learner_id={state['learner_id']}  preset={state['preset'] or '未指定'}  date={state['created_at']}")
+        print("  下一步：用 `cijie review update --state ... --input responses.csv` 导入作答记录。")
+    return 0
+
+
+def cmd_review_update(args: argparse.Namespace) -> int:
+    try:
+        state = load_learner_state(args.state)
+        rows = load_response_rows(args.input)
+        result = apply_responses(state, rows, as_of=args.date)
+        out_path = args.out or args.state
+        save_learner_state(out_path, result["state"])
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    summary = result["summary"]
+    summary["state"] = str(Path(out_path).resolve())
+    if args.json:
+        print(json.dumps(summary, ensure_ascii=False, indent=2))
+    else:
+        print(f"已更新学习者状态：{out_path}")
+        print(f"  应用 {summary['applied']} 条；词卡 {summary['n_cards']} 张；未收录跳过 {len(summary['skipped_unknown'])} 个")
+        if summary.get("error_counts"):
+            print("  错因计数：" + "；".join(f"{k}={v}" for k, v in summary["error_counts"].items()))
+    return 0
+
+
+def cmd_review_plan(args: argparse.Namespace) -> int:
+    try:
+        state = load_learner_state(args.state)
+        plan = build_daily_plan(
+            state,
+            preset=args.preset,
+            as_of=args.date,
+            new_limit=args.new_limit,
+            review_limit=args.review_limit,
+            weak_limit=args.weak_limit,
+            include_new=not args.no_new,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    md = render_plan_markdown(plan)
+    if args.out:
+        out = Path(args.out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(md, encoding="utf-8")
+    if args.json_out:
+        jp = Path(args.json_out)
+        jp.parent.mkdir(parents=True, exist_ok=True)
+        jp.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
+    if args.json:
+        print(json.dumps(plan, ensure_ascii=False, indent=2))
+    elif args.quiet:
+        c = plan["counts"]
+        print(f"date={plan['date']} total={c['total']} due={c['due']} weak={c['weak']} new={c['new']}")
+    else:
+        print(md)
+    if args.out:
+        print(f"[已写入] {args.out}", file=sys.stderr)
+    return 0
+
+
+def cmd_review_diagnose(args: argparse.Namespace) -> int:
+    try:
+        diag = diagnose_state(load_learner_state(args.state), top_n=args.top_n)
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(diag, ensure_ascii=False, indent=2))
+    else:
+        s = diag["summary"]
+        print(f"学习者 {diag['learner_id']}：词卡 {s['n_cards']}，掌握 {s['mastered']}，稳固 {s['solid']}，学习中 {s['learning']}，未掌握 {s['unmastered']}；薄弱 {s['weak_count']}")
+        if diag.get("error_counts"):
+            labels = diag.get("error_labels") or {}
+            print("错因分布：" + "；".join(f"{labels.get(k, k)} {v}" for k, v in diag["error_counts"].items()))
+        for w in diag["weak_words"]:
+            print(f"  - {w['word']}（风险 {w['risk']}，{w['last_error_type_zh']}）：{w['suggested_focus']}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="cijie",
@@ -1730,6 +1862,56 @@ def build_parser() -> argparse.ArgumentParser:
     q.add_argument("--min-matched", type=int, default=20)
     q.add_argument("--json", action="store_true")
     q.set_defaults(func=cmd_pilot_analyze)
+
+    p = sub.add_parser("export", help="导出多端学习包（Anki / Quizlet / XLSX / 打印 HTML / JSON / 小程序离线包 / ZIP）")
+    p.add_argument("--preset", choices=list(SCHOOL_PRESETS), help="按 11 档学段预设导出（如 junior_core）")
+    p.add_argument("--words", help="自定义词表：逗号/换行/空格分隔（与 --preset 二选一）")
+    p.add_argument("--input", help="自定义词表文件（TXT 或含 word 列的 CSV/TSV）")
+    p.add_argument("--out", required=True, help="输出目录")
+    p.add_argument("--format", action="append", choices=list(EXPORT_FORMATS) + ["all"], help="导出格式，可重复指定；省略=全部")
+    p.add_argument("--no-content", action="store_true", help="不加载释义/例句/义项/用法")
+    p.add_argument("--no-zip", action="store_true", help="不生成同名 ZIP 学习包")
+    p.add_argument("--date", help="可选：写入清单的生成日期 YYYY-MM-DD")
+    p.add_argument("--json", action="store_true", help="输出 JSON 结果")
+    p.set_defaults(func=cmd_export)
+
+    p = sub.add_parser("review", help="匿名学习者间隔复习、错词诊断与每日计划（本地 JSON 状态）")
+    rsub = p.add_subparsers(dest="review_command", required=True)
+    q = rsub.add_parser("init", help="创建匿名学习者状态文件")
+    q.add_argument("--learner-id", required=True, help="匿名编号（如 student_01；不得用手机号/邮箱）")
+    q.add_argument("--preset", choices=list(SCHOOL_PRESETS), help="默认学段预设")
+    q.add_argument("--state", required=True, help="状态 JSON 路径")
+    q.add_argument("--date", help="创建日期 YYYY-MM-DD（默认今天）")
+    q.add_argument("--json", action="store_true")
+    q.set_defaults(func=cmd_review_init)
+
+    q = rsub.add_parser("update", help="导入匿名作答记录并更新复习阶段")
+    q.add_argument("--state", required=True, help="状态 JSON 路径")
+    q.add_argument("--input", required=True, help="作答 CSV/TSV：word,correct[,error_type,date]")
+    q.add_argument("--out", help="可选：输出到新状态文件（默认覆盖 --state）")
+    q.add_argument("--date", help="记录未带 date 时使用的默认日期 YYYY-MM-DD")
+    q.add_argument("--json", action="store_true")
+    q.set_defaults(func=cmd_review_update)
+
+    q = rsub.add_parser("plan", help="生成某天的到期复习 + 薄弱词 + 新词计划")
+    q.add_argument("--state", required=True, help="状态 JSON 路径")
+    q.add_argument("--preset", choices=list(SCHOOL_PRESETS), help="新词来源预设（默认用状态里的 preset）")
+    q.add_argument("--date", help="计划日期 YYYY-MM-DD（默认今天）")
+    q.add_argument("--new-limit", type=int, default=10)
+    q.add_argument("--review-limit", type=int, default=20)
+    q.add_argument("--weak-limit", type=int, default=5)
+    q.add_argument("--no-new", action="store_true", help="不安排新词")
+    q.add_argument("--out", help="输出 Markdown 路径")
+    q.add_argument("--json-out", help="输出完整 JSON 路径")
+    q.add_argument("--json", action="store_true")
+    q.add_argument("--quiet", action="store_true")
+    q.set_defaults(func=cmd_review_plan)
+
+    q = rsub.add_parser("diagnose", help="查看错因分布与薄弱词")
+    q.add_argument("--state", required=True, help="状态 JSON 路径")
+    q.add_argument("--top-n", type=int, default=10)
+    q.add_argument("--json", action="store_true")
+    q.set_defaults(func=cmd_review_diagnose)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)

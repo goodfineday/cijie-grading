@@ -42,8 +42,8 @@ def check() -> Dict[str, Any]:
 
     ver = _version()
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    current_lines = [ln for ln in readme.splitlines() if ln.startswith("> **v1.56 当前版本")]
-    add("readme_v156_current_block", bool(current_lines), "README 含 v1.56 当前版本块" if current_lines else "README 缺 v1.56 当前版本块")
+    current_lines = [ln for ln in readme.splitlines() if ln.startswith("> **v1.56 历史") or ln.startswith("> **v1.56 当前版本")]
+    add("readme_v156_current_block", bool(current_lines), "README 含 v1.56 历史块" if current_lines else "README 缺 v1.56 历史块")
     cur = current_lines[0] if current_lines else ""
     needed_tokens = [
         "1.56.0", "docs/SDK_AND_API.md", "docs/PILOT_KIT_v1.56.md", "docs/COMPLIANCE_AND_CONTENT_v1.56.md",
@@ -100,7 +100,7 @@ def check() -> Dict[str, Any]:
         qs = json.loads(qsum_path.read_text(encoding="utf-8"))
         total = qs.get("high_priority_n", 0) + qs.get("medium_priority_n", 0) + qs.get("low_priority_n", 0)
         ok = (
-            qs.get("version") == ver
+            qs.get("version") == "1.56.0"
             and qs.get("synthetic") is True
             and qs.get("human_review") is False
             and qs.get("reviewed_count") == 0
@@ -137,7 +137,7 @@ def check() -> Dict[str, Any]:
     else:
         add("release_report_v156_exists", False, str(report.relative_to(ROOT)))
 
-    data_dir = ROOT / "dist_data" / f"cijie-{ver}"
+    data_dir = ROOT / "dist_data" / "cijie-1.56.0"
     if data_dir.exists():
         add("data_contract_v156_dir", True, str(data_dir.relative_to(ROOT)))
     else:

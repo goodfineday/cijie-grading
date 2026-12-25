@@ -1,4 +1,4 @@
-# 词阶 CiJie 路线图（v1.56 → v2.0）
+# 词阶 CiJie 路线图（v1.57 → v2.0）
 
 > 原则：**不再以“词条更多”作为主要目标**。下一阶段的重点是真实学习效度、可信度收口、产品化接口与生态建设。状态标注：`已完成` / `进行中` / `待真实数据` / `待外部资源`。
 
@@ -9,7 +9,14 @@
 - **真实效度工具** `已完成`：`scripts/real_efficacy_v155.py`，把匿名作答日志转为 Rasch 难度、CJI 相关、bootstrap 置信区间与样本充分性报告；严格区分真实数据与合成演示。
 - **CI 加固** `已完成`：CI 增加文档一致性检查、全量内容审计、来源核验与真实效度工具自检。
 
-## v1.56 — 产品化接口与真实数据采集启动版（当前版本）
+## v1.57 — 多端学习导出与复习闭环版（当前版本）
+
+- **多端导出层** `已完成`：`cijie export` 支持 Anki TSV、Quizlet TSV、Excel XLSX、自包含 A4 打印 HTML、JSON、CSV 与小程序离线包（`manifest.json` + `words.jsonl` + 7 天 `plan.json`），并打包确定性 ZIP 与 SHA-256 清单；支持 11 档预设或自定义词表，单次最多 6,000 词。
+- **间隔复习与错词诊断** `已完成`：`cijie review init/update/plan/diagnose` 以本地匿名 JSON 状态记录作答，使用项目原创透明阶段表 1/3/7/14/30/60 天排程；输出错因分布、薄弱词风险分与建议动作、到期复习 + 薄弱词 + 新词每日计划及 Markdown/JSON 报告。
+- **验证与文档** `已完成`：新增 `tests/test_v58.py`、`scripts/doc_consistency_v157.py` 与 `docs/EXPORTERS_AND_REVIEW_v1.57.md`；全量测试与文档一致性检查通过。
+- **真实数据与外部验证** `待真实数据`：仍没有真实学生试测、真人教师双评、律师意见、软著、商标与 Zenodo DOI；所有 AI 辅助内容与导出内容保持 `synthetic=true / human_review=false`。
+
+## v1.56 — 产品化接口与真实数据采集启动版（历史版本）
 
 - **高层 SDK 与 CLI** `已完成`：`cijie.sdk` 提供单词查询、批量分级、11 档词表画像、7 天学习路径、文本画像与 Markdown 报告；CLI 新增 `lookup`、`analyze`、`serve`、`pilot init/analyze`。
 - **本地 HTTP API** `已完成`：仅标准库、默认 `127.0.0.1`；查询/分级/画像端点与匿名作答端点；字段白名单、PII 拒绝、去重、限额与聚合摘要；无鉴权，不面向公网。
@@ -23,7 +30,7 @@
 - 发布 Python SDK / REST API：单词查询、批量分级、文本难度画像、学段学习包读取。
 - 导出格式：Anki、Quizlet、Excel、PDF 默写本、小程序离线包。
 - 接入自适应间隔复习与错词诊断，让分级结果直接驱动“今天学什么、怎么复习”。
-- `部分提前完成`：SDK 与本机 HTTP API 已在 v1.56 落地；Anki/Quizlet/Excel/PDF 导出、自适应间隔复习与错词诊断仍待 v1.60 及以后实现。
+- `部分提前完成`：SDK 与本机 HTTP API 已在 v1.56 落地；Anki/Quizlet/Excel/PDF 导出、小程序离线包、基础间隔复习与错词诊断已在 v1.57 落地；自适应参数校准、微信小程序端接入与 PDF 默写本模板仍待后续实现。
 
 ## v1.70 — 知识结构版
 

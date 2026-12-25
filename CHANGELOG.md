@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.57.0] — 2026-12-25
+
+### 多端学习导出与复习闭环：Anki / Quizlet / XLSX / 打印 HTML / 小程序离线包 / 间隔复习 / 错词诊断
+
+- **多端导出层**：新增 `src/cijie/exporters.py`，支持 `json`、`csv`（UTF-8 BOM）、`anki`（Anki 可导入 TSV：正面=单词+音标，背面=词性+释义+原创例句+易错提示，标签 `CiJie::G3` / `CiJie::preset_*`）、`quizlet`（两列 TSV）、`xlsx`（最小 OOXML 工作簿，含“词表”“说明”两页、冻结首行、筛选、表头样式、列宽与自动换行）、`html`（自包含 A4 打印页）、`miniprogram`（`manifest.json` + `words.jsonl` + 7 天 `plan.json`）与确定性 ZIP（固定时间戳/排序，附 SHA-256 清单）；全部由标准库生成，无新增依赖、无外部模板。
+- **CLI**：新增 `cijie export --preset ... | --words ... | --input ... --out DIR [--format ...] [--no-zip] [--json]`。
+- **复习闭环层**：新增 `src/cijie/review.py`，本地匿名 JSON 状态（`cijie-learner-state-1.0`）、作答 CSV/TSV 校验（`word,correct[,error_type,date]`）、项目原创透明阶段表（1/3/7/14/30/60 天；答对升一级，答错降两级并次日重来）、错因诊断（词义/拼写/发音/用法/听辨/词形/其他）、到期复习 + 薄弱词 + 新词每日计划与 Markdown/JSON 报告；`learner_id` 仅允许匿名编号，拒绝邮箱/手机号；`history` 仅保留 `date/word/correct/error_type`，最多 10,000 条。
+- **CLI**：新增 `cijie review init/update/plan/diagnose`。
+- **演示与文档**：新增 `docs/EXPORTERS_AND_REVIEW_v1.57.md`、`docs/DEMO_EXPORT_REVIEW_v1.57.md`、`reports/v1.18/RELEASE_REPORT_v1.57.0.md`、`scripts/demo_export_review_v157.py` 与 `scripts/doc_consistency_v157.py`；更新 README 当前版本块、ROADMAP、MODEL_CARD/DATA_CARD/SDK_AND_API 与 CI。
+- **版本、契约与测试**：包版本、`pyproject.toml`、`CITATION.cff`、`.zenodo.json` 统一为 `1.57.0`；重建 `dist_data/cijie-1.57.0/`（7 个 JSONL + schema + manifest + NOTICE + 11 档 31,100 行学习包）；新增 `tests/test_v58.py` 14 项（全部导出格式、XLSX/XML、确定性 ZIP、复习阶段转换、错因诊断、每日计划与 CLI），全量测试通过（skipped=2）。
+- **版权与诚实边界**：本轮未新增词条、释义、例句、义项、短语、用法或 IPA 来源，主词库 15,753 词、IPA 100% 与核心 13,907 条内容保持不变；导出与复习内容为本地生成，不复制 Anki/FSRS/SM2 或任何外部模板；11 档预设仍为原创可配置预设，**不是官方课标词表**；释义/例句/用法与导出内容仍为 `synthetic=true / human_review=false`；项目仍**没有真实学生数据**，真人教师双评、律师意见、软著、商标与 Zenodo DOI 仍未完成，不宣称绝对零法律风险；IPA 按用户要求暂不追求完全自有版权。
+
 ## [1.56.0] — 2026-12-25
 
 ### 产品化接口与真实数据采集启动：Python SDK、本地 API、Pilot Kit 与规则预检审校队列

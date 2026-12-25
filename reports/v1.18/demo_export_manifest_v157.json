@@ -1,0 +1,113 @@
+{
+  "version": "1.57.0",
+  "demo_date": "2026-12-25",
+  "plan_date": "2026-12-22",
+  "export": {
+    "count": 15,
+    "unknown_words": [],
+    "formats": [
+      "json",
+      "csv",
+      "anki",
+      "quizlet",
+      "xlsx",
+      "html",
+      "miniprogram"
+    ],
+    "files": {
+      "anki_import.tsv": {
+        "bytes": 3299,
+        "sha256": "c311885abaa50991d9e81a705c18eb3719657debaa3442abf9dd9e21ad83c2a1"
+      },
+      "cijie_words.xlsx": {
+        "bytes": 6184,
+        "sha256": "5d5ef13dd76c87e134cea05e7481d71b852f6a934dd233599091f678aa3a81c5"
+      },
+      "miniprogram/manifest.json": {
+        "bytes": 614,
+        "sha256": "e6dc523e5c7e2337d8aac396e0d27b1186b8792d86fe7cf5ab457fca4c44cf8b"
+      },
+      "miniprogram/plan.json": {
+        "bytes": 1385,
+        "sha256": "b72b87d436672bce73674a0d3651ad60e792cae4fe5cd0b585b3504032df3723"
+      },
+      "miniprogram/words.jsonl": {
+        "bytes": 4651,
+        "sha256": "d593dc192c0f33b8c60e47f0cb9796549895a3f1560a16ad555bba7693dd6e25"
+      },
+      "printable.html": {
+        "bytes": 7215,
+        "sha256": "a108b6567a4f3bbb2864dc0ccc423eb02579a9758cd3f7fc4cf96cbc5f356645"
+      },
+      "quizlet_import.tsv": {
+        "bytes": 1049,
+        "sha256": "ead4c6745b35d869d3e5e4b599b2c92d1fac9ded0ec9c80e23ee89376e47b54f"
+      },
+      "words.csv": {
+        "bytes": 3015,
+        "sha256": "2e20e241c184cfe09534e3b377b3733739327db2a0afb0f6a9345260c45150b0"
+      },
+      "words.json": {
+        "bytes": 30391,
+        "sha256": "90712b47ca31cdace0fe5534fb2b9f0a2508e328d75f38406a466f6b633d8c89"
+      }
+    },
+    "bundle_bytes": 21093,
+    "synthetic": true,
+    "human_review": false,
+    "is_official_curriculum": false
+  },
+  "review": {
+    "learner_id": "demo_student_01",
+    "n_cards": 7,
+    "applied": 20,
+    "error_counts": {
+      "meaning": 2,
+      "spelling": 2,
+      "pronunciation": 1
+    },
+    "diagnosis_summary": {
+      "n_cards": 7,
+      "mastered": 0,
+      "solid": 0,
+      "learning": 7,
+      "unmastered": 0,
+      "weak_count": 4,
+      "top_error_type": "meaning",
+      "top_error_type_zh": "词义理解"
+    },
+    "weak_words": [
+      "protect",
+      "healthy",
+      "improve",
+      "environment"
+    ],
+    "plan_counts": {
+      "due": 3,
+      "weak": 1,
+      "new": 8,
+      "total": 12,
+      "review_cap": 20,
+      "new_cap": 8,
+      "weak_cap": 5
+    },
+    "due_words": [
+      "protect",
+      "healthy",
+      "improve"
+    ],
+    "weak_plan_words": [
+      "environment"
+    ],
+    "new_words": [
+      "being",
+      "near",
+      "the",
+      "and",
+      "was",
+      "his",
+      "you",
+      "for"
+    ]
+  }
+}
