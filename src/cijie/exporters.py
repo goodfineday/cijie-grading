@@ -56,6 +56,7 @@ _XLSX_COLUMNS: Tuple[Tuple[str, str, int], ...] = (
     ("pos", "词性", 10),
     ("meaning_zh", "中文释义", 24),
     ("example_original", "原创例句", 48),
+    ("example_zh", "例句译文", 36),
     ("senses_text", "义项", 36),
     ("phrases_text", "常用短语", 36),
     ("usage_text", "易错用法", 36),
@@ -215,6 +216,7 @@ def _flat_record(rec: Mapping[str, Any]) -> Dict[str, Any]:
         "pos": rec.get("pos", ""),
         "meaning_zh": rec.get("meaning_zh") or "",
         "example_original": rec.get("example_original") or "",
+        "example_zh": rec.get("example_zh") or "",
         "senses_text": _senses_text(rec),
         "phrases_text": _phrases_text(rec),
         "usage_text": _usage_text(rec),
@@ -301,6 +303,9 @@ def _anki_back(rec: Mapping[str, Any]) -> str:
     example = _clean_line(rec.get("example_original", ""))
     if example:
         parts.append(f"<i>{_esc(example)}</i>")
+    example_zh = _clean_line(rec.get("example_zh", ""))
+    if example_zh:
+        parts.append(f"<span style=\"color:#555\">{_esc(example_zh)}</span>")
     usage = _clean_line(_usage_text(rec))
     if usage:
         parts.append(f"<span style=\"color:#8a4b08\">易错：{_esc(usage)}</span>")
@@ -340,8 +345,10 @@ def write_quizlet_export(records: Sequence[Mapping[str, Any]], out_dir: Path) ->
             term = f"{term} /{ipa}/"
         definition = _clean_line(rec.get("meaning_zh", ""))
         example = _clean_line(rec.get("example_original", ""))
+        example_zh = _clean_line(rec.get("example_zh", ""))
         if example:
-            definition = f"{definition} | {example}" if definition else example
+            block = example + (f" | {example_zh}" if example_zh else "")
+            definition = f"{definition} | {block}" if definition else block
         term = term.replace("\t", " ")
         definition = definition.replace("\t", " ")
         lines.append(f"{term}\t{definition}\n")
@@ -502,12 +509,13 @@ def _html_rows(records: Sequence[Mapping[str, Any]]) -> str:
         pos = _esc(rec.get("pos", ""))
         meaning = _esc(rec.get("meaning_zh", ""))
         example = _esc(rec.get("example_original", ""))
+        example_zh = _esc(rec.get("example_zh", ""))
         band = _esc(rec.get("grade_band", ""))
         cji = _esc(rec.get("cji", ""))
         chunks.append(
             f'<tr><td class="num">{idx}</td><td class="word"><b>{word}</b><div class="ipa">/{ipa}/</div></td>'
             f'<td class="pos">{pos}</td><td class="meaning">{meaning}</td>'
-            f'<td class="example">{example}</td><td class="meta">{band}<br><span class="muted">CJI {cji}</span></td></tr>'
+            f'<td class="example">{example}<div class="zh">{example_zh}</div></td><td class="meta">{band}<br><span class="muted">CJI {cji}</span></td></tr>'
         )
     return "\n".join(chunks)
 
@@ -544,6 +552,7 @@ def write_html_export(records: Sequence[Mapping[str, Any]], out_dir: Path, manif
   .meaning {{ width:150px; }}
   .meta {{ width:64px; color:#475569; text-align:center; }}
   .muted {{ color:#94a3b8; font-size:11px; }}
+  .zh {{ color:#475569; margin-top:2px; }}
   footer {{ margin-top:14px; padding-top:10px; border-top:1px solid #e5eaf2; font-size:11px; color:#64748b; line-height:1.6; }}
   @media print {{
     body {{ background:#fff; padding:0; }}
@@ -584,7 +593,7 @@ def write_miniprogram_export(records: Sequence[Mapping[str, Any]], out_dir: Path
     mp_dir.mkdir(parents=True, exist_ok=True)
     words_path = mp_dir / "words.jsonl"
     compact_keys = (
-        "word", "ipa", "pos", "meaning_zh", "example_original",
+        "word", "ipa", "pos", "meaning_zh", "example_original", "example_zh",
         "cji", "cji_low", "cji_high", "gai", "grade_band", "grade_band_zh", "stage_code", "themes",
     )
     lines: List[str] = []

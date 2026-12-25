@@ -36,16 +36,19 @@ _FIX_HARD = {
     "word": "hard", "pos": "adjective", "collocation": "hard to do", "collocation_zh": "很难做",
     "l1_pitfall_zh": "hard to do 中 hard 是形容词，后接动词原形", "register": "neutral",
     "example_original": "This question is hard to answer.",
+    "example_zh": "这个问题很难回答。",
 }
 _FIX_MOTHER = {
     "word": "mother", "pos": "noun", "collocation": "Mother's Day", "collocation_zh": "母亲节",
     "l1_pitfall_zh": "Mother's Day 是节日专名，Mother 和 Day 首字母都大写", "register": "neutral",
     "example_original": "We made a card for Mother's Day.",
+    "example_zh": "我们为母亲节做了一张卡片。",
 }
 _FIX_SERIOUS = {
     "word": "serious", "pos": "adjective", "collocation": "serious + noun", "collocation_zh": "严重的；认真的",
     "l1_pitfall_zh": "serious 是形容词，seriously 是副词", "register": "neutral",
     "example_original": "This is a serious problem for the whole team.",
+    "example_zh": "这对整个团队来说是个严重的问题。",
 }
 
 

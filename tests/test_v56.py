@@ -51,11 +51,11 @@ class TestV56(unittest.TestCase):
 
     def test_zenodo_and_citation_versions(self):
         z = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
-        self.assertEqual(z["version"], "1.62.0")
+        self.assertEqual(z["version"], "1.63.0")
         self.assertEqual(z["license"], "other-open")
         self.assertIn("DOI has not yet been minted", z["notes"])
         cit = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertIn("version: 1.62.0", cit)
+        self.assertIn("version: 1.63.0", cit)
         for stale in ("8,193", "G5 60.04%", "41 themes"):
             self.assertNotIn(stale, cit)
         self.assertIn("15,753-word", cit)

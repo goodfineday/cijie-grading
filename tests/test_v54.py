@@ -20,7 +20,7 @@ from cijie.usage_notes_v153 import USAGE_V153_ROWS
 
 class TestV54(unittest.TestCase):
     def test_version_and_modules(self):
-        self.assertEqual(__version__, "1.62.0")
+        self.assertEqual(__version__, "1.63.0")
         self.assertEqual(len(SENSE_V153_ENTRIES), 80)
         self.assertEqual(len(PHRASE_V153_ENTRIES), 106)
         self.assertEqual(len(USAGE_V153_ROWS), 302)
@@ -44,7 +44,7 @@ class TestV54(unittest.TestCase):
         self.assertTrue(USAGE_PROVENANCE["synthetic"])
         self.assertFalse(USAGE_PROVENANCE["human_review"])
         self.assertEqual(USAGE_PROVENANCE["license"], "CiJie-Original-Content-1.0")
-        self.assertIn("v1.52-v1.62", USAGE_PROVENANCE["origin"])
+        self.assertIn("v1.52-v1.63", USAGE_PROVENANCE["origin"])
 
     def test_usage_grade_balance(self):
         summary = usage_note_summary()
@@ -75,9 +75,9 @@ class TestV54(unittest.TestCase):
         self.assertGreaterEqual(tiers["top_2000"]["with_usage_note"], 0.15)
 
     def test_data_contract_v154(self):
-        out = ROOT / "dist_data" / "cijie-1.62.0"
+        out = ROOT / "dist_data" / "cijie-1.63.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.62.0")
+        self.assertEqual(manifest["lexicon_version"], "1.63.0")
         self.assertEqual(manifest["counts"]["senses_phrases"], 3046)
         self.assertEqual(manifest["counts"]["usage_notes"], 1311)
         self.assertEqual(manifest["counts"]["content_provenance"], 15753)

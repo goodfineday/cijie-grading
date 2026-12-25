@@ -212,10 +212,11 @@ def _word_record(row: Mapping[str, Any], *, include_content: bool = True, max_se
     core = core_for_word(word) if include_content else None
     rec["meaning_zh"] = (core or {}).get("meaning_zh")
     rec["example_original"] = (core or {}).get("example_original")
+    rec["example_zh"] = (core or {}).get("example_zh")
     if include_content:
         rec["content_status"] = "available" if core else "missing"
         if not core:
-            rec["missing_content"] = ["meaning_zh", "example_original"]
+            rec["missing_content"] = ["meaning_zh", "example_original", "example_zh"]
     else:
         rec["content_status"] = "not_requested"
     rec["senses_n"] = len(senses)
@@ -224,7 +225,7 @@ def _word_record(row: Mapping[str, Any], *, include_content: bool = True, max_se
     if include_content:
         rec["senses"] = [{"pos": s.get("pos"), "meaning_zh": s.get("meaning_zh"), "example_original": s.get("example_original"), "grade_band": s.get("grade_band")} for s in senses[:max_senses]]
         rec["phrases"] = [{"phrase": p.get("phrase"), "meaning_zh": p.get("meaning_zh"), "example_original": p.get("example_original"), "grade_band": p.get("grade_band")} for p in phrases[:max_phrases]]
-        rec["usage_notes"] = [{"collocation": u.get("collocation"), "collocation_zh": u.get("collocation_zh"), "l1_pitfall_zh": u.get("l1_pitfall_zh"), "register": u.get("register"), "grade_band": u.get("grade_band"), "example_original": u.get("example_original")} for u in usage[:max_usage]]
+        rec["usage_notes"] = [{"collocation": u.get("collocation"), "collocation_zh": u.get("collocation_zh"), "l1_pitfall_zh": u.get("l1_pitfall_zh"), "register": u.get("register"), "grade_band": u.get("grade_band"), "example_original": u.get("example_original"), "example_zh": u.get("example_zh")} for u in usage[:max_usage]]
     rec["difficulty_notes"] = _difficulty_notes(row, senses, usage)
     return rec
 
@@ -391,7 +392,7 @@ def analyze_wordlist(
         r["in_target_preset"] = r["word"] in tset
     if include_content:
         for r, full in zip(records, batch_grade(matched_words, include_content=True)["results"]):
-            for k in ("meaning_zh", "example_original", "senses", "phrases", "usage_notes", "senses_n", "phrases_n", "usage_notes_n", "difficulty_notes"):
+            for k in ("meaning_zh", "example_original", "example_zh", "senses", "phrases", "usage_notes", "senses_n", "phrases_n", "usage_notes_n", "difficulty_notes"):
                 r[k] = full.get(k)
     target_hit = [r for r in records if r["in_target_preset"]]
     need_learn = [r for r in records if not r["in_target_preset"]]

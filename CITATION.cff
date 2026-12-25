@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.62.0
-date-released: "2026-12-25"
+version: 1.63.0
+date-released: "2026-12-26"
 license: other-open
 authors:
   - family-names: "goodfineday"
@@ -24,7 +24,10 @@ abstract: >-
   and 11 school-stage learning packs (31,100 rows). It uses an original
   frequency profile (CiJie-Original-Frequency-1.4) computed from public-domain
   Project Gutenberg texts and 65 original CiJie corpus texts; no wordfreq or
-  third-party frequency table is used. Version 1.62 replaces the 22-theme
+  third-party frequency table is used. Version 1.63 completes the original Chinese translation layer for all
+  15,753 core examples and all 1,311 usage examples (example_zh; AI-authored
+  in-project, synthetic=true / human_review=false, no external machine
+  translation API) and applies targeted example-quality fixes. Version 1.62 replaced the 22-theme
   +0.65 / seed +10 preset tilt with an anchor-first policy (lock G1+G2, add
   original stage anchors under per-preset CJI caps, then fill by frequency
   with a small word-form bonus), yielding strictly increasing mean/median CJI

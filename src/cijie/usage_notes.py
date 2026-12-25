@@ -28,6 +28,7 @@ USAGE_COLUMNS = [
     "register",
     "grade_band",
     "example_original",
+    "example_zh",
 ]
 
 GRADE_ORDER = ("G1", "G2", "G3", "G4", "G5", "G6", "G7")
@@ -63,7 +64,7 @@ USAGE_POS_CANONICAL: Dict[str, str] = {
 USAGE_POS_SET = frozenset(USAGE_POS_CANONICAL.values())
 
 USAGE_PROVENANCE: Dict[str, Any] = {
-    "origin": "cijie_original_synthetic_v1.52-v1.62",
+    "origin": "cijie_original_synthetic_v1.52-v1.63",
     "generation_method": "ai_assisted_original_authorship",
     "validation": "rule_based_token_boundary_grade_example_case_pos_audit",
     "synthetic": True,
@@ -299,6 +300,9 @@ def validate_usage_notes(
                 flags.append("example_shape")
             if word and not contains_head_word(ex, word):
                 flags.append("example_missing_head_word")
+        zh = str(r.get("example_zh", "") or "").strip()
+        if zh and not cjk.search(zh):
+            flags.append("example_zh_no_cjk")
         if str(r.get("register", "") or "").strip().lower() not in _REGISTER_SET:
             flags.append("bad_register")
         if flags:

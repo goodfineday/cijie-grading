@@ -15,7 +15,7 @@ from cijie.core_content import CORE_BY_WORD, CORE_ENTRIES
 
 class TestV51(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.62.0")
+        self.assertEqual(__version__, "1.63.0")
 
     def test_core_content_15753(self):
         self.assertEqual(len(CORE_ENTRIES), 15753)

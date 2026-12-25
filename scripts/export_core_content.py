@@ -22,12 +22,13 @@ def main() -> int:
     for e in CORE_ENTRIES:
         row = dict(e)
         row["grade_band"] = lex_grade.get(e["word"].strip().lower(), row.get("grade_band", ""))
+        row["example_zh"] = row.get("example_zh", "")
         core_rows.append(row)
     core_path = root / "data" / "cijie_core_content.tsv"
     with core_path.open("w", encoding="utf-8-sig", newline="") as fh:
         writer = csv.DictWriter(
             fh, delimiter="\t",
-            fieldnames=["word", "meaning_zh", "example_original", "grade_band"],
+            fieldnames=["word", "meaning_zh", "example_original", "example_zh", "grade_band"],
         )
         writer.writeheader()
         writer.writerows(core_rows)

@@ -1,9 +1,9 @@
-# 词阶 CiJie SDK 与本地 API（v1.62）
+# 词阶 CiJie SDK 与本地 API（v1.63）
 
-> 版本：`1.62.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
-> 这是面向老师、家长与开发者的**最小可用接入层**：把 15,753 词的原创分级词库、11 档学段预设、3,046 条义项/短语、1,311 条用法提示与匿名作答采集，收敛成少量函数与端点。
+> 版本：`1.63.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
+> 这是面向老师、家长与开发者的**最小可用接入层**：把 15,753 词的原创分级词库、11 档学段预设、3,046 条义项/短语、1,311 条用法提示（含例句译文）与匿名作答采集，收敛成少量函数与端点。
 >
-> **边界先行**：CJI 是相对难度排序指标，不是精确测量；11 档预设是原创可配置累计预设，**不是官方课标词表或考试范围**；释义、例句、义项、短语与用法为 AI 辅助原创内容（`synthetic=true / human_review=false`）；真实学生效度数据尚未采集。IPA 来自 CMUdict 14,609 词 + 拼写变体 37 词 + Misaki 1,055 词 + 本项目校订 52 词（共 15,753 词、100% 覆盖）；按项目当前决策暂不追求 IPA 完全自有版权，本项目不宣称绝对零法律风险。
+> **边界先行**：CJI 是相对难度排序指标，不是精确测量；11 档预设是原创可配置累计预设，**不是官方课标词表或考试范围**；释义、例句、义项、短语与用法为 AI 辅助原创内容（`synthetic=true / human_review=false`）；v1.63 起 `lookup_word` / `batch_grade` 返回 `example_zh`，XLSX（“例句译文”列）、Anki 背面、Quizlet 释义、打印 HTML 与小程序离线包均附带译文。真实学生效度数据尚未采集。IPA 来自 CMUdict 14,609 词 + 拼写变体 37 词 + Misaki 1,055 词 + 本项目校订 52 词（共 15,753 词、100% 覆盖）；按项目当前决策暂不追求 IPA 完全自有版权，本项目不宣称绝对零法律风险。
 
 ---
 
@@ -56,8 +56,8 @@ print(rec["usage_notes"][0]["collocation"])
 | `cji` / `cji_interval` | `63.7` / `[55.0, 75.4]` |
 | `gai` / `gai_level` | `63.2` / `L6` |
 | `grade_band` / `grade_band_zh` | `G6` / `大学基础` |
-| `meaning_zh` / `example_original` | `环境` / 原创例句 |
-| `senses` / `phrases` / `usage_notes` | 义项、短语、易错搭配（`include_content=True` 时） |
+| `meaning_zh` / `example_original` / `example_zh` | `环境` / 原创例句 / 原创例句中文译文 |
+| `senses` / `phrases` / `usage_notes` | 义项、短语、易错搭配（`include_content=True` 时）；`usage_notes[].example_zh` 为用法例句中文译文 |
 | `review_status` | `auto_assisted_unreviewed` |
 | `synthetic` / `human_review` | `true` / `false` |
 

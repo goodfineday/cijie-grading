@@ -6,6 +6,7 @@
 
 from __future__ import annotations
 
+from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 CORE_ENTRIES: List[Dict[str, str]] = []
@@ -532,6 +533,42 @@ for _entry in CORE_ENTRIES:
         for _k in ("meaning_zh", "example_original"):
             if _ov.get(_k):
                 _entry[_k] = _ov[_k]
+
+# v1.63：定点质量修正（例句—词义匹配、不自然句改写、译文同步）。
+try:
+    from .content_overrides_v163 import CORE_CONTENT_OVERRIDES_V163 as _OV_V163
+except Exception:  # pragma: no cover - 候选验证/裁剪环境
+    _OV_V163 = []
+_ov163_map = {str(e.get("word", "")).strip().lower(): e for e in _OV_V163}
+for _entry in CORE_ENTRIES:
+    _ov = _ov163_map.get(str(_entry.get("word", "")).strip().lower())
+    if _ov:
+        for _k in ("meaning_zh", "example_original", "example_zh"):
+            if _ov.get(_k):
+                _entry[_k] = _ov[_k]
+
+# v1.63：加载逐词原创中文译文（word -> example_zh），与例句一并随包分发。
+def _load_example_zh() -> Dict[str, str]:
+    import csv
+
+    path = Path(__file__).with_name("data") / "cijie_example_zh.tsv"
+    out: Dict[str, str] = {}
+    if not path.exists():
+        return out
+    with path.open("r", encoding="utf-8-sig", newline="") as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            w = str(row.get("word", "") or "").strip().lower()
+            zh = str(row.get("example_zh", "") or "").strip()
+            if w and zh:
+                out[w] = zh
+    return out
+
+
+_EXAMPLE_ZH_MAP = _load_example_zh()
+for _entry in CORE_ENTRIES:
+    _zh = _EXAMPLE_ZH_MAP.get(str(_entry.get("word", "")).strip().lower())
+    if _zh:
+        _entry["example_zh"] = _zh
 
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 

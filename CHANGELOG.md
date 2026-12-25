@@ -2,6 +2,20 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.63.0] — 2026-12-26
+
+### 原创例句中文译文全量补齐 + 例句质量定点优化 + 多端导出同步
+
+- **核心译文**：新增 `src/cijie/data/cijie_example_zh.tsv`（15,753 行，表头 `word\texample_zh`），全部为本项目 AI 原创撰写、未接外部机翻接口；`core_content.py` 新增 `_load_example_zh()` 合并译文到 `CORE_BY_WORD`；`scripts/export_core_content.py` 输出第 4 列 `example_zh`，`data/cijie_core_content.tsv` 重建为 15,753 行、0 空译文。
+- **用法译文**：`data/cijie_usage_notes.tsv` 与包内副本新增第 9 列 `example_zh`（1,311 行、0 空）；`usage_notes.py` 的 `USAGE_COLUMNS`、`USAGE_PROVENANCE.origin`（`cijie_original_synthetic_v1.52-v1.63`）与 `example_zh_no_cjk` 校验同步；`scripts/export_usage_v162.py` 为 `hard/mother/serious` 三条历史修正补译文并重跑通过。
+- **质量定点优化**：新增 `src/cijie/content_overrides_v163.py`（5 条：buff 释义、dislike/maroon/cubit/clatter 例句与译文），在 v1.58 覆盖之后、译文合并之前应用。全库英文例句精确重复 0；33 条长句同译均为同义/拼写变体条目共用句意（如 favorite/colour 拼写变体、shout/yell 同义词），已在审计报告如实披露。
+- **SDK 与导出**：`sdk.py` 的 `lookup_word`/`batch_grade` 返回 `example_zh`（含 `usage_notes[].example_zh` 与 `missing_content`）；`exporters.py` 的 XLSX 新增“例句译文”列、Anki 背面与 Quizlet 释义附译文、打印 HTML 例句下方显示译文、小程序 `words.jsonl` 增 `example_zh`。
+- **数据契约与学习包**：`scripts/export_data_contract_v140.py` 的 `FIELD_DOC`、`content.example_zh`、`schema.json` 增字段；`scripts/export_stage_packs_v154.py` 的 `FLAT_FIELDS`、JSONL 与扁平 TSV 增 `example_zh`；重建 `dist_data/cijie-1.63.0/`（15,753 核心、1,311 用法、31,100 学习包行）。
+- **审计与报告**：新增 `scripts/quality_audit_v163.py` → `reports/v1.18/quality_audit_v163.json`（`passed=true`，核心 + 用法全量 17,064 条规则审计 0 失败）、`reports/v1.18/ai_simulated_review_v163.json`（synthetic=true / human_review=false，非真人）；新增 `scripts/content_quality_audit_v163.py`、`scripts/project_health_v163.py` 与 `scripts/doc_consistency_v163.py`；刷新 `content_quality_v163.json`、`project_health_v163.json`、`docs/CONTENT_QUALITY_v1.63.md`、`docs/PROJECT_HEALTH_v1.63.md`。
+- **文档与元数据**：`pyproject.toml`、`src/cijie/__init__.py`、`CITATION.cff`、`.zenodo.json`、`NOTICE`、README 当前版本块、Data Card、Model Card、SDK 文档、LEXICON、GRADE_ALIGNMENT、PROVENANCE、ROADMAP 同步至 1.63.0；新增 `docs/UPGRADE_NOTES_v1.63.md` 与 `reports/v1.18/RELEASE_REPORT_v1.63.0.md`。
+- **测试**：新增 `tests/test_v63.py`（覆盖译文覆盖与完整性、SDK/导出新字段、数据契约与学习包字段、v1.63 报告、版本与文档一致性）；全量测试见发布报告。
+- **诚实边界**：全部内容 `synthetic=true / human_review=false`；没有真实学生数据；真人教师双评、律师复核、软著、商标与 DOI 未完成；IPA 按用户要求暂不追求完全自有版权；11 档为原创可配置预设，不是官方课标词表；不宣称绝对零法律风险。
+
 ## [1.62.0] — 2026-12-25
 
 ### 学段预设锚点优先 + 用法易错层全量规范化 + 对外口径收口

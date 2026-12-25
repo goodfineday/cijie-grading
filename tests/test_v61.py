@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class TestV161UsageLayer(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.62.0")
+        self.assertEqual(__version__, "1.63.0")
 
     def test_batch_totals(self):
         self.assertEqual((len(USAGE_V161_A_ROWS), len(USAGE_V161_B_ROWS), len(USAGE_V161_C_ROWS), len(USAGE_V161_D_ROWS), len(USAGE_V161_E_ROWS)), (112, 110, 110, 110, 111))
@@ -38,7 +38,7 @@ class TestV161UsageLayer(unittest.TestCase):
         self.assertEqual(summary["words_covered"], 1079)
         self.assertEqual(summary["by_grade_band"], {"G1": 194, "G2": 216, "G3": 514, "G4": 128, "G5": 175, "G6": 56, "G7": 28})
         self.assertEqual(summary["by_register"], {"academic": 93, "formal": 183, "informal": 17, "neutral": 1018})
-        self.assertIn("v1.52-v1.62", USAGE_PROVENANCE["origin"])
+        self.assertIn("v1.52-v1.63", USAGE_PROVENANCE["origin"])
         self.assertTrue(USAGE_PROVENANCE["synthetic"])
         self.assertFalse(USAGE_PROVENANCE["human_review"])
 
@@ -77,15 +77,15 @@ class TestV161UsageLayer(unittest.TestCase):
         with data.open(encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh, delimiter="\t"))
         self.assertEqual(len(rows), 1311)
-        out = ROOT / "dist_data" / "cijie-1.62.0"
+        out = ROOT / "dist_data" / "cijie-1.63.0"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["lexicon_version"], "1.62.0")
+        self.assertEqual(manifest["lexicon_version"], "1.63.0")
         self.assertEqual(manifest["counts"]["usage_notes"], 1311)
         with (out / "usage_notes.jsonl").open(encoding="utf-8") as fh:
             usage = [json.loads(line) for line in fh if line.strip()]
         self.assertEqual(len(usage), 1311)
         st = json.loads((out / "stage_packs" / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(st["version"], "1.62.0")
+        self.assertEqual(st["version"], "1.63.0")
         self.assertEqual(st["totals"]["with_usage"], 10123)
 
 

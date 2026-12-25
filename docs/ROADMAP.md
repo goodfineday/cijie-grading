@@ -1,4 +1,4 @@
-# 词阶 CiJie 路线图（v1.62 → v2.0）
+# 词阶 CiJie 路线图（v1.63 → v2.0）
 
 > 原则：**不再以“词条更多”作为主要目标**。下一阶段的重点是真实学习效度、可信度收口、产品化接口与生态建设。状态标注：`已完成` / `进行中` / `待真实数据` / `待外部资源`。
 
@@ -9,7 +9,15 @@
 - **真实效度工具** `已完成`：`scripts/real_efficacy_v155.py`，把匿名作答日志转为 Rasch 难度、CJI 相关、bootstrap 置信区间与样本充分性报告；严格区分真实数据与合成演示。
 - **CI 加固** `已完成`：CI 增加文档一致性检查、全量内容审计、来源核验与真实效度工具自检。
 
-## v1.62 — 学段预设锚点优先与用法层规范化版（当前版本）
+## v1.63 — 原创例句中文译文全覆盖与例句质量优化版（当前版本）
+
+- **核心译文全覆盖** `已完成`：新增 `src/cijie/data/cijie_example_zh.tsv`（15,753 条），`core_content.py` 合并、`data/cijie_core_content.tsv` 重建为 15,753 行 / 0 空译文；全部为本项目 AI 原创撰写，未接外部机翻接口（`synthetic=true / human_review=false`）。
+- **用法译文全覆盖** `已完成`：`data/cijie_usage_notes.tsv` 与包内副本新增第 9 列 `example_zh`（1,311 行 / 0 空）；`usage_notes.py` 列定义、来源 `cijie_original_synthetic_v1.52-v1.63` 与校验同步。
+- **例句质量定点优化** `已完成`：新增 `src/cijie/content_overrides_v163.py`（buff/dislike/maroon/cubit/clatter）；修正 `hard/mother/serious` 三条用法例句及译文；`quality_audit_v163.json` `passed=true`（17,064 条 0 失败）。
+- **全链路与报告** `已完成`：SDK / XLSX / Anki / Quizlet / HTML / 小程序 / 数据契约 / 11 档学习包同步 `example_zh`；刷新 `content_quality_v163.json`、`project_health_v163.json`、`ai_simulated_review_v163.json`；重建 `dist_data/cijie-1.63.0/` 与学习包 31,100 行。
+- **仍待真实数据/外部资源** `待真实数据`：真实学生试点、真人教师双评、律师意见、软著、商标与 Zenodo DOI 尚未完成；IPA 按用户要求暂不追求完全自有版权；不宣称绝对零法律风险；G2/G3 均值轻微倒挂继续披露；义项/短语例句尚未配中文译文（下一版本候选）。
+
+## v1.62 — 学段预设锚点优先与用法层规范化版（历史版本）
 
 - **学段预设重构** `已完成`：`select_school_preset(..., policy="v1.62")` 改为锚点优先——锁定 G1/G2 → 纳入受 CJI 上限约束的学段锚点 → 剩余席位按 `zipf + 0.10(base)/0.02(derived)/−0.50(inflected/proper/abbreviation) + 0.03(academic)` 排序；移除 22 话题统一 +0.65 与种子 +10。11 档全部 `selected == target`、核心 100%；探针 小学 100% / 初中 99.35% / 高中 100% / 高中阶梯 100%。旧 `policy="v1.59"` 保留兼容。
 - **用法易错层修复与规范化** `已完成`：修正 `hard/hardly ever`、`spend time doing`、`Mother's Day`、`serious + noun`；1,311 条全量统一受控词性、严格词头校验（非子串）、学段带重算；`quality_audit_v162.json` 0 问题；top500/top1000/top2000/top3000 用法覆盖 100%/99.8%/51.8%/35.0%。

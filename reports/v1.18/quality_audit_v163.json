@@ -1,0 +1,120 @@
+{
+  "version": "1.63.0",
+  "audit_scope": "full v1.63 core + usage example Chinese translations (all rows)",
+  "core_layer": {
+    "entries": 15753,
+    "unique_words": 15753,
+    "with_example_original": 15753,
+    "with_example_zh": 15753,
+    "translation_coverage": 1.0,
+    "missing_example_original": [],
+    "missing_example_zh": [],
+    "duplicate_examples_n": 0,
+    "duplicate_zh_n": 33,
+    "duplicate_zh_short_n": 8,
+    "duplicate_zh_long_n": 25,
+    "duplicate_zh_long_sample": [
+      "一根石柱支撑着屋顶。",
+      "不要在图书馆里大喊大叫。",
+      "乌云预示着暴风雨即将来临。",
+      "乌云预示着要下雨。",
+      "今晚很可能会下雨。",
+      "医疗队很早就到了。",
+      "天气发生了显著变化。",
+      "小船缓缓移动，十分平静。",
+      "广场中央有一个喷泉。",
+      "据称这封信是上周到的。",
+      "数学是我最喜欢的科目。",
+      "春天蜜蜂为苹果花授粉。",
+      "植物通过根部吸收水分。",
+      "水对生命至关重要。",
+      "蓝色是我最喜欢的颜色。",
+      "袋鼠把幼崽装在育儿袋里。",
+      "这个单词是什么意思？",
+      "这次延误让人明显感到沮丧。",
+      "这次测验相当简单。",
+      "这项任务很难；尽管如此，他们还是完成了。"
+    ],
+    "unicode_ratio_min": 0.6,
+    "unicode_ratio_max": 3.6,
+    "unicode_ratio_mean": 1.7067,
+    "checks_passed": 15753,
+    "checks_failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "usage_layer": {
+    "notes": 1311,
+    "words_covered": 1079,
+    "with_example_original": 1311,
+    "with_example_zh": 1311,
+    "translation_coverage": 1.0,
+    "missing_example_original": [],
+    "missing_example_zh": [],
+    "duplicate_examples_n": 0,
+    "duplicate_zh_n": 5,
+    "duplicate_zh_sample": [
+      "会议将在大厅举行。",
+      "出门前穿上外套。",
+      "大风刮了一整夜。",
+      "总的来说，这个计划行之有效。",
+      "这个问题很难回答。"
+    ],
+    "unicode_ratio_min": 0.5714,
+    "unicode_ratio_max": 2.6,
+    "unicode_ratio_mean": 1.4651,
+    "validation_issues": [],
+    "checks_passed": 1311,
+    "checks_failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "provenance": {
+    "origin": "cijie_original_synthetic_v1.63",
+    "translator": "CiJie original AI-authored translations (no external machine-translation API)",
+    "synthetic": true,
+    "human_review": false,
+    "license": "CiJie Original Content License 1.0"
+  },
+  "ai_simulated_review": {
+    "version": "1.63.0",
+    "kind": "ai_simulated_teacher_review",
+    "reviewer": "AI self-review with deterministic rubric (simulated teacher; not a human)",
+    "synthetic": true,
+    "human_review": false,
+    "population": 17064,
+    "sample_size": 17064,
+    "sampling": "full population (all 15,753 core + 1,311 usage rows), deterministic rubric",
+    "rubric": [
+      "英文例句存在、首字母大写、以句末标点结尾、词数在合理区间",
+      "英文例句包含词头或常见屈折",
+      "中文译文存在且含汉字、无占位符、无替换字符",
+      "中文译文与英文句长度比在 0.4–4.0（汉字数/英文词数）",
+      "数字信息在中英文句中一致",
+      "用法例句包含词头或常见屈折且 4–20 词"
+    ],
+    "note": "仅为 AI 模拟规则审校，不替代真人教师逐条审读；不构成外部效度或法律意见。译文与英文例句均为本项目原创合成内容（synthetic=true / human_review=false）。"
+  },
+  "ai_simulated_review_core": {
+    "population": 15753,
+    "sample_size": 15753,
+    "passed": 15753,
+    "failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "ai_simulated_review_usage": {
+    "population": 1311,
+    "sample_size": 1311,
+    "passed": 1311,
+    "failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "files": {
+    "data/cijie_core_content.tsv": "685b91a0f36876a640415de7c0d5fe2c137f0a0068e94c36f99f0ebce59600b4",
+    "data/cijie_usage_notes.tsv": "89c569b5cc65a18e872402c4c8829da9880bcb56362cd4079362a1228af7d0a2",
+    "src/cijie/data/cijie_example_zh.tsv": "608a6ba85a8befe6122d903d8cd781a2ddedd2fb69dab5794c2c2c47c8990440"
+  },
+  "passed": true
+}

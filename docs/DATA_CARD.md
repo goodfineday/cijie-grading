@@ -1,28 +1,29 @@
-# 词阶 CiJie Data Card（v1.62）
+# 词阶 CiJie Data Card（v1.63）
 
-> v1.62 在 15,753 词主词库上完成三项收口：① 11 档学段预设改为 **锚点优先 + 去话题偏置** 的选词策略（`policy="v1.62"`），初中/高中/CET6 原创探针覆盖提升至 **99.35% / 100% / 100%**；② 用法易错层 **1,311 条 / 1,079 词** 全量规范化（受控词性、词头校验、学段带重算）并修正历史错误条目；③ 对外文档、元数据与数据契合同步到 1.62.0。核心释义与英文例句 15,753 条、G1–G7 全部 100%。所有内容仍为 AI 辅助原创并经规则校验（`synthetic=true / human_review=false`），真实学生作答仍未采集。
+> v1.63 在 15,753 词主词库与既有学段/用法层之上完成**原创例句中文译文全量补齐**：15,753 条核心英文例句与 1,311 条用法例句全部配有本项目 AI 原创中文译文（`example_zh`，`synthetic=true / human_review=false`，未接外部机翻接口），并定点修正 `buff/dislike/maroon/cubit/clatter` 与 `hard/mother/serious` 等例句质量问题；SDK、XLSX/Anki/Quizlet/HTML/小程序导出、数据契约与 11 档学习包全部同步 `example_zh`。所有内容仍为 AI 辅助原创并经规则校验，真实学生作答仍未采集。
 
 ## 1. 数据集概述
 
 | 数据文件 | 规模 | 说明 |
 |---|---:|---|
 | `data/cijie_lexicon.tsv` | 15,753 词 × 60 列 | 主词库：IPA、词性、语域、具象度、词频、CJI、GAI、学段、话题、复核状态 |
-| `data/cijie_core_content.tsv` | 15,753 条 | 原创中文释义 + 英文例句（G1–G7 全部 100%） |
+| `data/cijie_core_content.tsv` | 15,753 条 | 原创中文释义 + 英文例句 + 中文译文（G1–G7 全部 100%，0 空译文） |
 | `data/cijie_senses_phrases.tsv` | 3,046 条 | 1,331 义项 + 1,715 短语/固定表达 |
-| `data/cijie_usage_notes.tsv` | 1,311 条 / 1,079 词 | 用法易错提示、中文 L1 负迁移说明、语域与学段 |
+| `data/cijie_usage_notes.tsv` | 1,311 条 / 1,079 词 | 用法易错提示、中文 L1 负迁移说明、语域、学段与例句中文译文 |
+| `src/cijie/data/cijie_example_zh.tsv` | 15,753 条 | 核心例句原创中文译文（表头 `word\texample_zh`） |
 | `data/cijie_word_topics.tsv` | 6,595 行 / 6,333 词 | 话题多标签索引（40.20%） |
 | `data/cijie_core_provenance.tsv` | 15,753 行 | 核心内容逐条来源台账（100%，新 1,846 条批次 1.60） |
 | `data/cijie_lexicon_clean.tsv` | 15,753 词 | clean-room 对照（无第三方 IPA，不用于学习产品） |
-| `dist_data/cijie-1.62.0/stage_packs/` | 11 档 / 31,100 行 | 学段学习包（JSONL + TSV + manifest；含用法 10,123 行） |
+| `dist_data/cijie-1.63.0/stage_packs/` | 11 档 / 31,100 行 | 学段学习包（JSONL + TSV + manifest；含用法 10,123 行） |
 
 - 词库 UTF-8 TSV，60 列；主词库同时随包分发于 `src/cijie/data/` 与 `src/cijie/` 文本模块。
-- 数据契约：`dist_data/cijie-1.62.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）。
+- 数据契约：`dist_data/cijie-1.63.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）；`content.example_zh`、`usage_notes[].example_zh` 与学习包扁平表 `example_zh` 列同步新增。
 
 ## 2. 来源与收集方式
 
 - **选词**：由项目按通用主题、学术层级与基础学习需求自拟候选并独立整理，未复制教材单元词表、词典、考纲或商业词库。
 - **词频**：`CiJie-Original-Frequency-1.4`，基于 Project Gutenberg 版权到期英文文本（977 本，文本不随库分发）与 65 篇项目原创语料（约 10,700 词）统计；`own_profile` 14,743 + `own_modern_supplement` 1,010。现代补充词采用经验贝叶斯收缩（先验 zipf=2.0、K=10,000），置信度为 medium。
-- **原创内容**：15,753 条核心释义/例句、3,046 条义项/短语、1,311 条用法提示均为项目独立撰写（AI 辅助起草 + 规则校验 + 历史错误条目定点修复），未复制词典、教材、教辅或题库；全部 `human_review=false` 如实标注，无真人审校。
+- **原创内容**：15,753 条核心释义/例句、15,753 条核心例句中文译文、1,311 条用法提示及例句译文、3,046 条义项/短语均为项目独立撰写（AI 辅助起草 + 规则校验 + 历史错误条目定点修复），未复制词典、教材、教辅或题库，未接入外部机翻接口；全部 `human_review=false` 如实标注，无真人审校。
 - **IPA**：CMUdict 14,609 词 + Misaki 1,055 词（Apache-2.0，构建期参考）+ 本项目人工校订 52 词 + CMUdict 拼写变体 37 词（来源标签 `cmudict_spelling_variant`）；无 eSpeak。音标按用户要求暂不追求完全自有版权。
 - **外部效标**：仅使用 Wang & Chen (2020) 聚合统计（CC BY 4.0，n=1,740），不分发原始数据。
 
@@ -39,6 +40,7 @@
 | 检查 | 结果 |
 |---|---|
 | 核心内容审计 | 15,753 条，0 问题（`quality_audit_v160.json` `passed=true`） |
+| v1.63 例句译文审计 | 核心 15,753 + 用法 1,311 = 17,064 条，0 失败（`quality_audit_v163.json` `passed=true`） |
 | 用法层审计 | 1,311 条 / 1,079 词，0 问题，例句精确重复 0，词性全部受控，学段带全部 ≥ 词头学段（`quality_audit_v162.json` `passed=true`） |
 | 义项/短语与用法规则校验 | 3,046 条 + 1,311 条，0 问题 |
 | 全库精确重复例句 | 0 |
@@ -48,7 +50,7 @@
 | 11 档学段学习包 | 全部 `selected == target`，核心与 IPA 100%，含用法 10,123 行 |
 | 学段探针（原创方向性） | 小学 100% / 初中 99.35% / 高中 100% / 高中进阶 100% |
 | 来源核验 | 8/8 PASS |
-| 单元测试 | 全量通过，skipped=2（数量见 `reports/v1.18/RELEASE_REPORT_v1.62.0.md`） |
+| 单元测试 | 全量通过，skipped=2（数量见 `reports/v1.18/RELEASE_REPORT_v1.63.0.md`） |
 
 ## 5. 敏感内容与隐私
 
@@ -59,7 +61,7 @@
 ## 6. 使用限制
 
 - 不是精校词典：`review_status` 显示绝大多数词仍是自动辅助未复核；词性/语域/具象度存在噪声。
-- 核心释义/例句覆盖 15,753/15,753 词，但不是精校词典：全部词条仍为 `human_review=false`；例句中文译文仍为 0 条；用法覆盖高频段（top500 100% / top1000 99.8%），但全库仍有约 93% 的词没有用法提示，深度资源优先覆盖高频段。
+- 核心释义/例句覆盖 15,753/15,753 词，但不是精校词典：全部词条仍为 `human_review=false`；例句中文译文已 100% 覆盖（15,753 核心 + 1,311 用法），但全部为 `human_review=false`，仍可能有可润色处；用法覆盖高频段（top500 100% / top1000 99.8%），但全库仍有约 93% 的词没有用法提示，深度资源优先覆盖高频段。
 - 词频存在公版时代偏差与现代小语料收缩误差；不能用于社会语言学或历时结论。
 - 学段预设与探针为原创工具，不是官方课标；不得宣称官方覆盖率。
 - 真实学生效度尚未采集；AI 模拟结果一律 `synthetic=true / human_review=false`。

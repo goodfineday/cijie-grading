@@ -42,7 +42,8 @@ FIELD_DOC = {
     "grade_band": "G1-G7 (own grade adaptation band, not official curriculum mapping)",
     "topics": "list of 0+ original curriculum topic keys (v1.40 multi-label index; see word_topics.jsonl)",
     "review_status": "auto_assisted_unreviewed | curated_overrides_unreviewed; AI precheck is separate and never labeled human_reviewed",
-    "usage_notes": "v1.54 original usage layer: collocation + collocation_zh + l1_pitfall_zh + register + grade_band + example_original; synthetic=true, human_review=false",
+    "usage_notes": "v1.54 original usage layer: collocation + collocation_zh + l1_pitfall_zh + register + grade_band + example_original + example_zh (v1.63); synthetic=true, human_review=false",
+    "example_zh": "v1.63 original Chinese translation of the original example sentence (example_original); synthetic=true, human_review=false",
     "content_provenance": "v1.53 per-word core content provenance: source_module + batch_version + origin + ai_assisted + human_review + license",
 }
 
@@ -106,6 +107,7 @@ def main() -> None:
             item["content"] = {
                 "meaning_zh": c["meaning_zh"],
                 "example_original": c["example_original"],
+                "example_zh": c.get("example_zh", ""),
                 "grade_band": c["grade_band"],
             } if c else None
             fh.write(json.dumps(item, ensure_ascii=False) + "\n")
@@ -122,6 +124,7 @@ def main() -> None:
             item["content"] = {
                 "meaning_zh": c["meaning_zh"],
                 "example_original": c["example_original"],
+                "example_zh": c.get("example_zh", ""),
                 "grade_band": c["grade_band"],
             } if c else None
             fh.write(json.dumps(item, ensure_ascii=False) + "\n")
@@ -170,7 +173,7 @@ def main() -> None:
             "grade_band": {"type": "string", "enum": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]},
             "gai_level_posterior": {"type": "object", "description": "L1-L7 soft level probabilities at sigma=2.0"},
             "topics": {"type": "array", "items": {"type": "string"}, "description": "v1.40 original curriculum topic keys (multi-label)"},
-            "content": {"type": ["object", "null"]},
+            "content": {"type": ["object", "null"], "properties": {"meaning_zh": {"type": "string"}, "example_original": {"type": "string"}, "example_zh": {"type": "string"}, "grade_band": {"type": "string"}}},
         },
     }
     schema_path = out_dir / "schema.json"
