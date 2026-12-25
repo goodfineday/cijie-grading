@@ -145,7 +145,7 @@ def main() -> int:
         "",
         f"- 对齐审计：`ok={bool(alignment.get('ok'))}`；11 档预设核心覆盖：{'100%' if checks.get('all_presets_core_100') else '未全部 100%'}",
         f"- 探针覆盖：小学 {probe_cov.get('primary',0)*100:.2f}% / 初中 {probe_cov.get('junior',0)*100:.2f}% / 高中 {probe_cov.get('senior',0)*100:.2f}% / 高中进阶 {probe_cov.get('senior_advanced',0)*100:.2f}%",
-        f"- CJI 中位数：{' / '.join(f'{g} {checks.get('band_cji_medians',{}).get(g)}' for g in ('G1','G2','G3','G4','G5','G6','G7'))}",
+        f"- CJI 中位数：{' / '.join(str(g) + ' ' + str(checks.get('band_cji_medians', {}).get(g)) for g in ('G1','G2','G3','G4','G5','G6','G7'))}",
         "",
         "## 4. 话题与验证",
         "",

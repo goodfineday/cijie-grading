@@ -70,6 +70,8 @@ class V134Test(unittest.TestCase):
 
     def test_data_contract_v134(self):
         out = ROOT / 'dist_data' / 'cijie-1.34.0'
+        if not (out / 'manifest.json').exists():
+            self.skipTest('historical v1.34 data contract is a local build artifact; build it with export_data_contract_v140.py')
         manifest = json.loads((out / 'manifest.json').read_text(encoding='utf-8'))
         self.assertEqual(manifest['lexicon_version'], '1.34.0')
         self.assertEqual(manifest['counts']['lexicon'], 15753)
