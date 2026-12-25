@@ -14,6 +14,7 @@ acclimate	nature_weather	自然与天气	Nature & Weather
 accommodate	time_calendar	时间与历法	Time & Calendar
 accommodation	home_living	家居与生活	Home & Living
 accommodation	travel_transport	出行与交通	Travel & Transport
+accompaniment	society_business	社会与职业	Society & Work
 accompany	society_business	社会与职业	Society & Work
 accordance	body_sports	身体与运动	Body & Sports
 accost	clothing_shopping	服饰与购物	Clothing & Shopping
@@ -25,9 +26,15 @@ accountant	society_business	社会与职业	Society & Work
 accustom	society_business	社会与职业	Society & Work
 achievement	school_learning	学校与学习	School & Learning
 acknowledge	school_learning	学校与学习	School & Learning
+acknowledgement	school_learning	学校与学习	School & Learning
+acknowledgment	school_learning	学校与学习	School & Learning
 acquisition	society_business	社会与职业	Society & Work
 act	art_music	艺术与音乐	Art & Music
 active	art_music	艺术与音乐	Art & Music
+actively	art_music	艺术与音乐	Art & Music
+activism	art_music	艺术与音乐	Art & Music
+activist	art_music	艺术与音乐	Art & Music
+activity	art_music	艺术与音乐	Art & Music
 actor	art_music	艺术与音乐	Art & Music
 actress	art_music	艺术与音乐	Art & Music
 actually	society_business	社会与职业	Society & Work
@@ -45,7 +52,10 @@ adulterate	self_family	自我与家庭	Self & Family
 adulthood	self_family	自我与家庭	Self & Family
 advancement	science_math_tech	科学·数学·技术	Science, Math & Tech
 adventure	society_business	社会与职业	Society & Work
+adventurous	society_business	社会与职业	Society & Work
 adverse	language_media	语言与传媒	Language & Media
+adversely	language_media	语言与传媒	Language & Media
+adversity	language_media	语言与传媒	Language & Media
 advertise	society_business	社会与职业	Society & Work
 advertisement	society_business	社会与职业	Society & Work
 advice	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -78,6 +88,7 @@ algorithmic	science_math_tech	科学·数学·技术	Science, Math & Tech
 alienation	society_business	社会与职业	Society & Work
 alight	nature_weather	自然与天气	Nature & Weather
 alkaline	art_music	艺术与音乐	Art & Music
+alkalinity	art_music	艺术与音乐	Art & Music
 alliance	society_business	社会与职业	Society & Work
 alloy	science_math_tech	科学·数学·技术	Science, Math & Tech
 alright	society_business	社会与职业	Society & Work
@@ -90,6 +101,7 @@ amicable	science_math_tech	科学·数学·技术	Science, Math & Tech
 amperage	emotion_character	情感与品格	Emotion & Character
 amphitheater	art_music	艺术与音乐	Art & Music
 amusing	art_music	艺术与音乐	Art & Music
+amusingly	art_music	艺术与音乐	Art & Music
 analysis	science_math_tech	科学·数学·技术	Science, Math & Tech
 analytically	society_business	社会与职业	Society & Work
 analyze	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -130,6 +142,7 @@ apolitical	society_business	社会与职业	Society & Work
 app	science_math_tech	科学·数学·技术	Science, Math & Tech
 apparatus	science_math_tech	科学·数学·技术	Science, Math & Tech
 apparent	self_family	自我与家庭	Self & Family
+apparently	self_family	自我与家庭	Self & Family
 appear	food_health	饮食与健康	Food & Health
 appeasing	art_music	艺术与音乐	Art & Music
 appetizer	food_health	饮食与健康	Food & Health
@@ -138,6 +151,7 @@ applicable	science_math_tech	科学·数学·技术	Science, Math & Tech
 application	science_math_tech	科学·数学·技术	Science, Math & Tech
 apply	science_math_tech	科学·数学·技术	Science, Math & Tech
 appoint	science_math_tech	科学·数学·技术	Science, Math & Tech
+appointment	science_math_tech	科学·数学·技术	Science, Math & Tech
 apprenticeship	travel_transport	出行与交通	Travel & Transport
 april	time_calendar	时间与历法	Time & Calendar
 aquaculture	society_business	社会与职业	Society & Work
@@ -239,6 +253,8 @@ averse	language_media	语言与传媒	Language & Media
 avoidance	body_sports	身体与运动	Body & Sports
 awareness	culture_history	文化与历史	Culture & History
 awkward	food_health	饮食与健康	Food & Health
+awkwardly	food_health	饮食与健康	Food & Health
+awkwardness	food_health	饮食与健康	Food & Health
 axe	science_math_tech	科学·数学·技术	Science, Math & Tech
 axiom	culture_history	文化与历史	Culture & History
 axiomatic	culture_history	文化与历史	Culture & History
@@ -282,6 +298,7 @@ baritone	art_music	艺术与音乐	Art & Music
 barn	animals_plants	动物与植物	Animals & Plants
 barrage	emotion_character	情感与品格	Emotion & Character
 basalt	food_health	饮食与健康	Food & Health
+basaltic	food_health	饮食与健康	Food & Health
 baseball	body_sports	身体与运动	Body & Sports
 baseline	art_music	艺术与音乐	Art & Music
 basement	home_living	家居与生活	Home & Living
@@ -319,6 +336,7 @@ behead	body_sports	身体与运动	Body & Sports
 beijing	geography_places	地理与场所	Geography & Places
 being	animals_plants	动物与植物	Animals & Plants
 belief	culture_history	文化与历史	Culture & History
+believable	culture_history	文化与历史	Culture & History
 believe	culture_history	文化与历史	Culture & History
 belligerent	home_living	家居与生活	Home & Living
 benchmark	school_learning	学校与学习	School & Learning
@@ -340,6 +358,7 @@ biodiversity	society_business	社会与职业	Society & Work
 biography	language_media	语言与传媒	Language & Media
 biological	science_math_tech	科学·数学·技术	Science, Math & Tech
 biologically	science_math_tech	科学·数学·技术	Science, Math & Tech
+biologist	science_math_tech	科学·数学·技术	Science, Math & Tech
 biology	science_math_tech	科学·数学·技术	Science, Math & Tech
 bioreactor	art_music	艺术与音乐	Art & Music
 biotechnology	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -416,6 +435,8 @@ bricklayer	science_math_tech	科学·数学·技术	Science, Math & Tech
 bridge	home_living	家居与生活	Home & Living
 bridge	travel_transport	出行与交通	Travel & Transport
 bright	society_business	社会与职业	Society & Work
+brightly	society_business	社会与职业	Society & Work
+brightness	society_business	社会与职业	Society & Work
 brimstone	nature_weather	自然与天气	Nature & Weather
 britain	geography_places	地理与场所	Geography & Places
 british	geography_places	地理与场所	Geography & Places
@@ -645,6 +666,8 @@ cleanse	nature_weather	自然与天气	Nature & Weather
 clerk	society_business	社会与职业	Society & Work
 clerkship	society_business	社会与职业	Society & Work
 clever	science_math_tech	科学·数学·技术	Science, Math & Tech
+cleverly	science_math_tech	科学·数学·技术	Science, Math & Tech
+cleverness	science_math_tech	科学·数学·技术	Science, Math & Tech
 climate	nature_weather	自然与天气	Nature & Weather
 climatic	nature_weather	自然与天气	Nature & Weather
 climb	body_sports	身体与运动	Body & Sports
@@ -681,6 +704,7 @@ cognition	culture_history	文化与历史	Culture & History
 cognitive	culture_history	文化与历史	Culture & History
 cognitively	culture_history	文化与历史	Culture & History
 coherent	home_living	家居与生活	Home & Living
+coherently	home_living	家居与生活	Home & Living
 coincidentally	society_business	社会与职业	Society & Work
 coking	culture_history	文化与历史	Culture & History
 cold	food_health	饮食与健康	Food & Health
@@ -742,6 +766,7 @@ concourse	school_learning	学校与学习	School & Learning
 concrete	science_math_tech	科学·数学·技术	Science, Math & Tech
 concretely	science_math_tech	科学·数学·技术	Science, Math & Tech
 concurrent	science_math_tech	科学·数学·技术	Science, Math & Tech
+concurrently	science_math_tech	科学·数学·技术	Science, Math & Tech
 condemnation	society_business	社会与职业	Society & Work
 conditionally	society_business	社会与职业	Society & Work
 condonation	society_business	社会与职业	Society & Work
@@ -962,6 +987,7 @@ dancer	body_sports	身体与运动	Body & Sports
 dancer	art_music	艺术与音乐	Art & Music
 dandelion	animals_plants	动物与植物	Animals & Plants
 danger	emotion_character	情感与品格	Emotion & Character
+dangerous	emotion_character	情感与品格	Emotion & Character
 dangle	science_math_tech	科学·数学·技术	Science, Math & Tech
 data	science_math_tech	科学·数学·技术	Science, Math & Tech
 database	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -994,8 +1020,11 @@ defence	society_business	社会与职业	Society & Work
 defense	society_business	社会与职业	Society & Work
 defenseless	society_business	社会与职业	Society & Work
 defensive	society_business	社会与职业	Society & Work
+defensively	society_business	社会与职业	Society & Work
+defensiveness	society_business	社会与职业	Society & Work
 deforestation	travel_transport	出行与交通	Travel & Transport
 deform	art_music	艺术与音乐	Art & Music
+deformity	art_music	艺术与音乐	Art & Music
 defrost	nature_weather	自然与天气	Nature & Weather
 degrade	school_learning	学校与学习	School & Learning
 degree	school_learning	学校与学习	School & Learning
@@ -1009,6 +1038,7 @@ delighted	emotion_character	情感与品格	Emotion & Character
 delightful	emotion_character	情感与品格	Emotion & Character
 delightfully	emotion_character	情感与品格	Emotion & Character
 deliver	body_sports	身体与运动	Body & Sports
+deliverable	body_sports	身体与运动	Body & Sports
 demand	society_business	社会与职业	Society & Work
 demanding	society_business	社会与职业	Society & Work
 democracy	society_business	社会与职业	Society & Work
@@ -1017,6 +1047,7 @@ demonstration	society_business	社会与职业	Society & Work
 demotion	emotion_character	情感与品格	Emotion & Character
 denature	nature_weather	自然与天气	Nature & Weather
 denomination	society_business	社会与职业	Society & Work
+denominational	society_business	社会与职业	Society & Work
 depart	travel_transport	出行与交通	Travel & Transport
 department	travel_transport	出行与交通	Travel & Transport
 departmental	culture_history	文化与历史	Culture & History
@@ -1075,6 +1106,7 @@ dielectric	science_math_tech	科学·数学·技术	Science, Math & Tech
 diet	food_health	饮食与健康	Food & Health
 dietitian	food_health	饮食与健康	Food & Health
 different	home_living	家居与生活	Home & Living
+differently	home_living	家居与生活	Home & Living
 digital	science_math_tech	科学·数学·技术	Science, Math & Tech
 digitally	science_math_tech	科学·数学·技术	Science, Math & Tech
 dilemma	culture_history	文化与历史	Culture & History
@@ -1091,6 +1123,7 @@ directory	society_business	社会与职业	Society & Work
 disaffection	emotion_character	情感与品格	Emotion & Character
 disappear	food_health	饮食与健康	Food & Health
 disappoint	science_math_tech	科学·数学·技术	Science, Math & Tech
+disappointment	science_math_tech	科学·数学·技术	Science, Math & Tech
 disband	art_music	艺术与音乐	Art & Music
 disbelief	culture_history	文化与历史	Culture & History
 disbelieve	culture_history	文化与历史	Culture & History
@@ -1103,6 +1136,7 @@ discomfort	emotion_character	情感与品格	Emotion & Character
 disconcert	art_music	艺术与音乐	Art & Music
 discount	clothing_shopping	服饰与购物	Clothing & Shopping
 discourage	emotion_character	情感与品格	Emotion & Character
+discouragement	emotion_character	情感与品格	Emotion & Character
 discourse	school_learning	学校与学习	School & Learning
 discover	culture_history	文化与历史	Culture & History
 discovery	culture_history	文化与历史	Culture & History
@@ -1114,6 +1148,7 @@ disease	food_health	饮食与健康	Food & Health
 diseased	food_health	饮食与健康	Food & Health
 disentangle	science_math_tech	科学·数学·技术	Science, Math & Tech
 disgrace	body_sports	身体与运动	Body & Sports
+disgraceful	body_sports	身体与运动	Body & Sports
 dish	food_health	饮食与健康	Food & Health
 disharmony	food_health	饮食与健康	Food & Health
 dishearten	food_health	饮食与健康	Food & Health
@@ -1137,7 +1172,9 @@ disorder	food_health	饮食与健康	Food & Health
 disordered	food_health	饮食与健康	Food & Health
 disorderly	food_health	饮食与健康	Food & Health
 disorganization	society_business	社会与职业	Society & Work
+disorganize	body_sports	身体与运动	Body & Sports
 disparage	emotion_character	情感与品格	Emotion & Character
+dispassionate	emotion_character	情感与品格	Emotion & Character
 displacement	science_math_tech	科学·数学·技术	Science, Math & Tech
 display	science_math_tech	科学·数学·技术	Science, Math & Tech
 display	art_music	艺术与音乐	Art & Music
@@ -1148,6 +1185,7 @@ disreputable	home_living	家居与生活	Home & Living
 dissertation	school_learning	学校与学习	School & Learning
 disservice	society_business	社会与职业	Society & Work
 distaste	food_health	饮食与健康	Food & Health
+distasteful	food_health	饮食与健康	Food & Health
 distress	emotion_character	情感与品格	Emotion & Character
 distressed	emotion_character	情感与品格	Emotion & Character
 distressing	art_music	艺术与音乐	Art & Music
@@ -1224,6 +1262,7 @@ drill	society_business	社会与职业	Society & Work
 drilled	science_math_tech	科学·数学·技术	Science, Math & Tech
 drilled	society_business	社会与职业	Society & Work
 driver	nature_weather	自然与天气	Nature & Weather
+driverless	nature_weather	自然与天气	Nature & Weather
 dropship	travel_transport	出行与交通	Travel & Transport
 drought	nature_weather	自然与天气	Nature & Weather
 drug	food_health	饮食与健康	Food & Health
@@ -1237,9 +1276,11 @@ duckweed	animals_plants	动物与植物	Animals & Plants
 duplicity	travel_transport	出行与交通	Travel & Transport
 dutch	geography_places	地理与场所	Geography & Places
 dutiful	society_business	社会与职业	Society & Work
+dutifully	society_business	社会与职业	Society & Work
 duty	society_business	社会与职业	Society & Work
 dwell	home_living	家居与生活	Home & Living
 dwelling	home_living	家居与生活	Home & Living
+dynastic	culture_history	文化与历史	Culture & History
 dynasty	culture_history	文化与历史	Culture & History
 eagle	animals_plants	动物与植物	Animals & Plants
 eaglet	animals_plants	动物与植物	Animals & Plants
@@ -1264,6 +1305,7 @@ economic	society_business	社会与职业	Society & Work
 economical	society_business	社会与职业	Society & Work
 economically	society_business	社会与职业	Society & Work
 economics	society_business	社会与职业	Society & Work
+economist	society_business	社会与职业	Society & Work
 economy	society_business	社会与职业	Society & Work
 ecosystem	science_math_tech	科学·数学·技术	Science, Math & Tech
 editable	home_living	家居与生活	Home & Living
@@ -1306,7 +1348,9 @@ email	science_math_tech	科学·数学·技术	Science, Math & Tech
 emanation	society_business	社会与职业	Society & Work
 embarrassed	emotion_character	情感与品格	Emotion & Character
 embarrassing	art_music	艺术与音乐	Art & Music
+embarrassingly	art_music	艺术与音乐	Art & Music
 embarrassment	emotion_character	情感与品格	Emotion & Character
+embodiment	body_sports	身体与运动	Body & Sports
 embody	body_sports	身体与运动	Body & Sports
 emboss	society_business	社会与职业	Society & Work
 embrace	body_sports	身体与运动	Body & Sports
@@ -1319,6 +1363,8 @@ emotionally	emotion_character	情感与品格	Emotion & Character
 emotionally	culture_history	文化与历史	Culture & History
 emotionless	emotion_character	情感与品格	Emotion & Character
 emotionless	culture_history	文化与历史	Culture & History
+empathic	emotion_character	情感与品格	Emotion & Character
+empathic	culture_history	文化与历史	Culture & History
 empathy	emotion_character	情感与品格	Emotion & Character
 empathy	culture_history	文化与历史	Culture & History
 emphasize	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -1338,10 +1384,12 @@ encourage	emotion_character	情感与品格	Emotion & Character
 encouragement	emotion_character	情感与品格	Emotion & Character
 encryption	science_math_tech	科学·数学·技术	Science, Math & Tech
 endanger	emotion_character	情感与品格	Emotion & Character
+endangerment	emotion_character	情感与品格	Emotion & Character
 enemy	society_business	社会与职业	Society & Work
 energy	nature_weather	自然与天气	Nature & Weather
 energy	science_math_tech	科学·数学·技术	Science, Math & Tech
 enforce	science_math_tech	科学·数学·技术	Science, Math & Tech
+enforceable	science_math_tech	科学·数学·技术	Science, Math & Tech
 enforcement	science_math_tech	科学·数学·技术	Science, Math & Tech
 engadget	science_math_tech	科学·数学·技术	Science, Math & Tech
 engine	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -1355,6 +1403,7 @@ enrage	emotion_character	情感与品格	Emotion & Character
 enrollment	school_learning	学校与学习	School & Learning
 enroute	travel_transport	出行与交通	Travel & Transport
 entangle	science_math_tech	科学·数学·技术	Science, Math & Tech
+entanglement	science_math_tech	科学·数学·技术	Science, Math & Tech
 enterprise	society_business	社会与职业	Society & Work
 enterprising	society_business	社会与职业	Society & Work
 enticement	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -1363,6 +1412,7 @@ entree	nature_weather	自然与天气	Nature & Weather
 entrepreneur	society_business	社会与职业	Society & Work
 entrepreneurial	society_business	社会与职业	Society & Work
 entrepreneurship	society_business	社会与职业	Society & Work
+enviable	emotion_character	情感与品格	Emotion & Character
 envious	emotion_character	情感与品格	Emotion & Character
 environment	nature_weather	自然与天气	Nature & Weather
 environmental	nature_weather	自然与天气	Nature & Weather
@@ -1454,6 +1504,7 @@ expression	body_sports	身体与运动	Body & Sports
 expressionism	body_sports	身体与运动	Body & Sports
 expressionist	body_sports	身体与运动	Body & Sports
 expressionless	body_sports	身体与运动	Body & Sports
+expressive	language_media	语言与传媒	Language & Media
 externally	society_business	社会与职业	Society & Work
 extractor	animals_plants	动物与植物	Animals & Plants
 extradition	society_business	社会与职业	Society & Work
@@ -1513,6 +1564,7 @@ federally	society_business	社会与职业	Society & Work
 feedback	body_sports	身体与运动	Body & Sports
 feeling	emotion_character	情感与品格	Emotion & Character
 feeling	culture_history	文化与历史	Culture & History
+felicitous	travel_transport	出行与交通	Travel & Transport
 felicity	travel_transport	出行与交通	Travel & Transport
 fellowship	travel_transport	出行与交通	Travel & Transport
 ferocity	travel_transport	出行与交通	Travel & Transport
@@ -1671,6 +1723,8 @@ frustration	emotion_character	情感与品格	Emotion & Character
 fry	food_health	饮食与健康	Food & Health
 functionally	society_business	社会与职业	Society & Work
 fundamental	culture_history	文化与历史	Culture & History
+fundamentalism	culture_history	文化与历史	Culture & History
+fundamentalist	culture_history	文化与历史	Culture & History
 fundamentally	society_business	社会与职业	Society & Work
 fundraising	art_music	艺术与音乐	Art & Music
 furious	emotion_character	情感与品格	Emotion & Character
@@ -1699,6 +1753,7 @@ genetics	science_math_tech	科学·数学·技术	Science, Math & Tech
 genome	science_math_tech	科学·数学·技术	Science, Math & Tech
 genomic	science_math_tech	科学·数学·技术	Science, Math & Tech
 geological	culture_history	文化与历史	Culture & History
+geologist	science_math_tech	科学·数学·技术	Science, Math & Tech
 geology	science_math_tech	科学·数学·技术	Science, Math & Tech
 germ	food_health	饮食与健康	Food & Health
 german	geography_places	地理与场所	Geography & Places
@@ -1714,6 +1769,8 @@ glasses	science_math_tech	科学·数学·技术	Science, Math & Tech
 glisten	art_music	艺术与音乐	Art & Music
 glitter	nature_weather	自然与天气	Nature & Weather
 global	geography_places	地理与场所	Geography & Places
+globalism	geography_places	地理与场所	Geography & Places
+globalist	geography_places	地理与场所	Geography & Places
 globally	society_business	社会与职业	Society & Work
 globe	geography_places	地理与场所	Geography & Places
 glove	clothing_shopping	服饰与购物	Clothing & Shopping
@@ -1970,6 +2027,7 @@ idealism	culture_history	文化与历史	Culture & History
 ideally	society_business	社会与职业	Society & Work
 identically	society_business	社会与职业	Society & Work
 illegal	society_business	社会与职业	Society & Work
+illegality	society_business	社会与职业	Society & Work
 illegally	society_business	社会与职业	Society & Work
 illness	food_health	饮食与健康	Food & Health
 illogical	culture_history	文化与历史	Culture & History
@@ -1987,7 +2045,9 @@ immunize	food_health	饮食与健康	Food & Health
 immutable	home_living	家居与生活	Home & Living
 impartially	society_business	社会与职业	Society & Work
 impatient	food_health	饮食与健康	Food & Health
+impatiently	food_health	饮食与健康	Food & Health
 impeach	food_health	饮食与健康	Food & Health
+impeachment	food_health	饮食与健康	Food & Health
 impeccable	science_math_tech	科学·数学·技术	Science, Math & Tech
 impedance	body_sports	身体与运动	Body & Sports
 implacable	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -2000,9 +2060,13 @@ importantly	society_business	社会与职业	Society & Work
 importation	society_business	社会与职业	Society & Work
 importer	society_business	社会与职业	Society & Work
 impress	language_media	语言与传媒	Language & Media
+impressive	language_media	语言与传媒	Language & Media
 imprison	society_business	社会与职业	Society & Work
+imprisonment	society_business	社会与职业	Society & Work
 impulse	culture_history	文化与历史	Culture & History
 impulsive	culture_history	文化与历史	Culture & History
+impulsively	culture_history	文化与历史	Culture & History
+impulsivity	culture_history	文化与历史	Culture & History
 inapplicable	science_math_tech	科学·数学·技术	Science, Math & Tech
 inattention	culture_history	文化与历史	Culture & History
 incapacity	travel_transport	出行与交通	Travel & Transport
@@ -2041,16 +2105,20 @@ inequitable	home_living	家居与生活	Home & Living
 inequity	society_business	社会与职业	Society & Work
 inevitable	home_living	家居与生活	Home & Living
 inexpensive	clothing_shopping	服饰与购物	Clothing & Shopping
+inexpensively	clothing_shopping	服饰与购物	Clothing & Shopping
 infection	food_health	饮食与健康	Food & Health
 infestation	travel_transport	出行与交通	Travel & Transport
 infield	nature_weather	自然与天气	Nature & Weather
 infirm	society_business	社会与职业	Society & Work
+infirmity	society_business	社会与职业	Society & Work
 inflatable	home_living	家居与生活	Home & Living
 inflation	society_business	社会与职业	Society & Work
 inflationary	society_business	社会与职业	Society & Work
 inflight	travel_transport	出行与交通	Travel & Transport
 inform	art_music	艺术与音乐	Art & Music
 informally	society_business	社会与职业	Society & Work
+informer	art_music	艺术与音乐	Art & Music
+infrastructural	home_living	家居与生活	Home & Living
 infrastructure	home_living	家居与生活	Home & Living
 ingredient	food_health	饮食与健康	Food & Health
 inhabit	culture_history	文化与历史	Culture & History
@@ -2058,6 +2126,7 @@ inherent	home_living	家居与生活	Home & Living
 inhospitable	home_living	家居与生活	Home & Living
 inhouse	home_living	家居与生活	Home & Living
 inhuman	body_sports	身体与运动	Body & Sports
+inhumanity	body_sports	身体与运动	Body & Sports
 initially	society_business	社会与职业	Society & Work
 injectable	home_living	家居与生活	Home & Living
 injurious	food_health	饮食与健康	Food & Health
@@ -2139,6 +2208,7 @@ inventory	science_math_tech	科学·数学·技术	Science, Math & Tech
 inventory	society_business	社会与职业	Society & Work
 inventory	culture_history	文化与历史	Culture & History
 inverse	language_media	语言与传媒	Language & Media
+inversely	language_media	语言与传媒	Language & Media
 invest	society_business	社会与职业	Society & Work
 investigate	society_business	社会与职业	Society & Work
 investigation	society_business	社会与职业	Society & Work
@@ -2156,6 +2226,7 @@ ironmonger	science_math_tech	科学·数学·技术	Science, Math & Tech
 ironwood	science_math_tech	科学·数学·技术	Science, Math & Tech
 irradiation	science_math_tech	科学·数学·技术	Science, Math & Tech
 irrational	culture_history	文化与历史	Culture & History
+irrationality	culture_history	文化与历史	Culture & History
 irrationally	society_business	社会与职业	Society & Work
 irreverent	home_living	家居与生活	Home & Living
 irrigation	animals_plants	动物与植物	Animals & Plants
@@ -2276,6 +2347,7 @@ legging	body_sports	身体与运动	Body & Sports
 legislate	society_business	社会与职业	Society & Work
 legislation	society_business	社会与职业	Society & Work
 legislative	society_business	社会与职业	Society & Work
+legislatively	society_business	社会与职业	Society & Work
 lemongrass	nature_weather	自然与天气	Nature & Weather
 lesson	school_learning	学校与学习	School & Learning
 letter	language_media	语言与传媒	Language & Media
@@ -2350,6 +2422,7 @@ lose	body_sports	身体与运动	Body & Sports
 loser	body_sports	身体与运动	Body & Sports
 loss	society_business	社会与职业	Society & Work
 lossless	society_business	社会与职业	Society & Work
+lovable	emotion_character	情感与品格	Emotion & Character
 love	emotion_character	情感与品格	Emotion & Character
 loveable	emotion_character	情感与品格	Emotion & Character
 loveless	emotion_character	情感与品格	Emotion & Character
@@ -2413,6 +2486,7 @@ marketing	clothing_shopping	服饰与购物	Clothing & Shopping
 marketing	society_business	社会与职业	Society & Work
 marketplace	society_business	社会与职业	Society & Work
 masculine	art_music	艺术与音乐	Art & Music
+masculinity	art_music	艺术与音乐	Art & Music
 match	body_sports	身体与运动	Body & Sports
 matchbox	body_sports	身体与运动	Body & Sports
 matchless	body_sports	身体与运动	Body & Sports
@@ -2457,6 +2531,7 @@ medieval	culture_history	文化与历史	Culture & History
 medievalist	culture_history	文化与历史	Culture & History
 meditation	culture_history	文化与历史	Culture & History
 meeting	society_business	社会与职业	Society & Work
+melodic	art_music	艺术与音乐	Art & Music
 melodious	art_music	艺术与音乐	Art & Music
 melody	art_music	艺术与音乐	Art & Music
 membership	travel_transport	出行与交通	Travel & Transport
@@ -2490,6 +2565,7 @@ metropolitan	travel_transport	出行与交通	Travel & Transport
 mexican	geography_places	地理与场所	Geography & Places
 mexico	geography_places	地理与场所	Geography & Places
 microbiological	science_math_tech	科学·数学·技术	Science, Math & Tech
+microbiologist	science_math_tech	科学·数学·技术	Science, Math & Tech
 microbiology	science_math_tech	科学·数学·技术	Science, Math & Tech
 microchip	science_math_tech	科学·数学·技术	Science, Math & Tech
 microclimate	nature_weather	自然与天气	Nature & Weather
@@ -2553,6 +2629,7 @@ misjudge	society_business	社会与职业	Society & Work
 mismanagement	society_business	社会与职业	Society & Work
 mismatch	body_sports	身体与运动	Body & Sports
 misread	school_learning	学校与学习	School & Learning
+misreading	school_learning	学校与学习	School & Learning
 missile	society_business	社会与职业	Society & Work
 missing	art_music	艺术与音乐	Art & Music
 mistreatment	food_health	饮食与健康	Food & Health
@@ -2570,6 +2647,7 @@ mohair	body_sports	身体与运动	Body & Sports
 molecular	science_math_tech	科学·数学·技术	Science, Math & Tech
 molecule	science_math_tech	科学·数学·技术	Science, Math & Tech
 monarch	home_living	家居与生活	Home & Living
+monarchist	home_living	家居与生活	Home & Living
 monarchy	culture_history	文化与历史	Culture & History
 monday	time_calendar	时间与历法	Time & Calendar
 money	clothing_shopping	服饰与购物	Clothing & Shopping
@@ -2637,6 +2715,7 @@ multibillion	animals_plants	动物与植物	Animals & Plants
 multichannel	language_media	语言与传媒	Language & Media
 multicolor	art_music	艺术与音乐	Art & Music
 multicultural	society_business	社会与职业	Society & Work
+multiculturalism	society_business	社会与职业	Society & Work
 multifamily	self_family	自我与家庭	Self & Family
 multimedia	language_media	语言与传媒	Language & Media
 multimillion	animals_plants	动物与植物	Animals & Plants
@@ -2663,6 +2742,7 @@ musicianship	travel_transport	出行与交通	Travel & Transport
 mutable	home_living	家居与生活	Home & Living
 mutually	society_business	社会与职业	Society & Work
 mysterious	language_media	语言与传媒	Language & Media
+mysteriously	language_media	语言与传媒	Language & Media
 mystery	language_media	语言与传媒	Language & Media
 myth	language_media	语言与传媒	Language & Media
 mythic	language_media	语言与传媒	Language & Media
@@ -2683,7 +2763,10 @@ nationally	society_business	社会与职业	Society & Work
 nationhood	society_business	社会与职业	Society & Work
 nationwide	society_business	社会与职业	Society & Work
 natural	nature_weather	自然与天气	Nature & Weather
+naturalism	nature_weather	自然与天气	Nature & Weather
+naturalist	nature_weather	自然与天气	Nature & Weather
 naturally	society_business	社会与职业	Society & Work
+naturalness	nature_weather	自然与天气	Nature & Weather
 nature	nature_weather	自然与天气	Nature & Weather
 naturist	nature_weather	自然与天气	Nature & Weather
 navigate	travel_transport	出行与交通	Travel & Transport
@@ -2768,6 +2851,7 @@ nutritionist	food_health	饮食与健康	Food & Health
 nylon	science_math_tech	科学·数学·技术	Science, Math & Tech
 oatcake	food_health	饮食与健康	Food & Health
 oatmeal	food_health	饮食与健康	Food & Health
+observable	science_math_tech	科学·数学·技术	Science, Math & Tech
 observance	science_math_tech	科学·数学·技术	Science, Math & Tech
 observant	science_math_tech	科学·数学·技术	Science, Math & Tech
 observation	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -2800,6 +2884,7 @@ operator	society_business	社会与职业	Society & Work
 opinion	society_business	社会与职业	Society & Work
 opinionated	society_business	社会与职业	Society & Work
 oppress	language_media	语言与传媒	Language & Media
+oppressive	language_media	语言与传媒	Language & Media
 optically	society_business	社会与职业	Society & Work
 optimally	society_business	社会与职业	Society & Work
 optimistically	society_business	社会与职业	Society & Work
@@ -2844,6 +2929,7 @@ outperform	art_music	艺术与音乐	Art & Music
 outpost	language_media	语言与传媒	Language & Media
 output	society_business	社会与职业	Society & Work
 outrage	emotion_character	情感与品格	Emotion & Character
+outrageous	emotion_character	情感与品格	Emotion & Character
 outright	society_business	社会与职业	Society & Work
 outsell	clothing_shopping	服饰与购物	Clothing & Shopping
 outstrip	travel_transport	出行与交通	Travel & Transport
@@ -2860,6 +2946,7 @@ overgrowth	animals_plants	动物与植物	Animals & Plants
 overhand	body_sports	身体与运动	Body & Sports
 overhead	body_sports	身体与运动	Body & Sports
 overhear	language_media	语言与传媒	Language & Media
+overhearing	language_media	语言与传媒	Language & Media
 overheat	science_math_tech	科学·数学·技术	Science, Math & Tech
 overnight	time_calendar	时间与历法	Time & Calendar
 overpass	school_learning	学校与学习	School & Learning
@@ -2869,6 +2956,7 @@ overrule	society_business	社会与职业	Society & Work
 oversize	science_math_tech	科学·数学·技术	Science, Math & Tech
 oversleep	food_health	饮食与健康	Food & Health
 overstate	society_business	社会与职业	Society & Work
+overstatement	society_business	社会与职业	Society & Work
 oversupply	society_business	社会与职业	Society & Work
 overthinking	culture_history	文化与历史	Culture & History
 overtime	time_calendar	时间与历法	Time & Calendar
@@ -2965,6 +3053,7 @@ peppercorn	animals_plants	动物与植物	Animals & Plants
 perception	culture_history	文化与历史	Culture & History
 perennially	society_business	社会与职业	Society & Work
 perform	art_music	艺术与音乐	Art & Music
+performer	art_music	艺术与音乐	Art & Music
 period	culture_history	文化与历史	Culture & History
 periodic	culture_history	文化与历史	Culture & History
 periodical	culture_history	文化与历史	Culture & History
@@ -2975,8 +3064,11 @@ personally	society_business	社会与职业	Society & Work
 personnel	society_business	社会与职业	Society & Work
 perspective	art_music	艺术与音乐	Art & Music
 perverse	language_media	语言与传媒	Language & Media
+perversely	language_media	语言与传媒	Language & Media
+perversity	language_media	语言与传媒	Language & Media
 pet	animals_plants	动物与植物	Animals & Plants
 petal	animals_plants	动物与植物	Animals & Plants
+pharmacist	food_health	饮食与健康	Food & Health
 pharmacy	food_health	饮食与健康	Food & Health
 philosopher	culture_history	文化与历史	Culture & History
 philosophy	culture_history	文化与历史	Culture & History
@@ -3085,6 +3177,7 @@ poverty	society_business	社会与职业	Society & Work
 powerhouse	home_living	家居与生活	Home & Living
 practicable	science_math_tech	科学·数学·技术	Science, Math & Tech
 practical	body_sports	身体与运动	Body & Sports
+practicality	body_sports	身体与运动	Body & Sports
 practically	society_business	社会与职业	Society & Work
 practice	body_sports	身体与运动	Body & Sports
 pray	culture_history	文化与历史	Culture & History
@@ -3092,6 +3185,7 @@ prayer	culture_history	文化与历史	Culture & History
 prayerful	culture_history	文化与历史	Culture & History
 precipitation	nature_weather	自然与天气	Nature & Weather
 predate	time_calendar	时间与历法	Time & Calendar
+predator	time_calendar	时间与历法	Time & Calendar
 predestination	travel_transport	出行与交通	Travel & Transport
 predictable	home_living	家居与生活	Home & Living
 preface	language_media	语言与传媒	Language & Media
@@ -3116,6 +3210,7 @@ president	society_business	社会与职业	Society & Work
 presidential	society_business	社会与职业	Society & Work
 press	language_media	语言与传媒	Language & Media
 pressure	language_media	语言与传媒	Language & Media
+presumable	society_business	社会与职业	Society & Work
 presume	society_business	社会与职业	Society & Work
 preterm	school_learning	学校与学习	School & Learning
 pretreatment	food_health	饮食与健康	Food & Health
@@ -3205,6 +3300,7 @@ proud	emotion_character	情感与品格	Emotion & Character
 proudly	emotion_character	情感与品格	Emotion & Character
 provisionally	society_business	社会与职业	Society & Work
 psychological	culture_history	文化与历史	Culture & History
+psychologist	culture_history	文化与历史	Culture & History
 psychology	culture_history	文化与历史	Culture & History
 public	society_business	社会与职业	Society & Work
 publication	society_business	社会与职业	Society & Work
@@ -3290,12 +3386,14 @@ receipt	society_business	社会与职业	Society & Work
 recession	society_business	社会与职业	Society & Work
 recipe	food_health	饮食与健康	Food & Health
 reciprocity	travel_transport	出行与交通	Travel & Transport
+reclassify	society_business	社会与职业	Society & Work
 recognition	culture_history	文化与历史	Culture & History
 recollection	art_music	艺术与音乐	Art & Music
 recombination	society_business	社会与职业	Society & Work
 reconstitution	society_business	社会与职业	Society & Work
 reconstruct	home_living	家居与生活	Home & Living
 reconstruction	home_living	家居与生活	Home & Living
+reconstructive	home_living	家居与生活	Home & Living
 record	art_music	艺术与音乐	Art & Music
 recount	science_math_tech	科学·数学·技术	Science, Math & Tech
 recourse	school_learning	学校与学习	School & Learning
@@ -3305,6 +3403,7 @@ recruiter	society_business	社会与职业	Society & Work
 recruitment	society_business	社会与职业	Society & Work
 rectangle	science_math_tech	科学·数学·技术	Science, Math & Tech
 recurrent	science_math_tech	科学·数学·技术	Science, Math & Tech
+recyclable	nature_weather	自然与天气	Nature & Weather
 recycle	nature_weather	自然与天气	Nature & Weather
 recycling	nature_weather	自然与天气	Nature & Weather
 redesign	art_music	艺术与音乐	Art & Music
@@ -3320,6 +3419,7 @@ redwood	science_math_tech	科学·数学·技术	Science, Math & Tech
 reelection	society_business	社会与职业	Society & Work
 reevaluate	school_learning	学校与学习	School & Learning
 reevaluation	school_learning	学校与学习	School & Learning
+reexamine	school_learning	学校与学习	School & Learning
 refinance	society_business	社会与职业	Society & Work
 refocus	culture_history	文化与历史	Culture & History
 reform	society_business	社会与职业	Society & Work
@@ -3346,6 +3446,7 @@ reindeer	animals_plants	动物与植物	Animals & Plants
 reinforce	science_math_tech	科学·数学·技术	Science, Math & Tech
 reinforcement	science_math_tech	科学·数学·技术	Science, Math & Tech
 reinstate	society_business	社会与职业	Society & Work
+reinstatement	society_business	社会与职业	Society & Work
 reintegration	society_business	社会与职业	Society & Work
 reinvent	science_math_tech	科学·数学·技术	Science, Math & Tech
 reinvention	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -3368,6 +3469,7 @@ religiously	culture_history	文化与历史	Culture & History
 remark	school_learning	学校与学习	School & Learning
 rematch	body_sports	身体与运动	Body & Sports
 remind	culture_history	文化与历史	Culture & History
+reminder	culture_history	文化与历史	Culture & History
 remodel	science_math_tech	科学·数学·技术	Science, Math & Tech
 renegotiate	society_business	社会与职业	Society & Work
 renegotiation	society_business	社会与职业	Society & Work
@@ -3376,6 +3478,7 @@ rent	home_living	家居与生活	Home & Living
 rental	home_living	家居与生活	Home & Living
 reorder	food_health	饮食与健康	Food & Health
 reorganization	society_business	社会与职业	Society & Work
+reorganize	body_sports	身体与运动	Body & Sports
 repaint	art_music	艺术与音乐	Art & Music
 repainting	art_music	艺术与音乐	Art & Music
 repeatable	home_living	家居与生活	Home & Living
@@ -3389,6 +3492,7 @@ reporter	language_media	语言与传媒	Language & Media
 repost	language_media	语言与传媒	Language & Media
 representative	society_business	社会与职业	Society & Work
 repress	language_media	语言与传媒	Language & Media
+repressive	language_media	语言与传媒	Language & Media
 reprogram	science_math_tech	科学·数学·技术	Science, Math & Tech
 republic	society_business	社会与职业	Society & Work
 republic	culture_history	文化与历史	Culture & History
@@ -3465,6 +3569,7 @@ reused	nature_weather	自然与天气	Nature & Weather
 revenue	society_business	社会与职业	Society & Work
 reverent	home_living	家居与生活	Home & Living
 reverse	language_media	语言与传媒	Language & Media
+reversible	language_media	语言与传媒	Language & Media
 review	school_learning	学校与学习	School & Learning
 review	language_media	语言与传媒	Language & Media
 reviewer	school_learning	学校与学习	School & Learning
@@ -3483,6 +3588,7 @@ rewire	science_math_tech	科学·数学·技术	Science, Math & Tech
 rework	society_business	社会与职业	Society & Work
 reworking	culture_history	文化与历史	Culture & History
 rewrite	school_learning	学校与学习	School & Learning
+rewriting	school_learning	学校与学习	School & Learning
 rhetorically	society_business	社会与职业	Society & Work
 rhyme	language_media	语言与传媒	Language & Media
 rhythm	language_media	语言与传媒	Language & Media
@@ -3555,6 +3661,7 @@ sale	society_business	社会与职业	Society & Work
 saleable	society_business	社会与职业	Society & Work
 salesperson	society_business	社会与职业	Society & Work
 saline	art_music	艺术与音乐	Art & Music
+salinity	art_music	艺术与音乐	Art & Music
 salt	food_health	饮食与健康	Food & Health
 saltiness	food_health	饮食与健康	Food & Health
 samphire	society_business	社会与职业	Society & Work
@@ -3568,10 +3675,12 @@ sandstone	nature_weather	自然与天气	Nature & Weather
 sandwich	food_health	饮食与健康	Food & Health
 sapphire	society_business	社会与职业	Society & Work
 satellite	science_math_tech	科学·数学·技术	Science, Math & Tech
+satisfactorily	society_business	社会与职业	Society & Work
 satisfactory	society_business	社会与职业	Society & Work
 saturday	time_calendar	时间与历法	Time & Calendar
 saw	science_math_tech	科学·数学·技术	Science, Math & Tech
 saxophone	science_math_tech	科学·数学·技术	Science, Math & Tech
+saxophonist	science_math_tech	科学·数学·技术	Science, Math & Tech
 say	language_media	语言与传媒	Language & Media
 scallion	animals_plants	动物与植物	Animals & Plants
 scanner	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -3602,6 +3711,7 @@ sea	geography_places	地理与场所	Geography & Places
 seahorse	animals_plants	动物与植物	Animals & Plants
 seaplane	travel_transport	出行与交通	Travel & Transport
 search	home_living	家居与生活	Home & Living
+searchable	home_living	家居与生活	Home & Living
 seashell	culture_history	文化与历史	Culture & History
 season	nature_weather	自然与天气	Nature & Weather
 season	time_calendar	时间与历法	Time & Calendar
@@ -3628,6 +3738,7 @@ segmental	culture_history	文化与历史	Culture & History
 selectable	home_living	家居与生活	Home & Living
 selection	society_business	社会与职业	Society & Work
 selfish	food_health	饮食与健康	Food & Health
+selfishness	food_health	饮食与健康	Food & Health
 sell	clothing_shopping	服饰与购物	Clothing & Shopping
 sell	society_business	社会与职业	Society & Work
 seller	clothing_shopping	服饰与购物	Clothing & Shopping
@@ -3907,9 +4018,12 @@ storm	nature_weather	自然与天气	Nature & Weather
 stormy	nature_weather	自然与天气	Nature & Weather
 story	language_media	语言与传媒	Language & Media
 straightforward	food_health	饮食与健康	Food & Health
+straightforwardly	food_health	饮食与健康	Food & Health
 strain	travel_transport	出行与交通	Travel & Transport
+strainer	travel_transport	出行与交通	Travel & Transport
 stranger	emotion_character	情感与品格	Emotion & Character
 strangle	science_math_tech	科学·数学·技术	Science, Math & Tech
+strategic	society_business	社会与职业	Society & Work
 strategy	society_business	社会与职业	Society & Work
 strawberry	food_health	饮食与健康	Food & Health
 streamline	art_music	艺术与音乐	Art & Music
@@ -3921,7 +4035,9 @@ stressful	emotion_character	情感与品格	Emotion & Character
 stressful	culture_history	文化与历史	Culture & History
 stride	body_sports	身体与运动	Body & Sports
 striking	culture_history	文化与历史	Culture & History
+strikingly	culture_history	文化与历史	Culture & History
 structural	home_living	家居与生活	Home & Living
+structuralism	home_living	家居与生活	Home & Living
 structurally	society_business	社会与职业	Society & Work
 structure	home_living	家居与生活	Home & Living
 student	school_learning	学校与学习	School & Learning
@@ -3929,6 +4045,7 @@ studious	school_learning	学校与学习	School & Learning
 study	school_learning	学校与学习	School & Learning
 style	art_music	艺术与音乐	Art & Music
 stylish	art_music	艺术与音乐	Art & Music
+stylishly	art_music	艺术与音乐	Art & Music
 stylist	art_music	艺术与音乐	Art & Music
 subchapter	language_media	语言与传媒	Language & Media
 subclass	society_business	社会与职业	Society & Work
@@ -3999,6 +4116,7 @@ supplemental	culture_history	文化与历史	Culture & History
 supplier	society_business	社会与职业	Society & Work
 supply	society_business	社会与职业	Society & Work
 suppress	language_media	语言与传媒	Language & Media
+suppressive	language_media	语言与传媒	Language & Media
 surface	body_sports	身体与运动	Body & Sports
 surgeon	food_health	饮食与健康	Food & Health
 surgery	food_health	饮食与健康	Food & Health
@@ -4007,6 +4125,7 @@ surpass	school_learning	学校与学习	School & Learning
 surplus	science_math_tech	科学·数学·技术	Science, Math & Tech
 surprised	emotion_character	情感与品格	Emotion & Character
 surprising	art_music	艺术与音乐	Art & Music
+surprisingly	art_music	艺术与音乐	Art & Music
 surrealism	language_media	语言与传媒	Language & Media
 surrender	society_business	社会与职业	Society & Work
 suspension	society_business	社会与职业	Society & Work
@@ -4084,6 +4203,7 @@ technological	science_math_tech	科学·数学·技术	Science, Math & Tech
 technology	science_math_tech	科学·数学·技术	Science, Math & Tech
 teenager	self_family	自我与家庭	Self & Family
 telephone	science_math_tech	科学·数学·技术	Science, Math & Tech
+telephonic	science_math_tech	科学·数学·技术	Science, Math & Tech
 telescope	science_math_tech	科学·数学·技术	Science, Math & Tech
 telescopic	science_math_tech	科学·数学·技术	Science, Math & Tech
 television	language_media	语言与传媒	Language & Media
@@ -4121,11 +4241,13 @@ thanksgiving	time_calendar	时间与历法	Time & Calendar
 theater	art_music	艺术与音乐	Art & Music
 theatre	art_music	艺术与音乐	Art & Music
 theatrical	art_music	艺术与音乐	Art & Music
+theatricality	art_music	艺术与音乐	Art & Music
 theatrically	art_music	艺术与音乐	Art & Music
 theme	language_media	语言与传媒	Language & Media
 theology	culture_history	文化与历史	Culture & History
 theoretical	science_math_tech	科学·数学·技术	Science, Math & Tech
 theoretically	science_math_tech	科学·数学·技术	Science, Math & Tech
+theorist	science_math_tech	科学·数学·技术	Science, Math & Tech
 theory	science_math_tech	科学·数学·技术	Science, Math & Tech
 therapist	food_health	饮食与健康	Food & Health
 therapist	culture_history	文化与历史	Culture & History
@@ -4161,6 +4283,7 @@ tokyo	geography_places	地理与场所	Geography & Places
 tomato	food_health	饮食与健康	Food & Health
 tomorrow	time_calendar	时间与历法	Time & Calendar
 tonal	art_music	艺术与音乐	Art & Music
+tonality	art_music	艺术与音乐	Art & Music
 tone	art_music	艺术与音乐	Art & Music
 tongue	body_sports	身体与运动	Body & Sports
 tonic	art_music	艺术与音乐	Art & Music
@@ -4215,9 +4338,11 @@ training	travel_transport	出行与交通	Travel & Transport
 transaction	society_business	社会与职业	Society & Work
 transactional	society_business	社会与职业	Society & Work
 transform	art_music	艺术与音乐	Art & Music
+transformer	art_music	艺术与音乐	Art & Music
 translate	language_media	语言与传媒	Language & Media
 translator	language_media	语言与传媒	Language & Media
 transparent	self_family	自我与家庭	Self & Family
+transparently	self_family	自我与家庭	Self & Family
 transplant	nature_weather	自然与天气	Nature & Weather
 transport	travel_transport	出行与交通	Travel & Transport
 transportable	home_living	家居与生活	Home & Living
@@ -4271,8 +4396,10 @@ umbrage	emotion_character	情感与品格	Emotion & Character
 unacceptable	home_living	家居与生活	Home & Living
 unaccountable	home_living	家居与生活	Home & Living
 unafraid	emotion_character	情感与品格	Emotion & Character
+unbearable	animals_plants	动物与植物	Animals & Plants
 unbelief	culture_history	文化与历史	Culture & History
 unbolt	science_math_tech	科学·数学·技术	Science, Math & Tech
+uncharacteristic	language_media	语言与传媒	Language & Media
 uncivil	society_business	社会与职业	Society & Work
 uncle	self_family	自我与家庭	Self & Family
 unclean	nature_weather	自然与天气	Nature & Weather
@@ -4281,6 +4408,8 @@ uncomfortable	home_living	家居与生活	Home & Living
 unconscious	culture_history	文化与历史	Culture & History
 unconsciously	culture_history	文化与历史	Culture & History
 unconsciousness	culture_history	文化与历史	Culture & History
+unconstitutional	society_business	社会与职业	Society & Work
+uncritical	language_media	语言与传媒	Language & Media
 uncritically	society_business	社会与职业	Society & Work
 underage	emotion_character	情感与品格	Emotion & Character
 underbrush	art_music	艺术与音乐	Art & Music
@@ -4302,6 +4431,7 @@ underscore	school_learning	学校与学习	School & Learning
 undersecretary	society_business	社会与职业	Society & Work
 undershirt	clothing_shopping	服饰与购物	Clothing & Shopping
 understate	society_business	社会与职业	Society & Work
+understatement	society_business	社会与职业	Society & Work
 understory	language_media	语言与传媒	Language & Media
 understudy	school_learning	学校与学习	School & Learning
 undertaking	culture_history	文化与历史	Culture & History
@@ -4314,6 +4444,7 @@ underwood	science_math_tech	科学·数学·技术	Science, Math & Tech
 underworld	geography_places	地理与场所	Geography & Places
 underwrite	school_learning	学校与学习	School & Learning
 underwriter	language_media	语言与传媒	Language & Media
+underwriting	school_learning	学校与学习	School & Learning
 undress	clothing_shopping	服饰与购物	Clothing & Shopping
 unearth	nature_weather	自然与天气	Nature & Weather
 uneconomic	society_business	社会与职业	Society & Work
@@ -4323,7 +4454,12 @@ unequal	science_math_tech	科学·数学·技术	Science, Math & Tech
 unequally	society_business	社会与职业	Society & Work
 unethical	culture_history	文化与历史	Culture & History
 unfair	society_business	社会与职业	Society & Work
+unfairly	society_business	社会与职业	Society & Work
+unfairness	society_business	社会与职业	Society & Work
+unfaithful	culture_history	文化与历史	Culture & History
 unfeeling	emotion_character	情感与品格	Emotion & Character
+unguarded	society_business	社会与职业	Society & Work
+unhappily	emotion_character	情感与品格	Emotion & Character
 unhappiness	emotion_character	情感与品格	Emotion & Character
 unhappy	emotion_character	情感与品格	Emotion & Character
 unhealthy	food_health	饮食与健康	Food & Health
@@ -4335,14 +4471,21 @@ uniformity	clothing_shopping	服饰与购物	Clothing & Shopping
 uniformly	school_learning	学校与学习	School & Learning
 uniformly	clothing_shopping	服饰与购物	Clothing & Shopping
 unilaterally	society_business	社会与职业	Society & Work
+unimportant	society_business	社会与职业	Society & Work
 unironically	society_business	社会与职业	Society & Work
 universal	science_math_tech	科学·数学·技术	Science, Math & Tech
+universalism	science_math_tech	科学·数学·技术	Science, Math & Tech
+universalist	science_math_tech	科学·数学·技术	Science, Math & Tech
+universality	science_math_tech	科学·数学·技术	Science, Math & Tech
 universally	society_business	社会与职业	Society & Work
 universe	science_math_tech	科学·数学·技术	Science, Math & Tech
 university	school_learning	学校与学习	School & Learning
 university	science_math_tech	科学·数学·技术	Science, Math & Tech
 unkind	emotion_character	情感与品格	Emotion & Character
 unlearn	school_learning	学校与学习	School & Learning
+unlearned	school_learning	学校与学习	School & Learning
+unmarked	school_learning	学校与学习	School & Learning
+unnatural	nature_weather	自然与天气	Nature & Weather
 unnaturally	society_business	社会与职业	Society & Work
 unofficial	society_business	社会与职业	Society & Work
 unofficially	society_business	社会与职业	Society & Work
@@ -4351,21 +4494,26 @@ unprofessional	society_business	社会与职业	Society & Work
 unprofitable	home_living	家居与生活	Home & Living
 unread	school_learning	学校与学习	School & Learning
 unreality	culture_history	文化与历史	Culture & History
+unreasonable	culture_history	文化与历史	Culture & History
 unreliability	society_business	社会与职业	Society & Work
 unrepresentative	society_business	社会与职业	Society & Work
 unrest	food_health	饮食与健康	Food & Health
+unrestricted	food_health	饮食与健康	Food & Health
 unsatisfactory	society_business	社会与职业	Society & Work
 unscientific	science_math_tech	科学·数学·技术	Science, Math & Tech
 unscrew	science_math_tech	科学·数学·技术	Science, Math & Tech
 unselfish	food_health	饮食与健康	Food & Health
+unskilled	school_learning	学校与学习	School & Learning
 unsound	science_math_tech	科学·数学·技术	Science, Math & Tech
 unstable	home_living	家居与生活	Home & Living
 unsuitable	home_living	家居与生活	Home & Living
 unsurprising	art_music	艺术与音乐	Art & Music
+unsurprisingly	art_music	艺术与音乐	Art & Music
 untangle	science_math_tech	科学·数学·技术	Science, Math & Tech
 unthinking	culture_history	文化与历史	Culture & History
 untoward	food_health	饮食与健康	Food & Health
 untruth	culture_history	文化与历史	Culture & History
+untruthful	culture_history	文化与历史	Culture & History
 unusually	society_business	社会与职业	Society & Work
 unwind	nature_weather	自然与天气	Nature & Weather
 unwise	culture_history	文化与历史	Culture & History
@@ -4469,6 +4617,7 @@ wardrobe	food_health	饮食与健康	Food & Health
 warehouse	society_business	社会与职业	Society & Work
 warfare	society_business	社会与职业	Society & Work
 warrant	society_business	社会与职业	Society & Work
+warrantless	society_business	社会与职业	Society & Work
 warship	society_business	社会与职业	Society & Work
 wastage	art_music	艺术与音乐	Art & Music
 waste	nature_weather	自然与天气	Nature & Weather

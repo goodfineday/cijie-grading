@@ -26,3 +26,9 @@ reports/v1.16/external_data/
 Thumbs.db
 desktop.ini
 dist_data/
+
+# 构建/测试临时日志与过程文件
+reports/*.log
+reports/v138_tmp.tsv
+reports/smoke_presets_v139.json
+reports/v1.18/cijie_lexicon_v137.tsv

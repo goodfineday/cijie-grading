@@ -59,8 +59,13 @@ def topic_words(topic: str) -> FrozenSet[str]:
     return _TOPIC_WORDS.get(topic, frozenset())
 
 
-def topics_for_word(word: str) -> list[str]:
-    """返回一个词命中的全部原创话题 key（按 TOPIC_DEFS 顺序，去重）。"""
+def topics_for_word(word: str, family_base: str | None = None) -> list[str]:
+    """返回一个词命中的全部原创话题 key（按 TOPIC_DEFS 顺序，去重）。
+
+    v1.42：支持 ``family_base`` 词族回溯——当派生词本身没有直接主题线索时，
+    若其词族基词有话题标签，则继承同一话题（如 teacher → teach → school_learning）。
+    只做一跳回溯，避免跨词族漂移。
+    """
     w = (word or "").strip().lower()
     if not w:
         return []
@@ -74,6 +79,10 @@ def topics_for_word(word: str) -> list[str]:
     primary_theme = theme_for_word(w)
     if primary_theme in THEME_TO_TOPIC:
         hits.add(THEME_TO_TOPIC[primary_theme])
+    if not hits and family_base:
+        fb = str(family_base).strip().lower()
+        if fb and fb != w:
+            return topics_for_word(fb)
     return sorted(hits, key=lambda k: TOPIC_ORDER.get(k, 99))
 
 

@@ -21,27 +21,27 @@ def read_tsv(p: Path):
 
 class V138Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.41.0")
+        self.assertEqual(cijie.__version__, "1.42.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_grade_bands(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertEqual(
             Counter(r["grade_band"] for r in rows),
-            {"G1": 400, "G2": 400, "G3": 1624, "G4": 1750, "G5": 2377, "G6": 3702, "G7": 5500},
+            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
         )
 
     def test_core_g1_to_g5_full(self):
         lex = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         core = read_tsv(ROOT / "data" / "cijie_core_content.tsv")
         core_words = {r["word"] for r in core}
-        self.assertEqual(len(core), 9625)
-        self.assertEqual(len(core_words), 9625)
+        self.assertEqual(len(core), 9871)
+        self.assertEqual(len(core_words), 9871)
         for g in ("G1", "G2", "G3", "G4", "G5"):
             words = [r["word"] for r in lex if r["grade_band"] == g]
             self.assertTrue(all(w in core_words for w in words), g)
         by_band = Counter(r["grade_band"] for r in core)
-        self.assertEqual(by_band["G5"], 2377)
+        self.assertEqual(by_band["G5"], 2496)
 
     def test_presets_core_full_and_content_safe(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
@@ -58,7 +58,7 @@ class V138Test(unittest.TestCase):
         sel = select_school_preset(rows, "senior_core")
         self.assertEqual(
             Counter(r["grade_band"] for r in sel),
-            {"G1": 400, "G2": 400, "G3": 1591, "G4": 627, "G5": 482},
+            {"G1": 400, "G2": 400, "G3": 1521, "G4": 579, "G5": 600},
         )
         pool = [r for r in sel if r["grade_band"] in ("G3", "G4", "G5")]
         scores = [curriculum_priority(r) for r in pool]

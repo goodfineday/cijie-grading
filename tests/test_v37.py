@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V134Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, '1.41.0')
+        self.assertEqual(cijie.__version__, '1.42.0')
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_full_own_frequency_coverage(self):
@@ -35,7 +35,7 @@ class V134Test(unittest.TestCase):
         supp = [float(r['zipf']) for r in rows if r['frequency_evidence'] == 'supplemental_corpus']
         self.assertGreaterEqual(min(supp), 3.2)
         self.assertLessEqual(max(supp), 3.8)
-        self.assertEqual(Counter(r['grade_band'] for r in rows), {'G1': 400, 'G2': 400, 'G3': 1624, 'G4': 1750, 'G5': 2377, 'G6': 3702, 'G7': 5500})
+        self.assertEqual(Counter(r['grade_band'] for r in rows), {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': 1608, 'G5': 2496, 'G6': 3783, 'G7': 5487})
 
     def test_corpus_44_docs(self):
         manifest = read_tsv(ROOT / 'data' / 'own_corpus' / 'manifest.tsv')
@@ -63,10 +63,10 @@ class V134Test(unittest.TestCase):
 
     def test_core_content_and_grades(self):
         core = read_tsv(ROOT / 'data' / 'cijie_core_content.tsv')
-        self.assertEqual(len(core), 9625)
+        self.assertEqual(len(core), 9871)
         by_band = Counter(r['grade_band'] for r in core)
-        self.assertEqual(by_band['G6'], 1725)
-        self.assertEqual(by_band['G7'], 1349)
+        self.assertEqual(by_band['G6'], 1946)
+        self.assertEqual(by_band['G7'], 1442)
 
     def test_data_contract_v134(self):
         out = ROOT / 'dist_data' / 'cijie-1.34.0'

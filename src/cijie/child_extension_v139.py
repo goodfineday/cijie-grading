@@ -16,6 +16,7 @@ from __future__ import annotations
 GRADE34_EXTENSION_V139_CATEGORIES = {
     # 食物与餐桌
     "beef": "food", "boil": "food", "canteen": "food", "cookie": "food",
+    "pork": "food",
     "dinner": "food", "fork": "food", "hamburger": "food", "lemon": "food",
     "lunch": "food", "mango": "food", "meal": "food", "onion": "food",
     "pea": "food", "pumpkin": "food", "roast": "food", "strawberry": "food",

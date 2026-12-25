@@ -2,6 +2,21 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.42.0] — 2026-12-25
+
+### 系统化词性审计、基础数词补全、原创内容 9,871 条与项目健康看板
+
+- **词性审计修正**：新增 `src/cijie/pos_review_v142.py`，对 **1,155 个词**做系统化词性复核，重点修复 `-y / -ed / -ing / -al` 与短词默认名词误标；`autolabel.py` 让既有逐词人工归类、G1 核心词性先于通用审计表，避免覆盖 `loose / narrow / please / rally / clean / face` 等已经人工确认的词性。
+- **基础数词/序数词补全**：`child_language.py` 的 `FOUNDATIONAL_SETS` 由 9 词扩至 **25 词**，补入 `sixth` 至 `nineteenth`、`twentieth`、`thirtieth`；`child_extension_v139.py` 新增 `pork: food`；`child_reasons` 对基础集词保留 `foundational_set` 标记。G1/G2 保持 400/400，小学原创探针在 `primary_core` 800 中覆盖 **100%（225/225）**。
+- **课程优先选词校准**：`grade_alignment.py` 的 `CURRICULUM_PRIORITY_ALPHA` 从 0.012 调整为 **0.0**，G3–G5 池内按词频优先、GAI 作同频排序；11 档预设全部达到目标、核心覆盖 **100%**。四套原创方向性探针覆盖：小学 **100%**、初中 **57.52%**、高中 **77.83%**、高中进阶 **54.98%**。
+- **话题词族回溯**：`curriculum_topics.py` 支持一跳词族继承，`scripts/build_topic_index_v140.py` 传入 `word_family_id`；话题索引重建为 **4,738 条 word-topic / 4,476 词 / 28.41%**。
+- **原创核心内容扩充**：新增 `core_content_v142.py` 与 `core_content_v142_g67.py`，在 v1.41 基础上将核心释义/例句扩至 **9,871 条**；G1–G5 100%，G6 **51.44%**（1,946/3,783）、G7 **26.28%**（1,442/5,487）；`audit_core_content.py` 0 问题，`ai_editorial_review_v133.py` 核心与义项/短语均 0 问题（synthetic）。
+- **AI 编辑预审修复**：`ai_editorial_review_v133.py` 增加规则/不规则屈折、短语动词与辅音双写识别，修复 `get on / wake up / come across / party / barred / stepped` 等 44 个误报；义项/短语审校由 41 个误报降为 0。
+- **默认词库与双词库**：15,753 词，G1 400 / G2 400 / G3 1,579 / G4 1,608 / G5 2,496 / G6 3,783 / G7 5,487；标准 IPA 覆盖率 **100%**（`cmudict_ipa` 14,494 / `misaki_lexicon_ipa` 1,055 / `cijie_manual_ipa` 204）；clean-room 对照 `r=0.9991 / MAD 0.69 / 阶段一致 94.40% / 学段一致 96.79%`。
+- **项目健康看板**：新增 `scripts/project_health_v142.py`、`reports/v1.18/project_health_v142.json` 与 `docs/PROJECT_HEALTH_v1.42.md`，把词库、原创内容、学段对齐、话题、AI 复审与诚实边界汇总为单一可审计视图。
+- **数据契约与测试**：`dist_data/cijie-1.42.0/`（lexicon 15,753 / lexicon_clean 15,753 / core_content 9,871 / senses_phrases 649 / word_topics 4,738 / words_tagged 4,476）；**298 项测试通过（skipped 2）**；来源自检 8/8 PASS；无 wordfreq 运行时导入。
+- **诚实边界**：G6/G7 原创核心仍未 100%；义项/短语 649 条仍偏少；话题覆盖 28.41%；四套探针与 500 词 AI 面板为原创方向性自检/模拟，不是官方课标词表或真人研究；主词库 IPA 为 CMUdict/Misaki 开放许可 + 204 词人工校订，不宣称“完全从零原创 IPA”或绝对零法律风险；clean-room 按设计无 IPA，仅作敏感性对照；课标数字仅作量级参考。
+
 ## [1.41.0] — 2026-12-24
 
 ### 100% 标准 IPA、G6/G7 原创内容扩充、学段×话题矩阵与 AI 模拟验证

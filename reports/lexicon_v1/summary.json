@@ -18,18 +18,18 @@
   "opacity_coverage": 0.0198,
   "curated_override_words": 312,
   "stage_counts": {
-    "S1": 195,
-    "S2": 2098,
-    "S3": 4802,
-    "S4": 2353,
-    "S5": 2496,
-    "S6": 3809
+    "S1": 192,
+    "S2": 2043,
+    "S3": 4823,
+    "S4": 2390,
+    "S5": 2500,
+    "S6": 3805
   },
   "confidence_counts": {
     "中": 15441,
     "高": 312
   },
-  "cji_mean": 59.43,
+  "cji_mean": 59.56,
   "cji_min": 16.7,
   "cji_max": 92.8,
   "evidence_ratio_mean": 0.7922,
@@ -59,29 +59,29 @@
   "grade_counts": {
     "G1": 400,
     "G2": 400,
-    "G3": 1624,
-    "G4": 1750,
-    "G5": 2377,
-    "G6": 3702,
-    "G7": 5500
+    "G3": 1579,
+    "G4": 1608,
+    "G5": 2496,
+    "G6": 3783,
+    "G7": 5487
   },
   "cumulative_grade_counts": {
     "G1": 400,
     "G2": 800,
-    "G3": 2424,
-    "G4": 4174,
-    "G5": 6551,
-    "G6": 10253,
+    "G3": 2379,
+    "G4": 3987,
+    "G5": 6483,
+    "G6": 10266,
     "G7": 15753
   },
   "level_counts": {
-    "L1": 499,
-    "L2": 853,
-    "L3": 973,
-    "L4": 1857,
-    "L5": 2511,
-    "L6": 3557,
-    "L7": 5503
+    "L1": 484,
+    "L2": 784,
+    "L3": 999,
+    "L4": 1725,
+    "L5": 2636,
+    "L6": 3635,
+    "L7": 5490
   },
   "level_cuts": [
     32.0,
@@ -170,21 +170,21 @@
       "reference": "CET6 备考常见参考约 6,000 词量级（非官方大纲）"
     }
   },
-  "child_pool_eligible": 1483,
-  "child_bands_eligible": 749,
+  "child_pool_eligible": 1421,
+  "child_bands_eligible": 764,
   "pos_secondary_filled": 123,
-  "lemma_linked": 163,
+  "lemma_linked": 80,
   "entry_structure": {
     "n_entries": 15753,
-    "n_word_families": 13413,
-    "n_multi_entry_families": 1795,
-    "mean_entries_per_family": 1.174,
+    "n_word_families": 13333,
+    "n_multi_entry_families": 1858,
+    "mean_entries_per_family": 1.182,
     "max_family_size": 7,
     "entry_type_counts": {
-      "base": 13128,
-      "derived": 2393,
-      "inflected": 142,
+      "base": 13040,
+      "derived": 2564,
       "proper_name": 85,
+      "inflected": 59,
       "abbreviation": 5
     },
     "note": "词族归并只含可确认的屈折与保守派生；未识别派生词各自成族，因此词族数仍偏保守。"
@@ -201,10 +201,10 @@
     "opacity_est_coverage": 1.0,
     "opacity_est_top5000_coverage": 1.0,
     "theme_non_general": 0.2747,
-    "themes_non_general": 0.2839,
-    "themes_top5000_non_general": 0.3286
+    "themes_non_general": 0.2841,
+    "themes_top5000_non_general": 0.3276
   },
-  "gai_mean": 60.05,
+  "gai_mean": 60.22,
   "gai_min": 16.7,
   "gai_max": 91.1,
   "l2_zh_load_mean": 26.41,
@@ -258,10 +258,10 @@
     "high": 43
   },
   "core_content": {
-    "core_entries": 9511,
-    "core_in_lexicon": 9511,
+    "core_entries": 9871,
+    "core_in_lexicon": 9871,
     "lexicon_words": 15753,
-    "coverage_ratio": 0.6038,
+    "coverage_ratio": 0.6266,
     "note": "种子层只覆盖部分高频词与常用多义/短语；未覆盖词不编造释义。",
     "sense_entries": 280,
     "phrase_entries": 369

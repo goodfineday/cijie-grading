@@ -79,8 +79,8 @@ LEVEL_LABELS = {
 SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
     # v1.40：selection_mode
     # - child_first：G1/G2 儿童池按 grade_rank 截取（小学 500/800 档）；
-    # - curriculum_priority：锁定全部 G1+G2，再从 G3–G5 按
-    #   zipf − 0.012×GAI 的课程优先分补足（初高中及以上累计档）。
+    # - curriculum_priority：锁定全部 G1+G2，再从 G3–G5 按词频优先补足，
+    #   同频时以 GAI 从低到高排序（v1.42 起 α=0；初高中及以上累计档）。
     "primary_basic": {"label": "小学基础（累计约 500）", "target": 500, "max_band": "G2", "selection_mode": "child_first", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级约 500 词量级"},
     "primary_core": {"label": "小学核心（累计约 800）", "target": 800, "max_band": "G2", "selection_mode": "child_first", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 二级 + 100~300 拓展词量级"},
     "junior_basic": {"label": "初中基础（累计约 1,600）", "target": 1600, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "义教课标 2022 三级约 1,600 词量级"},
@@ -94,10 +94,10 @@ SCHOOL_PRESETS: Dict[str, Dict[str, Any]] = {
     "cet6_core": {"label": "CET6 核心（累计约 6,000）", "target": 6000, "max_band": "G5", "selection_mode": "curriculum_priority", "exclude_flags": {"high", "medium"}, "reference": "CET6 备考常见参考约 6,000 词量级（非官方大纲）"},
 }
 
-# v1.40 课程优先分：词频为主、难度轻微惩罚。系数 0.012 使 GAI 相差 50 分
-# 约等价于 zipf 相差 0.6（约 2 倍词频），避免把高频难词全部排除，也避免只按
-# 频率选入明显超纲的生僻专业词。
-CURRICULUM_PRIORITY_ALPHA = 0.012
+# v1.42 课程优先分：在 G3–G5 池内直接按词频优先（α=0）。
+# 理由：G3–G5 已经是学段内可学范围；v1.41 的 GAI 扣分在词性修正后会
+# 把 argue / borrow 等高频常用动词挤出初中核心。GAI 现在只用于同频排序。
+CURRICULUM_PRIORITY_ALPHA = 0.0
 
 # v1.37 证据地板：仅在 53 篇原创现代语料中出现 1 次左右、经强收缩的补充词
 # （frequency_evidence=supplemental_corpus，zipf 3.46–3.75，medium 置信度）
@@ -502,7 +502,8 @@ def select_school_preset(
     - ``child_first``（小学 500/800）：按 G1→G2 的 ``grade_rank`` 截取，
       保持儿童适龄词表的稳定性；
     - ``curriculum_priority``（初中及以上）：锁定全部 G1+G2（800 词），
-      再从 G3–G5 非敏感词中按 ``zipf − 0.012×GAI`` 从高到低补足，
+      再从 G3–G5 非敏感词中按 ``zipf − α×GAI`` 从高到低补足（v1.42 α=0，
+      即词频优先，GAI 仅作同频排序），
       使“高频常用词”优先于“难度低但生僻”的词进入核心累计档。
     """
     key = (preset or "").strip().lower()

@@ -36,7 +36,7 @@ def main() -> int:
         w = str(r.get("word", "")).strip()
         if not w:
             continue
-        ts = topics_for_word(w)
+        ts = topics_for_word(w, family_base=r.get("word_family_id", ""))
         per_word[w.lower()] = ts
         for t in ts:
             out_rows.append({"word": w, "topic": t, "topic_zh": TOPIC_ZH.get(t, ""), "topic_en": TOPIC_EN.get(t, "")})

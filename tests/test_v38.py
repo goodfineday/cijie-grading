@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V135Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, '1.41.0')
+        self.assertEqual(cijie.__version__, '1.42.0')
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_zero_low_confidence_and_full_coverage(self):
@@ -33,7 +33,7 @@ class V135Test(unittest.TestCase):
         self.assertEqual(ev['corpus_measured'], 14743)
         self.assertEqual(ev['supplemental_corpus'], 1010)
         self.assertTrue(all(r['zipf_confidence'] in ('high', 'medium') for r in rows))
-        self.assertEqual(Counter(r['grade_band'] for r in rows), {'G1': 400, 'G2': 400, 'G3': 1624, 'G4': 1750, 'G5': 2377, 'G6': 3702, 'G7': 5500})
+        self.assertEqual(Counter(r['grade_band'] for r in rows), {'G1': 400, 'G2': 400, 'G3': 1579, 'G4': 1608, 'G5': 2496, 'G6': 3783, 'G7': 5487})
 
     def test_corpus_65_docs(self):
         manifest = read_tsv(ROOT / 'data' / 'own_corpus' / 'manifest.tsv')
@@ -60,13 +60,13 @@ class V135Test(unittest.TestCase):
 
     def test_core_and_senses_expansion(self):
         core = read_tsv(ROOT / 'data' / 'cijie_core_content.tsv')
-        self.assertEqual(len(core), 9625)
+        self.assertEqual(len(core), 9871)
         by_band = Counter(r['grade_band'] for r in core)
         self.assertEqual(by_band['G1'], 400)
         self.assertEqual(by_band['G2'], 400)
-        self.assertEqual(by_band['G6'], 1725)
-        self.assertEqual(by_band['G7'], 1349)
-        self.assertEqual(len({r['word'] for r in core}), 9625)
+        self.assertEqual(by_band['G6'], 1946)
+        self.assertEqual(by_band['G7'], 1442)
+        self.assertEqual(len({r['word'] for r in core}), 9871)
         sp = read_tsv(ROOT / 'data' / 'cijie_senses_phrases.tsv')
         self.assertEqual(sum(1 for r in sp if r['type'] == 'sense'), 280)
         self.assertEqual(sum(1 for r in sp if r['type'] == 'phrase'), 369)
@@ -75,10 +75,10 @@ class V135Test(unittest.TestCase):
         self.assertTrue(audit['ok'])
 
     def test_data_contract_v135(self):
-        out = ROOT / 'dist_data' / 'cijie-1.41.0'
+        out = ROOT / 'dist_data' / 'cijie-1.42.0'
         manifest = json.loads((out / 'manifest.json').read_text(encoding='utf-8'))
-        self.assertEqual(manifest['lexicon_version'], '1.41.0')
-        self.assertEqual(manifest['counts'], {'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 9625, 'senses_phrases': 649, 'word_topics': 4589, 'words_tagged': 4328})
+        self.assertEqual(manifest['lexicon_version'], '1.42.0')
+        self.assertEqual(manifest['counts'], {'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 9871, 'senses_phrases': 649, 'word_topics': 4738, 'words_tagged': 4476})
         for name, meta in manifest['files'].items():
             self.assertEqual(hashlib.sha256((out / name).read_bytes()).hexdigest(), meta['sha256'], name)
 

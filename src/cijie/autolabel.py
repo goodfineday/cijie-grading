@@ -22,6 +22,7 @@ from .pos_review_v121 import POS_FIXES_V121
 from .pos_supplement import EXPLICIT_WORD_POS
 from .pos_extra import EXTRA_POS, POS_OVERRIDES
 from .pos_g7_curated import G7_POS
+from .pos_review_v142 import POS_FIXES_V142
 from .register_extra import REGISTER_OVERRIDES
 from .semantics_extra import CONCRETENESS_OVERRIDES, CURATED_WORDS, OPACITY_OVERRIDES
 
@@ -122,6 +123,10 @@ def guess_pos(word: str) -> Optional[str]:
         return POS_FIXES[w]
     if w in CORE_G1_POS:
         return CORE_G1_POS[w]
+    # v1.42：系统性审计修正只在没有既有逐词人工归类时生效，
+    # 避免覆盖 loose/narrow/please/rally 等已人工确认的既有词性。
+    if w in POS_FIXES_V142:
+        return POS_FIXES_V142[w]
     if w in EXPLICIT_WORD_POS:
         return EXPLICIT_WORD_POS[w]
     if w in FUNCTION_WORDS:

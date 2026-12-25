@@ -46,6 +46,9 @@ EARLY_FUNCTION_WORDS = frozenset(
 FOUNDATIONAL_SETS = frozenset(
     """
     zero first second third fourth fifth colour color number
+    sixth seventh eighth ninth tenth
+    eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen
+    twentieth thirtieth
     """.split()
 )
 
@@ -280,6 +283,11 @@ def child_suitability(row: Mapping[str, Any]) -> Dict[str, Any]:
             "score": -1.0,
             "reasons": ["not_child_eligible"],
         }
+
+    # v1.42：基础数词/序数词即使已进入儿童核心层，也保留 foundational_set 标记，
+    # 使外部审计可以逐词确认基础语义集在 G1/G2 中的落位。
+    if foundational and "foundational_set" not in reasons:
+        reasons.append("foundational_set")
 
     score = 0.0
     if function:

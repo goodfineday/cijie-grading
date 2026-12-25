@@ -29,14 +29,72 @@ def _punct_ok(ex: str) -> bool:
     return ex.rstrip('"\'”’)]').strip().endswith((".", "!", "?"))
 
 
-def _appears(token: str, ex: str) -> bool:
-    low = ex.lower()
-    t = token.lower()
-    if t in low:
-        return True
-    if len(t) >= 3 and (t[:-1] in low or t + "s" in low or t + "ed" in low or t + "ing" in low):
-        return True
+_IRREGULAR = {
+    "be": ("am", "is", "are", "was", "were", "been", "being"),
+    "break": ("broke", "broken"),
+    "bring": ("brought",),
+    "come": ("came",),
+    "draw": ("drew", "drawn"),
+    "fall": ("fell", "fallen"),
+    "get": ("got", "gotten"),
+    "give": ("gave", "given"),
+    "go": ("went", "gone"),
+    "grow": ("grew", "grown"),
+    "hold": ("held",),
+    "pay": ("paid",),
+    "run": ("ran",),
+    "send": ("sent",),
+    "sit": ("sat",),
+    "stand": ("stood",),
+    "take": ("took", "taken"),
+    "tear": ("tore", "torn"),
+    "wake": ("woke", "woken"),
+}
+
+
+def _forms(token: str) -> set[str]:
+    t = token.lower().strip(".,!?;:\"'()[]")
+    forms = {t}
+    if t.endswith("y") and len(t) > 1:
+        forms.add(t[:-1] + "ies")
+        forms.add(t[:-1] + "ied")
+    if t.endswith("e"):
+        forms.add(t + "s")
+        forms.add(t + "d")
+        forms.add(t[:-1] + "ing")
+    forms.add(t + "s")
+    forms.add(t + "ed")
+    forms.add(t + "ing")
+    if len(t) >= 3 and t[-1] not in "aeiouwxy" and t[-2] in "aeiou" and t[-3] not in "aeiou":
+        forms.add(t + t[-1] + "ed")
+        forms.add(t + t[-1] + "ing")
+    if t in _IRREGULAR:
+        forms.update(_IRREGULAR[t])
+    return forms
+
+
+def _has_form(token: str, low: str) -> bool:
+    for form in _forms(token):
+        if re.search(r"\b" + re.escape(form) + r"\b", low):
+            return True
     return False
+
+
+def _appears(token: str, ex: str) -> bool:
+    """Check that a word or phrase appears, allowing regular/irregular inflections.
+
+    Phrasal entries such as ``get on`` are satisfied by ``got on``; the particle
+    still has to appear literally so unrelated inflections are not accepted.
+    """
+    low = ex.lower()
+    parts = [p for p in token.lower().split() if p]
+    if not parts:
+        return False
+    if len(parts) == 1:
+        return _has_form(parts[0], low)
+    if not _has_form(parts[0], low):
+        return False
+    return all(re.search(r"\b" + re.escape(p) + r"\b", low) for p in parts[1:])
 
 
 def check_example(word: str, example: str) -> list[str]:
@@ -46,8 +104,7 @@ def check_example(word: str, example: str) -> list[str]:
         return ["empty_example"]
     if not _punct_ok(ex):
         flags.append("missing_end_punct")
-    probe = word if " " not in word else word.split()[0]
-    if not _appears(probe, ex):
+    if not _appears(word, ex):
         flags.append("word_not_in_example")
     if len(LATIN_WORD.findall(ex)) > 16:
         flags.append("too_long")

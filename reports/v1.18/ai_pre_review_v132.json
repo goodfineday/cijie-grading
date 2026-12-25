@@ -4,27 +4,27 @@
   "queue": {
     "n_rows": 15753,
     "tier_counts": {
-      "P0_early_grades": 4148,
-      "P3_content_backlog": 5220,
-      "P3_routine": 4679,
+      "P0_early_grades": 3961,
+      "P3_content_backlog": 4984,
+      "P3_routine": 5101,
       "P1_low_freq_evidence": 1010,
-      "P2_high_freq": 543,
+      "P2_high_freq": 541,
       "P0_content_sensitive": 93,
-      "P1_high_value": 60
+      "P1_high_value": 63
     }
   },
   "precheck": {
-    "n_checked": 9625,
+    "n_checked": 9871,
     "n_flagged": 0,
     "flagged_ratio": 0.0,
     "by_band_checked": {
       "G1": 400,
       "G2": 400,
-      "G3": 1624,
-      "G4": 1750,
-      "G5": 2377,
-      "G6": 1725,
-      "G7": 1349
+      "G3": 1579,
+      "G4": 1608,
+      "G5": 2496,
+      "G6": 1946,
+      "G7": 1442
     },
     "flag_counts": {},
     "samples": []

@@ -20,17 +20,17 @@ import corpus_manifest_audit  # noqa: E402
 
 class V125Test(unittest.TestCase):
     def test_core_content_total_and_full_g1_g5(self) -> None:
-        self.assertEqual(len(CORE_ENTRIES), 9625)
+        self.assertEqual(len(CORE_ENTRIES), 9871)
         counts = {}
         for e in CORE_ENTRIES:
             counts[e["grade_band"]] = counts.get(e["grade_band"], 0) + 1
         self.assertEqual(counts["G1"], 400)
         self.assertEqual(counts["G2"], 400)
-        self.assertEqual(counts["G3"], 1624)
-        self.assertEqual(counts["G4"], 1750)
-        self.assertEqual(counts["G5"], 2377)
-        self.assertEqual(counts["G6"], 1725)
-        self.assertEqual(counts["G7"], 1349)
+        self.assertEqual(counts["G3"], 1579)
+        self.assertEqual(counts["G4"], 1608)
+        self.assertEqual(counts["G5"], 2496)
+        self.assertEqual(counts["G6"], 1946)
+        self.assertEqual(counts["G7"], 1442)
         self.assertIn("hurl", CORE_BY_WORD)
         self.assertIn("synthetic", CORE_BY_WORD)
         self.assertIn("irrigation", CORE_BY_WORD)

@@ -21,14 +21,14 @@ def read_tsv(p: Path):
 
 class V137Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.41.0")
+        self.assertEqual(cijie.__version__, "1.42.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
 
     def test_grade_bands_and_evidence_floor(self):
         rows = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         self.assertEqual(
             Counter(r["grade_band"] for r in rows),
-            {"G1": 400, "G2": 400, "G3": 1624, "G4": 1750, "G5": 2377, "G6": 3702, "G7": 5500},
+            {"G1": 400, "G2": 400, "G3": 1579, "G4": 1608, "G5": 2496, "G6": 3783, "G7": 5487},
         )
         self.assertEqual(evidence_band_floor({"frequency_evidence": "supplemental_corpus"}), 6)
         self.assertEqual(evidence_band_floor({"frequency_evidence": "corpus_measured"}), 1)
@@ -47,14 +47,14 @@ class V137Test(unittest.TestCase):
         lex = read_tsv(ROOT / "data" / "cijie_lexicon.tsv")
         core = read_tsv(ROOT / "data" / "cijie_core_content.tsv")
         core_words = {r["word"] for r in core}
-        self.assertEqual(len(core), 9625)
-        self.assertEqual(len(core_words), 9625)
+        self.assertEqual(len(core), 9871)
+        self.assertEqual(len(core_words), 9871)
         for g in ("G1", "G2", "G3", "G4"):
             words = [r["word"] for r in lex if r["grade_band"] == g]
             self.assertTrue(all(w in core_words for w in words), g)
         by_band = Counter(r["grade_band"] for r in core)
-        self.assertEqual(by_band["G3"], 1624)
-        self.assertEqual(by_band["G4"], 1750)
+        self.assertEqual(by_band["G3"], 1579)
+        self.assertEqual(by_band["G4"], 1608)
         for w in ("furnish", "gallant", "mallow", "aglow", "inquire", "wigwam"):
             self.assertIn(w, core_words)
 
