@@ -1,0 +1,50 @@
+prize|noun|win a prize|获奖|prize 是可数名词“奖品、奖项”；表示“赢得奖品”用 win a prize，不用 get a prize 也可以但 win 更强调竞赛。|neutral|Maya won a prize for her model of a windmill.|玛雅因她的风车模型获奖。
+proof|noun|proof of|……的证据|proof 表示“证据、证明”时通常不可数，但表示“一份证明”时可数；常用 proof of、proof that。|formal|Please bring proof of your address to the office.|请带地址证明到办公室。
+separate|verb|separate A from B|把A与B分开|separate 作动词表示“分开”，常用 separate A from B；作形容词表示“单独的”，读音略有不同。|neutral|Separate the white paper from the colored paper before recycling.|回收前把白纸和彩纸分开。
+settle|verb|settle down|安定下来|settle 表示“安顿、解决、定居”，常用 settle down、settle a problem；名词是 settlement。|neutral|The family settled down in a small house near the school.|这家人在学校附近的一所小房子里安顿下来。
+shock|verb|shock someone|使某人震惊|shock 作动词表示“使震惊”，作名词表示“震惊、电击”；形容词是 shocked（人感到震惊）和 shocking（令人震惊的）。|neutral|The sudden noise shocked everyone in the library.|突然的响声让图书馆里的每个人都吃了一惊。
+shortly|adv|shortly after|……之后不久|shortly 是副词“不久、简短地”，常用 shortly after、shortly before；不要与 short（短的）混用。|formal|Shortly after sunrise, the runners gathered at the gate.|日出后不久，跑步者聚集在门口。
+silently|adv|walk silently|静静地走|silently 是副词“沉默地、静静地”，来自 silent；表示“保持安静”用 keep silent，不用 keep silently。|neutral|The cat walked silently across the wooden floor.|猫静静地走过木地板。
+snake|noun|a long snake|一条长蛇|snake 是可数名词“蛇”；表示“一条蛇”用 a snake，注意开头不是元音，不用 an。|neutral|A long snake slid into the grass and disappeared.|一条长蛇滑进草丛不见了。
+southern|adj|southern China|中国南方|southern 表示“南方的、南部的”，常修饰地区；注意专有地名 Southern Hemisphere 首字母大写。|neutral|Southern China often has warm and rainy springs.|中国南方春天常常温暖多雨。
+stomach|noun|an empty stomach|空腹|stomach 是可数名词“胃、肚子”，复数为 stomachs；表示“肚子痛”用 have a stomachache 或 have a pain in the stomach。|neutral|Do not swim on an empty stomach.|不要空腹游泳。
+stove|noun|a hot stove|滚烫的炉子|stove 指炉子、灶台，是可数名词；表示“在炉子上”用 on the stove，不用 in the stove。|neutral|The pot of soup is on the stove.|那锅汤在炉子上。
+text|noun|a short text|一段短文|text 指文本、课文、短信，是可数名词；作动词表示“发短信”，text sb 表示“给某人发短信”。|neutral|Read the short text and answer the two questions.|阅读这段短文并回答两个问题。
+trial|noun|a free trial|免费试用|trial 指试验、审判、试用，是可数名词；表示“试用”用 on trial 或 a free trial。|formal|The new bus route is on trial for three months.|新公交线路试用三个月。
+adult|noun|a young adult|年轻人|adult 是可数名词“成年人”；作形容词表示“成年的”，adult ticket 指成人票。|neutral|Each adult must sign the form before the trip.|旅行前每位成年人都必须签表格。
+average|noun|on average|平均而言|average 作名词指平均数，常用 on average；作形容词表示“平均的、普通的”。|academic|On average, the students read four books each term.|平均而言，学生每学期读四本书。
+beg|verb|beg for|乞求|beg 表示“乞求、恳求”，常用 beg for sth、beg sb to do；过去式 begged，双写 g。|neutral|The little dog looked at us and begged for a piece of bread.|小狗看着我们，乞求一块面包。
+cheer|noun|a loud cheer|响亮的欢呼|cheer 作名词指欢呼声，常用 give a cheer；作动词表示“欢呼、鼓励”，cheer up 表示“振作起来”。|neutral|A loud cheer rose from the crowd when the race began.|比赛开始时，人群中响起响亮的欢呼声。
+correct|verb|correct a mistake|改正错误|correct 作动词表示“改正、批改”；作形容词表示“正确的”，副词 correctly。|neutral|The teacher helped me correct the spelling mistake.|老师帮我改正了拼写错误。
+cotton|noun|a cotton shirt|棉衬衫|cotton 表示棉花、棉布时通常不可数；修饰名词时作定语，如 cotton shirt。|neutral|This cotton shirt feels cool in summer.|这件棉衬衫夏天穿起来很凉快。
+daylight|noun|in daylight|在白天|daylight 表示日光、白天，通常不可数；in daylight 表示“在白天”，at daylight 不常用。|neutral|The path is easier to see in daylight.|白天更容易看清这条路。
+decision|noun|make a decision|做决定|decision 是可数名词“决定”，常用 make a decision；动词是 decide，decide to do。|neutral|The team made a decision after a long discussion.|团队经过长时间讨论后做了决定。
+departure|noun|the departure time|出发时间|departure 是名词“离开、出发”，可数或不可数；常用 departure time、departure gate；动词是 depart。|formal|Please check the departure time on the screen.|请在屏幕上核对出发时间。
+dignity|noun|with dignity|有尊严地|dignity 表示“尊严”时通常不可数；with dignity 表示“有尊严地”，形容词是 dignified。|formal|The old teacher retired with dignity after forty years.|老教师工作四十年后体面地退休了。
+doorway|noun|in the doorway|在门口|doorway 是可数名词“门口、门道”；表示“站在门口”用 stand in the doorway。|neutral|A small cat sat in the doorway and watched us.|一只小猫坐在门口看着我们。
+glorious|adj|a glorious morning|美好的早晨|glorious 表示“辉煌的、极好的”，常修饰 weather、morning、victory；名词是 glory。|neutral|It was a glorious morning for a walk by the lake.|那是个适合湖边散步的美好早晨。
+goodness|noun|for goodness' sake|看在上帝的份上|goodness 表示“善良、天哪”，常用 for goodness' sake 表示感叹；注意所有格撇号在 s 后。|neutral|For goodness' sake, please turn down the music!|天哪，请把音乐调小一点！
+handkerchief|noun|a cotton handkerchief|一块棉手帕|handkerchief 是可数名词“手帕”，复数为 handkerchiefs 或 handkerchieves；日常也可说 tissue 指纸巾。|neutral|Grandpa carried a clean cotton handkerchief in his pocket.|爷爷口袋里带着一块干净的棉手帕。
+humble|adj|a humble person|谦逊的人|humble 表示“谦逊的、卑微的”，常用 be humble about；名词是 humility。|neutral|The famous writer remained humble about her success.|这位著名作家对自己的成功保持谦逊。
+impulse|noun|on impulse|一时冲动|impulse 是可数名词“冲动、脉冲”；on impulse 表示“一时冲动”，形容词是 impulsive。|neutral|He bought the old clock on impulse at the market.|他在集市上一时冲动买下了那座旧钟。
+intense|adj|intense heat|酷热|intense 表示“强烈的、紧张的”，常修饰 heat、pain、competition；副词是 intensely。|academic|The intense heat forced the workers to rest at noon.|酷热迫使工人中午休息。
+kid|noun|a young kid|一个小孩|kid 是可数名词，口语中指“小孩”，也可指“小山羊”；正式写作中儿童常用 child。|neutral|A young kid waved at us from the window.|一个小孩从窗户向我们挥手。
+leather|noun|a leather bag|一个皮包|leather 表示皮革时通常不可数；修饰名词作定语，如 leather bag；表示“一件皮衣”可用 a leather coat。|neutral|He polished his leather shoes before the ceremony.|典礼前他擦亮了皮鞋。
+load|noun|a heavy load|沉重的货物|load 是可数名词“负载、货物”，常用 a load of；作动词表示“装载”，load A onto B。|neutral|The donkey carried a heavy load up the hill.|驴子驮着沉重的货物上山。
+midnight|noun|at midnight|在午夜|midnight 表示午夜，通常不加 the；at midnight 表示“在午夜”，注意介词用 at。|neutral|The train arrived at midnight in the rain.|火车在雨夜午夜到达。
+nonsense|noun|talk nonsense|胡说|nonsense 表示“胡说、无意义的话”时不可数；常用 talk nonsense、make no sense。|neutral|Do not talk nonsense; we have real work to finish.|别胡说，我们有正经工作要完成。
+official|adj|an official notice|官方通知|official 作形容词表示“官方的、正式的”，作名词指“官员”；注意 office 是“办公室”。|formal|The official notice was posted on the school website.|官方通知贴在学校网站上。
+painful|adj|a painful lesson|痛苦的教训|painful 表示“疼痛的、痛苦的”，来自 pain；常用 a painful experience，副词 painfully。|neutral|Losing the match was a painful lesson for the young team.|输掉比赛对这支年轻球队是痛苦的教训。
+pony|noun|a small pony|一匹小马|pony 是可数名词“小马”，复数为 ponies；注意不要与 horse（成年马）混用。|neutral|The children took turns riding a small pony.|孩子们轮流骑一匹小马。
+relation|noun|the relation between|……之间的关系|relation 是可数名词“关系、亲属”，常用 relation between A and B；表示“与……有关系”用 in relation to。|formal|The report explains the relation between trees and clean air.|报告解释了树木与清洁空气之间的关系。
+sport|noun|a team sport|一项团队运动|sport 是可数名词，指具体运动项目；表示“做运动”英式常用 do sport，美式常用 play sports。|neutral|Basketball is a team sport that we all enjoy.|篮球是我们都喜欢的团队运动。
+test|noun|a math test|数学测验|test 是可数名词“测试、考试”，常用 take a test；作动词表示“测试”。|neutral|We have a math test on Friday morning.|我们星期五上午有数学测验。
+thunder|noun|a loud thunder|一声响雷|thunder 表示雷声时通常不可数，表示“一阵雷声”可用 a crash of thunder；注意不要加 a 说 a thunder。|neutral|A loud crash of thunder woke the baby.|一声响雷惊醒了婴儿。
+tin|noun|a tin of|一罐……|tin 可指锡（不可数）或罐头（英式可数）；a tin of beans 表示“一罐豆子”，美式常用 can。|neutral|She opened a tin of beans for supper.|她晚饭时打开了一罐豆子。
+visitor|noun|a welcome visitor|受欢迎的访客|visitor 是可数名词“访客、游客”，来自 visit；表示“来参观的访客”用 visitor to。|neutral|Every visitor received a small map at the entrance.|每位访客在入口处都收到一张小地图。
+upward|adv|move upward|向上移动|upward 作副词表示“向上”，英式也拼作 upwards；作形容词表示“向上的”，如 an upward trend。|formal|The temperature began to move upward after sunrise.|日出后气温开始上升。
+bold|adj|make a bold choice|做出大胆的选择|bold 表示“大胆的、粗体的”，常修饰 choice、plan、move；注意不要用它形容无礼的举止（那是 rude）。|neutral|The young designer made a bold choice of bright colors.|年轻设计师大胆选择了鲜艳的颜色。
+hollow|adj|a hollow log|空心原木|hollow 表示“空的、中空的、空洞的”，常用 a hollow log；作名词指洞、凹处。|neutral|A squirrel hid nuts inside a hollow log.|松鼠把坚果藏在空心原木里。
+solemn|adj|a solemn promise|郑重的承诺|solemn 表示“庄严的、郑重的”，常修饰 promise、ceremony、voice；副词 solemnly。|formal|The students made a solemn promise to protect the garden.|学生们郑重承诺保护菜园。
+severe|adj|severe weather|恶劣天气|severe 表示“严重的、严厉的”，常修饰 weather、pain、punishment；副词 severely。|formal|The school closed early because of severe weather.|由于恶劣天气，学校提前放学。
+divine|adj|divine wisdom|非凡的智慧|divine 表示“神的、神圣的、极好的”，宗教语境中常用；日常也可夸张地表示“极好的”。|formal|The old story describes the river as a divine gift.|这个古老故事把河流描述为神圣的礼物。

@@ -1,6 +1,6 @@
-# 词阶 CiJie SDK 与本地 API（v1.66）
+# 词阶 CiJie SDK 与本地 API（v1.67）
 
-> v1.66 当前版本：用法层 2,335 条 / 2,103 词（top2000/3000/5000 覆盖 82.0%/66.1%/41.62%），义项/短语 3,216 条（1,412 + 1,804，全部含唯一中文译文），分级短文 63 篇（每学段 9 篇），语义金标准 120 条 AI 模拟双评（均分 4.992，不是真人双评），AI 模拟审校留痕 21,367 条（synthetic=true / human_review=false）；所有 AI 辅助内容 `human_review=false`、例句中文译文 `example_zh` 全覆盖；没有真实学生数据。
+> v1.67 当前版本：用法层 2,535 条 / 2,303 词（top2000/3000/5000 覆盖 92.00%/72.77%/45.62%），义项/短语 3,295 条（1,452 + 1,843，全部含唯一中文译文），分级短文 77 篇（每学段 11 篇），话题索引 9,166 行 / 8,744 词（55.51%），80 条增量语义双评（均分 4.994，不是真人双评），AI 模拟审校留痕 21,660 条（synthetic=true / human_review=false），2PL/信度/MH-DIF 模拟效度自检（synthetic_demo，不是真实学生数据）；所有 AI 辅助内容 `human_review=false`、例句中文译文 `example_zh` 全覆盖；没有真实学生数据。
 
 
 > 版本：`1.65.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
@@ -283,3 +283,9 @@ curl.exe http://127.0.0.1:8787/v1/responses/summary
 - 版本 1.66.0；SDK/API 接口保持兼容，`example_zh` 字段继续全量返回。
 - 当前数据：用法 2,335 条 / 2,103 词、义项短语 3,216 条、短文 63 篇、核心内容 15,753 条；数据契约见 `dist_data/cijie-1.66.0/`。
 - `policy="v1.59"` 等既有参数保持兼容；所有 AI 辅助内容 `synthetic=true / human_review=false`，无真实学生数据。
+
+## v1.67 更新说明（2026-12-26）
+
+- 版本 1.67.0；SDK/API 接口保持兼容，`example_zh` 字段继续全量返回。
+- 当前数据：用法 2,535 条 / 2,303 词、义项短语 3,295 条、短文 77 篇、话题 9,166 行 / 8,744 词、核心内容 15,753 条；数据契约见 `dist_data/cijie-1.67.0/`。
+- `policy="v1.59"` / `v1.62` 既有参数保持兼容；新增 `cijie.psychometrics_v167` 与 `validity_sim_v167.py` 仅用于研究与模拟自检（`synthetic_demo`），不改变运行时返回字段；所有 AI 辅助内容 `synthetic=true / human_review=false`，无真实学生数据。

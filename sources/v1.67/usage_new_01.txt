@@ -1,0 +1,50 @@
+smell|noun|a warm smell of|一股……的暖香|smell 作名词可指“气味”，常用 a smell of sth；作动词表示“闻起来”时是系动词，后面接形容词，如 It smells good。|neutral|The kitchen has a warm smell of fresh bread.|厨房里飘着新鲜面包的暖香。
+temple|noun|visit an ancient temple|参观一座古寺|temple 指寺庙、神殿，是可数名词；注意不要与临时建筑 tent 混淆，也不要说 go to temple 来表示“去寺庙参观”。|neutral|We visited an ancient temple beside the river.|我们参观了河边的一座古寺。
+bless|verb|bless someone with|赐予某人……|bless 是及物动词；表示“祝愿某人拥有……”常用 bless sb with sth，名词形式是 blessing。|neutral|May the new year bless your family with health and peace.|愿新年赐予你的家人健康与平安。
+centre|noun|the town centre|镇中心|centre 是英式拼写，美式拼作 center；表示“在市中心”用 in the town centre，不用 at the town centre。|neutral|A small library stands in the town centre.|镇中心有一座小图书馆。
+cheerful|adj|a cheerful smile|愉快的微笑|cheerful 表示人“开朗的”或事物“令人愉快的”，常修饰 smile、voice、room 等；副词为 cheerfully。|neutral|The bus driver greeted every child with a cheerful smile.|公交车司机带着愉快的微笑迎接每个孩子。
+disease|noun|a heart disease|心脏病|disease 是可数名词，常接具体疾病名称；表示“患有某种疾病”用 have a disease 或 suffer from a disease。|academic|Regular exercise can lower the risk of heart disease.|规律锻炼可以降低患心脏病的风险。
+elder|adj|one's elder brother|某人的哥哥|elder 只用于家人或同辈中“年长的”，不能与 than 连用；表示“比……年长”要用 older than。|neutral|My elder brother taught me how to ride a bike.|我哥哥教我骑自行车。
+extra|adj|an extra hour|额外的一小时|extra 表示“额外的、多出的”，常放在名词前；也可作副词，如 pay extra。不要与副词 extremely 混淆。|neutral|We stayed an extra hour to finish the poster.|我们多留了一小时把海报做完。
+favor|noun|do someone a favor|帮某人一个忙|favor 是美式拼写，英式拼作 favour；固定搭配 do sb a favor 后接动词时用 to do 或直接接请求。|neutral|Could you do me a favor and close the window?|你能帮我个忙，把窗户关上吗？
+fever|noun|have a high fever|发高烧|fever 表示“发烧”时通常作不可数名词，常用 have a fever；表示“一时的狂热”时可数。|neutral|Tom stayed home because he had a high fever.|汤姆因为发高烧待在家里。
+fig|noun|a ripe fig|成熟的无花果|fig 是可数名词，指无花果；注意与 pig、big 发音相近，拼写时不要漏掉中间的 g。|neutral|Grandma picked a ripe fig from the tree.|奶奶从树上摘了一颗成熟的无花果。
+fleet|noun|a fleet of buses|一支公交车队|fleet 指车队、船队或舰队，是集合名词；常用 a fleet of + 复数名词表示“一支……队”。|neutral|A fleet of buses carried the students to the museum.|一支公交车队把学生们送到博物馆。
+foreign|adj|a foreign language|一门外语|foreign 表示“外国的、陌生的”；foreigner 是名词“外国人”，注意不要把 foreign 直接当作名词使用。|neutral|Learning a foreign language takes patience and daily practice.|学习一门外语需要耐心和每日练习。
+gaze|verb|gaze at the stars|凝望星星|gaze 表示长时间“凝视”，是不及物动词，常与 at、into 连用；比 look 更专注、更书面。|neutral|We lay on the grass and gazed at the stars.|我们躺在草地上凝望星星。
+medical|adj|medical care|医疗护理|medical 是形容词“医疗的、医学的”，常修饰 care、school、treatment；表示“体检”用 a medical check-up。|academic|Every child in the village can receive basic medical care.|村里的每个孩子都能得到基本医疗护理。
+rage|noun|in a rage|勃然大怒|rage 表示强烈的愤怒，常用 in a rage、fly into a rage；作动词可表示“肆虐、盛行”。|neutral|He left the room in a rage after losing the game.|输掉比赛后，他怒气冲冲地离开了房间。
+rare|adj|a rare bird|一种珍稀鸟类|rare 表示“稀有的、罕见的”，修事物；表示“肉未熟的”时也常说 rare steak，切勿与 rarely 混用。|neutral|This rare bird is protected by local law.|这种珍稀鸟类受当地法律保护。
+refund|noun|ask for a refund|要求退款|refund 可作名词“退款”，常用 ask for / get a refund；作动词时重音在后，表示“退还钱款”。|neutral|The shop gave me a full refund for the broken cup.|商店为破杯子给我全额退款。
+request|verb|request permission|请求许可|request 比 ask 更正式，可直接接名词或带 to do；request that 从句中常用 should 或动词原形。|formal|Students must request permission before using the science lab.|学生使用科学实验室前必须请求许可。
+silk|noun|a silk scarf|一条丝巾|silk 表示“丝绸”时通常不可数；表示“丝织品、丝巾”时可数；修饰名词时用 silk 作定语，如 silk dress。|neutral|She wrapped a silk scarf around her neck.|她把一条丝巾围在脖子上。
+ugly|adj|look ugly|看起来丑陋|ugly 表示“丑陋的、难看的”，也可引申指情况“糟糕的、危险的”；比较级为 uglier，最高级为 ugliest。|neutral|The old wall looked ugly after the heavy rain.|大雨过后，那面旧墙看起来很难看。
+wealth|noun|a wealth of information|大量信息|wealth 通常不可数，表示“财富”；a wealth of 是固定搭配，表示“大量的、丰富的”。|formal|The library offers a wealth of information about local history.|图书馆提供了大量关于本地历史的信息。
+wire|noun|a loose wire|一根松动的电线|wire 指金属丝或电线，可数；表示“给……接线”作动词用 wire up。注意 wireless 指“无线的”，不是“没有电线”。|neutral|The teacher tied the box with a thin wire.|老师用一根细金属丝把盒子捆好。
+actual|adj|the actual cost|实际成本|actual 是形容词“实际的、真实的”，修饰名词；副词 actually 常表示“实际上、竟然”，不要混用。|academic|The actual cost was lower than the first estimate.|实际成本低于最初的估算。
+bee|noun|a busy bee|一只忙碌的蜜蜂|bee 是可数名词；表示“蜜蜂”时 bee 是通称，b 不发音；as busy as a bee 是常见比喻。|neutral|A busy bee flew from flower to flower.|一只忙碌的蜜蜂在花丛间飞来飞去。
+chamber|noun|the main chamber|主厅|chamber 指房间、大厅或封闭空间，常见于议会、法庭和科学用语；日常“房间”更常用 room。|formal|The museum's main chamber holds ancient stone tools.|博物馆的主厅陈列着古代石器。
+credit|noun|receive credit for|因……获得认可|credit 可表示“赞扬、信任、学分、信用卡”；get credit for sth 表示“因某事得到认可”，academic credit 指学分。|neutral|She received credit for her careful research report.|她因认真的研究报告获得了认可。
+crowded|adj|a crowded street|拥挤的街道|crowded 是形容词“拥挤的”，来自 crowd；表示“挤满……”用 crowded with，不用 crowded by。|neutral|The market was crowded with shoppers on Saturday morning.|星期六上午市场里挤满了购物的人。
+demand|verb|demand an apology|要求道歉|demand 表示“强烈要求”，后接名词或 to do，也可接 that 从句用动词原形；语气比 ask 强。|formal|The customers demanded an apology for the long wait.|顾客们因长时间等待而要求道歉。
+forgive|verb|forgive a mistake|原谅一个错误|forgive 是及物动词，过去式 forgave，过去分词 forgiven；常用 forgive sb for sth。名词为 forgiveness。|neutral|A good friend can forgive an honest mistake.|好朋友能够原谅无心之错。
+instinct|noun|trust your instinct|相信你的直觉|instinct 表示“本能、直觉”，可数或不可数；常用 by instinct、have an instinct for。|neutral|When the path split, she trusted her instinct and turned left.|小路分岔时，她相信直觉向左转。
+intention|noun|have no intention of|没有……的打算|intention 是名词“意图、打算”，常用 have the intention of doing 或 with the intention of；动词为 intend。|formal|I have no intention of leaving before the work is done.|工作完成前我没有离开的打算。
+knee|noun|on one knee|单膝跪地|knee 是可数名词，读音开头 k 不发音；表示“膝盖受伤”用 hurt one's knee，注意不要写成 kneel（跪下）。|neutral|The boy tied his shoe on one knee.|男孩单膝跪地系鞋带。
+leaf|noun|a fallen leaf|一片落叶|leaf 的复数是 leaves；表示“树叶”时可数，表示“纸张的一页”也用它；注意与 leave 区分。|neutral|A fallen leaf floated down the quiet river.|一片落叶顺着平静的河面漂下。
+local|adj|local news|本地新闻|local 表示“当地的、本地的”，常修饰 news、people、government；local 本身也可作名词表示“当地人”。|neutral|The local newspaper reported the new library opening.|当地报纸报道了新图书馆开馆。
+press|verb|press the button|按按钮|press 表示“按、压”，也可指“催促、敦促”；作名词 the press 指新闻界。注意 pressure 是名词“压力”。|neutral|Press the green button to start the machine.|按绿色按钮启动机器。
+roll|verb|roll down the hill|滚下山坡|roll 表示“滚动、卷起”，常用 roll down、roll up；注意和 role（角色）同音不同形。|neutral|The empty can rolled down the hill and stopped by a rock.|空罐子滚下山坡，停在了一块石头旁。
+steadily|adv|rise steadily|稳步上升|steadily 是副词“稳定地、持续地”，来自 steady；表示经济、成绩等“稳步上升”常用 rise steadily。|academic|The number of readers rose steadily over three years.|三年间读者数量稳步上升。
+treat|noun|a special treat|特别的款待|treat 可作名词“款待、乐事”，常用 a special treat；作动词表示“对待、治疗”，treat sb to sth 表示“请某人吃……”。|neutral|Ice cream was a special treat after the race.|比赛后吃冰淇淋是特别的款待。
+victory|noun|win a narrow victory|险胜|victory 是名词“胜利”，常用 win a victory；动词是 defeat，形容词是 victorious；注意不要用 win a victory over sb 以外的错误介词。|neutral|The team won a narrow victory in the final match.|球队在决赛中险胜。
+whisper|noun|in a whisper|低声地|whisper 可作名词“低语”，常用 in a whisper；作动词表示“低声说”，whisper to sb 表示“对某人耳语”。|neutral|She read the letter in a whisper so no one else could hear.|她低声读信，免得别人听见。
+afford|verb|can afford to|负担得起做……|afford 常与 can、could、be able to 连用，后接名词或 to do；表示“买得起”时不能说 afford buying。|neutral|We can afford to visit the museum this weekend.|这个周末我们有钱去参观博物馆。
+anxiously|adv|wait anxiously|焦急地等待|anxiously 是副词“焦急地”，来自 anxious；表示“对……感到焦虑”用 be anxious about，不用 anxious of。|neutral|The students waited anxiously for the results of the contest.|学生们焦急地等待比赛结果。
+appeal|noun|make an appeal|发出呼吁|appeal 可作名词或动词，表示“呼吁、吸引”；常用 appeal for sth、appeal to sb，作名词时常用 make an appeal。|formal|The school made an appeal for clean water for the village.|学校为村里发出清洁用水的呼吁。
+blessed|adj|feel blessed|感到幸运|blessed 是形容词“受祝福的、幸运的”，常用于 feel blessed with；作动词 bless 的过去分词时读音和形式相同。|neutral|We felt blessed with good weather on sports day.|运动会上天气很好，我们感到很幸运。
+creek|noun|walk along the creek|沿着小溪走|creek 是可数名词，指小溪、小河；表示“沿着小溪走”用 walk along the creek，不用 walk in the creek 若只是沿河走。|neutral|We walked along the creek looking for small frogs.|我们沿着小溪走，寻找小青蛙。
+feast|noun|a family feast|家庭盛宴|feast 指丰盛的宴席或节日大餐，是可数名词；作动词可表示“大吃一顿”，常用 feast on。|neutral|The whole village shared a family feast at the harvest festival.|丰收节那天全村共享了一顿家庭盛宴。
+fee|noun|an entrance fee|入场费|fee 指服务费、入场费、学费等，是可数名词；表示“付费用”用 pay a fee，不用 pay a fee of money。|neutral|There is a small entrance fee for the science museum.|科学博物馆收取少量入场费。
+final|adj|the final answer|最终答案|final 表示“最后的、最终的”，常修饰 answer、decision、game；副词 finally 表示“终于”。|neutral|She checked her paper for the final time before handing it in.|交卷前她最后检查了一遍试卷。
+flame|noun|a small flame|一小簇火焰|flame 是可数名词，指火焰；in flames 表示“在燃烧”，burst into flames 表示“突然起火”。|neutral|A small flame burned steadily in the fireplace.|壁炉里一小簇火焰稳稳地燃烧着。

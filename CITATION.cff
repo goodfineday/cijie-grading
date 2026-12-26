@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.66.0
+version: 1.67.0
 date-released: "2026-12-26"
 license: other-open
 authors:
@@ -20,33 +20,32 @@ abstract: >-
   Chinese learner grade-alignment layer (GAI-1.2): a 15,753-word graded lexicon
   with 100% standard American IPA coverage, 15,753 original core gloss/example
   entries with original Chinese translations (G1-G7 core coverage 100%),
-  3,146 senses/phrases with unique Chinese translations (1,371 senses + 1,775
-  phrases), 2,135 usage notes covering 1,903 words, 8,829 topic rows over
-  8,412 words (53.40%), 49 graded passages (seven per band G1-G7) with Chinese
-  translations and comprehension questions, 15,753 per-entry provenance records,
-  and 11 school-stage learning packs (31,100 rows). It uses an original
-  frequency profile (CiJie-Original-Frequency-1.4) computed from public-domain
-  Project Gutenberg texts and 65 original CiJie corpus texts; no wordfreq or
-  third-party frequency table is used. Version 1.65 adds versioned source
-  batches and a one-command rebuild, 260 G6/G7 academic usage notes, 41
-  high-stage senses and 60 academic phrases, 14 graded passages, topic
-  precision overrides with a 98-case AI-simulated topic gold set, three
-  independent holdout probes not used for selection (primary_core 100%,
-  junior_core 65.0%, senior_core 98.06%, cet4_core/cet6_core 100%), a 42-item
-  AI-simulated semantic gold set (mean 4.982), a full per-item AI-simulated
-  teacher review ledger of 21,083 items (synthetic=true / human_review=false),
-  and a legal/IP compliance pack (SHA-256 asset manifest and drafts; no
-  filing, registration, legal opinion or DOI completed yet). Version 1.62
-  replaced the 22-theme +0.65 / seed +10 preset tilt with an anchor-first
-  policy; all 11 presets remain an original configurable cumulative set, not an
-  official curriculum word list. The package includes a high-level Python SDK,
-  local HTTP API, multi-format exporters, spaced-review loop, model card, data
-  card and layered licensing: code under MIT; original documents/lexicon/content
+  3,295 senses/phrases with unique Chinese translations (1,452 senses + 1,843
+  phrases), 2,535 usage notes covering 2,303 words (top-2000/3000/5000 coverage
+  92.0%/72.77%/45.62%), 77 graded passages (11 per band G1-G7) with Chinese
+  translations and comprehension questions, 9,166 topic-index rows over 8,744
+  words (55.51%), 15,753 per-entry provenance records, and 11 school-stage
+  learning packs. It uses an original frequency profile
+  (CiJie-Original-Frequency-1.4) computed from public-domain Project Gutenberg
+  texts and 65 original CiJie corpus texts; no wordfreq or third-party frequency
+  table is used. Version 1.67 adds 200 high-frequency usage notes, 40 senses
+  and 40 source phrases (79 net-new after dedupe), 14 new graded passages,
+  331 high-precision topic-tag additions, an 80-item incremental AI-simulated
+  semantic gold sample (two deterministic AI-simulated raters, conservative
+  consensus mean 4.994; exact agreement 99.38%, PABAK 0.9875; not human
+  double-rating), an updated 21,660-item AI-simulated review ledger
+  (synthetic=true / human_review=false), an AI-simulated student validity
+  pipeline self-test (300 simulated students x 100 items = 30,000 responses;
+  Rasch, 2PL MML-EM, Cronbach alpha 0.9384, and Mantel-Haenszel DIF sensitivity
+  check; all synthetic_demo, not real evidence), and refreshed registration
+  and evidence packs. real student data, human teacher double-rating, legal
+  review, copyright registration, trademark, timestamp/notarization and DOI
+  are not yet completed. The package includes a high-level Python SDK, local
+  HTTP API, multi-format exporters, spaced-review loop, model card, data card
+  and layered licensing: code under MIT; original documents/lexicon/content
   under CiJie Original Content License 1.0. External criterion: Wang & Chen
   (2020) L2 age-of-acquisition norms (CC BY 4.0, aggregate statistics only).
   AI-assisted content and simulated reviews are labeled synthetic=true /
-  human_review=false; real student efficacy data, human double-rating, legal
-  review, copyright registration, trademark and DOI have not yet been completed.
-  IPA sources: CMUdict (14,609), CMUdict spelling variants (37), Misaki (1,055,
-  Apache-2.0) and CiJie manual revisions (52); IPA is not claimed to be fully
-  original or risk-free.
+  human_review=false. IPA sources: CMUdict (14,609), CMUdict spelling variants
+  (37), Misaki (1,055, Apache-2.0) and CiJie manual revisions (52); IPA is not
+  claimed to be fully original or risk-free.

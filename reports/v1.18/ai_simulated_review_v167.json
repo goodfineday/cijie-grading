@@ -1,0 +1,43 @@
+{
+  "version": "1.67.0",
+  "kind": "ai_simulated_teacher_review",
+  "reviewer": "AI self-review with deterministic rubric (simulated teacher; not a human)",
+  "synthetic": true,
+  "human_review": false,
+  "population": 21583,
+  "sample_size": 21583,
+  "sampling": "full population (15,753 core + 2,535 usage + 3,295 sense/phrase rows), deterministic rubric",
+  "core": {
+    "population": 15753,
+    "sample_size": 15753,
+    "passed": 15753,
+    "failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "usage": {
+    "population": 2535,
+    "sample_size": 2535,
+    "passed": 2535,
+    "failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "senses_phrases": {
+    "population": 3295,
+    "sample_size": 3295,
+    "passed": 3295,
+    "failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "rubric": [
+    "英文例句存在、首字母大写、以句末标点结尾、词数在合理区间",
+    "英文例句包含词头或常见屈折",
+    "中文译文存在且含汉字、无占位符、无替换字符",
+    "中文译文与英文句长度比在 0.4–4.0（汉字数/英文词数）",
+    "数字信息在中英文句中一致",
+    "用法例句包含词头或常见屈折且 4–20 词"
+  ],
+  "note": "仅为 AI 模拟规则审校，不替代真人教师逐条审读；不构成外部效度或法律意见。译文与英文例句均为本项目原创合成内容（synthetic=true / human_review=false）。"
+}

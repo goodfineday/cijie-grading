@@ -146,7 +146,7 @@ class TestV162Artifacts(unittest.TestCase):
         self.assertEqual(st["version"], __version__)
         totals = st["totals"]
         self.assertEqual((totals["presets"], totals["rows"], totals["with_core"]), (11, 31100, 31100))
-        self.assertGreaterEqual(totals["with_sense"] + totals["with_phrase"] + totals["with_usage"], 23352)
+        self.assertGreaterEqual(totals["with_sense"] + totals["with_phrase"] + totals["with_usage"], 25352)
 
     def test_version_and_docs(self):
         # 当前版本断言动态化；历史 v1.63 升级说明与报告仍由专门测试保留。

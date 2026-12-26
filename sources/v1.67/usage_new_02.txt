@@ -1,0 +1,50 @@
+fur|noun|thick fur|厚厚的皮毛|fur 表示动物的皮毛时通常不可数；表示“毛皮大衣”等可数。注意不要与 far（远的）混淆。|neutral|The rabbit has thick fur to keep warm in winter.|兔子有厚厚的皮毛，冬天可以保暖。
+ghost|noun|see a ghost|看见鬼|ghost 是可数名词“鬼魂”；表示“像幽灵一样”用 ghostlike，日常故事中常用 tell a ghost story。|neutral|The children laughed when their teacher pretended to see a ghost.|老师假装看见鬼时，孩子们都笑了。
+market|noun|at the market|在集市上|market 指市场、集市，是可数名词；表示“去市场买菜”用 go to the market，不用 go to market（那是“上市”）。|neutral|We bought fresh tomatoes at the market.|我们在集市上买了新鲜西红柿。
+mischief|noun|get into mischief|淘气惹祸|mischief 通常不可数，表示“顽皮、恶作剧”；get into mischief 是固定搭配，指“调皮惹麻烦”。|neutral|The two puppies got into mischief while we were cooking.|我们做饭时，两只小狗淘气惹了祸。
+pace|noun|at a steady pace|以稳定的步速|pace 指步速、节奏，常用 at a ... pace；作动词表示“踱步”，pace up and down 表示“来回踱步”。|neutral|The runner kept a steady pace through the whole race.|这位跑步者在整场比赛中保持稳定的步速。
+readily|adv|readily agree|欣然同意|readily 表示“乐意地、容易地”，常修饰 agree、accept、available；不要把它理解成“已经准备好地”。|formal|The shop readily agreed to replace the broken toy.|商店欣然同意更换损坏的玩具。
+reward|noun|a reward for|对……的奖励|reward 是可数名词“奖励、报酬”，常用 a reward for sth；作动词表示“奖励”，reward sb for sth。|neutral|The school gave a reward for every act of kindness.|学校对每一件善举都给予奖励。
+saddle|noun|a horse saddle|马鞍|saddle 指马鞍、自行车坐垫，是可数名词；作动词表示“给马备鞍”。注意拼写中间是 dd。|neutral|The rider checked the horse saddle before the race.|骑手在比赛前检查了马鞍。
+shirt|noun|a cotton shirt|棉衬衫|shirt 是可数名词，指衬衫；表示“穿衬衫”用 wear a shirt，注意不要与 skirt（裙子）混淆。|neutral|He wore a clean cotton shirt to the concert.|他穿着干净的棉衬衫去听音乐会。
+uniform|noun|a school uniform|校服|uniform 作名词指制服、校服，是可数名词；作形容词表示“相同的、一致的”，如 uniform size。|neutral|Every student wears a school uniform on Monday.|每周一学生都穿校服。
+unusual|adj|an unusual idea|不同寻常的想法|unusual 表示“不寻常的、少见的”，是 usual 的反义词；注意副词 unusually 表示“异常地”。|neutral|Our teacher praised the unusual idea in the report.|老师表扬了报告中不同寻常的想法。
+useless|adj|feel useless|感到没用|useless 表示“无用的”，由 use + less 构成；表示“对某人无用”用 useless to sb。|neutral|The old map was useless after the roads changed.|道路改变后，那张旧地图没用了。
+vision|noun|good vision|良好的视力|vision 可表示“视力、远见、愿景”；表示“视力好”用 good vision，不用 good eyesight 以外的错误搭配。|formal|The plan showed real vision for the town's future.|这项计划展现了对城镇未来的真正远见。
+apple|noun|a red apple|一个红苹果|apple 是可数名词，开头元音音素前用 an；表示苹果汁用 apple juice，不用 apple's juice。|neutral|Mia ate a red apple after lunch.|米娅午饭后吃了一个红苹果。
+base|noun|a strong base|坚实的基础|base 作名词指基础、底部、基地，常用 a base for；作动词表示“以……为基础”，be based on。|neutral|The team built a strong base for its new project.|团队为新项目打下了坚实基础。
+despair|noun|in despair|绝望地|despair 表示“绝望”，通常不可数；in despair 表示“绝望地”，作动词常用 despair of doing。|formal|After three failed tries, he did not fall into despair.|三次尝试失败后，他并没有陷入绝望。
+energy|noun|save energy|节约能源|energy 表示“能量、精力”时通常不可数；表示“多种能源”时可作可数。形容词是 energetic。|neutral|Turning off the lights can save energy at home.|随手关灯可以在家节约能源。
+heavily|adv|rain heavily|下大雨|heavily 是副词“大量地、沉重地”，来自 heavy；表示天气时常用 rain/snow heavily。|neutral|It rained heavily all evening, so the match was moved indoors.|整个傍晚下着大雨，比赛因此改到室内。
+honey|noun|a jar of honey|一罐蜂蜜|honey 表示蜂蜜时不可数；表示“亲爱的”时是可数称呼。注意用 a jar of honey 计量。|neutral|Dad spread a little honey on his toast.|爸爸在吐司上抹了一点蜂蜜。
+horror|noun|in horror|惊恐地|horror 表示“恐怖、惊恐”，通常不可数；in horror 表示“惊恐地”，形容词是 horrible。|neutral|The audience watched in horror as the bridge began to shake.|桥开始晃动时，观众惊恐地看着。
+hospital|noun|in hospital|住院|hospital 指医院；英式英语中 in hospital 表示“住院”，美式常用 in the hospital；表示“去医院”用 go to the hospital。|neutral|Her aunt stayed in hospital for a week after the fall.|她姑姑摔伤后住院一周。
+kingdom|noun|the animal kingdom|动物王国|kingdom 指王国或界，是可数名词；the animal kingdom 表示“动物界”，注意 kingdom 的拼写是 king + dom。|academic|Bees play an important role in the animal kingdom.|蜜蜂在动物界扮演重要角色。
+minister|noun|the prime minister|首相|minister 指部长、大臣或牧师，是可数名词；the prime minister 指首相、总理，注意专有头衔大小写。|formal|The prime minister visited the new school library.|首相参观了新学校图书馆。
+oak|noun|an old oak|一棵老橡树|oak 指橡树或橡木，作树时可数，作木材时不可数；注意 oak 与 oak tree 都可表示橡树。|neutral|An old oak stood at the corner of the field.|田野角落立着一棵老橡树。
+pile|verb|pile books on|把书堆在……上|pile 作动词表示“堆放”，常用 pile A on B、pile up；作名词指“一堆”，a pile of。|neutral|Please pile the books on the table by the door.|请把书堆在门边的桌子上。
+poetry|noun|read poetry aloud|朗读诗歌|poetry 是诗歌的总称，通常不可数；一首诗是 a poem，不要用 a poetry。|neutral|The class read poetry aloud in the school garden.|全班在学校花园里朗读诗歌。
+principal|noun|the school principal|学校校长|principal 作名词可指校长，美式常用；作形容词表示“主要的”，如 the principal reason。注意与 principle（原则）区分。|neutral|The school principal welcomed the new students at the gate.|校长在校门口欢迎新生。
+produce|verb|produce electricity|发电|produce 作动词表示“生产、产生”，重音在第二音节；作名词指农产品，重音在第一音节，且通常不可数。|academic|These solar panels produce electricity for the whole building.|这些太阳能板为整栋楼发电。
+sentence|noun|a complete sentence|完整的句子|sentence 可指句子或判决，是可数名词；表示“用……造句”用 make a sentence with。|neutral|Write a complete sentence with the new word.|用这个新词写一个完整的句子。
+silly|adj|a silly mistake|愚蠢的错误|silly 表示“傻的、可笑的”，语气比 stupid 轻；常用 make a silly mistake，不要用于正式书面语批评他人。|neutral|I made a silly mistake on the first question.|我在第一题犯了一个愚蠢的错误。
+solid|adj|a solid wall|坚固的墙|solid 表示“固体的、坚固的、可靠的”；作名词指固体，作副词表示“一致地、坚固地”。|neutral|The old house has a solid stone wall.|这座老房子有一面坚固的石墙。
+tide|noun|the rising tide|涨潮|tide 指潮汐、潮水，可数；表示“涨潮”用 the rising tide，“退潮”用 the falling tide。|neutral|The fishing boats returned before the rising tide.|渔船在涨潮前回来了。
+title|noun|the title of|……的标题|title 指标题、书名、头衔，是可数名词；表示“题为……的书”用 a book titled...，不要用 a book with title。|neutral|I forgot the title of the story we read yesterday.|我忘了昨天读的故事的标题。
+wing|noun|a bird's wing|鸟的翅膀|wing 指翅膀、机翼，是可数名词；表示“在……的翅膀下”用 under the wing of，注意不要漏掉冠词。|neutral|A small bird hurt its wing in the storm.|一只小鸟在暴风雨中伤了翅膀。
+addition|noun|in addition to|除……之外|addition 是名词“增加、加法”；in addition 表示“此外”，in addition to 后接名词或动名词。|formal|In addition to reading, the club plans two outdoor visits.|除阅读外，俱乐部还计划两次户外参观。
+angel|noun|a little angel|小天使|angel 指天使，是可数名词；注意与 angle（角度）拼写和读音不同，不要混淆。|neutral|The little girl wore a white dress like a little angel.|小女孩穿着白裙子，像个小天使。
+capable|adj|be capable of|能够……|capable 表示“有能力的”，常用 be capable of doing；注意 of 后接动名词，不接动词原形。|formal|The new robot is capable of sorting paper and plastic.|新机器人能够分拣纸张和塑料。
+center|noun|the city center|市中心|center 是美式拼写，英式拼作 centre；表示“在市中心”用 in the city center。作动词表示“以……为中心”。|neutral|The new theater stands in the city center.|新剧院坐落在市中心。
+chase|verb|chase after|追赶|chase 表示“追赶、追求”，可直接接宾语，也可用 chase after；名词形式也是 chase。|neutral|The dog chased after the ball across the yard.|狗穿过院子追赶球。
+county|noun|a small county|一个小县|county 指县、郡，是可数名词；表示“在某县”用 in the county，注意复数 counties。|neutral|Our school team won the county football cup.|校队赢得了县足球杯。
+edition|noun|the first edition|第一版|edition 指版本、版次，是可数名词；表示“新版书”用 a new edition of the book。|formal|The first edition of the dictionary sold out quickly.|这本词典的第一版很快卖完了。
+failure|noun|learn from failure|从失败中学习|failure 表示“失败”时通常不可数，表示“失败的人或事”时可数；常用 fail to do，不用 failure to do（后者是名词短语）。|neutral|The young inventor learned from failure and tried again.|这位小发明家从失败中学习，再次尝试。
+fix|verb|fix a bike|修自行车|fix 表示“修理、固定、安排”，常用 fix up；注意 fix 的过去式和过去分词都是 fixed，不要漏写 ed。|neutral|Dad helped me fix my bike after school.|放学后爸爸帮我修自行车。
+frame|noun|a picture frame|相框|frame 指框架、相框、身体骨架，是可数名词；作动词表示“装框、构建”。|neutral|She put the class photo in a wooden frame.|她把班级照片装进木相框。
+gather|verb|gather around|围拢|gather 表示“聚集、收集”，可及物或不及物；gather around 表示“围拢过来”。|neutral|The children gathered around the storybook.|孩子们围拢在故事书旁。
+handle|verb|handle a problem|处理问题|handle 作动词表示“处理、应付”，也可指“用手触摸”；作名词指“把手”。注意区分 handle 与 hand。|neutral|The manager handled the complaint with patience.|经理耐心地处理了投诉。
+highly|adv|highly recommend|高度推荐|highly 表示“高度地、非常”，常修饰 recommend、value、likely；注意 high 表示具体高度，highly 多用于抽象程度。|formal|The teachers highly recommend this book for young readers.|老师们高度推荐这本书给年轻读者。
+joke|noun|tell a joke|讲笑话|joke 是可数名词“笑话”，常用 tell a joke；作动词表示“开玩笑”，play a joke on sb 表示“捉弄某人”。|neutral|My uncle told a joke that made everyone laugh.|我叔叔讲了一个让大家都笑的笑话。
+landing|noun|a safe landing|安全降落|landing 是名词“降落、登陆、楼梯平台”；表示“飞机安全降落”用 a safe landing，动词为 land。|neutral|The pilot made a smooth landing in the rain.|飞行员在雨中平稳降落。
+lucky|adj|feel lucky|感到幸运|lucky 是形容词“幸运的”，名词是 luck，副词是 luckily；表示“幸运地做某事”可用 be lucky to do。|neutral|We felt lucky to see a rainbow after the rain.|雨后看到彩虹，我们感到很幸运。

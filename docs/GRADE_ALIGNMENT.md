@@ -1,6 +1,6 @@
-# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.66）
+# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.67）
 
-> v1.66 当前版本：用法层 2,335 条 / 2,103 词（top2000/3000/5000 覆盖 82.0%/66.1%/41.62%），义项/短语 3,216 条（1,412 + 1,804，全部含唯一中文译文），分级短文 63 篇（每学段 9 篇），语义金标准 120 条 AI 模拟双评（均分 4.992，不是真人双评），AI 模拟审校留痕 21,367 条（synthetic=true / human_review=false）；所有 AI 辅助内容 `human_review=false`、例句中文译文 `example_zh` 全覆盖；没有真实学生数据。
+> v1.67 当前版本：用法层 2,535 条 / 2,303 词（top2000/3000/5000 覆盖 92.00%/72.77%/45.62%），义项/短语 3,295 条（1,452 + 1,843，全部含唯一中文译文），分级短文 77 篇（每学段 11 篇），话题索引 9,166 行 / 8,744 词（55.51%），80 条增量语义双评（均分 4.994，不是真人双评），AI 模拟审校留痕 21,660 条（synthetic=true / human_review=false），2PL/信度/MH-DIF 模拟效度自检（synthetic_demo，不是真实学生数据）；所有 AI 辅助内容 `human_review=false`、例句中文译文 `example_zh` 全覆盖；没有真实学生数据。
 
 
 ## 1. 定位
@@ -145,3 +145,9 @@ python -m cijie school-presets --input data/cijie_lexicon.tsv --preset primary_c
 - 版本 1.66.0；学段框架仍为 GAI-1.2 与 v1.62 锚点优先策略，未为数字调整预设。
 - 独立留出探针：`primary_core` 100%、`junior_core` 65.0%（52/80）、`senior_core` 98.06%（101/103）、`cet4_core`/`cet6_core` 100%；`junior_core` 仍是真实短板。
 - 四套原创探针仍为方向性自检（小学 100% / 初中 99.35% / 高中 100% / 高中进阶 100%）；不是官方课标词表。
+
+## v1.67 更新说明（2026-12-26）
+
+- 版本 1.67.0；学段框架仍为 GAI-1.2 与 v1.62 锚点优先策略，主词库学段分布未变，未为数字调整预设。
+- 独立留出探针不变：`primary_core` 100%、`junior_core` 65.0%（52/80）、`senior_core` 98.06%（101/103）、`cet4_core`/`cet6_core` 100%；`junior_core` 仍是真实短板。
+- 新增 `validity_sim_v167.py` 在 `junior_core` 预设 100 词上做 AI 模拟学生 30,000 条作答的管线自检（`synthetic_demo`），不能替代真实学段效度研究；四套原创探针仍为方向性自检，不是官方课标词表。

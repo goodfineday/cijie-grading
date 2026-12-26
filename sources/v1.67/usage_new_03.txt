@@ -1,0 +1,50 @@
+praise|noun|win praise for|因……赢得赞扬|praise 表示“赞扬”时通常不可数，常用 win / receive praise for；作动词表示“表扬”，praise sb for sth。|neutral|The volunteers won praise for their careful work at the park.|志愿者因在公园认真工作而赢得赞扬。
+quality|noun|high quality|高质量|quality 表示“质量”时通常不可数，表示“品质、特质”时可数；high quality 前常加 of，如 of high quality。|formal|The school shop sells notebooks of high quality.|学校商店出售高质量的笔记本。
+reader|noun|a young reader|年轻读者|reader 是可数名词“读者”，由 read + er 构成；注意表示“读者群”用 readers，不用 readership 以外的错误形式。|neutral|This magazine is popular with every young reader in our class.|这本杂志受到我们班每位年轻读者的欢迎。
+realize|verb|realize a mistake|意识到错误|realize 是及物动词，表示“意识到、实现”；后接名词或 that 从句，不接 to do 表示“意识到”。|neutral|I did not realize my mistake until the teacher pointed it out.|直到老师指出来，我才意识到错误。
+roar|verb|roar with laughter|哈哈大笑|roar 表示“咆哮、轰鸣、大笑”，常用 roar at、roar with laughter；作名词表示“吼声”。|neutral|The whole class began to roar with laughter at the funny drawing.|看到这幅有趣的画，全班哈哈大笑起来。
+stiff|adj|a stiff brush|一把硬毛刷|stiff 表示“僵硬的、不易弯曲的”，也可指“严厉的、生硬的”；注意不要与 staff（职员）混淆。|neutral|Use a stiff brush to clean the mud off your boots.|用硬毛刷把靴子上的泥刷掉。
+style|noun|in a simple style|以简洁的风格|style 指风格、样式、方式，常用 in a ... style；表示“生活方式”用 way of life 或 lifestyle。|neutral|The young writer tells the story in a simple style.|这位年轻作家用简洁的风格讲述故事。
+suspicion|noun|with suspicion|怀疑地|suspicion 是名词“怀疑”，通常不可数，常用 with suspicion、have a suspicion that；动词是 suspect。|formal|The guard looked at the open gate with suspicion.|保安怀疑地看着敞开的大门。
+atmosphere|noun|a warm atmosphere|温暖的气氛|atmosphere 可表示“气氛”或“大气层”；表示气氛时通常用单数，a warm atmosphere。|neutral|Soft music created a warm atmosphere in the reading room.|轻柔的音乐在阅览室营造出温暖的气氛。
+butter|noun|a piece of butter|一块黄油|butter 表示黄油时不可数；表示“一片面包上的黄油”用 a piece of butter 或 butter on bread，不用 a butter。|neutral|She spread a little butter on the warm bread.|她在热面包上抹了一点黄油。
+charming|adj|a charming village|迷人的村庄|charming 是形容词“迷人的、有魅力的”，来自 charm；常修饰 village、smile、idea 等。|neutral|We spent the weekend in a charming village by the lake.|我们在湖边一个迷人的村庄度过了周末。
+coffee|noun|a cup of coffee|一杯咖啡|coffee 表示咖啡饮料时通常不可数，计量用 a cup of coffee；表示“一杯咖啡”口语可说 a coffee。|neutral|Dad drinks a cup of coffee before work.|爸爸上班前喝一杯咖啡。
+delay|verb|delay a trip|推迟旅行|delay 表示“推迟、耽搁”，后接名词或动名词；作名词表示“延误”，常用 without delay。|formal|Heavy snow delayed our trip by two hours.|大雪使我们的旅行推迟了两小时。
+discipline|noun|keep discipline|维持纪律|discipline 表示“纪律、训练”时通常不可数，表示“学科”时可数；常用 keep / maintain discipline。|formal|Clear rules help the class keep discipline during group work.|明确的规则帮助班级在小组活动时维持纪律。
+extreme|adj|extreme weather|极端天气|extreme 表示“极端的、极大的”，常修饰 weather、heat、care；副词是 extremely，表示“极其”。|academic|The town prepared shelters for extreme weather.|镇上为极端天气准备了避难场所。
+gas|noun|a gas stove|燃气灶|gas 表示气体、燃气时通常不可数，表示“一种气体”时可数；美式英语中 gas 还常指汽油。|neutral|We cooked noodles on a gas stove at the camp.|我们在营地用燃气灶煮了面条。
+hunger|noun|fight hunger|抗击饥饿|hunger 表示“饥饿”时不可数；表示“渴望”时用 hunger for；形容词是 hungry。|formal|The school garden project helps fight hunger in the village.|学校菜园项目帮助村里抗击饥饿。
+labour|noun|hard labour|艰苦劳动|labour 是英式拼写，美式拼作 labor；表示“劳动”时通常不可数，表示“劳工”时可作集合名词。|formal|The farmers' hard labour brought a good harvest.|农民们的辛勤劳动带来了好收成。
+pen|noun|a blue pen|一支蓝钢笔|pen 是可数名词；表示“用钢笔写”用 write with a pen，不用 write by pen。|neutral|She signed the card with a blue pen.|她用蓝钢笔在卡片上签了名。
+powder|noun|a fine powder|细粉|powder 表示粉末时通常不可数，表示“某种粉”时可数；常用 a spoonful of powder 计量。|neutral|Mix the white powder with water before drinking.|喝之前把白色粉末和水混合。
+purple|adj|turn purple|变成紫色|purple 表示紫色或紫色的；表示“变成紫色”用 turn purple，颜色变化常用 turn。|neutral|The sky turned purple as the sun went down.|太阳落下时，天空变成了紫色。
+record|noun|keep a record of|记录……|record 作名词指记录、唱片，重音在第一音节；作动词表示“记录、录制”，重音在第二音节。|neutral|Please keep a record of the books you read this term.|请记录你这学期读过的书。
+score|noun|a high score|高分|score 指分数、得分，是可数名词；表示“在考试中得高分”用 get a high score in the test。|neutral|She practiced every day and got a high score in the spelling test.|她每天练习，在拼写测验中得了高分。
+statement|noun|make a statement|发表声明|statement 是可数名词“陈述、声明”；表示“发表声明”用 make a statement，不用 say a statement。|formal|The student council made a short statement about the new rules.|学生会就新规定发表了简短声明。
+striking|adj|a striking difference|显著差异|striking 表示“显著的、引人注目的”，常修饰 difference、example、view；动词是 strike。|academic|There is a striking difference between the two maps.|两张地图之间有显著差异。
+superior|adj|be superior to|优于|superior 表示“更好的、上级的”，比较时用 superior to，不用 superior than；反义词是 inferior。|formal|This new method is superior to the old one in speed.|这种新方法在速度上优于旧方法。
+swim|verb|go swimming|去游泳|swim 是不规则动词，过去式 swam，过去分词 swum；表示“去游泳”常用 go swimming。|neutral|We go swimming in the pool every Friday afternoon.|我们每周五下午去泳池游泳。
+tower|noun|a stone tower|一座石塔|tower 指塔、塔楼，是可数名词；作动词表示“高耸”，tower over 表示“高出”。|neutral|A stone tower stands on the hill above the village.|一座石塔立在村子上方的山丘上。
+tribe|noun|a small tribe|一个小部落|tribe 指部落，是可数名词；表示“属于某部落”用 belong to a tribe，注意形容词 tribal。|neutral|The story is about a small tribe living by the sea.|故事讲的是住在海边的一个小部落。
+triumph|noun|a great triumph|伟大的胜利|triumph 表示“重大胜利、成就”，是可数名词；作动词表示“战胜”，常用 triumph over。|formal|Finishing the bridge was a great triumph for the whole town.|建成这座桥是全镇的重大胜利。
+western|adj|western countries|西方国家|western 表示“西方的、西部的”，常作定语；注意 the western part of China 表示“中国西部”。|neutral|The museum shows art from several western countries.|博物馆展出来自几个西方国家的艺术。
+worry|verb|worry about|担心|worry 作动词表示“担心”，常用 worry about；作及物动词表示“使担心”。形容词是 worried，常说 be worried about。|neutral|Do not worry about the small mistake in your drawing.|别担心你画里的小错误。
+aim|noun|the aim of|……的目的|aim 作名词指目标、目的，常用 the aim of doing；作动词表示“瞄准、旨在”，aim to do 或 aim at。|formal|The aim of the project is to make the street greener.|这个项目的目的是让街道更绿。
+breeze|noun|a gentle breeze|微风|breeze 指微风，是可数名词；表示“有微风”用 there is a breeze，不要用 wind 代替轻柔的 breeze。|neutral|A gentle breeze moved the curtains by the window.|微风拂动窗边的窗帘。
+central|adj|central park|中央公园|central 表示“中心的、主要的”，来自 centre；注意专有地名 Central Park 首字母大写。|neutral|Families picnicked in Central Park on Sunday.|星期天一家家在中央公园野餐。
+commander|noun|the team commander|队长|commander 指指挥官、队长，是可数名词，来自 command；表示“在某人的指挥下”用 under the command of。|formal|The young commander led the team across the finish line.|年轻的队长带领队伍冲过终点线。
+confusion|noun|in confusion|困惑地|confusion 是名词“困惑、混乱”，通常不可数；in confusion 表示“困惑地”，动词是 confuse。|neutral|The students looked at each other in confusion.|学生们困惑地互相看着。
+convinced|adj|be convinced that|确信……|convinced 是形容词“确信的”，常用 be convinced of / that；动词 convince 表示“使信服”，convince sb to do。|formal|We are convinced that the plan will save water.|我们确信这个计划能节约用水。
+devoted|adj|be devoted to|致力于|devoted 表示“忠诚的、投入的”，常用 be devoted to + 名词或动名词；动词是 devote。|formal|She is devoted to caring for the school garden.|她全心投入照料学校菜园。
+doll|noun|a cloth doll|布娃娃|doll 是可数名词“玩偶、洋娃娃”；表示“给娃娃穿衣服”用 dress a doll，不用 wear a doll。|neutral|The girl sewed a small dress for her cloth doll.|女孩给她的布娃娃缝了一条小裙子。
+gathering|noun|a family gathering|家庭聚会|gathering 是可数名词“聚会、集会”，来自 gather；表示“举行聚会”用 hold a gathering。|neutral|Our family holds a gathering every Mid-Autumn Festival.|我们家每年中秋节都举行聚会。
+hay|noun|a pile of hay|一堆干草|hay 表示干草时通常不可数，计量用 a pile of hay；注意与 hey（嘿）同音不同义。|neutral|The farmer put a pile of hay in the barn.|农民在谷仓里放了一堆干草。
+helpless|adj|feel helpless|感到无助|helpless 表示“无助的”，由 help + less 构成；常用 feel helpless，副词 helplessly。|neutral|The trapped bird looked helpless in the net.|被困的鸟在网里显得很无助。
+lift|noun|give someone a lift|让某人搭便车|lift 作名词可指电梯（英式）、搭车；give sb a lift 表示“让某人搭便车”。作动词表示“举起、抬起”。|neutral|My neighbor gave me a lift to school in the rain.|下雨时邻居让我搭便车去学校。
+lightly|adv|touch lightly|轻轻触碰|lightly 是副词“轻轻地、少量地”，来自 light；表示“轻轻触碰”用 touch lightly，不用 touch light。|neutral|She touched the butterfly lightly with one finger.|她用一根手指轻轻碰了碰蝴蝶。
+lunch|noun|have lunch|吃午饭|lunch 表示午饭，通常不可数，一般不加 a；表示“吃午饭”用 have lunch，不用 eat a lunch（除非有修饰语）。|neutral|We have lunch in the school dining hall at noon.|我们中午在学校食堂吃午饭。
+national|adj|national park|国家公园|national 表示“国家的、全国的”，常修饰 park、day、team；专有名词 National Day 首字母大写。|neutral|We visited a national park during the summer holiday.|暑假期间我们参观了一座国家公园。
+normal|adj|return to normal|恢复正常|normal 表示“正常的”，常用 return to normal；副词 normally 表示“通常、正常情况下”。|neutral|The water supply returned to normal after the repair.|维修后供水恢复正常。
+paint|verb|paint a picture|画一幅画|paint 表示“用颜料画、油漆”，后接宾语；作名词指颜料。注意 paint 与 draw（用笔线画）不同。|neutral|The children painted a picture of the school garden.|孩子们画了一幅学校菜园的画。
+prepare|verb|prepare for|为……做准备|prepare 表示“准备”，prepare for sth 表示为某事做准备；prepare to do 表示“准备做某事”。|neutral|The students prepared for the science fair all week.|学生们整周都在为科学展做准备。

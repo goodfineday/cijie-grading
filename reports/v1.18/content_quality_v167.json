@@ -1,0 +1,379 @@
+{
+  "version": "1.67.0",
+  "core_entries": 15753,
+  "core_unique_words": 15753,
+  "core_examples_unique": 15753,
+  "core_duplicate_examples": 0,
+  "core_examples_with_zh": 15753,
+  "core_unique_zh": 15753,
+  "core_duplicate_zh_long": [],
+  "senses_phrases_entries": 3295,
+  "sense_entries": 1452,
+  "phrase_entries": 1843,
+  "duplicate_sense_ids": [],
+  "duplicate_phrase_texts": [],
+  "exact_duplicate_examples_all": 0,
+  "exact_duplicate_examples_sample": [],
+  "ngram8_total": 23111,
+  "ngram8_unique": 23091,
+  "ngram8_repeated_gram_types": 20,
+  "ngram8_repeated_instance_ratio": 0.0017,
+  "ngram8_repeated_sample": [
+    [
+      "an eye on the soup for a minute",
+      2
+    ],
+    [
+      "arch stands at the entrance to the old",
+      2
+    ],
+    [
+      "contrast the second method uses much less water",
+      2
+    ],
+    [
+      "do not judge a book by its cover",
+      2
+    ],
+    [
+      "heavy rain can cause small rivers to rise",
+      2
+    ],
+    [
+      "is hard to conceive of a city without",
+      2
+    ],
+    [
+      "it is hard to conceive of a city",
+      2
+    ],
+    [
+      "keep an eye on the soup for a",
+      2
+    ],
+    [
+      "please sign your name at the bottom of",
+      2
+    ],
+    [
+      "shoes were wet after the walk in the",
+      2
+    ],
+    [
+      "sign your name at the bottom of the",
+      2
+    ],
+    [
+      "stands at the entrance to the old city",
+      2
+    ],
+    [
+      "the chief reason for the delay was the",
+      2
+    ],
+    [
+      "the old mill site is now a quiet",
+      2
+    ],
+    [
+      "we are short of chairs for the evening",
+      2
+    ]
+  ],
+  "core_grade_mismatch_n": 0,
+  "core_grade_mismatch_sample": [],
+  "g7_high_zipf_watchlist": [
+    {
+      "word": "consequently",
+      "zipf": 4.27
+    },
+    {
+      "word": "unfortunately",
+      "zipf": 4.26
+    },
+    {
+      "word": "considerably",
+      "zipf": 4.24
+    },
+    {
+      "word": "comparatively",
+      "zipf": 4.23
+    },
+    {
+      "word": "deliberately",
+      "zipf": 4.23
+    },
+    {
+      "word": "unconsciously",
+      "zipf": 4.23
+    }
+  ],
+  "g6_low_zipf_watchlist": [
+    {
+      "word": "aerosol",
+      "zipf": 0.59
+    },
+    {
+      "word": "airfield",
+      "zipf": 0.59
+    },
+    {
+      "word": "antigen",
+      "zipf": 0.59
+    },
+    {
+      "word": "aphid",
+      "zipf": 0.59
+    },
+    {
+      "word": "aquifer",
+      "zipf": 0.59
+    },
+    {
+      "word": "artwork",
+      "zipf": 0.59
+    },
+    {
+      "word": "avian",
+      "zipf": 0.59
+    },
+    {
+      "word": "avocado",
+      "zipf": 0.59
+    },
+    {
+      "word": "bagel",
+      "zipf": 0.59
+    },
+    {
+      "word": "bailout",
+      "zipf": 0.59
+    },
+    {
+      "word": "banger",
+      "zipf": 0.59
+    },
+    {
+      "word": "batik",
+      "zipf": 0.59
+    },
+    {
+      "word": "bikini",
+      "zipf": 0.59
+    },
+    {
+      "word": "biomass",
+      "zipf": 0.59
+    },
+    {
+      "word": "biome",
+      "zipf": 0.59
+    },
+    {
+      "word": "bistro",
+      "zipf": 0.59
+    },
+    {
+      "word": "blogger",
+      "zipf": 0.59
+    },
+    {
+      "word": "bollard",
+      "zipf": 0.59
+    },
+    {
+      "word": "burnout",
+      "zipf": 0.59
+    },
+    {
+      "word": "burrito",
+      "zipf": 0.59
+    },
+    {
+      "word": "canola",
+      "zipf": 0.59
+    },
+    {
+      "word": "cashew",
+      "zipf": 0.59
+    },
+    {
+      "word": "catwalk",
+      "zipf": 0.59
+    },
+    {
+      "word": "combo",
+      "zipf": 0.59
+    },
+    {
+      "word": "crofter",
+      "zipf": 0.59
+    },
+    {
+      "word": "cupcake",
+      "zipf": 0.59
+    },
+    {
+      "word": "debunk",
+      "zipf": 0.59
+    },
+    {
+      "word": "dojo",
+      "zipf": 0.59
+    },
+    {
+      "word": "dopamine",
+      "zipf": 0.59
+    },
+    {
+      "word": "downtime",
+      "zipf": 0.59
+    }
+  ],
+  "coverage_by_band": {
+    "G1": {
+      "lexicon": 400,
+      "core": 400,
+      "coverage": 1.0
+    },
+    "G2": {
+      "lexicon": 400,
+      "core": 400,
+      "coverage": 1.0
+    },
+    "G3": {
+      "lexicon": 1579,
+      "core": 1579,
+      "coverage": 1.0
+    },
+    "G4": {
+      "lexicon": 1608,
+      "core": 1608,
+      "coverage": 1.0
+    },
+    "G5": {
+      "lexicon": 2491,
+      "core": 2491,
+      "coverage": 1.0
+    },
+    "G6": {
+      "lexicon": 3788,
+      "core": 3788,
+      "coverage": 1.0
+    },
+    "G7": {
+      "lexicon": 5487,
+      "core": 5487,
+      "coverage": 1.0
+    }
+  },
+  "topn_coverage": {
+    "1750": {
+      "G6": {
+        "n": 1750,
+        "core": 1750,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 1750,
+        "core": 1750,
+        "coverage": 1.0
+      }
+    },
+    "2000": {
+      "G6": {
+        "n": 2000,
+        "core": 2000,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 2000,
+        "core": 2000,
+        "coverage": 1.0
+      }
+    },
+    "2250": {
+      "G6": {
+        "n": 2250,
+        "core": 2250,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 2250,
+        "core": 2250,
+        "coverage": 1.0
+      }
+    },
+    "2500": {
+      "G6": {
+        "n": 2500,
+        "core": 2500,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 2500,
+        "core": 2500,
+        "coverage": 1.0
+      }
+    },
+    "3000": {
+      "G6": {
+        "n": 3000,
+        "core": 3000,
+        "coverage": 1.0
+      },
+      "G7": {
+        "n": 3000,
+        "core": 3000,
+        "coverage": 1.0
+      }
+    }
+  },
+  "gaps": {
+    "G6": {
+      "missing_n": 0,
+      "top60": []
+    },
+    "G7": {
+      "missing_n": 0,
+      "top60": []
+    }
+  },
+  "usage_notes_entries": 2535,
+  "usage_notes_words": 2303,
+  "usage_top2000_coverage": 0.92,
+  "usage_top2000_hits": 1840,
+  "usage_topn_coverage": {
+    "2000": {
+      "hits": 1840,
+      "coverage": 0.92
+    },
+    "3000": {
+      "hits": 2183,
+      "coverage": 0.7277
+    },
+    "5000": {
+      "hits": 2281,
+      "coverage": 0.4562
+    }
+  },
+  "topic_rows": 9166,
+  "topic_words_tagged": 8744,
+  "topic_coverage": 0.5551,
+  "passages_n": 77,
+  "passages_with_zh": 77,
+  "passages_by_band": {
+    "G1": 11,
+    "G2": 11,
+    "G3": 11,
+    "G4": 11,
+    "G5": 11,
+    "G6": 11,
+    "G7": 11
+  },
+  "notes": [
+    "n-gram 自检仅检查项目内部重复/模板化，不等同于外部查重或法律意见。",
+    "学段/词性异常清单只作下一轮校准线索，不修改 CGF-1.4/GAI-1.2 冻结模型。",
+    "词频为 CiJie-Original-Frequency-1.4，完全由本项目脚本统计公版+原创语料生成。"
+  ]
+}

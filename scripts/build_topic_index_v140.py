@@ -17,6 +17,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from cijie.curriculum_topics import TOPIC_DEFS, TOPIC_EN, TOPIC_ZH, academic_suffix_topic, topics_for_word  # noqa: E402
 from cijie.curriculum_topics_v164 import supplemental_topics  # noqa: E402
 from cijie.curriculum_topics_v165 import apply_precision_overrides  # noqa: E402
+from cijie.curriculum_topics_v167 import supplemental_topics_v167  # noqa: E402
 
 
 def main() -> int:
@@ -57,6 +58,11 @@ def main() -> int:
             if sup:
                 ts = sup
                 method = "v1.64_meaning_cue"
+        if not ts:
+            sup167 = supplemental_topics_v167(w, meaning.get(w.lower(), ""), grade, str(r.get("pos", "")))
+            if sup167:
+                ts = sup167
+                method = "v1.67_semantic_cue"
         before = list(ts)
         ts = apply_precision_overrides(w, ts)
         if ts != before:

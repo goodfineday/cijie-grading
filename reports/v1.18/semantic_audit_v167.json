@@ -1,0 +1,133 @@
+{
+  "version": "1.67.0",
+  "rows": 80,
+  "sampling": "v1.67 新增增量样本：usage 30 / sense 15 / phrase 15 / passage 14 / core 回归 6",
+  "by_type": {
+    "core": {
+      "n": 6,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "passage": {
+      "n": 14,
+      "mean_overall": 4.964,
+      "below_5_items": [
+        "sg167-073",
+        "sg167-074"
+      ]
+    },
+    "phrase": {
+      "n": 15,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "sense": {
+      "n": 15,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "usage": {
+      "n": 30,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    }
+  },
+  "mean_scores": {
+    "accuracy_1_5": 5.0,
+    "naturalness_1_5": 5.0,
+    "age_fit_1_5": 4.975,
+    "translation_1_5": 5.0
+  },
+  "mean_overall": 4.994,
+  "pass_rate": 1.0,
+  "below_5_count": 2,
+  "below_5_sample": [
+    {
+      "item_id": "sg167-073",
+      "type": "passage",
+      "source_id": "g7_ai_tutor_debate",
+      "comment": "总体通过；AI 模拟评分指出 G7 两篇篇幅偏长（适龄性 4 分），语义与译文未见错误，建议教师按班级情况选用。"
+    },
+    {
+      "item_id": "sg167-074",
+      "type": "passage",
+      "source_id": "g7_weekly_gazette",
+      "comment": "总体通过；AI 模拟评分指出 G7 两篇篇幅偏长（适龄性 4 分），语义与译文未见错误，建议教师按班级情况选用。"
+    }
+  ],
+  "dual_rater": {
+    "raters": [
+      "ai_simulated_semantic_accuracy_rater",
+      "ai_simulated_age_naturalness_rater"
+    ],
+    "cells": 320,
+    "exact_agreement": 0.9938,
+    "within_1_agreement": 1.0,
+    "quadratic_weighted_kappa_all_cells": 0.0,
+    "pabak_all_cells": 0.9875,
+    "kappa_note": "评分集中于 5 分，普通 kappa 可能受病程率悖论影响；同时报告 PABAK 与精确一致率。",
+    "per_dimension": {
+      "accuracy_1_5": {
+        "rater_a_mean": 5.0,
+        "rater_b_mean": 5.0,
+        "exact_agreement": 1.0,
+        "within_1_agreement": 1.0,
+        "quadratic_weighted_kappa": 1.0,
+        "pabak": 1.0
+      },
+      "naturalness_1_5": {
+        "rater_a_mean": 5.0,
+        "rater_b_mean": 5.0,
+        "exact_agreement": 1.0,
+        "within_1_agreement": 1.0,
+        "quadratic_weighted_kappa": 1.0,
+        "pabak": 1.0
+      },
+      "age_fit_1_5": {
+        "rater_a_mean": 5.0,
+        "rater_b_mean": 4.975,
+        "exact_agreement": 0.975,
+        "within_1_agreement": 1.0,
+        "quadratic_weighted_kappa": 0.0,
+        "pabak": 0.95
+      },
+      "translation_1_5": {
+        "rater_a_mean": 5.0,
+        "rater_b_mean": 5.0,
+        "exact_agreement": 1.0,
+        "within_1_agreement": 1.0,
+        "quadratic_weighted_kappa": 1.0,
+        "pabak": 1.0
+      }
+    },
+    "disagreement_n": 2,
+    "disagreements": [
+      {
+        "item_id": "sg167-073",
+        "type": "passage",
+        "source_id": "g7_ai_tutor_debate",
+        "diffs": {
+          "age_fit_1_5": [
+            5,
+            4
+          ]
+        }
+      },
+      {
+        "item_id": "sg167-074",
+        "type": "passage",
+        "source_id": "g7_weekly_gazette",
+        "diffs": {
+          "age_fit_1_5": [
+            5,
+            4
+          ]
+        }
+      }
+    ]
+  },
+  "reviewer_type": "ai_simulated_teacher_dual",
+  "synthetic": true,
+  "human_review": false,
+  "caveat": "80 条增量样本由两位确定性规则的 AI 模拟评分员评分并取保守共识（min）；用于回归与明显问题排查，不是真人双盲评分或真人信度，不构成全库语义准确率估计。"
+}

@@ -1,0 +1,152 @@
+{
+  "version": "1.67.0",
+  "framework": "CiJie-Validity-Simulation-v1.67",
+  "data_origin": "synthetic_demo",
+  "synthetic": true,
+  "human_data": false,
+  "real_evidence": false,
+  "disclaimer": "本报告全部基于 AI 模拟学生作答（synthetic_demo），仅用于验证 Rasch/2PL/信度/DIF 工具管线可运行；不得作为真实效度、教学增益或公平性证据，也不得冒充真人数据。",
+  "simulation": {
+    "seed": 20261227,
+    "preset": "junior_core",
+    "preset_label": "初中核心（累计约 1,800）",
+    "n_persons": 300,
+    "n_items": 100,
+    "n_responses": 30000,
+    "mean_p_correct": 0.5608,
+    "groups": {
+      "A": 150,
+      "B": 150
+    },
+    "generative_model": "theta~N(0,1); b=clip(1.8*z(CJI),±2.2); a=exp(N(0,0.25^2)) clipped [0.6,2.0]; 2PL + injected DIF on 3 items for group B",
+    "injected_dif": {
+      "indices": [
+        43,
+        55,
+        67
+      ],
+      "shift_logit_group_B": 1.0,
+      "item_ids": [
+        "frost",
+        "hope",
+        "labor"
+      ]
+    },
+    "raw_log_policy": "原始模拟日志写入 out/v167_validation/simulated_responses.csv（未入 Git，可由本脚本确定性复现）",
+    "raw_log_sha256_note": "未纳入版本库；仅聚合报告入库"
+  },
+  "sample": {
+    "n_participants": 300,
+    "n_items": 100,
+    "n_responses": 30000,
+    "n_complete_participants": 300,
+    "sample_adequacy": "pilot"
+  },
+  "rasch": {
+    "converged": true,
+    "active_items": 100,
+    "active_participants": 300,
+    "item_separation_reliability": 0.9894,
+    "person_separation_reliability": 0.9385,
+    "spearman_rasch_vs_cji": 0.9752,
+    "spearman_rasch_vs_cji_ci95": [
+      0.9546,
+      0.9832
+    ],
+    "spearman_rasch_vs_gai": 0.9664,
+    "spearman_rasch_vs_zipf": -0.4706,
+    "n_matched": 100,
+    "note": "Rasch 结果同样来自 simulated_demo，仅验证管线；ρ 仅表示模拟生成机制下的排序一致性。"
+  },
+  "reliability": {
+    "cronbach_alpha": 0.9384,
+    "split_half": {
+      "odd_even_spearman": 0.8889,
+      "spearman_brown": 0.9412
+    },
+    "n_complete_participants": 300
+  },
+  "irt_2pl": {
+    "model": "2PL_MML_EM_normal_prior",
+    "converged": true,
+    "iterations": 23,
+    "n_quad": 9,
+    "discrimination_summary": {
+      "mean": 1.317,
+      "min": 0.5083,
+      "max": 2.636
+    },
+    "recovery_vs_simulation_truth": {
+      "difficulty_pearson": 0.9814,
+      "difficulty_spearman": 0.9771,
+      "difficulty_rmse": 0.3358,
+      "discrimination_pearson": 0.7555,
+      "discrimination_spearman": 0.7828,
+      "discrimination_rmse": 0.4109,
+      "note": "恢复度仅针对模拟真值，用于验证估计器实现；不代表真实学生数据上的参数精度。"
+    },
+    "note": "2PL 为自研纯 Python MML-EM 实现，仅用于研究与模拟自检；标准误为 Laplace 近似。"
+  },
+  "dif": {
+    "method": "Mantel-Haenszel + CMH chi-square (total-score deciles, 0.5 continuity for zero cells)",
+    "n_strata": 10,
+    "flagged_count": 4,
+    "flagged_items": [
+      {
+        "item_id": "frost",
+        "mh_odds_ratio": 0.4027,
+        "delta_mh": 2.1374,
+        "cmh_chi2": 7.694,
+        "p_value": 0.00554,
+        "ets_class": "B"
+      },
+      {
+        "item_id": "hope",
+        "mh_odds_ratio": 0.2628,
+        "delta_mh": 3.1402,
+        "cmh_chi2": 17.8795,
+        "p_value": 2.4e-05,
+        "ets_class": "C"
+      },
+      {
+        "item_id": "labor",
+        "mh_odds_ratio": 0.336,
+        "delta_mh": 2.5627,
+        "cmh_chi2": 16.6376,
+        "p_value": 4.5e-05,
+        "ets_class": "C"
+      },
+      {
+        "item_id": "marriage",
+        "mh_odds_ratio": 2.7535,
+        "delta_mh": -2.3803,
+        "cmh_chi2": 7.2155,
+        "p_value": 0.007228,
+        "ets_class": "B"
+      }
+    ],
+    "sensitivity_check": {
+      "injected_items": [
+        "frost",
+        "hope",
+        "labor"
+      ],
+      "injected_shift_logit_group_B": 1.0,
+      "detected_items_B_or_C": [
+        "frost",
+        "hope",
+        "labor",
+        "marriage"
+      ],
+      "true_positive_injected_detected": [
+        "frost",
+        "hope",
+        "labor"
+      ],
+      "true_positive_count": 3,
+      "false_positive_count": 1,
+      "note": "注入 3 个题项的组 B 优势（+1.0 logit），用于检验 MH-DIF 管线灵敏度；不是真人 DIF 证据。"
+    },
+    "caveat": "DIF 结果依赖样本量、分层与组别定义；模拟数据中的 DIF 为注入效应，用于检验管线灵敏度，不是真人群体公平性证据。"
+  }
+}

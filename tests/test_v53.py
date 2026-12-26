@@ -43,7 +43,7 @@ class TestV53(unittest.TestCase):
 
     def test_phrases_v154(self):
         self.assertGreaterEqual(len(PHRASE_ENTRIES), 1715)
-        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 3216)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 3295)
         self.assertGreaterEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1715)
         phrases = {e["phrase"] for e in PHRASE_ENTRIES}
         for p in ("go shopping", "have breakfast", "take a photo", "make the bed", "be afraid of", "take part", "take measures", "be capable of"):
@@ -102,7 +102,7 @@ class TestV53(unittest.TestCase):
         self.assertEqual(manifest["lexicon_version"], cijie.__version__)
         self.assertEqual(manifest["counts"]["usage_notes"], len(USAGE_NOTES))
         self.assertEqual(manifest["counts"]["content_provenance"], 15753)
-        self.assertEqual(manifest["counts"]["senses_phrases"], 3216)
+        self.assertEqual(manifest["counts"]["senses_phrases"], 3295)
         self.assertIn("usage_notes.jsonl", manifest["files"])
         self.assertIn("content_provenance.jsonl", manifest["files"])
         with (out / "usage_notes.jsonl").open("r", encoding="utf-8") as fh:

@@ -1,0 +1,2955 @@
+{
+  "version": "1.67.0",
+  "kind": "ai_rubric_and_lexical_audit",
+  "synthetic": true,
+  "human_review": false,
+  "passages": 77,
+  "by_band": {
+    "G1": {
+      "n": 11,
+      "mean_words": 54.8,
+      "min_words": 47,
+      "max_words": 65,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9965,
+      "mean_above_grade_ratio": 0.1969
+    },
+    "G2": {
+      "n": 11,
+      "mean_words": 64.9,
+      "min_words": 54,
+      "max_words": 74,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9927,
+      "mean_above_grade_ratio": 0.1197
+    },
+    "G3": {
+      "n": 11,
+      "mean_words": 74.2,
+      "min_words": 59,
+      "max_words": 85,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9921,
+      "mean_above_grade_ratio": 0.0386
+    },
+    "G4": {
+      "n": 11,
+      "mean_words": 82.4,
+      "min_words": 69,
+      "max_words": 93,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9966,
+      "mean_above_grade_ratio": 0.0375
+    },
+    "G5": {
+      "n": 11,
+      "mean_words": 92.4,
+      "min_words": 73,
+      "max_words": 102,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9926,
+      "mean_above_grade_ratio": 0.0162
+    },
+    "G6": {
+      "n": 11,
+      "mean_words": 103.2,
+      "min_words": 89,
+      "max_words": 124,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9981,
+      "mean_above_grade_ratio": 0.0093
+    },
+    "G7": {
+      "n": 11,
+      "mean_words": 136.9,
+      "min_words": 112,
+      "max_words": 167,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9987,
+      "mean_above_grade_ratio": 0.0
+    }
+  },
+  "all_words": 6696,
+  "lemma_known_ratio": 0.9959,
+  "above_grade_ratio_of_known": 0.0435,
+  "proper_name_tokens": 144,
+  "top_unknown_words": [
+    [
+      "yuan",
+      3
+    ],
+    [
+      "o'clock",
+      2
+    ],
+    [
+      "stem",
+      2
+    ],
+    [
+      "loaf",
+      1
+    ],
+    [
+      "hull",
+      1
+    ],
+    [
+      "flashlight",
+      1
+    ],
+    [
+      "rocky",
+      1
+    ],
+    [
+      "waterproof",
+      1
+    ],
+    [
+      "checklist",
+      1
+    ],
+    [
+      "planetarium",
+      1
+    ],
+    [
+      "growers",
+      1
+    ],
+    [
+      "mat",
+      1
+    ],
+    [
+      "sunlit",
+      1
+    ],
+    [
+      "schoolbag",
+      1
+    ],
+    [
+      "nineteenth",
+      1
+    ],
+    [
+      "rota",
+      1
+    ],
+    [
+      "pulp",
+      1
+    ],
+    [
+      "windowsill",
+      1
+    ],
+    [
+      "centimetres",
+      1
+    ],
+    [
+      "recordings",
+      1
+    ],
+    [
+      "pollinators",
+      1
+    ],
+    [
+      "lent",
+      1
+    ],
+    [
+      "cardboard",
+      1
+    ]
+  ],
+  "top_proper_names": [
+    [
+      "ben",
+      12
+    ],
+    [
+      "nora",
+      10
+    ],
+    [
+      "kai",
+      8
+    ],
+    [
+      "sam",
+      7
+    ],
+    [
+      "mia",
+      7
+    ],
+    [
+      "mina",
+      6
+    ],
+    [
+      "pip",
+      6
+    ],
+    [
+      "bo",
+      5
+    ],
+    [
+      "tom",
+      5
+    ],
+    [
+      "daniel",
+      5
+    ],
+    [
+      "sofia",
+      5
+    ],
+    [
+      "lina",
+      4
+    ],
+    [
+      "maya",
+      4
+    ],
+    [
+      "leo",
+      4
+    ],
+    [
+      "ella",
+      4
+    ],
+    [
+      "owen",
+      4
+    ],
+    [
+      "rosa",
+      4
+    ],
+    [
+      "priya",
+      4
+    ],
+    [
+      "ethan",
+      4
+    ],
+    [
+      "chen",
+      4
+    ],
+    [
+      "toby",
+      3
+    ],
+    [
+      "aron",
+      3
+    ],
+    [
+      "hugo",
+      3
+    ],
+    [
+      "rina",
+      3
+    ],
+    [
+      "ana",
+      2
+    ]
+  ],
+  "top_above_grade_words": [
+    [
+      "volunteer",
+      6
+    ],
+    [
+      "lily",
+      6
+    ],
+    [
+      "let",
+      5
+    ],
+    [
+      "together",
+      5
+    ],
+    [
+      "science",
+      5
+    ],
+    [
+      "last",
+      4
+    ],
+    [
+      "share",
+      4
+    ],
+    [
+      "class",
+      4
+    ],
+    [
+      "block",
+      4
+    ],
+    [
+      "cup",
+      4
+    ],
+    [
+      "ms",
+      4
+    ],
+    [
+      "bean",
+      3
+    ],
+    [
+      "little",
+      3
+    ],
+    [
+      "picture",
+      3
+    ],
+    [
+      "plastic",
+      3
+    ],
+    [
+      "neighbor",
+      3
+    ],
+    [
+      "boot",
+      3
+    ],
+    [
+      "splash",
+      3
+    ],
+    [
+      "sensor",
+      3
+    ],
+    [
+      "ivy",
+      3
+    ],
+    [
+      "sunflower",
+      3
+    ],
+    [
+      "line",
+      3
+    ],
+    [
+      "check",
+      3
+    ],
+    [
+      "half",
+      3
+    ],
+    [
+      "borrow",
+      3
+    ]
+  ],
+  "repeated_5_or_8_grams": 9,
+  "repeated_sample": [
+    {
+      "n": 5,
+      "gram": "please stay away from the",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "had found it near the",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "wrote a thank you note",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "the direction of the wind",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "month we will compare the",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "when did you last use",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "did you last use it",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "keep it in your bag",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "at the end of the",
+      "count": 2
+    }
+  ],
+  "problems": [],
+  "warnings": [],
+  "details_by_band": {
+    "G1": [
+      {
+        "id": "g1_garden_window",
+        "title": "The Garden Window",
+        "words": 56,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 81,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.1698,
+        "unknown_words": [],
+        "proper_names": [
+          "mina"
+        ],
+        "above_grade_words": [
+          {
+            "word": "bean",
+            "lex_grade": "G2",
+            "meaning_zh": "豆；豆子"
+          },
+          {
+            "word": "climb",
+            "lex_grade": "G2",
+            "meaning_zh": "爬；攀登"
+          },
+          {
+            "word": "fill",
+            "lex_grade": "G3",
+            "meaning_zh": "装满；填写"
+          },
+          {
+            "word": "garden",
+            "lex_grade": "G2",
+            "meaning_zh": "花园"
+          },
+          {
+            "word": "little",
+            "lex_grade": "G2",
+            "meaning_zh": "小的"
+          },
+          {
+            "word": "smile",
+            "lex_grade": "G2",
+            "meaning_zh": "微笑"
+          },
+          {
+            "word": "stick",
+            "lex_grade": "G2",
+            "meaning_zh": "棍；枝"
+          }
+        ]
+      },
+      {
+        "id": "g1_new_pencil",
+        "title": "A New Pencil",
+        "words": 65,
+        "sentences": 11,
+        "zh_has_cjk": true,
+        "zh_len": 94,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.1579,
+        "unknown_words": [],
+        "proper_names": [
+          "kai",
+          "nora"
+        ],
+        "above_grade_words": [
+          {
+            "word": "above",
+            "lex_grade": "G3",
+            "meaning_zh": "在……上方"
+          },
+          {
+            "word": "beside",
+            "lex_grade": "G3",
+            "meaning_zh": "在……旁边"
+          },
+          {
+            "word": "full",
+            "lex_grade": "G3",
+            "meaning_zh": "满的；完整的"
+          },
+          {
+            "word": "hill",
+            "lex_grade": "G2",
+            "meaning_zh": "小山；山丘"
+          },
+          {
+            "word": "idea",
+            "lex_grade": "G3",
+            "meaning_zh": "想法；主意"
+          },
+          {
+            "word": "let",
+            "lex_grade": "G3",
+            "meaning_zh": "让；允许"
+          },
+          {
+            "word": "picture",
+            "lex_grade": "G2",
+            "meaning_zh": "图画；照片"
+          },
+          {
+            "word": "together",
+            "lex_grade": "G4",
+            "meaning_zh": "一起"
+          }
+        ]
+      },
+      {
+        "id": "g1_morning_sounds",
+        "title": "Morning Sounds",
+        "words": 54,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 85,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.2778,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "bell",
+            "lex_grade": "G2",
+            "meaning_zh": "铃；钟"
+          },
+          {
+            "word": "children",
+            "lex_grade": "G3",
+            "meaning_zh": "孩子们"
+          },
+          {
+            "word": "first",
+            "lex_grade": "G2",
+            "meaning_zh": "第一；首先"
+          },
+          {
+            "word": "gate",
+            "lex_grade": "G2",
+            "meaning_zh": "大门"
+          },
+          {
+            "word": "hear",
+            "lex_grade": "G2",
+            "meaning_zh": "听见"
+          },
+          {
+            "word": "last",
+            "lex_grade": "G3",
+            "meaning_zh": "最后的；上一个"
+          },
+          {
+            "word": "next",
+            "lex_grade": "G3",
+            "meaning_zh": "下一个；紧接着"
+          },
+          {
+            "word": "picture",
+            "lex_grade": "G2",
+            "meaning_zh": "图画；照片"
+          },
+          {
+            "word": "ring",
+            "lex_grade": "G2",
+            "meaning_zh": "戒指；铃声"
+          },
+          {
+            "word": "roof",
+            "lex_grade": "G2",
+            "meaning_zh": "屋顶"
+          },
+          {
+            "word": "sit",
+            "lex_grade": "G2",
+            "meaning_zh": "坐"
+          },
+          {
+            "word": "sound",
+            "lex_grade": "G3",
+            "meaning_zh": "声音；听起来"
+          },
+          {
+            "word": "street",
+            "lex_grade": "G2",
+            "meaning_zh": "街道"
+          }
+        ]
+      },
+      {
+        "id": "g1_rain_boots",
+        "title": "The Rain Boots",
+        "words": 48,
+        "sentences": 11,
+        "zh_has_cjk": true,
+        "zh_len": 67,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9783,
+        "above_grade_ratio": 0.3111,
+        "unknown_words": [
+          "mat"
+        ],
+        "proper_names": [
+          "ana"
+        ],
+        "above_grade_words": [
+          {
+            "word": "boot",
+            "lex_grade": "G3",
+            "meaning_zh": "靴子"
+          },
+          {
+            "word": "call",
+            "lex_grade": "G3",
+            "meaning_zh": "打电话；叫"
+          },
+          {
+            "word": "hold",
+            "lex_grade": "G2",
+            "meaning_zh": "握住；容纳；举行"
+          },
+          {
+            "word": "laugh",
+            "lex_grade": "G2",
+            "meaning_zh": "笑；大笑"
+          },
+          {
+            "word": "little",
+            "lex_grade": "G2",
+            "meaning_zh": "小的"
+          },
+          {
+            "word": "pair",
+            "lex_grade": "G2",
+            "meaning_zh": "一双；一对"
+          },
+          {
+            "word": "puddle",
+            "lex_grade": "G5",
+            "meaning_zh": "水坑"
+          },
+          {
+            "word": "splash",
+            "lex_grade": "G4",
+            "meaning_zh": "泼溅"
+          },
+          {
+            "word": "together",
+            "lex_grade": "G4",
+            "meaning_zh": "一起"
+          },
+          {
+            "word": "turn",
+            "lex_grade": "G2",
+            "meaning_zh": "转动；轮到"
+          },
+          {
+            "word": "wait",
+            "lex_grade": "G2",
+            "meaning_zh": "等待"
+          }
+        ]
+      },
+      {
+        "id": "g1_breakfast_eggs",
+        "title": "Breakfast for Two",
+        "words": 52,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 71,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.087,
+        "unknown_words": [],
+        "proper_names": [
+          "bo",
+          "yum"
+        ],
+        "above_grade_words": [
+          {
+            "word": "breakfast",
+            "lex_grade": "G2",
+            "meaning_zh": "早餐"
+          },
+          {
+            "word": "bring",
+            "lex_grade": "G2",
+            "meaning_zh": "带来"
+          },
+          {
+            "word": "ready",
+            "lex_grade": "G3",
+            "meaning_zh": "准备好的"
+          }
+        ]
+      },
+      {
+        "id": "g1_sunflower_measure",
+        "title": "How Tall Is It?",
+        "words": 60,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 86,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9831,
+        "above_grade_ratio": 0.3793,
+        "unknown_words": [
+          "stem"
+        ],
+        "proper_names": [
+          "tom"
+        ],
+        "above_grade_words": [
+          {
+            "word": "add",
+            "lex_grade": "G3",
+            "meaning_zh": "添加；加"
+          },
+          {
+            "word": "beside",
+            "lex_grade": "G3",
+            "meaning_zh": "在……旁边"
+          },
+          {
+            "word": "block",
+            "lex_grade": "G3",
+            "meaning_zh": "积木；街区"
+          },
+          {
+            "word": "check",
+            "lex_grade": "G3",
+            "meaning_zh": "检查；核对；支票"
+          },
+          {
+            "word": "height",
+            "lex_grade": "G3",
+            "meaning_zh": "高度"
+          },
+          {
+            "word": "ivy",
+            "lex_grade": "G4",
+            "meaning_zh": "常春藤"
+          },
+          {
+            "word": "later",
+            "lex_grade": "G3",
+            "meaning_zh": "后来；稍后"
+          },
+          {
+            "word": "leaf",
+            "lex_grade": "G2",
+            "meaning_zh": "叶子"
+          },
+          {
+            "word": "line",
+            "lex_grade": "G2",
+            "meaning_zh": "线；队伍；台词"
+          },
+          {
+            "word": "reach",
+            "lex_grade": "G3",
+            "meaning_zh": "到达；伸手"
+          },
+          {
+            "word": "sunflower",
+            "lex_grade": "G7",
+            "meaning_zh": "向日葵"
+          },
+          {
+            "word": "top",
+            "lex_grade": "G2",
+            "meaning_zh": "顶部；最高的"
+          },
+          {
+            "word": "wall",
+            "lex_grade": "G2",
+            "meaning_zh": "墙"
+          }
+        ]
+      },
+      {
+        "id": "g1_shared_apple",
+        "title": "One Apple, Two Halves",
+        "words": 60,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 89,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.2075,
+        "unknown_words": [],
+        "proper_names": [
+          "hugo",
+          "rosa"
+        ],
+        "above_grade_words": [
+          {
+            "word": "better",
+            "lex_grade": "G3",
+            "meaning_zh": "更好的"
+          },
+          {
+            "word": "cut",
+            "lex_grade": "G2",
+            "meaning_zh": "切；剪；削减"
+          },
+          {
+            "word": "half",
+            "lex_grade": "G3",
+            "meaning_zh": "一半"
+          },
+          {
+            "word": "idea",
+            "lex_grade": "G3",
+            "meaning_zh": "想法；主意"
+          },
+          {
+            "word": "let",
+            "lex_grade": "G3",
+            "meaning_zh": "让；允许"
+          },
+          {
+            "word": "plate",
+            "lex_grade": "G2",
+            "meaning_zh": "盘子；碟子"
+          },
+          {
+            "word": "share",
+            "lex_grade": "G3",
+            "meaning_zh": "分享；份额"
+          },
+          {
+            "word": "sweet",
+            "lex_grade": "G2",
+            "meaning_zh": "甜的"
+          },
+          {
+            "word": "taste",
+            "lex_grade": "G3",
+            "meaning_zh": "品尝；味道"
+          }
+        ]
+      },
+      {
+        "id": "g1_cup_bean",
+        "title": "The Bean in the Cup",
+        "words": 55,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 74,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.2941,
+        "unknown_words": [],
+        "proper_names": [
+          "ben"
+        ],
+        "above_grade_words": [
+          {
+            "word": "bean",
+            "lex_grade": "G2",
+            "meaning_zh": "豆；豆子"
+          },
+          {
+            "word": "class",
+            "lex_grade": "G3",
+            "meaning_zh": "班级；课"
+          },
+          {
+            "word": "cup",
+            "lex_grade": "G2",
+            "meaning_zh": "杯子；奖杯"
+          },
+          {
+            "word": "later",
+            "lex_grade": "G3",
+            "meaning_zh": "后来；稍后"
+          },
+          {
+            "word": "leaf",
+            "lex_grade": "G2",
+            "meaning_zh": "叶子"
+          },
+          {
+            "word": "little",
+            "lex_grade": "G2",
+            "meaning_zh": "小的"
+          },
+          {
+            "word": "paper",
+            "lex_grade": "G2",
+            "meaning_zh": "纸；报纸；论文"
+          },
+          {
+            "word": "sit",
+            "lex_grade": "G2",
+            "meaning_zh": "坐"
+          },
+          {
+            "word": "sunny",
+            "lex_grade": "G2",
+            "meaning_zh": "晴朗的"
+          },
+          {
+            "word": "wet",
+            "lex_grade": "G2",
+            "meaning_zh": "湿的"
+          }
+        ]
+      },
+      {
+        "id": "g1_sock_hat",
+        "title": "A Hat for Pip",
+        "words": 53,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 71,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0465,
+        "unknown_words": [],
+        "proper_names": [
+          "ha",
+          "mina",
+          "pip",
+          "sam"
+        ],
+        "above_grade_words": [
+          {
+            "word": "fall",
+            "lex_grade": "G2",
+            "meaning_zh": "落下；秋天"
+          },
+          {
+            "word": "wear",
+            "lex_grade": "G2",
+            "meaning_zh": "穿；戴"
+          }
+        ]
+      },
+      {
+        "id": "g1_puddle_frog",
+        "title": "The Frog by the Gate",
+        "words": 53,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 72,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.1321,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "boot",
+            "lex_grade": "G3",
+            "meaning_zh": "靴子"
+          },
+          {
+            "word": "gate",
+            "lex_grade": "G2",
+            "meaning_zh": "大门"
+          },
+          {
+            "word": "laugh",
+            "lex_grade": "G2",
+            "meaning_zh": "笑；大笑"
+          },
+          {
+            "word": "lily",
+            "lex_grade": "G3",
+            "meaning_zh": "百合花"
+          },
+          {
+            "word": "stop",
+            "lex_grade": "G2",
+            "meaning_zh": "停止；车站"
+          }
+        ]
+      },
+      {
+        "id": "g1_two_cakes",
+        "title": "A Good Lunch",
+        "words": 47,
+        "sentences": 10,
+        "zh_has_cjk": true,
+        "zh_len": 70,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.1026,
+        "unknown_words": [],
+        "proper_names": [
+          "mia",
+          "tom"
+        ],
+        "above_grade_words": [
+          {
+            "word": "half",
+            "lex_grade": "G3",
+            "meaning_zh": "一半"
+          },
+          {
+            "word": "let",
+            "lex_grade": "G3",
+            "meaning_zh": "让；允许"
+          },
+          {
+            "word": "lunch",
+            "lex_grade": "G2",
+            "meaning_zh": "午餐"
+          },
+          {
+            "word": "share",
+            "lex_grade": "G3",
+            "meaning_zh": "分享；份额"
+          }
+        ]
+      }
+    ],
+    "G2": [
+      {
+        "id": "g2_library_map",
+        "title": "The Library Map",
+        "words": 68,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 107,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.1538,
+        "unknown_words": [],
+        "proper_names": [
+          "toby"
+        ],
+        "above_grade_words": [
+          {
+            "word": "cushion",
+            "lex_grade": "G4",
+            "meaning_zh": "垫子"
+          },
+          {
+            "word": "dot",
+            "lex_grade": "G3",
+            "meaning_zh": "点"
+          },
+          {
+            "word": "explore",
+            "lex_grade": "G5",
+            "meaning_zh": "探索"
+          },
+          {
+            "word": "fold",
+            "lex_grade": "G3",
+            "meaning_zh": "折叠"
+          },
+          {
+            "word": "follow",
+            "lex_grade": "G3",
+            "meaning_zh": "跟随；遵循"
+          },
+          {
+            "word": "left",
+            "lex_grade": "G3",
+            "meaning_zh": "左边的；剩下；离开"
+          },
+          {
+            "word": "reader",
+            "lex_grade": "G3",
+            "meaning_zh": "读者"
+          },
+          {
+            "word": "reading",
+            "lex_grade": "G3",
+            "meaning_zh": "阅读；读物"
+          },
+          {
+            "word": "story",
+            "lex_grade": "G3",
+            "meaning_zh": "故事"
+          }
+        ]
+      },
+      {
+        "id": "g2_lost_umbrella",
+        "title": "The Lost Umbrella",
+        "words": 74,
+        "sentences": 13,
+        "zh_has_cjk": true,
+        "zh_len": 108,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0758,
+        "unknown_words": [],
+        "proper_names": [
+          "lina",
+          "sam"
+        ],
+        "above_grade_words": [
+          {
+            "word": "across",
+            "lex_grade": "G3",
+            "meaning_zh": "穿过；在……对面"
+          },
+          {
+            "word": "bakery",
+            "lex_grade": "G6",
+            "meaning_zh": "面包店"
+          },
+          {
+            "word": "cannot",
+            "lex_grade": "G3",
+            "meaning_zh": "不能；不会"
+          },
+          {
+            "word": "let",
+            "lex_grade": "G3",
+            "meaning_zh": "让；允许"
+          },
+          {
+            "word": "together",
+            "lex_grade": "G4",
+            "meaning_zh": "一起"
+          }
+        ]
+      },
+      {
+        "id": "g2_weekend_market",
+        "title": "Weekend Market",
+        "words": 62,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 85,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9661,
+        "above_grade_ratio": 0.1579,
+        "unknown_words": [
+          "loaf",
+          "o'clock"
+        ],
+        "proper_names": [
+          "mia"
+        ],
+        "above_grade_words": [
+          {
+            "word": "basket",
+            "lex_grade": "G3",
+            "meaning_zh": "篮子"
+          },
+          {
+            "word": "buy",
+            "lex_grade": "G3",
+            "meaning_zh": "购买"
+          },
+          {
+            "word": "honey",
+            "lex_grade": "G3",
+            "meaning_zh": "蜂蜜"
+          },
+          {
+            "word": "jar",
+            "lex_grade": "G3",
+            "meaning_zh": "罐子"
+          },
+          {
+            "word": "last",
+            "lex_grade": "G3",
+            "meaning_zh": "最后的；上一个"
+          },
+          {
+            "word": "market",
+            "lex_grade": "G3",
+            "meaning_zh": "市场；集市"
+          },
+          {
+            "word": "share",
+            "lex_grade": "G3",
+            "meaning_zh": "分享；份额"
+          },
+          {
+            "word": "stall",
+            "lex_grade": "G5",
+            "meaning_zh": "摊位；停顿"
+          }
+        ]
+      },
+      {
+        "id": "g2_bean_pot",
+        "title": "The Class Bean Pot",
+        "words": 66,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 100,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9697,
+        "above_grade_ratio": 0.0938,
+        "unknown_words": [
+          "stem",
+          "sunlit"
+        ],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "class",
+            "lex_grade": "G3",
+            "meaning_zh": "班级；课"
+          },
+          {
+            "word": "fun",
+            "lex_grade": "G3",
+            "meaning_zh": "乐趣；有趣的"
+          },
+          {
+            "word": "lean",
+            "lex_grade": "G3",
+            "meaning_zh": "倾斜；瘦的"
+          },
+          {
+            "word": "pot",
+            "lex_grade": "G3",
+            "meaning_zh": "锅；罐"
+          },
+          {
+            "word": "toward",
+            "lex_grade": "G3",
+            "meaning_zh": "朝；向"
+          }
+        ]
+      },
+      {
+        "id": "g2_bus_stop_sign",
+        "title": "The Bus Stop Sign",
+        "words": 54,
+        "sentences": 11,
+        "zh_has_cjk": true,
+        "zh_len": 77,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.02,
+        "unknown_words": [],
+        "proper_names": [
+          "ella"
+        ],
+        "above_grade_words": [
+          {
+            "word": "last",
+            "lex_grade": "G3",
+            "meaning_zh": "最后的；上一个"
+          }
+        ]
+      },
+      {
+        "id": "g2_class_pet_rota",
+        "title": "The Class Pet Rota",
+        "words": 70,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 100,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9844,
+        "above_grade_ratio": 0.1746,
+        "unknown_words": [
+          "rota"
+        ],
+        "proper_names": [
+          "b",
+          "lena",
+          "lena's",
+          "pip"
+        ],
+        "above_grade_words": [
+          {
+            "word": "bottle",
+            "lex_grade": "G3",
+            "meaning_zh": "瓶子"
+          },
+          {
+            "word": "cage",
+            "lex_grade": "G3",
+            "meaning_zh": "笼子"
+          },
+          {
+            "word": "call",
+            "lex_grade": "G3",
+            "meaning_zh": "打电话；叫"
+          },
+          {
+            "word": "check",
+            "lex_grade": "G3",
+            "meaning_zh": "检查；核对；支票"
+          },
+          {
+            "word": "children",
+            "lex_grade": "G3",
+            "meaning_zh": "孩子们"
+          },
+          {
+            "word": "class",
+            "lex_grade": "G3",
+            "meaning_zh": "班级；课"
+          },
+          {
+            "word": "feed",
+            "lex_grade": "G3",
+            "meaning_zh": "喂养；供给"
+          },
+          {
+            "word": "hamster",
+            "lex_grade": "G6",
+            "meaning_zh": "仓鼠"
+          },
+          {
+            "word": "twice",
+            "lex_grade": "G3",
+            "meaning_zh": "两次；两倍"
+          }
+        ]
+      },
+      {
+        "id": "g2_new_bus_stop",
+        "title": "The New Bus Stop",
+        "words": 63,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 77,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0635,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "announcement",
+            "lex_grade": "G7",
+            "meaning_zh": "公告"
+          },
+          {
+            "word": "cross",
+            "lex_grade": "G3",
+            "meaning_zh": "穿过；十字"
+          },
+          {
+            "word": "front",
+            "lex_grade": "G3",
+            "meaning_zh": "前面；正面"
+          },
+          {
+            "word": "pavement",
+            "lex_grade": "G5",
+            "meaning_zh": "人行道；路面"
+          }
+        ]
+      },
+      {
+        "id": "g2_lost_mitten",
+        "title": "The Lost Mitten",
+        "words": 61,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 90,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.1404,
+        "unknown_words": [],
+        "proper_names": [
+          "leo",
+          "nora"
+        ],
+        "above_grade_words": [
+          {
+            "word": "art",
+            "lex_grade": "G3",
+            "meaning_zh": "艺术；美术；技艺"
+          },
+          {
+            "word": "found",
+            "lex_grade": "G3",
+            "meaning_zh": "建立；创办；find 的过去式"
+          },
+          {
+            "word": "lost",
+            "lex_grade": "G3",
+            "meaning_zh": "丢失的；迷路的"
+          },
+          {
+            "word": "mitten",
+            "lex_grade": "G5",
+            "meaning_zh": "连指手套"
+          },
+          {
+            "word": "something",
+            "lex_grade": "G4",
+            "meaning_zh": "某物；某事"
+          }
+        ]
+      },
+      {
+        "id": "g2_shopping_list",
+        "title": "The Shopping List",
+        "words": 64,
+        "sentences": 10,
+        "zh_has_cjk": true,
+        "zh_len": 99,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.1719,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "basket",
+            "lex_grade": "G3",
+            "meaning_zh": "篮子"
+          },
+          {
+            "word": "else",
+            "lex_grade": "G3",
+            "meaning_zh": "别的；其他"
+          },
+          {
+            "word": "hurt",
+            "lex_grade": "G3",
+            "meaning_zh": "伤害；疼"
+          },
+          {
+            "word": "let",
+            "lex_grade": "G3",
+            "meaning_zh": "让；允许"
+          },
+          {
+            "word": "lily",
+            "lex_grade": "G3",
+            "meaning_zh": "百合花"
+          },
+          {
+            "word": "list",
+            "lex_grade": "G3",
+            "meaning_zh": "名单；清单"
+          },
+          {
+            "word": "oh",
+            "lex_grade": "G3",
+            "meaning_zh": "哦；啊（表示惊讶或明白）"
+          },
+          {
+            "word": "together",
+            "lex_grade": "G4",
+            "meaning_zh": "一起"
+          }
+        ]
+      },
+      {
+        "id": "g2_fresh_garden",
+        "title": "The Garden After Rain",
+        "words": 66,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 98,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0758,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "everyone",
+            "lex_grade": "G5",
+            "meaning_zh": "每个人"
+          },
+          {
+            "word": "fence",
+            "lex_grade": "G3",
+            "meaning_zh": "篱笆"
+          },
+          {
+            "word": "fresh",
+            "lex_grade": "G3",
+            "meaning_zh": "新鲜的；清新的"
+          },
+          {
+            "word": "seed",
+            "lex_grade": "G3",
+            "meaning_zh": "种子"
+          },
+          {
+            "word": "slowly",
+            "lex_grade": "G3",
+            "meaning_zh": "缓慢地"
+          }
+        ]
+      },
+      {
+        "id": "g2_librarian_note",
+        "title": "The Lost Card",
+        "words": 66,
+        "sentences": 16,
+        "zh_has_cjk": true,
+        "zh_len": 95,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.1897,
+        "unknown_words": [],
+        "proper_names": [
+          "ben",
+          "chen"
+        ],
+        "above_grade_words": [
+          {
+            "word": "borrow",
+            "lex_grade": "G5",
+            "meaning_zh": "借入"
+          },
+          {
+            "word": "computer",
+            "lex_grade": "G4",
+            "meaning_zh": "计算机；电脑"
+          },
+          {
+            "word": "excuse",
+            "lex_grade": "G3",
+            "meaning_zh": "借口；原谅"
+          },
+          {
+            "word": "last",
+            "lex_grade": "G3",
+            "meaning_zh": "最后的；上一个"
+          },
+          {
+            "word": "lost",
+            "lex_grade": "G3",
+            "meaning_zh": "丢失的；迷路的"
+          },
+          {
+            "word": "mine",
+            "lex_grade": "G3",
+            "meaning_zh": "我的；矿井"
+          },
+          {
+            "word": "ms",
+            "lex_grade": "G4",
+            "meaning_zh": "女士（称谓）"
+          },
+          {
+            "word": "oh",
+            "lex_grade": "G3",
+            "meaning_zh": "哦；啊（表示惊讶或明白）"
+          }
+        ]
+      }
+    ],
+    "G3": [
+      {
+        "id": "g3_science_fair_boat",
+        "title": "The Science Fair Boat",
+        "words": 78,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 101,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9867,
+        "above_grade_ratio": 0.0541,
+        "unknown_words": [
+          "hull"
+        ],
+        "proper_names": [
+          "nora"
+        ],
+        "above_grade_words": [
+          {
+            "word": "closely",
+            "lex_grade": "G4",
+            "meaning_zh": "仔细地；紧密地"
+          },
+          {
+            "word": "difference",
+            "lex_grade": "G6",
+            "meaning_zh": "差异；区别"
+          },
+          {
+            "word": "plastic",
+            "lex_grade": "G6",
+            "meaning_zh": "塑料"
+          },
+          {
+            "word": "science",
+            "lex_grade": "G5",
+            "meaning_zh": "科学"
+          }
+        ]
+      },
+      {
+        "id": "g3_balcony_bird",
+        "title": "A Bird on the Balcony",
+        "words": 78,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 123,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0135,
+        "unknown_words": [],
+        "proper_names": [
+          "kai"
+        ],
+        "above_grade_words": [
+          {
+            "word": "balcony",
+            "lex_grade": "G5",
+            "meaning_zh": "阳台"
+          }
+        ]
+      },
+      {
+        "id": "g3_school_concert",
+        "title": "The School Concert",
+        "words": 59,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 89,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9831,
+        "above_grade_ratio": 0.069,
+        "unknown_words": [
+          "o'clock"
+        ],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "announcement",
+            "lex_grade": "G7",
+            "meaning_zh": "公告"
+          },
+          {
+            "word": "arrive",
+            "lex_grade": "G5",
+            "meaning_zh": "到达"
+          },
+          {
+            "word": "choir",
+            "lex_grade": "G4",
+            "meaning_zh": "合唱团"
+          },
+          {
+            "word": "courtyard",
+            "lex_grade": "G6",
+            "meaning_zh": "庭院；院子"
+          }
+        ]
+      },
+      {
+        "id": "g3_library_card",
+        "title": "The Lost Library Card",
+        "words": 84,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 125,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9878,
+        "above_grade_ratio": 0.037,
+        "unknown_words": [
+          "schoolbag"
+        ],
+        "proper_names": [
+          "owen"
+        ],
+        "above_grade_words": [
+          {
+            "word": "librarian",
+            "lex_grade": "G5",
+            "meaning_zh": "图书管理员"
+          },
+          {
+            "word": "neighbor",
+            "lex_grade": "G5",
+            "meaning_zh": "邻居"
+          }
+        ]
+      },
+      {
+        "id": "g3_kite_afternoon",
+        "title": "A Kite in the Afternoon",
+        "words": 73,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 81,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g3_solar_kettle",
+        "title": "The Sun Warms the Water",
+        "words": 85,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 116,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0361,
+        "unknown_words": [],
+        "proper_names": [
+          "owen"
+        ],
+        "above_grade_words": [
+          {
+            "word": "graph",
+            "lex_grade": "G6",
+            "meaning_zh": "图表"
+          },
+          {
+            "word": "sunlight",
+            "lex_grade": "G4",
+            "meaning_zh": "阳光"
+          },
+          {
+            "word": "temperature",
+            "lex_grade": "G6",
+            "meaning_zh": "温度"
+          }
+        ]
+      },
+      {
+        "id": "g3_lost_library_card",
+        "title": "The Library Card",
+        "words": 73,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 126,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0312,
+        "unknown_words": [],
+        "proper_names": [
+          "daniel",
+          "priya"
+        ],
+        "above_grade_words": [
+          {
+            "word": "borrow",
+            "lex_grade": "G5",
+            "meaning_zh": "借入"
+          },
+          {
+            "word": "volcano",
+            "lex_grade": "G5",
+            "meaning_zh": "火山"
+          }
+        ]
+      },
+      {
+        "id": "g3_honey_jar",
+        "title": "The Honey Jar",
+        "words": 74,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 112,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0811,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "badger",
+            "lex_grade": "G4",
+            "meaning_zh": "獾"
+          },
+          {
+            "word": "beehive",
+            "lex_grade": "G6",
+            "meaning_zh": "蜂箱；蜂窝"
+          },
+          {
+            "word": "everyone",
+            "lex_grade": "G5",
+            "meaning_zh": "每个人"
+          },
+          {
+            "word": "footprint",
+            "lex_grade": "G6",
+            "meaning_zh": "脚印；足迹"
+          },
+          {
+            "word": "muddy",
+            "lex_grade": "G4",
+            "meaning_zh": "泥泞的"
+          },
+          {
+            "word": "thief",
+            "lex_grade": "G4",
+            "meaning_zh": "小偷"
+          }
+        ]
+      },
+      {
+        "id": "g3_paper_bridge",
+        "title": "The Paper Bridge",
+        "words": 64,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 96,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0159,
+        "unknown_words": [],
+        "proper_names": [
+          "ada"
+        ],
+        "above_grade_words": [
+          {
+            "word": "science",
+            "lex_grade": "G5",
+            "meaning_zh": "科学"
+          }
+        ]
+      },
+      {
+        "id": "g3_paper_arch",
+        "title": "The Paper Arch",
+        "words": 80,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 113,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.025,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "tape",
+            "lex_grade": "G4",
+            "meaning_zh": "胶带；磁带"
+          }
+        ]
+      },
+      {
+        "id": "g3_saturday_stall",
+        "title": "The Saturday Book Stall",
+        "words": 68,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 97,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9559,
+        "above_grade_ratio": 0.0615,
+        "unknown_words": [
+          "yuan"
+        ],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "exciting",
+            "lex_grade": "G5",
+            "meaning_zh": "令人兴奋的"
+          },
+          {
+            "word": "science",
+            "lex_grade": "G5",
+            "meaning_zh": "科学"
+          },
+          {
+            "word": "stall",
+            "lex_grade": "G5",
+            "meaning_zh": "摊位；停顿"
+          },
+          {
+            "word": "together",
+            "lex_grade": "G4",
+            "meaning_zh": "一起"
+          }
+        ]
+      }
+    ],
+    "G4": [
+      {
+        "id": "g4_bridge_repair",
+        "title": "The Bridge Repair",
+        "words": 82,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 129,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0488,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "footbridge",
+            "lex_grade": "G7",
+            "meaning_zh": "人行桥；步行桥"
+          },
+          {
+            "word": "handrail",
+            "lex_grade": "G6",
+            "meaning_zh": "栏杆；扶手"
+          },
+          {
+            "word": "neighbor",
+            "lex_grade": "G5",
+            "meaning_zh": "邻居"
+          },
+          {
+            "word": "repair",
+            "lex_grade": "G5",
+            "meaning_zh": "修理"
+          }
+        ]
+      },
+      {
+        "id": "g4_repair_cafe",
+        "title": "The Repair Café",
+        "words": 85,
+        "sentences": 13,
+        "zh_has_cjk": true,
+        "zh_len": 121,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0617,
+        "unknown_words": [],
+        "proper_names": [
+          "ben"
+        ],
+        "above_grade_words": [
+          {
+            "word": "tighten",
+            "lex_grade": "G6",
+            "meaning_zh": "收紧；拧紧"
+          },
+          {
+            "word": "unplug",
+            "lex_grade": "G6",
+            "meaning_zh": "拔掉插头"
+          },
+          {
+            "word": "volunteer",
+            "lex_grade": "G6",
+            "meaning_zh": "志愿者"
+          }
+        ]
+      },
+      {
+        "id": "g4_weather_warning",
+        "title": "A Weather Warning",
+        "words": 69,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 96,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9855,
+        "above_grade_ratio": 0.0147,
+        "unknown_words": [
+          "flashlight"
+        ],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "arrive",
+            "lex_grade": "G5",
+            "meaning_zh": "到达"
+          }
+        ]
+      },
+      {
+        "id": "g4_river_cleanup",
+        "title": "The River Cleanup",
+        "words": 92,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 145,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0326,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "plastic",
+            "lex_grade": "G6",
+            "meaning_zh": "塑料"
+          },
+          {
+            "word": "rubbish",
+            "lex_grade": "G5",
+            "meaning_zh": "垃圾"
+          }
+        ]
+      },
+      {
+        "id": "g4_corner_mirror",
+        "title": "The Corner Mirror",
+        "words": 73,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 127,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g4_seed_paper",
+        "title": "Paper That Grows",
+        "words": 87,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 115,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.977,
+        "above_grade_ratio": 0.0471,
+        "unknown_words": [
+          "pulp",
+          "windowsill"
+        ],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "newspaper",
+            "lex_grade": "G5",
+            "meaning_zh": "报纸"
+          },
+          {
+            "word": "science",
+            "lex_grade": "G5",
+            "meaning_zh": "科学"
+          },
+          {
+            "word": "shoot",
+            "lex_grade": "G5",
+            "meaning_zh": "射击；拍摄"
+          },
+          {
+            "word": "soak",
+            "lex_grade": "G5",
+            "meaning_zh": "浸泡"
+          }
+        ]
+      },
+      {
+        "id": "g4_repair_cafe_radio",
+        "title": "The Old Radio",
+        "words": 88,
+        "sentences": 15,
+        "zh_has_cjk": true,
+        "zh_len": 130,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.038,
+        "unknown_words": [],
+        "proper_names": [
+          "ethan",
+          "sofia"
+        ],
+        "above_grade_words": [
+          {
+            "word": "buzz",
+            "lex_grade": "G5",
+            "meaning_zh": "嗡嗡声"
+          },
+          {
+            "word": "carefully",
+            "lex_grade": "G5",
+            "meaning_zh": "仔细地"
+          },
+          {
+            "word": "unplug",
+            "lex_grade": "G6",
+            "meaning_zh": "拔掉插头"
+          }
+        ]
+      },
+      {
+        "id": "g4_old_radio",
+        "title": "The Old Radio",
+        "words": 78,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 110,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0256,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "everyone",
+            "lex_grade": "G5",
+            "meaning_zh": "每个人"
+          },
+          {
+            "word": "suddenly",
+            "lex_grade": "G5",
+            "meaning_zh": "突然"
+          }
+        ]
+      },
+      {
+        "id": "g4_seed_swap",
+        "title": "The Seed Swap",
+        "words": 75,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 109,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.04,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "neighbor",
+            "lex_grade": "G5",
+            "meaning_zh": "邻居"
+          },
+          {
+            "word": "sunflower",
+            "lex_grade": "G7",
+            "meaning_zh": "向日葵"
+          },
+          {
+            "word": "swap",
+            "lex_grade": "G5",
+            "meaning_zh": "交换"
+          }
+        ]
+      },
+      {
+        "id": "g4_garden_plan",
+        "title": "A Plan Before Planting",
+        "words": 93,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 126,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0323,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "borrow",
+            "lex_grade": "G5",
+            "meaning_zh": "借入"
+          },
+          {
+            "word": "budget",
+            "lex_grade": "G5",
+            "meaning_zh": "预算"
+          },
+          {
+            "word": "science",
+            "lex_grade": "G5",
+            "meaning_zh": "科学"
+          }
+        ]
+      },
+      {
+        "id": "g4_bike_clinic",
+        "title": "The Wednesday Bike Clinic",
+        "words": 84,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 131,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0714,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "brake",
+            "lex_grade": "G5",
+            "meaning_zh": "刹车"
+          },
+          {
+            "word": "clinic",
+            "lex_grade": "G6",
+            "meaning_zh": "诊所"
+          },
+          {
+            "word": "repair",
+            "lex_grade": "G5",
+            "meaning_zh": "修理"
+          },
+          {
+            "word": "volunteer",
+            "lex_grade": "G6",
+            "meaning_zh": "志愿者"
+          }
+        ]
+      }
+    ],
+    "G5": [
+      {
+        "id": "g5_tide_pool_survey",
+        "title": "The Tide Pool Survey",
+        "words": 80,
+        "sentences": 5,
+        "zh_has_cjk": true,
+        "zh_len": 124,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.975,
+        "above_grade_ratio": 0.0385,
+        "unknown_words": [
+          "rocky",
+          "waterproof"
+        ],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "coastal",
+            "lex_grade": "G6",
+            "meaning_zh": "沿海的"
+          },
+          {
+            "word": "plastic",
+            "lex_grade": "G6",
+            "meaning_zh": "塑料"
+          },
+          {
+            "word": "volunteer",
+            "lex_grade": "G6",
+            "meaning_zh": "志愿者"
+          }
+        ]
+      },
+      {
+        "id": "g5_choosing_project",
+        "title": "Choosing a Project",
+        "words": 96,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 160,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9888,
+        "above_grade_ratio": 0.0227,
+        "unknown_words": [
+          "checklist"
+        ],
+        "proper_names": [
+          "leo",
+          "maya"
+        ],
+        "above_grade_words": [
+          {
+            "word": "filter",
+            "lex_grade": "G6",
+            "meaning_zh": "过滤；过滤器"
+          }
+        ]
+      },
+      {
+        "id": "g5_museum_night",
+        "title": "The Museum Night",
+        "words": 73,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 107,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9863,
+        "above_grade_ratio": 0.0139,
+        "unknown_words": [
+          "planetarium"
+        ],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "pottery",
+            "lex_grade": "G6",
+            "meaning_zh": "陶器"
+          }
+        ]
+      },
+      {
+        "id": "g5_bird_migration",
+        "title": "Watching the Birds Move",
+        "words": 102,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 140,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g5_lantern_calendar",
+        "title": "The Lantern Calendar",
+        "words": 101,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 145,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0396,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "celebrate",
+            "lex_grade": "G6",
+            "meaning_zh": "庆祝"
+          },
+          {
+            "word": "community",
+            "lex_grade": "G6",
+            "meaning_zh": "社区"
+          },
+          {
+            "word": "dumpling",
+            "lex_grade": "G6",
+            "meaning_zh": "饺子；团子"
+          },
+          {
+            "word": "tradition",
+            "lex_grade": "G6",
+            "meaning_zh": "传统"
+          }
+        ]
+      },
+      {
+        "id": "g5_bridge_model",
+        "title": "The Paper Bridge Challenge",
+        "words": 97,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 141,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9897,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "centimetres"
+        ],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g5_water_audit",
+        "title": "The Water Audit",
+        "words": 85,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 114,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0118,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "litre",
+            "lex_grade": "G6",
+            "meaning_zh": "升"
+          }
+        ]
+      },
+      {
+        "id": "g5_bee_hotel",
+        "title": "The Bee Hotel",
+        "words": 92,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 141,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9891,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "pollinators"
+        ],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g5_solar_cooker",
+        "title": "The Solar Cooker Test",
+        "words": 93,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 126,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0108,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "conclusion",
+            "lex_grade": "G6",
+            "meaning_zh": "结论"
+          }
+        ]
+      },
+      {
+        "id": "g5_solar_oven",
+        "title": "Cooking With Sunlight",
+        "words": 99,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 125,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9899,
+        "above_grade_ratio": 0.0306,
+        "unknown_words": [
+          "cardboard"
+        ],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "graph",
+            "lex_grade": "G6",
+            "meaning_zh": "图表"
+          },
+          {
+            "word": "limitation",
+            "lex_grade": "G7",
+            "meaning_zh": "限制；局限"
+          },
+          {
+            "word": "temperature",
+            "lex_grade": "G6",
+            "meaning_zh": "温度"
+          }
+        ]
+      },
+      {
+        "id": "g5_museum_guides",
+        "title": "Young Guides at the Museum",
+        "words": 98,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 149,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0102,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "explanation",
+            "lex_grade": "G6",
+            "meaning_zh": "解释"
+          }
+        ]
+      }
+    ],
+    "G6": [
+      {
+        "id": "g6_seed_library",
+        "title": "The Seed Library",
+        "words": 91,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 148,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.989,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "growers"
+        ],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g6_garden_interview",
+        "title": "The Garden Internship Interview",
+        "words": 94,
+        "sentences": 11,
+        "zh_has_cjk": true,
+        "zh_len": 142,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g6_council_meeting",
+        "title": "The Council Meeting",
+        "words": 89,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 131,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0112,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "supporter",
+            "lex_grade": "G7",
+            "meaning_zh": "支持者"
+          }
+        ]
+      },
+      {
+        "id": "g6_robot_arm",
+        "title": "The Robot That Sorted Bottles",
+        "words": 112,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 181,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0268,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "controller",
+            "lex_grade": "G7",
+            "meaning_zh": "控制器；主管"
+          },
+          {
+            "word": "sensor",
+            "lex_grade": "G7",
+            "meaning_zh": "传感器"
+          },
+          {
+            "word": "technology",
+            "lex_grade": "G7",
+            "meaning_zh": "技术"
+          }
+        ]
+      },
+      {
+        "id": "g6_school_debate",
+        "title": "The School Debate",
+        "words": 108,
+        "sentences": 14,
+        "zh_has_cjk": true,
+        "zh_len": 181,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [
+          "aron",
+          "bea",
+          "lin"
+        ],
+        "above_grade_words": []
+      },
+      {
+        "id": "g6_night_train",
+        "title": "The Night Train",
+        "words": 103,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 159,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [
+          "mei"
+        ],
+        "above_grade_words": []
+      },
+      {
+        "id": "g6_debate_school_lights",
+        "title": "Should the Lights Stay On?",
+        "words": 124,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 187,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0168,
+        "unknown_words": [],
+        "proper_names": [
+          "alex",
+          "rina"
+        ],
+        "above_grade_words": [
+          {
+            "word": "sensor",
+            "lex_grade": "G7",
+            "meaning_zh": "传感器"
+          }
+        ]
+      },
+      {
+        "id": "g6_library_of_things",
+        "title": "The Library of Things",
+        "words": 100,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 137,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.99,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "lent"
+        ],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g6_river_cleanup_data",
+        "title": "What the River Cleanup Showed",
+        "words": 92,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 139,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0109,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "footbridge",
+            "lex_grade": "G7",
+            "meaning_zh": "人行桥；步行桥"
+          }
+        ]
+      },
+      {
+        "id": "g6_route_survey",
+        "title": "Who Rides the Morning Bus?",
+        "words": 113,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 178,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0088,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "timetable",
+            "lex_grade": "G7",
+            "meaning_zh": "时间表；课程表"
+          }
+        ]
+      },
+      {
+        "id": "g6_pool_test",
+        "title": "A Year of Water Tests",
+        "words": 109,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 162,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0275,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": [
+          {
+            "word": "clearness",
+            "lex_grade": "G7",
+            "meaning_zh": "清晰；清澈"
+          },
+          {
+            "word": "environmental",
+            "lex_grade": "G7",
+            "meaning_zh": "环境的"
+          },
+          {
+            "word": "inspection",
+            "lex_grade": "G7",
+            "meaning_zh": "检查"
+          }
+        ]
+      }
+    ],
+    "G7": [
+      {
+        "id": "g7_island_energy_plan",
+        "title": "The Island Energy Plan",
+        "words": 167,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 274,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_market_ledger",
+        "title": "The Old Market Ledger",
+        "words": 137,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 212,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9927,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "nineteenth"
+        ],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_letter_to_editor",
+        "title": "A Letter to the Editor",
+        "words": 149,
+        "sentences": 15,
+        "zh_has_cjk": true,
+        "zh_len": 260,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_rain_gauge",
+        "title": "Reading the Rain Gauge",
+        "words": 134,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 204,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_quiet_volunteer",
+        "title": "The Quiet Volunteer",
+        "words": 127,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 197,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [
+          "shen"
+        ],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_weather_diaries",
+        "title": "The Old Weather Diaries",
+        "words": 158,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 218,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_greeting_map",
+        "title": "A Map of Greetings",
+        "words": 134,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 209,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9925,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "recordings"
+        ],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_clock_tower_debate",
+        "title": "The Clock Tower Debate",
+        "words": 115,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 166,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_night_train_letter",
+        "title": "The Night Train Letter",
+        "words": 112,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 153,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_ai_tutor_debate",
+        "title": "Should a Machine Mark My Essay?",
+        "words": 138,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 243,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [
+          "ai"
+        ],
+        "above_grade_words": []
+      },
+      {
+        "id": "g7_weekly_gazette",
+        "title": "What Goes on the Front Page?",
+        "words": 135,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 203,
+        "questions": 4,
+        "questions_with_answer": 4,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [],
+        "proper_names": [],
+        "above_grade_words": []
+      }
+    ]
+  },
+  "notes": "词表匹配使用精确词形 + 规则词形还原候选；专有名词单列；每篇 above_grade_words 为预教清单，仅作难度提示，不是外部分级结论。",
+  "passed": true
+}
