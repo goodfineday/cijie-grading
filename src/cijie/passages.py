@@ -16,6 +16,7 @@ from .passages_v164 import EXTRA_TEXTS, PASSAGE_ZH
 from .passages_v165 import EXTRA_TEXTS_V165
 from .passages_v166 import EXTRA_TEXTS_V166
 from .passages_v167 import EXTRA_TEXTS_V167
+from .passages_v168 import EXTRA_TEXTS_V168
 from .text_profile import load_lexicon_rows
 
 FRAMEWORK = "CGM-PASSAGES-1.0"
@@ -382,6 +383,9 @@ TEXTS.extend(EXTRA_TEXTS_V166)
 
 # v1.67：每学段再加 2 篇原创文本，共 77 篇（G1–G7 每学段 11 篇）；覆盖科技、环境、媒体与公民议题。
 TEXTS.extend(EXTRA_TEXTS_V167)
+
+# v1.68：每学段再加 2 篇原创文本，共 91 篇（G1–G7 每学段 13 篇）；强化低学段控词与高学段议题深度。
+TEXTS.extend(EXTRA_TEXTS_V168)
 
 
 def _word_stats(text: str, lexicon_rows: Sequence[Dict[str, str]]) -> Dict[str, Any]:

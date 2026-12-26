@@ -1,0 +1,145 @@
+{
+  "version": "1.68.0",
+  "framework": "CiJie-Validity-Stress-v1.68",
+  "data_origin": "synthetic_demo",
+  "synthetic": true,
+  "human_data": false,
+  "real_evidence": false,
+  "disclaimer": "全部作答为 AI 模拟（synthetic_demo），仅用于工具链压力测试与教学演示；不得作为真实效度、公平性或教学增益证据。",
+  "design": {
+    "seed": 20261268,
+    "n_persons": 1000,
+    "n_items": 120,
+    "n_responses_planned": 120000,
+    "missing_cells": 1946,
+    "careless_persons": 31,
+    "partial_persons": 56,
+    "groups": {
+      "A": 500,
+      "B": 500
+    },
+    "injected_dif_items": [
+      "annual",
+      "photonic",
+      "construe",
+      "depressed"
+    ],
+    "injected_dif_shift_logit_group_B": 1.0,
+    "generative_model": "theta~N(0,1); b=clip(1.6*z(CJI)+N(0,0.15^2),±2.4); a=exp(N(-0.05,0.28^2)) clipped [0.55,2.2]; 2PL + 4 DIF items + 3% careless + 5% partial missing"
+  },
+  "reliability": {
+    "cronbach_alpha_complete_cases": 0.94,
+    "split_half": {
+      "odd_even_spearman": 0.8889,
+      "spearman_brown": 0.9412
+    },
+    "complete_respondents": 944
+  },
+  "irt_2pl": {
+    "converged": true,
+    "iterations": 30,
+    "n_quad": 9,
+    "discrimination_summary": {
+      "mean": 1.1017,
+      "min": 0.5327,
+      "max": 1.8984
+    },
+    "recovery": {
+      "difficulty_pearson": 0.9925,
+      "difficulty_spearman": 0.9929,
+      "difficulty_rmse": 0.2365,
+      "discrimination_pearson": 0.9081,
+      "discrimination_spearman": 0.8957,
+      "discrimination_rmse": 0.1628,
+      "cji_vs_estimated_difficulty_spearman": 0.9889,
+      "note": "恢复度仅针对模拟真值；不代表真实学生样本上的参数精度。"
+    },
+    "mean_item_outfit": 0.9593,
+    "mean_item_infit": 0.9897,
+    "misfit_items_count": 0,
+    "misfit_items": [],
+    "test_information": [
+      {
+        "theta": -2.0,
+        "information": 15.9365,
+        "se": 0.2505
+      },
+      {
+        "theta": -1.0,
+        "information": 23.5488,
+        "se": 0.2061
+      },
+      {
+        "theta": 0.0,
+        "information": 26.3701,
+        "se": 0.1947
+      },
+      {
+        "theta": 1.0,
+        "information": 22.3109,
+        "se": 0.2117
+      },
+      {
+        "theta": 2.0,
+        "information": 15.1896,
+        "se": 0.2566
+      }
+    ],
+    "marginal_reliability": {
+      "marginal_reliability": 0.9607,
+      "expected_posterior_var": 0.0393
+    },
+    "person_outfit": {
+      "normal_mean": 0.9049,
+      "careless_mean": 2.6328,
+      "note": "仅用于展示人拟合对随机作答的敏感性；不是真人数据结论。"
+    }
+  },
+  "dif": {
+    "method": "Mantel-Haenszel + CMH chi-square (total-score deciles, 0.5 continuity for zero cells)",
+    "flagged_count": 4,
+    "flagged_items": [
+      "annual",
+      "construe",
+      "depressed",
+      "photonic"
+    ],
+    "injected_items": [
+      "annual",
+      "construe",
+      "depressed",
+      "photonic"
+    ],
+    "true_positive_count": 4,
+    "false_positive_count": 0,
+    "null_data_false_flag_rate_per_item": 0.0213,
+    "null_reps": 20,
+    "null_design": {
+      "n_persons": 300,
+      "n_items": 40,
+      "no_dif": true
+    },
+    "note": "注入效应检出与零 DIF 误报率仅反映模拟条件下 MH-DIF 管线行为；不是真人群体公平性证据。"
+  },
+  "calibration_gate_demo": {
+    "eligible": false,
+    "reasons": [
+      "data_origin_not_real",
+      "ethics_not_approved",
+      "guardian_consent_missing",
+      "human_review_missing",
+      "analysis_not_pre_registered"
+    ],
+    "requirements": {
+      "data_origin": "real/human/field",
+      "min_participants": 300,
+      "min_items": 40,
+      "ethics_approved": true,
+      "guardian_consent": true,
+      "human_review": true,
+      "pre_registered": true
+    },
+    "note": "该护栏仅用于防止模拟数据或未授权数据被误用于正式阈值/权重校准；不替代伦理审查与法律意见。"
+  },
+  "runtime_seconds": 25.3
+}

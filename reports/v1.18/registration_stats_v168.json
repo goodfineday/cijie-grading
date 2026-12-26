@@ -1,0 +1,43 @@
+{
+  "version": "1.68.0",
+  "generated_for": "software_copyright_and_work_registration_draft",
+  "submitted": false,
+  "note": "仅用于登记草稿引用；所有登记/申请均未提交。源程序页数按每页50行估算，正式提交以中国版权保护中心要求与代理机构核对为准。",
+  "source_code": {
+    "files": 220,
+    "total_lines": 45700,
+    "non_blank_lines": 43121,
+    "estimated_pages_at_50_lines": 914,
+    "submission_note": "一般提交前、后各连续30页（不足60页提交全部），页眉标注软件名称与版本号。"
+  },
+  "scripts": {
+    "files": 233,
+    "total_lines": 38256,
+    "non_blank_lines": 34057
+  },
+  "tests": {
+    "files": 67,
+    "total_lines": 8886,
+    "non_blank_lines": 7660
+  },
+  "docs": {
+    "markdown_files": 188,
+    "total_lines": 12173
+  },
+  "data_assets": {
+    "lexicon_rows": 15753,
+    "core_content_rows": 15753,
+    "usage_rows": 2581,
+    "senses_phrases_rows": 3295,
+    "word_topics_rows": 9166,
+    "passages": 91,
+    "semantic_gold_rows": 80
+  },
+  "registration_fields_pending": [
+    "著作权人姓名/身份证号/地址/主体（不在仓库保存）",
+    "首次发表日期与发表证明",
+    "作品登记拆分方案与是否剔除第三方 IPA 字段",
+    "商标类别与近似检索结果",
+    "时间戳/公证机构与律师意见"
+  ]
+}

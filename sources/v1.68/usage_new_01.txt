@@ -1,0 +1,54 @@
+pack|verb|pack for a trip|为旅行打包|pack 作动词表示“收拾行李”，常用 pack for a trip；作名词指“一包、一盒”，如 a pack of cards。注意 pack 与 packet 都可指包装，packet 更常指小袋。|neutral|We packed for the trip the night before we left.|出发前一晚，我们为旅行收拾好了行李。
+dim|adj|a dim light|昏暗的灯光|dim 表示光线“昏暗的”或记忆“模糊的”，常修饰 light、room、memory；副词为 dimly。不要用 dark 代替 dim 来描述“模糊的记忆”。|neutral|A dim light shone from the kitchen window.|厨房窗户透出昏暗的灯光。
+shade|noun|in the shade of|在……的阴凉处|shade 指“阴凉处”，是不可数名词，常用 in the shade；shadow 指具体的“影子”，是可数名词。表示“在树荫下”用 in the shade of a tree。|neutral|We sat in the shade of the old tree to read.|我们坐在老树的阴凉处看书。
+destroy|verb|destroy a building|摧毁一栋建筑|destroy 是及物动词，强调彻底毁坏；damage 指部分损坏，break 指打碎。名词为 destruction，形容词为 destructive。|neutral|The heavy storm destroyed several empty sheds near the river.|猛烈的暴风雨摧毁了河边几间空棚屋。
+rescue|verb|rescue a child from|从……救出一名儿童|rescue 是及物动词，常用 rescue sb/sth from sth；作名词时指“营救行动”，如 a rescue team。不要与 save 混用：rescue 多指从危险中救出。|neutral|Two volunteers rescued a small dog from the flooded field.|两名志愿者从被淹的田里救出一只小狗。
+burn|verb|burn a candle|点燃蜡烛|burn 可作及物动词“烧、点燃”，也可作不及物动词“燃烧”；过去式/过去分词为 burned 或 burnt。表示“烧伤自己”用 burn oneself。|neutral|The children burned a candle during the evening story time.|晚间故事时间，孩子们点了一支蜡烛。
+candle|noun|light a candle|点燃蜡烛|candle 是可数名词；表示“点蜡烛”用 light a candle，表示“吹灭蜡烛”用 blow out a candle。注意 candle 与 candy（糖果）拼写相近。|neutral|She lit a candle when the lights went out.|灯灭时，她点了一支蜡烛。
+decide|verb|decide to do|决定做某事|decide 后接 to do，不接 doing；表示“决定某事”用 decide on sth。名词为 decision，常用 make a decision。注意不能说 decide doing。|neutral|We decided to walk to school when the bus was late.|公交车晚点时，我们决定步行去学校。
+career|noun|start a career in|开始在……领域工作|career 指“职业生涯、事业”，是可数名词；表示“在某一领域工作”用 a career in sth。不要与 college（大学）或 carrier（搬运者）混淆。|neutral|She hopes to start a career in science after college.|她希望大学毕业后在科学领域开启职业生涯。
+holiday|noun|go on holiday|去度假|holiday 是可数名词；表示“去度假”用 go on holiday，表示“在度假”用 be on holiday。美式英语常用 vacation。|neutral|Our family went on holiday to a small island.|我们全家去一座小岛度假。
+crazy|adj|be crazy about|对……着迷|crazy 表示“疯狂的、着迷的”，常用 be crazy about sth/sb；表示“对……生气”用 be crazy with worry 等。注意 crazy 后不接 to do 表示“非常想做”。|neutral|My young cousin is crazy about model trains.|我的小表弟对模型火车着了迷。
+pot|noun|a pot of soup|一锅汤|pot 是可数名词，指“锅、罐”；表示“一锅/一罐……”用 a pot of sth。注意 pot 与 pan（平底锅）不同。|neutral|Grandma cooked a pot of soup for the whole family.|奶奶为全家煮了一锅汤。
+sheet|noun|a sheet of paper|一张纸|sheet 表示“一张（纸）、一块（布）”，常用 a sheet of paper；表示“床单”也用 sheet。注意 sheet 是量词，不是“片”的复数形式。|neutral|Each student received a sheet of paper for the drawing task.|每个学生都领到一张纸来完成绘画任务。
+staff|noun|school staff|学校教职工|staff 是集合名词，通常用单数形式，表示“全体工作人员”；表示“一名工作人员”用 a member of staff，不说 a staff。|neutral|The school staff met to plan the science fair.|学校教职工开会筹划科学展。
+variety|noun|a variety of|各种各样的|variety 表示“多样性”时不可数，表示“种类”时可数；常用 a variety of + 复数名词，谓语动词用复数。注意不要与 vary（变化）混淆。|neutral|The garden grows a variety of vegetables for the school kitchen.|菜园为学校厨房种植各种各样的蔬菜。
+ability|noun|the ability to do|做……的能力|ability 表示“能力”，常用 the ability to do sth；复数 abilities 表示“多种能力”。注意 ability 后接 to do，不接 doing。|neutral|Reading every day improves the ability to understand long texts.|每天阅读能提高理解长文章的能力。
+refuse|verb|refuse to do|拒绝做某事|refuse 后接 to do，不接 doing；表示“拒绝某物”可用 refuse sth。注意 refuse 不是“拒绝某人进入”的唯一说法，后者常用 turn away。|neutral|The boy refused to give up even after three failures.|即使失败了三次，男孩也拒绝放弃。
+steam|noun|hot steam|热气|steam 指水蒸气，通常不可数；作动词表示“蒸”。注意 steam 与 stream（小溪、水流）拼写相近。|neutral|Hot steam rose from the pot on the stove.|锅里的热气从炉子上冒出来。
+sunset|noun|watch the sunset|看日落|sunset 是可数名词，常用 watch the sunset；对应“日出”是 sunrise。表示“在日落时”用 at sunset。|neutral|We watched the sunset from the top of the hill.|我们在山顶看日落。
+tear|noun|in tears|流着泪|tear 作名词“眼泪”时常用复数 tears，常用 in tears 表示“流着泪”；作动词“撕”时读 /ter/，过去式为 tore。|neutral|The little girl was in tears when her kite flew away.|风筝飞走时，小女孩流着泪。
+voyage|noun|a long voyage|漫长的航行|voyage 指长途海上航行或航天旅行，是可数名词；journey 指一般旅行，trip 指短途出行。|neutral|The old sailor described a long voyage across the Pacific.|老水手讲述了一次横跨太平洋的漫长航行。
+grateful|adj|be grateful to sb for|因……感激某人|grateful 表示“感激的”，常用 be grateful to sb for sth；名词为 gratitude。注意 grateful 后接 to 人、for 事。|neutral|We are grateful to the volunteers for cleaning the park.|我们感激志愿者清理了公园。
+visible|adj|clearly visible|清晰可见的|visible 表示“看得见的”，常与 clearly、barely 连用；名词为 visibility。注意 visible 与 visual（视觉的）不同。|neutral|The new sign is clearly visible from the school gate.|从校门口可以清楚地看到新指示牌。
+generous|adj|be generous with|对……大方|generous 表示“慷慨的、大方的”，常用 be generous with sth 或 be generous to sb；名词为 generosity。|neutral|The neighbors were generous with their time during the book sale.|图书义卖期间，邻居们慷慨地付出时间。
+emotion|noun|show emotion|流露情感|emotion 是可数或不可数名词，指“情感”；形容词为 emotional。注意 emotion 与 feeling 都可译“感情”，emotion 更强调强烈情绪。|neutral|The film moved many students and showed real emotion.|这部电影打动了许多学生，流露出真挚的情感。
+event|noun|a school event|学校活动|event 是可数名词，指“事件、活动”；表示“参加活动”用 take part in an event，不用 join an event。注意 event 与 even（甚至）拼写相近。|neutral|Sports day is the biggest event of our school year.|运动日是我们学年最大的活动。
+file|noun|keep a file|保存档案|file 是可数名词，指“文件、档案”；表示“把……归档”用 file sth away。注意 file 与 fill（填满）发音相近。|neutral|The teacher keeps a file of our writing in the office.|老师在我们的办公室保存着我们的写作档案。
+magic|noun|like magic|像魔法一样|magic 表示“魔法”时不可数；作形容词表示“有魔力的”，如 a magic show。注意 magic 与 magical 都可作形容词，magical 更常表示“奇妙的”。|neutral|The paper flowers opened like magic in the warm water.|纸花在温水中像魔法一样绽放。
+obey|verb|obey the rules|遵守规则|obey 是及物动词，表示“服从、遵守”，常用 obey the rules/law；名词为 obedience。注意 obey 后直接接宾语，不加 to。|neutral|Every player must obey the rules of the game.|每位选手都必须遵守比赛规则。
+sacrifice|noun|make a sacrifice|做出牺牲|sacrifice 作名词表示“牺牲”时可数，常用 make a sacrifice；作动词表示“牺牲”时常用 sacrifice sth for sth。|neutral|The young teacher made a sacrifice to help the village school.|这位年轻教师为了帮助乡村学校做出了牺牲。
+stable|adj|remain stable|保持稳定|stable 表示“稳定的”，常与 remain、keep 连用；名词为 stability。注意 stable 与 table（桌子）拼写相近。|neutral|The bridge remained stable after the heavy rain.|大雨过后，桥依然稳固。
+pack|noun|a pack of cards|一副牌|pack 作名词可指“一包、一盒、一副”，常用 a pack of cards；作动词表示“打包”。注意 a pack of 后接复数名词。|neutral|We played a card game with a new pack of cards.|我们用一副新牌玩纸牌游戏。
+careful|adj|be careful with|小心对待|careful 表示“小心的”，常用 be careful with sth 或 be careful to do；副词为 carefully。注意 be careful 后接 about 时多指“对……谨慎”。|neutral|Be careful with the glass bottles on the top shelf.|小心对待顶层架子上的玻璃瓶。
+forgive|verb|forgive sb for|原谅某人某事|forgive 是及物动词，常用 forgive sb for sth；过去式为 forgave，过去分词为 forgiven。名词为 forgiveness。|neutral|The teacher will forgive the boy for breaking the model bridge.|老师原谅了男孩打破模型桥的事。
+measure|verb|measure the length|测量长度|measure 是及物动词，表示“测量”；表示“采取措施”用 take measures。注意 measure 作名词可指“措施”，常以复数出现。|neutral|The students measured the length of the classroom with a tape.|学生们用卷尺测量教室的长度。
+offer|verb|offer to do|主动提出做|offer 后接 to do 表示“主动提出做某事”；offer sb sth 或 offer sth to sb 表示“给某人提供某物”。注意 offer 不接 doing。|neutral|The monitor offered to carry the books for the new student.|班长主动提出帮新同学搬书。
+praise|verb|praise sb for|因……表扬某人|praise 是及物动词，常用 praise sb for sth；作名词表示“赞扬”时不可数。注意 praise 后不接 to do。|neutral|The coach praised the team for their careful preparation.|教练表扬了队伍周密的准备。
+respect|verb|respect others|尊重他人|respect 是及物动词，表示“尊重”；作名词表示“尊重”时不可数，常用 show respect for。注意 respect 后不接 to。|neutral|We should respect the habits of people from other places.|我们应该尊重来自其他地方的人的习惯。
+satisfy|verb|satisfy one's need|满足某人的需要|satisfy 是及物动词，表示“使满意、满足”；形容词为 satisfied（感到满意的）和 satisfying（令人满意的）。|neutral|The new library will satisfy the reading needs of the town.|新图书馆将满足全镇的阅读需求。
+schedule|noun|on schedule|按时|schedule 是可数名词，表示“时间表、日程”；表示“按时”用 on schedule，表示“提前”用 ahead of schedule。注意美式发音重音在首音节。|neutral|The train arrived on schedule despite the heavy snow.|尽管下大雪，火车仍按时到达。
+scream|verb|scream for help|尖叫求救|scream 可作动词或名词，表示“尖叫”；表示“尖叫求救”用 scream for help。注意 scream 与 screen（屏幕）拼写相近。|neutral|The child screamed for help when his kite got caught in the tree.|风筝挂到树上时，孩子尖叫求救。
+seldom|adv|seldom go|很少去|seldom 是频度副词，表示“很少”，本身含否定意义；用在句首时句子要部分倒装，如 Seldom do we see snow here。|neutral|We seldom see snow in this warm southern town.|在这个温暖的南方小镇，我们很少见到雪。
+separate|verb|separate A from B|把A与B分开|separate 作动词读 /ˈsepəreɪt/，常用 separate A from B；作形容词读 /ˈseprət/，表示“分开的”。注意 separate 与 divide 都可表示分开，separate 强调分离。|neutral|The teacher separated the mixed seeds from the small stones.|老师把混在一起的种子和小石子分开。
+shame|noun|what a shame|真可惜|shame 表示“羞愧”时不可数；表示“可惜的事”常用 What a shame! 或 It is a shame that...。注意 shame 与 shy（害羞的）不同。|neutral|What a shame that the outdoor concert was cancelled.|户外音乐会被取消，真可惜。
+signal|noun|a signal to|……的信号|signal 是可数名词，表示“信号、手势”；表示“给某人发信号”用 give a signal to sb 或 signal to sb。|neutral|The referee gave a signal to start the race.|裁判发出开始比赛的信号。
+spread|verb|spread the news|传播消息|spread 的过去式和过去分词仍是 spread，不加 -ed；表示“传播消息”用 spread the news。注意 spread 与 spread out 都可表示展开。|neutral|The students spread the news about the book sale around the town.|学生们在镇上传播图书义卖的消息。
+steal|verb|steal sth from|从……偷某物|steal 的过去式为 stole，过去分词为 stolen；常用 steal sth from sb。注意 steal 后接“被偷的东西”，不接“被偷的人”；“偷某人东西”用 steal sth from sb。|neutral|It is wrong to steal a bicycle from the school rack.|昨晚有人从学校车棚偷走了一辆自行车。
+struggle|verb|struggle to do|努力做某事|struggle 表示“挣扎、努力”，常用 struggle to do 或 struggle with sth；作名词表示“斗争、挣扎”。|neutral|The small team struggled to finish the bridge model on time.|这个小组努力按时完成桥梁模型。
+suffer|verb|suffer from|遭受；患……病|suffer 表示“遭受”时常用 suffer from sth；表示“遭受损失”用 suffer a loss，不加 from。注意 suffer 不用于被动语态。|neutral|Many plants suffer from a lack of water in the dry summer.|干旱的夏天，许多植物因缺水而受损。
+suggest|verb|suggest doing|建议做某事|suggest 后接 doing 或 that 从句（从句谓语用 should do 或动词原形），不接 to do；名词为 suggestion。注意不能说 suggest sb to do。|neutral|Our teacher suggested planting more trees along the road.|老师建议沿路多植树。
+survive|verb|survive the storm|在暴风雨中幸存|survive 可作及物动词，直接接“灾难、事故”，如 survive the storm；也可作不及物动词，表示“活下来”。名词为 survival。|neutral|The young trees survived the storm with only a few broken branches.|小树们在暴风雨中活了下来，只断了几根枝条。
+waste|verb|waste time doing|浪费时间做某事|waste 常用 waste time/money on sth 或 waste time doing sth；作形容词表示“废弃的”。注意 waste 与 waist（腰）发音相同。|neutral|Do not waste time waiting for the rain to stop.|别浪费时间等雨停。
+whisper|verb|whisper to sb|对某人低语|whisper 可作动词或名词，表示“低声说”；常用 whisper to sb 或 whisper in one's ear。注意 whisper 与 whistle（吹口哨）拼写相近。|neutral|She whispered the answer to her partner during the quiz.|测验时她低声把答案告诉同伴。
+warn|verb|warn sb of|警告某人……|warn 常用 warn sb of/about sth 或 warn sb not to do sth；名词为 warning。注意 warn 后不接 that 从句时也可用 warn sb that...。|neutral|The notice warned visitors of the wet floor near the door.|告示提醒访客注意门边的湿地。

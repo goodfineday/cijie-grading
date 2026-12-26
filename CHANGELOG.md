@@ -2,6 +2,21 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.68.0] — 2026-12-26
+
+### 用法 2,581 条 · 短文 91 篇 · 500 条扩展 AI 模拟审校 · 1,000×120 效度压力测试 · 真人试点/伦理/校准护栏 · v1.68 合规材料
+
+- **用法层扩容**：新增 `sources/v1.68/usage_new_01.txt`（54 条）与 `scripts/export_usage_v168.py`；合并去重后 **2,581 条 / 2,337 词**（G1 215 / G2 289 / G3 1,033 / G4 306 / G5 346 / G6 302 / G7 90）；top2000/3000/5000 覆盖 **93.55% / 73.87% / 46.28%**；净增 46 条、34 词。
+- **分级短文扩至 91 篇**：新增 `src/cijie/passages_v168.py`（14 篇，G1–G7 各 2 篇，每学段 13 篇）；`passage_quality_v168.json` 通过，91 篇 7,843 词，可识别率 99.58%，0 warning / 0 problem。
+- **义项/短语不硬凑**：0 新增，保持 3,295 条（1,452 义项 + 1,843 短语）。
+- **500 条分层 AI 模拟规则审校**：`scripts/ai_human_sim_review_v168.py`；core 147 / usage 140 / sense 61 / phrase 61 / passage 91；均分 4.9825、pass≥4 100%、below4 0、精确一致率 98.8%；`synthetic=true / human_review=false`。
+- **1,000×120 效度压力测试**：新增 `src/cijie/psychometrics_v168.py`（项目/测验信息、边际信度、item/person fit、2PL 诊断、校准准入）；`scripts/validity_stress_v168.py`；2PL 收敛、α=0.94、边际信度 0.9607、难度恢复 ρ=0.9929、区分度恢复 ρ=0.8957、DIF 注入 4/4、非注入误报 0、`calibration_gate=false`；全部 `synthetic_demo`。
+- **真人试点与治理材料**：`docs/PILOT_PROTOCOL_v1.68.md`、`docs/CALIBRATION_POLICY_v1.68.md`、`docs/HUMAN_REVIEW_KIT_v1.68.md`、`docs/legal/PILOT_CONSENT_TEMPLATES_v1.68.md`；空白工作表 500 行；`scripts/make_human_review_kit_v168.py`、`scripts/analyze_human_review_v168.py`。
+- **审计与留痕**：`quality_audit_v168.json` 通过（核心 15,753 + 用法 2,581 + 义项短语 3,295；0 失败、0 重复）；`content_quality_v168.json`；`content_review_ledger_v168.tsv` **21,720 条** `pass_rubric`（`synthetic=true / human_review=false`）；`holdout_eval_v168.json` 短板仍为 `junior_core` 65.0%。
+- **v1.68 法律与合规材料**：`docs/COMPLIANCE_AND_CONTENT_v1.68.md`、`PROVENANCE_v1.68.md`、`docs/legal/IP_COMPLIANCE_PACK_v1.68.md`、`AI_ASSISTANCE_AND_AUTHORSHIP_RECORD_v1.68.md`、`REGISTRATION_MATERIALS_v1.68.md`、`LAWYER_REVIEW_BRIEF_v1.68.md`、`registration_stats_v168.json`、`ip_asset_manifest_v168`；全部未提交/未生效。
+- **工程与构建**：版本号、pyproject、CITATION、.zenodo 统一 1.68.0；`dist_data/cijie-1.68.0/`（31,100 行，with_usage 19,302）；`scripts/rebuild_v168.py`、`tests/test_v68.py`；wheel/sdist/资产包见发布报告。
+- **诚实边界**：无真实学生数据、无真人双评、无伦理批准/律师意见/登记；模拟数据不得冒充真人，也不得进入正式校准；IPA 按用户决定暂不作完全自有版权阻塞项；不宣称绝对零法律风险。
+
 ## [1.67.0] — 2026-12-26
 
 ### 高频用法 92% · 义项短语 3,295 · 短文 77 篇 · 话题精度补标 · 2PL/信度/DIF 效度管线 · 登记材料准备包

@@ -1,0 +1,52 @@
+{
+  "version": "1.68.0",
+  "kind": "rule_based_ai_simulated_expanded_review",
+  "synthetic": true,
+  "human_review": false,
+  "reviewer_type": "rule_based_ai_simulated_proxy_dual",
+  "sample_size": 500,
+  "by_type": {
+    "core": {
+      "n": 147,
+      "mean_overall": 4.9881,
+      "pass_rate_ge4": 1.0
+    },
+    "usage": {
+      "n": 140,
+      "mean_overall": 4.9946,
+      "pass_rate_ge4": 1.0
+    },
+    "sense": {
+      "n": 61,
+      "mean_overall": 4.9836,
+      "pass_rate_ge4": 1.0
+    },
+    "phrase": {
+      "n": 61,
+      "mean_overall": 5.0,
+      "pass_rate_ge4": 1.0
+    },
+    "passage": {
+      "n": 91,
+      "mean_overall": 4.9423,
+      "pass_rate_ge4": 1.0
+    }
+  },
+  "overall_mean": 4.9825,
+  "pass_rate_ge4": 1.0,
+  "below_4_count": 0,
+  "all_5_rate": 0.94,
+  "consensus_lt5_by_dimension": {
+    "accuracy_1_5": 0,
+    "naturalness_1_5": 0,
+    "age_fit_1_5": 24,
+    "translation_1_5": 6
+  },
+  "exact_cell_agreement": 0.988,
+  "cells": 2000,
+  "pabak_accuracy_binary": 1.0,
+  "weighted_kappa_accuracy": 1.0,
+  "flagged_examples": [],
+  "interpretation": "规则代理只覆盖可机检维度（目标词出现、译文存在与长度比例、标点、句长、模板开头、短文题量与超学段词比例），不能替代真人语义/教学适龄性审校；below_4 条目应优先进入真人复核队列。",
+  "note": "本报告为 AI 模拟规则审校，synthetic=true / human_review=false；不得作为真人双评或全库错误率证据。"
+}

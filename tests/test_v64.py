@@ -24,8 +24,8 @@ def _rows(path: Path):
 
 class TestV164Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.67.0")
-        self.assertIn('version = "1.67.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.68.0")
+        self.assertIn('version = "1.68.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
 
     def test_core_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -45,13 +45,13 @@ class TestV164Data(unittest.TestCase):
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 2535)
+        self.assertEqual(len(usage), 2581)
         self.assertEqual(len(usage), len(USAGE_NOTES))
-        self.assertEqual(len({r["word"].lower() for r in usage}), 2303)
-        self.assertEqual(len(USAGE_BY_WORD), 2303)
+        self.assertEqual(len({r["word"].lower() for r in usage}), 2337)
+        self.assertEqual(len(USAGE_BY_WORD), 2337)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 2535)
-        self.assertEqual(len({r["example_original"] for r in usage}), 2535)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 2581)
+        self.assertEqual(len({r["example_original"] for r in usage}), 2581)
         self.assertEqual((ROOT / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"),
                          (ROOT / "src" / "cijie" / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"))
         cq = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v164.json").read_text(encoding="utf-8"))
@@ -69,15 +69,15 @@ class TestV164Data(unittest.TestCase):
         self.assertIsInstance(topics_for_word("apple"), list)
 
     def test_passages(self):
-        self.assertEqual(len(TEXTS), 77)
-        self.assertEqual(Counter(t["grade_band"] for t in TEXTS), {f"G{i}": 11 for i in range(1, 8)})
+        self.assertEqual(len(TEXTS), 91)
+        self.assertEqual(Counter(t["grade_band"] for t in TEXTS), {f"G{i}": 13 for i in range(1, 8)})
         self.assertEqual(len(PASSAGE_ZH), 18)
-        self.assertEqual(sum(1 for t in TEXTS if t.get("grade_band") == "G1" and t.get("zh")), 11)
+        self.assertEqual(sum(1 for t in TEXTS if t.get("grade_band") == "G1" and t.get("zh")), 13)
         self.assertTrue(all(t.get("zh") for t in TEXTS))
         self.assertTrue(all(t.get("questions") for t in TEXTS))
         with tempfile.TemporaryDirectory() as td:
             res = build_passages(td, ROOT / "data" / "cijie_lexicon.tsv", grade_band="G1")
-            self.assertEqual(res["n_texts"], 11)
+            self.assertEqual(res["n_texts"], 13)
             manifest = json.loads((Path(td) / "manifest.json").read_text(encoding="utf-8")) if (Path(td) / "manifest.json").exists() else res
             self.assertIn("items", manifest if "items" in manifest else res)
 
