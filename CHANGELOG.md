@@ -2,6 +2,22 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.69.0] — 2026-12-26
+
+### 用法 2,645 条 · 话题 9,314 行 · CAT 自适应原型 · 学习增益模拟 · 预教清单/复核队列 · AI 模拟专家评审 · v1.69 法律治理材料
+
+- **用法层扩容**：新增 `sources/v1.69/usage_new_01.txt`（64 条原创用法，G4–G7 各 16 条）与 `scripts/export_usage_v169.py`；合并 v1.64–v1.69 全部批次后 **2,645 条 / 2,401 词**（G1 215 / G2 289 / G3 1,033 / G4 322 / G5 362 / G6 318 / G7 106）；top2000/3000/5000 覆盖 **94.20% / 75.43% / 47.56%**；修正 `neighbourhood` 重复中文译文与繁体「兩万」。
+- **核心内容定点修复 11 条**：新增 `src/cijie/content_overrides_v169.py` 并接入 `core_content.py`，修复 `batik` 英文 She→中文「他」的人称错误；改写 10 条 “The museum displays …” 模板化开头；模板化开头占比 6.10%→6.04%，该开头 31→21 次；重新导出 15,753 条核心与 3,295 条义项/短语，译文全覆盖。
+- **话题索引扩容**：新增 `src/cijie/curriculum_topics_v169.py`（104 个精选高频/学科/生活词 + 极窄 `-ics/-metry` 规则，仅补空），接入 `scripts/build_topic_index_v140.py`；结果 **9,314 行 / 8,848 词（56.17%）**（v1.68 为 9,166 / 8,744 / 55.51%）。
+- **短文预教清单**：新增 `scripts/export_passage_preteach_v169.py`，为 91 篇短文输出超学段词预教清单 **263 行**；G1–G7 篇均 7.23 / 5.92 / 2.38 / 2.62 / 1.15 / 0.92 / 0；明确仅为教师课前提示，不是官方分级。
+- **复核优先队列**：新增 `scripts/remediation_queue_v169.py` → `content_remediation_queue_v169.tsv/.json`；标记 1,181 行，导出前 300 条（high 5 / medium 447 / low 729），覆盖模板化开头、译文比例极端与标点巡检。
+- **CAT 自适应原型**：新增 `src/cijie/cat_v169.py`（EAP、先验数值积分、最大 Fisher 选题、SE 停时、按人数比例曝光上限 25%）与 `scripts/cat_eval_v169.py`；600 名模拟受测者 × 120 道模拟 2PL 题：CAT 平均 **18.185 题**、RMSE **0.3457**、平均 SE 0.3392、经验信度 0.8789、95% CI 覆盖 0.9467；固定 20 题 RMSE 0.4067、信度 0.8324；单题最大曝光 25%，使用 103 题；全部 synthetic，`calibration_gate.eligible=false`。
+- **学习增益与真实试点分析接口**：新增 `src/cijie/efficacy_v169.py`（pre/post/delayed、增益差、Cohen's d、bootstrap CI、分学段、保持效应、真实数据 attestation 护栏）与 `scripts/efficacy_sim_v169.py`；240 名模拟学生（120/120）：增益差 **4.2978**（95% CI 2.9301–5.5047，d=0.8104），调整后差 4.4084，延时保持差 **2.7716**（CI 1.3619–4.0864，d=0.5219）；真实队列未 attest 被拒绝（`ok=false`）；`synthetic=true / human_data=false / real_evidence=false`。
+- **审计与留痕**：`quality_audit_v169.json` 通过（core 15,753 + usage 2,645 + senses/phrases 3,295；0 失败、0 重复）；`content_quality_v169.json`；`passage_quality_v169.json` 通过（91 篇，可识别率 99.58%）；`content_review_ledger_v169.tsv` **21,784 条** `pass_rubric`；500 条扩展 AI 模拟审校均分 **4.983**、below4=0、精确一致率 0.9885（`synthetic=true / human_review=false`）；`holdout_eval_v169.json`：primary_core 100%、junior_core 65.0%（52/80）短板未变、senior_core 98.06%。
+- **AI 模拟专家评审与法务治理**：新增 `scripts/ai_expert_panel_v169.py`、`docs/AI_EXPERT_PANEL_REVIEW_v1.69.md`（5 位 AI 模拟专家，综合 3.9/5，阶段 `research_prototype_pre_pilot`，`synthetic=true / human_review=false`）；新增 `docs/legal/AI_SIMULATED_COUNSEL_MEMO_v1.69.md`、`DPIA_AND_DATA_GOVERNANCE_v1.69.md`、`CHAIN_OF_TITLE_AND_EVIDENCE_v1.69.md`、`TRADEMARK_AND_CLAIMS_SCREENING_v1.69.md` 及 v1.69 登记/同意/律师简报/IP 包/AI 作者记录。
+- **工程、文档与构建**：版本号、`pyproject.toml`、`CITATION.cff`、`.zenodo.json`、`NOTICE` 统一 **1.69.0**；`docs/UPGRADE_NOTES_v1.69.md`、`CONTENT_QUALITY_v1.69.md`、`PROVENANCE_v1.69.md`、`COMPLIANCE_AND_CONTENT_v1.69.md`、`HUMAN_REVIEW_KIT_v1.69.md`、`PILOT_PROTOCOL_v1.69.md`、`CALIBRATION_POLICY_v1.69.md`、`CONTENT_REVIEW_TRAIL_v1.69.md`、`PROJECT_HEALTH_v1.69.md`、`RELEASE_REPORT_v1.69.0.md`；`scripts/project_health_v169.py`、`doc_consistency_v169.py`、`rebuild_v169.py`、`build_ip_manifest_v169.py`；`tests/test_v69.py`；数据契约与学习包重建至 `dist_data/cijie-1.69.0/`（31,100 行，with_usage 19,656）。
+- **诚实边界**：仍无真实学生数据、无真人双评、无伦理批准/预注册/律师意见/软著/商标/DOI；CAT、增益、审校、专家评审全部为 AI 模拟/合成数据（`synthetic=true / human_review=false`），`calibration_gate=false`；IPA 按用户决定暂不作完全自有版权阻塞项；不宣称绝对零法律风险。
+
 ## [1.68.0] — 2026-12-26
 
 ### 用法 2,581 条 · 短文 91 篇 · 500 条扩展 AI 模拟审校 · 1,000×120 效度压力测试 · 真人试点/伦理/校准护栏 · v1.68 合规材料

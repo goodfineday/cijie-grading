@@ -1,0 +1,3417 @@
+{
+  "version": "1.69.0",
+  "kind": "passage_preteach_pack",
+  "synthetic": true,
+  "human_review": false,
+  "note": "超学段词来自本项目自有词库学段标签，仅作教师课前预教提示，不是官方分级或外部效度结论。",
+  "passages": 91,
+  "tsv_rows": 263,
+  "by_band": {
+    "G1": {
+      "passages": 13,
+      "mean_preteach_types": 7.23,
+      "max_preteach_types": 13,
+      "unique_preteach_words": 72,
+      "top_words": [
+        [
+          "cup",
+          6
+        ],
+        [
+          "let",
+          5
+        ],
+        [
+          "block",
+          4
+        ],
+        [
+          "bean",
+          3
+        ],
+        [
+          "little",
+          3
+        ],
+        [
+          "picture",
+          3
+        ],
+        [
+          "sit",
+          3
+        ],
+        [
+          "boot",
+          3
+        ],
+        [
+          "splash",
+          3
+        ],
+        [
+          "ivy",
+          3
+        ],
+        [
+          "line",
+          3
+        ],
+        [
+          "share",
+          3
+        ]
+      ]
+    },
+    "G2": {
+      "passages": 13,
+      "mean_preteach_types": 5.92,
+      "max_preteach_types": 9,
+      "unique_preteach_words": 65,
+      "top_words": [
+        [
+          "class",
+          4
+        ],
+        [
+          "ms",
+          4
+        ],
+        [
+          "let",
+          3
+        ],
+        [
+          "last",
+          3
+        ],
+        [
+          "share",
+          3
+        ],
+        [
+          "lost",
+          3
+        ],
+        [
+          "lily",
+          3
+        ],
+        [
+          "dot",
+          2
+        ],
+        [
+          "together",
+          2
+        ],
+        [
+          "buy",
+          2
+        ],
+        [
+          "basket",
+          2
+        ],
+        [
+          "pot",
+          2
+        ]
+      ]
+    },
+    "G3": {
+      "passages": 13,
+      "mean_preteach_types": 2.38,
+      "max_preteach_types": 6,
+      "unique_preteach_words": 27,
+      "top_words": [
+        [
+          "science",
+          3
+        ],
+        [
+          "librarian",
+          3
+        ],
+        [
+          "tape",
+          2
+        ],
+        [
+          "together",
+          2
+        ],
+        [
+          "plastic",
+          1
+        ],
+        [
+          "closely",
+          1
+        ],
+        [
+          "difference",
+          1
+        ],
+        [
+          "balcony",
+          1
+        ],
+        [
+          "announcement",
+          1
+        ],
+        [
+          "choir",
+          1
+        ],
+        [
+          "arrive",
+          1
+        ],
+        [
+          "courtyard",
+          1
+        ]
+      ]
+    },
+    "G4": {
+      "passages": 13,
+      "mean_preteach_types": 2.62,
+      "max_preteach_types": 4,
+      "unique_preteach_words": 27,
+      "top_words": [
+        [
+          "volunteer",
+          6
+        ],
+        [
+          "rubbish",
+          3
+        ],
+        [
+          "battery",
+          3
+        ],
+        [
+          "neighbor",
+          2
+        ],
+        [
+          "repair",
+          2
+        ],
+        [
+          "unplug",
+          2
+        ],
+        [
+          "science",
+          2
+        ],
+        [
+          "clinic",
+          2
+        ],
+        [
+          "footbridge",
+          1
+        ],
+        [
+          "handrail",
+          1
+        ],
+        [
+          "tighten",
+          1
+        ],
+        [
+          "arrive",
+          1
+        ]
+      ]
+    },
+    "G5": {
+      "passages": 13,
+      "mean_preteach_types": 1.15,
+      "max_preteach_types": 4,
+      "unique_preteach_words": 15,
+      "top_words": [
+        [
+          "filter",
+          2
+        ],
+        [
+          "volunteer",
+          1
+        ],
+        [
+          "plastic",
+          1
+        ],
+        [
+          "coastal",
+          1
+        ],
+        [
+          "pottery",
+          1
+        ],
+        [
+          "community",
+          1
+        ],
+        [
+          "dumpling",
+          1
+        ],
+        [
+          "celebrate",
+          1
+        ],
+        [
+          "tradition",
+          1
+        ],
+        [
+          "litre",
+          1
+        ],
+        [
+          "conclusion",
+          1
+        ],
+        [
+          "temperature",
+          1
+        ]
+      ]
+    },
+    "G6": {
+      "passages": 13,
+      "mean_preteach_types": 0.92,
+      "max_preteach_types": 3,
+      "unique_preteach_words": 10,
+      "top_words": [
+        [
+          "sensor",
+          3
+        ],
+        [
+          "timetable",
+          2
+        ],
+        [
+          "supporter",
+          1
+        ],
+        [
+          "technology",
+          1
+        ],
+        [
+          "controller",
+          1
+        ],
+        [
+          "footbridge",
+          1
+        ],
+        [
+          "environmental",
+          1
+        ],
+        [
+          "clearness",
+          1
+        ],
+        [
+          "inspection",
+          1
+        ],
+        [
+          "complaining",
+          1
+        ]
+      ]
+    },
+    "G7": {
+      "passages": 13,
+      "mean_preteach_types": 0.0,
+      "max_preteach_types": 0,
+      "unique_preteach_words": 0,
+      "top_words": []
+    }
+  },
+  "details": [
+    {
+      "passage_id": "g1_garden_window",
+      "grade_band": "G1",
+      "title": "The Garden Window",
+      "above_grade_types": 7,
+      "preteach": [
+        {
+          "word": "bean",
+          "lex_grade": "G2",
+          "ipa": "bin",
+          "pos": "noun",
+          "meaning_zh": "豆；豆子",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "garden",
+          "lex_grade": "G2",
+          "ipa": "ˈgɑrdən",
+          "pos": "noun",
+          "meaning_zh": "花园",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "climb",
+          "lex_grade": "G2",
+          "ipa": "klaɪm",
+          "pos": "verb",
+          "meaning_zh": "爬；攀登",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "fill",
+          "lex_grade": "G3",
+          "ipa": "fɪl",
+          "pos": "verb",
+          "meaning_zh": "装满；填写",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "little",
+          "lex_grade": "G2",
+          "ipa": "ˈlɪtəl",
+          "pos": "det",
+          "meaning_zh": "小的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "smile",
+          "lex_grade": "G2",
+          "ipa": "smaɪl",
+          "pos": "verb",
+          "meaning_zh": "微笑",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "stick",
+          "lex_grade": "G2",
+          "ipa": "stɪk",
+          "pos": "noun",
+          "meaning_zh": "棍；枝",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g1_new_pencil",
+      "grade_band": "G1",
+      "title": "A New Pencil",
+      "above_grade_types": 8,
+      "preteach": [
+        {
+          "word": "picture",
+          "lex_grade": "G2",
+          "ipa": "ˈpɪkʧər",
+          "pos": "noun",
+          "meaning_zh": "图画；照片",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "above",
+          "lex_grade": "G3",
+          "ipa": "əˈbʌv",
+          "pos": "prep",
+          "meaning_zh": "在……上方",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "beside",
+          "lex_grade": "G3",
+          "ipa": "bɪˈsaɪd",
+          "pos": "noun",
+          "meaning_zh": "在……旁边",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "full",
+          "lex_grade": "G3",
+          "ipa": "fʊl",
+          "pos": "adj",
+          "meaning_zh": "满的；完整的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "hill",
+          "lex_grade": "G2",
+          "ipa": "hɪl",
+          "pos": "noun",
+          "meaning_zh": "小山；山丘",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "idea",
+          "lex_grade": "G3",
+          "ipa": "aɪˈdiə",
+          "pos": "noun",
+          "meaning_zh": "想法；主意",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "let",
+          "lex_grade": "G3",
+          "ipa": "lɛt",
+          "pos": "verb",
+          "meaning_zh": "让；允许",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "together",
+          "lex_grade": "G4",
+          "ipa": "təˈgɛðər",
+          "pos": "adv",
+          "meaning_zh": "一起",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g1_morning_sounds",
+      "grade_band": "G1",
+      "title": "Morning Sounds",
+      "above_grade_types": 13,
+      "preteach": [
+        {
+          "word": "hear",
+          "lex_grade": "G2",
+          "ipa": "hir",
+          "pos": "verb",
+          "meaning_zh": "听见",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "sound",
+          "lex_grade": "G3",
+          "ipa": "saʊnd",
+          "pos": "noun",
+          "meaning_zh": "声音；听起来",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "bell",
+          "lex_grade": "G2",
+          "ipa": "bɛl",
+          "pos": "noun",
+          "meaning_zh": "铃；钟",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "children",
+          "lex_grade": "G3",
+          "ipa": "ˈʧɪldrən",
+          "pos": "noun",
+          "meaning_zh": "孩子们",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "first",
+          "lex_grade": "G2",
+          "ipa": "fɜrst",
+          "pos": "num",
+          "meaning_zh": "第一；首先",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "gate",
+          "lex_grade": "G2",
+          "ipa": "geɪt",
+          "pos": "noun",
+          "meaning_zh": "大门",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "last",
+          "lex_grade": "G3",
+          "ipa": "læst",
+          "pos": "adj",
+          "meaning_zh": "最后的；上一个",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "next",
+          "lex_grade": "G3",
+          "ipa": "nɛkst",
+          "pos": "adj",
+          "meaning_zh": "下一个；紧接着",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "picture",
+          "lex_grade": "G2",
+          "ipa": "ˈpɪkʧər",
+          "pos": "noun",
+          "meaning_zh": "图画；照片",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "ring",
+          "lex_grade": "G2",
+          "ipa": "rɪŋ",
+          "pos": "verb",
+          "meaning_zh": "戒指；铃声",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "roof",
+          "lex_grade": "G2",
+          "ipa": "ruf",
+          "pos": "noun",
+          "meaning_zh": "屋顶",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "sit",
+          "lex_grade": "G2",
+          "ipa": "sɪt",
+          "pos": "verb",
+          "meaning_zh": "坐",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "street",
+          "lex_grade": "G2",
+          "ipa": "strit",
+          "pos": "noun",
+          "meaning_zh": "街道",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_library_map",
+      "grade_band": "G2",
+      "title": "The Library Map",
+      "above_grade_types": 9,
+      "preteach": [
+        {
+          "word": "dot",
+          "lex_grade": "G3",
+          "ipa": "dɑt",
+          "pos": "noun",
+          "meaning_zh": "点",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "cushion",
+          "lex_grade": "G4",
+          "ipa": "ˈkʊʃən",
+          "pos": "noun",
+          "meaning_zh": "垫子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "explore",
+          "lex_grade": "G5",
+          "ipa": "ɪkˈsplɔr",
+          "pos": "verb",
+          "meaning_zh": "探索",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "fold",
+          "lex_grade": "G3",
+          "ipa": "foʊld",
+          "pos": "noun",
+          "meaning_zh": "折叠",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "follow",
+          "lex_grade": "G3",
+          "ipa": "ˈfɑloʊ",
+          "pos": "verb",
+          "meaning_zh": "跟随；遵循",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "left",
+          "lex_grade": "G3",
+          "ipa": "lɛft",
+          "pos": "adj",
+          "meaning_zh": "左边的；剩下；离开",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "reader",
+          "lex_grade": "G3",
+          "ipa": "ˈridər",
+          "pos": "noun",
+          "meaning_zh": "读者",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "reading",
+          "lex_grade": "G3",
+          "ipa": "ˈridɪŋ",
+          "pos": "noun",
+          "meaning_zh": "阅读；读物",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "story",
+          "lex_grade": "G3",
+          "ipa": "ˈstɔri",
+          "pos": "noun",
+          "meaning_zh": "故事",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_lost_umbrella",
+      "grade_band": "G2",
+      "title": "The Lost Umbrella",
+      "above_grade_types": 5,
+      "preteach": [
+        {
+          "word": "across",
+          "lex_grade": "G3",
+          "ipa": "əˈkrɔs",
+          "pos": "prep",
+          "meaning_zh": "穿过；在……对面",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "bakery",
+          "lex_grade": "G6",
+          "ipa": "ˈbeɪkəri",
+          "pos": "noun",
+          "meaning_zh": "面包店",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "cannot",
+          "lex_grade": "G3",
+          "ipa": "ˈkænɑt",
+          "pos": "modal",
+          "meaning_zh": "不能；不会",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "let",
+          "lex_grade": "G3",
+          "ipa": "lɛt",
+          "pos": "verb",
+          "meaning_zh": "让；允许",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "together",
+          "lex_grade": "G4",
+          "ipa": "təˈgɛðər",
+          "pos": "adv",
+          "meaning_zh": "一起",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_weekend_market",
+      "grade_band": "G2",
+      "title": "Weekend Market",
+      "above_grade_types": 8,
+      "preteach": [
+        {
+          "word": "buy",
+          "lex_grade": "G3",
+          "ipa": "baɪ",
+          "pos": "verb",
+          "meaning_zh": "购买",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "basket",
+          "lex_grade": "G3",
+          "ipa": "ˈbæskət",
+          "pos": "noun",
+          "meaning_zh": "篮子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "honey",
+          "lex_grade": "G3",
+          "ipa": "ˈhʌni",
+          "pos": "noun",
+          "meaning_zh": "蜂蜜",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "jar",
+          "lex_grade": "G3",
+          "ipa": "ʤɑr",
+          "pos": "noun",
+          "meaning_zh": "罐子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "last",
+          "lex_grade": "G3",
+          "ipa": "læst",
+          "pos": "adj",
+          "meaning_zh": "最后的；上一个",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "market",
+          "lex_grade": "G3",
+          "ipa": "ˈmɑrkət",
+          "pos": "noun",
+          "meaning_zh": "市场；集市",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "share",
+          "lex_grade": "G3",
+          "ipa": "ʃɛr",
+          "pos": "verb",
+          "meaning_zh": "分享；份额",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "stall",
+          "lex_grade": "G5",
+          "ipa": "stɔl",
+          "pos": "verb",
+          "meaning_zh": "摊位；停顿",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_science_fair_boat",
+      "grade_band": "G3",
+      "title": "The Science Fair Boat",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "closely",
+          "lex_grade": "G4",
+          "ipa": "ˈkloʊsli",
+          "pos": "adv",
+          "meaning_zh": "仔细地；紧密地",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "difference",
+          "lex_grade": "G6",
+          "ipa": "ˈdɪfərəns",
+          "pos": "noun",
+          "meaning_zh": "差异；区别",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "plastic",
+          "lex_grade": "G6",
+          "ipa": "ˈplæstɪk",
+          "pos": "adj",
+          "meaning_zh": "塑料",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "science",
+          "lex_grade": "G5",
+          "ipa": "ˈsaɪəns",
+          "pos": "noun",
+          "meaning_zh": "科学",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_balcony_bird",
+      "grade_band": "G3",
+      "title": "A Bird on the Balcony",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "balcony",
+          "lex_grade": "G5",
+          "ipa": "ˈbælkəni",
+          "pos": "noun",
+          "meaning_zh": "阳台",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_school_concert",
+      "grade_band": "G3",
+      "title": "The School Concert",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "announcement",
+          "lex_grade": "G7",
+          "ipa": "əˈnaʊnsmɛnt",
+          "pos": "noun",
+          "meaning_zh": "公告",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "arrive",
+          "lex_grade": "G5",
+          "ipa": "ərˈaɪv",
+          "pos": "verb",
+          "meaning_zh": "到达",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "choir",
+          "lex_grade": "G4",
+          "ipa": "ˈkwaɪər",
+          "pos": "noun",
+          "meaning_zh": "合唱团",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "courtyard",
+          "lex_grade": "G6",
+          "ipa": "ˈkɔrtˌjɑrd",
+          "pos": "noun",
+          "meaning_zh": "庭院；院子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_bridge_repair",
+      "grade_band": "G4",
+      "title": "The Bridge Repair",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "footbridge",
+          "lex_grade": "G7",
+          "ipa": "fˈʊtbrˌɪʤ",
+          "pos": "noun",
+          "meaning_zh": "人行桥；步行桥",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "handrail",
+          "lex_grade": "G6",
+          "ipa": "ˈhænˌdreɪl",
+          "pos": "noun",
+          "meaning_zh": "栏杆；扶手",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "neighbor",
+          "lex_grade": "G5",
+          "ipa": "ˈneɪbər",
+          "pos": "noun",
+          "meaning_zh": "邻居",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "repair",
+          "lex_grade": "G5",
+          "ipa": "rɪˈpɛr",
+          "pos": "verb",
+          "meaning_zh": "修理",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_repair_cafe",
+      "grade_band": "G4",
+      "title": "The Repair Café",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "volunteer",
+          "lex_grade": "G6",
+          "ipa": "ˌvɑlənˈtɪr",
+          "pos": "verb",
+          "meaning_zh": "志愿者",
+          "count_in_passage": 3,
+          "has_original_core": true
+        },
+        {
+          "word": "tighten",
+          "lex_grade": "G6",
+          "ipa": "ˈtaɪtən",
+          "pos": "verb",
+          "meaning_zh": "收紧；拧紧",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "unplug",
+          "lex_grade": "G6",
+          "ipa": "ənˈplʌg",
+          "pos": "noun",
+          "meaning_zh": "拔掉插头",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_weather_warning",
+      "grade_band": "G4",
+      "title": "A Weather Warning",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "arrive",
+          "lex_grade": "G5",
+          "ipa": "ərˈaɪv",
+          "pos": "verb",
+          "meaning_zh": "到达",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g5_tide_pool_survey",
+      "grade_band": "G5",
+      "title": "The Tide Pool Survey",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "coastal",
+          "lex_grade": "G6",
+          "ipa": "ˈkoʊstəl",
+          "pos": "adj",
+          "meaning_zh": "沿海的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "plastic",
+          "lex_grade": "G6",
+          "ipa": "ˈplæstɪk",
+          "pos": "adj",
+          "meaning_zh": "塑料",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "volunteer",
+          "lex_grade": "G6",
+          "ipa": "ˌvɑlənˈtɪr",
+          "pos": "verb",
+          "meaning_zh": "志愿者",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g5_choosing_project",
+      "grade_band": "G5",
+      "title": "Choosing a Project",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "filter",
+          "lex_grade": "G6",
+          "ipa": "ˈfɪltər",
+          "pos": "verb",
+          "meaning_zh": "过滤；过滤器",
+          "count_in_passage": 2,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g5_museum_night",
+      "grade_band": "G5",
+      "title": "The Museum Night",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "pottery",
+          "lex_grade": "G6",
+          "ipa": "ˈpɑtəri",
+          "pos": "noun",
+          "meaning_zh": "陶器",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g6_seed_library",
+      "grade_band": "G6",
+      "title": "The Seed Library",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g6_garden_interview",
+      "grade_band": "G6",
+      "title": "The Garden Internship Interview",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g6_council_meeting",
+      "grade_band": "G6",
+      "title": "The Council Meeting",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "supporter",
+          "lex_grade": "G7",
+          "ipa": "səˈpɔrtər",
+          "pos": "noun",
+          "meaning_zh": "支持者",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g1_rain_boots",
+      "grade_band": "G1",
+      "title": "The Rain Boots",
+      "above_grade_types": 11,
+      "preteach": [
+        {
+          "word": "splash",
+          "lex_grade": "G4",
+          "ipa": "splæʃ",
+          "pos": "noun",
+          "meaning_zh": "泼溅",
+          "count_in_passage": 3,
+          "has_original_core": true
+        },
+        {
+          "word": "boot",
+          "lex_grade": "G3",
+          "ipa": "but",
+          "pos": "noun",
+          "meaning_zh": "靴子",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "call",
+          "lex_grade": "G3",
+          "ipa": "kɔl",
+          "pos": "verb",
+          "meaning_zh": "打电话；叫",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "hold",
+          "lex_grade": "G2",
+          "ipa": "hoʊld",
+          "pos": "verb",
+          "meaning_zh": "握住；容纳；举行",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "laugh",
+          "lex_grade": "G2",
+          "ipa": "læf",
+          "pos": "verb",
+          "meaning_zh": "笑；大笑",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "little",
+          "lex_grade": "G2",
+          "ipa": "ˈlɪtəl",
+          "pos": "det",
+          "meaning_zh": "小的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "pair",
+          "lex_grade": "G2",
+          "ipa": "pɛr",
+          "pos": "noun",
+          "meaning_zh": "一双；一对",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "puddle",
+          "lex_grade": "G5",
+          "ipa": "ˈpʌdəl",
+          "pos": "noun",
+          "meaning_zh": "水坑",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "together",
+          "lex_grade": "G4",
+          "ipa": "təˈgɛðər",
+          "pos": "adv",
+          "meaning_zh": "一起",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "turn",
+          "lex_grade": "G2",
+          "ipa": "tɜrn",
+          "pos": "verb",
+          "meaning_zh": "转动；轮到",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "wait",
+          "lex_grade": "G2",
+          "ipa": "weɪt",
+          "pos": "verb",
+          "meaning_zh": "等待",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g1_breakfast_eggs",
+      "grade_band": "G1",
+      "title": "Breakfast for Two",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "breakfast",
+          "lex_grade": "G2",
+          "ipa": "ˈbrɛkfəst",
+          "pos": "noun",
+          "meaning_zh": "早餐",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "bring",
+          "lex_grade": "G2",
+          "ipa": "brɪŋ",
+          "pos": "verb",
+          "meaning_zh": "带来",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "ready",
+          "lex_grade": "G3",
+          "ipa": "ˈrɛdi",
+          "pos": "adj",
+          "meaning_zh": "准备好的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_bean_pot",
+      "grade_band": "G2",
+      "title": "The Class Bean Pot",
+      "above_grade_types": 5,
+      "preteach": [
+        {
+          "word": "pot",
+          "lex_grade": "G3",
+          "ipa": "pɑt",
+          "pos": "noun",
+          "meaning_zh": "锅；罐",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "class",
+          "lex_grade": "G3",
+          "ipa": "klæs",
+          "pos": "noun",
+          "meaning_zh": "班级；课",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "fun",
+          "lex_grade": "G3",
+          "ipa": "fʌn",
+          "pos": "noun",
+          "meaning_zh": "乐趣；有趣的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "lean",
+          "lex_grade": "G3",
+          "ipa": "lin",
+          "pos": "noun",
+          "meaning_zh": "倾斜；瘦的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "toward",
+          "lex_grade": "G3",
+          "ipa": "təˈwɔrd",
+          "pos": "prep",
+          "meaning_zh": "朝；向",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_bus_stop_sign",
+      "grade_band": "G2",
+      "title": "The Bus Stop Sign",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "last",
+          "lex_grade": "G3",
+          "ipa": "læst",
+          "pos": "adj",
+          "meaning_zh": "最后的；上一个",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_library_card",
+      "grade_band": "G3",
+      "title": "The Lost Library Card",
+      "above_grade_types": 2,
+      "preteach": [
+        {
+          "word": "librarian",
+          "lex_grade": "G5",
+          "ipa": "laɪˈbrɛˌriən",
+          "pos": "noun",
+          "meaning_zh": "图书管理员",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "neighbor",
+          "lex_grade": "G5",
+          "ipa": "ˈneɪbər",
+          "pos": "noun",
+          "meaning_zh": "邻居",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_kite_afternoon",
+      "grade_band": "G3",
+      "title": "A Kite in the Afternoon",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g4_river_cleanup",
+      "grade_band": "G4",
+      "title": "The River Cleanup",
+      "above_grade_types": 2,
+      "preteach": [
+        {
+          "word": "rubbish",
+          "lex_grade": "G5",
+          "ipa": "ˈrʌbɪʃ",
+          "pos": "adj",
+          "meaning_zh": "垃圾",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "plastic",
+          "lex_grade": "G6",
+          "ipa": "ˈplæstɪk",
+          "pos": "adj",
+          "meaning_zh": "塑料",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_corner_mirror",
+      "grade_band": "G4",
+      "title": "The Corner Mirror",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g5_bird_migration",
+      "grade_band": "G5",
+      "title": "Watching the Birds Move",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g5_lantern_calendar",
+      "grade_band": "G5",
+      "title": "The Lantern Calendar",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "celebrate",
+          "lex_grade": "G6",
+          "ipa": "ˈsɛləˌbreɪt",
+          "pos": "verb",
+          "meaning_zh": "庆祝",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "community",
+          "lex_grade": "G6",
+          "ipa": "kəˈmjunəti",
+          "pos": "noun",
+          "meaning_zh": "社区",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "dumpling",
+          "lex_grade": "G6",
+          "ipa": "ˈdʌmplɪŋ",
+          "pos": "noun",
+          "meaning_zh": "饺子；团子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "tradition",
+          "lex_grade": "G6",
+          "ipa": "trəˈdɪʃən",
+          "pos": "noun",
+          "meaning_zh": "传统",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g6_robot_arm",
+      "grade_band": "G6",
+      "title": "The Robot That Sorted Bottles",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "controller",
+          "lex_grade": "G7",
+          "ipa": "kənˈtroʊlər",
+          "pos": "noun",
+          "meaning_zh": "控制器；主管",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "sensor",
+          "lex_grade": "G7",
+          "ipa": "ˈsɛnsər",
+          "pos": "noun",
+          "meaning_zh": "传感器",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "technology",
+          "lex_grade": "G7",
+          "ipa": "tɛkˈnɑləʤi",
+          "pos": "noun",
+          "meaning_zh": "技术",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g6_school_debate",
+      "grade_band": "G6",
+      "title": "The School Debate",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_island_energy_plan",
+      "grade_band": "G7",
+      "title": "The Island Energy Plan",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_market_ledger",
+      "grade_band": "G7",
+      "title": "The Old Market Ledger",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_letter_to_editor",
+      "grade_band": "G7",
+      "title": "A Letter to the Editor",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_rain_gauge",
+      "grade_band": "G7",
+      "title": "Reading the Rain Gauge",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_quiet_volunteer",
+      "grade_band": "G7",
+      "title": "The Quiet Volunteer",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g1_sunflower_measure",
+      "grade_band": "G1",
+      "title": "How Tall Is It?",
+      "above_grade_types": 13,
+      "preteach": [
+        {
+          "word": "block",
+          "lex_grade": "G3",
+          "ipa": "blɑk",
+          "pos": "noun",
+          "meaning_zh": "积木；街区",
+          "count_in_passage": 4,
+          "has_original_core": true
+        },
+        {
+          "word": "ivy",
+          "lex_grade": "G4",
+          "ipa": "ˈaɪvi",
+          "pos": "noun",
+          "meaning_zh": "常春藤",
+          "count_in_passage": 3,
+          "has_original_core": true
+        },
+        {
+          "word": "line",
+          "lex_grade": "G2",
+          "ipa": "laɪn",
+          "pos": "noun",
+          "meaning_zh": "线；队伍；台词",
+          "count_in_passage": 3,
+          "has_original_core": true
+        },
+        {
+          "word": "sunflower",
+          "lex_grade": "G7",
+          "ipa": "ˈsʌnˌflaʊər",
+          "pos": "noun",
+          "meaning_zh": "向日葵",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "wall",
+          "lex_grade": "G2",
+          "ipa": "wɔl",
+          "pos": "noun",
+          "meaning_zh": "墙",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "add",
+          "lex_grade": "G3",
+          "ipa": "æd",
+          "pos": "verb",
+          "meaning_zh": "添加；加",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "beside",
+          "lex_grade": "G3",
+          "ipa": "bɪˈsaɪd",
+          "pos": "noun",
+          "meaning_zh": "在……旁边",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "check",
+          "lex_grade": "G3",
+          "ipa": "ʧɛk",
+          "pos": "verb",
+          "meaning_zh": "检查；核对；支票",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "height",
+          "lex_grade": "G3",
+          "ipa": "haɪt",
+          "pos": "noun",
+          "meaning_zh": "高度",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "later",
+          "lex_grade": "G3",
+          "ipa": "ˈleɪtər",
+          "pos": "adj",
+          "meaning_zh": "后来；稍后",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "leaf",
+          "lex_grade": "G2",
+          "ipa": "lif",
+          "pos": "noun",
+          "meaning_zh": "叶子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "reach",
+          "lex_grade": "G3",
+          "ipa": "riʧ",
+          "pos": "verb",
+          "meaning_zh": "到达；伸手",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "top",
+          "lex_grade": "G2",
+          "ipa": "tɑp",
+          "pos": "noun",
+          "meaning_zh": "顶部；最高的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g1_shared_apple",
+      "grade_band": "G1",
+      "title": "One Apple, Two Halves",
+      "above_grade_types": 9,
+      "preteach": [
+        {
+          "word": "half",
+          "lex_grade": "G3",
+          "ipa": "hæf",
+          "pos": "noun",
+          "meaning_zh": "一半",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "share",
+          "lex_grade": "G3",
+          "ipa": "ʃɛr",
+          "pos": "verb",
+          "meaning_zh": "分享；份额",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "better",
+          "lex_grade": "G3",
+          "ipa": "ˈbɛtər",
+          "pos": "adj",
+          "meaning_zh": "更好的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "cut",
+          "lex_grade": "G2",
+          "ipa": "kʌt",
+          "pos": "verb",
+          "meaning_zh": "切；剪；削减",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "idea",
+          "lex_grade": "G3",
+          "ipa": "aɪˈdiə",
+          "pos": "noun",
+          "meaning_zh": "想法；主意",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "let",
+          "lex_grade": "G3",
+          "ipa": "lɛt",
+          "pos": "verb",
+          "meaning_zh": "让；允许",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "plate",
+          "lex_grade": "G2",
+          "ipa": "pleɪt",
+          "pos": "noun",
+          "meaning_zh": "盘子；碟子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "sweet",
+          "lex_grade": "G2",
+          "ipa": "swit",
+          "pos": "adj",
+          "meaning_zh": "甜的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "taste",
+          "lex_grade": "G3",
+          "ipa": "teɪst",
+          "pos": "noun",
+          "meaning_zh": "品尝；味道",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_class_pet_rota",
+      "grade_band": "G2",
+      "title": "The Class Pet Rota",
+      "above_grade_types": 9,
+      "preteach": [
+        {
+          "word": "check",
+          "lex_grade": "G3",
+          "ipa": "ʧɛk",
+          "pos": "verb",
+          "meaning_zh": "检查；核对；支票",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "class",
+          "lex_grade": "G3",
+          "ipa": "klæs",
+          "pos": "noun",
+          "meaning_zh": "班级；课",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "bottle",
+          "lex_grade": "G3",
+          "ipa": "ˈbɑtəl",
+          "pos": "noun",
+          "meaning_zh": "瓶子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "cage",
+          "lex_grade": "G3",
+          "ipa": "keɪʤ",
+          "pos": "noun",
+          "meaning_zh": "笼子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "call",
+          "lex_grade": "G3",
+          "ipa": "kɔl",
+          "pos": "verb",
+          "meaning_zh": "打电话；叫",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "children",
+          "lex_grade": "G3",
+          "ipa": "ˈʧɪldrən",
+          "pos": "noun",
+          "meaning_zh": "孩子们",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "feed",
+          "lex_grade": "G3",
+          "ipa": "fid",
+          "pos": "verb",
+          "meaning_zh": "喂养；供给",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "hamster",
+          "lex_grade": "G6",
+          "ipa": "ˈhæmstər",
+          "pos": "noun",
+          "meaning_zh": "仓鼠",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "twice",
+          "lex_grade": "G3",
+          "ipa": "twaɪs",
+          "pos": "noun",
+          "meaning_zh": "两次；两倍",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_new_bus_stop",
+      "grade_band": "G2",
+      "title": "The New Bus Stop",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "announcement",
+          "lex_grade": "G7",
+          "ipa": "əˈnaʊnsmɛnt",
+          "pos": "noun",
+          "meaning_zh": "公告",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "cross",
+          "lex_grade": "G3",
+          "ipa": "krɔs",
+          "pos": "verb",
+          "meaning_zh": "穿过；十字",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "front",
+          "lex_grade": "G3",
+          "ipa": "frʌnt",
+          "pos": "noun",
+          "meaning_zh": "前面；正面",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "pavement",
+          "lex_grade": "G5",
+          "ipa": "ˈpeɪvmənt",
+          "pos": "noun",
+          "meaning_zh": "人行道；路面",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_solar_kettle",
+      "grade_band": "G3",
+      "title": "The Sun Warms the Water",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "graph",
+          "lex_grade": "G6",
+          "ipa": "græf",
+          "pos": "noun",
+          "meaning_zh": "图表",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "sunlight",
+          "lex_grade": "G4",
+          "ipa": "ˈsʌnˌlaɪt",
+          "pos": "noun",
+          "meaning_zh": "阳光",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "temperature",
+          "lex_grade": "G6",
+          "ipa": "ˈtɛmprəʧər",
+          "pos": "noun",
+          "meaning_zh": "温度",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_lost_library_card",
+      "grade_band": "G3",
+      "title": "The Library Card",
+      "above_grade_types": 2,
+      "preteach": [
+        {
+          "word": "borrow",
+          "lex_grade": "G5",
+          "ipa": "ˈbɑˌroʊ",
+          "pos": "verb",
+          "meaning_zh": "借入",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "volcano",
+          "lex_grade": "G5",
+          "ipa": "vɑlˈkeɪnoʊ",
+          "pos": "noun",
+          "meaning_zh": "火山",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_seed_paper",
+      "grade_band": "G4",
+      "title": "Paper That Grows",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "newspaper",
+          "lex_grade": "G5",
+          "ipa": "ˈnuzˌpeɪpər",
+          "pos": "noun",
+          "meaning_zh": "报纸",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "science",
+          "lex_grade": "G5",
+          "ipa": "ˈsaɪəns",
+          "pos": "noun",
+          "meaning_zh": "科学",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "shoot",
+          "lex_grade": "G5",
+          "ipa": "ʃut",
+          "pos": "verb",
+          "meaning_zh": "射击；拍摄",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "soak",
+          "lex_grade": "G5",
+          "ipa": "soʊk",
+          "pos": "verb",
+          "meaning_zh": "浸泡",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_repair_cafe_radio",
+      "grade_band": "G4",
+      "title": "The Old Radio",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "buzz",
+          "lex_grade": "G5",
+          "ipa": "bʌz",
+          "pos": "verb",
+          "meaning_zh": "嗡嗡声",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "carefully",
+          "lex_grade": "G5",
+          "ipa": "ˈkɛrfəli",
+          "pos": "adv",
+          "meaning_zh": "仔细地",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "unplug",
+          "lex_grade": "G6",
+          "ipa": "ənˈplʌg",
+          "pos": "noun",
+          "meaning_zh": "拔掉插头",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g5_bridge_model",
+      "grade_band": "G5",
+      "title": "The Paper Bridge Challenge",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g5_water_audit",
+      "grade_band": "G5",
+      "title": "The Water Audit",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "litre",
+          "lex_grade": "G6",
+          "ipa": "ˈlitər",
+          "pos": "noun",
+          "meaning_zh": "升",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g6_night_train",
+      "grade_band": "G6",
+      "title": "The Night Train",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g6_debate_school_lights",
+      "grade_band": "G6",
+      "title": "Should the Lights Stay On?",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "sensor",
+          "lex_grade": "G7",
+          "ipa": "ˈsɛnsər",
+          "pos": "noun",
+          "meaning_zh": "传感器",
+          "count_in_passage": 2,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g7_weather_diaries",
+      "grade_band": "G7",
+      "title": "The Old Weather Diaries",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_greeting_map",
+      "grade_band": "G7",
+      "title": "A Map of Greetings",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g1_cup_bean",
+      "grade_band": "G1",
+      "title": "The Bean in the Cup",
+      "above_grade_types": 10,
+      "preteach": [
+        {
+          "word": "cup",
+          "lex_grade": "G2",
+          "ipa": "kʌp",
+          "pos": "noun",
+          "meaning_zh": "杯子；奖杯",
+          "count_in_passage": 4,
+          "has_original_core": true
+        },
+        {
+          "word": "paper",
+          "lex_grade": "G2",
+          "ipa": "ˈpeɪpər",
+          "pos": "noun",
+          "meaning_zh": "纸；报纸；论文",
+          "count_in_passage": 3,
+          "has_original_core": true
+        },
+        {
+          "word": "bean",
+          "lex_grade": "G2",
+          "ipa": "bin",
+          "pos": "noun",
+          "meaning_zh": "豆；豆子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "class",
+          "lex_grade": "G3",
+          "ipa": "klæs",
+          "pos": "noun",
+          "meaning_zh": "班级；课",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "later",
+          "lex_grade": "G3",
+          "ipa": "ˈleɪtər",
+          "pos": "adj",
+          "meaning_zh": "后来；稍后",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "leaf",
+          "lex_grade": "G2",
+          "ipa": "lif",
+          "pos": "noun",
+          "meaning_zh": "叶子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "little",
+          "lex_grade": "G2",
+          "ipa": "ˈlɪtəl",
+          "pos": "det",
+          "meaning_zh": "小的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "sit",
+          "lex_grade": "G2",
+          "ipa": "sɪt",
+          "pos": "verb",
+          "meaning_zh": "坐",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "sunny",
+          "lex_grade": "G2",
+          "ipa": "ˈsʌni",
+          "pos": "adj",
+          "meaning_zh": "晴朗的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "wet",
+          "lex_grade": "G2",
+          "ipa": "wɛt",
+          "pos": "adj",
+          "meaning_zh": "湿的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g1_sock_hat",
+      "grade_band": "G1",
+      "title": "A Hat for Pip",
+      "above_grade_types": 2,
+      "preteach": [
+        {
+          "word": "fall",
+          "lex_grade": "G2",
+          "ipa": "fɔl",
+          "pos": "verb",
+          "meaning_zh": "落下；秋天",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "wear",
+          "lex_grade": "G2",
+          "ipa": "wɛr",
+          "pos": "verb",
+          "meaning_zh": "穿；戴",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_lost_mitten",
+      "grade_band": "G2",
+      "title": "The Lost Mitten",
+      "above_grade_types": 5,
+      "preteach": [
+        {
+          "word": "found",
+          "lex_grade": "G3",
+          "ipa": "faʊnd",
+          "pos": "verb",
+          "meaning_zh": "建立；创办；find 的过去式",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "lost",
+          "lex_grade": "G3",
+          "ipa": "lɔst",
+          "pos": "adj",
+          "meaning_zh": "丢失的；迷路的",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "mitten",
+          "lex_grade": "G5",
+          "ipa": "ˈmɪtən",
+          "pos": "noun",
+          "meaning_zh": "连指手套",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "art",
+          "lex_grade": "G3",
+          "ipa": "ɑrt",
+          "pos": "noun",
+          "meaning_zh": "艺术；美术；技艺",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "something",
+          "lex_grade": "G4",
+          "ipa": "ˈsʌmθɪŋ",
+          "pos": "pron",
+          "meaning_zh": "某物；某事",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_shopping_list",
+      "grade_band": "G2",
+      "title": "The Shopping List",
+      "above_grade_types": 8,
+      "preteach": [
+        {
+          "word": "lily",
+          "lex_grade": "G3",
+          "ipa": "ˈlɪli",
+          "pos": "noun",
+          "meaning_zh": "百合花",
+          "count_in_passage": 3,
+          "has_original_core": true
+        },
+        {
+          "word": "list",
+          "lex_grade": "G3",
+          "ipa": "lɪst",
+          "pos": "noun",
+          "meaning_zh": "名单；清单",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "basket",
+          "lex_grade": "G3",
+          "ipa": "ˈbæskət",
+          "pos": "noun",
+          "meaning_zh": "篮子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "else",
+          "lex_grade": "G3",
+          "ipa": "ɛls",
+          "pos": "adv",
+          "meaning_zh": "别的；其他",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "hurt",
+          "lex_grade": "G3",
+          "ipa": "hɜrt",
+          "pos": "verb",
+          "meaning_zh": "伤害；疼",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "let",
+          "lex_grade": "G3",
+          "ipa": "lɛt",
+          "pos": "verb",
+          "meaning_zh": "让；允许",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "oh",
+          "lex_grade": "G3",
+          "ipa": "oʊ",
+          "pos": "interj",
+          "meaning_zh": "哦；啊（表示惊讶或明白）",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "together",
+          "lex_grade": "G4",
+          "ipa": "təˈgɛðər",
+          "pos": "adv",
+          "meaning_zh": "一起",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_honey_jar",
+      "grade_band": "G3",
+      "title": "The Honey Jar",
+      "above_grade_types": 6,
+      "preteach": [
+        {
+          "word": "badger",
+          "lex_grade": "G4",
+          "ipa": "ˈbæʤər",
+          "pos": "noun",
+          "meaning_zh": "獾",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "beehive",
+          "lex_grade": "G6",
+          "ipa": "ˈbiˌhaɪv",
+          "pos": "adj",
+          "meaning_zh": "蜂箱；蜂窝",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "everyone",
+          "lex_grade": "G5",
+          "ipa": "ˈɛvriˌwʌn",
+          "pos": "pron",
+          "meaning_zh": "每个人",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "footprint",
+          "lex_grade": "G6",
+          "ipa": "ˈfʊtˌprɪnt",
+          "pos": "noun",
+          "meaning_zh": "脚印；足迹",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "muddy",
+          "lex_grade": "G4",
+          "ipa": "ˈmʌdi",
+          "pos": "adj",
+          "meaning_zh": "泥泞的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "thief",
+          "lex_grade": "G4",
+          "ipa": "θif",
+          "pos": "noun",
+          "meaning_zh": "小偷",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_paper_bridge",
+      "grade_band": "G3",
+      "title": "The Paper Bridge",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "science",
+          "lex_grade": "G5",
+          "ipa": "ˈsaɪəns",
+          "pos": "noun",
+          "meaning_zh": "科学",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_old_radio",
+      "grade_band": "G4",
+      "title": "The Old Radio",
+      "above_grade_types": 2,
+      "preteach": [
+        {
+          "word": "everyone",
+          "lex_grade": "G5",
+          "ipa": "ˈɛvriˌwʌn",
+          "pos": "pron",
+          "meaning_zh": "每个人",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "suddenly",
+          "lex_grade": "G5",
+          "ipa": "ˈsʌdənli",
+          "pos": "adv",
+          "meaning_zh": "突然",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_seed_swap",
+      "grade_band": "G4",
+      "title": "The Seed Swap",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "neighbor",
+          "lex_grade": "G5",
+          "ipa": "ˈneɪbər",
+          "pos": "noun",
+          "meaning_zh": "邻居",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "sunflower",
+          "lex_grade": "G7",
+          "ipa": "ˈsʌnˌflaʊər",
+          "pos": "noun",
+          "meaning_zh": "向日葵",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "swap",
+          "lex_grade": "G5",
+          "ipa": "swɑp",
+          "pos": "noun",
+          "meaning_zh": "交换",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g5_bee_hotel",
+      "grade_band": "G5",
+      "title": "The Bee Hotel",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g5_solar_cooker",
+      "grade_band": "G5",
+      "title": "The Solar Cooker Test",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "conclusion",
+          "lex_grade": "G6",
+          "ipa": "kənˈkluʒən",
+          "pos": "noun",
+          "meaning_zh": "结论",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g6_library_of_things",
+      "grade_band": "G6",
+      "title": "The Library of Things",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g6_river_cleanup_data",
+      "grade_band": "G6",
+      "title": "What the River Cleanup Showed",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "footbridge",
+          "lex_grade": "G7",
+          "ipa": "fˈʊtbrˌɪʤ",
+          "pos": "noun",
+          "meaning_zh": "人行桥；步行桥",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g7_clock_tower_debate",
+      "grade_band": "G7",
+      "title": "The Clock Tower Debate",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_night_train_letter",
+      "grade_band": "G7",
+      "title": "The Night Train Letter",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g1_puddle_frog",
+      "grade_band": "G1",
+      "title": "The Frog by the Gate",
+      "above_grade_types": 5,
+      "preteach": [
+        {
+          "word": "lily",
+          "lex_grade": "G3",
+          "ipa": "ˈlɪli",
+          "pos": "noun",
+          "meaning_zh": "百合花",
+          "count_in_passage": 3,
+          "has_original_core": true
+        },
+        {
+          "word": "boot",
+          "lex_grade": "G3",
+          "ipa": "but",
+          "pos": "noun",
+          "meaning_zh": "靴子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "gate",
+          "lex_grade": "G2",
+          "ipa": "geɪt",
+          "pos": "noun",
+          "meaning_zh": "大门",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "laugh",
+          "lex_grade": "G2",
+          "ipa": "læf",
+          "pos": "verb",
+          "meaning_zh": "笑；大笑",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "stop",
+          "lex_grade": "G2",
+          "ipa": "stɑp",
+          "pos": "verb",
+          "meaning_zh": "停止；车站",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g1_two_cakes",
+      "grade_band": "G1",
+      "title": "A Good Lunch",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "half",
+          "lex_grade": "G3",
+          "ipa": "hæf",
+          "pos": "noun",
+          "meaning_zh": "一半",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "let",
+          "lex_grade": "G3",
+          "ipa": "lɛt",
+          "pos": "verb",
+          "meaning_zh": "让；允许",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "lunch",
+          "lex_grade": "G2",
+          "ipa": "lʌnʧ",
+          "pos": "noun",
+          "meaning_zh": "午餐",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "share",
+          "lex_grade": "G3",
+          "ipa": "ʃɛr",
+          "pos": "verb",
+          "meaning_zh": "分享；份额",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_fresh_garden",
+      "grade_band": "G2",
+      "title": "The Garden After Rain",
+      "above_grade_types": 5,
+      "preteach": [
+        {
+          "word": "everyone",
+          "lex_grade": "G5",
+          "ipa": "ˈɛvriˌwʌn",
+          "pos": "pron",
+          "meaning_zh": "每个人",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "fence",
+          "lex_grade": "G3",
+          "ipa": "fɛns",
+          "pos": "verb",
+          "meaning_zh": "篱笆",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "fresh",
+          "lex_grade": "G3",
+          "ipa": "frɛʃ",
+          "pos": "adj",
+          "meaning_zh": "新鲜的；清新的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "seed",
+          "lex_grade": "G3",
+          "ipa": "sid",
+          "pos": "noun",
+          "meaning_zh": "种子",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "slowly",
+          "lex_grade": "G3",
+          "ipa": "ˈsloʊli",
+          "pos": "adv",
+          "meaning_zh": "缓慢地",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_librarian_note",
+      "grade_band": "G2",
+      "title": "The Lost Card",
+      "above_grade_types": 8,
+      "preteach": [
+        {
+          "word": "ms",
+          "lex_grade": "G4",
+          "ipa": "mɪz",
+          "pos": "noun",
+          "meaning_zh": "女士（称谓）",
+          "count_in_passage": 4,
+          "has_original_core": true
+        },
+        {
+          "word": "borrow",
+          "lex_grade": "G5",
+          "ipa": "ˈbɑˌroʊ",
+          "pos": "verb",
+          "meaning_zh": "借入",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "computer",
+          "lex_grade": "G4",
+          "ipa": "kəmˈpjutər",
+          "pos": "noun",
+          "meaning_zh": "计算机；电脑",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "excuse",
+          "lex_grade": "G3",
+          "ipa": "ɪkˈskjus",
+          "pos": "verb",
+          "meaning_zh": "借口；原谅",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "last",
+          "lex_grade": "G3",
+          "ipa": "læst",
+          "pos": "adj",
+          "meaning_zh": "最后的；上一个",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "lost",
+          "lex_grade": "G3",
+          "ipa": "lɔst",
+          "pos": "adj",
+          "meaning_zh": "丢失的；迷路的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "mine",
+          "lex_grade": "G3",
+          "ipa": "maɪn",
+          "pos": "pron",
+          "meaning_zh": "我的；矿井",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "oh",
+          "lex_grade": "G3",
+          "ipa": "oʊ",
+          "pos": "interj",
+          "meaning_zh": "哦；啊（表示惊讶或明白）",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_paper_arch",
+      "grade_band": "G3",
+      "title": "The Paper Arch",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "tape",
+          "lex_grade": "G4",
+          "ipa": "teɪp",
+          "pos": "noun",
+          "meaning_zh": "胶带；磁带",
+          "count_in_passage": 2,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_saturday_stall",
+      "grade_band": "G3",
+      "title": "The Saturday Book Stall",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "exciting",
+          "lex_grade": "G5",
+          "ipa": "ɪkˈsaɪtɪŋ",
+          "pos": "adj",
+          "meaning_zh": "令人兴奋的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "science",
+          "lex_grade": "G5",
+          "ipa": "ˈsaɪəns",
+          "pos": "noun",
+          "meaning_zh": "科学",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "stall",
+          "lex_grade": "G5",
+          "ipa": "stɔl",
+          "pos": "verb",
+          "meaning_zh": "摊位；停顿",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "together",
+          "lex_grade": "G4",
+          "ipa": "təˈgɛðər",
+          "pos": "adv",
+          "meaning_zh": "一起",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_garden_plan",
+      "grade_band": "G4",
+      "title": "A Plan Before Planting",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "borrow",
+          "lex_grade": "G5",
+          "ipa": "ˈbɑˌroʊ",
+          "pos": "verb",
+          "meaning_zh": "借入",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "budget",
+          "lex_grade": "G5",
+          "ipa": "ˈbʌʤɪt",
+          "pos": "noun",
+          "meaning_zh": "预算",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "science",
+          "lex_grade": "G5",
+          "ipa": "ˈsaɪəns",
+          "pos": "noun",
+          "meaning_zh": "科学",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_bike_clinic",
+      "grade_band": "G4",
+      "title": "The Wednesday Bike Clinic",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "clinic",
+          "lex_grade": "G6",
+          "ipa": "ˈklɪnɪk",
+          "pos": "adj",
+          "meaning_zh": "诊所",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "volunteer",
+          "lex_grade": "G6",
+          "ipa": "ˌvɑlənˈtɪr",
+          "pos": "verb",
+          "meaning_zh": "志愿者",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "brake",
+          "lex_grade": "G5",
+          "ipa": "breɪk",
+          "pos": "verb",
+          "meaning_zh": "刹车",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "repair",
+          "lex_grade": "G5",
+          "ipa": "rɪˈpɛr",
+          "pos": "verb",
+          "meaning_zh": "修理",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g5_solar_oven",
+      "grade_band": "G5",
+      "title": "Cooking With Sunlight",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "graph",
+          "lex_grade": "G6",
+          "ipa": "græf",
+          "pos": "noun",
+          "meaning_zh": "图表",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "limitation",
+          "lex_grade": "G7",
+          "ipa": "ˌlɪmɪˈteɪʃən",
+          "pos": "noun",
+          "meaning_zh": "限制；局限",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "temperature",
+          "lex_grade": "G6",
+          "ipa": "ˈtɛmprəʧər",
+          "pos": "noun",
+          "meaning_zh": "温度",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g5_museum_guides",
+      "grade_band": "G5",
+      "title": "Young Guides at the Museum",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "explanation",
+          "lex_grade": "G6",
+          "ipa": "ˌɛkspləˈneɪʃən",
+          "pos": "noun",
+          "meaning_zh": "解释",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g6_route_survey",
+      "grade_band": "G6",
+      "title": "Who Rides the Morning Bus?",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "timetable",
+          "lex_grade": "G7",
+          "ipa": "ˈtaɪmˌteɪbəl",
+          "pos": "adj",
+          "meaning_zh": "时间表；课程表",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g6_pool_test",
+      "grade_band": "G6",
+      "title": "A Year of Water Tests",
+      "above_grade_types": 3,
+      "preteach": [
+        {
+          "word": "clearness",
+          "lex_grade": "G7",
+          "ipa": "ˈklɪrnəs",
+          "pos": "noun",
+          "meaning_zh": "清晰；清澈",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "environmental",
+          "lex_grade": "G7",
+          "ipa": "ɪnˌvaɪrənˈmɛntəl",
+          "pos": "adj",
+          "meaning_zh": "环境的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "inspection",
+          "lex_grade": "G7",
+          "ipa": "ˌɪnˈspɛkʃən",
+          "pos": "noun",
+          "meaning_zh": "检查",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g7_ai_tutor_debate",
+      "grade_band": "G7",
+      "title": "Should a Machine Mark My Essay?",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_weekly_gazette",
+      "grade_band": "G7",
+      "title": "What Goes on the Front Page?",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g1_red_kite",
+      "grade_band": "G1",
+      "title": "The Red Kite",
+      "above_grade_types": 5,
+      "preteach": [
+        {
+          "word": "blow",
+          "lex_grade": "G3",
+          "ipa": "bloʊ",
+          "pos": "verb",
+          "meaning_zh": "吹；打击",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "let",
+          "lex_grade": "G3",
+          "ipa": "lɛt",
+          "pos": "verb",
+          "meaning_zh": "让；允许",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "park",
+          "lex_grade": "G2",
+          "ipa": "pɑrk",
+          "pos": "noun",
+          "meaning_zh": "公园；停车",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "stop",
+          "lex_grade": "G2",
+          "ipa": "stɑp",
+          "pos": "verb",
+          "meaning_zh": "停止；车站",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "windy",
+          "lex_grade": "G2",
+          "ipa": "ˈwɪndi",
+          "pos": "adj",
+          "meaning_zh": "有风的；多风的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g1_two_tea_cups",
+      "grade_band": "G1",
+      "title": "Two Cups of Tea",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "cup",
+          "lex_grade": "G2",
+          "ipa": "kʌp",
+          "pos": "noun",
+          "meaning_zh": "杯子；奖杯",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "careful",
+          "lex_grade": "G2",
+          "ipa": "ˈkɛrfəl",
+          "pos": "adj",
+          "meaning_zh": "小心的；仔细的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "let",
+          "lex_grade": "G3",
+          "ipa": "lɛt",
+          "pos": "verb",
+          "meaning_zh": "让；允许",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "sit",
+          "lex_grade": "G2",
+          "ipa": "sɪt",
+          "pos": "verb",
+          "meaning_zh": "坐",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_weather_chart",
+      "grade_band": "G2",
+      "title": "Our Weather Chart",
+      "above_grade_types": 5,
+      "preteach": [
+        {
+          "word": "chart",
+          "lex_grade": "G4",
+          "ipa": "ʧɑrt",
+          "pos": "noun",
+          "meaning_zh": "图表",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "means",
+          "lex_grade": "G3",
+          "ipa": "minz",
+          "pos": "noun",
+          "meaning_zh": "方法；手段",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "busy",
+          "lex_grade": "G3",
+          "ipa": "ˈbɪzi",
+          "pos": "adj",
+          "meaning_zh": "忙碌的",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "class",
+          "lex_grade": "G3",
+          "ipa": "klæs",
+          "pos": "noun",
+          "meaning_zh": "班级；课",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "mean",
+          "lex_grade": "G3",
+          "ipa": "min",
+          "pos": "verb",
+          "meaning_zh": "意思是",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g2_lunch_note",
+      "grade_band": "G2",
+      "title": "A Note in the Lunch Box",
+      "above_grade_types": 5,
+      "preteach": [
+        {
+          "word": "share",
+          "lex_grade": "G3",
+          "ipa": "ʃɛr",
+          "pos": "verb",
+          "meaning_zh": "分享；份额",
+          "count_in_passage": 2,
+          "has_original_core": true
+        },
+        {
+          "word": "bowl",
+          "lex_grade": "G3",
+          "ipa": "boʊl",
+          "pos": "noun",
+          "meaning_zh": "碗",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "everyone",
+          "lex_grade": "G5",
+          "ipa": "ˈɛvriˌwʌn",
+          "pos": "pron",
+          "meaning_zh": "每个人",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "idea",
+          "lex_grade": "G3",
+          "ipa": "aɪˈdiə",
+          "pos": "noun",
+          "meaning_zh": "想法；主意",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "let",
+          "lex_grade": "G3",
+          "ipa": "lɛt",
+          "pos": "verb",
+          "meaning_zh": "让；允许",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_shelf_map",
+      "grade_band": "G3",
+      "title": "The Shelf Map",
+      "above_grade_types": 2,
+      "preteach": [
+        {
+          "word": "librarian",
+          "lex_grade": "G5",
+          "ipa": "laɪˈbrɛˌriən",
+          "pos": "noun",
+          "meaning_zh": "图书管理员",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "maze",
+          "lex_grade": "G4",
+          "ipa": "meɪz",
+          "pos": "noun",
+          "meaning_zh": "迷宫",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g3_bean_tent",
+      "grade_band": "G3",
+      "title": "The Bean Tent",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "together",
+          "lex_grade": "G4",
+          "ipa": "təˈgɛðər",
+          "pos": "adv",
+          "meaning_zh": "一起",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_battery_box",
+      "grade_band": "G4",
+      "title": "The Battery Box",
+      "above_grade_types": 4,
+      "preteach": [
+        {
+          "word": "battery",
+          "lex_grade": "G5",
+          "ipa": "ˈbætəri",
+          "pos": "noun",
+          "meaning_zh": "电池",
+          "count_in_passage": 3,
+          "has_original_core": true
+        },
+        {
+          "word": "collection",
+          "lex_grade": "G6",
+          "ipa": "kəˈlɛkʃən",
+          "pos": "noun",
+          "meaning_zh": "收藏；收集",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "rubbish",
+          "lex_grade": "G5",
+          "ipa": "ˈrʌbɪʃ",
+          "pos": "adj",
+          "meaning_zh": "垃圾",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "volunteer",
+          "lex_grade": "G6",
+          "ipa": "ˌvɑlənˈtɪr",
+          "pos": "verb",
+          "meaning_zh": "志愿者",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g4_quiet_hour",
+      "grade_band": "G4",
+      "title": "A Quiet Hour",
+      "above_grade_types": 1,
+      "preteach": [
+        {
+          "word": "screen",
+          "lex_grade": "G5",
+          "ipa": "skrin",
+          "pos": "verb",
+          "meaning_zh": "屏幕；屏风",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g5_bread_not_wasted",
+      "grade_band": "G5",
+      "title": "The Bread That Was Not Wasted",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g5_creek_marker",
+      "grade_band": "G5",
+      "title": "The Creek Marker",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g6_chatbot_wrong",
+      "grade_band": "G6",
+      "title": "When the Chatbot Was Wrong",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g6_early_bus",
+      "grade_band": "G6",
+      "title": "The Bus That Left Early",
+      "above_grade_types": 2,
+      "preteach": [
+        {
+          "word": "complaining",
+          "lex_grade": "G7",
+          "ipa": "kəmˈpleɪnɪŋ",
+          "pos": "verb",
+          "meaning_zh": "抱怨",
+          "count_in_passage": 1,
+          "has_original_core": true
+        },
+        {
+          "word": "timetable",
+          "lex_grade": "G7",
+          "ipa": "ˈtaɪmˌteɪbəl",
+          "pos": "adj",
+          "meaning_zh": "时间表；课程表",
+          "count_in_passage": 1,
+          "has_original_core": true
+        }
+      ]
+    },
+    {
+      "passage_id": "g7_cool_roof",
+      "grade_band": "G7",
+      "title": "The Cooling Roof",
+      "above_grade_types": 0,
+      "preteach": []
+    },
+    {
+      "passage_id": "g7_headline_question",
+      "grade_band": "G7",
+      "title": "Who Wrote This Headline?",
+      "above_grade_types": 0,
+      "preteach": []
+    }
+  ]
+}

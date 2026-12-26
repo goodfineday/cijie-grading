@@ -1,10 +1,10 @@
 {
   "lexicon": "data\\cijie_lexicon.tsv",
   "words_total": 15753,
-  "words_tagged": 8744,
-  "words_coverage": 0.5551,
-  "multi_topic_words": 403,
-  "word_topic_rows": 9166,
+  "words_tagged": 8848,
+  "words_coverage": 0.5617,
+  "multi_topic_words": 443,
+  "word_topic_rows": 9314,
   "topics": 18,
   "topic_order": [
     "self_family",
@@ -47,32 +47,33 @@
     "academic_inquiry": "学术探究"
   },
   "topic_counts": {
-    "academic_inquiry": 2089,
-    "society_business": 1121,
-    "science_math_tech": 758,
-    "food_health": 563,
-    "emotion_character": 502,
-    "culture_history": 476,
-    "animals_plants": 466,
-    "home_living": 409,
-    "body_sports": 399,
-    "art_music": 394,
-    "nature_weather": 354,
-    "travel_transport": 325,
-    "language_media": 319,
-    "school_learning": 246,
-    "clothing_shopping": 222,
-    "geography_places": 217,
-    "time_calendar": 188,
-    "self_family": 118
+    "academic_inquiry": 2097,
+    "society_business": 1138,
+    "science_math_tech": 769,
+    "food_health": 574,
+    "emotion_character": 520,
+    "culture_history": 488,
+    "animals_plants": 475,
+    "body_sports": 414,
+    "home_living": 412,
+    "art_music": 398,
+    "nature_weather": 356,
+    "travel_transport": 335,
+    "language_media": 324,
+    "school_learning": 247,
+    "clothing_shopping": 234,
+    "geography_places": 219,
+    "time_calendar": 190,
+    "self_family": 124
   },
   "tag_method_counts": {
-    "untagged": 7009,
+    "untagged": 6905,
     "v1.40_theme": 4535,
     "v1.43_academic_suffix": 1858,
     "v1.64_meaning_cue": 2009,
     "v1.65_precision_override": 11,
-    "v1.67_semantic_cue": 331
+    "v1.67_semantic_cue": 331,
+    "v1.69_curated_high_precision": 104
   },
   "note": "18 个原创课程话题为多标签归类，不来自任何教材单元或官方附录；v1.64 起对无主题线索的词按自有中文释义的高精度线索与形态规则补标，功能词/通用词仍可无标签。"
 }

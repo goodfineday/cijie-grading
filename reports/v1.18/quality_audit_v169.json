@@ -1,0 +1,118 @@
+{
+  "version": "1.69.0",
+  "audit_scope": "full v1.69 core + usage + senses/phrases example Chinese translations (all rows)",
+  "core_layer": {
+    "entries": 15753,
+    "unique_words": 15753,
+    "with_example_original": 15753,
+    "with_example_zh": 15753,
+    "translation_coverage": 1.0,
+    "missing_example_original": [],
+    "missing_example_zh": [],
+    "duplicate_examples_n": 0,
+    "duplicate_zh_n": 0,
+    "duplicate_zh_short_n": 0,
+    "duplicate_zh_long_n": 0,
+    "duplicate_zh_long_sample": [],
+    "unicode_ratio_min": 0.6,
+    "unicode_ratio_max": 3.6,
+    "unicode_ratio_mean": 1.7068,
+    "checks_passed": 15753,
+    "checks_failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "usage_layer": {
+    "notes": 2645,
+    "words_covered": 2401,
+    "with_example_original": 2645,
+    "with_example_zh": 2645,
+    "translation_coverage": 1.0,
+    "missing_example_original": [],
+    "missing_example_zh": [],
+    "duplicate_examples_n": 0,
+    "duplicate_zh_n": 0,
+    "duplicate_zh_sample": [],
+    "unicode_ratio_min": 0.5714,
+    "unicode_ratio_max": 2.6,
+    "unicode_ratio_mean": 1.4603,
+    "validation_issues": [],
+    "checks_passed": 2645,
+    "checks_failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "senses_phrases_layer": {
+    "entries": 3295,
+    "with_example_zh": 3295,
+    "unique_zh": 3295,
+    "checks_passed": 3295,
+    "checks_failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "provenance": {
+    "origin": "cijie_original_synthetic_v1.69",
+    "translator": "CiJie original AI-authored translations (no external machine-translation API)",
+    "synthetic": true,
+    "human_review": false,
+    "license": "CiJie Original Content License 1.0"
+  },
+  "ai_simulated_review": {
+    "version": "1.69.0",
+    "kind": "ai_simulated_teacher_review",
+    "reviewer": "AI self-review with deterministic rubric (simulated teacher; not a human)",
+    "synthetic": true,
+    "human_review": false,
+    "population": 21693,
+    "sample_size": 21693,
+    "sampling": "full population (15,753 core + 2,645 usage + 3,295 sense/phrase rows), deterministic rubric",
+    "senses_phrases": {
+      "population": 3295,
+      "sample_size": 3295,
+      "passed": 3295,
+      "failed": 0,
+      "failure_by_check": {},
+      "failures_sample": []
+    },
+    "rubric": [
+      "英文例句存在、首字母大写、以句末标点结尾、词数在合理区间",
+      "英文例句包含词头或常见屈折",
+      "中文译文存在且含汉字、无占位符、无替换字符",
+      "中文译文与英文句长度比在 0.4–4.0（汉字数/英文词数）",
+      "数字信息在中英文句中一致",
+      "用法例句包含词头或常见屈折且 4–20 词"
+    ],
+    "note": "仅为 AI 模拟规则审校，不替代真人教师逐条审读；不构成外部效度或法律意见。译文与英文例句均为本项目原创合成内容（synthetic=true / human_review=false）。"
+  },
+  "ai_simulated_review_core": {
+    "population": 15753,
+    "sample_size": 15753,
+    "passed": 15753,
+    "failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "ai_simulated_review_usage": {
+    "population": 2645,
+    "sample_size": 2645,
+    "passed": 2645,
+    "failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "ai_simulated_review_senses_phrases": {
+    "population": 3295,
+    "sample_size": 3295,
+    "passed": 3295,
+    "failed": 0,
+    "failure_by_check": {},
+    "failures_sample": []
+  },
+  "files": {
+    "data/cijie_core_content.tsv": "3281a453ab36ecf9dd751e4b31a8c0659f77138356bc729a9cc11c4cdcf8edd6",
+    "data/cijie_usage_notes.tsv": "e69fe61cf806a1c91a77271b5b997c2a3791d411e9f21b058ae565fd40a0b4b9",
+    "src/cijie/data/cijie_example_zh.tsv": "7fe45d405e15505dc528ebcca088d38ce7245ea36daa00f2e7200dc2abc0b6c1"
+  },
+  "passed": true
+}

@@ -18,6 +18,7 @@ from cijie.curriculum_topics import TOPIC_DEFS, TOPIC_EN, TOPIC_ZH, academic_suf
 from cijie.curriculum_topics_v164 import supplemental_topics  # noqa: E402
 from cijie.curriculum_topics_v165 import apply_precision_overrides  # noqa: E402
 from cijie.curriculum_topics_v167 import supplemental_topics_v167  # noqa: E402
+from cijie.curriculum_topics_v169 import supplemental_topics_v169  # noqa: E402
 
 
 def main() -> int:
@@ -63,6 +64,11 @@ def main() -> int:
             if sup167:
                 ts = sup167
                 method = "v1.67_semantic_cue"
+        if not ts:
+            sup169 = supplemental_topics_v169(w, meaning.get(w.lower(), ""), grade, str(r.get("pos", "")))
+            if sup169:
+                ts = sup169
+                method = "v1.69_curated_high_precision"
         before = list(ts)
         ts = apply_precision_overrides(w, ts)
         if ts != before:

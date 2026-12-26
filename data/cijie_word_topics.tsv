@@ -85,6 +85,7 @@ acknowledgment	school_learning	学校与学习	School & Learning
 acorn	animals_plants	动物与植物	Animals & Plants
 acoustic	science_math_tech	科学·数学·技术	Science, Math & Tech
 acoustics	science_math_tech	科学·数学·技术	Science, Math & Tech
+acquaintance	self_family	自我与家庭	Self & Family
 acquiesce	emotion_character	情感与品格	Emotion & Character
 acquisition	society_business	社会与职业	Society & Work
 acquittal	society_business	社会与职业	Society & Work
@@ -272,6 +273,7 @@ amazingly	emotion_character	情感与品格	Emotion & Character
 ambidextrous	academic_inquiry	学术探究	Academic Inquiry
 ambiguity	academic_inquiry	学术探究	Academic Inquiry
 ambiguous	academic_inquiry	学术探究	Academic Inquiry
+ambition	emotion_character	情感与品格	Emotion & Character
 ambitious	academic_inquiry	学术探究	Academic Inquiry
 ambulance	travel_transport	出行与交通	Travel & Transport
 amenable	academic_inquiry	学术探究	Academic Inquiry
@@ -292,6 +294,8 @@ amphibious	academic_inquiry	学术探究	Academic Inquiry
 amphitheater	art_music	艺术与音乐	Art & Music
 amplitude	science_math_tech	科学·数学·技术	Science, Math & Tech
 amputate	body_sports	身体与运动	Body & Sports
+amusement	emotion_character	情感与品格	Emotion & Character
+amusement	art_music	艺术与音乐	Art & Music
 amusing	art_music	艺术与音乐	Art & Music
 amusingly	art_music	艺术与音乐	Art & Music
 amylase	food_health	饮食与健康	Food & Health
@@ -314,6 +318,7 @@ anatomical	academic_inquiry	学术探究	Academic Inquiry
 anatomy	body_sports	身体与运动	Body & Sports
 ancestral	self_family	自我与家庭	Self & Family
 ancestral	culture_history	文化与历史	Culture & History
+anchor	travel_transport	出行与交通	Travel & Transport
 anchorage	emotion_character	情感与品格	Emotion & Character
 anchovy	animals_plants	动物与植物	Animals & Plants
 ancient	culture_history	文化与历史	Culture & History
@@ -344,6 +349,8 @@ anniversary	time_calendar	时间与历法	Time & Calendar
 annotate	academic_inquiry	学术探究	Academic Inquiry
 annotation	academic_inquiry	学术探究	Academic Inquiry
 announcement	science_math_tech	科学·数学·技术	Science, Math & Tech
+annoyance	emotion_character	情感与品格	Emotion & Character
+annual	time_calendar	时间与历法	Time & Calendar
 annually	society_business	社会与职业	Society & Work
 annuity	academic_inquiry	学术探究	Academic Inquiry
 annulment	academic_inquiry	学术探究	Academic Inquiry
@@ -562,6 +569,8 @@ astonishment	academic_inquiry	学术探究	Academic Inquiry
 astrology	academic_inquiry	学术探究	Academic Inquiry
 astronomy	science_math_tech	科学·数学·技术	Science, Math & Tech
 asymmetrical	academic_inquiry	学术探究	Academic Inquiry
+asymmetry	science_math_tech	科学·数学·技术	Science, Math & Tech
+asymmetry	academic_inquiry	学术探究	Academic Inquiry
 atheism	academic_inquiry	学术探究	Academic Inquiry
 athlete	body_sports	身体与运动	Body & Sports
 athletic	body_sports	身体与运动	Body & Sports
@@ -777,6 +786,7 @@ bee	animals_plants	动物与植物	Animals & Plants
 beech	animals_plants	动物与植物	Animals & Plants
 beef	food_health	饮食与健康	Food & Health
 beehive	academic_inquiry	学术探究	Academic Inquiry
+beer	food_health	饮食与健康	Food & Health
 beet	animals_plants	动物与植物	Animals & Plants
 beforehand	body_sports	身体与运动	Body & Sports
 befriend	self_family	自我与家庭	Self & Family
@@ -997,6 +1007,7 @@ breviary	culture_history	文化与历史	Culture & History
 brevity	academic_inquiry	学术探究	Academic Inquiry
 brick	science_math_tech	科学·数学·技术	Science, Math & Tech
 bricklayer	science_math_tech	科学·数学·技术	Science, Math & Tech
+bride	self_family	自我与家庭	Self & Family
 bridge	home_living	家居与生活	Home & Living
 bridge	travel_transport	出行与交通	Travel & Transport
 bridle	animals_plants	动物与植物	Animals & Plants
@@ -1056,6 +1067,7 @@ buoy	travel_transport	出行与交通	Travel & Transport
 buoyancy	emotion_character	情感与品格	Emotion & Character
 buoyant	emotion_character	情感与品格	Emotion & Character
 burger	food_health	饮食与健康	Food & Health
+burgundy	clothing_shopping	服饰与购物	Clothing & Shopping
 burlap	clothing_shopping	服饰与购物	Clothing & Shopping
 burn	science_math_tech	科学·数学·技术	Science, Math & Tech
 burrow	nature_weather	自然与天气	Nature & Weather
@@ -1194,6 +1206,7 @@ caribou	animals_plants	动物与植物	Animals & Plants
 carnation	society_business	社会与职业	Society & Work
 carnivore	animals_plants	动物与植物	Animals & Plants
 carp	animals_plants	动物与植物	Animals & Plants
+carpenter	society_business	社会与职业	Society & Work
 carpet	home_living	家居与生活	Home & Living
 carriage	travel_transport	出行与交通	Travel & Transport
 carrion	food_health	饮食与健康	Food & Health
@@ -1223,6 +1236,7 @@ catacomb	culture_history	文化与历史	Culture & History
 catalog	clothing_shopping	服饰与购物	Clothing & Shopping
 catalyst	science_math_tech	科学·数学·技术	Science, Math & Tech
 cataract	nature_weather	自然与天气	Nature & Weather
+catch	body_sports	身体与运动	Body & Sports
 catchment	academic_inquiry	学术探究	Academic Inquiry
 categorical	academic_inquiry	学术探究	Academic Inquiry
 categorically	society_business	社会与职业	Society & Work
@@ -1294,6 +1308,8 @@ chain	science_math_tech	科学·数学·技术	Science, Math & Tech
 chair	home_living	家居与生活	Home & Living
 chairman	school_learning	学校与学习	School & Learning
 chairmanship	travel_transport	出行与交通	Travel & Transport
+chalice	food_health	饮食与健康	Food & Health
+chalice	culture_history	文化与历史	Culture & History
 chamber	home_living	家居与生活	Home & Living
 chamberlain	home_living	家居与生活	Home & Living
 chamfer	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -1398,6 +1414,7 @@ church	culture_history	文化与历史	Culture & History
 churchyard	home_living	家居与生活	Home & Living
 cicada	animals_plants	动物与植物	Animals & Plants
 cider	food_health	饮食与健康	Food & Health
+cigarette	food_health	饮食与健康	Food & Health
 cilantro	animals_plants	动物与植物	Animals & Plants
 cinema	language_media	语言与传媒	Language & Media
 cinematic	language_media	语言与传媒	Language & Media
@@ -1599,6 +1616,7 @@ commemorative	academic_inquiry	学术探究	Academic Inquiry
 commencement	science_math_tech	科学·数学·技术	Science, Math & Tech
 commendable	academic_inquiry	学术探究	Academic Inquiry
 commendation	academic_inquiry	学术探究	Academic Inquiry
+comment	language_media	语言与传媒	Language & Media
 commerce	society_business	社会与职业	Society & Work
 commercial	society_business	社会与职业	Society & Work
 commercialism	society_business	社会与职业	Society & Work
@@ -1723,6 +1741,9 @@ conduct	academic_inquiry	学术探究	Academic Inquiry
 conduction	academic_inquiry	学术探究	Academic Inquiry
 conductive	academic_inquiry	学术探究	Academic Inquiry
 conductivity	academic_inquiry	学术探究	Academic Inquiry
+conductor	travel_transport	出行与交通	Travel & Transport
+conductor	science_math_tech	科学·数学·技术	Science, Math & Tech
+conductor	art_music	艺术与音乐	Art & Music
 cone	food_health	饮食与健康	Food & Health
 confection	academic_inquiry	学术探究	Academic Inquiry
 confectioner	food_health	饮食与健康	Food & Health
@@ -2055,6 +2076,7 @@ credulous	academic_inquiry	学术探究	Academic Inquiry
 creek	nature_weather	自然与天气	Nature & Weather
 cremation	academic_inquiry	学术探究	Academic Inquiry
 crenellation	academic_inquiry	学术探究	Academic Inquiry
+crepe	clothing_shopping	服饰与购物	Clothing & Shopping
 crescendo	art_music	艺术与音乐	Art & Music
 crevice	science_math_tech	科学·数学·技术	Science, Math & Tech
 crew	society_business	社会与职业	Society & Work
@@ -2078,6 +2100,7 @@ criticize	language_media	语言与传媒	Language & Media
 critique	academic_inquiry	学术探究	Academic Inquiry
 crochet	art_music	艺术与音乐	Art & Music
 crockery	art_music	艺术与音乐	Art & Music
+crocodile	animals_plants	动物与植物	Animals & Plants
 croissant	food_health	饮食与健康	Food & Health
 crop	animals_plants	动物与植物	Animals & Plants
 crossroad	travel_transport	出行与交通	Travel & Transport
@@ -2085,12 +2108,14 @@ crow	animals_plants	动物与植物	Animals & Plants
 crucially	society_business	社会与职业	Society & Work
 crucible	academic_inquiry	学术探究	Academic Inquiry
 crudity	academic_inquiry	学术探究	Academic Inquiry
+cruelty	emotion_character	情感与品格	Emotion & Character
 cruise	travel_transport	出行与交通	Travel & Transport
 cruiser	travel_transport	出行与交通	Travel & Transport
 crummy	emotion_character	情感与品格	Emotion & Character
 crust	food_health	饮食与健康	Food & Health
 crusty	emotion_character	情感与品格	Emotion & Character
 cry	emotion_character	情感与品格	Emotion & Character
+cryogenics	academic_inquiry	学术探究	Academic Inquiry
 crypt	home_living	家居与生活	Home & Living
 cryptography	academic_inquiry	学术探究	Academic Inquiry
 crystal	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -2122,6 +2147,8 @@ cupidity	academic_inquiry	学术探究	Academic Inquiry
 curable	academic_inquiry	学术探究	Academic Inquiry
 curation	academic_inquiry	学术探究	Academic Inquiry
 curb	travel_transport	出行与交通	Travel & Transport
+curiosity	school_learning	学校与学习	School & Learning
+curiosity	emotion_character	情感与品格	Emotion & Character
 currant	animals_plants	动物与植物	Animals & Plants
 currency	society_business	社会与职业	Society & Work
 current	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -2186,6 +2213,7 @@ dandelion	animals_plants	动物与植物	Animals & Plants
 danger	emotion_character	情感与品格	Emotion & Character
 dangerous	emotion_character	情感与品格	Emotion & Character
 dangle	science_math_tech	科学·数学·技术	Science, Math & Tech
+darkness	nature_weather	自然与天气	Nature & Weather
 data	science_math_tech	科学·数学·技术	Science, Math & Tech
 database	science_math_tech	科学·数学·技术	Science, Math & Tech
 date	time_calendar	时间与历法	Time & Calendar
@@ -2207,6 +2235,7 @@ deathless	time_calendar	时间与历法	Time & Calendar
 debatable	home_living	家居与生活	Home & Living
 debt	society_business	社会与职业	Society & Work
 debtor	society_business	社会与职业	Society & Work
+decade	time_calendar	时间与历法	Time & Calendar
 deceit	emotion_character	情感与品格	Emotion & Character
 deceitful	emotion_character	情感与品格	Emotion & Character
 deceive	emotion_character	情感与品格	Emotion & Character
@@ -2218,6 +2247,7 @@ deciduous	academic_inquiry	学术探究	Academic Inquiry
 decimal	science_math_tech	科学·数学·技术	Science, Math & Tech
 decisive	academic_inquiry	学术探究	Academic Inquiry
 decisively	academic_inquiry	学术探究	Academic Inquiry
+deck	travel_transport	出行与交通	Travel & Transport
 deckhand	body_sports	身体与运动	Body & Sports
 declaim	emotion_character	情感与品格	Emotion & Character
 declaration	academic_inquiry	学术探究	Academic Inquiry
@@ -2293,6 +2323,7 @@ deletion	academic_inquiry	学术探究	Academic Inquiry
 deliberately	academic_inquiry	学术探究	Academic Inquiry
 deliberation	academic_inquiry	学术探究	Academic Inquiry
 deliberative	academic_inquiry	学术探究	Academic Inquiry
+delicacy	food_health	饮食与健康	Food & Health
 delicious	food_health	饮食与健康	Food & Health
 deliciously	food_health	饮食与健康	Food & Health
 deliciousness	food_health	饮食与健康	Food & Health
@@ -2491,6 +2522,7 @@ digit	science_math_tech	科学·数学·技术	Science, Math & Tech
 digital	science_math_tech	科学·数学·技术	Science, Math & Tech
 digitally	science_math_tech	科学·数学·技术	Science, Math & Tech
 digitize	science_math_tech	科学·数学·技术	Science, Math & Tech
+dignity	emotion_character	情感与品格	Emotion & Character
 digraph	language_media	语言与传媒	Language & Media
 digression	academic_inquiry	学术探究	Academic Inquiry
 dilation	academic_inquiry	学术探究	Academic Inquiry
@@ -2579,6 +2611,7 @@ disentangle	science_math_tech	科学·数学·技术	Science, Math & Tech
 disgrace	body_sports	身体与运动	Body & Sports
 disgraceful	body_sports	身体与运动	Body & Sports
 disgruntled	emotion_character	情感与品格	Emotion & Character
+disgust	emotion_character	情感与品格	Emotion & Character
 dish	food_health	饮食与健康	Food & Health
 disharmony	food_health	饮食与健康	Food & Health
 dishearten	food_health	饮食与健康	Food & Health
@@ -2820,6 +2853,8 @@ dwarfism	academic_inquiry	学术探究	Academic Inquiry
 dwell	home_living	家居与生活	Home & Living
 dwelling	home_living	家居与生活	Home & Living
 dynamical	academic_inquiry	学术探究	Academic Inquiry
+dynamics	science_math_tech	科学·数学·技术	Science, Math & Tech
+dynamics	academic_inquiry	学术探究	Academic Inquiry
 dynamism	academic_inquiry	学术探究	Academic Inquiry
 dynastic	culture_history	文化与历史	Culture & History
 dynasty	culture_history	文化与历史	Culture & History
@@ -3013,6 +3048,7 @@ endocrine	food_health	饮食与健康	Food & Health
 endorsement	academic_inquiry	学术探究	Academic Inquiry
 endotherm	animals_plants	动物与植物	Animals & Plants
 endowment	academic_inquiry	学术探究	Academic Inquiry
+endurance	body_sports	身体与运动	Body & Sports
 enemy	society_business	社会与职业	Society & Work
 energize	science_math_tech	科学·数学·技术	Science, Math & Tech
 energy	nature_weather	自然与天气	Nature & Weather
@@ -3222,6 +3258,8 @@ exercise	food_health	饮食与健康	Food & Health
 exercise	body_sports	身体与运动	Body & Sports
 exertion	academic_inquiry	学术探究	Academic Inquiry
 exhalation	academic_inquiry	学术探究	Academic Inquiry
+exhausted	body_sports	身体与运动	Body & Sports
+exhausted	emotion_character	情感与品格	Emotion & Character
 exhaustion	academic_inquiry	学术探究	Academic Inquiry
 exhaustive	academic_inquiry	学术探究	Academic Inquiry
 exhibit	art_music	艺术与音乐	Art & Music
@@ -3539,9 +3577,11 @@ focus	culture_history	文化与历史	Culture & History
 fog	nature_weather	自然与天气	Nature & Weather
 foldable	academic_inquiry	学术探究	Academic Inquiry
 folder	science_math_tech	科学·数学·技术	Science, Math & Tech
+foliage	animals_plants	动物与植物	Animals & Plants
 folk	culture_history	文化与历史	Culture & History
 folklore	language_media	语言与传媒	Language & Media
 folkloric	language_media	语言与传媒	Language & Media
+folly	emotion_character	情感与品格	Emotion & Character
 foment	academic_inquiry	学术探究	Academic Inquiry
 fondness	academic_inquiry	学术探究	Academic Inquiry
 fondue	nature_weather	自然与天气	Nature & Weather
@@ -3803,6 +3843,8 @@ glacial	geography_places	地理与场所	Geography & Places
 glacier	nature_weather	自然与天气	Nature & Weather
 glacier	geography_places	地理与场所	Geography & Places
 glad	emotion_character	情感与品格	Emotion & Character
+gladiator	body_sports	身体与运动	Body & Sports
+gladiator	culture_history	文化与历史	Culture & History
 gladly	emotion_character	情感与品格	Emotion & Character
 gladness	emotion_character	情感与品格	Emotion & Character
 glass	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -3820,6 +3862,8 @@ globally	society_business	社会与职业	Society & Work
 globe	geography_places	地理与场所	Geography & Places
 gloom	emotion_character	情感与品格	Emotion & Character
 glorification	academic_inquiry	学术探究	Academic Inquiry
+glory	emotion_character	情感与品格	Emotion & Character
+glory	culture_history	文化与历史	Culture & History
 gloss	academic_inquiry	学术探究	Academic Inquiry
 glossary	language_media	语言与传媒	Language & Media
 glove	clothing_shopping	服饰与购物	Clothing & Shopping
@@ -3878,6 +3922,9 @@ grapefruit	food_health	饮食与健康	Food & Health
 grapevine	food_health	饮食与健康	Food & Health
 graph	science_math_tech	科学·数学·技术	Science, Math & Tech
 graphical	academic_inquiry	学术探究	Academic Inquiry
+graphics	science_math_tech	科学·数学·技术	Science, Math & Tech
+graphics	art_music	艺术与音乐	Art & Music
+graphics	academic_inquiry	学术探究	Academic Inquiry
 grapple	food_health	饮食与健康	Food & Health
 grass	animals_plants	动物与植物	Animals & Plants
 grass	nature_weather	自然与天气	Nature & Weather
@@ -3904,6 +3951,9 @@ grief	emotion_character	情感与品格	Emotion & Character
 grieve	emotion_character	情感与品格	Emotion & Character
 grimly	emotion_character	情感与品格	Emotion & Character
 grindstone	nature_weather	自然与天气	Nature & Weather
+grocery	food_health	饮食与健康	Food & Health
+grocery	clothing_shopping	服饰与购物	Clothing & Shopping
+groom	self_family	自我与家庭	Self & Family
 grotto	nature_weather	自然与天气	Nature & Weather
 ground	nature_weather	自然与天气	Nature & Weather
 ground	travel_transport	出行与交通	Travel & Transport
@@ -4067,6 +4117,7 @@ hemispheric	body_sports	身体与运动	Body & Sports
 hemispheric	geography_places	地理与场所	Geography & Places
 hemispherical	academic_inquiry	学术探究	Academic Inquiry
 hemlock	animals_plants	动物与植物	Animals & Plants
+hen	animals_plants	动物与植物	Animals & Plants
 hence	academic_inquiry	学术探究	Academic Inquiry
 henceforth	time_calendar	时间与历法	Time & Calendar
 herb	animals_plants	动物与植物	Animals & Plants
@@ -4112,6 +4163,7 @@ history	culture_history	文化与历史	Culture & History
 histrionic	language_media	语言与传媒	Language & Media
 hmm	language_media	语言与传媒	Language & Media
 hobbyist	academic_inquiry	学术探究	Academic Inquiry
+hockey	body_sports	身体与运动	Body & Sports
 hog	animals_plants	动物与植物	Animals & Plants
 holiday	time_calendar	时间与历法	Time & Calendar
 holiday	culture_history	文化与历史	Culture & History
@@ -4136,7 +4188,11 @@ honestly	emotion_character	情感与品格	Emotion & Character
 honesty	emotion_character	情感与品格	Emotion & Character
 honey	food_health	饮食与健康	Food & Health
 honeybee	animals_plants	动物与植物	Animals & Plants
+honor	emotion_character	情感与品格	Emotion & Character
+honor	society_business	社会与职业	Society & Work
 honorable	academic_inquiry	学术探究	Academic Inquiry
+honour	emotion_character	情感与品格	Emotion & Character
+honour	society_business	社会与职业	Society & Work
 hooray	language_media	语言与传媒	Language & Media
 hope	emotion_character	情感与品格	Emotion & Character
 hopeful	emotion_character	情感与品格	Emotion & Character
@@ -4211,6 +4267,7 @@ hurtful	food_health	饮食与健康	Food & Health
 hurtle	food_health	饮食与健康	Food & Health
 husband	self_family	自我与家庭	Self & Family
 husbandry	self_family	自我与家庭	Self & Family
+hut	home_living	家居与生活	Home & Living
 hyacinth	animals_plants	动物与植物	Animals & Plants
 hybridization	academic_inquiry	学术探究	Academic Inquiry
 hydrogenation	society_business	社会与职业	Society & Work
@@ -4457,6 +4514,8 @@ infallible	academic_inquiry	学术探究	Academic Inquiry
 infamous	academic_inquiry	学术探究	Academic Inquiry
 infancy	self_family	自我与家庭	Self & Family
 infant	self_family	自我与家庭	Self & Family
+infantry	society_business	社会与职业	Society & Work
+infantry	culture_history	文化与历史	Culture & History
 infect	food_health	饮食与健康	Food & Health
 infection	food_health	饮食与健康	Food & Health
 infectious	academic_inquiry	学术探究	Academic Inquiry
@@ -4514,6 +4573,8 @@ inject	body_sports	身体与运动	Body & Sports
 injectable	home_living	家居与生活	Home & Living
 injection	academic_inquiry	学术探究	Academic Inquiry
 injunction	academic_inquiry	学术探究	Academic Inquiry
+injure	food_health	饮食与健康	Food & Health
+injure	body_sports	身体与运动	Body & Sports
 injurious	food_health	饮食与健康	Food & Health
 injury	food_health	饮食与健康	Food & Health
 injustice	society_business	社会与职业	Society & Work
@@ -4551,6 +4612,7 @@ insolence	emotion_character	情感与品格	Emotion & Character
 insolent	emotion_character	情感与品格	Emotion & Character
 insolvency	society_business	社会与职业	Society & Work
 inspection	academic_inquiry	学术探究	Academic Inquiry
+inspector	society_business	社会与职业	Society & Work
 inspiration	academic_inquiry	学术探究	Academic Inquiry
 inspirational	culture_history	文化与历史	Culture & History
 instability	academic_inquiry	学术探究	Academic Inquiry
@@ -4820,12 +4882,16 @@ keystone	nature_weather	自然与天气	Nature & Weather
 kickstand	travel_transport	出行与交通	Travel & Transport
 kidnapping	society_business	社会与职业	Society & Work
 kidney	body_sports	身体与运动	Body & Sports
+kimono	clothing_shopping	服饰与购物	Clothing & Shopping
+kimono	culture_history	文化与历史	Culture & History
 kind	emotion_character	情感与品格	Emotion & Character
 kindergarten	emotion_character	情感与品格	Emotion & Character
 kindle	emotion_character	情感与品格	Emotion & Character
 kindling	emotion_character	情感与品格	Emotion & Character
 kindly	emotion_character	情感与品格	Emotion & Character
 kindness	emotion_character	情感与品格	Emotion & Character
+kinematics	science_math_tech	科学·数学·技术	Science, Math & Tech
+kinematics	academic_inquiry	学术探究	Academic Inquiry
 king	culture_history	文化与历史	Culture & History
 kingdom	culture_history	文化与历史	Culture & History
 kingly	culture_history	文化与历史	Culture & History
@@ -4874,15 +4940,19 @@ ladybug	animals_plants	动物与植物	Animals & Plants
 ladyship	travel_transport	出行与交通	Travel & Transport
 lake	nature_weather	自然与天气	Nature & Weather
 lake	geography_places	地理与场所	Geography & Places
+lamb	animals_plants	动物与植物	Animals & Plants
 lambaste	academic_inquiry	学术探究	Academic Inquiry
 lambskin	body_sports	身体与运动	Body & Sports
 lament	academic_inquiry	学术探究	Academic Inquiry
 lamentable	home_living	家居与生活	Home & Living
 lamentation	academic_inquiry	学术探究	Academic Inquiry
+lamp	home_living	家居与生活	Home & Living
 landlady	home_living	家居与生活	Home & Living
 landlord	home_living	家居与生活	Home & Living
 landmark	travel_transport	出行与交通	Travel & Transport
 landscaper	art_music	艺术与音乐	Art & Music
+lane	travel_transport	出行与交通	Travel & Transport
+lane	geography_places	地理与场所	Geography & Places
 language	language_media	语言与传媒	Language & Media
 lantern	culture_history	文化与历史	Culture & History
 lapidary	society_business	社会与职业	Society & Work
@@ -4919,6 +4989,8 @@ leadership	society_business	社会与职业	Society & Work
 leaf	animals_plants	动物与植物	Animals & Plants
 leaf	nature_weather	自然与天气	Nature & Weather
 leaflet	nature_weather	自然与天气	Nature & Weather
+league	body_sports	身体与运动	Body & Sports
+league	society_business	社会与职业	Society & Work
 leap	body_sports	身体与运动	Body & Sports
 learn	school_learning	学校与学习	School & Learning
 learned	school_learning	学校与学习	School & Learning
@@ -5025,6 +5097,7 @@ liqueur	food_health	饮食与健康	Food & Health
 liquidate	time_calendar	时间与历法	Time & Calendar
 liquidation	academic_inquiry	学术探究	Academic Inquiry
 liquidity	academic_inquiry	学术探究	Academic Inquiry
+liquor	food_health	饮食与健康	Food & Health
 listen	language_media	语言与传媒	Language & Media
 listen	art_music	艺术与音乐	Art & Music
 literacy	school_learning	学校与学习	School & Learning
@@ -5056,6 +5129,8 @@ location	academic_inquiry	学术探究	Academic Inquiry
 locomotion	academic_inquiry	学术探究	Academic Inquiry
 locomotive	culture_history	文化与历史	Culture & History
 locust	animals_plants	动物与植物	Animals & Plants
+lodge	home_living	家居与生活	Home & Living
+lodge	travel_transport	出行与交通	Travel & Transport
 loft	home_living	家居与生活	Home & Living
 logic	culture_history	文化与历史	Culture & History
 logical	culture_history	文化与历史	Culture & History
@@ -5077,6 +5152,7 @@ loser	body_sports	身体与运动	Body & Sports
 loss	society_business	社会与职业	Society & Work
 lossless	society_business	社会与职业	Society & Work
 lost	body_sports	身体与运动	Body & Sports
+lotus	animals_plants	动物与植物	Animals & Plants
 loudness	academic_inquiry	学术探究	Academic Inquiry
 louse	animals_plants	动物与植物	Animals & Plants
 louver	home_living	家居与生活	Home & Living
@@ -5135,11 +5211,15 @@ magnetosphere	science_math_tech	科学·数学·技术	Science, Math & Tech
 magnification	academic_inquiry	学术探究	Academic Inquiry
 magpie	animals_plants	动物与植物	Animals & Plants
 mahogany	animals_plants	动物与植物	Animals & Plants
+maid	self_family	自我与家庭	Self & Family
+maid	society_business	社会与职业	Society & Work
 mail	language_media	语言与传媒	Language & Media
 mainframe	science_math_tech	科学·数学·技术	Science, Math & Tech
 mainland	geography_places	地理与场所	Geography & Places
 maintainable	academic_inquiry	学术探究	Academic Inquiry
 maize	food_health	饮食与健康	Food & Health
+majesty	society_business	社会与职业	Society & Work
+majesty	culture_history	文化与历史	Culture & History
 majority	society_business	社会与职业	Society & Work
 maker	society_business	社会与职业	Society & Work
 makeup	clothing_shopping	服饰与购物	Clothing & Shopping
@@ -5244,6 +5324,7 @@ mattress	home_living	家居与生活	Home & Living
 maturation	academic_inquiry	学术探究	Academic Inquiry
 mature	emotion_character	情感与品格	Emotion & Character
 maturity	academic_inquiry	学术探究	Academic Inquiry
+mauve	clothing_shopping	服饰与购物	Clothing & Shopping
 maximization	academic_inquiry	学术探究	Academic Inquiry
 mayfly	animals_plants	动物与植物	Animals & Plants
 mayonnaise	food_health	饮食与健康	Food & Health
@@ -5274,6 +5355,7 @@ media	language_media	语言与传媒	Language & Media
 median	language_media	语言与传媒	Language & Media
 mediate	language_media	语言与传媒	Language & Media
 mediation	language_media	语言与传媒	Language & Media
+medical	food_health	饮食与健康	Food & Health
 medically	society_business	社会与职业	Society & Work
 medication	food_health	饮食与健康	Food & Health
 medicinal	food_health	饮食与健康	Food & Health
@@ -5313,6 +5395,7 @@ mentor	academic_inquiry	学术探究	Academic Inquiry
 mentorship	travel_transport	出行与交通	Travel & Transport
 menu	food_health	饮食与健康	Food & Health
 merchandise	clothing_shopping	服饰与购物	Clothing & Shopping
+merchant	society_business	社会与职业	Society & Work
 merciful	emotion_character	情感与品格	Emotion & Character
 mercifully	emotion_character	情感与品格	Emotion & Character
 merciless	emotion_character	情感与品格	Emotion & Character
@@ -5320,6 +5403,7 @@ mercy	emotion_character	情感与品格	Emotion & Character
 merger	society_business	社会与职业	Society & Work
 merry	emotion_character	情感与品格	Emotion & Character
 message	language_media	语言与传媒	Language & Media
+messenger	language_media	语言与传媒	Language & Media
 metabolism	academic_inquiry	学术探究	Academic Inquiry
 metadata	science_math_tech	科学·数学·技术	Science, Math & Tech
 metal	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -5569,6 +5653,7 @@ mouth	body_sports	身体与运动	Body & Sports
 mouthful	body_sports	身体与运动	Body & Sports
 movable	academic_inquiry	学术探究	Academic Inquiry
 moveable	academic_inquiry	学术探究	Academic Inquiry
+movement	body_sports	身体与运动	Body & Sports
 movie	art_music	艺术与音乐	Art & Music
 mozzarella	food_health	饮食与健康	Food & Health
 mr	society_business	社会与职业	Society & Work
@@ -5653,6 +5738,8 @@ naturally	society_business	社会与职业	Society & Work
 naturalness	nature_weather	自然与天气	Nature & Weather
 nature	nature_weather	自然与天气	Nature & Weather
 naturist	nature_weather	自然与天气	Nature & Weather
+naval	travel_transport	出行与交通	Travel & Transport
+naval	society_business	社会与职业	Society & Work
 navigable	academic_inquiry	学术探究	Academic Inquiry
 navigate	travel_transport	出行与交通	Travel & Transport
 navigator	travel_transport	出行与交通	Travel & Transport
@@ -5787,6 +5874,7 @@ oasis	geography_places	地理与场所	Geography & Places
 oat	food_health	饮食与健康	Food & Health
 oatcake	food_health	饮食与健康	Food & Health
 oatmeal	food_health	饮食与健康	Food & Health
+obedience	emotion_character	情感与品格	Emotion & Character
 obesity	academic_inquiry	学术探究	Academic Inquiry
 objection	academic_inquiry	学术探究	Academic Inquiry
 objectionable	academic_inquiry	学术探究	Academic Inquiry
@@ -5867,6 +5955,8 @@ oppression	academic_inquiry	学术探究	Academic Inquiry
 oppressive	language_media	语言与传媒	Language & Media
 optical	academic_inquiry	学术探究	Academic Inquiry
 optically	society_business	社会与职业	Society & Work
+optics	science_math_tech	科学·数学·技术	Science, Math & Tech
+optics	academic_inquiry	学术探究	Academic Inquiry
 optimally	society_business	社会与职业	Society & Work
 optimism	academic_inquiry	学术探究	Academic Inquiry
 optimistic	emotion_character	情感与品格	Emotion & Character
@@ -6002,6 +6092,7 @@ overzealous	academic_inquiry	学术探究	Academic Inquiry
 ovule	science_math_tech	科学·数学·技术	Science, Math & Tech
 owl	animals_plants	动物与植物	Animals & Plants
 ownership	travel_transport	出行与交通	Travel & Transport
+ox	animals_plants	动物与植物	Animals & Plants
 oxidation	academic_inquiry	学术探究	Academic Inquiry
 oxygen	science_math_tech	科学·数学·技术	Science, Math & Tech
 oxygenation	society_business	社会与职业	Society & Work
@@ -6009,6 +6100,8 @@ oxymoron	language_media	语言与传媒	Language & Media
 oyster	animals_plants	动物与植物	Animals & Plants
 pace	art_music	艺术与音乐	Art & Music
 pact	society_business	社会与职业	Society & Work
+paddle	body_sports	身体与运动	Body & Sports
+paddle	travel_transport	出行与交通	Travel & Transport
 pain	food_health	饮食与健康	Food & Health
 painful	food_health	饮食与健康	Food & Health
 painfully	food_health	饮食与健康	Food & Health
@@ -6082,6 +6175,7 @@ partisan	society_business	社会与职业	Society & Work
 partition	academic_inquiry	学术探究	Academic Inquiry
 partner	society_business	社会与职业	Society & Work
 partnership	society_business	社会与职业	Society & Work
+partridge	animals_plants	动物与植物	Animals & Plants
 party	society_business	社会与职业	Society & Work
 pass	school_learning	学校与学习	School & Learning
 passable	school_learning	学校与学习	School & Learning
@@ -6146,6 +6240,8 @@ peerage	emotion_character	情感与品格	Emotion & Character
 pelican	animals_plants	动物与植物	Animals & Plants
 pen	school_learning	学校与学习	School & Learning
 penal	school_learning	学校与学习	School & Learning
+penalty	body_sports	身体与运动	Body & Sports
+penalty	society_business	社会与职业	Society & Work
 pencil	school_learning	学校与学习	School & Learning
 penetrative	academic_inquiry	学术探究	Academic Inquiry
 penguin	animals_plants	动物与植物	Animals & Plants
@@ -6229,6 +6325,7 @@ photography	art_music	艺术与音乐	Art & Music
 photon	art_music	艺术与音乐	Art & Music
 photonic	art_music	艺术与音乐	Art & Music
 photosynthesis	school_learning	学校与学习	School & Learning
+phrase	language_media	语言与传媒	Language & Media
 physical	science_math_tech	科学·数学·技术	Science, Math & Tech
 physicality	science_math_tech	科学·数学·技术	Science, Math & Tech
 physically	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -6237,6 +6334,7 @@ physics	science_math_tech	科学·数学·技术	Science, Math & Tech
 physiology	academic_inquiry	学术探究	Academic Inquiry
 pianist	academic_inquiry	学术探究	Academic Inquiry
 piano	art_music	艺术与音乐	Art & Music
+picnic	food_health	饮食与健康	Food & Health
 picture	art_music	艺术与音乐	Art & Music
 pier	travel_transport	出行与交通	Travel & Transport
 pier	geography_places	地理与场所	Geography & Places
@@ -6252,6 +6350,7 @@ pill	food_health	饮食与健康	Food & Health
 pillage	food_health	饮食与健康	Food & Health
 pillar	home_living	家居与生活	Home & Living
 pillow	food_health	饮食与健康	Food & Health
+pilot	travel_transport	出行与交通	Travel & Transport
 pimento	food_health	饮食与健康	Food & Health
 pinafore	clothing_shopping	服饰与购物	Clothing & Shopping
 pincer	home_living	家居与生活	Home & Living
@@ -6329,6 +6428,8 @@ poetry	language_media	语言与传媒	Language & Media
 point	science_math_tech	科学·数学·技术	Science, Math & Tech
 pointer	science_math_tech	科学·数学·技术	Science, Math & Tech
 pointless	science_math_tech	科学·数学·技术	Science, Math & Tech
+poison	food_health	饮食与健康	Food & Health
+poison	science_math_tech	科学·数学·技术	Science, Math & Tech
 poisonous	academic_inquiry	学术探究	Academic Inquiry
 polarity	academic_inquiry	学术探究	Academic Inquiry
 polarization	academic_inquiry	学术探究	Academic Inquiry
@@ -7161,6 +7262,7 @@ reused	nature_weather	自然与天气	Nature & Weather
 revelation	academic_inquiry	学术探究	Academic Inquiry
 revenue	society_business	社会与职业	Society & Work
 reverb	art_music	艺术与音乐	Art & Music
+reverence	emotion_character	情感与品格	Emotion & Character
 reverend	culture_history	文化与历史	Culture & History
 reverent	home_living	家居与生活	Home & Living
 reverse	language_media	语言与传媒	Language & Media
@@ -7198,6 +7300,7 @@ rhythm	language_media	语言与传媒	Language & Media
 rhythm	art_music	艺术与音乐	Art & Music
 rhythmic	language_media	语言与传媒	Language & Media
 rhythmic	art_music	艺术与音乐	Art & Music
+ribbon	clothing_shopping	服饰与购物	Clothing & Shopping
 rice	food_health	饮食与健康	Food & Health
 rice	animals_plants	动物与植物	Animals & Plants
 richness	academic_inquiry	学术探究	Academic Inquiry
@@ -7225,6 +7328,7 @@ river	geography_places	地理与场所	Geography & Places
 road	travel_transport	出行与交通	Travel & Transport
 roadway	travel_transport	出行与交通	Travel & Transport
 roast	food_health	饮食与健康	Food & Health
+robin	animals_plants	动物与植物	Animals & Plants
 robot	science_math_tech	科学·数学·技术	Science, Math & Tech
 robotic	science_math_tech	科学·数学·技术	Science, Math & Tech
 robustness	academic_inquiry	学术探究	Academic Inquiry
@@ -7243,6 +7347,7 @@ rook	animals_plants	动物与植物	Animals & Plants
 room	home_living	家居与生活	Home & Living
 roomful	home_living	家居与生活	Home & Living
 roommate	home_living	家居与生活	Home & Living
+rooster	animals_plants	动物与植物	Animals & Plants
 rope	science_math_tech	科学·数学·技术	Science, Math & Tech
 rose	animals_plants	动物与植物	Animals & Plants
 rose	time_calendar	时间与历法	Time & Calendar
@@ -7266,6 +7371,7 @@ royalty	culture_history	文化与历史	Culture & History
 rubber	science_math_tech	科学·数学·技术	Science, Math & Tech
 rudeness	academic_inquiry	学术探究	Academic Inquiry
 rug	home_living	家居与生活	Home & Living
+rugby	body_sports	身体与运动	Body & Sports
 ruin	culture_history	文化与历史	Culture & History
 ruination	society_business	社会与职业	Society & Work
 ruinous	academic_inquiry	学术探究	Academic Inquiry
@@ -7298,6 +7404,8 @@ safeguard	society_business	社会与职业	Society & Work
 saga	language_media	语言与传媒	Language & Media
 sagacious	academic_inquiry	学术探究	Academic Inquiry
 sage	animals_plants	动物与植物	Animals & Plants
+sail	body_sports	身体与运动	Body & Sports
+sail	travel_transport	出行与交通	Travel & Transport
 sailing	body_sports	身体与运动	Body & Sports
 sailing	travel_transport	出行与交通	Travel & Transport
 saint	culture_history	文化与历史	Culture & History
@@ -7368,6 +7476,7 @@ scarcity	travel_transport	出行与交通	Travel & Transport
 scared	emotion_character	情感与品格	Emotion & Character
 scarf	clothing_shopping	服饰与购物	Clothing & Shopping
 scarily	emotion_character	情感与品格	Emotion & Character
+scarlet	clothing_shopping	服饰与购物	Clothing & Shopping
 scary	emotion_character	情感与品格	Emotion & Character
 scholar	academic_inquiry	学术探究	Academic Inquiry
 scholarly	academic_inquiry	学术探究	Academic Inquiry
@@ -7457,6 +7566,8 @@ sell	clothing_shopping	服饰与购物	Clothing & Shopping
 sell	society_business	社会与职业	Society & Work
 seller	clothing_shopping	服饰与购物	Clothing & Shopping
 seller	society_business	社会与职业	Society & Work
+semantics	language_media	语言与传媒	Language & Media
+semantics	academic_inquiry	学术探究	Academic Inquiry
 semester	school_learning	学校与学习	School & Learning
 semicircular	science_math_tech	科学·数学·技术	Science, Math & Tech
 seminar	school_learning	学校与学习	School & Learning
@@ -7477,6 +7588,8 @@ sentence	language_media	语言与传媒	Language & Media
 sentiment	emotion_character	情感与品格	Emotion & Character
 sentimental	emotion_character	情感与品格	Emotion & Character
 sentimentality	emotion_character	情感与品格	Emotion & Character
+sentry	society_business	社会与职业	Society & Work
+sentry	culture_history	文化与历史	Culture & History
 separation	academic_inquiry	学术探究	Academic Inquiry
 separatism	academic_inquiry	学术探究	Academic Inquiry
 separatist	academic_inquiry	学术探究	Academic Inquiry
@@ -7485,11 +7598,15 @@ sequester	food_health	饮食与健康	Food & Health
 sequoia	animals_plants	动物与植物	Animals & Plants
 serendipity	academic_inquiry	学术探究	Academic Inquiry
 serenity	academic_inquiry	学术探究	Academic Inquiry
+sergeant	society_business	社会与职业	Society & Work
+sergeant	culture_history	文化与历史	Culture & History
 serially	society_business	社会与职业	Society & Work
 serious	emotion_character	情感与品格	Emotion & Character
 seriousness	academic_inquiry	学术探究	Academic Inquiry
 sermon	culture_history	文化与历史	Culture & History
 serpent	animals_plants	动物与植物	Animals & Plants
+servant	self_family	自我与家庭	Self & Family
+servant	society_business	社会与职业	Society & Work
 server	science_math_tech	科学·数学·技术	Science, Math & Tech
 service	society_business	社会与职业	Society & Work
 serviceable	society_business	社会与职业	Society & Work
@@ -7503,6 +7620,7 @@ severance	society_business	社会与职业	Society & Work
 severity	academic_inquiry	学术探究	Academic Inquiry
 sewage	society_business	社会与职业	Society & Work
 shade	art_music	艺术与音乐	Art & Music
+shadow	nature_weather	自然与天气	Nature & Weather
 shame	emotion_character	情感与品格	Emotion & Character
 shameful	emotion_character	情感与品格	Emotion & Character
 shamefully	emotion_character	情感与品格	Emotion & Character
@@ -7644,6 +7762,8 @@ slavery	culture_history	文化与历史	Culture & History
 sled	travel_transport	出行与交通	Travel & Transport
 sleep	food_health	饮食与健康	Food & Health
 sleepless	food_health	饮食与健康	Food & Health
+sleeve	clothing_shopping	服饰与购物	Clothing & Shopping
+sleeveless	clothing_shopping	服饰与购物	Clothing & Shopping
 sleigh	travel_transport	出行与交通	Travel & Transport
 slight	nature_weather	自然与天气	Nature & Weather
 sling	clothing_shopping	服饰与购物	Clothing & Shopping
@@ -7749,6 +7869,8 @@ southeast	geography_places	地理与场所	Geography & Places
 southern	geography_places	地理与场所	Geography & Places
 southwest	geography_places	地理与场所	Geography & Places
 souvenir	travel_transport	出行与交通	Travel & Transport
+sovereign	society_business	社会与职业	Society & Work
+sovereign	culture_history	文化与历史	Culture & History
 sow	animals_plants	动物与植物	Animals & Plants
 space	science_math_tech	科学·数学·技术	Science, Math & Tech
 spacecraft	art_music	艺术与音乐	Art & Music
@@ -8050,6 +8172,7 @@ sunbeam	home_living	家居与生活	Home & Living
 sunday	time_calendar	时间与历法	Time & Calendar
 sundial	time_calendar	时间与历法	Time & Calendar
 sunflower	nature_weather	自然与天气	Nature & Weather
+sunhat	clothing_shopping	服饰与购物	Clothing & Shopping
 sunlight	nature_weather	自然与天气	Nature & Weather
 sunny	nature_weather	自然与天气	Nature & Weather
 sunrise	nature_weather	自然与天气	Nature & Weather
@@ -8069,6 +8192,7 @@ superfood	food_health	饮食与健康	Food & Health
 superfund	society_business	社会与职业	Society & Work
 superhighway	travel_transport	出行与交通	Travel & Transport
 superhuman	body_sports	身体与运动	Body & Sports
+superintendent	society_business	社会与职业	Society & Work
 superiority	academic_inquiry	学术探究	Academic Inquiry
 supermajority	society_business	社会与职业	Society & Work
 supermarket	society_business	社会与职业	Society & Work
@@ -8117,6 +8241,7 @@ survivalist	academic_inquiry	学术探究	Academic Inquiry
 susceptible	academic_inquiry	学术探究	Academic Inquiry
 sushi	food_health	饮食与健康	Food & Health
 suspension	society_business	社会与职业	Society & Work
+suspicion	emotion_character	情感与品格	Emotion & Character
 suspicious	academic_inquiry	学术探究	Academic Inquiry
 sustainability	academic_inquiry	学术探究	Academic Inquiry
 sustainable	academic_inquiry	学术探究	Academic Inquiry
@@ -8151,6 +8276,9 @@ symbolism	language_media	语言与传媒	Language & Media
 symbolize	language_media	语言与传媒	Language & Media
 symmetrical	academic_inquiry	学术探究	Academic Inquiry
 symmetrically	society_business	社会与职业	Society & Work
+symmetry	science_math_tech	科学·数学·技术	Science, Math & Tech
+symmetry	art_music	艺术与音乐	Art & Music
+symmetry	academic_inquiry	学术探究	Academic Inquiry
 sympathetic	emotion_character	情感与品格	Emotion & Character
 sympathize	emotion_character	情感与品格	Emotion & Character
 sympathy	emotion_character	情感与品格	Emotion & Character
@@ -8177,6 +8305,7 @@ tabbouleh	food_health	饮食与健康	Food & Health
 table	home_living	家居与生活	Home & Living
 tablet	science_math_tech	科学·数学·技术	Science, Math & Tech
 tacit	emotion_character	情感与品格	Emotion & Character
+tackle	body_sports	身体与运动	Body & Sports
 tactic	society_business	社会与职业	Society & Work
 tactical	society_business	社会与职业	Society & Work
 tactically	society_business	社会与职业	Society & Work
@@ -8235,6 +8364,8 @@ technician	society_business	社会与职业	Society & Work
 technological	science_math_tech	科学·数学·技术	Science, Math & Tech
 technology	science_math_tech	科学·数学·技术	Science, Math & Tech
 teenager	self_family	自我与家庭	Self & Family
+telegraph	language_media	语言与传媒	Language & Media
+telegraph	science_math_tech	科学·数学·技术	Science, Math & Tech
 telephone	science_math_tech	科学·数学·技术	Science, Math & Tech
 telephonic	science_math_tech	科学·数学·技术	Science, Math & Tech
 telescope	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -8243,6 +8374,7 @@ television	language_media	语言与传媒	Language & Media
 tell	language_media	语言与传媒	Language & Media
 teller	language_media	语言与传媒	Language & Media
 temerity	academic_inquiry	学术探究	Academic Inquiry
+temper	emotion_character	情感与品格	Emotion & Character
 temperate	nature_weather	自然与天气	Nature & Weather
 temperate	geography_places	地理与场所	Geography & Places
 temperature	nature_weather	自然与天气	Nature & Weather
@@ -8348,6 +8480,7 @@ thrilled	emotion_character	情感与品格	Emotion & Character
 throat	body_sports	身体与运动	Body & Sports
 throb	body_sports	身体与运动	Body & Sports
 throughout	academic_inquiry	学术探究	Academic Inquiry
+throw	body_sports	身体与运动	Body & Sports
 thumb	body_sports	身体与运动	Body & Sports
 thunder	nature_weather	自然与天气	Nature & Weather
 thunderous	nature_weather	自然与天气	Nature & Weather
@@ -8380,12 +8513,15 @@ titmouse	animals_plants	动物与植物	Animals & Plants
 toad	animals_plants	动物与植物	Animals & Plants
 toadstool	society_business	社会与职业	Society & Work
 toast	food_health	饮食与健康	Food & Health
+tobacco	food_health	饮食与健康	Food & Health
 today	time_calendar	时间与历法	Time & Calendar
 toe	body_sports	身体与运动	Body & Sports
 togetherness	academic_inquiry	学术探究	Academic Inquiry
 toilet	home_living	家居与生活	Home & Living
 tokyo	geography_places	地理与场所	Geography & Places
 tomato	food_health	饮食与健康	Food & Health
+tomb	culture_history	文化与历史	Culture & History
+tomb	geography_places	地理与场所	Geography & Places
 tomorrow	time_calendar	时间与历法	Time & Calendar
 tonal	art_music	艺术与音乐	Art & Music
 tonality	art_music	艺术与音乐	Art & Music
@@ -8400,6 +8536,8 @@ toothache	food_health	饮食与健康	Food & Health
 toothbrush	art_music	艺术与音乐	Art & Music
 toothless	body_sports	身体与运动	Body & Sports
 toothpaste	body_sports	身体与运动	Body & Sports
+topaz	clothing_shopping	服饰与购物	Clothing & Shopping
+topaz	science_math_tech	科学·数学·技术	Science, Math & Tech
 topcoat	clothing_shopping	服饰与购物	Clothing & Shopping
 topical	academic_inquiry	学术探究	Academic Inquiry
 topically	society_business	社会与职业	Society & Work
@@ -8457,6 +8595,7 @@ training	school_learning	学校与学习	School & Learning
 training	body_sports	身体与运动	Body & Sports
 training	travel_transport	出行与交通	Travel & Transport
 trajectory	travel_transport	出行与交通	Travel & Transport
+tram	travel_transport	出行与交通	Travel & Transport
 tranquil	emotion_character	情感与品格	Emotion & Character
 tranquility	academic_inquiry	学术探究	Academic Inquiry
 transaction	society_business	社会与职业	Society & Work
@@ -8562,6 +8701,7 @@ tune	art_music	艺术与音乐	Art & Music
 tunnel	home_living	家居与生活	Home & Living
 tunnel	travel_transport	出行与交通	Travel & Transport
 turban	society_business	社会与职业	Society & Work
+turbine	science_math_tech	科学·数学·技术	Science, Math & Tech
 turkey	geography_places	地理与场所	Geography & Places
 turnpike	travel_transport	出行与交通	Travel & Transport
 turpitude	emotion_character	情感与品格	Emotion & Character
@@ -8825,6 +8965,7 @@ valuation	academic_inquiry	学术探究	Academic Inquiry
 value	society_business	社会与职业	Society & Work
 valve	home_living	家居与生活	Home & Living
 van	travel_transport	出行与交通	Travel & Transport
+vanity	emotion_character	情感与品格	Emotion & Character
 vapid	emotion_character	情感与品格	Emotion & Character
 vaporization	academic_inquiry	学术探究	Academic Inquiry
 vaporize	science_math_tech	科学·数学·技术	Science, Math & Tech
@@ -8978,6 +9119,8 @@ warmth	emotion_character	情感与品格	Emotion & Character
 warmth	nature_weather	自然与天气	Nature & Weather
 warrant	society_business	社会与职业	Society & Work
 warrantless	society_business	社会与职业	Society & Work
+warrior	society_business	社会与职业	Society & Work
+warrior	culture_history	文化与历史	Culture & History
 warship	society_business	社会与职业	Society & Work
 wasabi	food_health	饮食与健康	Food & Health
 washable	academic_inquiry	学术探究	Academic Inquiry
@@ -9010,6 +9153,8 @@ wearable	clothing_shopping	服饰与购物	Clothing & Shopping
 wearer	clothing_shopping	服饰与购物	Clothing & Shopping
 wearily	clothing_shopping	服饰与购物	Clothing & Shopping
 weariness	clothing_shopping	服饰与购物	Clothing & Shopping
+weary	body_sports	身体与运动	Body & Sports
+weary	emotion_character	情感与品格	Emotion & Character
 weasel	animals_plants	动物与植物	Animals & Plants
 weather	nature_weather	自然与天气	Nature & Weather
 weave	art_music	艺术与音乐	Art & Music
@@ -9017,6 +9162,9 @@ weaving	art_music	艺术与音乐	Art & Music
 web	science_math_tech	科学·数学·技术	Science, Math & Tech
 website	language_media	语言与传媒	Language & Media
 website	science_math_tech	科学·数学·技术	Science, Math & Tech
+wedding	self_family	自我与家庭	Self & Family
+wedding	clothing_shopping	服饰与购物	Clothing & Shopping
+wedding	culture_history	文化与历史	Culture & History
 wednesday	time_calendar	时间与历法	Time & Calendar
 week	time_calendar	时间与历法	Time & Calendar
 weekend	time_calendar	时间与历法	Time & Calendar

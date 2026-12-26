@@ -33,10 +33,10 @@ def _json(rel: str) -> dict:
 
 class TestV165Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.68.0")
-        self.assertIn('version = "1.68.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("1.68.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertIn("1.68.0", (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.69.0")
+        self.assertIn('version = "1.69.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("1.69.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertIn("1.69.0", (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
 
     def test_core_and_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -47,17 +47,17 @@ class TestV165Data(unittest.TestCase):
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 2581)
+        self.assertEqual(len(usage), 2645)
         self.assertEqual(len(usage), len(USAGE_NOTES))
-        self.assertEqual(len({r["word"].lower() for r in usage}), 2337)
-        self.assertEqual(len(USAGE_BY_WORD), 2337)
+        self.assertEqual(len({r["word"].lower() for r in usage}), 2401)
+        self.assertEqual(len(USAGE_BY_WORD), 2401)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 2581)
-        self.assertEqual(len({r["example_original"] for r in usage}), 2581)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 2645)
+        self.assertEqual(len({r["example_original"] for r in usage}), 2645)
         self.assertEqual((ROOT / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"),
                          (ROOT / "src" / "cijie" / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"))
         self.assertEqual(Counter(r["grade_band"] for r in usage),
-                         {"G1": 215, "G2": 289, "G3": 1033, "G4": 306, "G5": 346, "G6": 302, "G7": 90})
+                         {"G1": 215, "G2": 289, "G3": 1033, "G4": 322, "G5": 362, "G6": 318, "G7": 106})
 
     def test_senses_phrases_expansion(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
@@ -80,8 +80,8 @@ class TestV165Data(unittest.TestCase):
     def test_topic_index_and_runtime(self):
         topics = _rows(ROOT / "data" / "cijie_word_topics.tsv")
         words = {r["word"].lower() for r in topics if r.get("word")}
-        self.assertEqual(len(topics), 9166)
-        self.assertEqual(len(words), 8744)
+        self.assertEqual(len(topics), 9314)
+        self.assertEqual(len(words), 8848)
         as_map: dict[str, list[str]] = {}
         for r in topics:
             as_map.setdefault(r["word"].lower(), []).append(r["topic"])
@@ -254,7 +254,7 @@ class TestV165Reports(unittest.TestCase):
             text = p.read_text(encoding="utf-8")
             for tok in tokens:
                 self.assertIn(tok, text, (rel, tok))
-        spec = importlib.util.spec_from_file_location("doc_consistency_v168", ROOT / "scripts" / "doc_consistency_v168.py")
+        spec = importlib.util.spec_from_file_location("doc_consistency_v169", ROOT / "scripts" / "doc_consistency_v169.py")
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         out = mod.check()

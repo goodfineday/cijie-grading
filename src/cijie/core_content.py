@@ -596,6 +596,19 @@ for _entry in CORE_ENTRIES:
             if _ov.get(_k):
                 _entry[_k] = _ov[_k]
 
+# v1.69：代词一致性修复 + 模板化开头定点改写（AI 模拟教师复审发现）。
+try:
+    from .content_overrides_v169 import CORE_CONTENT_OVERRIDES_V169 as _OV_V169
+except Exception:  # pragma: no cover
+    _OV_V169 = []
+_ov169_map = {str(e.get("word", "")).strip().lower(): e for e in _OV_V169}
+for _entry in CORE_ENTRIES:
+    _ov = _ov169_map.get(str(_entry.get("word", "")).strip().lower())
+    if _ov:
+        for _k in ("meaning_zh", "example_original", "example_zh"):
+            if _ov.get(_k):
+                _entry[_k] = _ov[_k]
+
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 
 

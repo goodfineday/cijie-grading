@@ -1,0 +1,146 @@
+{
+  "framework": "CiJie-Learning-Gain-v1.69",
+  "generated_at": "2026-12-26T10:50:07Z",
+  "data_origin": "synthetic_demo",
+  "synthetic": true,
+  "human_data": false,
+  "real_evidence": false,
+  "input_rows": 240,
+  "valid_rows": 240,
+  "validation_errors": [],
+  "validation_error_count": 0,
+  "ok": true,
+  "sample": {
+    "n_total": 240,
+    "n_treatment": 120,
+    "n_control": 120,
+    "n_delayed_available": 230,
+    "delayed_missing": 10,
+    "delayed_missing_rate": 0.0417,
+    "adequacy": "ok",
+    "min_per_group": 30
+  },
+  "groups": {
+    "treatment": {
+      "n": 120,
+      "pre_mean": 55.893,
+      "pre_sd": 10.976,
+      "post_mean": 62.447,
+      "post_sd": 11.469,
+      "gain_mean": 6.553,
+      "gain_sd": 5.095,
+      "delayed_n": 116,
+      "delayed_mean": 64.55,
+      "delayed_minus_post_mean": 1.961
+    },
+    "control": {
+      "n": 120,
+      "pre_mean": 54.609,
+      "pre_sd": 12.547,
+      "post_mean": 56.865,
+      "post_sd": 12.207,
+      "gain_mean": 2.255,
+      "gain_sd": 5.504,
+      "delayed_n": 114,
+      "delayed_mean": 55.677,
+      "delayed_minus_post_mean": -0.811
+    }
+  },
+  "primary": {
+    "gain_diff_treatment_minus_control": 4.2978,
+    "gain_diff_bootstrap_ci95": [
+      2.9301,
+      5.5047
+    ],
+    "cohen_d_gain": 0.8104,
+    "adjusted_post_diff": 4.4084,
+    "post_diff_raw": 5.5819,
+    "post_diff_bootstrap_ci95": [
+      2.4828,
+      8.5238
+    ],
+    "interpretation": "正增值表示处理组相对对照组提升更多；相关/增益不等于因果，需随机分组、盲法与预注册支持。"
+  },
+  "retention": {
+    "available": true,
+    "treatment_mean_delayed_minus_post": 1.961,
+    "control_mean_delayed_minus_post": -0.8106,
+    "retention_gain_diff": 2.7716,
+    "retention_bootstrap_ci95": [
+      1.3619,
+      4.0864
+    ],
+    "cohen_d_retention": 0.5219
+  },
+  "by_grade": {
+    "G4": {
+      "n_treatment": 24,
+      "n_control": 35,
+      "gain_diff": 5.1858,
+      "cohen_d": 0.9768
+    },
+    "G5": {
+      "n_treatment": 39,
+      "n_control": 29,
+      "gain_diff": 3.8044,
+      "cohen_d": 0.7184
+    },
+    "G6": {
+      "n_treatment": 27,
+      "n_control": 23,
+      "gain_diff": 4.562,
+      "cohen_d": 0.8358
+    },
+    "G7": {
+      "n_treatment": 30,
+      "n_control": 33,
+      "gain_diff": 3.887,
+      "cohen_d": 0.7447
+    }
+  },
+  "calibration_gate_demo": {
+    "eligible": false,
+    "reasons": [
+      "data_origin_not_real",
+      "n_participants_lt_300",
+      "n_items_lt_40",
+      "ethics_not_approved",
+      "guardian_consent_missing",
+      "human_review_missing",
+      "analysis_not_pre_registered"
+    ],
+    "requirements": {
+      "data_origin": "real/human/field",
+      "min_participants": 300,
+      "min_items": 40,
+      "ethics_approved": true,
+      "guardian_consent": true,
+      "human_review": true,
+      "pre_registered": true
+    },
+    "note": "该护栏仅用于防止模拟数据或未授权数据被误用于正式阈值/权重校准；不替代伦理审查与法律意见。"
+  },
+  "notes": [
+    "该报告仅验证分析管线与报告结构；合成演示不是学习效果证据。",
+    "真实数据需知情同意、伦理/学校审批、预注册、匿名化与脱敏聚合后才可分析。",
+    "学习增益不等于词项校准；calibration_gate 仍要求真实数据、伦理批准与人工审校，本报告不改变任何词项参数。"
+  ],
+  "simulation": {
+    "n_per_group": 120,
+    "treatment_gain_points": 7.0,
+    "control_gain_points": 2.0,
+    "retention_bonus_points": 3.0,
+    "attrition": 0.06,
+    "seed": 20261269,
+    "note": "所有数值为模拟参数，不对应任何真实学校、教师或学生。"
+  },
+  "real_data_guard_check": {
+    "ok": false,
+    "error": "real data requires --attest-real confirmation",
+    "real_evidence": false,
+    "note": "验证未确认的真实队列请求会被拒绝；合成数据标注为 synthetic_demo。"
+  },
+  "files": {
+    "synthetic_trial_tsv": "reports/v1.18/efficacy_trial_sim_v169.tsv"
+  }
+}

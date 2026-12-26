@@ -4111,7 +4111,7 @@ diplomat	外交官	The diplomat spoke at the meeting.	那位外交官在会上�
 exodus	大批离去	The storm caused an exodus from the beach.	暴风雨让海滩上的人纷纷离开。	G5
 fallout	放射性尘降	The report studies fallout from the test.	这份报告研究了核试验的辐射尘。	G6
 feather	羽毛	A white feather fell slowly.	一根白色的羽毛慢慢飘落。	G3
-firearm	枪械	The museum displays an old firearm.	博物馆展出了一件旧枪械。	G6
+firearm	枪械	A rusty firearm lay inside the museum case.	博物馆的展柜里放着一把生锈的旧枪械。	G6
 flock	羊群；鸟群	A flock of birds crossed the sky.	一群鸟飞过天空。	G3
 grim	严峻的	The news was grim but true.	这个消息很严峻，但却是真的。	G3
 moist	潮湿的	Keep the soil moist.	保持土壤湿润。	G4
@@ -4192,7 +4192,7 @@ chord	和弦	The song starts with a simple chord.	这首歌以一个简单的和
 crest	波峰；冠	A bird sat on the crest of the roof.	一只鸟停在屋脊上。	G3
 duel	决斗	The story includes a sword duel.	这个故事里有一场剑术决斗。	G4
 fetch	取来	Please fetch a glass of water.	请去倒杯水来。	G3
-grenade	手榴弹	The museum displays an old grenade.	博物馆展出了一枚旧手榴弹。	G5
+grenade	手榴弹	Visitors studied a deactivated grenade behind the glass.	参观者隔着玻璃端详一枚已拆解引信的手榴弹。	G5
 hamlet	小村庄	A small hamlet lies beyond the hill.	山那边有一个小村庄。	G4
 helm	舵；掌舵	The captain stood at the helm.	船长站在舵旁。	G4
 lobster	龙虾	We saw a lobster in the tank.	我们在水箱里看到了一只龙虾。	G4
@@ -5503,7 +5503,7 @@ clarify	澄清	Could you clarify the rule?	你能解释清楚这条规定吗？	
 cowboy	牛仔	The cowboy rode across the plain.	牛仔骑马穿过了平原。	G5
 dismiss	解雇；驳回	The judge will dismiss the case.	法官将驳回这起案件。	G6
 explorer	探险家	The explorer mapped the island.	那位探险家绘制了这座岛的地图。	G5
-ivory	象牙	The museum displays an ivory carving.	博物馆展出了一件象牙雕刻。	G5
+ivory	象牙	Carved ivory was traded along this coast long ago.	很久以前，这片海岸就有人交易象牙雕刻品。	G5
 lengthy	漫长的	We had a lengthy discussion.	我们进行了一次冗长的讨论。	G5
 levy	征税	The town will levy a small fee.	镇上将征收一小笔费用。	G5
 spinal	脊柱的	The doctor studied his spinal curve.	医生研究了他的脊柱弯曲情况。	G6
@@ -5955,7 +5955,7 @@ rematch	再赛	The players agreed to a rematch next week.	选手们同意下周�
 sapphire	蓝宝石	The ring held a small sapphire.	这枚戒指上镶着一颗小蓝宝石。	G5
 soluble	可溶的	This powder is soluble in warm water.	这种粉末可溶于温水。	G6
 sturdy	结实的	The sturdy table held every book.	这张结实的桌子放得下所有书。	G4
-torpedo	鱼雷	The museum displays an old torpedo model.	博物馆展出了一枚旧鱼雷模型。	G4
+torpedo	鱼雷	A scaled torpedo model hung above the naval exhibit.	一艘按比例制作的鱼雷模型悬挂在海军展品上方。	G4
 trolley	手推车	He pushed the trolley through the narrow aisle.	他推着手推车穿过狭窄的过道。	G5
 blender	搅拌机	The blender makes a smooth fruit drink.	搅拌机能做出细腻的水果饮品。	G6
 chaplain	牧师	The hospital chaplain visited the quiet ward.	医院院牧探访了安静的病房。	G5
@@ -6165,7 +6165,7 @@ waffle	华夫饼	We shared a warm waffle at the stall.	我们在摊位分吃了�
 winery	酿酒厂	The winery offers tours of its old cellar.	这家酒庄开放参观它的旧酒窖。	G7
 zipper	拉链	The zipper on my coat is stuck.	我外套上的拉链卡住了。	G6
 airfield	飞机场	The small airfield serves local flying clubs.	这座小机场为当地飞行俱乐部服务。	G6
-chariot	战车；马车	The museum displays a wooden chariot.	博物馆展出了一辆木制战车。	G4
+chariot	战车；马车	Workers rebuilt the ancient chariot from bronze fragments.	工作人员用青铜残片复原了那辆古代战车。	G4
 cheddar	切达奶酪	A slice of cheddar melted on the toast.	一片切达奶酪在吐司上融化了。	G6
 cholera	霍乱	Clean water helps prevent cholera.	干净的水有助于预防霍乱。	G5
 clinch	确定；紧握	One more point will clinch the match.	再得一分就能锁定这场比赛。	G5
@@ -7020,7 +7020,7 @@ aerosol	气雾剂	The aerosol spray cools the air briefly.	这种喷雾能让空
 blot	污点；吸干	Ink left a dark blot on the page.	墨水在纸上留下了一块深色污渍。	G5
 cathode	阴极	Electrons flow toward the cathode.	电子流向阴极。	G6
 confetti	五彩纸屑	Confetti covered the stage after the show.	演出结束后五彩纸屑铺满了舞台。	G6
-corset	紧身胸衣	The museum displays a silk corset.	博物馆展出了一件丝绸束身衣。	G5
+corset	紧身胸衣	A silk corset from the 1950s rested on the table.	一件二十世纪五十年代的丝绸束身衣摆在桌上。	G5
 cortisol	皮质醇	Cortisol levels rise under stress.	压力之下皮质醇水平会升高。	G7
 curate	策展	She will curate an exhibit of local maps.	她将策划一场当地地图的展览。	G5
 dugout	独木舟；防空洞	A dugout canoe rested on the bank.	一只独木舟停在岸边。	G4
@@ -8004,7 +8004,7 @@ cower	畏缩	A shy dog may cower when shouted at.	胆小的狗被大声呵斥时
 dour	严厉的；阴沉的	He kept a dour expression during lunch.	吃午饭时他一直沉着脸。	G5
 larch	落叶松	A tall larch stands by the lake.	湖边立着一棵高大的落叶松。	G4
 sulk	生闷气	He tends to sulk after losing a game.	他输了比赛后容易生闷气。	G4
-batik	蜡染	She wore a bright batik shirt.	他穿了一件鲜亮的蜡染衬衫。	G6
+batik	蜡染	She wore a bright batik shirt to the school fair.	她穿着一件鲜亮的蜡染衬衫去参加学校集市。	G6
 blanch	变白；焯水	Blanch the beans for two minutes.	把豆子焯两分钟。	G6
 gape	张大嘴；裂开	A hole began to gape in the old roof.	旧屋顶上开始裂开一个大洞。	G5
 halide	卤化物	A halide salt contains a halogen element.	卤化物盐含有一种卤族元素。	G6
@@ -8252,7 +8252,7 @@ randomly	随机地	Samples were randomly selected.	样本是随机选取的。	G
 suspicion	怀疑	A small error raised suspicion.	一个小错误引起了怀疑。	G5
 therapist	治疗师	The therapist taught him simple breathing exercises.	治疗师教他简单的呼吸练习。	G7
 wholesale	批发；大规模的	The shop sells wholesale to local cafes.	这家店向当地咖啡馆批发销售。	G6
-artillery	火炮；炮兵	The museum displays artillery from the last century.	博物馆展出了上世纪的火炮。	G6
+artillery	火炮；炮兵	Old artillery once guarded the harbor entrance.	旧式火炮曾守卫着港口入口。	G6
 clearance	清除；余量	Workers need clearance around the machine.	机器周围需要留有通行空间。	G7
 countless	无数的	Countless stars appeared above the desert.	沙漠上空出现了无数颗星星。	G6
 detention	拘留；课后留校	The student received detention for being late.	那个学生因迟到被罚留校。	G7
@@ -8801,7 +8801,7 @@ charmed	着迷的；感到高兴的	We were charmed by the little garden behind 
 goodly	相当大的；可观的	A goodly number of volunteers arrived before eight.	相当多的志愿者八点前就到了。	G5
 gradual	逐渐的	The gradual change in the river's colour worried the farmers.	河水颜色逐渐变化，让农民们担忧起来。	G5
 airship	飞艇	An old airship poster hung above the library desk.	图书馆服务台上方挂着一张老飞艇的海报。	G5
-frigate	护卫舰；军舰	The museum displays a model of a sailing frigate.	博物馆展出了一艘帆船护卫舰的模型。	G4
+frigate	护卫舰；军舰	The frigate model shows how sailors rigged the sails.	这艘护卫舰模型展示了水手们如何装配船帆。	G4
 practise	练习；实践	You must practise the difficult line until it feels natural.	你必须反复练习这个难句，直到它听起来自然。	G5
 tortoise	陆龟	A slow tortoise crossed the garden path at noon.	中午时一只乌龟慢慢爬过花园小径。	G5
 converse	交谈；对话	It is pleasant to converse with people who listen well.	和善于倾听的人交谈是一件愉快的事。	G5
@@ -11038,7 +11038,7 @@ morose	忧郁的；闷闷不乐的	He looked morose after his favorite team lost
 mutually	相互地；共同地	The two clubs reached a mutually useful sharing agreement.	两家俱乐部达成了互利的使用共享协议。	G6
 omission	遗漏；省略	The editor corrected an omission in the list of names.	编辑纠正了名单中的一处遗漏。	G6
 optimism	乐观；乐观主义	The early sunshine gave the farmers a sense of optimism.	清晨的阳光给了农民一种乐观的情绪。	G6
-porcelain	瓷器	The museum displays a delicate porcelain bowl from the region.	博物馆展出了一只来自该地区的精致瓷碗。	G6
+porcelain	瓷器	A delicate porcelain bowl survived the shipwreck.	一只精致的瓷碗从沉船中保存了下来。	G6
 precedent	先例；前例	The village decision set a precedent for other coastal towns.	这个村庄的决定为其他沿海城镇开创了先例。	G6
 purchaser	购买者；买家	The purchaser asked for a receipt and a year of free repairs.	买家索要了收据和一年免费维修。	G6
 revolve	旋转；围绕	The small planets revolve around a bright central star.	这些小行星绕着一颗明亮的中心恒星运行。	G6
@@ -11385,7 +11385,7 @@ rudimentary	基本的；初步的	The campers built a rudimentary shelter from b
 socialist	社会主义的；社会主义者	The history class discussed socialist ideas in the nineteenth century.	历史课讨论了十九世纪的社会主义思想。	G7
 unsympathetic	不同情的；冷漠的	The strict manager seemed unsympathetic to the workers' request.	那位严厉的经理似乎对工人的请求无动于衷。	G7
 compunction	内疚；良心不安	The thief felt no compunction about taking the old bicycle.	那个小偷对偷走旧自行车毫无愧疚。	G7
-coronation	加冕礼	The museum displays a crown used in a royal coronation.	博物馆展出了一顶在王室加冕礼上用过的王冠。	G7
+coronation	加冕礼	The crown was made for a royal coronation.	这顶王冠是为王室加冕礼而制作的。	G7
 disperse	散开；分散	The morning fog began to disperse when the sun rose.	太阳升起时，晨雾开始消散。	G6
 drastic	剧烈的；果断的	The town took drastic steps to protect its old trees.	该镇采取了严厉措施保护古树。	G6
 frugal	节俭的；朴素的	My grandmother is frugal and keeps every useful box.	我祖母很节俭，每个有用的盒子都留着。	G6

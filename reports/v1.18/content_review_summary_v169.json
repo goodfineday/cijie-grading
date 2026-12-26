@@ -1,0 +1,27 @@
+{
+  "version": "1.69.0",
+  "kind": "ai_simulated_review_trail",
+  "reviewer_id": "ai_sim_teacher_v169",
+  "reviewer_type": "ai_simulated_teacher",
+  "synthetic": true,
+  "human_review": false,
+  "reviewed_at": "2026-12-26",
+  "total_items": 21784,
+  "by_layer": {
+    "core": 15753,
+    "usage": 2645,
+    "senses_phrases": 3295,
+    "passage": 91
+  },
+  "verdicts": {
+    "pass_rubric": 21784
+  },
+  "by_layer_verdict": {
+    "core:pass_rubric": 15753,
+    "passage:pass_rubric": 91,
+    "senses_phrases:pass_rubric": 3295,
+    "usage:pass_rubric": 2645
+  },
+  "ledger_file": "reports/v1.18/content_review_ledger_v169.tsv",
+  "note": "本台账为 AI 模拟教师按确定性规则逐条留痕，不冒充真人审校；真人复核须另行开展并单独记录，详见 docs/HUMAN_REVIEW_KIT_v1.69.md。"
+}

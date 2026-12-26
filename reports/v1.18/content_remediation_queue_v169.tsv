@@ -1,0 +1,301 @@
+﻿layer	word	grade_band	example_original	example_zh	translation_char_per_word_ratio	opening_trigram	opening_trigram_count	priority_score	priority	reason_codes	suggested_action
+core	limit	G3	There is a limit on the tickets.	票数有限制。	0.714	there is a	12	9	high	translation_ratio_extreme;template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	very	G1	The soup is very hot.	汤非常烫。	0.8	the soup is	9	7	high	translation_ratio_extreme;template_opening_9	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	edge	G2	A row of flowers grew along the edge of the path.	小路边缘长着一排花。	0.818	a row of	5	7	high	translation_ratio_extreme;template_opening_5	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	focus	G5	It is hard to focus on reading with so much noise.	这么吵，很难专心读书。	0.818	it is hard	7	7	high	translation_ratio_extreme;template_opening_7	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	salty	G6	The soup is a little salty.	这汤有点咸。	0.833	the soup is	9	7	high	translation_ratio_extreme;template_opening_9	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bed	G1	The cat curled up at the foot of the bed.	猫蜷缩在床脚。	0.6	the cat curled	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	behind	G1	The cat hid behind the door.	猫躲在门后。	0.833	the cat hid	2	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	close	G1	Close the book and look at the board.	合上书，看黑板。	0.75	close the book	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	light	G1	Please turn off the light when you leave.	离开时请关灯。	0.75	please turn off	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	loud	G1	The drum makes a loud sound.	鼓声很响。	0.667	the drum makes	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	thank	G1	I want to thank you for helping me.	谢谢你帮助我。	0.75	i want to	3	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fifth	G2	He lives on the fifth floor.	他住在五楼。	0.833	he lives on	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	important	G2	It is important to brush your teeth.	刷牙很重要。	0.714	it is important	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	island	G2	A tiny island sat in the middle of the lake.	湖中央有一座小岛。	0.8	a tiny island	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	sixth	G2	She lives on the sixth floor.	她住在六楼。	0.833	she lives on	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	spoon	G2	Eat the soup with a spoon.	用勺子喝汤。	0.833	eat the soup	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	toilet	G2	The toilet is at the end of the hall.	厕所在走廊尽头。	0.778	the toilet is	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	aware	G3	She is aware of the time.	她知道时间。	0.833	she is aware	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	blade	G3	The blade of the knife is sharp.	刀刃很锋利。	0.714	the blade of	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bottom	G3	The key is at the bottom of the bag.	钥匙在包的底部。	0.778	the key is	2	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	chase	G3	The dog likes to chase birds.	狗喜欢追鸟。	0.833	the dog likes	4	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	circle	G3	Draw a circle around the answer.	圈出答案。	0.667	draw a circle	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	dig	G3	The dog likes to dig holes.	狗喜欢挖洞。	0.833	the dog likes	4	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fold	G3	Fold the paper in half.	把纸对折。	0.8	fold the paper	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fond	G3	She is fond of old songs.	她喜欢老歌。	0.833	she is fond	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	height	G3	The height of the wall is two meters.	这堵墙高两米。	0.75	the height of	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	kit	G3	The first aid kit is in the car.	急救包在车里。	0.75	the first aid	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	later	G3	See you later after school.	放学后见。	0.8	see you later	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	main	G3	The main door is on the left.	正门在左边。	0.714	the main door	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	odd	G3	It is odd that the door is open.	门开着，真奇怪。	0.75	it is odd	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	pace	G3	He walked at a slow pace.	他慢步走着。	0.833	he walked at	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	rear	G3	The rear door is open.	后门开着。	0.8	the rear door	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	strip	G3	Tear off one strip of paper.	撕下一条纸。	0.833	tear off one	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	worry	G3	Do not worry about the test.	别担心测验。	0.833	do not worry	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bait	G4	The fish took the bait.	鱼咬钩了。	0.8	the fish took	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	gill	G4	A fish breathes with its gill.	鱼用鳃呼吸。	0.833	a fish breathes	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	pinch	G4	Add a pinch of salt.	加一撮盐。	0.8	add a pinch	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	posture	G4	Sit with a straight posture.	坐直身体。	0.8	sit with a	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	adept	G5	She is adept at solving puzzles.	她擅长解谜。	0.833	she is adept	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	cudgel	G5	The farmer leaned on a wooden cudgel while he watched the sheep.	农夫拄着一根木棍看羊。	0.833	the farmer leaned	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	gel	G5	Use gel to wash your hands.	用凝胶洗手。	0.833	use gel to	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	scratch	G5	A cat can scratch the sofa.	猫会抓沙发。	0.833	a cat can	2	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	sip	G5	Take a sip of hot tea.	抿一口热茶。	0.833	take a sip	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	strainer	G5	Pour the tea through a strainer into the cup.	把茶滤进杯子里。	0.778	pour the tea	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	eaglet	G6	The eaglet stretched its wings near the edge of the nest.	雏鹰在巢边舒展翅膀。	0.818	the eaglet stretched	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	petition	G6	Students signed a petition.	学生们在一份请愿书上签了名。	3.25	students signed a	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	advisable	G7	It is advisable to book tickets in advance.	最好提前订票。	0.75	it is advisable	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	criticize	G7	It is easier to criticize than to build something useful.	批评比建设容易。	0.7	it is easier	2	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	kilogram	G7	One kilogram equals a thousand grams.	1 千克等于 1000 克。	0.833	one kilogram equals	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	unpatriotic	G7	Dissent was unfairly labeled unpatriotic.	不同意见被不公平地贴上了不爱国的标签。	3.6	dissent was unfairly	1	5	medium	translation_ratio_extreme	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	day	G1	It was a clear day with a light breeze.	那天天气晴朗，微风轻拂。	1.111	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	quiet	G1	The library is quiet in the morning.	早晨的图书馆很安静。	1.286	the library is	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	red	G1	She wore a red scarf in winter.	冬天她围了一条红围巾。	1.429	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	sea	G1	We watched the sea from the hill.	我们从山上望着大海。	1.286	we watched the	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	card	G2	She wrote a thank-you card for her neighbor.	她给邻居写了一张感谢卡。	1.375	she wrote a	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	deck	G2	We watched the sunset from the deck.	我们在甲板上看日落。	1.286	we watched the	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	film	G2	We watched a short film about life in the desert.	我们看了一部关于沙漠生活的短片。	1.5	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	letter	G2	She wrote a letter to her grandmother.	她给奶奶写了一封信。	1.286	she wrote a	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	lovely	G2	We had a lovely day at the lake.	我们在湖边度过了美好的一天。	1.625	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	pretty	G2	She wore a pretty blue dress.	她穿着一条漂亮的蓝裙子。	1.833	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	rainy	G2	It was a rainy morning, so we stayed inside.	那是个下雨的早晨，所以我们待在家里。	1.778	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	rise	G2	We watched the sun rise behind the hills.	我们看着太阳从山后升起。	1.375	we watched the	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	saw	G2	He used a saw to cut the wood.	他用锯子锯木头。	0.875	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	stick	G2	He used a thin stick to support the seedling.	他用一根细木棍支撑着幼苗。	1.333	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	suit	G2	He wore a blue suit to the ceremony.	他穿着蓝色西装去参加典礼。	1.5	he wore a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	talk	G2	We had a long talk about our favorite books.	我们围绕最喜欢的书聊了很久。	1.444	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	theater	G2	We watched a play at the theater.	我们在剧院看了一场戏。	1.429	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	town	G2	The town has a library, a market, and a small cinema.	这个小镇有图书馆、集市和一家小电影院。	1.545	the town has	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	amusing	G3	The story is short and amusing.	这个故事简短又有趣。	1.5	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	army	G3	The old story tells about a brave army.	这个古老的故事讲述了一支勇敢的军队。	2.125	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	attempt	G3	She made a brave attempt to climb.	她勇敢地尝试往上爬。	1.286	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	belt	G3	He wore a brown belt.	他系着一条棕色腰带。	1.8	he wore a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bid	G3	She made a high bid for the painting.	她为那幅画出了一个高价。	1.375	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bow	G3	She wore a red bow in her hair.	她在头发上戴了一个红色蝴蝶结。	1.75	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	brief	G3	He gave a brief answer.	他给出了简短的回答。	1.8	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bulk	G3	The shop sells rice in bulk.	这家店散装出售大米。	1.5	the shop sells	17	4	medium	template_opening_17	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	cannon	G3	The museum shows an old cannon.	博物馆展出了一门旧大炮。	1.833	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	enemy	G3	The story tells of a brave enemy.	故事讲述了一个勇敢的敌人。	1.714	the story tells	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fancy	G3	She wore a fancy dress.	她穿了一条华丽的裙子。	2.0	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fee	G3	There is a small fee for the swimming class.	游泳课要收一小笔费用。	1.111	there is a	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	floor	G3	The library is on the second floor.	图书馆在二楼。	0.857	the library is	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fun	G3	We had a lot of fun at the beach.	我们在海滩上玩得很开心。	1.222	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	gasp	G3	He gave a gasp of surprise.	他惊讶得倒抽了一口气。	1.667	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	ghost	G3	The story is about a friendly ghost.	这个故事讲的是一位友善的幽灵。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	goods	G3	The shop sells farm goods.	这家店出售农产品。	1.6	the shop sells	17	4	medium	template_opening_17	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	grant	G3	The school will grant a small prize.	学校将颁发一个小奖项。	1.429	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	great	G3	We had a great view from the top of the hill.	我们从山顶看到了美丽的景色。	1.182	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	grin	G3	He gave a wide grin.	他咧嘴大笑。	1.0	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	guarded	G3	He gave a guarded answer about the plan.	他对这个计划给出了谨慎的回答。	1.75	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	haven	G3	The library is a quiet haven.	图书馆是一个安静的避风港。	2.0	the library is	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	hoe	G3	He used a hoe in the garden.	他在花园里用锄头干活。	1.429	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	horror	G3	The story is a gentle horror tale.	这个故事是一则温和的恐怖故事。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	indeed	G3	The story is indeed very funny.	这个故事确实很好笑。	1.5	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	justice	G3	The story is about fairness and justice.	这个故事讲的是公平与正义。	1.714	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	knight	G3	The story is about a brave knight.	这个故事讲的是一位勇敢的骑士。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	launch	G3	The school will launch a reading program.	学校将启动一项阅读计划。	1.571	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	list	G3	She made a list of things to pack for camp.	她列了一张去营地要带的物品清单。	1.5	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	lord	G3	The old story tells of a kind lord and his castle.	这个古老的故事讲述了一位善良的领主和他的城堡。	2.0	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	lot	G3	There is a lot of snow on the roof.	屋顶上积了很多雪。	0.889	there is a	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	marked	G3	There is a marked change in the weather.	天气发生了显著变化。	1.125	there is a	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	party	G3	We had a birthday party at home.	我们在家举办了一场生日聚会。	1.857	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	pluck	G3	He tried to pluck a ripe berry.	他试着摘下一颗熟了的浆果。	1.714	he tried to	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	poem	G3	She wrote a short poem.	她写了一首短诗。	1.4	she wrote a	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	provide	G3	The school will provide lunch for the visitors.	学校将为来访者提供午餐。	1.375	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	public	G3	The library is a public place.	图书馆是公共场所。	1.333	the library is	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	punch	G3	He gave a light punch to the bag.	他轻轻打了一拳沙袋。	1.125	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	range	G3	The shop sells a wide range of art supplies.	这家店出售各种各样的美术用品。	1.556	the shop sells	17	4	medium	template_opening_17	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	real	G3	The story is about a real place.	这个故事讲的是一个真实的地方。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	remark	G3	She made a kind remark.	她说了一句善意的话。	1.8	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	rescue	G3	The team will rescue the lost dog.	救援队将营救那只走失的狗。	1.714	the team will	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	rival	G3	The two teams are rival clubs.	这两支队伍是竞争对手。	1.667	the two teams	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	saint	G3	The story is about a kind saint.	这个故事讲的是一位善良的圣人。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	scarlet	G3	She wore a scarlet ribbon.	她系了一条猩红色的丝带。	2.2	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	seize	G3	He tried to seize the chance.	他试图抓住这个机会。	1.5	he tried to	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	series	G3	We watched a series of short films about ocean life.	我们看了一系列关于海洋生物的短片。	1.6	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	silent	G3	The room was silent.	房间里一片寂静。	1.75	the room was	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	slight	G3	There is a slight change in the weather.	天气有了一点细微的变化。	1.375	there is a	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	slim	G3	There is a slim chance of rain.	下雨的可能性很小。	1.143	there is a	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	speech	G3	He gave a short speech at the party.	他在聚会上做了简短的发言。	1.5	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	spy	G3	The story is about a clever spy.	这个故事讲的是一个聪明的间谍。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	temper	G3	He tried to keep his temper.	他努力控制自己的脾气。	1.667	he tried to	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	theatre	G3	We watched a puppet show at the theatre.	我们在剧院看了一场木偶戏。	1.5	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	verse	G3	She wrote a short verse.	她写了一段短诗。	1.4	she wrote a	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	vivid	G3	He gave a vivid description.	他做了一段生动的描述。	2.0	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	void	G3	The room was void of furniture.	房间里空无一物。	1.167	the room was	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	vow	G3	She made a vow to practice daily.	她立下誓言每天练习。	1.286	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	whistle	G3	He gave a loud whistle.	他吹了一声响亮的口哨。	2.0	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wish	G3	She made a wish before blowing out the candles.	她吹灭蜡烛前许了一个愿。	1.222	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wrist	G3	He wore a watch on his wrist.	他手腕上戴着一块手表。	1.429	he wore a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wrong	G3	There is a wrong answer on the page.	这一页上有一个错误答案。	1.375	there is a	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	alien	G4	The story is about a friendly alien.	这个故事讲的是一个友善的外星人。	2.143	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	apparel	G4	The shop sells sports apparel.	这家店出售运动服装。	1.8	the shop sells	17	4	medium	template_opening_17	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	atone	G4	He tried to atone for his rude remark.	他试图为自己粗鲁的话赎过。	1.5	he tried to	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	badge	G4	She wore a school badge.	她戴着一枚校徽。	1.4	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	battle	G4	The story tells of a long battle against the storm.	这个故事讲述了一场与暴风雨的长期斗争。	1.8	the story tells	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bayonet	G4	The museum displays a bayonet from a past age.	博物馆展出了一把旧时代的刺刀。	1.556	the museum displays	21	4	medium	template_opening_21	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	blouse	G4	She wore a white blouse.	她穿了一件白色女衬衫。	2.0	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	breadth	G4	The room has a wide breadth.	这个房间很宽敞。	1.167	the room has	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	brooch	G4	She wore a silver brooch on her coat.	她在外套上别了一枚银胸针。	1.5	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	cavalry	G4	The museum shows a cavalry flag.	博物馆展出了一面骑兵旗帜。	2.0	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	chaos	G4	The room was in chaos after the party.	聚会结束后房间里一片混乱。	1.5	the room was	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	childish	G4	It was a childish joke.	那是个幼稚的笑话。	1.6	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	chisel	G4	He used a chisel to shape the wood.	他用凿子削出木头形状。	1.25	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	clash	G4	The two teams clash today.	两支队伍今天交锋。	1.6	the two teams	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	combat	G4	The team will combat food waste.	团队将致力于减少食物浪费。	2.0	the team will	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	conquest	G4	The story tells of a conquest.	这个故事讲述了一次征服。	1.833	the story tells	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	costume	G4	She wore a bright costume.	她穿着一身鲜艳的服装。	2.0	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	crutch	G4	He used a crutch after hurting his ankle.	伤了脚踝后他用了一根拐杖。	1.5	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	curse	G4	The story is about an old curse.	这个故事讲的是一种古老的诅咒。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	dagger	G4	The museum shows a bronze dagger.	博物馆展出了一把青铜匕首。	2.0	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	disorder	G4	The room was in disorder.	房间里乱七八糟。	1.4	the room was	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	doze	G4	He began to doze in the warm chair.	他在温暖的椅子里开始打盹。	1.5	he began to	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	dreary	G4	It was a dreary afternoon with cold rain.	那是一个阴郁的下午，下着冷雨。	1.625	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	episode	G4	We watched the last episode of the show.	我们看了这个节目的最后一集。	1.625	we watched the	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fight	G4	The two teams fight for the ball.	两支队伍争抢着球。	1.143	the two teams	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	gang	G4	The story tells of a small gang.	这个故事讲的是一个小帮派。	1.714	the story tells	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	goddess	G4	The story tells of a kind goddess.	这个故事讲述了一位善良的女神。	2.0	the story tells	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	grunt	G4	He gave a low grunt before answering.	他回答前低声咕哝了一下。	1.571	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	lance	G4	The museum shows an old lance.	博物馆展出了一支旧长矛。	1.833	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	liar	G4	The story is about a clever liar.	这个故事讲的是一个狡猾的骗子。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	liberty	G4	The story is about freedom and liberty.	这个故事讲的是自由与解放。	1.714	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	lucid	G4	He gave a lucid explanation.	他给出了清晰的解释。	1.8	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	manhood	G4	The story follows a boy on his journey to manhood.	这个故事讲述了一个男孩走向成年的历程。	1.8	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	mauve	G4	She wore a mauve dress to the party.	她穿了一条淡紫色的裙子去参加聚会。	2.0	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	mead	G4	The old story mentions mead.	这个古老的故事提到了蜂蜜酒。	2.6	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	military	G4	The museum shows old military uniforms.	博物馆里展出着旧军装。	1.667	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	myth	G4	The story is an old myth.	这个故事是一个古老的传说。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	necklace	G4	She wore a silver necklace.	她戴着一条银项链。	1.6	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	opera	G4	We watched a short opera.	我们看了一部短歌剧。	1.8	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	orphan	G4	The story follows a young orphan.	这个故事讲述了一个年幼的孤儿。	2.333	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	outfit	G4	She wore a bright outfit.	她穿了一身鲜亮的衣服。	2.0	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	peasant	G4	The story follows a poor peasant.	这个故事讲述了一个贫苦农民。	2.167	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	pistol	G4	The museum shows an old pistol.	博物馆展出了一把旧手枪。	1.833	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	plea	G4	She made a plea for help.	她发出了求助的呼吁。	1.5	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	pleasant	G4	We had a pleasant afternoon.	我们度过了一个愉快的下午。	2.4	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	procure	G4	The school will procure new lab equipment.	学校将采购新的实验设备。	1.571	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	prophet	G4	The old story tells of a prophet.	这个古老的故事讲到一位先知。	1.857	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	prose	G4	The story is written in simple prose.	这个故事用朴素的散文写成。	1.714	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	ransom	G4	The story tells of a ransom.	这个故事讲的是赎金。	1.5	the story tells	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	reform	G4	The school will reform its lunch rules.	学校将改革午餐规定。	1.286	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	regain	G4	He began to regain his strength.	他开始恢复体力。	1.167	he began to	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	request	G4	She made a polite request for help.	她礼貌地请求帮助。	1.143	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	rogue	G4	The story follows a clever rogue.	这个故事讲述了一个机灵的无赖。	2.333	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	sash	G4	She wore a red sash.	她系着一条红色的腰带。	2.0	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	scandal	G4	The story is about a small scandal.	这个故事讲的是一桩小丑闻。	1.714	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	skeleton	G4	The museum shows a dinosaur skeleton.	博物馆展出了一具恐龙骨架。	2.0	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	smite	G4	The old story tells how the hero will smite the beast.	那个古老的故事讲述了英雄将如何痛击那头野兽。	1.909	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	squat	G4	He began to squat by the fire.	他在炉火旁蹲了下来。	1.286	he began to	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	subtle	G4	There is a subtle change in the color.	颜色有细微的变化。	1.0	there is a	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	valour	G4	The old story honors the valour of local rescuers.	这个古老的故事颂扬当地救援者的英勇。	1.889	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	various	G4	The shop sells various kinds of bread.	这家店卖各种各样的面包。	1.571	the shop sells	17	4	medium	template_opening_17	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wisdom	G4	The story is full of wisdom.	这个故事充满了智慧。	1.5	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wizard	G4	The story follows a kind wizard.	故事讲述了一位善良的巫师。	2.0	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wrench	G4	He used a wrench on the pipe.	他用扳手拧了管子。	1.143	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	yawn	G4	He began to yawn after lunch.	午饭后他开始打哈欠。	1.5	he began to	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	adequate	G5	The room has adequate light.	这个房间光线充足。	1.6	the room has	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	adopt	G5	The school will adopt a new rule.	学校将采用一条新规定。	1.429	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	annex	G5	The school will annex the small building.	学校将把那座小楼并入。	1.429	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	audit	G5	The school will audit its spending.	学校将对开支进行审计。	1.667	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bestow	G5	The school will bestow a prize on the winner.	学校将授予获胜者一个奖项。	1.333	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	betrayal	G5	The story is about friendship tested by betrayal.	这个故事讲的是经受过背叛考验的友谊。	2.125	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bomber	G5	The museum shows a rare bomber.	博物馆展出了一架罕见的轰炸机。	2.333	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	brace	G5	He wore a brace on his knee.	他膝盖上戴着支具。	1.143	he wore a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	brazen	G5	It was a brazen lie, yet nobody dared to challenge it.	那是个厚颜无耻的谎言，却没人敢质疑。	1.455	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	caliph	G5	The story is set in a caliph's court.	这个故事发生在一座哈里发的宫廷里。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	carbine	G5	The museum displays an old carbine behind glass.	博物馆在玻璃后面展出了一支旧卡宾枪。	2.125	the museum displays	21	4	medium	template_opening_21	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	catholic	G5	The town has a catholic church.	镇上有座天主教堂。	1.333	the town has	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	chuckle	G5	He gave a quiet chuckle at the joke.	听了那个笑话，他轻声笑了。	1.375	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	civic	G5	The library is a civic center.	这座图书馆是一个市民活动中心。	2.333	the library is	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	comedy	G5	We watched a funny comedy.	我们看了一部搞笑的喜剧。	2.2	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	compact	G5	The room has a compact desk.	这个房间有一张紧凑的书桌。	2.0	the room has	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	cordial	G5	The two teams exchanged cordial greetings before the match.	比赛前，两支队伍互相热情地问候。	1.556	the two teams	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	coy	G5	He gave a coy smile and said nothing.	他腼腆地笑了笑，什么也没说。	1.5	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	crepe	G5	She wore a light crepe scarf.	她围了一条轻薄的绉纱围巾。	2.0	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	crowbar	G5	He used a crowbar to open the crate.	他用撬棍撬开了板条箱。	1.25	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	daft	G5	It was a daft idea but fun.	这个主意很傻，但很有趣。	1.429	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	dearth	G5	There is a dearth of clean water in the dry season.	旱季里干净的水十分匮乏。	1.0	there is a	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	death	G5	The old story tells of a king's death.	这个古老的故事讲了一位国王的死。	1.875	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	decision	G5	It was a hard decision to make.	这是个很难做出的决定。	1.429	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	deposit	G5	She made a deposit at the bank.	她在银行存了一笔钱。	1.286	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	destiny	G5	The story is about choosing destiny.	这个故事讲的是选择自己的命运。	2.333	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	divorce	G5	The story is about a family divorce.	这个故事讲的是一个家庭的离异。	2.0	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	dressing	G5	She made a light salad dressing.	她做了一份清爽的沙拉调味汁。	2.167	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	drunkard	G5	The novel describes a lonely drunkard who regrets his past.	这部小说描写了一个悔恨过去的孤独酒鬼。	1.8	the novel describes	14	4	medium	template_opening_14	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	eclipse	G5	We watched the solar eclipse.	我们观看了日食。	1.4	we watched the	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	edifice	G5	The library is a handsome stone edifice near the square.	图书馆是广场附近一座漂亮的石砌建筑。	1.7	the library is	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	egyptian	G5	The museum shows egyptian art.	博物馆展出了埃及艺术品。	2.2	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	engaging	G5	The story is short and engaging.	这个故事简短而引人入胜。	1.833	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	exert	G5	He tried to exert more control.	他试图施加更多控制。	1.5	he tried to	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	exile	G5	The story tells of life in exile.	这个故事讲述了流亡生活。	1.571	the story tells	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	feign	G5	He tried to feign interest in the match.	他试图假装对这场比赛感兴趣。	1.625	he tried to	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	feminine	G5	The room has a soft feminine touch.	这个房间带有柔和的女性气息。	1.857	the room has	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fervent	G5	She made a fervent wish for rain during the dry summer.	在干燥的夏天，她热切地祈盼下雨。	1.273	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fiercely	G5	The two teams competed fiercely until the final whistle.	两支队伍激烈拼抢直到终场哨响。	1.556	the two teams	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	flounder	G5	He began to flounder when the question became too technical.	问题变得太专业时，他开始慌了手脚。	1.5	he began to	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	frown	G5	He gave a puzzled frown.	他困惑地皱起了眉头。	1.8	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	fumble	G5	He began to fumble for the keys in the dark.	他开始在黑暗中摸索钥匙。	1.1	he began to	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	gambler	G5	The story follows a gambler who changes his life.	这个故事讲述了一个洗心革面的赌徒。	1.778	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	glorious	G5	It was a glorious morning.	那是一个美好的早晨。	1.8	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	god	G5	The old story speaks of a kind god.	这个古老的故事讲到一位善良的神。	1.875	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	hardware	G5	The shop sells computer hardware.	这家店出售计算机硬件。	2.0	the shop sells	17	4	medium	template_opening_17	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	inform	G5	The school will inform parents about the trip.	学校会将这次旅行通知家长。	1.5	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	jersey	G5	He wore a green jersey to the game.	他穿着绿色运动衫去参加比赛。	1.625	he wore a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	kimono	G5	She wore a silk kimono for the festival.	她为节日穿了一件真丝和服。	1.5	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	lengthy	G5	We had a lengthy discussion.	我们进行了一次冗长的讨论。	2.4	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	linear	G5	The story follows a linear timeline.	这个故事按线性时间顺序展开。	2.167	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	memoir	G5	She wrote a memoir about her village.	她写了一本关于自己村庄的回忆录。	2.143	she wrote a	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	mermaid	G5	The story tells of a mermaid who sings at dawn.	这个故事讲述了一位在黎明歌唱的美人鱼。	1.8	the story tells	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	missile	G5	The museum shows an old missile.	博物馆展出了一枚旧导弹。	1.833	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	mitt	G5	She wore a mitt on one hand.	她一只手戴着连指手套。	1.429	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	multi	G5	The room has multi colored lights.	房间里有五颜六色的灯。	1.667	the room has	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	murderer	G5	The story follows a murderer who is caught.	这个故事讲述了一个被抓的凶手。	1.75	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	musical	G5	We watched a musical at the theatre.	我们在剧院看了一部音乐剧。	1.714	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	nicely	G5	The room was nicely arranged.	房间布置得很好。	1.4	the room was	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	picnic	G5	We had a picnic by the lake.	我们在湖边野餐。	1.0	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	pledge	G5	She made a pledge to read daily.	她立下誓言每天阅读。	1.286	she made a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	pry	G5	He used a bar to pry open the lid.	他用一根铁棍撬开了盖子。	1.222	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	purely	G5	It was a purely social visit.	这纯粹是一次社交拜访。	1.667	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	razor	G5	He used a razor to shave.	他用剃刀刮了胡子。	1.333	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	refine	G5	The team will refine the design again.	团队将再次完善这个设计。	1.571	the team will	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	resent	G5	He began to resent the constant noise.	他开始怨恨这持续不断的噪音。	1.857	he began to	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	retail	G5	The shop sells goods at retail prices.	这家店按零售价出售商品。	1.571	the shop sells	17	4	medium	template_opening_17	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	rifle	G5	The museum shows an old rifle.	博物馆展出了一支旧步枪。	1.833	the museum shows	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	rugby	G5	We watched a rugby match.	我们看了一场橄榄球比赛。	2.2	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	serf	G5	The novel describes the life of a serf.	这部小说描写了一个农奴的生活。	1.75	the novel describes	14	4	medium	template_opening_14	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	shaker	G5	He used a salt shaker at dinner.	晚饭时他用了盐瓶。	1.143	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	shrug	G5	He gave a small shrug.	他轻轻耸了耸肩。	1.4	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	sincere	G5	He gave a sincere apology.	他真诚地道了歉。	1.4	he gave a	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	siphon	G5	He used a siphon to move the water.	他用虹吸管把水移走。	1.125	he used a	15	4	medium	template_opening_15	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	slave	G5	The story follows a slave who gains freedom.	这个故事讲述了一个获得自由的奴隶。	2.0	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	smug	G5	He wore a smug smile.	他脸上挂着得意的笑容。	2.0	he wore a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	smuggler	G5	The story follows a smuggler who changes sides.	这个故事讲述了一个改邪归正的走私者。	2.125	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	solicit	G5	The school will solicit ideas from parents next month.	学校下个月将向家长征集意见。	1.444	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	sonnet	G5	She wrote a sonnet about the changing sea.	她写了一首关于变幻大海的十四行诗。	2.0	she wrote a	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	sunrise	G5	We watched the sunrise from the hill.	我们在山丘上看了日出。	1.429	we watched the	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	super	G5	We had a super time at the science fair.	我们在科学展上玩得非常开心。	1.444	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	tartan	G5	He wore a warm tartan scarf.	他围了一条暖和的格子呢围巾。	2.167	he wore a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	tension	G5	The room was full of tension.	房间里充满了紧张气氛。	1.667	the room was	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	topaz	G5	She wore a ring set with topaz.	她戴着一枚镶着黄玉的戒指。	1.714	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	tv	G5	We watched a nature program on TV.	我们在电视上看了一个自然节目。	2.0	we watched a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	typical	G5	It was a typical spring morning.	那是一个典型的春日清晨。	1.833	it was a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	vampire	G5	The story is a funny tale about a vampire.	这个故事是一个关于吸血鬼的有趣故事。	1.889	the story is	24	4	medium	template_opening_24	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	warrior	G5	The story follows a young warrior.	这个故事讲述了一位年轻的战士。	2.333	the story follows	18	4	medium	template_opening_18	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wince	G5	He began to wince at the loud noise.	听到巨响，他皱起了眉。	1.125	he began to	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wine	G5	The shop sells grape wine.	这家店出售葡萄酒。	1.6	the shop sells	17	4	medium	template_opening_17	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wonderful	G5	We had a wonderful time.	我们度过了一段美好的时光。	2.4	we had a	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	woollen	G5	He wore a thick woollen scarf in the cold wind.	寒风中他戴着一条厚厚的羊毛围巾。	1.5	he wore a	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	wrest	G5	He tried to wrest the lid open.	他试图把盖子夺下来。	1.286	he tried to	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	admiration	G6	We watched the bridge with admiration for its careful design.	我们欣赏着这座桥，赞叹它精心的设计。	1.6	we watched the	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	ambitious	G6	The town has an ambitious plan for its river.	这座小镇对其河流有一个宏大的计划。	1.778	the town has	10	4	medium	template_opening_10	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	amicable	G6	The two teams reached an amicable agreement about the field.	两队就场地问题达成了友好的协议。	1.5	the two teams	13	4	medium	template_opening_13	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	announce	G6	The school will announce the winners.	学校将宣布获奖者。	1.333	the school will	19	4	medium	template_opening_19	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	antitank	G6	The museum displays an antitank barrier built during the last century.	博物馆展出了一座上世纪建造的反坦克障碍。	1.727	the museum displays	21	4	medium	template_opening_21	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	artistic	G6	The room has artistic charm.	这个房间有艺术韵味。	1.8	the room has	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	avarice	G6	The old story warns that avarice can ruin a family.	这个古老的故事告诫贪婪会毁掉一个家庭。	1.8	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	barbarous	G6	The old story described a barbarous custom that was later banned.	那个古老的故事描述了一种后来被禁止的野蛮习俗。	2.0	the old story	12	4	medium	template_opening_12	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	batik	G6	She wore a bright batik shirt to the school fair.	她穿着一件鲜亮的蜡染衬衫去参加学校集市。	1.9	she wore a	25	4	medium	template_opening_25	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	biography	G6	She wrote a short biography of the engineer who built the canal.	她写了一本简短传记，讲述修建那条运河的工程师。	1.75	she wrote a	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	blog	G6	She wrote a short blog about the class garden.	她写了一篇关于班级花园的短博客。	1.667	she wrote a	11	4	medium	template_opening_11	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。
+core	bludgeon	G6	The museum displays a wooden bludgeon used by medieval watchmen.	博物馆展出了一根中世纪更夫用过的木棒。	1.8	the museum displays	21	4	medium	template_opening_21	请真人教师核对译文是否准确自然、例句是否适龄；如确认问题再进入 content_overrides_v170。

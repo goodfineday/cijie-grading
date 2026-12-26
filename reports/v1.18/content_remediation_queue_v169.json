@@ -1,0 +1,43 @@
+{
+  "version": "1.69.0",
+  "kind": "human_review_priority_queue",
+  "synthetic": false,
+  "human_review": false,
+  "note": "队列由确定性规则计算（synthetic=false 指规则统计来自真实数据，不代表有人工审校）；仅用于安排真人复核优先级，红旗不等于确认错误。",
+  "core_rows": 15753,
+  "flagged_rows": 1181,
+  "exported_rows": 300,
+  "priority_counts": {
+    "high": 5,
+    "medium": 447,
+    "low": 729
+  },
+  "reason_counts": {
+    "template_opening_6": 186,
+    "template_opening_5": 185,
+    "template_opening_7": 154,
+    "template_opening_8": 136,
+    "template_opening_13": 91,
+    "template_opening_9": 72,
+    "template_opening_11": 55,
+    "template_opening_10": 50,
+    "translation_ratio_extreme": 50,
+    "template_opening_12": 36,
+    "template_opening_18": 36,
+    "template_opening_25": 25,
+    "template_opening_24": 24,
+    "template_opening_21": 21,
+    "template_opening_19": 19,
+    "template_opening_17": 17,
+    "template_opening_15": 15,
+    "template_opening_14": 14
+  },
+  "rules": {
+    "translation_ratio_extreme": "中文汉字数/英文词数 >3.2 或 <0.85，+5",
+    "template_opening_>=10": "同三词开头在核心层出现 >=10 次，+4；>=5 次，+2",
+    "young_band_long_sentence": "G1/G2 例句超过 12 词，+3",
+    "pronoun_mismatch": "She→他 / He→她 的主语不一致，+6（需人工确认）",
+    "missing_or_placeholder": "+8 或 +10"
+  },
+  "file": "reports/v1.18/content_remediation_queue_v169.tsv"
+}

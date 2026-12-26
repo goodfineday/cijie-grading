@@ -1,0 +1,179 @@
+{
+  "version": "1.69.0",
+  "kind": "synthetic_cat_simulation",
+  "synthetic": true,
+  "human_data": false,
+  "real_evidence": false,
+  "bank": {
+    "n_items": 120,
+    "seed": 20261269,
+    "synthetic_parameters": true,
+    "note": "模拟参数库：a 在 0.8–1.8、b 在 -2.2–2.2 间等距铺开并加轻微抖动，不代表真实词项校准结果。"
+  },
+  "design": {
+    "n_simulees": 600,
+    "theta_distribution": "N(0,1) truncated to [-3,3]",
+    "max_items": 20,
+    "min_items": 6,
+    "se_target": 0.32,
+    "fixed_test_items": 20,
+    "exposure_cap": 0.25,
+    "seed": 20261269
+  },
+  "results": {
+    "cat": {
+      "n": 600,
+      "rmse": 0.3457,
+      "mae": 0.2738,
+      "bias": 0.0248,
+      "mean_se": 0.3392,
+      "empirical_reliability": 0.8789,
+      "ci95_coverage": 0.9467,
+      "mean_items": 18.185,
+      "median_items": 20,
+      "min_items": 15,
+      "max_items_used": 20,
+      "stop_reason_counts": {
+        "max_items": 281,
+        "se_target_reached": 319
+      }
+    },
+    "fixed": {
+      "n": 600,
+      "rmse": 0.4067,
+      "mae": 0.3212,
+      "bias": 0.003,
+      "mean_se": 0.4188,
+      "empirical_reliability": 0.8324,
+      "ci95_coverage": 0.96,
+      "n_items": 20,
+      "fixed_item_indices": [
+        0,
+        6,
+        13,
+        19,
+        25,
+        31,
+        38,
+        44,
+        50,
+        56,
+        63,
+        69,
+        75,
+        81,
+        88,
+        94,
+        100,
+        106,
+        113,
+        119
+      ]
+    },
+    "strata": {
+      "low": {
+        "cat": {
+          "n": 201,
+          "rmse": 0.3617,
+          "mae": 0.2889,
+          "bias": 0.1549,
+          "mean_se": 0.3355,
+          "empirical_reliability": 0.5101,
+          "ci95_coverage": 0.9353
+        },
+        "fixed": {
+          "n": 201,
+          "rmse": 0.4155,
+          "mae": 0.325,
+          "bias": 0.1617,
+          "mean_se": 0.4258,
+          "empirical_reliability": 0.3536,
+          "ci95_coverage": 0.9552
+        }
+      },
+      "mid": {
+        "cat": {
+          "n": 221,
+          "rmse": 0.3143,
+          "mae": 0.2566,
+          "bias": 0.0206,
+          "mean_se": 0.3474,
+          "empirical_reliability": -0.2262,
+          "ci95_coverage": 0.9638
+        },
+        "fixed": {
+          "n": 221,
+          "rmse": 0.3749,
+          "mae": 0.2987,
+          "bias": -0.0004,
+          "mean_se": 0.4094,
+          "empirical_reliability": -0.7441,
+          "ci95_coverage": 0.9774
+        }
+      },
+      "high": {
+        "cat": {
+          "n": 178,
+          "rmse": 0.364,
+          "mae": 0.2781,
+          "bias": -0.1169,
+          "mean_se": 0.3331,
+          "empirical_reliability": 0.4931,
+          "ci95_coverage": 0.9382
+        },
+        "fixed": {
+          "n": 178,
+          "rmse": 0.4338,
+          "mae": 0.3449,
+          "bias": -0.1718,
+          "mean_se": 0.4226,
+          "empirical_reliability": 0.2801,
+          "ci95_coverage": 0.9438
+        }
+      }
+    },
+    "exposure": {
+      "cap": 0.25,
+      "max_item_share": 0.25,
+      "top10_item_share": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "items_used": 103,
+      "note": "曝光上限按受测者人数比例控制（每道题最多 ceil(cap × n_persons) 次）；无可用题时放宽限制。"
+    }
+  },
+  "calibration_gate_demo": {
+    "eligible": false,
+    "reasons": [
+      "data_origin_not_real",
+      "ethics_not_approved",
+      "guardian_consent_missing",
+      "human_review_missing",
+      "analysis_not_pre_registered"
+    ],
+    "requirements": {
+      "data_origin": "real/human/field",
+      "min_participants": 300,
+      "min_items": 40,
+      "ethics_approved": true,
+      "guardian_consent": true,
+      "human_review": true,
+      "pre_registered": true
+    },
+    "note": "该护栏仅用于防止模拟数据或未授权数据被误用于正式阈值/权重校准；不替代伦理审查与法律意见。"
+  },
+  "notes": [
+    "题项参数为模拟值，非真实词项校准；结果仅用于验证 CAT 原型与评价管线。",
+    "CAT 可在相同题量上下限内按标准误提前停止；固定卷用于同长度基线比较。",
+    "若用于真实学生，必须使用真实校准参数、伦理审批、监护人同意与人工审校，并通过校准准入护栏。"
+  ]
+}
