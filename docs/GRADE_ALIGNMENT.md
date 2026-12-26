@@ -1,4 +1,4 @@
-# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.64）
+# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.65）
 
 ## 1. 定位
 
@@ -128,3 +128,10 @@ python -m cijie school-presets --input data/cijie_lexicon.tsv --preset primary_c
 - CGF-1.4 / GAI-1.2、11 档学段预设、锚点与选词策略沿用 v1.62，未改算法；因此探针覆盖与难度统计（初中 99.35% 等）保持不变。
 - 话题索引扩至 8,767 行 / 8,347 词（52.99%），仅作为原创话题筛选辅助，不改变学段归属与 CJI；规则线索不等同人工逐词校对。
 - 11 档仍是本项目原创可配置累计预设，不是官方课标词表；v1.64 无真实学生数据。
+
+## v1.65 说明
+
+- CGF-1.4 / GAI-1.2、11 档学段预设、锚点与选词策略沿用 v1.62，未改算法；因此原有四套探针覆盖（小学 100% / 初中 99.35% / 高中 100% / 高中进阶 100%）与 CJI 中位数保持稳定。
+- 新增三套**独立留出探针**（`src/cijie/holdout_probes_v165.py`，未参与选词、`used_for_selection=false`）用于事后检查：primary_core 100%（60/60）、junior_basic 58.75%（47/80）、junior_core **65.0%（52/80）**、senior_basic 61.17%、senior_selective 72.82%、senior_core **98.06%（101/103）**、cet4_core/cet6_core 100%。它们由 AI 辅助挑选，不是官方课标或第三方效度证据；`junior_core` 的 65.0% 是真实短板信号，已如实写入 `reports/v1.18/holdout_eval_v165.json`，未为追求数字调整预设或破坏 CJI 单调性。
+- 话题索引重建为 8,829 行 / 8,412 词（53.40%），新增精度覆盖只影响话题标签，不改变学段归属与 CJI。
+- v1.65 仍没有真实学生数据；11 档仍是原创可配置累计预设，不是官方课标词表。

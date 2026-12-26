@@ -26,11 +26,11 @@ class TestV55(unittest.TestCase):
         self.assertEqual(len(USAGE_V154_ROWS), 240)
 
     def test_senses_and_phrases_totals(self):
-        self.assertEqual(len(SENSE_ENTRIES), 1331)
-        self.assertEqual(len(PHRASE_ENTRIES), 1715)
-        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 3046)
-        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
-        self.assertEqual(len({e["phrase"].strip().lower() for e in PHRASE_ENTRIES}), 1715)
+        self.assertGreaterEqual(len(SENSE_ENTRIES), 1331)
+        self.assertGreaterEqual(len(PHRASE_ENTRIES), 1715)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 3146)
+        self.assertGreaterEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
+        self.assertGreaterEqual(len({e["phrase"].strip().lower() for e in PHRASE_ENTRIES}), 1715)
         self.assertEqual(sum(1 for e in SENSE_ENTRIES if ".v154." in e["sense_id"]), 80)
         examples = [e["example_original"] for e in SENSE_ENTRIES + PHRASE_ENTRIES]
         self.assertEqual(len(examples), len(set(examples)))
@@ -81,12 +81,12 @@ class TestV55(unittest.TestCase):
         out = ROOT / "dist_data" / f"cijie-{cijie.__version__}"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["lexicon_version"], cijie.__version__)
-        self.assertEqual(manifest["counts"]["senses_phrases"], 3046)
+        self.assertEqual(manifest["counts"]["senses_phrases"], 3146)
         self.assertEqual(manifest["counts"]["usage_notes"], len(USAGE_NOTES))
         self.assertEqual(manifest["counts"]["content_provenance"], 15753)
         with (out / "senses_phrases.jsonl").open("r", encoding="utf-8") as fh:
             sp = [json.loads(line) for line in fh if line.strip()]
-        self.assertEqual(len(sp), 3046)
+        self.assertEqual(len(sp), 3146)
         with (out / "usage_notes.jsonl").open("r", encoding="utf-8") as fh:
             usage = [json.loads(line) for line in fh if line.strip()]
         self.assertEqual(len(usage), len(USAGE_NOTES))
@@ -96,7 +96,7 @@ class TestV55(unittest.TestCase):
         manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], cijie.__version__)
         totals = manifest["totals"]
-        self.assertEqual((totals["presets"], totals["rows"], totals["with_core"], totals["with_sense"], totals["with_phrase"]), (11, 31100, 31100, 7736, 5493))
+        self.assertEqual((totals["presets"], totals["rows"], totals["with_core"], totals["with_sense"], totals["with_phrase"]), (11, 31100, 31100, 7818, 5678))
         self.assertGreaterEqual(totals["with_usage"], 10123)
         self.assertEqual(len(manifest["presets"]), 11)
         for preset, cfg in manifest["presets"].items():

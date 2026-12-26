@@ -1,0 +1,200 @@
+true.v147.555	It is true that practice improves confidence.
+trust.v147.556	I trust her to keep the secret safe.
+truth.v147.557	The simple truth was that we had misread the map.
+try.v147.558	Try to finish the first question before noon.
+turn.v147.559	The path turns left after the old bridge.
+twice.v147.560	The little bell rang twice during the night.
+type.v147.561	This type of paper is good for watercolor painting.
+ugly.v147.562	The old fence looked ugly before the fresh paint.
+understand.v147.563	I did not understand the last line of the poem.
+unhappy.v147.564	The boy looked unhappy after losing his library card.
+uniform.v147.565	The winter uniform includes a warm blue jacket.
+unit.v147.566	The class finished the first unit of the book.
+universe.v147.567	The telescope helps us study the universe.
+university.v147.568	Her sister plans to study medicine at the university.
+upset.v147.569	The children were upset when the trip was canceled.
+use.v147.570	We use rainwater to water the school garden.
+usual.v147.571	We took the usual road to the station.
+vacation.v147.572	The family spent their vacation by the quiet lake.
+value.v147.573	The old letters have great value for the family.
+variety.v147.574	The market sells a wide variety of fresh fruit.
+various.v147.575	The museum displays various tools from the old farm.
+vast.v147.576	A vast forest covers the northern part of the island.
+vehicle.v147.577	No vehicle is allowed on the narrow footbridge.
+version.v147.578	The library has an older version of the same map.
+victory.v147.579	The team celebrated their victory with a quiet dinner.
+view.v147.580	The hill offers a wide view of the harbor.
+village.v147.581	A small village lies at the foot of the mountain.
+visit.v147.582	We visit the old library every summer.
+voice.v147.583	Her clear voice carried to the back of the hall.
+volume.v147.584	Please turn down the volume after nine.
+vote.v147.585	The class will vote for a new reading captain.
+wait.v147.586	We wait for the bus under the old tree.
+wake.v147.587	The birds wake before the first light of day.
+wall.v147.588	A low stone wall runs around the garden.
+want.v147.589	I want to borrow a book about ancient ships.
+warm.v147.590	The soup will warm you after the cold walk.
+warn.v147.591	The sign warns travelers about the loose rocks.
+wash.v147.592	The waves wash the small shells onto the beach.
+waste.v147.593	Do not waste paper on tiny mistakes.
+way.v147.594	There is more than one way to solve this problem.
+weak.v147.595	The weak light made reading difficult.
+wealth.v147.596	The library is a wealth of local stories and maps.
+wear.v147.597	You should wear a hat on the sunny walk.
+weather.v147.598	The weather changes quickly in the mountains.
+weigh.v147.599	Please weigh the parcel at the post office.
+weight.v147.600	The weight of the old box surprised him.
+welcome.v147.601	The villagers welcome visitors with tea and fruit.
+west.v147.602	The sun sets in the west every evening.
+wet.v147.603	His shoes were wet after the walk in the grass.
+wheel.v147.604	The old cart lost one wheel on the rough road.
+wide.v147.605	A wide river slows the boat near the bridge.
+wild.v147.606	Wild flowers grow along the quiet country road.
+win.v147.607	Our class hopes to win the reading contest.
+wind.v147.608	A cool wind blew across the top of the hill.
+window.v147.609	She opened the window to hear the birds.
+wing.v147.610	The bird spread its wing and flew over the wall.
+winter.v147.611	The lake freezes in winter, and children skate on it.
+wise.v147.612	It was wise to check the weather before leaving.
+wish.v147.613	I wish you a safe and happy journey.
+wonder.v147.614	We wonder how the old builders moved such heavy stones.
+wood.v147.615	The table is made of dark, polished wood.
+word.v147.616	The teacher wrote each new word on the board.
+world.v147.617	The book takes readers around the world in sixty pages.
+worry.v147.618	Do not worry about the small delay.
+worse.v147.619	The weather grew worse as we climbed higher.
+worth.v147.620	The old book is worth a careful read.
+wound.v147.621	The nurse cleaned the small wound on his knee.
+wrap.v147.622	Please wrap the gift in brown paper.
+yard.v147.623	The children played in the yard after school.
+yet.v147.624	The bus has not arrived yet.
+zone.v147.625	This quiet zone is reserved for reading.
+see.v152.1	I can see the mountains from my window.
+see.v152.2	Now I see why you chose that answer.
+come.v152.1	Please come to the library after lunch.
+come.v152.2	A good idea came to me on the bus.
+go.v152.1	We go to school by bike every day.
+go.v152.2	The milk may go bad in warm weather.
+put.v152.1	Put the clean cups on the top shelf.
+put.v152.2	Can you put your idea in simple words?
+give.v152.1	Please give this note to your teacher.
+give.v152.2	The school will give a concert next Friday.
+need.v152.1	We need more paper for the art lesson.
+need.v152.2	There is a real need for a quiet study room.
+fish.v152.1	A small fish swam under the bridge.
+fish.v152.2	My grandfather likes to fish beside the lake.
+day.v152.1	We spent a full day at the science museum.
+day.v152.2	The owl sleeps during the day.
+night.v152.1	The stars looked bright last night.
+room.v152.1	My room has a desk beside the window.
+room.v152.2	There is room for one more chair at the table.
+family.v152.1	Every family has its own small traditions.
+family.v152.2	My family often walks together after supper.
+mother.v152.1	My mother teaches music at a primary school.
+mother.v152.2	The older girls mother the new pupils kindly.
+father.v152.1	His father repairs bicycles in the village.
+father.v152.2	The old church was built by Father John.
+child.v152.1	Every child in the class chose a book.
+child.v152.2	They treat the young student like their own child.
+life.v152.1	Clean water is necessary for all life.
+life.v152.2	City life can be busy but also exciting.
+people.v152.1	Many people came early to get good seats.
+people.v152.2	The book describes the history of three peoples.
+sun.v152.1	The sun rose behind the eastern hills.
+sun.v152.2	The tomatoes need plenty of sun to ripen.
+moon.v152.1	A full moon hung above the quiet harbor.
+same.v152.1	We chose the same colour for our posters.
+same.v152.2	She wore the same dress to the concert.
+young.v152.1	The young trees were planted near the gate.
+young.v152.2	The country is still young and growing fast.
+quiet.v152.1	The library stays quiet in the early morning.
+quiet.v152.2	We enjoyed the quiet of the snow-covered garden.
+take.v152.1	The walk will take about twenty minutes.
+get.v152.1	The sky can get dark before a storm.
+make.v152.1	The club will make enough money for new books.
+tell.v152.1	I could not tell which twin was taller.
+look.v152.1	Look at the map before you choose a path.
+look.v152.2	You look happy after the morning run.
+draw.v152.1	The farmer used a horse to draw the heavy cart.
+like.v152.1	The kite looks like a bright butterfly.
+wish.v152.1	The child made a secret wish on her birthday.
+feel.v152.1	The wool scarf feels soft against my neck.
+keep.v152.1	They keep a few rabbits behind the school.
+call.v152.1	The coach called the players together for a talk.
+hold.v152.1	Many students hold the view that reading helps writing.
+move.v152.1	They will move to a quieter street next month.
+fall.v152.1	Yellow leaves fall onto the wet path.
+fall.v152.2	Tired children fall asleep quickly after a long day.
+house.v152.1	A white house stood at the corner of the lane.
+fire.v152.1	The company did not fire the honest clerk.
+sound.v152.1	The teacher gave us sound advice about study habits.
+high.v152.1	Sales reached a new high during the winter holiday.
+low.v152.1	The river fell to a record low after the dry summer.
+sharp.v152.1	The meeting will begin at eight o'clock sharp.
+soft.v152.1	The music played soft in the quiet room.
+clear.v152.1	The bell rang clear across the empty playground.
+long.v152.1	We did not have to wait long for the bus.
+run.v152.1	The morning run along the river was refreshing.
+stand.v152.1	The school took a clear stand against bullying.
+rush.v152.1	Try to avoid the rush at the station on Monday.
+work.v152.1	This simple study plan can work for busy students.
+rest.v152.1	A short rest after lunch helps us focus.
+ask.v152.1	May I ask a question about the homework?
+ask.v152.2	She will ask her mother for some advice.
+become.v152.1	The shy boy wants to become a confident speaker.
+become.v152.2	What will become of the old bookshop?
+begin.v152.1	The concert will begin at seven this evening.
+begin.v152.2	Our club will begin a new reading program.
+bring.v152.1	Please bring your notebook to the meeting.
+bring.v152.2	A kind word can bring comfort to a friend.
+build.v152.1	Workers will build a small bridge over the stream.
+build.v152.2	Daily reading helps build a wide vocabulary.
+buy.v152.1	We need to buy some fruit before dinner.
+buy.v152.2	I do not buy that excuse about the lost keys.
+choose.v152.1	You may choose one book from the shelf.
+choose.v152.2	They may choose to walk home instead of taking the bus.
+eat.v152.1	We usually eat rice and vegetables for lunch.
+eat.v152.2	Rust can eat away the thin metal cover.
+forget.v152.1	Do not forget to bring your umbrella today.
+forget.v152.2	Forget the past argument and enjoy the game.
+hear.v152.1	Did you hear the bell ring just now?
+hear.v152.2	I hear that the library will open on Sunday.
+pay.v152.1	You can pay for the tickets at the gate.
+pay.v152.2	Hard practice will pay off in the final match.
+remember.v152.1	I still remember my first day at school.
+remember.v152.2	The town gathered to remember its brave sailors.
+say.v152.1	She did not say a word during dinner.
+say.v152.2	The sign says the shop closes at six.
+send.v152.1	Please send the letter before Friday afternoon.
+send.v152.2	The school will send two students to the contest.
+speak.v152.1	Please speak slowly so everyone can follow.
+speak.v152.2	She will speak about ocean protection tomorrow.
+little.v153.1	A little bird landed on the windowsill.
+little.v153.2	There is little milk left in the bottle.
+man.v153.1	The old man walked slowly along the river.
+man.v153.2	Man has learned to live in many places.
+school.v153.1	Our school has a large playground.
+school.v153.2	She studies art at a famous school.
+part.v153.1	The first part of the story is funny.
+part.v153.2	He played the part of a doctor in the play.
+heart.v153.1	Her heart was beating fast after the race.
+heart.v153.2	The museum lies in the heart of the city.
+poor.v153.1	The poor family lived in a small house.
+poor.v153.2	I am poor at remembering long numbers.
+next.v153.1	We will visit the Science Museum next Monday.
+next.v153.2	First wash the fruit, and next cut it up.
+sure.v153.1	I am sure that he will come on time.
+sure.v153.2	Sure, I can lend you my umbrella.
+country.v153.1	China is a country with a long history.
+country.v153.2	My grandmother enjoys the quiet country life.
+second.v153.1	She lives on the second floor of that building.
+second.v153.2	Please wait a second while I find my key.
+sight.v153.1	The old man lost his sight many years ago.
+sight.v153.2	The sunset was a beautiful sight from the hill.
+body.v153.1	Exercise keeps the body strong and healthy.
+body.v153.2	A large body of water lies behind the hill.
+number.v153.1	Please write your phone number at the top.
+number.v153.2	The teacher asked us to number the pages.
+sleep.v153.1	The baby usually sleeps for ten hours.
+sleep.v153.2	A short sleep after lunch helps me relax.
+found.v153.1	They founded a small library in the village.

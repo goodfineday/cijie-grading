@@ -9,7 +9,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "out" / "v164"
+OUT = ROOT / "sources" / "v1.64"
 BATCH_DIR = OUT / "sense_batches"
 RESP_DIR = OUT / "sense_responses"
 DATA = ROOT / "data" / "cijie_senses_phrases.tsv"

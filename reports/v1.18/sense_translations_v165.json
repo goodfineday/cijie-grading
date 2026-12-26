@@ -1,0 +1,27 @@
+{
+  "version": "1.65.0",
+  "rows": 3146,
+  "senses": 1371,
+  "phrases": 1775,
+  "translated": 3146,
+  "unique_zh": 3146,
+  "duplicate_zh": 0,
+  "by_grade": {
+    "G1": 266,
+    "G2": 386,
+    "G3": 577,
+    "G4": 632,
+    "G5": 612,
+    "G6": 573,
+    "G7": 100
+  },
+  "errors": [],
+  "error_count": 0,
+  "provenance": {
+    "origin": "cijie_original_ai_assisted_v1.65",
+    "synthetic": true,
+    "human_review": false,
+    "note": "义项/短语英文例句与中文译文均为本项目原创并由 AI 辅助撰写、经规则校验；非真人逐条审校。"
+  },
+  "passed": true
+}

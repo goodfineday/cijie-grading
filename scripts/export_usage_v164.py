@@ -54,7 +54,7 @@ def infer_collocation_grade(collocation: str, grades: dict[str, str], fallback: 
 
 def load_new_rows(grades: dict[str, str]) -> list[dict[str, str]]:
     rows: list[dict[str, str]] = []
-    files = sorted((ROOT / "out" / "v164").glob("usage_new_*.txt"))
+    files = sorted((ROOT / "sources" / "v1.64").glob("usage_new_*.txt"))
     if not files:
         raise SystemExit("no usage_new_*.txt found")
     for path in files:
@@ -81,7 +81,7 @@ def main() -> int:
     grades = load_grade_map(ROOT / "data" / "cijie_lexicon.tsv")
     targets = [
         ln.split("|")[0].strip().lower()
-        for ln in (ROOT / "out" / "v164" / "usage_targets_564.txt").read_text(encoding="utf-8").splitlines()
+        for ln in (ROOT / "sources" / "v1.64" / "usage_targets_564.txt").read_text(encoding="utf-8").splitlines()
         if ln.strip()
     ]
     with data_path.open("r", encoding="utf-8-sig", newline="") as fh:

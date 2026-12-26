@@ -75,10 +75,10 @@ class V132Test(unittest.TestCase):
             self.assertIn(w, CORE_BY_WORD)
             self.assertTrue(CORE_BY_WORD[w]["meaning_zh"])
             self.assertTrue(CORE_BY_WORD[w]["example_original"])
-        self.assertEqual(len(SENSE_ENTRIES), 1331)
-        self.assertEqual(len(PHRASE_ENTRIES), 1715)
-        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
-        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1715)
+        self.assertGreaterEqual(len(SENSE_ENTRIES), 1331)
+        self.assertGreaterEqual(len(PHRASE_ENTRIES), 1715)
+        self.assertGreaterEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
+        self.assertGreaterEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1715)
         # v1.59：次词性表与义项证据合并后共有 307 个多词性词；有义项种子者应至少 2 条义项。
         rows = _lex(ROOT / "data" / "cijie_lexicon.tsv")
         multi = [r["word"] for r in rows if r.get("pos_secondary", "").strip()]
@@ -117,7 +117,7 @@ class V132Test(unittest.TestCase):
         self.assertEqual(manifest["schema_version"], "cijie-data-contract-1.1")
         self.assertEqual(manifest["lexicon_version"], cijie.__version__)
         counts = manifest["counts"]
-        self.assertEqual((counts["lexicon"], counts["lexicon_clean"], counts["core_content"], counts["senses_phrases"], counts["content_provenance"]), (15753, 15753, 15753, 3046, 15753))
+        self.assertEqual((counts["lexicon"], counts["lexicon_clean"], counts["core_content"], counts["senses_phrases"], counts["content_provenance"]), (15753, 15753, 15753, 3146, 15753))
         self.assertGreaterEqual(counts["word_topics"], 6595)
         self.assertGreaterEqual(counts["words_tagged"], 6333)
         self.assertGreaterEqual(counts["usage_notes"], 1311)

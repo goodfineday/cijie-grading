@@ -1,0 +1,1030 @@
+{
+  "version": "1.65.0",
+  "kind": "ai_rubric_and_lexical_audit",
+  "synthetic": true,
+  "human_review": false,
+  "passages": 49,
+  "by_band": {
+    "G1": {
+      "n": 7,
+      "mean_words": 56.4,
+      "min_words": 48,
+      "max_words": 65,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9279,
+      "mean_above_grade_ratio": 0.2272
+    },
+    "G2": {
+      "n": 7,
+      "mean_words": 65.3,
+      "min_words": 54,
+      "max_words": 74,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9375,
+      "mean_above_grade_ratio": 0.1056
+    },
+    "G3": {
+      "n": 7,
+      "mean_words": 75.7,
+      "min_words": 59,
+      "max_words": 85,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9569,
+      "mean_above_grade_ratio": 0.0344
+    },
+    "G4": {
+      "n": 7,
+      "mean_words": 82.3,
+      "min_words": 69,
+      "max_words": 92,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9733,
+      "mean_above_grade_ratio": 0.0347
+    },
+    "G5": {
+      "n": 7,
+      "mean_words": 90.6,
+      "min_words": 73,
+      "max_words": 102,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9811,
+      "mean_above_grade_ratio": 0.0181
+    },
+    "G6": {
+      "n": 7,
+      "mean_words": 103.0,
+      "min_words": 89,
+      "max_words": 124,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9806,
+      "mean_above_grade_ratio": 0.0078
+    },
+    "G7": {
+      "n": 7,
+      "mean_words": 143.7,
+      "min_words": 127,
+      "max_words": 167,
+      "all_have_zh": true,
+      "all_have_2q": true,
+      "mean_known_ratio": 0.9956,
+      "mean_above_grade_ratio": 0.0
+    }
+  },
+  "all_words": 4319,
+  "lemma_known_ratio": 0.9704,
+  "above_grade_ratio_of_known": 0.0439,
+  "top_unknown_words": [
+    [
+      "kai",
+      8
+    ],
+    [
+      "nora",
+      7
+    ],
+    [
+      "bo",
+      5
+    ],
+    [
+      "daniel",
+      5
+    ],
+    [
+      "sofia",
+      5
+    ],
+    [
+      "lina",
+      4
+    ],
+    [
+      "sam",
+      4
+    ],
+    [
+      "ben",
+      4
+    ],
+    [
+      "maya",
+      4
+    ],
+    [
+      "ella",
+      4
+    ],
+    [
+      "owen",
+      4
+    ],
+    [
+      "rosa",
+      4
+    ],
+    [
+      "priya",
+      4
+    ],
+    [
+      "ethan",
+      4
+    ],
+    [
+      "mina",
+      3
+    ],
+    [
+      "toby",
+      3
+    ],
+    [
+      "mia",
+      3
+    ],
+    [
+      "leo",
+      3
+    ],
+    [
+      "aron",
+      3
+    ],
+    [
+      "hugo",
+      3
+    ],
+    [
+      "pip",
+      3
+    ],
+    [
+      "rina",
+      3
+    ],
+    [
+      "o'clock",
+      2
+    ],
+    [
+      "ana",
+      2
+    ],
+    [
+      "stem",
+      2
+    ]
+  ],
+  "top_above_grade_words": [
+    [
+      "volunteer",
+      4
+    ],
+    [
+      "block",
+      4
+    ],
+    [
+      "let",
+      3
+    ],
+    [
+      "picture",
+      3
+    ],
+    [
+      "together",
+      3
+    ],
+    [
+      "last",
+      3
+    ],
+    [
+      "share",
+      3
+    ],
+    [
+      "plastic",
+      3
+    ],
+    [
+      "splash",
+      3
+    ],
+    [
+      "class",
+      3
+    ],
+    [
+      "sensor",
+      3
+    ],
+    [
+      "ivy",
+      3
+    ],
+    [
+      "line",
+      3
+    ],
+    [
+      "check",
+      3
+    ],
+    [
+      "garden",
+      2
+    ],
+    [
+      "bean",
+      2
+    ],
+    [
+      "little",
+      2
+    ],
+    [
+      "idea",
+      2
+    ],
+    [
+      "beside",
+      2
+    ],
+    [
+      "children",
+      2
+    ]
+  ],
+  "repeated_5_or_8_grams": 3,
+  "repeated_sample": [
+    {
+      "n": 5,
+      "gram": "please stay away from the",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "the direction of the wind",
+      "count": 2
+    },
+    {
+      "n": 5,
+      "gram": "month we will compare the",
+      "count": 2
+    }
+  ],
+  "problems": [],
+  "details_by_band": {
+    "G1": [
+      {
+        "id": "g1_garden_window",
+        "title": "The Garden Window",
+        "words": 56,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 81,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9464,
+        "above_grade_ratio": 0.1698,
+        "unknown_words": [
+          "mina"
+        ]
+      },
+      {
+        "id": "g1_new_pencil",
+        "title": "A New Pencil",
+        "words": 65,
+        "sentences": 11,
+        "zh_has_cjk": true,
+        "zh_len": 94,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.8769,
+        "above_grade_ratio": 0.1579,
+        "unknown_words": [
+          "kai",
+          "nora"
+        ]
+      },
+      {
+        "id": "g1_morning_sounds",
+        "title": "Morning Sounds",
+        "words": 54,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 85,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.2778,
+        "unknown_words": []
+      },
+      {
+        "id": "g1_rain_boots",
+        "title": "The Rain Boots",
+        "words": 48,
+        "sentences": 11,
+        "zh_has_cjk": true,
+        "zh_len": 67,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9375,
+        "above_grade_ratio": 0.3111,
+        "unknown_words": [
+          "ana",
+          "mat"
+        ]
+      },
+      {
+        "id": "g1_breakfast_eggs",
+        "title": "Breakfast for Two",
+        "words": 52,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 71,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.8846,
+        "above_grade_ratio": 0.087,
+        "unknown_words": [
+          "bo",
+          "yum"
+        ]
+      },
+      {
+        "id": "g1_sunflower_measure",
+        "title": "How Tall Is It?",
+        "words": 60,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 86,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9667,
+        "above_grade_ratio": 0.3793,
+        "unknown_words": [
+          "stem",
+          "tom"
+        ]
+      },
+      {
+        "id": "g1_shared_apple",
+        "title": "One Apple, Two Halves",
+        "words": 60,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 89,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.8833,
+        "above_grade_ratio": 0.2075,
+        "unknown_words": [
+          "hugo",
+          "rosa"
+        ]
+      }
+    ],
+    "G2": [
+      {
+        "id": "g2_library_map",
+        "title": "The Library Map",
+        "words": 68,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 107,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9559,
+        "above_grade_ratio": 0.1538,
+        "unknown_words": [
+          "toby"
+        ]
+      },
+      {
+        "id": "g2_lost_umbrella",
+        "title": "The Lost Umbrella",
+        "words": 74,
+        "sentences": 13,
+        "zh_has_cjk": true,
+        "zh_len": 108,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.8919,
+        "above_grade_ratio": 0.0758,
+        "unknown_words": [
+          "lina",
+          "sam"
+        ]
+      },
+      {
+        "id": "g2_weekend_market",
+        "title": "Weekend Market",
+        "words": 62,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 85,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9194,
+        "above_grade_ratio": 0.1579,
+        "unknown_words": [
+          "loaf",
+          "mia",
+          "o'clock"
+        ]
+      },
+      {
+        "id": "g2_bean_pot",
+        "title": "The Class Bean Pot",
+        "words": 66,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 100,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9697,
+        "above_grade_ratio": 0.0938,
+        "unknown_words": [
+          "stem",
+          "sunlit"
+        ]
+      },
+      {
+        "id": "g2_bus_stop_sign",
+        "title": "The Bus Stop Sign",
+        "words": 54,
+        "sentences": 11,
+        "zh_has_cjk": true,
+        "zh_len": 77,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9259,
+        "above_grade_ratio": 0.02,
+        "unknown_words": [
+          "ella"
+        ]
+      },
+      {
+        "id": "g2_class_pet_rota",
+        "title": "The Class Pet Rota",
+        "words": 70,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 100,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9,
+        "above_grade_ratio": 0.1746,
+        "unknown_words": [
+          "b",
+          "lena",
+          "lena's",
+          "pip",
+          "rota"
+        ]
+      },
+      {
+        "id": "g2_bus_stop_sign",
+        "title": "The New Bus Stop",
+        "words": 63,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 77,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0635,
+        "unknown_words": []
+      }
+    ],
+    "G3": [
+      {
+        "id": "g3_science_fair_boat",
+        "title": "The Science Fair Boat",
+        "words": 78,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 101,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9487,
+        "above_grade_ratio": 0.0541,
+        "unknown_words": [
+          "hull",
+          "nora"
+        ]
+      },
+      {
+        "id": "g3_balcony_bird",
+        "title": "A Bird on the Balcony",
+        "words": 78,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 123,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9487,
+        "above_grade_ratio": 0.0135,
+        "unknown_words": [
+          "kai"
+        ]
+      },
+      {
+        "id": "g3_school_concert",
+        "title": "The School Concert",
+        "words": 59,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 89,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9831,
+        "above_grade_ratio": 0.069,
+        "unknown_words": [
+          "o'clock"
+        ]
+      },
+      {
+        "id": "g3_library_card",
+        "title": "The Lost Library Card",
+        "words": 84,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 125,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9643,
+        "above_grade_ratio": 0.037,
+        "unknown_words": [
+          "owen",
+          "schoolbag"
+        ]
+      },
+      {
+        "id": "g3_kite_afternoon",
+        "title": "A Kite in the Afternoon",
+        "words": 73,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 81,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": []
+      },
+      {
+        "id": "g3_solar_kettle",
+        "title": "The Sun Warms the Water",
+        "words": 85,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 116,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9765,
+        "above_grade_ratio": 0.0361,
+        "unknown_words": [
+          "owen"
+        ]
+      },
+      {
+        "id": "g3_lost_library_card",
+        "title": "The Library Card",
+        "words": 73,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 126,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.8767,
+        "above_grade_ratio": 0.0312,
+        "unknown_words": [
+          "daniel",
+          "priya"
+        ]
+      }
+    ],
+    "G4": [
+      {
+        "id": "g4_bridge_repair",
+        "title": "The Bridge Repair",
+        "words": 82,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 129,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0488,
+        "unknown_words": []
+      },
+      {
+        "id": "g4_repair_cafe",
+        "title": "The Repair Café",
+        "words": 85,
+        "sentences": 13,
+        "zh_has_cjk": true,
+        "zh_len": 121,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9529,
+        "above_grade_ratio": 0.0617,
+        "unknown_words": [
+          "ben"
+        ]
+      },
+      {
+        "id": "g4_weather_warning",
+        "title": "A Weather Warning",
+        "words": 69,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 96,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9855,
+        "above_grade_ratio": 0.0147,
+        "unknown_words": [
+          "flashlight"
+        ]
+      },
+      {
+        "id": "g4_river_cleanup",
+        "title": "The River Cleanup",
+        "words": 92,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 145,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0326,
+        "unknown_words": []
+      },
+      {
+        "id": "g4_corner_mirror",
+        "title": "The Corner Mirror",
+        "words": 73,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 127,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": []
+      },
+      {
+        "id": "g4_seed_paper",
+        "title": "Paper That Grows",
+        "words": 87,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 115,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.977,
+        "above_grade_ratio": 0.0471,
+        "unknown_words": [
+          "pulp",
+          "windowsill"
+        ]
+      },
+      {
+        "id": "g4_repair_cafe_radio",
+        "title": "The Old Radio",
+        "words": 88,
+        "sentences": 15,
+        "zh_has_cjk": true,
+        "zh_len": 130,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.8977,
+        "above_grade_ratio": 0.038,
+        "unknown_words": [
+          "ethan",
+          "sofia"
+        ]
+      }
+    ],
+    "G5": [
+      {
+        "id": "g5_tide_pool_survey",
+        "title": "The Tide Pool Survey",
+        "words": 80,
+        "sentences": 5,
+        "zh_has_cjk": true,
+        "zh_len": 124,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.975,
+        "above_grade_ratio": 0.0385,
+        "unknown_words": [
+          "rocky",
+          "waterproof"
+        ]
+      },
+      {
+        "id": "g5_choosing_project",
+        "title": "Choosing a Project",
+        "words": 96,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 160,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 0.9167,
+        "above_grade_ratio": 0.0227,
+        "unknown_words": [
+          "checklist",
+          "leo",
+          "maya"
+        ]
+      },
+      {
+        "id": "g5_museum_night",
+        "title": "The Museum Night",
+        "words": 73,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 107,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9863,
+        "above_grade_ratio": 0.0139,
+        "unknown_words": [
+          "planetarium"
+        ]
+      },
+      {
+        "id": "g5_bird_migration",
+        "title": "Watching the Birds Move",
+        "words": 102,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 140,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": []
+      },
+      {
+        "id": "g5_lantern_calendar",
+        "title": "The Lantern Calendar",
+        "words": 101,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 145,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0396,
+        "unknown_words": []
+      },
+      {
+        "id": "g5_bridge_model",
+        "title": "The Paper Bridge Challenge",
+        "words": 97,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 141,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9897,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "centimetres"
+        ]
+      },
+      {
+        "id": "g5_water_audit",
+        "title": "The Water Audit",
+        "words": 85,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 114,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0118,
+        "unknown_words": []
+      }
+    ],
+    "G6": [
+      {
+        "id": "g6_seed_library",
+        "title": "The Seed Library",
+        "words": 91,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 148,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.989,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "growers"
+        ]
+      },
+      {
+        "id": "g6_garden_interview",
+        "title": "The Garden Internship Interview",
+        "words": 94,
+        "sentences": 11,
+        "zh_has_cjk": true,
+        "zh_len": 142,
+        "questions": 2,
+        "questions_with_answer": 2,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": []
+      },
+      {
+        "id": "g6_council_meeting",
+        "title": "The Council Meeting",
+        "words": 89,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 131,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0112,
+        "unknown_words": []
+      },
+      {
+        "id": "g6_robot_arm",
+        "title": "The Robot That Sorted Bottles",
+        "words": 112,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 181,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0268,
+        "unknown_words": []
+      },
+      {
+        "id": "g6_school_debate",
+        "title": "The School Debate",
+        "words": 108,
+        "sentences": 14,
+        "zh_has_cjk": true,
+        "zh_len": 181,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9352,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "aron",
+          "bea",
+          "lin"
+        ]
+      },
+      {
+        "id": "g6_night_train",
+        "title": "The Night Train",
+        "words": 103,
+        "sentences": 7,
+        "zh_has_cjk": true,
+        "zh_len": 159,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9806,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "mei"
+        ]
+      },
+      {
+        "id": "g6_debate_school_lights",
+        "title": "Should the Lights Stay On?",
+        "words": 124,
+        "sentences": 12,
+        "zh_has_cjk": true,
+        "zh_len": 187,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9597,
+        "above_grade_ratio": 0.0168,
+        "unknown_words": [
+          "alex",
+          "rina"
+        ]
+      }
+    ],
+    "G7": [
+      {
+        "id": "g7_island_energy_plan",
+        "title": "The Island Energy Plan",
+        "words": 167,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 274,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": []
+      },
+      {
+        "id": "g7_market_ledger",
+        "title": "The Old Market Ledger",
+        "words": 137,
+        "sentences": 6,
+        "zh_has_cjk": true,
+        "zh_len": 212,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9927,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "nineteenth"
+        ]
+      },
+      {
+        "id": "g7_letter_to_editor",
+        "title": "A Letter to the Editor",
+        "words": 149,
+        "sentences": 15,
+        "zh_has_cjk": true,
+        "zh_len": 260,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": []
+      },
+      {
+        "id": "g7_rain_gauge",
+        "title": "Reading the Rain Gauge",
+        "words": 134,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 204,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": []
+      },
+      {
+        "id": "g7_quiet_volunteer",
+        "title": "The Quiet Volunteer",
+        "words": 127,
+        "sentences": 9,
+        "zh_has_cjk": true,
+        "zh_len": 197,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9843,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "shen"
+        ]
+      },
+      {
+        "id": "g7_weather_diaries",
+        "title": "The Old Weather Diaries",
+        "words": 158,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 218,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 1.0,
+        "above_grade_ratio": 0.0,
+        "unknown_words": []
+      },
+      {
+        "id": "g7_greeting_map",
+        "title": "A Map of Greetings",
+        "words": 134,
+        "sentences": 8,
+        "zh_has_cjk": true,
+        "zh_len": 209,
+        "questions": 3,
+        "questions_with_answer": 3,
+        "known_ratio": 0.9925,
+        "above_grade_ratio": 0.0,
+        "unknown_words": [
+          "recordings"
+        ]
+      }
+    ]
+  },
+  "notes": "词表匹配使用精确词形 + 规则词形还原候选，未匹配词含专名/合成词/屈折漏配；above_grade_ratio 仅作难度提示，不是外部分级结论。",
+  "passed": true
+}

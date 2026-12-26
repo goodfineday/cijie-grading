@@ -1,0 +1,200 @@
+plan.1	Our plan is to leave before sunrise.
+plan.2	They plan to plant trees along the path.
+produce.1	The farm produces enough vegetables for the village.
+produce.2	The market sells local produce on Saturday mornings.
+progress.1	The class made steady progress in reading.
+progress.2	The repair work progressed slowly through the rain.
+project.1	Our science project looks at clean water.
+project.2	The map projects the path of the new railway.
+question.1	The pupil asked a thoughtful question.
+question.2	Officers might question the witness again.
+read.1	I read a few pages before bed each night.
+read.2	The short novel is a good read for rainy days.
+short.1	A short path leads from the gate to the porch.
+short.2	We are short of chairs for the evening class.
+sing.1	The children sing together at the morning assembly.
+sing.2	Birds sing in the trees behind our house.
+study.1	Her study of local birds began with a simple notebook.
+study.2	We study English four times a week.
+subject.1	Science is my favourite subject at school.
+subject.2	The old bridge is subject to closure in strong winds.
+swim.1	The children swim in the pool every Sunday.
+swim.2	Let's go for a swim before lunch.
+talk.1	We need to talk about the class trip.
+talk.2	The doctor gave a short talk on healthy sleep.
+test.1	We have a spelling test on Friday.
+test.2	The engineer tested the bridge with heavy loads.
+walk.1	We walk to school when the weather is fine.
+walk.2	The grandparents take a walk after dinner.
+work.1	My uncle works in a small repair shop.
+work.2	Her work on the garden won a prize.
+worse.1	The road grew worse after the heavy rain.
+worse.2	He felt worse than he had the day before.
+worst.1	That was the worst storm in ten years.
+worst.2	Of the three plans, this one worked worst.
+write.1	Please write your name at the top of the page.
+write.2	She plans to write about the old market.
+table.1	We spread the map across the kitchen table.
+table.2	The committee voted to table the proposal until spring.
+screen.1	The screen showed a map of the night sky.
+screen.2	Doctors screen young children for eye problems early.
+check.1	Please check your answers before handing in the page.
+check.2	The nurse did a quick check of the bandage.
+note.1	I left a note on the door for my sister.
+note.2	Note the small change in the last line of the poem.
+line.1	A long line of visitors waited outside the hall.
+line.2	The actor forgot one line in the second scene.
+party.1	We had a small party in the garden after the exam.
+party.2	Both parties agreed to meet again next week.
+place.1	This quiet place is perfect for reading.
+place.2	Please place the boxes beside the door.
+show.1	The chart shows how water travels through the soil.
+show.2	The evening show begins at seven o'clock.
+turn.1	Turn left after the small bridge.
+turn.2	It is your turn to choose the next game.
+break.1	Be careful not to break the glass bowl.
+break.2	We took a short break after the second lesson.
+cover.1	A thin layer of snow will cover the roof tonight.
+cover.2	The book has a blue cover with gold stars.
+drive.1	My uncle can drive a small truck with care.
+drive.2	The new road has a wide drive for buses.
+field.1	Cows rested in the green field beyond the fence.
+field.2	She is an expert in the field of weather science.
+figure.1	The final figure on the page surprised the class.
+figure.2	We figure the trip will take about three hours.
+issue.1	The library keeps the latest issue of the magazine.
+issue.2	The office will issue new cards next Monday.
+key.1	A small key opened the drawer beneath the desk.
+key.2	Clean water is a key part of good health.
+press.1	Press the green button to start the fan.
+press.2	The local press reported the school garden project.
+raise.1	Please raise your hand before asking a question.
+raise.2	The children worked to raise money for new books.
+state.1	The old bridge is in a safe state after repair.
+state.2	The letter should state your name and address clearly.
+guide.1	A park guide showed the children where to explore.
+guide.2	A teacher can guide you through the first tricky step.
+shape.1	The cloud had the shape of a swimming fish.
+shape.2	Early habits shape the way we learn for years.
+treat.1	The doctor can treat a small cut in a few minutes.
+treat.2	A walk in the park was a real treat for the dog.
+act.v143	The students decided to act on their plan at once.
+age.v143	At the age of ten, she built her first robot.
+air.v143	The mountain air felt cool after the long climb.
+arm.v143	He carried the box under his arm.
+art.v143	The museum shows art from many different countries.
+back.v143	A small bag hung on the back of her chair.
+balance.v143	The rider kept her balance on the narrow bridge.
+beat.v143	Our team managed to beat the visitors by one goal.
+bill.v143	The waiter brought the bill after we finished eating.
+block.v143	The library is two blocks away from the station.
+board.v143	The captain pinned a map to the board.
+branch.v143	A bird sang from the top branch of the tree.
+brush.v143	She cleaned the shoes with a small brush.
+button.v143	The elevator button glowed softly in the dark.
+camp.v143	The class set up a camp beside the lake.
+can.v143	He opened a can of beans for lunch.
+captain.v143	The captain checked the map before the long voyage.
+card.v143	She sent a card to her teacher on the last day.
+care.v143	The old dog needs special care during winter.
+carry.v143	The bridge can carry a small truck safely.
+cast.v143	The tree cast a long shadow across the road.
+cause.v143	Heavy rain can cause small rivers to rise quickly.
+center.v143	The new library stands in the center of town.
+chance.v143	This is a good chance to practice your English.
+charge.v143	The bike needs a full charge before the trip.
+chest.v143	The old sailor kept his maps in a wooden chest.
+coat.v143	Thin ice began to coat the surface of the pond.
+cold.v143	A warm drink helped her feel better during a cold.
+color.v143	The children used leaves to color the paper.
+comb.v143	She found a comb in her pocket.
+comfort.v143	The soft chair offered comfort after a long walk.
+company.v143	A small company makes wooden toys in the town.
+cook.v143	The cook prepared soup for the whole school.
+cool.v143	Let the tea cool before you drink it.
+copy.v143	Please copy the list neatly into your notebook.
+corner.v143	The bookshop sits on the corner of the street.
+cost.v143	The total cost of the trip was lower than expected.
+count.v143	Every small step can count in a long project.
+course.v143	The class chose a new course in computer science.
+cross.v143	Look both ways before you cross the busy road.
+crowd.v143	A large crowd waited outside the new museum.
+cup.v143	Our team won a silver cup at the match.
+cut.v143	The cut on his finger healed quickly.
+dark.v143	The cat's eyes shone in the dark.
+deal.v143	The two schools made a deal to share the garden.
+degree.v143	The temperature rose by two degrees after noon.
+deposit.v143	The river left a thin deposit of sand after the flood.
+draw.v143	The artist used charcoal to draw the old bridge.
+dress.v143	She helped her little cousin dress for the party.
+drop.v143	The leaves drop from the tree in late autumn.
+earth.v143	We planted the young tree in soft earth.
+edge.v143	A small boat rested near the edge of the lake.
+effect.v143	The new lamps had a clear effect on the room.
+end.v143	The concert will end at about nine.
+even.v143	Spread the paint in an even layer on the board.
+event.v143	The school sports event drew families from nearby towns.
+exercise.v143	Daily exercise helps her sleep well.
+experience.v143	The trip gave us valuable experience of working together.
+express.v143	He found it hard to express his idea in English.
+eye.v143	She kept an eye on the soup while it cooked.
+fall.v143	The leaves turn gold in fall.
+farm.v143	The family runs a small farm near the river.
+fashion.v143	The shop sells clothes in the latest fashion.
+favor.v143	Could you do me a favor and close the window?
+feature.v143	The garden's best feature is its quiet pond.
+feed.v143	The children feed the ducks at the park.
+feel.v143	The fabric feels soft and warm.
+fill.v143	Please fill the bottle with clean water.
+find.v143	Scientists hope to find a cleaner way to store power.
+finish.v143	The runners waited near the finish line.
+fit.v143	The new shelves fit neatly into the corner.
+fix.v143	He helped fix the broken chair.
+flat.v143	The land around the lake is very flat.
+flight.v143	Our flight left early in the morning.
+floor.v143	The library is on the third floor.
+flow.v143	The river's flow slowed after the long dry spell.
+fold.v143	Please fold the map along the dotted line.
+follow.v143	Please follow the signs to the meeting room.
+foot.v143	A single foot is about thirty centimeters.
+force.v143	The wind hit the coast with great force.
+form.v143	Please fill in this form at the front desk.
+forward.v143	She stepped forward to answer the question.
+frame.v143	The photo sits in a simple wooden frame.
+fresh.v143	The market sells fresh vegetables every morning.
+front.v143	A small garden lies in front of the house.
+fruit.v143	Their hard work finally bore fruit.
+fuel.v143	The bus runs on a cleaner fuel.
+fun.v143	The treasure hunt was great fun for everyone.
+gas.v143	The experiment produced a clear gas.
+gift.v143	She has a gift for explaining difficult ideas.
+glass.v143	He drank a glass of water after the run.
+goal.v143	Her goal is to read ten books this term.
+grade.v143	The school gives each student a short grade report.
+grain.v143	The farmer stores grain in a dry shed.
+grant.v143	The school granted the club permission to use the hall.
+grass.v143	The children played on the soft grass.
+ground.v143	The ground stayed dry under the old pine tree.
+group.v143	Each group chose a different animal to study.
+grow.v143	We grow tomatoes in pots on the balcony.
+guard.v143	A guard stood at the entrance to the museum.
+guess.v143	Can you guess how many apples are in the basket?
+guest.v143	The special guest answered questions from the students.
+handle.v143	She knows how to handle a busy classroom.
+hang.v143	We hang our coats behind the classroom door.
+harm.v143	The new rule protects plants from harm.
+hate.v143	He hates waiting in long lines.
+heat.v143	The heat from the oven filled the small bakery.
+hit.v143	The new song became a hit among students.
+hold.v143	The new hall can hold three hundred people.
+hole.v143	A small hole in the fence let the rabbit through.
+holiday.v143	The holiday gave everyone time to rest.
+home.v143	The river is a favorite home for many birds.
+hope.v143	The new garden gives the town hope and beauty.
+house.v143	The museum houses a large collection of maps.
+human.v143	Every human needs kind friends and a safe home.
+hunt.v143	The children love to hunt for shells on the beach.
+ice.v143	The pond turned to ice in late December.
+idea.v143	Her idea made the science project much simpler.
+image.v143	The satellite sent back a clear image of the coast.
+import.v143	The country imports cocoa from several regions.

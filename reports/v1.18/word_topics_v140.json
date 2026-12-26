@@ -1,10 +1,10 @@
 {
   "lexicon": "data\\cijie_lexicon.tsv",
   "words_total": 15753,
-  "words_tagged": 8347,
-  "words_coverage": 0.5299,
-  "multi_topic_words": 403,
-  "word_topic_rows": 8767,
+  "words_tagged": 8412,
+  "words_coverage": 0.534,
+  "multi_topic_words": 398,
+  "word_topic_rows": 8829,
   "topics": 18,
   "topic_order": [
     "self_family",
@@ -47,30 +47,31 @@
     "academic_inquiry": "学术探究"
   },
   "topic_counts": {
-    "academic_inquiry": 2019,
-    "society_business": 1099,
-    "science_math_tech": 710,
-    "emotion_character": 501,
-    "food_health": 490,
-    "culture_history": 466,
-    "home_living": 401,
+    "academic_inquiry": 2089,
+    "society_business": 1097,
+    "science_math_tech": 705,
+    "emotion_character": 502,
+    "food_health": 489,
+    "culture_history": 465,
+    "home_living": 400,
     "body_sports": 399,
-    "art_music": 384,
+    "art_music": 385,
     "nature_weather": 354,
-    "animals_plants": 333,
-    "language_media": 320,
-    "travel_transport": 315,
-    "school_learning": 248,
+    "animals_plants": 338,
+    "language_media": 319,
+    "travel_transport": 314,
+    "school_learning": 246,
     "geography_places": 215,
-    "clothing_shopping": 208,
+    "clothing_shopping": 207,
     "time_calendar": 187,
     "self_family": 118
   },
   "tag_method_counts": {
-    "untagged": 7406,
-    "v1.40_theme": 4476,
+    "untagged": 7341,
+    "v1.40_theme": 4535,
     "v1.43_academic_suffix": 1858,
-    "v1.64_meaning_cue": 2013
+    "v1.64_meaning_cue": 2008,
+    "v1.65_precision_override": 11
   },
   "note": "18 个原创课程话题为多标签归类，不来自任何教材单元或官方附录；v1.64 起对无主题线索的词按自有中文释义的高精度线索与形态规则补标，功能词/通用词仍可无标签。"
 }

@@ -1,4 +1,4 @@
-# 分级词库（v1.64 双版本）
+# 分级词库（v1.65 双版本）
 
 **状态：15,753 词条 / 13,320 个保守词族 / 60 列**。候选词由本项目按通用主题、学术层级与基础学习需求自拟，**未从教材单元词表、词典、考试大纲、商业词库或任何官方课标词表复制**；`zipf` 全部来自本项目自建词频画像 **CiJie-Original-Frequency-1.4**（公版文本聚合计数 + 65 篇原创语料；现代独有词采用经验贝叶斯收缩），构建、评测、诊断与默认路径均**不调用 wordfreq**（v1.33 已删除 wordfreq 兼容代码）。
 
@@ -75,20 +75,20 @@ clean-room 版与默认版共享同一词表、词频、标注与 CGF-1.4 代码
 
 `src/cijie/curriculum_topics.py` 将细主题归并为 18 个原创课程话题（17 个原有 + 学术探究）；`scripts/build_topic_index_v140.py` 生成 `data/cijie_word_topics.tsv`（列：`word / topic / topic_zh / topic_en`）。话题名与归并规则均为本项目自拟，不来自任何教材单元、课标附录或第三方词表。
 
-- 规模：**6,595 条 word-topic，6,333 个词有至少 1 个话题（40.20%）**；多标签词可同时出现在多个话题。
-- 诚实边界：话题索引只覆盖有主题线索的词；功能词、通用动词/形容词与高阶学术词可以没有话题标签；不是完整语义分类器。
+- 规模：**8,829 条 word-topic，8,412 个词有至少 1 个话题（53.40%）**；多标签词可同时出现在多个话题。
+- 诚实边界：话题索引只覆盖有主题线索的词；功能词、通用动词/形容词与高阶学术词可以没有话题标签；不是完整语义分类器。v1.65 新增精度覆盖（`curriculum_topics_v165.py`）修复 `badminton/cellist/costal/bonnet` 等明确误标并补充 `academic_inquiry`；98 条 AI 模拟教师金标准样本内三项 100%，不代表全库精确率。
 
 ## 7. 原创内容与语料
 
-- 核心释义 + 英文例句 + 中文译文：**15,753 条**，覆盖 **100%**；G1–G7 各学段均 100%。v1.64 为每条英文例句补齐原创中文译文 `example_zh`（15,753/15,753，0 空），逐条来源台账 15,753 行，全部 `human_review=false`、`synthetic=true`。
-- 义项 **1,331 条** + 短语 **1,715 条**，合计 **3,046 条**；用法易错层 **1,875 条 / 1,643 词**（v1.52–v1.64；v1.64 新增 564 条，高频前 2,000 词覆盖 **80.0%**，例句中文译文 `example_zh` 1,875/1,875）。义项/短语 3,046 条中文译文全覆盖（3,046/3,046）。
-- 原创语料：12 篇原创短文 + 53 篇现代说明文（**65 篇，约 10,700 词**，`manifest.tsv` 全部 `ORIGINAL`）。
-- 深度边界：义项覆盖 914 词（5.80%）、短语覆盖 912 词（5.79%）、用法覆盖 1,079 词（6.85%）；深度资源优先覆盖高频与学术搭配，全库摊薄深度仍低。
-- v1.64 AI 模拟教师全量审校：20,709 条（核心 15,753 / 用法 1,875 / 义项短语 3,046 / 短文 35）逐条留痕，全部 `pass_rubric`（`synthetic=true / human_review=false`）；这不是真人审校或外部效度。
+- 核心释义 + 英文例句 + 中文译文：**15,753 条**，覆盖 **100%**；G1–G7 各学段均 100%。v1.63 为每条英文例句补齐原创中文译文 `example_zh`（15,753/15,753，0 空），逐条来源台账 15,753 行，全部 `human_review=false`、`synthetic=true`。
+- 义项 **1,371 条** + 短语 **1,775 条**，合计 **3,146 条**（全部含唯一中文译文）；用法易错层 **2,135 条 / 1,903 词**（v1.52–v1.65；v1.65 新增 260 条 G6/G7 学术与高阶用法，高频前 2,000 词覆盖 **82.0%**，例句中文译文 `example_zh` 2,135/2,135）。
+- 原创语料：12 篇原创短文 + 53 篇现代说明文（**65 篇，约 10,700 词**，`manifest.tsv` 全部 `ORIGINAL`）；原创分级短文 **49 篇**（G1–G7 每学段 7 篇，全部含中文译文与 2 道以上理解题）。
+- 深度边界：义项覆盖 933 词（5.92%）、短语 1,775 条、用法覆盖 1,903 词（12.08%）；深度资源优先覆盖高频与 G6/G7 学术搭配，全库摊薄深度仍低。
+- v1.65 AI 模拟教师全量审校：**21,083 条**（核心 15,753 / 用法 2,135 / 义项短语 3,146 / 短文 49）逐条留痕，全部 `pass_rubric`（`synthetic=true / human_review=false`）；这不是真人审校或外部效度。
 
 ## 8. 数据契约与复现
 
 - 主词库：`data/cijie_lexicon.tsv`；clean 版：`data/cijie_lexicon_clean.tsv`；包内副本：`src/cijie/data/`。
-- 数据契约：`dist_data/cijie-1.64.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）；学习包 11 档 / 31,100 行。
-- 重建与导出：`scripts/build_lexicon.py`、`scripts/export_data_contract_v140.py`、`scripts/export_stage_packs_v154.py`、`scripts/export_usage_v162.py`；报告见 `reports/v1.18/*_v163.json`（v1.62 历史报告保留）。
+- 数据契约：`dist_data/cijie-1.65.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）；学习包 11 档 / 31,100 行。
+- 重建与导出：`scripts/rebuild_v165.py`（一键）、`scripts/export_usage_v165.py`、`scripts/export_senses_phrases_v165.py`、`scripts/build_topic_index_v140.py`、`scripts/export_data_contract_v140.py`、`scripts/export_stage_packs_v154.py`；报告见 `reports/v1.18/*_v165.json`（历史报告保留）。
 - 许可与来源见根目录 `NOTICE`、`LICENSE`、`LICENSE-DOCS.md`、`docs/PROVENANCE.md`。

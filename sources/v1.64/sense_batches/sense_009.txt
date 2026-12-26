@@ -1,0 +1,200 @@
+phrase.0270	When I look back, I see how much I learned.
+phrase.0271	We should not look down on any kind of honest work.
+phrase.0272	Look over your answers before you hand in the paper.
+phrase.0273	In the fog, I could not make out the sign.
+phrase.0274	A new family will move in next week.
+phrase.0275	They had to move out before the repairs began.
+phrase.0276	Please pass on the message to your teacher.
+phrase.0277	He worked all summer to pay back the loan.
+phrase.0278	All the extra practice paid off in the final match.
+phrase.0279	She picked out a book about desert plants.
+phrase.0280	The old shed was pulled down to make room for a garden.
+phrase.0281	The team pulled off a surprising win.
+phrase.0282	With good care, the sick calf pulled through.
+phrase.0283	The meeting was pushed back to Thursday.
+phrase.0284	Put down the heavy box and take a rest.
+phrase.0285	She put forward a simple plan to save water.
+phrase.0286	They put up a tent beside the lake.
+phrase.0287	The rabbit ran away when it heard us.
+phrase.0288	The soup ran over and made a mess on the stove.
+phrase.0289	We went to the station to see off our cousin.
+phrase.0290	The farmer sent for the doctor when the horse fell ill.
+phrase.0291	The class set about cleaning the river bank.
+phrase.0292	The children settled down to read after lunch.
+phrase.0293	The old factory shut down last year.
+phrase.0294	Her friends stood by her during the difficult week.
+phrase.0295	The red star on the map stands for the first aid post.
+phrase.0296	The girl takes after her mother in both looks and humour.
+phrase.0297	He took apart the old radio to see what was broken.
+phrase.0298	The plants take in water through their roots.
+phrase.0299	She agreed to take on the job of class treasurer.
+phrase.0300	Please take out the rubbish before dinner.
+phrase.0301	Workers tore down the unsafe wall by the road.
+phrase.0302	Think over the offer before you decide.
+phrase.0303	Do not throw away the glass jar; we can reuse it.
+phrase.0304	She turned around when she heard her name.
+phrase.0305	The hikers had to turn back because of the storm.
+phrase.0306	Turn over the page and read the next question.
+phrase.0307	We used up all the paper during the project.
+phrase.0308	Watch out for icy steps near the door.
+phrase.0309	These shoes wear out quickly on rough roads.
+phrase.0310	The soup is a bit hot, so let it cool.
+phrase.0311	A couple of birds sat on the wire.
+phrase.0312	She learned a great deal from her first science project.
+phrase.0313	These small costs add up to more than we expected.
+phrase.0314	The wind rose all at once and the door banged shut.
+phrase.0315	All of a sudden the hall fell silent.
+phrase.0316	Apart from the rain, our trip was perfect.
+phrase.0317	He practiced every day, and as a result he improved quickly.
+phrase.0318	As a rule, the library closes at six on weekdays.
+phrase.0319	As far as I know, the shop opens at nine.
+phrase.0320	You can borrow the book as long as you return it on time.
+phrase.0321	At first the new teacher seemed strict, but she was kind.
+phrase.0322	They laughed at the same time by pure chance.
+phrase.0323	After a year of practice, he was able to swim a mile.
+phrase.0324	The train was about to leave when we reached the platform.
+phrase.0325	Be aware of the wet floor near the entrance.
+phrase.0326	She is good at explaining difficult ideas simply.
+phrase.0327	The children are interested in how seeds grow.
+phrase.0328	Take a raincoat so you are prepared for a shower.
+phrase.0329	Each student is responsible for one small job.
+phrase.0330	A cheer broke out when the team scored.
+phrase.0331	Reading daily helps build up a stronger vocabulary.
+phrase.0332	We hope the sky will clear up before the game.
+phrase.0333	Some rare birds die out when their homes disappear.
+phrase.0334	Please divide into four groups for the activity.
+phrase.0335	The class will draw up a simple plan for the garden.
+phrase.0336	The children dress up as story characters on Friday.
+phrase.0337	We fixed up the old bike and gave it to my cousin.
+phrase.0338	She gets along with every new student in the class.
+phrase.0339	Hang on a moment while I find the phone.
+phrase.0340	Everyone was invited to join in the singing.
+phrase.0341	The rope helped keep back the crowd.
+phrase.0342	The storm managed to knock down a small tree.
+phrase.0343	Be careful not to leave your bag behind.
+phrase.0344	I often mix up the two sisters' names.
+phrase.0345	Some residents object to the plan for a noisy road.
+phrase.0346	She put aside some money for a future trip.
+phrase.0347	The firefighters put out the fire in ten minutes.
+phrase.0348	The club put together a short show for the visitors.
+phrase.0349	Heavy rain can result in a rise in the river.
+phrase.0350	I will ring up my aunt after dinner.
+phrase.0351	They saved up for a telescope for the whole year.
+phrase.0352	The clever child could see through the simple trick.
+phrase.0353	He shut up the shop at nine and went home.
+phrase.0354	After the long walk, we sat back and watched the clouds.
+phrase.0355	Slow down at the corner because children cross there.
+phrase.0356	It took an hour to sort out the books by subject.
+phrase.0357	Please speak up so everyone at the back can hear.
+phrase.0358	The children wanted to stay up and see the stars.
+phrase.0359	A teacher stepped in to help solve the argument.
+phrase.0360	Stick to your plan and check your work slowly.
+phrase.0361	We stopped by the farm to buy fresh eggs.
+phrase.0362	The last paragraph sums up the main idea of the text.
+phrase.0363	The students take turns reading each paragraph.
+phrase.0364	The twins wear matching coats, so it is hard to tell them apart.
+phrase.0365	Please tidy up the desks before you leave.
+phrase.0366	The class tried out a new game for the rainy afternoon.
+phrase.0367	The experiment turned out to be simple and useful.
+phrase.0368	When the lamp went out, she turned to her phone.
+phrase.0369	We warm up for five minutes before the match.
+phrase.0370	In terms of cost, the bike is the better choice.
+phrase.0371	In light of the rain, the match moved indoors.
+phrase.0372	In view of the short notice, we kept the plan simple.
+phrase.0373	With respect to safety, every room has two exits.
+phrase.0374	With regard to your question, the answer is yes.
+phrase.0375	She spoke on behalf of the whole class.
+phrase.0376	Most students voted in favor of a longer break.
+phrase.0377	In contrast to last year, the lake is much cleaner.
+phrase.0378	In response to the letter, the school changed its rules.
+phrase.0379	The map shows each village in relation to the river.
+phrase.0380	In accordance with the plan, the class met at nine.
+phrase.0381	In the absence of rain, the farmers used stored water.
+phrase.0382	In the face of the storm, the crew stayed calm.
+phrase.0383	In the long run, daily practice matters more than one long lesson.
+phrase.0384	In the short term, the new road may cause some noise.
+phrase.0385	The bus will arrive at noon; in the meantime, we can read.
+phrase.0386	Why did you choose this topic in the first place?
+phrase.0387	In conclusion, the experiment supports our first idea.
+phrase.0388	In summary, the project needs more time and a smaller goal.
+phrase.0389	In brief, the plan has three steps and one clear aim.
+phrase.0390	Many birds visit the park, in particular during spring.
+phrase.0391	The teacher explained the water cycle in detail.
+phrase.0392	The rule sounds simple, but in practice it takes time.
+phrase.0393	In theory, the bridge can hold twenty trucks.
+phrase.0394	In principle, every student may join the club.
+phrase.0395	In reality, the trip took two hours longer than planned.
+phrase.0396	He did not break the cup on purpose.
+phrase.0397	On the whole, the class enjoyed the museum visit.
+phrase.0398	The town is small; on the other hand, it has a fine library.
+phrase.0399	The test was not easy; on the contrary, it was quite hard.
+phrase.0400	On second thought, I will walk instead of taking the bus.
+phrase.0401	The train left on schedule despite the snow.
+phrase.0402	The library offers short tutorials on demand.
+phrase.0403	The coach answered our questions on the spot.
+phrase.0404	Bicycle use is on the rise in the city.
+phrase.0405	Plastic bag use is on the decline after the new rule.
+phrase.0406	On balance, the new schedule works well for most families.
+phrase.0407	The teacher chose five names at random from the list.
+phrase.0408	The small birds are at risk when the old trees are cut down.
+phrase.0409	With the final match at stake, the team practiced every day.
+phrase.0410	We were at a loss when the map blew away.
+phrase.0411	The crew tried to save the records at all costs.
+phrase.0412	He finished early at the expense of accuracy.
+phrase.0413	The small boat was at the mercy of the wind.
+phrase.0414	Please send your answer by Friday at the latest.
+phrase.0415	At the moment, the library is closed for repairs.
+phrase.0416	At first sight, the two patterns look the same.
+phrase.0417	She agreed to speak at short notice.
+phrase.0418	By contrast, the second method uses much less water.
+phrase.0419	The class measured the depth by means of a simple rope.
+phrase.0420	The first answer is by no means the only correct one.
+phrase.0421	By and large, the new system is easier to use.
+phrase.0422	The small town is popular by virtue of its quiet coast.
+phrase.0423	For the sake of safety, please wear a helmet.
+phrase.0424	For the time being, the club meets online.
+phrase.0425	For the most part, the students arrived early.
+phrase.0426	The old sign was removed for good.
+phrase.0427	For now, we will keep the small garden as it is.
+phrase.0428	Some instruments are very old; for instance, this flute is over a century old.
+phrase.0429	They built the model boat from scratch.
+phrase.0430	From now on, we will check the answer together.
+phrase.0431	From a distance, the hill looks like a sleeping animal.
+phrase.0432	In the wake of the storm, volunteers cleared the path.
+phrase.0433	In the course of the project, we learned to test each idea.
+phrase.0434	The phone rang in the middle of the lesson.
+phrase.0435	The trophy was given in the name of the old coach.
+phrase.0436	In the event of rain, the concert will move to the hall.
+phrase.0437	She joined the team in the hope of learning new skills.
+phrase.0438	We repaired the fence and, in the process, made new friends.
+phrase.0439	In the end, the class chose the simpler design.
+phrase.0440	In the long term, planting trees will cool the street.
+phrase.0441	The town plans to build a new library in the near future.
+phrase.0442	We read and drew in the open air behind the school.
+phrase.0443	The film shows how these birds live in the wild.
+phrase.0444	The workers finished the path in the rain.
+phrase.0445	The power failed, and we ate dinner in the dark.
+phrase.0446	Our team was in the lead after the second race.
+phrase.0447	Please move your bag; it is in the way.
+phrase.0448	I am in the mood for a quiet walk after dinner.
+phrase.0449	She is in the habit of checking her notes twice.
+phrase.0450	The gift arrived in the form of a small wooden box.
+phrase.0451	The cloud hung in the shape of a long fish.
+phrase.0452	The school received a grant in the amount of five thousand yuan.
+phrase.0453	In the case of heavy snow, the test will be moved online.
+phrase.0454	In the eyes of the children, the old bridge seemed magical.
+phrase.0455	The future of the project is now in the hands of the students.
+phrase.0456	Many small errors stem from reading too quickly.
+phrase.0457	New questions arise from the results of the first test.
+phrase.0458	The word derives from an older language.
+phrase.0459	These plants originate from a warm, rainy region.
+phrase.0460	The delay will result from the repair work.
+phrase.0461	The team consists of six students and one teacher.
+phrase.0462	This rule applies to every club in the school.
+phrase.0463	She plans to apply for the summer program.
+phrase.0464	The visitors often refer to the map at the entrance.
+phrase.0465	The story relates to a problem many families face.
+phrase.0466	The letters on the map correspond to the rooms in the building.
+phrase.0467	Clean water and good food contribute to strong health.
+phrase.0468	A small change in heat can give rise to a big change in weather.
+phrase.0469	The discussion brought forth several useful ideas.

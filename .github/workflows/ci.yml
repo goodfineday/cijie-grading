@@ -26,10 +26,8 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Install test helper dependencies
         run: python -m pip install "numpy>=1.24"
-      - name: Build data contract and stage packs for tests
-        run: |
-          python scripts/export_stage_packs_v154.py --out-dir dist_data/cijie-1.62.0/stage_packs
-          python scripts/export_data_contract_v140.py --out-dir dist_data/cijie-1.62.0
+      - name: Rebuild v1.65 data, contract, stage packs and reports
+        run: python scripts/rebuild_v165.py
       - name: Compile check
         run: python -m compileall -q src tests scripts
       - name: Run unit tests
@@ -61,6 +59,14 @@ jobs:
           python scripts/curriculum_alignment_v162.py
           python scripts/doc_consistency_v162.py
           python -m unittest tests.test_v62
+      - name: v1.65 reproducibility, holdout, topic/semantic gold and legal-pack self-check
+        run: |
+          python scripts/doc_consistency_v165.py
+          python -m unittest tests.test_v65
+          python scripts/topic_precision_audit_v165.py
+          python scripts/semantic_audit_v165.py
+          python scripts/holdout_eval_v165.py
+          python scripts/passages_audit_v165.py
       - name: Verify wordfreq is not installed and default path is owned
         run: |
           python -c "import importlib.util,sys; sys.exit(1 if importlib.util.find_spec('wordfreq') else 0)"
@@ -90,3 +96,27 @@ jobs:
           python -m pip install --no-deps .
           cijie --version
           python scripts/smoke_installed.py
+
+  reproduce:
+    name: Clean-clone rebuild (v1.65)
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: python -m pip install "numpy>=1.24"
+      - name: Verify sources are versioned and rebuild from scratch
+        run: python scripts/rebuild_v165.py
+      - name: Verify rebuild determinism and consistency
+        run: |
+          python scripts/doc_consistency_v165.py
+          python scripts/topic_precision_audit_v165.py
+          python scripts/semantic_audit_v165.py
+          python scripts/holdout_eval_v165.py
+          python scripts/passages_audit_v165.py
+          python -m unittest tests.test_v65

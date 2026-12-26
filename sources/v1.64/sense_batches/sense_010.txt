@@ -1,0 +1,200 @@
+phrase.0470	After a short rest, the team proceeded with the test.
+phrase.0471	The students engage in a short debate every week.
+phrase.0472	Every class will participate in the sports day.
+phrase.0473	The repair shop specializes in old bicycles.
+phrase.0474	She plans to major in biology at university.
+phrase.0475	The coach insists on a warm-up before every match.
+phrase.0476	He persisted in checking the figures until they were right.
+phrase.0477	They succeeded in building the bridge in one afternoon.
+phrase.0478	The long discussion ended in a simple agreement.
+phrase.0479	The data point to a clear rise in temperature.
+phrase.0480	The small gifts amount to a generous act of kindness.
+phrase.0481	The final choice comes down to time and cost.
+phrase.0482	The whole question boils down to one simple fact.
+phrase.0483	The bright curtains add to the warm feeling of the room.
+phrase.0484	Please allow for extra time on the way to the station.
+phrase.0485	The new garden will provide for both birds and insects.
+phrase.0486	Many young readers look to her for advice.
+phrase.0487	The poet compares the old town to a quiet painting.
+phrase.0488	The quiz asks students to distinguish between two similar words.
+phrase.0489	This seed differs from the others in shape and color.
+phrase.0490	The river separates the old town from the new district.
+phrase.0491	The lab keeps the sample isolated from outside air.
+phrase.0492	The trees will recover from the dry summer in time.
+phrase.0493	Every reader will benefit from a clear map of the city.
+phrase.0494	The old road suffers from floods every spring.
+phrase.0495	The fence prevents the animals from entering the garden.
+phrase.0496	The rain stopped us from finishing the game.
+phrase.0497	The thick wall protects the house from the north wind.
+phrase.0498	She tries to keep her little brother from touching the hot pan.
+phrase.0499	Please refrain from using the main door while repairs continue.
+phrase.0500	The rules prohibit visitors from taking photographs inside the gallery.
+phrase.0501	The coach did not exclude anyone from the final practice.
+phrase.0502	The moon emerged from behind the clouds.
+phrase.0503	The custom originates in the old river villages.
+phrase.0504	The bridge dates back to the eighteenth century.
+phrase.0505	The church dates from the early 1700s.
+phrase.0506	The festival coincides with the first week of summer.
+phrase.0507	She corresponded with a pen friend in another country for years.
+phrase.0508	Small shops compete with larger stores by offering personal service.
+phrase.0509	The new plan conflicts with the old safety rules.
+phrase.0510	Loud music can interfere with a quiet study session.
+phrase.0511	The new goals align with the school's long-term plan.
+phrase.0512	The course combines with practical lab work each week.
+phrase.0513	People often associate the color green with spring.
+phrase.0514	New students soon adapt to the school routine.
+phrase.0515	It took a week to adjust to the higher altitude.
+phrase.0516	The school responded to every question in the meeting.
+phrase.0517	Plants react to light by turning their leaves.
+phrase.0518	Please submit your report to the office by Monday.
+phrase.0519	The old bridge yields to the stronger design in every test.
+phrase.0520	The nurse attended to the small cut right away.
+phrase.0521	I will see to the tickets before lunch.
+phrase.0522	Scientists attribute the change to warmer ocean water.
+phrase.0523	She owes her interest in stars to a teacher.
+phrase.0524	He devotes his free time to repairing old clocks.
+phrase.0525	The class committed to finishing the garden by June.
+phrase.0526	She dedicated her first book to her old teacher.
+phrase.0527	The new club exposes students to local history.
+phrase.0528	The outdoor plan is subject to change if it rains.
+phrase.0529	The long report was reduced to three clear sentences.
+phrase.0530	The small costs add up to a surprising amount.
+phrase.0531	The film lived up to the excitement of its first trailer.
+phrase.0532	The old house cannot put up with another cold winter.
+phrase.0533	She reads every week to keep up with new research.
+phrase.0534	The show will end with a short question period.
+phrase.0535	The class starts with a quick review of yesterday's words.
+phrase.0536	Please share your notes with the absent student.
+phrase.0537	The school provides every lab table with a lamp.
+phrase.0538	The local farm supplies the market with fresh herbs.
+phrase.0539	The school will equip every new classroom with a wide screen.
+phrase.0540	The hall filled with music before the concert began.
+phrase.0541	She covered the seeds with a thin layer of soil.
+phrase.0542	The school replaced the old lights with brighter ones.
+phrase.0543	The committee charged her with planning the event.
+phrase.0544	They trusted the youngest member with the key.
+phrase.0545	Blue and yellow mix with each other to make green.
+phrase.0546	The teacher asked us to match each picture with a word.
+phrase.0547	He found it hard to part with his old bicycle.
+phrase.0548	The judge did not side with either group.
+phrase.0549	The two classes cooperated with each other on the mural.
+phrase.0550	The school will collaborate with a local museum.
+phrase.0551	The city negotiated with the bus company for later hours.
+phrase.0552	The teacher consulted with students before changing the schedule.
+phrase.0553	Many readers identify with the main character's doubts.
+phrase.0554	In the short run, the new rule may feel strict.
+phrase.0555	We took advantage of the clear morning to climb the hill.
+phrase.0556	Every student should take responsibility for keeping the room tidy.
+phrase.0557	The town decided to take action after the river flooded.
+phrase.0558	Please take notes while the guide explains the experiment.
+phrase.0559	Let us take a break and stretch before the next lesson.
+phrase.0560	She learned to take seriously the advice from her coach.
+phrase.0561	The class can make use of old boxes to build a model city.
+phrase.0562	His explanation did not make sense until he drew a diagram.
+phrase.0563	Daily reading helped her make progress in English.
+phrase.0564	We need to make a decision before the shop closes.
+phrase.0565	One small kindness can make a difference to a new student.
+phrase.0566	Please make an effort to speak clearly during the presentation.
+phrase.0567	The club helped new students make friends quickly.
+phrase.0568	Please make room for the new books on the shelf.
+phrase.0569	The crowd stepped aside to make way for the ambulance.
+phrase.0570	The school will give priority to safety in the new plan.
+phrase.0571	The family gathered to give thanks for a healthy year.
+phrase.0572	The teacher gave permission for us to use the garden.
+phrase.0573	Can you give an example of a word with two meanings?
+phrase.0574	It took him a week to get used to the new timetable.
+phrase.0575	The children got ready for the school concert.
+phrase.0576	More parents decided to get involved in the reading club.
+phrase.0577	The news got around the village before noon.
+phrase.0578	The students put their map skills into practice on the hike.
+phrase.0579	Careless driving can put at risk everyone on the road.
+phrase.0580	The teacher put him in charge of the class library.
+phrase.0581	She put her sewing skills to use by mending the flags.
+phrase.0582	Look out for the low branch on the narrow path.
+phrase.0583	We often look back on our first school trip with smiles.
+phrase.0584	Her wish to visit the observatory finally came true.
+phrase.0585	The new library rule will come into effect next Monday.
+phrase.0586	The long holiday came to an end too quickly.
+phrase.0587	A small pocket torch can come in handy on a night walk.
+phrase.0588	He slowly came to terms with the loss of his old home.
+phrase.0589	The old bridge came under pressure from the heavy trucks.
+phrase.0590	Some maps go out of date when roads are changed.
+phrase.0591	Her kindness went well beyond what we expected.
+phrase.0592	Good health and daily habits often go hand in hand.
+phrase.0593	The teacher went into detail about how the machine works.
+phrase.0594	The host went out of one's way to make us feel at home.
+phrase.0595	The blue scarf will go with your school coat.
+phrase.0596	He tries to keep track of the birds he sees each morning.
+phrase.0597	The friends promised to keep in touch after moving away.
+phrase.0598	Please keep calm and follow the teacher to the exit.
+phrase.0599	The rider used both arms to keep balance on the beam.
+phrase.0600	The helpers worked hard to keep in order every shelf.
+phrase.0601	Could you keep an eye on the soup for a minute?
+phrase.0602	A good friend will always keep promise.
+phrase.0603	We should not turn a blind eye to litter in the park.
+phrase.0604	The second goal began to turn the tide of the match.
+phrase.0605	After lunch, the class turned attention to the science project.
+phrase.0606	The festival brought together families from every street.
+phrase.0607	The old diary brought to light a forgotten village story.
+phrase.0608	The firefighters quickly brought under control the grass fire.
+phrase.0609	The new evidence brought into question the earlier result.
+phrase.0610	We hope to carry forward the tradition of the summer fair.
+phrase.0611	Her careful research will carry weight with the committee.
+phrase.0612	The eldest sister chose to carry the burden of the family shop.
+phrase.0613	The sun began to break through the thick clouds.
+phrase.0614	A simple game helped break the ice among the new students.
+phrase.0615	It is hard to break the habit of checking a phone too often.
+phrase.0616	The small café hopes to break even by next spring.
+phrase.0617	The rescue team set free the trapped seabird.
+phrase.0618	Elder students should set an example for younger children.
+phrase.0619	She set a record for the fastest puzzle in her class.
+phrase.0620	At the start of term, we set goals for our reading.
+phrase.0621	Parents may set limits on screen time after dinner.
+phrase.0622	The committee set in motion a plan to plant more trees.
+phrase.0623	The two teams worked together to clean the beach.
+phrase.0624	Poor sleep can work against your concentration in class.
+phrase.0625	The nurses stayed calm while working under pressure.
+phrase.0626	The garden is still a work in progress, but it looks lovely.
+phrase.0627	A short walk after lunch can work wonders for tired eyes.
+phrase.0628	Her father sometimes works from home on Fridays.
+phrase.0629	We decided to pay a visit to the old bookshop.
+phrase.0630	The students paid respect to the local craftspeople.
+phrase.0631	If we waste water now, we may pay the price later.
+phrase.0632	Please pay in advance if you book the workshop online.
+phrase.0633	The small shop deals in second-hand books and maps.
+phrase.0634	The storm may deal a blow to the young apple trees.
+phrase.0635	The rules require staff to deal fairly with every complaint.
+phrase.0636	From a bird's point of view, the garden looks like a map.
+phrase.0637	A kind passer-by pointed us in the right direction.
+phrase.0638	The signs point the way to the science hall.
+phrase.0639	The chart points up the sharp rise in rainfall.
+phrase.0640	The guide pointed forward toward the narrow bridge.
+phrase.0641	The report points out that the lake is getting warmer.
+phrase.0642	The poster calls attention to the need for clean water.
+phrase.0643	The strange result called into question the whole method.
+phrase.0644	After six hours of work, we decided to call it a day.
+phrase.0645	The captain calls the shots during the final match.
+phrase.0646	The old song called up memories of summer camp.
+phrase.0647	She learned how to run a business from her aunt.
+phrase.0648	The hikers began to run short of drinking water.
+phrase.0649	If we leave late, we run the risk of missing the train.
+phrase.0650	The garden let the herbs run wild along the wall.
+phrase.0651	The concert ran smoothly thanks to the student helpers.
+phrase.0652	Our supply of chalk began to run low before lunch.
+phrase.0653	The small boat runs on solar power.
+phrase.0654	Her bright drawing stood out on the classroom wall.
+phrase.0655	He stood up for his classmate when others laughed.
+phrase.0656	The assistant stood in for the coach during practice.
+phrase.0657	The family does not stand on ceremony when friends visit.
+phrase.0658	The simple wooden chair has stood the test of time.
+phrase.0659	Our team still stands a chance of reaching the final.
+phrase.0660	It stands to reason that plants need light to grow.
+phrase.0661	The crowd stood aside to let the cyclists pass.
+phrase.0662	The runners held out until the last kilometer.
+phrase.0663	The same rule holds true for both classes.
+phrase.0664	The school will hold responsible for the damage whoever caused it.
+phrase.0665	The club will hold a meeting in the library on Friday.
+phrase.0666	Please hold in mind the safety rules while in the lab.
+phrase.0667	Good sleep may hold the key to better memory.
+phrase.0668	The old bridge still holds together after many repairs.
+phrase.0669	The excuse holds no water when the facts are clear.

@@ -1,8 +1,8 @@
-# 词阶 CiJie 来源台账与商业合规说明（v1.64）
+# 词阶 CiJie 来源台账与商业合规说明（v1.65）
 
 > 结论先行：**算法、选词、标注、学段配额、原创释义/例句/短文/对话/听力脚本、义项/短语、用法提示与学段学习包归作者所有，采用可商用的 CiJie Original Content License 1.0；代码为 MIT。商业小程序可以使用。** 但本文件不构成法律意见：CMUdict、Misaki、Wang & Chen (2020) 等第三方成分仍受各自许可约束，未人工复核的自动标注仍是“预标注”，律师复核、软著与商标尚未办理。
 
-## 1. 来源矩阵（v1.64 当前状态）
+## 1. 来源矩阵（v1.65 当前状态）
 
 | 内容 | 位置/字段 | 来源 | 许可/状态 | 商业使用提示 |
 |---|---|---|---|---|
@@ -11,12 +11,12 @@
 | 锚点/留出集 | `data/anchor_lexicon.tsv`、`data/holdout_lexicon.tsv` | 本项目原创 | `CiJie-Original-Content-1.0` | 可商用 |
 | 学段配额 G1–G7 与 11 档学段预设 | `grade_alignment.py` | 本项目原创可配置预设 | `CiJie-Original-Content-1.0` | 是“建议配额/累计预设”，不是官方课标 |
 | 原创核心内容 | `core_content*.py`、`data/cijie_core_content.tsv` | 本项目独立撰写（AI 辅助 + 规则审计） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 15,753 条；G1–G7 全部 100%（v1.60 新增 1,846 条 G7，批次 1.60） |
-| 原创义项/短语 | `senses_*.py`、`phrases_*.py`、`senses_phrases.py`、`data/cijie_senses_phrases.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 1,331 义项 + 1,715 短语 = 3,046 条 |
-| 原创用法易错提示 | `usage_notes*.py`、`data/cijie_usage_notes.tsv` | 本项目独立撰写（AI 辅助 + 规则审计；v1.62 全量规范化与源头修正；v1.64 新增 564 条） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 1,311 条 / 1,079 词；top500/1000/2000/3000 覆盖 100%/99.8%/51.8%/35.0%；受控词性、词头校验、学段带 ≥ 词头 |
-| 原创例句中文译文 | `src/cijie/data/cijie_example_zh.tsv`、`usage_notes[].example_zh` | 本项目 AI 原创撰写（未接外部机翻接口；规则审计 + 定点修订） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 核心 15,753 + 用法 1,311 = 17,064 条；`quality_audit_v163.json` 0 失败 |
-| 学段学习包 | `dist_data/cijie-*/stage_packs/` | 由上述原创数据按预设派生 | `CiJie-Original-Content-1.0` | 11 档 / 31,100 行；非官方课标词表 |
-| 原创分级短文/对话/听力脚本、词卡/练习纸模板 | `passages.py`、`materials.py`、`reports/v1.17/passages/**` | 本项目独立创作 | `CiJie-Original-Content-1.0` | 不对应任何教材单元/课文 |
-| 话题索引与规则 | `curriculum_topics.py`、`themes.py`、`data/cijie_word_topics.tsv` | 本项目原创规则与人工整理 | `CiJie-Original-Content-1.0` | 6,595 行 / 6,333 词；规则为启发式 |
+| 原创义项/短语 | `senses_*.py`、`phrases_*.py`、`senses_phrases_v165.py`、`senses_phrases.py`、`data/cijie_senses_phrases.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 1,371 义项 + 1,775 短语 = 3,146 条（全部含唯一中文译文；v1.65 新增 41 义项 + 60 短语） |
+| 原创用法易错提示 | `usage_notes*.py`、`data/cijie_usage_notes.tsv`、`sources/v1.65/usage_new_01..04.txt` | 本项目独立撰写（AI 辅助 + 规则审计；v1.62 全量规范化与源头修正；v1.65 新增 260 条 G6/G7 学术与高阶用法） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 2,135 条 / 1,903 词；高频前 2,000 词覆盖 82.0%；受控词性、词头校验、学段带 ≥ 词头 |
+| 原创例句中文译文 | `src/cijie/data/cijie_example_zh.tsv`、`usage_notes[].example_zh`、`senses_phrases[].example_zh` | 本项目 AI 原创撰写（未接外部机翻接口；规则审计 + 定点修订） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 核心 15,753 + 用法 2,135 + 义项短语 3,146；`quality_audit_v165.json` 0 失败 |
+| 学段学习包 | `dist_data/cijie-1.65.0/stage_packs/` | 由上述原创数据按预设派生 | `CiJie-Original-Content-1.0` | 11 档 / 31,100 行；非官方课标词表 |
+| 原创分级短文/对话/听力脚本、词卡/练习纸模板 | `passages.py`、`passages_v164.py`、`passages_v165.py`、`materials.py`、`reports/v1.17/passages/**` | 本项目独立创作 | `CiJie-Original-Content-1.0` | 49 篇（G1–G7 每学段 7 篇，全部含中文译文与理解题）；不对应任何教材单元/课文 |
+| 话题索引与规则 | `curriculum_topics.py`、`curriculum_topics_v164.py`、`curriculum_topics_v165.py`、`themes.py`、`data/cijie_word_topics.tsv` | 本项目原创规则与人工整理 | `CiJie-Original-Content-1.0` | 8,829 行 / 8,412 词（53.40%）；规则为启发式，v1.65 精度覆盖；98 条 AI 模拟金标准仅为样本审计 |
 | 词频画像 | `zipf`、`data/own_corpus/**`、`data/cijie_lexicon.tsv` | `CiJie-Original-Frequency-1.4`：Project Gutenberg 版权到期文本（977 本，文本未分发）+ 65 篇项目原创语料 | `CiJie-Original-Content-1.0`（聚合统计值）；不引入第三方频率表 | 无 wordfreq；公版文本存在时代偏差 |
 | CMUdict IPA | `ipa_source=cmudict_ipa`（14,609 词）+ `cmudict_spelling_variant`（37 词） | CMU Pronouncing Dictionary（构建时经 `eng-to-ipa` / 拼写变体规则） | CMUdict 通知条款；仓库不分发原始词典 | 保留 Carnegie Mellon University 致谢并复核当期条款 |
 | Misaki IPA 参考 | `ipa_source=misaki_lexicon_ipa`（1,055 词） | Misaki 英语 gold/silver 发音词典（Apache-2.0，仅构建时读取） | Apache-2.0；仓库不分发原始词典，仅保存音素串 | 保留上游 NOTICE；按 Apache-2.0 条款复核 |
@@ -35,7 +35,7 @@
 
 - **许可层面**：原创内容采用可商用许可，作者自用不受限制；第三方成分各自保留许可。
 - **事实层面**：当前 15,753 词中 `auto_assisted_unreviewed` 15,441 词、`curated_overrides_unreviewed` 312 词；`pos` 覆盖 100%，但全部为规则自动生成、未经真人复核（`human_review=false`）；IPA 为词典参考 + 人工校订 + 规则生成。
-- **内容层面**：核心 15,753 条（G1–G7 全覆盖，含 15,753 条原创中文译文）；义项/短语 3,046 条、用法 1,875 条 / 1,643 词（含 1,875 条例句译文）、义项/短语 3,046 条（含 3,046 条译文）、分级短文 35 篇（含译文），全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
+- **内容层面**：核心 15,753 条（G1–G7 全覆盖，含 15,753 条原创中文译文）；义项/短语 3,146 条、用法 2,135 条 / 1,903 词（含译文）、分级短文 49 篇（含译文），全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
 - **发布层面**：面向用户时保留 `review_status`、`ipa_source` 与“自动辅助/参考分级”说明；儿童内容优先抽审；高 stakes 分班前对低置信 GAI 词复核。
 
 ## 4. 第三方署名文本（可直接放入 About / 版权页）
@@ -154,3 +154,13 @@ python scripts/doc_consistency_v161.py
 - 审校留痕：`reports/v1.18/content_review_ledger_v164.tsv` 20,709 条，AI 模拟教师按规则逐条判定；不是真人审校。
 - 合规自检：来源矩阵、原创红线、IPA 说明、审校/证据边界与商业化前动作见 `docs/COMPLIANCE_AND_CONTENT_v1.64.md`；真人试测流程见 `docs/HUMAN_PILOT_PROTOCOL_v1.64.md`。
 - 未完成且不得宣称：真人教师双评、真实学生数据、外部独立复现、律师意见、软著、商标、DOI；不宣称绝对零法律风险。
+
+## v1.65 更新（来源、可复现与材料包）
+
+- 新增内容均为本项目 AI 辅助原创：用法 260 条（2,135 总）、义项 41 条 + 短语 60 条（3,146 总）、分级短文 14 篇（49 总）、话题索引精度修正（8,829 行 / 8,412 词）；未接外部机翻接口，未引入新第三方数据源；全部 `synthetic=true / human_review=false`。
+- 可复现性：`sources/v1.64/`（41 个源批次文件）与 `sources/v1.65/`（4 个用法批次）纳入版本控制；`scripts/export_usage_v165.py` 从基线 + 两批重建并校验，`scripts/rebuild_v165.py` 一键重建。
+- 审校留痕：`reports/v1.18/content_review_ledger_v165.tsv` **21,083 条**，AI 模拟教师按规则逐条判定；不是真人审校。`data/cijie_topic_gold_v165.tsv`（98 条）与 `data/cijie_semantic_gold_v165.tsv`（42 条）同样为 AI 模拟标注。
+- 权属材料：`reports/v1.18/ip_asset_manifest_v165.tsv`（核心资产 SHA-256 清单）与 `docs/legal/` 七份材料；软著、商标、时间戳/公证、律师意见均**未提交、未生效**，材料包不构成法律意见。
+- 独立留出验证：三套探针由 AI 辅助独立挑选、未参与选词（`used_for_selection=false`）；如实披露 `junior_core` 留出覆盖仅 **65.0%**（52/80）、`senior_basic` 61.17%，未为数字调整预设，也不是官方课标或真人外部效度证据。
+- 合规自检：`docs/COMPLIANCE_AND_CONTENT_v1.65.md`；真人试测流程沿用 `docs/HUMAN_PILOT_PROTOCOL_v1.64.md` 与 `docs/legal/PARENT_GUARDIAN_CONSENT_v1.65.md`。
+- 未完成且不得宣称：真人教师双评、真实学生数据、外部独立复现、律师意见、软著、商标、DOI；不宣称“已完全确权”或绝对零法律风险。

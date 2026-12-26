@@ -1,0 +1,67 @@
+partly|adv|partly because|部分因为|partly 是副词，表部分地；反义用 partly...partly... 表部分……部分……|neutral|The trip was delayed partly because of the heavy rain.|旅行延误部分是因为大雨。
+practical|adj|practical skills|实用技能|practical 是形容词，表实用的或实际的；名词是 practice，动词是 practise|neutral|Basket weaving is a practical skill in the village.|编篮子是这个村里一项实用的技能。
+prison|noun|go to prison|入狱|prison 可数，表监狱；表“入狱”时不加冠词 be in prison|neutral|The story describes life in an old prison.|这个故事描写了一座旧监狱里的生活。
+religion|noun|world religion|世界宗教|religion 可数或不可数，形容词是 religious；注意拼写|formal|The museum shows how religion shaped old art.|博物馆展示了宗教如何影响古代艺术。
+scout|noun|a boy scout|一名男童子军|scout 可数，指童子军或侦察员；作动词表侦察|neutral|The scout led the group through the forest safely.|侦察员带领队伍安全穿过森林。
+setting|noun|the setting of|……的背景|setting 可数，指故事背景或环境；动词是 set，注意分词 setting|formal|The setting of the story is a quiet fishing village.|故事的背景是一个安静的渔村。
+address|noun|a home address|家庭住址|address 可数，指地址；作动词表演讲或致词，也可表称呼|neutral|Please write your home address at the top.|请在顶部写上你的家庭住址。
+aloud|adv|read aloud|大声朗读|aloud 是副词，表出声地；loudly 表大声地，语气更强|neutral|The teacher asked us to read the poem aloud.|老师让我们大声朗读这首诗。
+barn|noun|a red barn|一座红色谷仓|barn 可数，指谷仓或牲口棚；注意与形近词 burn（燃烧）区分|neutral|The farmer stored hay in the red barn.|农民把干草存放在红色谷仓里。
+build|verb|build a bridge|建一座桥|build 是动词，表建造；过去式 built，过去分词 built；名词是 building|neutral|Workers will build a small bridge over the stream.|工人们将在小溪上建一座小桥。
+century|noun|in the 19th century|在十九世纪|century 可数，复数 centuries；表示某个世纪用 in the ... century|neutral|The old church was built in the eighteenth century.|那座老教堂建于十八世纪。
+choice|noun|make a choice|作出选择|choice 可数或不可数，动词是 choose；常用 make a choice|neutral|You must make a choice before the deadline.|你必须在截止日期前作出选择。
+constant|adj|constant practice|持续练习|constant 是形容词，表不断的或恒定的；副词是 constantly|formal|Constant practice helps build a wide vocabulary.|持续练习有助于积累丰富的词汇。
+deeply|adv|deeply moved|深受感动|deeply 是副词，修饰动词或分词；形容词是 deep|neutral|We were deeply moved by the old story.|我们被这个古老的故事深深打动。
+explanation|noun|a clear explanation|清晰的解释|explanation 可数，动词是 explain；常用 give an explanation|neutral|The teacher gave a clear explanation of the rule.|老师对这条规则作了清晰的解释。
+holy|adj|a holy place|圣地|holy 是形容词，表神圣的；注意与 holiday（假日）词源相关但意义不同|formal|The old temple is a holy place for the villagers.|那座古庙是村民们的圣地。
+honour|noun|in honour of|为向……致敬|honour 是英式拼写，美式写 honor；in honour of 表为纪念或致敬|formal|The feast was held in honour of the old teacher.|宴会是为向那位老教师致敬而举办的。
+hut|noun|a small hut|一间小屋|hut 可数，指简陋的小屋；与 cottage 相比更简陋|neutral|The farmer rested in a small hut beside the field.|农民在田边的一间小屋里休息。
+kindness|noun|acts of kindness|善举|kindness 不可数，形容词是 kind，副词是 kindly；常用 acts of kindness|neutral|Small acts of kindness make the school warmer.|小小的善举让学校更温暖。
+mouse|noun|a field mouse|一只田鼠|mouse 可数，复数 mice；也可指鼠标，复数可写 mice 或 mouses|neutral|A field mouse hid under the dry leaves.|一只田鼠躲在干树叶下。
+mysterious|adj|a mysterious light|神秘的光|mysterious 是形容词，表神秘的；名词是 mystery|neutral|A mysterious light appeared in the old house.|老房子里出现了一道神秘的光。
+paragraph|noun|the first paragraph|第一段|paragraph 可数，指段落；常与 in 连用|neutral|The first paragraph introduces the main idea.|第一段引出主旨。
+pink|adj|a pink flower|一朵粉红色的花|pink 作形容词表粉红色的；作名词表粉红色，一般不可数|neutral|A pink flower bloomed beside the stone wall.|石墙边开了一朵粉红色的花。
+prayer|noun|say a prayer|祈祷|prayer 可数，动词是 pray；say a prayer 表祈祷|neutral|The old woman said a prayer for the sailors.|老妇人为水手们做了祈祷。
+punishment|noun|a fair punishment|公正的惩罚|punishment 可数或不可数，动词是 punish；注意拼写|formal|The class discussed whether the punishment was fair.|全班讨论了这项惩罚是否公平。
+rabbit|noun|a wild rabbit|一只野兔|rabbit 可数，指兔子；a rabbit 与 hare 不同，hare 是野兔|neutral|A wild rabbit ran across the path.|一只野兔跑过小路。
+sharply|adv|rise sharply|急剧上升|sharply 是副词，表急剧地或尖锐地；形容词是 sharp|neutral|The price of fruit rose sharply after the storm.|暴风雨后水果价格急剧上涨。
+slave|noun|a former slave|一位前奴隶|slave 可数，指奴隶；动词表苦干；注意历史语境使用|formal|The museum tells the story of a former slave.|博物馆讲述了一位前奴隶的故事。
+suffer|verb|suffer from|遭受；患……病|suffer 是动词，表受苦或遭受；suffer from 表患……病或受……之苦|neutral|Young plants suffer when the soil stays too wet.|土壤太湿时幼苗会受损。
+swift|adj|a swift runner|敏捷的跑者|swift 是形容词，表迅速的；副词是 swiftly|neutral|The swift runner won the city race.|那位敏捷的跑者赢得了城市赛跑。
+temper|noun|lose one's temper|发脾气|temper 可数或不可数，指脾气；lose one's temper 表发脾气|neutral|He tried not to lose his temper in the noisy room.|他尽量不在吵闹的房间里发脾气。
+track|noun|a muddy track|一条泥泞的小路|track 可数，指轨道、小道或足迹；keep track of 表记录|neutral|A narrow track leads from the farm to the river.|一条窄径从农场通向河边。
+troops|noun|local troops|当地部队|troops 常用复数，指军队或部队；单数 troop 可指一群或一队|formal|Local troops helped clear the road after the storm.|暴风雨后当地部队帮助清理道路。
+type|noun|a type of|一种|type 可数，a type of 后接单数或不可数名词；作动词表打字|neutral|This type of paper is good for watercolor painting.|这种纸适合画水彩画。
+unknown|adj|an unknown writer|一位不知名的作家|unknown 是形容词，表未知的；名词是 unknown，也可指未知事物|neutral|The book was written by an unknown writer.|这本书是一位不知名作家写的。
+afterward|adv|soon afterward|不久之后|afterward 是副词，表“之后”，英式也写 afterwards；不接宾语|formal|They visited the museum and went home afterward.|他们参观了博物馆，之后回家了。
+alarm|noun|a fire alarm|火警警报|alarm 可数，指警报或闹钟；作动词表使惊恐|neutral|The fire alarm rang during the cooking lesson.|烹饪课上火警警报响了。
+ashamed|adj|be ashamed of|为……感到羞愧|ashamed 修饰人，后接 of；shameful 修饰行为，表“可耻的”|neutral|He was ashamed of his careless mistake.|他为自己的粗心错误感到羞愧。
+badly|adv|badly hurt|伤得很重|badly 是副词，表严重地或糟糕地；比较级 worse，最高级 worst|neutral|His leg was badly hurt in the fall.|他摔倒后腿伤得很重。
+climb|verb|climb up|爬上|climb 是动词，表攀爬；过去式 climbed，也可作名词表攀登|neutral|The students climbed up the hill to watch the sunrise.|学生们爬上山去看日出。
+constantly|adv|constantly change|不断变化|constantly 是副词，表不断地；形容词是 constant|formal|The weather constantly changes in the mountains.|山里的天气不断变化。
+contact|noun|keep in contact|保持联系|contact 不可数，表联系，常用 keep in contact with；作动词表联系|neutral|We keep in contact with our old classmates online.|我们在网上和老同学保持联系。
+degree|noun|a degree of|一定程度的|degree 可数，表程度或学位；to some degree 表在某种程度上|formal|To some degree, the result was a surprise.|在某种程度上，这个结果令人意外。
+evident|adj|it is evident that|显然|evident 是形容词，表明显的；名词是 evidence，副词是 evidently|formal|It is evident that daily reading helps writing.|显然，每天阅读有助于写作。
+folk|noun|folk songs|民歌|folk 作名词表人们或民间，作形容词表民间的；folk 作“人们”时谓语用复数|neutral|The villagers still sing old folk songs.|村民们仍唱着古老的民歌。
+freely|adv|speak freely|自由发言|freely 是副词，表自由地；形容词是 free|neutral|You may speak freely at the class meeting.|班会上你可以自由发言。
+gay|adj|a gay crowd|欢乐的人群|gay 现代多指同性恋的；作“欢乐的”是较旧用法，现代写作中少用|neutral|The old dictionary says gay once meant cheerful.|那本旧词典说 gay 过去意为欢乐的。
+hastily|adv|hastily write|匆忙地写|hastily 是副词，表匆忙地或草率地；形容词是 hasty|neutral|He hastily wrote the answer and did not check it.|他匆忙写下答案，没有检查。
+maid|noun|a house maid|一名女仆|maid 可数，指女仆或侍女；现代语境较少用，注意使用场合|formal|The old story tells of a kind house maid.|这个古老的故事讲的是善良的女仆。
+moreover|adv|moreover, ...|此外|moreover 是副词，表递进“此外”，较正式；常放句首|formal|Moreover, the plan saves both time and paper.|此外，这个计划既省时又省纸。
+motion|noun|in motion|在运动中|motion 不可数或可数，指运动或动作；动词是 move|formal|The old train was already in motion.|那列旧火车已经在运动中了。
+oil|noun|a bottle of oil|一瓶油|oil 不可数，指油或石油；a bottle of oil 表一瓶油|neutral|Please add a spoon of oil to the pan.|请往锅里加一勺油。
+paris|noun|visit Paris|访问巴黎|Paris 是城市专有名词，首字母必须大写；居民 Parisian|neutral|Her aunt will visit Paris next month.|她姑姑下个月将去巴黎。
+robin|noun|a red robin|一只红胸知更鸟|robin 指知更鸟；Robin 作男子名时首字母大写|neutral|A red robin sang on the garden wall.|一只红胸知更鸟在花园墙上唱歌。
+seldom|adv|seldom go|很少去|seldom 是副词，表很少，本身含否定意义，用于句首时句子倒装|formal|We seldom visit the old market now.|我们现在很少去那个老集市了。
+shell|noun|a sea shell|一枚海贝壳|shell 可数，指贝壳或外壳；作动词表剥壳|neutral|The child found a sea shell on the beach.|孩子在沙滩上捡到一枚海贝壳。
+slightly|adv|slightly different|稍有不同|slightly 是副词，表稍微；形容词是 slight|neutral|The two maps are slightly different in size.|这两张地图大小稍有不同。
+stock|noun|in stock|有现货|stock 可数或不可数，表库存或储备；in stock 表有现货，反义 out of stock|neutral|The shop has the blue model in stock today.|这家店今天有蓝色款现货。
+sugar|noun|a little sugar|一点糖|sugar 不可数，不说 a sugar；作动词表加糖；形容词是 sugary|neutral|Too much sugar can be bad for your teeth.|吃太多糖对牙齿不好。
+teaching|noun|teaching methods|教学方法|teaching 不可数，指教学；teach 是动词；a teacher 是老师|formal|The book describes modern teaching methods.|这本书介绍了现代教学方法。
+travel|verb|travel by train|乘火车旅行|travel 作动词表旅行，过去式 travelled（英式）或 traveled（美式）|neutral|We travelled by train to the coast.|我们乘火车去海边旅行。
+wash|verb|wash hands|洗手|wash 是动词，表洗；后接宾语，常见 wash hands, wash the dishes|neutral|Please wash your hands before lunch.|午饭前请洗手。
+web|noun|a spider web|一张蜘蛛网|web 可数，指蜘蛛网或网络；website 指网站，注意区别|neutral|A spider web hung between two branches.|两张树枝之间挂着一张蜘蛛网。
+wine|noun|a glass of wine|一杯葡萄酒|wine 可数或不可数，指葡萄酒；未成年人不应饮酒，注意教育语境|formal|The old vineyard produces a sweet wine.|老葡萄园出产一种甜葡萄酒。
+absolutely|adv|absolutely right|完全正确|absolutely 是副词，表绝对地或完全地；常用来强调赞同|neutral|You are absolutely right about the time limit.|关于时间限制，你完全正确。
+add|verb|add to|把……加到|add 是动词，表添加；add to 表增加，add up 表加起来|neutral|Please add a spoon of honey to the tea.|请在茶里加一勺蜂蜜。
+bet|verb|bet on|押注于|bet 的过去式和过去分词仍是 bet；bet on 表押注于，口语中 I bet 表“我敢说”|informal|I bet the early train will arrive on time.|我敢说早班火车会准点到达。

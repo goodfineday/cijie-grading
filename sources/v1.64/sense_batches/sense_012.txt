@@ -1,0 +1,200 @@
+phrase.0870	I like to dip into this book of short poems at night.
+phrase.0871	The coach disapproves of rude behavior on the field.
+phrase.0872	The cold weather discouraged us from going camping.
+phrase.0873	Please dispose of old batteries at the collection point.
+phrase.0874	After lunch, he will dive into the new project with energy.
+phrase.0875	A little extra salt should do the trick.
+phrase.0876	We had to double back to the station for our tickets.
+phrase.0877	The meeting began to drag on after two hours.
+phrase.0878	The morning mist drained away as the sun rose.
+phrase.0879	The class used the chart to draw a conclusion about rainfall.
+phrase.0880	The poster draws attention to the town's recycling rules.
+phrase.0881	The festival always draws in visitors from nearby towns.
+phrase.0882	The exam is drawing near, so the students made a study plan.
+phrase.0883	The quiet teacher knows how to draw out shy students.
+phrase.0884	As the festival drew to a close, the lanterns were lit.
+phrase.0885	The children dreamed up a story about a talking clock.
+phrase.0886	Old friends may drift apart if they stop keeping in touch.
+phrase.0887	The loud noise helped drive away the birds from the field.
+phrase.0888	The coach used a short video to drive home the lesson.
+phrase.0889	Feel free to drop in for tea after you finish shopping.
+phrase.0890	He had to drop out of the race because of a hurt ankle.
+phrase.0891	The rain drowned out the music from the stage.
+phrase.0892	The small stream tends to dry up in late summer.
+phrase.0893	The match was delayed due to the heavy rain.
+phrase.0894	Try not to dwell on one small mistake for days.
+phrase.0895	The wind began to ease off after midnight.
+phrase.0896	Sea waves slowly eat away the soft cliffs.
+phrase.0897	Car repairs can eat into the family's savings.
+phrase.0898	We decided to eat out to celebrate the end of exams.
+phrase.0899	The hike can eat up most of our water and energy.
+phrase.0900	The village plans to embark on a river clean-up.
+phrase.0901	The museum invites children to engage with the exhibits.
+phrase.0902	The two schools entered into a shared reading program.
+phrase.0903	It is time to face up to the problem and make a plan.
+phrase.0904	Parents should factor in travel time when choosing a school.
+phrase.0905	The music faded away as the train left the station.
+phrase.0906	The final scene fades out slowly over the quiet street.
+phrase.0907	When the weather turns bad, we fall back on indoor games.
+phrase.0908	Many visitors fall in love with the old harbor town.
+phrase.0909	The conversation fell into a friendly discussion of food.
+phrase.0910	Sales began to fall off after the holiday ended.
+phrase.0911	The final count fell short of the team's target.
+phrase.0912	The camping plan fell through when the site closed.
+phrase.0913	The thick coat helped him fend off the cold wind.
+phrase.0914	We figure on arriving at the museum around noon.
+phrase.0915	The critic tends to find fault with every part of the design.
+phrase.0916	The last worker helped finish off the painting before dark.
+phrase.0917	The new bench is designed to fit in with the old park.
+phrase.0918	The small box can fit into the corner of your desk.
+phrase.0919	His knee pain tends to flare up after long walks.
+phrase.0920	The writer used interviews to flesh out the short story.
+phrase.0921	Good plans need people who can follow through.
+phrase.0922	The nurse will follow up with a phone call next week.
+phrase.0923	The school frowns on using scooters in the hallway.
+phrase.0924	The second runner began to gain on the leader.
+phrase.0925	The town is gearing up for the annual boat festival.
+phrase.0926	She works hard to get ahead in her new job.
+phrase.0927	You cannot expect to get away with copying others' work.
+phrase.0928	With a small garden, the family can get by during winter.
+phrase.0929	Let's get down to preparing the presentation.
+phrase.0930	The boxes got in the way of the moving workers.
+phrase.0931	Visitors often get lost in the narrow old streets.
+phrase.0932	I must get on with my homework before dinner.
+phrase.0933	He tried to get out of washing the dishes.
+phrase.0934	It took a week to get the hang of the new bike.
+phrase.0935	The neighbors get together every summer for a picnic.
+phrase.0936	The small workshop gave birth to a famous design company.
+phrase.0937	The tired child finally gave in to sleep.
+phrase.0938	The old bridge began to give way under the flood.
+phrase.0939	The team went about the task in a calm, orderly way.
+phrase.0940	She decided to go after a place in the art school.
+phrase.0941	The decision may go against the wishes of the local farmers.
+phrase.0942	The class agreed to go along with the teacher's suggestion.
+phrase.0943	A rumor went around that the library would move.
+phrase.0944	The young pianist's skill can go beyond her years.
+phrase.0945	We decided to go for the early train to avoid traffic.
+phrase.0946	The school encourages students to go in for outdoor sports.
+phrase.0947	The report will go into how the bridge was built.
+phrase.0948	After months of practice, she went through with the recital.
+phrase.0949	The hikers had to go without hot food for a day.
+phrase.0950	The cousins grew apart after moving to different cities.
+phrase.0951	The quiet song began to grow on me after a few listens.
+phrase.0952	Wash hands often to guard against common infections.
+phrase.0953	Reading and writing often develop hand in hand.
+phrase.0954	Many families in the village make a living from fishing.
+phrase.0955	Reading the weekly notice helps parents keep abreast of school events.
+phrase.0956	The small team put up a fight until the final whistle.
+phrase.0957	At the end of the term, we take stock of our progress.
+phrase.0958	Several parents take issue with the early start time.
+phrase.0959	The coach takes exception to rude comments from the bench.
+phrase.0960	We often take for granted the clean water from the tap.
+phrase.0961	The garden began to take shape after a month of work.
+phrase.0962	The new reading habit slowly began to take root.
+phrase.0963	The teacher refused to take sides in the playground quarrel.
+phrase.0964	Our class took the lead in the recycling contest.
+phrase.0965	Digital maps take the place of paper ones on many walks.
+phrase.0966	She managed to talk her brother into joining the choir.
+phrase.0967	The guide talked us out of climbing in the rain.
+phrase.0968	We need to talk over the plan before Friday.
+phrase.0969	The two classes met to talk through the shared project.
+phrase.0970	The art and music clubs plan to team up for the show.
+phrase.0971	The strong wind began to tear apart the old poster.
+phrase.0972	The seller can throw in a pencil case with the notebook.
+phrase.0973	The runner tried to throw off his tiredness in the last lap.
+phrase.0974	Please throw out the broken box beside the recycling bin.
+phrase.0975	The rough boat ride made several passengers throw up.
+phrase.0976	Strong rope is needed to tie down the tent in the wind.
+phrase.0977	The meeting will tie up the whole morning.
+phrase.0978	A neighbor tipped off the guards about the leaking pipe.
+phrase.0979	The bucket may tip over if you fill it too high.
+phrase.0980	The children never tire of watching the busy harbor.
+phrase.0981	The hike is long, to say nothing of the steep last hill.
+phrase.0982	The weather looked calm, but reports to the contrary soon arrived.
+phrase.0983	Her answer was short and to the point.
+phrase.0984	The speaker decided to tone down the strong opening sentence.
+phrase.0985	You can top up your water bottle at the fountain.
+phrase.0986	The plane will touch down at the coast before noon.
+phrase.0987	The lecture will touch on the history of local weaving.
+phrase.0988	The painter returned to touch up the blue border.
+phrase.0989	He tends to toy with his pen while thinking.
+phrase.0990	The librarian helped me track down the missing atlas.
+phrase.0991	The shop lets customers trade in old bikes for a discount.
+phrase.0992	Farmers trade off water use against the size of the harvest.
+phrase.0993	Her voice began to trail off as she reached the end.
+phrase.0994	The students train for the city race every Tuesday.
+phrase.0995	The empty yard will transform into a small playground.
+phrase.0996	The guide can translate into three local languages.
+phrase.0997	Hikers should travel light and carry only what they need.
+phrase.0998	The last drops of honey trickle down the side of the jar.
+phrase.0999	Be careful not to trip over the cable near the stage.
+phrase.1000	One tricky question can trip up even careful readers.
+phrase.1001	She likes to tuck away notes in the front of her diary.
+phrase.1002	Remember to tuck in the corner of the tablecloth.
+phrase.1003	Families tune in to the weather report before leaving home.
+phrase.1004	It is hard to tune out the noise of the busy street.
+phrase.1005	The shelter will not turn away anyone who needs a warm meal.
+phrase.1006	Please turn in your library books before the holiday.
+phrase.1007	He had to type out the whole list for the notice board.
+phrase.1008	The small fire was quickly brought under control.
+phrase.1009	The new footbridge is still under construction.
+phrase.1010	The site of the new playground is under discussion.
+phrase.1011	The library rules are under review after the survey.
+phrase.1012	She felt a little under the weather and stayed home.
+phrase.1013	The river clean-up is already under way.
+phrase.1014	Keep your address list up to date.
+phrase.1015	The crowd shouted to urge on the young runners.
+phrase.1016	His tiredness began to verge on dizziness.
+phrase.1017	The class voted for a longer lunch break.
+phrase.1018	Two members chose to vote against the early closing.
+phrase.1019	The old hall once had staff to wait on guests.
+phrase.1020	The passengers decided to wait out the heavy rain in the station.
+phrase.1021	It is hard to walk away from such a beautiful view.
+phrase.1022	Several workers walked out to join the protest.
+phrase.1023	Stay close to the group so you do not wander off.
+phrase.1024	A scarf can ward off the cold wind on the bridge.
+phrase.1025	The students began to warm to the new teacher.
+phrase.1026	Doctors warn against swimming soon after a heavy meal.
+phrase.1027	The flood washed away the wooden fence beside the stream.
+phrase.1028	He used a hose to wash down the muddy steps.
+phrase.1029	The heavy rain began to wash out the chalk lines.
+phrase.1030	The children wash up before lunch every school day.
+phrase.1031	The abandoned vine began to waste away without water.
+phrase.1032	The older students watch over the younger ones on the bus.
+phrase.1033	Please water down the juice for the younger children.
+phrase.1034	The manager chose to wave aside the small complaint.
+phrase.1035	The stone steps have begun to wear away with use.
+phrase.1036	Long walks can wear down the soles of light shoes.
+phrase.1037	The excitement of the first day will soon wear off.
+phrase.1038	The teacher's patience began to wear thin after three warnings.
+phrase.1039	The heavy fruit can weigh down the thin branches.
+phrase.1040	The unfinished task continued to weigh on his mind.
+phrase.1041	She took a moment to weigh up the two choices.
+phrase.1042	The editor will weed out repeated sentences from the draft.
+phrase.1043	The small town is not rich, but most families are well off.
+phrase.1044	We while away the rainy afternoon with cards and puzzles.
+phrase.1045	The cook can whip up a warm soup in ten minutes.
+phrase.1046	The shop lowered prices to win back old customers.
+phrase.1047	Her kind speech helped win over the doubtful crowd.
+phrase.1048	The band will wind down the festival with a quiet song.
+phrase.1049	We usually wind up the trip with a visit to the market.
+phrase.1050	A late frost could wipe out the whole vegetable crop.
+phrase.1051	Use this cloth to wipe up the spilled tea.
+phrase.1052	The children wish for snow on New Year's morning.
+phrase.1053	The team decided to withdraw from the tournament.
+phrase.1054	Visitors often wonder at the size of the ancient tree.
+phrase.1055	The builders had to work around the old well.
+phrase.1056	A brisk walk can help work off extra energy.
+phrase.1057	The speaker began to work up support for the new park.
+phrase.1058	Try not to worry about a single low score.
+phrase.1059	A soft scarf can wrap around your neck on windy days.
+phrase.1060	She promised to write back as soon as she arrived.
+phrase.1061	The school had to write off the damaged chairs.
+phrase.1062	Please write out the full name of the street.
+phrase.1063	The students will write up their experiment for the class blog.
+phrase.1064	The travelers yearn for the cool air of the mountains.
+phrase.1065	The new rules zero in on safety in the lab.
+phrase.1066	Remember to zip up your coat before going outside.
+phrase.1067	You can zoom in to see the fine print on the map.
+phrase.1068	Zoom out to see the whole floor plan at once.
+phrase.1069	Interest in the old game is on the wane.

@@ -1,0 +1,200 @@
+found.v153.2	She found her lost wallet under the desk.
+saw.v153.1	We saw a rainbow over the river yesterday.
+saw.v153.2	The worker cut the wood with a new saw.
+felt.v153.1	She felt tired after the long walk.
+felt.v153.2	The little hat is made of soft felt.
+used.v153.1	He used a map to find the old bridge.
+used.v153.2	The students are used to getting up early.
+while.v153.1	She read a book while I was cooking.
+while.v153.2	Let us rest for a while before we leave.
+off.v153.1	The lights are off, so everyone is asleep.
+off.v153.2	The cup fell off the table and broke.
+through.v153.1	The path goes through the forest to the lake.
+through.v153.2	We learned about the festival through the internet.
+under.v153.1	The small boat passed under the old bridge.
+under.v153.2	All the children in the group are under ten.
+over.v153.1	A plane flew over the tall buildings.
+over.v153.2	He is over eighty but still very healthy.
+down.v153.1	The temperature went down quickly at night.
+down.v153.2	They walked down the hill to the village.
+up.v153.1	The little boy looked up at the bright moon.
+up.v153.2	Time is up, so please stop writing now.
+out.v153.1	The children went out to play after dinner.
+out.v153.2	The new magazine comes out every month.
+each.v153.1	Each student received a small notebook.
+each.v153.2	Each of the children has a new pencil.
+few.v153.1	Few people know the name of that small river.
+few.v153.2	Few of us could answer the last question.
+far.v153.1	The little bird flew far above the trees.
+far.v153.2	He sat at the far end of the long table.
+half.v153.1	Half of the cake was left on the plate.
+half.v153.2	Half the students in our class walk to school.
+door.v153.1	Please close the door when you leave the room.
+door.v153.2	Reading opens the door to a wider world.
+water.v153.1	The boat moved slowly across the quiet water.
+water.v153.2	Please bring enough water for the long walk.
+time.v153.1	We do not have enough time to finish the test.
+time.v153.2	I have seen this film three times.
+way.v153.1	Talking is the best way to solve the problem.
+way.v153.2	This road is the shortest way to the old lake.
+back.v153.1	He came back to school after a week.
+back.v153.2	The local bank backed the school project.
+home.v153.1	Their new home is near the park.
+home.v153.2	We usually go home together after school.
+end.v153.1	The little shop is at the end of the street.
+end.v153.2	The end of the film surprised everyone.
+name.v153.1	Please write your name on the cover.
+name.v153.2	They named the new library after a famous writer.
+world.v153.1	The internet connects people around the world.
+world.v153.2	She is famous in the world of music.
+word.v153.1	I learned five new words from the story.
+word.v153.2	Word came that the sports meeting was put off.
+know.v154.1	She knows the old streets very well.
+know.v154.2	You will know her voice at once on the phone.
+think.v154.1	We think of visiting the museum next week.
+think.v154.2	I cannot think of his name right now.
+find.v154.1	Many students find the rule hard to remember.
+find.v154.2	The judge will find the man innocent of the charge.
+want.v154.1	The old gate wants a fresh coat of paint.
+want.v154.2	The police want him for questioning.
+use.v154.1	This simple tool has many uses in the garden.
+use.v154.2	The use of bright colours makes the poster clear.
+miss.v154.1	He missed the target by a few inches.
+miss.v154.2	Miss Wang teaches us English this term.
+story.v154.1	The newspaper ran a story about the rescue.
+story.v154.2	The old chair has a long story behind it.
+air.v154.1	A small plane rose into the air.
+air.v154.2	The teacher spoke with a calm air.
+nature.v154.1	It is in her nature to help others.
+nature.v154.2	We discussed problems of this nature in class.
+business.v154.1	The shop is open for business again.
+business.v154.2	It is my business to lock the door.
+reason.v154.1	Students learn to reason from clear evidence.
+reason.v154.2	She reasoned with the angry boy calmly.
+chance.v154.1	Their meeting was a happy chance.
+chance.v154.2	We chanced a walk in the falling snow.
+power.v154.1	The medicine has the power to ease pain.
+power.v154.2	The new party came to power after the election.
+trouble.v154.1	The loud noise troubled the sleeping child.
+trouble.v154.2	He has heart trouble and must rest.
+interest.v154.1	The talk interested many young readers.
+interest.v154.2	The deal protected the interests of local farmers.
+company.v154.1	We had company for dinner last night.
+company.v154.2	A theatre company visited our school.
+doubt.v154.1	I doubt the accuracy of that report.
+doubt.v154.2	Her doubts about the plan slowly disappeared.
+sense.v154.1	He sensed danger and stepped back.
+sense.v154.2	She has good sense about money.
+law.v154.1	He went to law school after college.
+law.v154.2	The city passed a new law on recycling.
+spirit.v154.1	The story tells of a spirit in the lake.
+spirit.v154.2	The small bottle holds a strong spirit.
+truth.v154.1	They questioned the truth of his claim.
+truth.v154.2	Time teaches us a simple truth.
+human.v154.1	Food and shelter are basic human needs.
+human.v154.2	The old doctor was a kind and human person.
+sort.v154.1	This sort of paper is easy to write on.
+sort.v154.2	He is a quiet sort who reads a lot.
+try.v154.1	She had a try at the difficult puzzle.
+try.v154.2	The court will try the case next month.
+learn.v154.1	We learned the short poem by heart.
+learn.v154.2	She soon learned that patience matters.
+carry.v154.1	The thick walls carry the weight of the roof.
+carry.v154.2	Mosquitoes can carry disease to people.
+course.v154.1	The course of the river changed over time.
+course.v154.2	Soup was the first course at dinner.
+moment.v154.1	This is the right moment to speak up.
+moment.v154.2	The decision is of great moment to the village.
+voice.v154.1	Students voiced their concerns at the meeting.
+voice.v154.2	We practiced the passive voice in class.
+report.v154.1	The captain reported the damage to the office.
+report.v154.2	She reported the broken streetlight to the city.
+offer.v154.1	The company accepted our offer for the old house.
+offer.v154.2	The shop has a special offer on fruit.
+serve.v154.1	He served in the army for three years.
+serve.v154.2	The box serves as a small table.
+direct.v154.1	She asked a direct question about the plan.
+direct.v154.2	There is a direct train to the coast.
+support.v154.1	The project received strong support from parents.
+support.v154.2	There is clear support for the new theory.
+value.v154.1	Teachers value careful work and honest effort.
+value.v154.2	An expert valued the old painting.
+process.v154.1	Learning a language is a slow process.
+process.v154.2	The factory will process fresh fruit into juice.
+wonder.v154.1	The tall bridge is a wonder of modern design.
+wonder.v154.2	The children watched the magic show in wonder.
+experience.v154.1	She experienced life in a mountain village.
+experience.v154.2	The town experienced heavy losses after the flood.
+control.v154.1	The group has control of the whole project.
+control.v154.2	The experiment needs a control group.
+trade.v154.1	The two boys traded books for the weekend.
+trade.v154.2	The port trades with nearby islands.
+phrase.0001	I get up at six on school days.
+phrase.0002	The children go to bed before nine.
+phrase.0003	Could you look after my cat this weekend?
+phrase.0004	She takes care of the plants by the window.
+phrase.0005	I will pick you up at the station.
+phrase.0006	Put on your boots before walking in the snow.
+phrase.0007	Remember to turn off the fans after class.
+phrase.0008	Turn on the radio if you like.
+phrase.0009	We are looking for a quiet place to read.
+phrase.0010	Let's find out when the museum closes.
+phrase.0011	He will come back before dinner.
+phrase.0012	We got on the bus near the park.
+phrase.0013	Get off at the second stop.
+phrase.0014	The bird's song woke me up early.
+phrase.0015	Hurry up, or we will miss the bus.
+phrase.0016	Don't give up after one wrong answer.
+phrase.0017	Look out! The floor is wet.
+phrase.0018	Come in and close the door, please.
+phrase.0019	Sit down and tell me what happened.
+phrase.0020	Please stand up when your name is called.
+phrase.0021	Write down the new words in your notebook.
+phrase.0022	They talked about their favourite books.
+phrase.0023	Think about it before you answer.
+phrase.0024	Look at the clouds over the mountain.
+phrase.0025	I listen to the news while making breakfast.
+phrase.0026	They wait for the rain to stop.
+phrase.0027	She asked for a glass of water.
+phrase.0028	We look forward to seeing you again.
+phrase.0029	At last, the bus came around the corner.
+phrase.0030	A tall tree stands in front of the house.
+phrase.0031	The old bus may break down on the hill.
+phrase.0032	She will bring up a new idea at the meeting.
+phrase.0033	The school will call off the match because of rain.
+phrase.0034	Please carry on with your reading.
+phrase.0035	The class will carry out a small survey.
+phrase.0036	You can check out the new books here.
+phrase.0037	The funny song helped cheer up the child.
+phrase.0038	We clean up the classroom after art.
+phrase.0039	I came across an old photo in the drawer.
+phrase.0040	Come along with us to the library.
+phrase.0041	The sun will come out after the rain.
+phrase.0042	We should cut down on paper waste.
+phrase.0043	She knows how to deal with a busy day.
+phrase.0044	Plants depend on sunlight and water.
+phrase.0045	Drop by my house after school.
+phrase.0046	We may end up at the park.
+phrase.0047	Can you figure out this puzzle?
+phrase.0048	Please fill in your name and class.
+phrase.0049	Focus on one task at a time.
+phrase.0050	The two new students get along well.
+phrase.0051	We will get back before dark.
+phrase.0052	Please get ready for the trip.
+phrase.0053	The show will go on after the break.
+phrase.0054	She wants to grow up to be a teacher.
+phrase.0055	Hand in your notebook before lunch.
+phrase.0056	We hang out in the park on Sundays.
+phrase.0057	Hold on, I need my coat.
+phrase.0058	Keep on trying until you succeed.
+phrase.0059	Walk fast and keep up with me.
+phrase.0060	Look up the new word in the book.
+phrase.0061	Make sure the door is closed.
+phrase.0062	The children make up a funny story.
+phrase.0063	We pass by the bakery every morning.
+phrase.0064	Please pay attention to the road signs.
+phrase.0065	The guide will point out the oldest tree.
+phrase.0066	Put away your books after class.
+phrase.0067	Do not put off your homework until tonight.
+phrase.0068	We run out of milk this morning.
+phrase.0069	They set up a tent near the lake.

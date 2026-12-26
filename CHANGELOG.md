@@ -2,6 +2,21 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.65.0] — 2026-12-26
+
+### 可复现性、高学段深度、独立验证与法律权属材料包
+
+- **可复现性修复**：v1.64 用法/义项源批次复制进 `sources/v1.64/`（41 个文件，含 `usage_base_1311.tsv`）；新增 `sources/v1.65/usage_new_01..04.txt`（260 条 G6/G7 学术与高阶用法）；新增 `scripts/export_usage_v165.py`（基线 + 两批合并校验，2,135 条 / 1,903 词）、`scripts/export_senses_phrases_v165.py`（3,146 条，义项 1,371 + 短语 1,775，译文全部唯一）、`scripts/rebuild_v165.py` 一键重建。
+- **高学段学习深度**：新增 `src/cijie/senses_phrases_v165.py`（41 条学术多义义项 + 60 条学术搭配/逻辑短语，自带原创英文例句与中文译文，`synthetic=true / human_review=false`）；`senses_phrases.py` 合并并保留译文；用法层 G6 283 / G7 86，义项短语 G6 573 / G7 100。修复 `phrase.0203` 译文“新车”→“新自行车”。
+- **话题索引精度**：新增 `src/cijie/curriculum_topics_v165.py`，修复 `badminton/cellist/costal/bonnet/basket/chair/authority/accountant/anxiety/arthritis/assonance/atlas/archive/museum/patient` 等误标，补充 `academic_inquiry` 与 nature 复合标签；`data/cijie_word_topics.tsv` 重建为 **8,829 行 / 8,412 词（53.40%）**；新增 `data/cijie_topic_gold_v165.tsv`（98 条，72 主话题 / 12 负例 / 14 纠错，AI 模拟教师）与 `reports/v1.18/topic_precision_v165.json`（样本内三项 100%，非全库精确率）。
+- **分级短文**：新增 `src/cijie/passages_v165.py`（14 篇，G1–G7 每学段 +2 篇），总数 **49 篇（每学段 7 篇）**，全部含原创中文译文与 2 道以上理解题；新增 `scripts/passages_audit_v165.py` → `reports/v1.18/passage_quality_v165.json`（`passed=true`，词表可识别率 97.04%）。
+- **独立留出探针**：新增 `src/cijie/holdout_probes_v165.py`（primary 60 / junior 80 / academic 103，与原探针 0 重叠、`used_for_selection=false`）与 `scripts/holdout_eval_v165.py` → `holdout_eval_v165.json`：primary_core 100%、junior_basic 58.75%、**junior_core 65.0%（52/80）**、senior_basic 61.17%、senior_selective 72.82%、**senior_core 98.06%（101/103）**、cet4_core/cet6_core 100%；短板如实披露，未为数字调整预设。
+- **语义质量金标准**：`out/v165/semantic_sample.json` 分层抽样 42 条（core 12 / usage 12 / sense-phrase 12 / passage 6），`data/cijie_semantic_gold_v165.tsv` 由 AI 模拟教师按 accuracy/naturalness/age_fit/translation 四项 1–5 分评分（`reviewer_type=ai_simulated_teacher`、`synthetic=true`、`human_review=false`）；均分 **4.982**，通过率 100%，3 条非满分（`sg165-002 ostler`、`sg165-007 cistern` 适龄性；`sg165-010 excellently` 搭配自然度 4 分）已记录。
+- **全量审计与留痕**：新增 `scripts/quality_audit_v165.py`、`content_quality_audit_v165.py`、`review_trail_v165.py`、`project_health_v165.py`、`doc_consistency_v165.py`；`quality_audit_v165.json` `passed=true`（核心 15,753 + 用法 2,135 + 义项短语 3,146）；`content_review_ledger_v165.tsv` 逐条 **21,083 条**全部 `pass_rubric`（synthetic，不是真人）；`content_quality_v165.json`、`project_health_v165.json`、`docs/CONTENT_QUALITY_v1.65.md`、`docs/PROJECT_HEALTH_v1.65.md` 已生成。
+- **版权与合规材料包**：新增 `scripts/build_ip_manifest_v165.py` → `reports/v1.18/ip_asset_manifest_v165.tsv`（核心资产 SHA-256 清单）；新增 `docs/legal/IP_COMPLIANCE_PACK_v1.65.md`、`LAWYER_REVIEW_BRIEF_v1.65.md`、`SOFTWARE_COPYRIGHT_DRAFT_v1.65.md`、`TRADEMARK_AND_BRAND_NOTES_v1.65.md`、`PRIVACY_AND_MINOR_COMPLIANCE_TEMPLATE_v1.65.md`、`PARENT_GUARDIAN_CONSENT_v1.65.md`、`AI_ASSISTANCE_AND_AUTHORSHIP_RECORD_v1.65.md`；均明确标注未提交、未生效，不构成法律意见。
+- **版本与文档**：包版本、`pyproject.toml`、`CITATION.cff`、`.zenodo.json`、`NOTICE` 统一 1.65.0；README、Data Card、Model Card、SDK/API、LEXICON、GRADE_ALIGNMENT、PROVENANCE、ROADMAP 同步当前口径；新增 `docs/UPGRADE_NOTES_v1.65.md`、`docs/CONTENT_REVIEW_TRAIL_v1.65.md`、`docs/COMPLIANCE_AND_CONTENT_v1.65.md`、`reports/v1.18/RELEASE_REPORT_v1.65.0.md` 与 `tests/test_v65.py`；数据契约与 11 档学习包重建至 `dist_data/cijie-1.65.0/`。
+- **诚实边界**：全部 AI 辅助内容与 AI 模拟审校标注 `synthetic=true / human_review=false`；没有真实学生数据；软著、商标、时间戳/公证、律师意见与 DOI 尚未完成；话题/语义金标准不是真人双人标注；11 档预设是原创可配置累计档，不是官方课标词表；IPA 按用户决定暂不把完全自有版权作为阻塞项；不宣称绝对零法律风险。
+
 ## [1.64.0] — 2026-12-26
 
 ### 内容深度、全量译文与逐条审校留痕

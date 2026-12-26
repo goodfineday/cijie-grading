@@ -1,0 +1,200 @@
+gentle.v147.155	A gentle rain fell on the garden all night.
+glad.v147.156	I am glad to hear that your trip went well.
+glass.v147.157	He poured milk into a tall glass.
+grade.v147.158	She worked hard to improve her grade in English.
+grant.v147.159	The town will grant permission for the street market.
+grasp.v147.160	It took him a moment to grasp the whole idea.
+great.v147.161	A great oak stood beside the village school.
+ground.v147.162	The children played on the soft ground near the river.
+group.v147.163	Each group chose a different bird to study.
+guard.v147.164	The thick walls guard the town from the north wind.
+habit.v147.165	Reading before bed is a healthy habit.
+handle.v147.166	Please handle the old glass carefully.
+hang.v147.167	We will hang the painting above the fireplace.
+happen.v147.168	The accident happened at the corner of the street.
+harvest.v147.169	The farmers celebrated a good harvest in October.
+healthy.v147.170	Vegetables and fruit keep us healthy and strong.
+heavy.v147.171	The heavy box was hard to lift alone.
+height.v147.172	The tower reaches a height of thirty meters.
+hold.v147.173	Please hold the door open for the visitor.
+honest.v147.174	An honest answer is better than a clever excuse.
+honor.v147.175	It is an honor to speak at the school ceremony.
+hope.v147.176	I hope the rain stops before the match.
+huge.v147.177	A huge shadow fell across the garden path.
+hunt.v147.178	We had to hunt for the missing key in the dark.
+hurt.v147.179	The sharp edge may hurt your hand.
+ignore.v147.180	Do not ignore the small warning sign by the river.
+image.v147.181	The poem gives a clear image of the winter sea.
+imagine.v147.182	Imagine a quiet town with no cars at all.
+improve.v147.183	Daily practice will improve your handwriting.
+include.v147.184	The price will include breakfast and a city map.
+industry.v147.185	Tea farming is an important industry in the hills.
+influence.v147.186	A good teacher can have a lasting influence.
+inform.v147.187	Please inform the office if you change your address.
+inside.v147.188	The inside of the old clock was full of small wheels.
+inspire.v147.189	The story will inspire young readers to explore nature.
+invent.v147.190	The students tried to invent a simple water filter.
+invite.v147.191	We invite you to join our weekend reading circle.
+involve.v147.192	The project will involve every class in the school.
+journey.v147.193	The train journey through the mountains was beautiful.
+judge.v147.194	Do not judge a book by its cover alone.
+keep.v147.195	Please keep the door closed while the class reads.
+kick.v147.196	The boy learned to kick the ball straight.
+knock.v147.197	Please knock before entering the music room.
+land.v147.198	The small plane will land at the old airport.
+language.v147.199	Music is a language that everyone can enjoy.
+large.v147.200	A large crowd waited outside the station.
+laugh.v147.201	The funny story made the whole class laugh.
+launch.v147.202	The school will launch a recycling campaign next week.
+lead.v147.203	This narrow path will lead you to the waterfall.
+least.v147.204	The least expensive bag was also the strongest.
+legal.v147.205	The shop needs a legal permit to sell medicine.
+level.v147.206	The water level rose after three days of rain.
+limit.v147.207	Please limit your answer to two short sentences.
+link.v147.208	A new road will link the port to the market.
+list.v147.209	She made a list of books for the summer.
+live.v147.210	His grandparents live in a small village by the sea.
+load.v147.211	The cart carried a heavy load of hay.
+local.v147.212	The local library holds old maps of the town.
+lose.v147.213	Do not lose your ticket before the show begins.
+loud.v147.214	The loud thunder woke the whole village.
+low.v147.215	The low wall kept the sheep away from the flowers.
+luck.v147.216	We had good luck with the weather on our trip.
+manage.v147.217	She can manage the small shop on her own.
+mark.v147.218	A red mark shows the most important line.
+market.v147.219	The Saturday market sells fresh vegetables and bread.
+mass.v147.220	A mass of dark clouds covered the valley.
+measure.v147.221	Please measure the window before buying curtains.
+medical.v147.222	The clinic offers free medical advice on Fridays.
+meet.v147.223	The team will meet near the library steps.
+member.v147.224	Every member of the club planted one tree.
+memory.v147.225	The old song brought back a happy memory.
+mention.v147.226	Did the teacher mention the change of date?
+message.v147.227	Please leave a short message on the desk.
+metal.v147.228	The bridge is made of strong gray metal.
+method.v147.229	The teacher showed a simple method for taking notes.
+middle.v147.230	A small island sits in the middle of the lake.
+might.v147.231	The old tree stood with all its might against the wind.
+mile.v147.232	The village is about one mile from the main road.
+mind.v147.233	Would you mind closing the window for a moment?
+mine.v147.234	The old mine is now a quiet visitor site.
+minute.v147.235	Wait a minute while I find the right key.
+miss.v147.236	We will miss the country air when we go home.
+mistake.v147.237	A small mistake can be fixed with care.
+mix.v147.238	Mix the paint with a little water.
+model.v147.239	The students built a model of the old bridge.
+moment.v147.240	For a moment, nobody spoke in the hall.
+mood.v147.241	The soft music matched the calm mood of the evening.
+moral.v147.242	Every fable has a simple moral at the end.
+motion.v147.243	The slow motion of the waves calmed the child.
+move.v147.244	The story moved many readers to write to the author.
+name.v147.245	Can you name the three longest rivers in the region?
+narrow.v147.246	A narrow lane leads to the old tea shop.
+nation.v147.247	The whole nation celebrated the festival.
+natural.v147.248	The park is famous for its natural springs.
+necessary.v147.249	Warm clothes are necessary for the winter trip.
+notice.v147.250	Did you notice the new sign beside the gate?
+obey.v147.251	Drivers should obey the speed limit near schools.
+object.v147.252	Several parents object to the early start time.
+observe.v147.253	We can observe birds from the wooden platform.
+obtain.v147.254	You can obtain a map from the visitor center.
+occur.v147.255	The heaviest rain tends to occur in July.
+offer.v147.256	The bookstore will offer a small discount today.
+operate.v147.257	The pump can operate without electricity.
+ordinary.v147.258	An ordinary walk can become a small adventure.
+organize.v147.259	The students organize a book sale every spring.
+original.v147.260	The museum keeps the original drawing in a dark room.
+pack.v147.261	Please pack your books before the bell rings.
+pain.v147.262	A warm bath eased the pain in her back.
+paint.v147.263	They will paint the old fence white.
+pair.v147.264	A pair of boots stood beside the door.
+pale.v147.265	The pale blue sky promised a clear day.
+paper.v147.266	The report was printed on recycled paper.
+particular.v147.267	This particular book has a map inside the cover.
+party.v147.268	The class held a small party after the concert.
+pass.v147.269	Please pass the salt to your neighbor.
+past.v147.270	The old photographs remind us of the past.
+path.v147.271	A stone path leads through the garden.
+patience.v147.272	Teaching young children takes patience and humor.
+patient.v147.273	The young patient waited calmly for the doctor.
+pattern.v147.274	The curtain has a simple blue pattern.
+peace.v147.275	The village enjoyed a quiet peace after sunset.
+perfect.v147.276	A clear evening was perfect for the walk.
+period.v147.277	The library was quiet during the exam period.
+personal.v147.278	Please keep your personal books in your desk.
+phase.v147.279	The first phase of the garden project is finished.
+pick.v147.280	We pick apples in the orchard every October.
+piece.v147.281	She cut a small piece of cake for her brother.
+pile.v147.282	A pile of dry leaves lay beside the gate.
+pilot.v147.283	The pilot landed the small plane in strong wind.
+place.v147.284	Please place the chairs in a straight row.
+planet.v147.285	Earth is the only planet known to support life.
+plenty.v147.286	There is plenty of time to finish the puzzle.
+pocket.v147.287	He kept a small notebook in his coat pocket.
+poem.v147.288	The students read a short poem about autumn.
+point.v147.289	The arrow points toward the north gate.
+popular.v147.290	The new reading corner is popular with younger pupils.
+population.v147.291	The population of the town grew slowly.
+port.v147.292	Several fishing boats rested in the quiet port.
+position.v147.293	Please put the lamp in the corner position.
+possible.v147.294	It is possible to finish the work before noon.
+post.v147.295	The letter arrived at the post office on Monday.
+power.v147.296	The storm cut the power to the whole village.
+practice.v147.297	She practices the piano for twenty minutes daily.
+praise.v147.298	The teacher will praise careful work in front of the class.
+prefer.v147.299	I prefer tea to coffee in the morning.
+prepare.v147.300	We need to prepare the room for the guests.
+presence.v147.301	Her calm presence made the meeting easier.
+press.v147.302	Press the stamp firmly onto the envelope.
+pretty.v147.303	A pretty garden surrounds the small cottage.
+prevent.v147.304	Washing hands can prevent many common illnesses.
+price.v147.305	The price of the notebook includes a small pencil.
+print.v147.306	Please print two copies of the timetable.
+private.v147.307	The family has a private garden behind the house.
+prize.v147.308	The first prize was a set of story books.
+problem.v147.309	The class worked together to solve the problem.
+produce.v147.310	The farm produces fresh milk every morning.
+profit.v147.311	The book sale made a small profit for the library.
+program.v147.312	The school has a new reading program this term.
+project.v147.313	Our science project is about saving rainwater.
+promise.v147.314	I promise to return the book by Friday.
+promote.v147.315	The campaign aims to promote healthy eating.
+pronounce.v147.316	Can you pronounce this word slowly for us?
+proper.v147.317	Uniforms are required for the proper use of the lab.
+protect.v147.318	A fence will protect the young trees from rabbits.
+proud.v147.319	The parents felt proud of the young musicians.
+prove.v147.320	The experiment may prove that the idea works.
+provide.v147.321	The library will provide free internet access.
+public.v147.322	The public garden opens at six every morning.
+pull.v147.323	Please pull the rope gently to ring the bell.
+pump.v147.324	The old pump still brings water to the garden.
+punish.v147.325	The school does not punish small honest mistakes.
+pure.v147.326	Mountain streams are often clear and pure.
+purpose.v147.327	The purpose of the trip was to collect soil samples.
+push.v147.328	Push the heavy box closer to the wall.
+quality.v147.329	The quality of the paper is important for printing.
+quarter.v147.330	The meeting starts a quarter past nine.
+raise.v147.331	The class plans to raise money for new books.
+range.v147.332	The shop sells a wide range of warm hats.
+rapid.v147.333	The river made a rapid turn around the rocks.
+rare.v147.334	A clear view of the mountain is rare in winter.
+reach.v147.335	We hope to reach the village before dark.
+ready.v147.336	The soup will be ready in ten minutes.
+realize.v147.337	He did not realize how late it had become.
+reason.v147.338	The reason for the delay was the heavy snow.
+receive.v147.339	We receive the weekly newspaper every Thursday.
+recent.v147.340	The recent rain has filled the small pond.
+recognize.v147.341	I did not recognize the old street after the repairs.
+recommend.v147.342	The librarian will recommend a good book for you.
+recover.v147.343	It took him a week to recover from the cold.
+reduce.v147.344	Using both sides of the paper can reduce waste.
+reflect.v147.345	The lake reflects the white clouds above it.
+refuse.v147.346	The old gate will refuse to open in the snow.
+regard.v147.347	Many students regard the library as their favorite place.
+region.v147.348	The northern region is known for its cool summers.
+regular.v147.349	Regular exercise keeps the body strong.
+reject.v147.350	The editor may reject a story that lacks clear detail.
+relate.v147.351	Can you relate the poem to your own experience?
+relax.v147.352	A short walk after dinner helps me relax.
+release.v147.353	The factory will release less smoke after the repair.
+remain.v147.354	Please remain in your seats until the bell rings.

@@ -1,0 +1,65 @@
+effective|adj|an effective method|有效的方法|effective 指“有效果的”；表示“生效的”也说 come into effect，注意不要与 efficient（高效的）混用。|neutral|Keeping a short checklist is an effective method for revision.|保留一份简短清单是有效的复习方法。
+suspicious|adj|suspicious of the change|对变化感到怀疑|suspicious 表示“对……怀疑”用 suspicious of/about，不用 suspicious to；修饰物时意为“可疑的”。|neutral|The careful reader was suspicious of the sudden change in the story.|细心的读者对故事中的突然变化感到怀疑。
+universal|adj|a universal rule|普遍规律|universal 表示“普遍的、通用的”，没有比较级 more universal 的常见用法；注意不要与 universal 作名词混淆。|academic|There is no universal rule for solving every design problem.|解决每个设计问题并没有普遍规律。
+bewildered|adj|a bewildered expression|困惑的表情|bewildered 修饰人“感到困惑的”；修饰事物用 bewildering（令人困惑的）。|neutral|The new student wore a bewildered expression after the bell rang.|铃响后，新同学一脸困惑。
+desirable|adj|a desirable outcome|理想的结果|desirable 表示“可取的、理想的”；表示“某人渴望……”用 be eager/desirous to do，不说 be desirable to do。|formal|A safe, quiet park is a desirable outcome for the neighborhood.|一个安全安静的公园对这个街区来说是个理想结果。
+indifferent|adj|indifferent to the result|对结果漠不关心|indifferent 表示“对……不关心”用 indifferent to，不用 indifferent with；注意不要与 different 混淆。|neutral|He was not indifferent to the result; he simply hid his feelings.|他对结果并非漠不关心，只是隐藏了自己的感受。
+pronounced|adj|a pronounced difference|明显的差异|pronounced 作形容词意为“明显的”；表示“发音”时是动词过去式，注意语境。|formal|The two maps show a pronounced difference in rainfall.|这两张地图显示出明显的降雨差异。
+respectable|adj|a respectable score|不错的分数|respectable 表示“体面的、相当好的”；表示“受人尊敬的”也可说 respected，二者侧重点不同。|neutral|A respectable score encouraged her to take the harder course.|一个不错的分数鼓励她选修更难的课程。
+ridiculous|adj|a ridiculous excuse|荒唐的借口|ridiculous 表示“荒谬的”，通常修饰事物或观点；说人“可笑”可能不礼貌，慎用。|informal|The idea that the sun goes around the earth is a ridiculous excuse for a science answer.|说太阳绕着地球转，作为科学答案是个荒唐的借口。
+unnecessary|adj|unnecessary waste|不必要的浪费|unnecessary 修饰事物；表示“某人不必做……”用 it is unnecessary for someone to do，不说 someone is unnecessary to do。|neutral|Turning off the tap prevents unnecessary waste of clean water.|关掉水龙头可以避免不必要的干净水浪费。
+desperate|adj|desperate for help|急需帮助|desperate 表示“极度渴望”用 desperate for/to do；表示“绝望的”时语气很强，注意不要夸大日常小事。|neutral|After the flood, the small farm was desperate for help.|洪水过后，这个小农场急需帮助。
+exquisite|adj|an exquisite design|精美的设计|exquisite 表示“精美的、细腻的”；程度很强，通常用于艺术、工艺或感受。|formal|The carved wooden box had an exquisite design.|这个雕花木盒有着精美的设计。
+inevitable|adj|an inevitable change|不可避免的变化|inevitable 表示“不可避免的”，通常不用于人；表示“对……不可避免”用 inevitable for ...。|academic|Some disagreement is an inevitable change when a team grows.|团队成长时，一些分歧是不可避免的。
+passionate|adj|passionate about science|对科学充满热情|passionate 表示“对……充满热情”用 passionate about，不用 passionate for ... 更常见。|neutral|The young teacher is passionate about science and storytelling.|这位年轻老师对科学和讲故事充满热情。
+artificial|adj|artificial light|人造光|artificial 表示“人造的、人工的”，与 natural 相对；注意不要与 artifact（人工制品）混淆。|neutral|The plants grew well under artificial light during the winter.|冬天，这些植物在人工光下长得很好。
+sympathetic|adj|sympathetic to her situation|对她的处境表示同情|sympathetic 表示“对……同情”用 sympathetic to/towards，不用 sympathetic with（那是赞同）。|formal|The manager was sympathetic to her situation and offered extra time.|经理对她的处境表示同情，给了她额外时间。
+significant|adj|a significant improvement|显著提升|significant 在学术语境中是“显著的、有意义的”，不等于“很大的”；注意与 significant 的统计含义区分。|academic|The new reading routine led to a significant improvement in speed.|新的阅读习惯使阅读速度显著提升。
+unwilling|adj|unwilling to give up|不愿放弃|unwilling 表示“不愿意做……”用 unwilling to do，不用 unwilling doing；反义词是 willing。|neutral|He was unwilling to give up after one failed experiment.|一次实验失败后，他不愿放弃。
+appropriate|adj|appropriate for beginners|适合初学者|appropriate 表示“适合……”用 appropriate for/to；表示“适当的”时注意语域，别用于讽刺。|neutral|The short guide is appropriate for beginners in programming.|这本短指南适合编程初学者。
+fascinating|adj|a fascinating story|迷人的故事|fascinating 修饰事物“令人着迷的”；修饰人“着迷的”用 fascinated by。|neutral|The guide told a fascinating story about the old bridge.|导游讲了一个关于老桥的迷人故事。
+dignified|adj|a dignified reply|庄重的答复|dignified 表示“有尊严的、庄重的”，通常修饰行为、态度或外观，不随意用于玩笑语境。|formal|The old teacher gave a dignified reply to the rude question.|老教师对那个无礼的问题作出了庄重的答复。
+historical|adj|a historical site|历史遗址|historical 表示“与历史有关的”；historic 表示“具有历史意义的”，注意区分。|academic|The class visited a historical site near the river.|全班参观了河边的一处历史遗址。
+mechanical|adj|a mechanical problem|机械故障|mechanical 表示“机械的”；表示“刻板的”也可用，注意语境；不要与 mechanics（力学）混淆。|neutral|A mechanical problem stopped the conveyor belt for an hour.|机械故障使传送带停了一个小时。
+unnatural|adj|an unnatural color|不自然的颜色|unnatural 表示“不自然的、反常的”；描述颜色、声音或行为时常用，注意语气偏负面。|neutral|The lake looked an unnatural color after the factory waste entered it.|工厂废物流入后，湖水呈现出不自然的颜色。
+emotional|adj|emotional support|情感支持|emotional 表示“情感的、情绪激动的”；修饰人时可能指“情绪化的”，注意语境。|neutral|Friends and teachers can offer emotional support during a hard week.|困难的一周里，朋友和老师可以提供情感支持。
+voluntary|adj|voluntary work|志愿工作|voluntary 表示“自愿的、志愿的”；名词 volunteer 是“志愿者”，不要混用 voluntary work 与 volunteer work（后者也常见）。|neutral|She does voluntary work at the animal shelter on Sundays.|她周日在动物收容所做志愿工作。
+admirable|adj|an admirable effort|令人钦佩的努力|admirable 修饰值得钦佩的事物或行为；表示“钦佩”的动词是 admire，注意词形变化。|neutral|The team made an admirable effort to repair the old path.|团队为修好旧小路付出了令人钦佩的努力。
+responsible|adj|responsible for the project|负责该项目|responsible 表示“对……负责”用 responsible for；表示“有责任心的”可修饰人；不要说 responsible of。|neutral|Each group is responsible for one part of the experiment.|每个小组负责实验的一部分。
+reasonable|adj|a reasonable price|合理的价格|reasonable 表示“合理的、公道的”；表示“某人通情达理”可修饰人；注意不要与 reasoned（经过推理的）混淆。|neutral|The shop offers a reasonable price for repairing old bikes.|这家店修旧自行车开价合理。
+attractive|adj|an attractive design|吸引人的设计|attractive 修饰事物“有吸引力的”；表示“被……吸引”用 attracted to，不用 attractive by。|neutral|The simple, bright poster had an attractive design.|这张简洁明亮的海报设计很吸引人。
+motionless|adj|stand motionless|一动不动地站着|motionless 作形容词作表语或补语；表示“一动不动地”也可说 stand still，注意不要写成 motionlessly stand。|neutral|The deer stood motionless beside the trees.|那只鹿在树旁一动不动地站着。
+magnificent|adj|a magnificent view|壮丽的景色|magnificent 表示“壮丽的、宏伟的”，语气较强，通常修饰景色、建筑或成就。|neutral|From the hilltop, we enjoyed a magnificent view of the valley.|从山顶望去，我们欣赏到山谷的壮丽景色。
+defective|adj|a defective battery|有缺陷的电池|defective 表示“有缺陷的、故障的”，通常修饰产品；修饰人可能不礼貌。|neutral|The shop replaced the defective battery without charging us.|商店免费更换了有缺陷的电池。
+political|adj|a political debate|政治辩论|political 表示“政治的”；表示“政治家”是 politician，不要混用；讨论时保持中立。|neutral|The students held a peaceful political debate about public parks.|学生们就公共公园举行了一场和平的政治辩论。
+scientific|adj|a scientific study|科学研究|scientific 表示“科学的”；表示“科学家”是 scientist，注意词形区别。|academic|The article describes a scientific study of sleep and memory.|这篇文章介绍了一项关于睡眠与记忆的科学研究。
+occasional|adj|an occasional visit|偶尔的拜访|occasional 表示“偶尔的”；表示频率的副词是 occasionally，注意不要与 occasional 混用。|neutral|An occasional visit from her cousin made the quiet house lively.|表姐偶尔来访，让安静的屋子热闹起来。
+delicious|adj|a delicious meal|美味的一餐|delicious 通常修饰食物，语气较强；不要用于形容人。|neutral|The soup smelled wonderful and turned out to be a delicious meal.|汤闻起来很香，结果是一顿美味的一餐。
+essential|adj|essential for survival|生存所必需|essential 表示“对……必不可少”用 essential for/to；后面接动词常用 it is essential to do。|academic|Clean water is essential for survival in every community.|干净的水对每个社区的生存都必不可少。
+unpleasant|adj|an unpleasant smell|难闻的气味|unpleasant 表示“令人不快的”；表示“对……感到不快”用 be displeased with，不用 unpleasant with。|neutral|An unpleasant smell came from the old drain near the kitchen.|厨房附近的老排水沟传来难闻的气味。
+agreeable|adj|agreeable to the plan|同意该计划|agreeable 表示“同意”用 agreeable to；表示“宜人的”可修饰天气、声音等。|formal|After a short discussion, everyone was agreeable to the plan.|简短讨论后，大家都同意了该计划。
+disagreeable|adj|a disagreeable task|令人不快的任务|disagreeable 表示“令人不快的、难相处的”；注意与 disagree（不同意）区分。|formal|Cleaning the muddy tools was a disagreeable task, but someone had to do it.|清洗沾满泥的工具是件不快的事，但总得有人做。
+satisfactory|adj|a satisfactory answer|令人满意的答复|satisfactory 表示“达到要求的、令人满意的”；satisfied 表示“人感到满意的”，注意区别。|formal|The teacher finally received a satisfactory answer from the group.|老师终于从小组得到了令人满意的答复。
+profound|adj|a profound effect|深远影响|profound 表示“深刻的、深远的”，语气较强；表示“对……有深远影响”用 have a profound effect on。|academic|The invention of the printing press had a profound effect on reading.|印刷机的发明对阅读产生了深远影响。
+invisible|adj|invisible to the eye|肉眼看不见|invisible 表示“对……不可见”用 invisible to；注意不要与 inaudible（听不见的）混淆。|neutral|Many tiny living things are invisible to the eye.|许多微小生物是肉眼看不见的。
+prominent|adj|a prominent scientist|著名科学家|prominent 表示“著名的、突出的”；表示“在……中显著”用 prominent in，不用 prominent at。|formal|A prominent scientist opened the student science fair.|一位著名科学家为学生科技节开幕。
+applicable|adj|applicable to this case|适用于这种情况|applicable 表示“适用于……”用 applicable to，不用 applicable for；注意与 applied（应用的）区分。|formal|The safety rule is applicable to this case as well.|这条安全规则也适用于这种情况。
+promising|adj|a promising young writer|有前途的年轻作家|promising 表示“有前途的、有希望的”，修饰人或事物；表示“承诺”的动词是 promise，注意词形。|neutral|The school magazine introduced a promising young writer.|校刊介绍了一位有前途的年轻作家。
+celebrated|adj|a celebrated festival|著名的节日|celebrated 作形容词意为“著名的”；表示“庆祝”的动词是 celebrate，注意语境。|formal|The town holds a celebrated festival for its harvest every autumn.|这个镇每年秋天举办著名的丰收节。
+experienced|adj|an experienced guide|经验丰富的向导|experienced 修饰人“有经验的”；表示“在某方面有经验”用 experienced in，不用 experienced on。|neutral|An experienced guide led the group across the wet rocks.|一位经验丰富的向导带领大家穿过湿滑的岩石。
+thoughtful|adj|a thoughtful gift|贴心的礼物|thoughtful 表示“体贴的、深思熟虑的”；表示“为……着想”用 thoughtful of someone to do。|neutral|A handwritten card was a thoughtful gift for the retiring teacher.|一张手写卡片是送给退休老师的贴心礼物。
+distribute|verb|distribute the materials|分发材料|distribute 表示“分发”用 distribute ... to/among ...；表示“分布”常用 be distributed across，不用 distribute in。|neutral|Volunteers will distribute the materials before the workshop starts.|志愿者将在工作坊开始前分发材料。
+recognize|verb|recognize the signal|识别信号|recognize 表示“认出、承认”；表示“承认做某事”用 recognize doing，不用 recognize to do；英式拼写也可作 recognise。|academic|The device can recognize the signal from a distant station.|这个装置能识别来自远处电台的信号。
+accompany|verb|accompany the visitors|陪同来访者|accompany 表示“陪同某人”直接接宾语，不加 with；表示“伴随”也直接接宾语。|formal|Two students will accompany the visitors to the science room.|两名学生将陪同来访者前往科学教室。
+determine|verb|determine the cause|确定原因|determine 表示“确定、决定”；表示“决定做某事”可用 determine to do，但“测定原因”用 determine the cause。|academic|The engineers used a small camera to determine the cause of the leak.|工程师们用小型摄像头确定漏水原因。
+distinguish|verb|distinguish fact from opinion|区分事实与观点|distinguish 表示“区分 A 与 B”用 distinguish A from B 或 distinguish between A and B，不用 distinguish A and B 表示区分。|academic|Readers should distinguish fact from opinion in a news report.|读者应区分新闻报道中的事实与观点。
+encounter|verb|encounter a problem|遇到问题|encounter 表示“遇到（困难、人）”较正式，直接接宾语，不加 with；日常也可说 come across。|formal|The team may encounter a problem when the battery runs low.|电池电量低时，团队可能会遇到问题。
+appreciate|verb|appreciate the effort|感激这份努力|appreciate 表示“感激”时直接接事物；表示“感激某人做某事”用 appreciate someone's doing，不用 appreciate someone to do。|neutral|I really appreciate the effort you put into the poster.|我非常感激你为海报付出的努力。
+represent|verb|represent the class|代表班级|represent 表示“代表”直接接宾语，不用 represent for；表示“象征”也直接接宾语。|neutral|Two students will represent the class at the school meeting.|两名学生将代表班级参加校会。
+accomplish|verb|accomplish the task|完成任务|accomplish 表示“完成”直接接宾语；表示“成功做到”常用 accomplish a goal/task，不用 accomplish to do。|formal|With a clear plan, the group managed to accomplish the task early.|有了清晰的计划，小组提前完成了任务。
+encourage|verb|encourage students to ask|鼓励学生提问|encourage 表示“鼓励某人做某事”用 encourage someone to do；表示“鼓励”不可说 encourage someone doing。|neutral|Good teachers encourage students to ask thoughtful questions.|好老师鼓励学生提出有思考的问题。
+introduce|verb|introduce a new topic|引入新话题|introduce 表示“介绍、引入”；表示“把 A 介绍给 B”用 introduce A to B，不用 introduce A with B。|neutral|The short video helped introduce a new topic in geography.|这段短视频帮助引入了地理课的新话题。
+undertake|verb|undertake a project|承担项目|undertake 表示“承担、着手做”直接接宾语；表示“承诺做”用 undertake to do，注意语境。|formal|The volunteers agreed to undertake a project to clean the stream.|志愿者们同意承担清理小溪的项目。
+disappear|verb|disappear from sight|从视线中消失|disappear 是不及物动词，不用被动语态，不说 be disappeared；表示“从……消失”用 disappear from。|neutral|The small boat began to disappear from sight in the mist.|小船在雾中开始从视线中消失。
+recollect|verb|recollect the details|回忆细节|recollect 表示“回忆”直接接宾语，不加 about；比 remember 更正式，常用于努力回想。|formal|The witness tried to recollect the details of the morning.|目击者努力回忆那天早晨的细节。
+acknowledge|verb|acknowledge the mistake|承认错误|acknowledge 表示“承认”直接接宾语；表示“承认做了某事”用 acknowledge doing，不用 acknowledge to do。|formal|The captain was brave enough to acknowledge the mistake at once.|船长勇敢地立即承认了错误。

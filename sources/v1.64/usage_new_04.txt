@@ -1,0 +1,68 @@
+vessel|noun|a sailing vessel|一艘帆船|vessel 可数，指船只或容器；也指血管，属正式用语|formal|A sailing vessel appeared on the horizon at dawn.|黎明时一艘帆船出现在地平线上。
+active|adj|an active member|积极的成员|active 是形容词，表活跃的或积极的；副词是 actively，动词是 act|neutral|She is an active member of the reading club.|她是读书俱乐部的积极成员。
+anywhere|adv|anywhere in|在……任何地方|anywhere 多用于否定句和疑问句；肯定句表“任何地方”也可用|neutral|You can sit anywhere in the reading room.|你可以坐在阅览室的任何地方。
+apart|adv|far apart|相隔很远|apart 是副词，表分开或相隔；常用 fall apart, tell apart|neutral|The two villages are ten miles apart.|这两个村子相隔十英里。
+authority|noun|the local authority|地方当局|authority 可数指当局或权威机构，不可数指权威；常用 have the authority to do|formal|The local authority plans to build a new library.|地方当局计划建一座新图书馆。
+band|noun|a school band|学校乐队|band 可数，指乐队或带子；与 bend（弯曲）区分|neutral|The school band played at the spring fair.|学校乐队在春季集市上演奏。
+bay|noun|a quiet bay|一个安静的海湾|bay 可数，指海湾；也可指月桂叶，注意语境|neutral|Several boats rested in the quiet bay.|几条船停在安静的海湾里。
+cattle|noun|raise cattle|养牛|cattle 是集体名词，单复数同形，不说 cattles；谓语一般用复数|neutral|The farmers raise cattle on the hillside.|农民们在山坡上养牛。
+cave|noun|a dark cave|一个黑暗的洞穴|cave 可数，指洞穴；作动词表倒塌，如 cave in|neutral|The children found a small cave by the river.|孩子们在河边发现了一个小洞穴。
+cruel|adj|a cruel act|残忍的行为|cruel 是形容词，表残忍的；副词是 cruelly；名词是 cruelty|neutral|It is cruel to leave a pet without food.|不给宠物喂食是残忍的。
+entire|adj|the entire class|全班|entire 是形容词，表整个的，常置于 the 后；副词是 entirely|neutral|The entire class worked together on the garden.|全班一起打理花园。
+equal|adj|be equal to|等于；与……相等|equal 作形容词表相等的，后接 to；作动词表等于，过去式 equalled|neutral|One mile is equal to about 1.6 kilometres.|一英里约等于1.6公里。
+fox|noun|a clever fox|一只聪明的狐狸|fox 可数，复数 foxes；狐狸也可比喻狡猾的人|neutral|The teacher read a story about a clever fox.|老师读了一个关于聪明狐狸的故事。
+freedom|noun|freedom of speech|言论自由|freedom 不可数，形容词是 free；常用 freedom to do|formal|The library gives every reader the freedom to choose books.|图书馆让每位读者自由选书。
+gang|noun|a gang of|一伙|gang 可数，表一伙人，常含贬义；也可指工班，注意语境|neutral|A gang of workers repaired the road together.|一伙工人一起修了路。
+gradually|adv|gradually improve|逐渐提高|gradually 是副词，表“逐渐地”，强调过程缓慢；形容词是 gradual|formal|Her reading speed gradually improved over the term.|这学期她的阅读速度逐渐提高了。
+grant|noun|a research grant|研究拨款|grant 可数，表拨款或补助金；作动词表授予，常用 grant sb sth|formal|The school received a grant for new library books.|学校获得一笔购置新图书馆图书的拨款。
+leg|noun|a long leg|一条长腿|leg 可数，指腿；桌腿也用 leg，注意复数 legs|neutral|The bird stood on one long leg by the water.|那只鸟在水边单腿长立。
+literature|noun|English literature|英国文学|literature 不可数，指文学；literary 是形容词，表文学的|formal|She studies English literature at college.|她在大学学习英国文学。
+lonely|adj|a lonely island|一座孤岛|lonely 是形容词，修饰地方表“偏僻的”，修饰人表“孤独的”；注意不是副词|neutral|The old man felt lonely after moving to the city.|老人搬到城里后感到孤独。
+mass|noun|a mass of|大量；一团|mass 可数，a mass of 后接不可数或复数名词；the masses 表群众|formal|A mass of dark clouds gathered over the hills.|一大团乌云聚集在山丘上空。
+mystery|noun|a mystery to sb|对某人是个谜|mystery 可数，形容词是 mysterious；常用 It is a mystery to me|neutral|How the door opened remained a mystery to us.|那扇门怎么开的对我们来说仍是个谜。
+original|adj|an original idea|原创的想法|original 是形容词，表最初的或原创的；名词是 origin，动词是 originate|formal|The poster shows an original idea about saving water.|这张海报展示了一个关于节水的原创想法。
+pipe|noun|a water pipe|水管|pipe 可数，指管子或烟斗；注意与 pipe dream（空想）区别|neutral|A leaking pipe was repaired this morning.|今天上午修好了一根漏水的水管。
+season|noun|in every season|在每个季节|season 可数，指季节；作动词表给……调味，读音相同但用法不同|neutral|The lake looks different in every season.|这个湖每个季节看起来都不同。
+star|noun|a bright star|一颗明亮的星星|star 可数，指星星或明星；作动词表主演，常用 star in|neutral|One bright star appeared above the dark hills.|黑暗的山丘上方出现了一颗明亮的星星。
+sword|noun|a wooden sword|一把木剑|sword 可数，指剑；w 不发音，注意与 word 区分|neutral|The boy practiced with a wooden sword in the yard.|男孩在院子里用木剑练习。
+thoroughly|adv|thoroughly check|彻底检查|thoroughly 是副词，修饰动词；形容词是 thorough，注意拼写|formal|Please thoroughly check your answers before handing in.|交卷前请彻底检查答案。
+blind|adj|be blind to|对……视而不见|blind 作形容词表失明的或盲目的；the blind 表盲人群体；作动词表使失明|neutral|We should not be blind to litter in the park.|我们不应该对公园里的垃圾视而不见。
+bush|noun|a small bush|一丛小灌木|bush 可数，复数 bushes；beat around the bush 表拐弯抹角|neutral|A small bird hid in the bush beside the path.|一只小鸟藏在小路旁的灌木丛里。
+castle|noun|an old castle|一座古堡|castle 可数，指城堡；t 不发音，注意拼写|neutral|The old castle stands on a high hill.|那座古堡矗立在高高的山丘上。
+cloud|noun|a dark cloud|一朵乌云|cloud 可数，指云；形容词是 cloudy，表多云的|neutral|A dark cloud covered the top of the mountain.|一朵乌云遮住了山顶。
+completely|adv|completely different|完全不同|completely 是副词，修饰形容词或动词；形容词是 complete|neutral|The two drawings are completely different in style.|这两幅画的风格完全不同。
+delicate|adj|a delicate flower|一朵娇嫩的花|delicate 是形容词，表精致的或脆弱的；副词是 delicately|formal|The delicate flower needed careful watering.|这朵娇嫩的花需要小心浇水。
+foolish|adj|a foolish mistake|愚蠢的错误|foolish 是形容词，修饰行为或人；fool 是名词，表傻瓜|neutral|It was foolish to go out without a coat in the snow.|下雪天不穿外套出门是愚蠢的。
+height|noun|the height of|……的高度|height 可数或不可数，形容词是 high；注意拼写 eigh|neutral|The height of the old tower surprised the visitors.|那座古塔的高度让游客们惊讶。
+learning|noun|online learning|在线学习|learning 不可数，指学习或学问；learn 是动词，过去式 learned 或 learnt|formal|Online learning gives students more choices.|在线学习给学生更多选择。
+modern|adj|modern life|现代生活|modern 是形容词，表现代的；反义词是 ancient 或 traditional|neutral|The museum shows how modern life has changed.|博物馆展示了现代生活如何发生变化。
+nursery|noun|a plant nursery|苗圃|nursery 可数，指托儿所或苗圃；注意复数 nurseries|neutral|We bought young trees at a plant nursery.|我们在一家苗圃买了小树苗。
+odd|adj|an odd number|奇数；奇怪的数|odd 是形容词，表奇怪的或奇数的；even 表偶数的|neutral|Seven is an odd number, and eight is even.|七是奇数，八是偶数。
+police|noun|the police|警察|police 是集体名词，谓语用复数；不说 a police（指一名警察用 a police officer）|neutral|The police helped the children cross the busy road.|警察帮助孩子们穿过繁忙的马路。
+problem|noun|solve a problem|解决问题|problem 可数，常用 solve a problem；question 指需要回答的问题|neutral|The class worked together to solve the problem.|全班一起合作解决了问题。
+rifle|noun|an old rifle|一支旧步枪|rifle 可数，指步枪；注意与 riffle（快速翻页）区分|formal|The museum displays an old rifle from the war.|博物馆展出一支战争时期的旧步枪。
+rush|noun|in a rush|匆忙地|rush 作名词表匆忙或高峰，常用 in a rush；作动词表冲、赶紧|neutral|She left in a rush and forgot her umbrella.|她匆匆离开，忘了带伞。
+safety|noun|road safety|道路安全|safety 不可数，形容词是 safe；常用 for safety, safety rules|neutral|The school teaches road safety to young children.|学校向小孩子教授道路安全知识。
+struggle|verb|struggle to do|艰难地做|struggle 作动词表挣扎或奋斗，后接 to do 或 with；作名词表斗争|neutral|The small plant struggles to grow in dry soil.|这株小植物在干燥的土壤里艰难生长。
+terror|noun|in terror|惊恐地|terror 不可数，形容词是 terrible；in terror 表惊恐地|formal|The rabbit ran in terror when it saw the fox.|兔子看到狐狸时惊恐地逃跑了。
+worst|adj|the worst weather|最坏的天气|worst 是 bad 的最高级，常与 the 连用；副词也是 worst|neutral|We stayed home during the worst weather.|天气最糟的时候我们待在家里。
+advance|noun|in advance|提前|advance 作名词表前进或预先，常用 in advance；作动词表前进、推进|formal|Please book the tickets in advance for the weekend show.|周末的演出请提前订票。
+advanced|adj|an advanced class|高级班|advanced 是形容词，表高级的或先进的；动词是 advance|neutral|She joined an advanced reading class.|她加入了高级阅读班。
+awake|adj|be awake|醒着|awake 作形容词表醒着的，常作表语；作动词表唤醒，过去式 awoke|neutral|The baby was awake before dawn.|婴儿天亮前就醒了。
+brief|adj|a brief talk|简短的谈话|brief 作形容词表简短的，名词是 brevity，副词是 briefly|neutral|The teacher gave us a brief talk about safety.|老师给我们做了一场简短的安全讲话。
+cook|verb|cook dinner|做晚饭|cook 作动词表烹饪；作名词表厨师，常用 cook，不用 cooker（炊具）|neutral|My father can cook dinner for the family.|我父亲会为全家做晚饭。
+dawn|noun|at dawn|黎明时|dawn 可数或不可数，常用 at dawn；作动词表 Dawn 破晓|neutral|The farmers set out for the fields at dawn.|农民们黎明时出发去田里。
+entrance|noun|the main entrance|正门入口|entrance 可数，指入口，反义词是 exit；动词是 enter|neutral|We waited for the guide at the main entrance.|我们在正门入口等导游。
+excellent|adj|an excellent idea|极好的主意|excellent 是形容词，表极好的，语气很强；副词是 excellently|neutral|Your drawing is excellent; well done!|你的画太棒了；做得好！
+exercise|noun|take exercise|做运动|exercise 作名词表锻炼时不可数，作“练习”时可数；作动词表锻炼|neutral|Daily exercise keeps the body strong.|每天锻炼让身体强壮。
+guide|verb|guide sb to|引导某人到|guide 作动词表引导，常接 to；作名词表向导或指南|neutral|A kind farmer guided us to the old bridge.|一位好心的农民把我们领到了老桥。
+hate|noun|a deep hate of|对……深深的憎恨|hate 作名词表仇恨，不可数；作动词表讨厌，后接 doing 或 to do|formal|The story shows the harm that hate can bring.|这个故事揭示了仇恨带来的伤害。
+justice|noun|fair justice|公平正义|justice 不可数，形容词是 just；形容词也作“公正的”|formal|The story ends with justice for the poor.|故事以穷人得到公正而告终。
+keen|adj|be keen on|喜欢；热衷于|keen 是形容词，后接 on 表热衷于；也可表敏锐的，如 a keen eye|neutral|My cousin is keen on old trains.|我表弟热衷于老式火车。
+liberty|noun|freedom and liberty|自由与解放|liberty 不可数，表自由，与 freedom 近义；较正式|formal|The poem celebrates liberty and peace.|这首诗歌颂自由与和平。
+patient|noun|a patient of the doctor|医生的病人|patient 可数，指病人；作形容词表耐心的，注意词性不同|neutral|The patient thanked the nurse for her care.|病人感谢护士的照顾。
+religious|adj|religious beliefs|宗教信仰|religious 是形容词，表宗教的；名词是 religion|formal|People celebrate the festival in different religious ways.|人们以不同的宗教方式庆祝这个节日。
+royal|adj|the royal palace|王宫|royal 是形容词，表皇家的，常置于名词前；royalty 是名词|formal|Many visitors come to see the royal palace.|许多游客来参观王宫。
+shame|noun|what a shame|真遗憾|shame 不可数，表羞愧或遗憾；形容词是 ashamed；What a shame! 表可惜|neutral|What a shame that the library was closed!|图书馆关门了，真可惜！
+signal|noun|a traffic signal|交通信号|signal 可数，指信号；作动词表示意，常用 signal to sb|neutral|The driver stopped at the traffic signal.|司机在交通信号灯前停下了。
+vast|adj|a vast forest|一片辽阔的森林|vast 是形容词，表广阔的，常修饰面积或数量；vastly 是副词|formal|A vast forest covers the northern part of the island.|岛北部覆盖着一片辽阔的森林。

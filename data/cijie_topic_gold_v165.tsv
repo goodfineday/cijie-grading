@@ -1,0 +1,99 @@
+﻿word	expected_primary	expected_exact	note	label_origin
+mother	self_family		primary topic gold	ai_simulated_teacher
+father	self_family		primary topic gold	ai_simulated_teacher
+brother	self_family		primary topic gold	ai_simulated_teacher
+family	self_family		primary topic gold	ai_simulated_teacher
+teacher	school_learning		primary topic gold	ai_simulated_teacher
+classroom	school_learning		primary topic gold	ai_simulated_teacher
+homework	school_learning		primary topic gold	ai_simulated_teacher
+library	school_learning		primary topic gold	ai_simulated_teacher
+newspaper	language_media		primary topic gold	ai_simulated_teacher
+dictionary	language_media		primary topic gold	ai_simulated_teacher
+story	language_media		primary topic gold	ai_simulated_teacher
+interview	language_media		primary topic gold	ai_simulated_teacher
+breakfast	food_health		primary topic gold	ai_simulated_teacher
+hospital	food_health		primary topic gold	ai_simulated_teacher
+doctor	food_health		primary topic gold	ai_simulated_teacher
+vegetable	food_health		primary topic gold	ai_simulated_teacher
+football	body_sports		primary topic gold	ai_simulated_teacher
+swim	body_sports		primary topic gold	ai_simulated_teacher
+muscle	body_sports		primary topic gold	ai_simulated_teacher
+exercise	body_sports		primary topic gold	ai_simulated_teacher
+happy	emotion_character		primary topic gold	ai_simulated_teacher
+anger	emotion_character		primary topic gold	ai_simulated_teacher
+courage	emotion_character		primary topic gold	ai_simulated_teacher
+fear	emotion_character		primary topic gold	ai_simulated_teacher
+elephant	animals_plants		primary topic gold	ai_simulated_teacher
+tree	animals_plants		primary topic gold	ai_simulated_teacher
+flower	animals_plants		primary topic gold	ai_simulated_teacher
+bird	animals_plants		primary topic gold	ai_simulated_teacher
+rain	nature_weather		primary topic gold	ai_simulated_teacher
+cloud	nature_weather		primary topic gold	ai_simulated_teacher
+mountain	nature_weather		primary topic gold	ai_simulated_teacher
+river	nature_weather		primary topic gold	ai_simulated_teacher
+kitchen	home_living		primary topic gold	ai_simulated_teacher
+bedroom	home_living		primary topic gold	ai_simulated_teacher
+furniture	home_living		primary topic gold	ai_simulated_teacher
+window	home_living		primary topic gold	ai_simulated_teacher
+shirt	clothing_shopping		primary topic gold	ai_simulated_teacher
+shoe	clothing_shopping		primary topic gold	ai_simulated_teacher
+market	clothing_shopping		primary topic gold	ai_simulated_teacher
+price	clothing_shopping		primary topic gold	ai_simulated_teacher
+bus	travel_transport		primary topic gold	ai_simulated_teacher
+airport	travel_transport		primary topic gold	ai_simulated_teacher
+ticket	travel_transport		primary topic gold	ai_simulated_teacher
+journey	travel_transport		primary topic gold	ai_simulated_teacher
+monday	time_calendar		primary topic gold	ai_simulated_teacher
+month	time_calendar		primary topic gold	ai_simulated_teacher
+yesterday	time_calendar		primary topic gold	ai_simulated_teacher
+clock	time_calendar		primary topic gold	ai_simulated_teacher
+computer	science_math_tech		primary topic gold	ai_simulated_teacher
+experiment	science_math_tech		primary topic gold	ai_simulated_teacher
+gravity	science_math_tech		primary topic gold	ai_simulated_teacher
+robot	science_math_tech		primary topic gold	ai_simulated_teacher
+piano	art_music		primary topic gold	ai_simulated_teacher
+painting	art_music		primary topic gold	ai_simulated_teacher
+concert	art_music		primary topic gold	ai_simulated_teacher
+dance	art_music		primary topic gold	ai_simulated_teacher
+government	society_business		primary topic gold	ai_simulated_teacher
+company	society_business		primary topic gold	ai_simulated_teacher
+job	society_business		primary topic gold	ai_simulated_teacher
+law	society_business		primary topic gold	ai_simulated_teacher
+history	culture_history		primary topic gold	ai_simulated_teacher
+museum	culture_history		primary topic gold	ai_simulated_teacher
+tradition	culture_history		primary topic gold	ai_simulated_teacher
+festival	culture_history		primary topic gold	ai_simulated_teacher
+country	geography_places		primary topic gold	ai_simulated_teacher
+city	geography_places		primary topic gold	ai_simulated_teacher
+island	geography_places		primary topic gold	ai_simulated_teacher
+map	geography_places		primary topic gold	ai_simulated_teacher
+research	academic_inquiry		primary topic gold	ai_simulated_teacher
+theory	academic_inquiry		primary topic gold	ai_simulated_teacher
+evidence	academic_inquiry		primary topic gold	ai_simulated_teacher
+analyze	academic_inquiry		primary topic gold	ai_simulated_teacher
+the			expected no topic (generic/function word)	ai_simulated_teacher
+and			expected no topic (generic/function word)	ai_simulated_teacher
+of			expected no topic (generic/function word)	ai_simulated_teacher
+very			expected no topic (generic/function word)	ai_simulated_teacher
+maybe			expected no topic (generic/function word)	ai_simulated_teacher
+thing			expected no topic (generic/function word)	ai_simulated_teacher
+part			expected no topic (generic/function word)	ai_simulated_teacher
+man			expected no topic (generic/function word)	ai_simulated_teacher
+good			expected no topic (generic/function word)	ai_simulated_teacher
+something			expected no topic (generic/function word)	ai_simulated_teacher
+however			expected no topic (generic/function word)	ai_simulated_teacher
+usually			expected no topic (generic/function word)	ai_simulated_teacher
+badminton	body_sports	body_sports	precision override gold	ai_simulated_teacher
+cellist	art_music	art_music	precision override gold	ai_simulated_teacher
+costal	body_sports	body_sports	precision override gold	ai_simulated_teacher
+bonnet	clothing_shopping	clothing_shopping	precision override gold	ai_simulated_teacher
+basket	home_living	home_living,clothing_shopping	precision override gold	ai_simulated_teacher
+cloth	clothing_shopping	clothing_shopping	precision override gold	ai_simulated_teacher
+chair	home_living	home_living	precision override gold	ai_simulated_teacher
+accountant	society_business	society_business	precision override gold	ai_simulated_teacher
+anxiety	emotion_character	emotion_character	precision override gold	ai_simulated_teacher
+assonance	language_media	language_media	precision override gold	ai_simulated_teacher
+atlas	geography_places	geography_places	precision override gold	ai_simulated_teacher
+archive	culture_history	culture_history,academic_inquiry	precision override gold	ai_simulated_teacher
+plant	animals_plants	animals_plants,nature_weather	precision override gold	ai_simulated_teacher
+research	school_learning	school_learning,science_math_tech,academic_inquiry	precision override gold	ai_simulated_teacher

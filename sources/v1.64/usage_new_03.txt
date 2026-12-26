@@ -1,0 +1,72 @@
+carriage|noun|a horse carriage|一辆马车|carriage 可数，指马车或火车车厢；动词是 carry，注意拼写|neutral|A horse carriage rolled slowly along the old street.|一辆马车沿着老街缓缓驶过。
+choose|verb|choose from|从……中选择|choose 的过去式是 chose，过去分词 chosen；choose to do 表选择做|neutral|You may choose three books from the shelf.|你可以从书架上选三本书。
+cup|noun|a cup of tea|一杯茶|cup 可数，a cup of 表一杯；也指奖杯，如 win a cup|neutral|She poured a cup of warm tea for the guest.|她给客人倒了一杯热茶。
+faint|adj|a faint sound|微弱的声音|faint 作形容词表微弱的或头晕的；作动词表晕倒，常用 faint from|neutral|We heard a faint sound from the garden.|我们听到花园里传来微弱的声音。
+flight|noun|a long flight|一次长途飞行|flight 可数，指航班或飞行；fly 是动词，注意拼写|neutral|The flight to the coast took about two hours.|飞往海边的航程约两小时。
+frequently|adv|frequently visit|经常访问|frequently 是副词，表“频繁地”，比 often 更正式；形容词是 frequent|formal|The old teacher frequently visits the school library.|那位老教师经常来学校图书馆。
+friendly|adj|be friendly to|对……友好|friendly 是形容词，后接 to；虽然以 ly 结尾但不是副词|neutral|The shopkeepers are friendly to visitors.|这里的店主对游客很友好。
+heat|noun|the heat of the sun|太阳的热|heat 不可数，指热量；作动词表加热；“热”的形容词是 hot|neutral|The heat of the sun dried the wet path.|太阳的热量晒干了湿漉漉的小路。
+honor|noun|in honor of|为向……致敬|honor 是美式拼写，英式写 honour；in honor of 表为纪念或致敬|formal|The school held a concert in honor of the old teacher.|学校为向那位老教师致敬举办了一场音乐会。
+hotel|noun|stay at a hotel|住酒店|hotel 可数，常与 at 连用；stay at a hotel 表住在酒店|neutral|We stayed at a small hotel near the station.|我们住在车站附近的一家小旅馆。
+importance|noun|the importance of|……的重要性|importance 不可数，形容词是 important；常用 attach importance to|formal|The talk stressed the importance of daily reading.|讲座强调了每日阅读的重要性。
+kiss|noun|a goodbye kiss|告别之吻|kiss 可数，作名词或动词均可；日常问候多用 greeting，不用 kiss|neutral|The mother gave her child a goodbye kiss.|母亲给了孩子一个告别之吻。
+patience|noun|lose patience|失去耐心|patience 不可数，形容词是 patient；常用 have patience with|neutral|Learning the violin takes patience and practice.|学小提琴需要耐心和练习。
+president|noun|the class president|班长|president 可数，指总统、主席或会长；班级里也可指班长|neutral|She was elected class president this term.|这学期她当选了班长。
+satisfaction|noun|with satisfaction|满意地|satisfaction 不可数，常与 with 连用；形容词是 satisfied，动词是 satisfy|formal|The teacher looked at our poster with satisfaction.|老师满意地看着我们的海报。
+stuff|noun|all sorts of stuff|各种各样的东西|stuff 是非正式不可数名词，日常口语常用；正式写作多用 things 或 material|informal|Please clear your stuff from the shared table.|请把你的东西从公用桌上收走。
+vain|adj|in vain|徒劳；白费|vain 是形容词，in vain 表徒劳；作形容词还可表“自负的”|formal|He waited in vain for the bus after midnight.|午夜后他白白等了半天公交。
+violet|noun|a field of violets|一片紫罗兰|violet 作名词指紫罗兰或紫色；作形容词表紫色的|neutral|A field of violet grew beside the old wall.|老墙边长着一片紫罗兰。
+wagon|noun|a wooden wagon|一辆木制四轮车|wagon 可数，指四轮马车或货车；与 carriage 区别在用途|neutral|The farmer loaded hay onto a wooden wagon.|农民把干草装上一辆木制四轮车。
+archive|noun|a digital archive|数字档案|archive 作名词表档案或档案馆；作动词表归档，不说 archive as adj|formal|The library keeps old newspapers in its archive.|图书馆把旧报纸保存在档案馆里。
+bare|adj|bare feet|光着脚|bare 是形容词，表赤裸的或光秃的；动词是 bare，表露出|neutral|The children ran across the cool grass in bare feet.|孩子们光着脚跑过清凉的草地。
+closely|adv|closely related|密切相关|closely 是副词，表仔细地或紧密地；close 作形容词表近的|neutral|The two subjects are closely related.|这两门学科密切相关。
+committee|noun|the school committee|学校委员会|committee 可数，作集合名词；英式英语中谓语可用单数或复数|formal|The school committee approved the new reading plan.|学校委员会批准了新的阅读计划。
+content|noun|the content of|……的内容|content 作名词表内容，常用 the content of；作形容词表满意的，后接 with|neutral|The teacher checked the content of our report.|老师检查了我们报告的内容。
+cool|adj|a cool breeze|凉爽的微风|cool 作形容词表凉爽或酷；作动词表使冷却，如 cool down|neutral|A cool breeze blew through the open window.|凉爽的微风从敞开的窗户吹进来。
+corn|noun|a field of corn|一片玉米地|corn 英式可指谷物，美式多指玉米，一般不可数|neutral|The farmer planted corn behind the barn.|农民在谷仓后面种了玉米。
+cow|noun|a dairy cow|一头奶牛|cow 可数，指母牛；beef 指牛肉，注意区分|neutral|A dairy cow stood quietly under the tree.|一头奶牛静静地站在树下。
+dull|adj|a dull afternoon|一个沉闷的下午|dull 是形容词，表枯燥的或钝的；副词是 dully，较少用|neutral|The rainy day made the classroom feel dull.|雨天让教室显得沉闷。
+fault|noun|at fault|有错|fault 可数，表错误或过错；be at fault 表有责任；find fault with 表挑剔|neutral|The report showed that neither driver was at fault.|报告显示两位司机都没有过错。
+fruit|noun|fresh fruit|新鲜水果|fruit 泛指水果时不可数，指不同种类时可数；不说 a fruit（除非指一种水果）|neutral|Fresh fruit is served after lunch every day.|每天午饭后都供应新鲜水果。
+instance|noun|for instance|例如|instance 可数，常用 for instance 表例如；比 for example 更书面|formal|Some birds, for instance ducks, swim well.|有些鸟，例如鸭子，很会游泳。
+laughter|noun|a burst of laughter|一阵笑声|laughter 不可数，动词是 laugh；a burst of laughter 表一阵笑声|neutral|A burst of laughter came from the playground.|操场传来一阵笑声。
+lieutenant|noun|a young lieutenant|一位年轻的中尉|lieutenant 可数，指中尉或副职；注意拼写和发音|formal|The story is about a young lieutenant in the old navy.|这个故事讲的是一位老海军里的年轻中尉。
+owner|noun|the owner of|……的主人|owner 可数，指所有者；动词是 own，名词是 ownership|neutral|The owner of the small shop feeds the street cats.|这家小店的店主喂养街上的猫。
+pick|verb|pick up|捡起；接人|pick 作动词表挑选或采摘；pick up 表捡起或接人；pick out 表挑出|neutral|Please pick up the papers on the floor.|请把地上的纸捡起来。
+progress|noun|make progress|取得进步|progress 不可数，常用 make progress；不说 make a progress|neutral|Daily reading helped her make progress in English.|每天阅读帮助她在英语上取得了进步。
+pull|verb|pull down|拆下；拉下|pull 表拉，push 表推；pull down 可表拆毁，pull out 表退出|neutral|The workers pulled down the unsafe wall by the road.|工人们拆掉了路边那堵危险的墙。
+section|noun|the first section|第一部分|section 可数，指部分或区域；也可指文章的节|neutral|The children's section is on the second floor.|儿童区在二楼。
+stage|noun|on the stage|在舞台上|stage 可数，指舞台或阶段；in the stage of 表在……阶段|neutral|The choir stood on the stage under a warm light.|合唱团站在温暖的灯光下，站在舞台上。
+taste|noun|a sweet taste|甜味|taste 作名词表味道或品味，常与 of 连用；作动词表品尝|neutral|The soup has a fresh taste of herbs.|这汤有新鲜香草的味道。
+treatment|noun|fair treatment|公平对待|treatment 可数或不可数，指治疗或对待；动词是 treat|formal|The old doctor gave him warm treatment for his cough.|老医生对他的咳嗽进行了温和的治疗。
+ancient|adj|an ancient wall|一堵古老的城墙|ancient 是形容词，表古代的；不说 an ancient of|neutral|Visitors were amazed at the ancient wall.|游客们惊叹于那堵古老的城墙。
+clock|noun|an old clock|一座旧钟|clock 可数，指钟表；o'clock 表整点，注意撇号|neutral|The old clock in the hall struck twelve.|大厅里的旧钟敲了十二下。
+coast|noun|along the coast|沿着海岸|coast 可数，常与 on 或 along 连用；coastal 是形容词|neutral|They cycled along the coast for two hours.|他们沿着海岸骑了两个小时车。
+comfortable|adj|a comfortable chair|一把舒适的椅子|comfortable 是形容词，表舒适的；comfort 是名词或动词|neutral|The reading corner has a comfortable chair by the window.|阅读角窗边有一把舒适的椅子。
+count|verb|count on|依靠|count 作动词表数数或计算；count on 表依靠；count up 表加起来|neutral|You can count on me for help.|你可以指望我帮忙。
+everywhere|adv|everywhere in|在……到处|everywhere 是副词，表“到处”，不接 of；作主语时谓语用单数|neutral|Small flowers grow everywhere in the valley.|山谷里到处长着小花。
+leader|noun|a group leader|小组长|leader 可数，指领导者或领队；动词是 lead，注意拼写|neutral|Each group chose a leader for the project.|每个小组为项目选了一位组长。
+marry|verb|marry sb|与某人结婚|marry 后直接接人，不说 marry with sb；be married to 表与某人结婚|neutral|She married a teacher from her hometown.|她嫁给了家乡的一位老师。
+merry|adj|a merry song|欢快的歌|merry 是形容词，表快乐的；Merry Christmas 是固定祝福语|neutral|The children sang a merry song at the party.|孩子们在聚会上唱了一首欢快的歌。
+permission|noun|ask for permission|请求许可|permission 不可数，动词是 permit；常用 ask for permission 或 with permission|formal|You need permission to use the garden after school.|放学后使用花园需要许可。
+pure|adj|pure water|纯净的水|pure 是形容词，表纯净的；副词是 purely，表“纯粹地”|neutral|The mountain village is known for its pure water.|这个山村以纯净的水闻名。
+seek|verb|seek help|寻求帮助|seek 较正式，过去式 sought，过去分词 sought；seek to do 表试图做|formal|The students seek help when the task is too hard.|任务太难时学生会寻求帮助。
+similar|adj|be similar to|与……相似|similar 是形容词，后接 to；不说 be similar with（表示相似时）|neutral|The two drawings look similar at first glance.|这两幅画乍一看很相似。
+sympathy|noun|with sympathy|同情地|sympathy 不可数，形容词是 sympathetic；常用 have sympathy for|formal|We felt great sympathy for the lost little bird.|我们对那只走失的小鸟深感同情。
+unable|adj|be unable to do|不能做|unable 是形容词，后接 to do；反义词是 able，名词是 ability|neutral|He was unable to attend the meeting because of illness.|他因病无法参加会议。
+yesterday|adv|yesterday afternoon|昨天下午|yesterday 作副词不加介词，不说 on yesterday；作名词常用 yesterday's|neutral|We visited the science museum yesterday afternoon.|我们昨天下午参观了科学博物馆。
+anger|noun|in anger|愤怒地|anger 不可数，形容词是 angry；in anger 表愤怒地|neutral|He spoke in anger and later apologized.|他愤怒地说了话，后来道了歉。
+aware|adj|be aware of|意识到|aware 是形容词，后接 of 或 that 从句；名词是 awareness|formal|She was aware of the rule before the test.|考试前她就知道这条规则。
+bore|verb|bore sb|使某人厌烦|bore 作动词表使厌烦；bore 也是 bear 的过去式；boring 修饰物，bored 修饰人|neutral|Long speeches may bore young children.|冗长的讲话可能让小孩子觉得无聊。
+clearly|adv|clearly see|清楚地看到|clearly 是副词，修饰动词或整个句子；形容词是 clear|neutral|The bell rang clearly across the empty playground.|铃声清晰地响彻空荡荡的操场。
+finger|noun|a finger of|一根手指|finger 可数，指手指；thumb 指拇指，通常不叫 finger|neutral|She pointed at the map with one finger.|她用一根手指指着地图。
+fort|noun|an old fort|一座旧堡垒|fort 可数，指堡垒；forty 是数词四十，注意拼写区别|neutral|The children visited an old fort by the sea.|孩子们参观了海边的一座旧堡垒。
+imagination|noun|a rich imagination|丰富的想象力|imagination 不可数或可数，形容词是 imaginative；动词是 imagine|formal|The story shows the writer's rich imagination.|这个故事展现了作者丰富的想象力。
+inch|noun|an inch of|一英寸|inch 可数，复数 inches；常用于长度，也可表“一点点”|neutral|The little plant grew an inch in a week.|这株小植物一周长了一英寸。
+material|noun|reading material|阅读材料|material 作名词表材料，可数或不可数；指布料时也可数|neutral|The teacher prepared reading material for every student.|老师为每个学生准备了阅读材料。
+powerful|adj|a powerful engine|强劲的发动机|powerful 是形容词，表强大的；名词是 power，副词是 powerfully|neutral|The small boat has a powerful engine.|这条小船有一台强劲的发动机。
+princess|noun|a young princess|一位年轻的公主|princess 可数，由 prince 加 ess 构成；注意双 s|neutral|The story is about a young princess who loves books.|这个故事讲的是一位爱读书的年轻公主。
+rear|noun|at the rear of|在……后部|rear 作名词表后部，常用 at the rear of；作动词表抚养，较正式|formal|There is a small garden at the rear of the house.|房子后部有一个小花园。
+row|noun|a row of|一排|row 可数，a row of 后接复数名词；作动词表划船，读音不同|neutral|A row of small shops lines the narrow street.|一排小商店排列在这条窄街上。
+sheep|noun|a flock of sheep|一群羊|sheep 单复数同形，不说 sheeps；a flock of sheep 表一群羊|neutral|A flock of sheep grazed on the hillside.|一群羊在山坡上吃草。
+smooth|adj|a smooth surface|光滑的表面|smooth 是形容词，表光滑或顺利；动词是 smooth，如 smooth out|neutral|The smooth stones were warm under our feet.|光滑的石头踩在脚下暖暖的。

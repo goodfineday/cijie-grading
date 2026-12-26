@@ -1,0 +1,65 @@
+furthermore|adv|furthermore, the results suggest|此外，结果表明|furthermore 是正式连接副词，后面常有逗号；不要与 further（更远地）混用，也不要在同一句再叠用 and。|academic|The plan is cheap; furthermore, the results suggest it is easy to repeat.|这个方案成本低；此外，结果表明它容易重复。
+whereas|conj|whereas the other group|而另一组|whereas 连接两个对比分句，不能像 however 那样单独作副词使用；注意前后结构对称。|academic|One group walked to school, whereas the other group took the bus.|一组步行上学，而另一组乘公交车。
+hence|adv|hence the difference|因此有这一差异|hence 是正式副词，常接名词短语或结果；不能像 because 那样引导原因从句。|academic|The soil here is drier; hence the difference in plant height.|这里的土壤更干，因此植物高度有差异。
+ambition|noun|a lifelong ambition|终生的志向|ambition 可数或不可数；表示“做某事的志向”常用 ambition to do，不用 ambition of doing 更常见。|neutral|Her lifelong ambition is to design bridges that survive earthquakes.|她终生的志向是设计能抗震的桥梁。
+contribution|noun|a valuable contribution|宝贵贡献|contribution 可数；表示“对……的贡献”用 contribution to，不用 contribution for。|academic|The new dataset is a valuable contribution to the class project.|这个新数据集是对班级项目的宝贵贡献。
+participate|verb|participate in the survey|参与调查|participate 是不及物动词，必须加 in；不能说 participate the survey。|academic|More than half of the students chose to participate in the survey.|超过一半的学生选择参与调查。
+demonstrate|verb|demonstrate the method|演示方法|demonstrate 表示“演示、证明”直接接宾语；表示“向某人演示”用 demonstrate something to someone。|academic|The teacher used a simple model to demonstrate the method.|老师用简单的模型演示了这种方法。
+illustrate|verb|illustrate the point|说明观点|illustrate 表示“举例说明、配图说明”直接接宾语；不要与 demonstrate（演示、证明）完全混用。|academic|A short story can illustrate the point better than a long rule.|一个短故事比一条长规则更能说明这个观点。
+evaluate|verb|evaluate the evidence|评估证据|evaluate 表示“评估”直接接宾语；表示“根据……评估”用 evaluate something against/by ...，不用 evaluate on。|academic|Readers should evaluate the evidence before they accept a claim.|读者在接受一个说法前应评估证据。
+interpret|verb|interpret the data|解读数据|interpret 表示“解释、口译”；表示“把 A 理解为 B”用 interpret A as B，不用 interpret A to B。|academic|Different groups may interpret the data in different ways.|不同小组可能以不同方式解读数据。
+analyze|verb|analyze the causes|分析原因|analyze 是及物动词，直接接宾语；英式拼写为 analyse；名词是 analysis，复数是 analyses。|academic|The report tries to analyze the causes of the delay.|这份报告试图分析延误的原因。
+establish|verb|establish a link|建立联系|establish 表示“建立、确立”直接接宾语；表示“成立于某年”用 be established in，不用 establish at。|academic|The study helped establish a link between green space and well-being.|这项研究帮助建立了绿地与幸福感之间的联系。
+identify|verb|identify the problem|找出问题|identify 表示“识别、找出”；表示“把 A 认定为 B”用 identify A as B，不用 identify A with B（后者常指“认同”）。|academic|The first step is to identify the problem clearly.|第一步是清楚地找出问题。
+emphasize|verb|emphasize the importance|强调重要性|emphasize 直接接宾语；表示“向某人强调”用 emphasize something to someone，不用 emphasize someone something；英式也作 emphasise。|academic|The coach continued to emphasize the importance of warm-up exercises.|教练不断强调热身运动的重要性。
+enable|verb|enable students to explore|使学生能够探索|enable 表示“使某人能做某事”用 enable someone to do，不用 enable someone doing；主语通常是事物或条件。|academic|A small grant can enable students to explore their own questions.|一笔小额资助能使学生探索自己的问题。
+enhance|verb|enhance the quality|提升质量|enhance 表示“提高、增强”直接接宾语，通常不用于人本身；注意不要与 enlarge（扩大）混用。|academic|Adding labels will enhance the quality of the chart.|加上标签会提升图表的质量。
+foster|verb|foster independent thinking|培养独立思考|foster 表示“培养、促进”直接接宾语；常用于能力、关系、氛围，不用于具体物品。|academic|Open discussions can foster independent thinking in young learners.|开放讨论能培养低龄学习者的独立思考。
+sustain|verb|sustain the effort|保持努力|sustain 表示“维持、支撑”直接接宾语；表示“持续做某事”常用 sustain an effort，不用 sustain to do。|formal|Small breaks help the team sustain the effort over a long day.|短暂休息帮助团队在漫长的一天中保持努力。
+adapt|verb|adapt to the new climate|适应新气候|adapt 表示“适应”用 adapt to；表示“改编某物”用 adapt something for/from，注意介词不同。|academic|Plants must adapt to the new climate or move to cooler places.|植物必须适应新气候，否则就得迁往更凉爽的地方。
+transform|verb|transform the old factory|改造旧工厂|transform 表示“使彻底改变”直接接宾语；表示“把 A 变成 B”用 transform A into B，不用 transform A to B。|formal|The city plans to transform the old factory into a public library.|这座城市计划把旧工厂改造成公共图书馆。
+acquire|verb|acquire new skills|习得新技能|acquire 表示“获得、习得”直接接宾语，较正式；表示“从……获得”用 acquire from，不用 acquire by（表示手段时可用 by）。|academic|Students acquire new skills through practice and feedback.|学生通过练习和反馈习得新技能。
+assess|verb|assess the risk|评估风险|assess 表示“评估”直接接宾语；表示“对……进行评估”不用 assess on；名词是 assessment。|academic|Before the trip, the leaders will assess the risk of heavy rain.|出发前，带队者会评估大雨的风险。
+assume|verb|assume the worst|作最坏假设|assume 表示“假定、承担”；表示“假定某事”可用 assume that ...，不用 assume something to be（除非正式结构）。|academic|Do not assume the worst before you check the facts.|查看事实之前不要作最坏假设。
+conclude|verb|conclude the report|总结报告|conclude 表示“得出结论、结束”；表示“从……推断”用 conclude from，不用 conclude by（表示方式时可用 by）。|academic|The writers conclude the report with three practical suggestions.|作者们以三条切实建议总结报告。
+consume|verb|consume less energy|消耗更少能源|consume 表示“消耗、消费”直接接宾语；修饰人时指“吃喝”，注意语境；名词是 consumption。|neutral|New lamps consume less energy than the old ones.|新灯比旧灯消耗更少能源。
+create|verb|create a safe space|创造安全空间|create 表示“创造”直接接宾语；表示“为……创造”用 create something for，不用 create to。|neutral|The students wanted to create a safe space for quiet reading.|学生们想创造一个安静阅读的安全空间。
+derive|verb|derive a conclusion|得出结论|derive 表示“从……得出/获得”用 derive A from B，不用 derive A by B（表示手段时例外）。|academic|We can derive a conclusion from these three observations.|我们可以从这三次观察中得出结论。
+emerge|verb|emerge from the water|从水中出现|emerge 是不及物动词，不用被动语态；表示“从……出现”用 emerge from，不用 emerge out of（口语可用）。|neutral|A small island began to emerge from the water at low tide.|退潮时，一座小岛开始从水中露出。
+pursue|verb|pursue a career|追求事业|pursue 表示“追求、从事”直接接宾语；表示“追求做某事”用 pursue a goal of doing，不用 pursue to do。|formal|She decided to pursue a career in environmental engineering.|她决定从事环境工程职业。
+reveal|verb|reveal the truth|揭示真相|reveal 表示“揭示”直接接宾语；表示“向某人透露”用 reveal something to someone，不用 reveal someone something。|formal|The old letters reveal the truth about the family's move.|这些旧信件揭示了这家人搬家的真相。
+survive|verb|survive the winter|熬过冬天|survive 表示“从……中幸存”直接接宾语，不用 survive from（表示来源时例外）；表示“靠……生存”用 survive on。|neutral|Few plants can survive the winter without protection.|没有保护，很少植物能熬过冬天。
+eventually|adv|eventually find a way|最终找到办法|eventually 表示“最终”，强调经过一段时间或努力；不要与 finally（最后，常用于列举）完全混用。|neutral|After several tries, the team eventually found a way to fix the pump.|试了几次后，团队最终找到了修泵的办法。
+consequently|adv|consequently, the road closed|因此道路封闭|consequently 是正式结果副词，后面常加逗号；不要与 consequentially 混淆，也不要在同一句重复 because。|formal|The snow did not stop; consequently, the road closed.|雪没有停，因此道路封闭了。
+previously|adv|previously unknown|此前未知的|previously 表示“以前、先前”，常与过去完成时或一般过去时连用；不要与 previous（形容词）混用。|formal|The notebook contained a previously unknown drawing of the bridge.|这本笔记里有一幅此前未知的桥梁素描。
+practically|adv|practically impossible|几乎不可能|practically 表示“几乎、实际上”时位置灵活；不要总理解为“实际地”，注意语境。|neutral|With no light and no map, the climb was practically impossible.|没有光也没有地图，攀登几乎不可能。
+seriously|adv|take the warning seriously|认真对待警告|seriously 表示“认真地、严重地”；take ... seriously 中 seriously 放宾语后，不说 take seriously the warning。|neutral|The crew learned to take the weather warning seriously.|船员们学会认真对待天气预警。
+extremely|adv|extremely careful|极其小心|extremely 修饰形容词或副词，不直接修饰动词；不说 extremely like，应说 like ... very much。|neutral|The glass samples are extremely fragile, so carry them carefully.|这些玻璃样本极其易碎，搬运时要小心。
+fortunately|adv|fortunately, no one was hurt|幸运的是没人受伤|fortunately 是句子副词，通常置于句首并用逗号隔开；不要与 fortunate（形容词）混用。|neutral|Fortunately, no one was hurt when the shelf fell.|幸运的是，架子倒下时没人受伤。
+sufficiently|adv|sufficiently clear|足够清楚|sufficiently 修饰形容词或副词表示“足够地”；表示“足够做某事”用 sufficiently ... to do，不用 sufficiently for doing 更常见。|formal|The instructions were sufficiently clear for the new volunteers.|说明对新志愿者来说足够清楚。
+accordingly|adv|adjust the plan accordingly|相应调整计划|accordingly 表示“相应地、因此”，常置于句末或句首；不要与 according to（根据）混用。|formal|The tide will rise at noon, so adjust the plan accordingly.|中午涨潮，因此相应调整计划。
+undoubtedly|adv|undoubtedly one of the best|无疑是最好的之一|undoubtedly 是正式副词，表示“无疑地”；不要与 undoubted（形容词）混用，注意语气强度。|formal|This is undoubtedly one of the best student projects this year.|这无疑是今年最好的学生项目之一。
+seemingly|adv|seemingly harmless|看似无害的|seemingly 表示“看似、表面上”，常暗示事实可能不同；不要与 seeming（形容词）混用。|formal|A seemingly harmless habit can waste a lot of water.|一个看似无害的习惯可能浪费大量水。
+necessarily|adv|not necessarily true|不一定正确|necessarily 常与 not 连用表示“不一定”，不表示“必须”；注意否定位置。|neutral|A cheap tool is not necessarily a poor tool.|便宜的工具不一定就是差工具。
+unfortunately|adv|unfortunately, the bus left|不幸的是公交车开走了|unfortunately 是句子副词，通常置于句首并用逗号隔开；表示“不幸的”是 unfortunate。|neutral|Unfortunately, the bus left two minutes before we arrived.|不幸的是，公交车在我们到达前两分钟开走了。
+considerably|adv|considerably faster|快得多|considerably 修饰比较级或形容词，表示“相当大地”；不要与 considerable（形容词）混用。|formal|The new pump is considerably faster than the old one.|新泵比旧泵快得多。
+regularly|adv|regularly check the seals|定期检查密封圈|regularly 表示“定期地、经常地”，修饰动词；表示“有规律的”是 regular。|neutral|Divers regularly check the seals on the old bridge.|潜水员定期检查老桥的密封处。
+comparatively|adv|comparatively cheap|相对便宜|comparatively 修饰形容词或副词表示“相对地”；不要与 comparative（形容词）混用。|formal|The train is comparatively cheap for such a long journey.|对这么长的旅程来说，火车相对便宜。
+deliberately|adv|deliberately avoid the question|故意回避问题|deliberately 表示“故意地、从容地”；表示“故意的”是 deliberate，注意语境可能含贬义。|formal|The speaker did not deliberately avoid the question.|演讲者并非故意回避问题。
+precisely|adv|precisely at noon|正好在中午|precisely 表示“精确地、恰好”；表示“精确的”是 precise，不要与 precision（名词）混用。|formal|The tide turned precisely at noon, as the table predicted.|潮水正好在中午转向，与潮汐表预测一致。
+commonly|adv|commonly found|常见|commonly 表示“通常、普遍地”；不要与 common（形容词）混用，注意位置多在动词前或分词前。|academic|This type of fern is commonly found near wet rocks.|这种蕨类常见于潮湿的岩石附近。
+literally|adv|literally thousands|确实成千上万|literally 表示“字面上、确实”，口语中也常被滥用为强调词；正式写作中慎用夸张义。|neutral|The lanterns filled the square—literally thousands of them.|灯笼布满广场——确实有成千上万盏。
+patiently|adv|wait patiently|耐心等待|patiently 修饰动词，表示“耐心地”；表示“有耐心的”是 patient，注意不要与 patience（名词）混用。|neutral|The younger children waited patiently for their turn.|较小的孩子耐心地等着轮到自己。
+positively|adv|positively affect the mood|积极影响情绪|positively 表示“积极地、正面地”；表示“积极的”是 positive，注意与肯定句中的 definitely 区分。|formal|A short walk can positively affect the mood of the whole class.|短暂散步能积极影响全班同学的情绪。
+politely|adv|politely decline|礼貌地拒绝|politely 表示“礼貌地”，修饰动词；表示“有礼貌的”是 polite，注意不要与 politely 拼错。|neutral|She politely declined the second cup of coffee.|她礼貌地拒绝了第二杯咖啡。
+strictly|adv|strictly follow the rules|严格遵守规则|strictly 表示“严格地”；strictly speaking 表示“严格来说”，是固定表达。|formal|All visitors must strictly follow the safety rules.|所有访客必须严格遵守安全规则。
+successfully|adv|successfully complete the test|成功完成测试|successfully 表示“成功地”，修饰动词；表示“成功的”是 successful，注意不要与 successfully 拼错。|formal|The team successfully completed the test before sunset.|团队在日落前成功完成了测试。
+mentally|adv|mentally prepare for the race|为比赛做心理准备|mentally 表示“在心理上、精神上”，修饰动词或形容词；注意与 physically 对比。|neutral|Runners should mentally prepare for the race before they start.|跑步者在出发前应做好心理准备。
+partially|adv|partially hidden by clouds|被云部分遮住|partially 表示“部分地”，强调不完全；不要与 partly（部分上）完全混用，但很多语境可互换。|neutral|The moon was partially hidden by clouds.|月亮被云部分遮住了。
+unusually|adv|unusually warm weather|异常温暖的天气|unusually 修饰形容词或副词表示“异常地”；表示“不寻常的”是 unusual，注意不要与 uncommonly 混用。|neutral|Unusually warm weather melted the ice on the pond early.|异常温暖的天气使池塘的冰提前融化。
+elsewhere|adv|look elsewhere|到别处找|elsewhere 表示“在别处、到别处”，本身已含地点意义，不加 to/at；不说 go to elsewhere。|neutral|If the shop is closed, we can look elsewhere.|如果商店关门了，我们可以到别处找。
+thoughtfully|adv|thoughtfully designed|设计周到|thoughtfully 表示“体贴地、深思熟虑地”；表示“体贴的”是 thoughtful，注意与 thoughtless 相对。|neutral|The reading corner was thoughtfully designed for young children.|这个阅读角为幼儿设计得很周到。
+comfortably|adv|comfortably fit|舒适地容纳|comfortably 表示“舒适地、宽裕地”；表示“舒适的”是 comfortable，注意不要与 comfort（名词）混用。|neutral|Five students can comfortably fit around the small table.|五个学生可以舒适地围坐在小桌旁。
+pleasantly|adv|pleasantly surprised|惊喜地|pleasantly 表示“令人愉快地”；pleasantly surprised 是固定搭配，表示“惊喜”，不是“礼貌地惊讶”。|neutral|We were pleasantly surprised by the warm welcome.|我们对热情的欢迎感到惊喜。
+unconsciously|adv|unconsciously copy the accent|无意识地模仿口音|unconsciously 表示“无意识地”；表示“失去知觉的”是 unconscious，注意语境与拼写。|formal|Young children often unconsciously copy the accent they hear.|幼儿常常无意识地模仿听到的口音。
+carelessly|adv|carelessly leave the tap on|粗心地让水龙头开着|carelessly 表示“粗心地、马虎地”；表示“粗心的”是 careless，注意与 carelessly 拼写。|neutral|Do not carelessly leave the tap on after washing.|洗完不要粗心地让水龙头开着。

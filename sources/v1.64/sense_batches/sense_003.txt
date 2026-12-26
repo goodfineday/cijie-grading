@@ -1,0 +1,200 @@
+interest.v143	He showed strong interest in how engines work.
+iron.v143	The old gate was made of iron.
+job.v143	For this job, you must check every label.
+join.v143	The two roads join near the station.
+joke.v143	His joke made the whole class laugh.
+journey.v143	The train made the long journey in five hours.
+judge.v143	Do not judge a book by its cover.
+jump.v143	Her jump cleared the bar easily.
+keep.v143	Please keep the window closed at night.
+kick.v143	He kicked the ball over the low wall.
+knock.v143	Someone knocked at the door during dinner.
+know.v143	I know the answer to the second question.
+label.v143	Read the label before you use the cleaner.
+labor.v143	The new machine saves hours of manual labor.
+lack.v143	The plants stopped growing because of a lack of light.
+land.v143	The pilot brought the plane down to land safely.
+law.v143	The science class learned a basic law of motion.
+lay.v143	The hens lay eggs in the straw.
+lead.v143	She took the lead in the final lap.
+learn.v143	We were sorry to learn that the trip was cancelled.
+leg.v143	The old table has a broken leg.
+lend.v143	Could you lend me your blue pen?
+length.v143	The class measured the length of the room.
+lesson.v143	The mistake taught him a useful lesson.
+let.v143	Please let me carry that heavy bag.
+letter.v143	I wrote a letter to my pen friend.
+level.v143	The lake is safe because the water level is low.
+lie.v143	Please lie down and rest for a few minutes.
+lift.v143	He lifted the box onto the top shelf.
+like.v143	I like to read before going to sleep.
+limit.v143	The new rule sets a limit on screen time.
+link.v143	The article explains the link between diet and sleep.
+list.v143	Please list three reasons for your choice.
+load.v143	The truck carried a heavy load of bricks.
+lock.v143	Remember to lock the door when you leave.
+look.v143	A second look helped her spot the mistake.
+lose.v143	The team did not lose a single match this season.
+lot.v143	A lot of people came to the school fair.
+major.v143	The report describes a major change in the weather.
+manage.v143	She managed to finish the task before lunch.
+mark.v143	The teacher put a small mark beside each answer.
+mass.v143	The science lesson explained what mass means.
+master.v143	It takes years to master a musical instrument.
+material.v143	This bag is made from recycled material.
+meal.v143	We shared a simple meal after the hike.
+nature.v143	A long walk helps him feel close to nature.
+account.v147.1	She opened a savings account at the local bank.
+account.v147.2	We must account for every missing book.
+act.v147.3	A kind act can brighten a stranger's day.
+adopt.v147.4	The school will adopt a new lunch routine.
+advance.v147.5	The team advanced to the next round of the contest.
+afford.v147.6	We cannot afford to waste this clean water.
+aim.v147.7	Our main aim is to finish the garden before June.
+aim.v147.8	The campaign aims to plant one hundred trees.
+apply.v147.9	You can apply for a library card at the desk.
+approach.v147.10	The bus began to approach the quiet village.
+approach.v147.11	Her gentle approach made the new pupil feel safe.
+arrange.v147.12	Let us arrange the chairs in a wide circle.
+assume.v147.13	Do not assume that every old map is exact.
+band.v147.14	A brass band played in the town square.
+base.v147.15	The lamp stands on a heavy wooden base.
+beat.v147.16	We could hear the drums beat across the lake.
+bend.v147.17	The path begins to bend beside the old oak.
+benefit.v147.18	One benefit of walking is better sleep.
+bill.v147.19	The waiter brought the bill after our meal.
+block.v147.20	A fallen branch may block the narrow road.
+board.v147.21	The notice is pinned to the board near the door.
+boil.v147.22	Let the water boil before you add the noodles.
+border.v147.23	Wild flowers grow along the border of the field.
+break.v147.24	Do not break the seal until you read the note.
+brief.v147.25	The teacher gave a brief talk about safety.
+bright.v147.26	The bright pupil solved the puzzle quickly.
+broad.v147.27	A broad river runs through the center of the city.
+burn.v147.28	The campfire will burn slowly through the night.
+burst.v147.29	The balloon may burst if you blow too hard.
+business.v147.30	The family business sells bread and tea.
+call.v147.31	Please call me when the train arrives.
+calm.v147.32	The sea looked calm before the storm.
+camp.v147.33	We set up camp beside the clear stream.
+capital.v147.34	The capital is known for its wide avenues.
+care.v147.35	Handle the old photographs with care.
+catch.v147.36	Run fast if you want to catch the last bus.
+cause.v147.37	Heavy rain can cause small rivers to rise.
+certain.v147.38	I am certain that I locked the door.
+chain.v147.39	The old gate hangs on a heavy iron chain.
+charge.v147.40	The hotel will charge a small fee for parking.
+charge.v147.41	The phone needs a full charge before the trip.
+chief.v147.42	The chief reason for the delay was the fog.
+choice.v147.43	You have a choice between two short books.
+claim.v147.44	The letter claims that the road will reopen soon.
+climb.v147.45	We plan to climb the hill before sunrise.
+cloud.v147.46	A dark cloud moved slowly over the valley.
+coast.v147.47	Several small boats rested along the coast.
+coat.v147.48	A thin coat of paint protected the wooden gate.
+collect.v147.49	The children collect leaves for the class display.
+combine.v147.50	The recipe combines sweet fruit with fresh cream.
+comfort.v147.51	A warm cup of tea brought her comfort.
+command.v147.52	The captain gave the command to lower the sail.
+common.v147.53	Dandelions are common along this quiet road.
+compare.v147.54	Let us compare the two maps before we choose.
+complete.v147.55	Please complete the survey before Friday.
+concern.v147.56	Clean air is a concern for every family.
+condition.v147.57	The old book is still in good condition.
+conduct.v147.58	The class will conduct a simple water test.
+confirm.v147.59	Please confirm your seat by email.
+connect.v147.60	A new path will connect the two villages.
+consider.v147.61	Please consider the cost before you decide.
+contain.v147.62	This box can contain all our art supplies.
+content.v147.63	The content of the report was clear and short.
+continue.v147.64	The rain will continue until late at night.
+control.v147.65	She learned to control the small puppet with strings.
+cook.v147.66	My father will cook noodles for dinner tonight.
+cool.v147.67	The cellar stays cool even in summer.
+cost.v147.68	The repair will cost less than a new bicycle.
+count.v147.69	Please count the chairs before the guests arrive.
+cover.v147.70	A white cloth will cover the table during dinner.
+crack.v147.71	A thin crack appeared in the old cup.
+crash.v147.72	The waves crash against the rocks at high tide.
+crowd.v147.73	A cheerful crowd gathered near the town hall.
+cure.v147.74	A good rest may cure a simple headache.
+curious.v147.75	The curious kitten peered into every box.
+current.v147.76	The river current is strong after heavy rain.
+damage.v147.77	Heavy wind may damage the young trees.
+dark.v147.78	The room grew dark as the sun went down.
+deal.v147.79	We need to deal with the leaking roof first.
+debate.v147.80	The class held a short debate about school uniforms.
+declare.v147.81	The mayor will declare the new park open.
+decline.v147.82	I must decline the invitation because I am ill.
+defeat.v147.83	The team learned more from defeat than from victory.
+defend.v147.84	The thick wall helped defend the town for centuries.
+define.v147.85	The teacher asked us to define the word clearly.
+degree.v147.86	The temperature fell by five degrees overnight.
+demand.v147.87	There is a growing demand for clean water.
+deny.v147.88	He chose to deny his part in the mistake.
+depend.v147.89	Young plants depend on sunlight and rain.
+describe.v147.90	Please describe the scene in three sentences.
+desert.v147.91	The hot sun made the hikers desert the open path.
+detail.v147.92	The painting shows every detail of the village market.
+develop.v147.93	Daily reading will develop a strong vocabulary.
+direct.v147.94	A kind guide will direct visitors to the garden.
+discover.v147.95	We discover new birds whenever we walk by the lake.
+distance.v147.96	The mountain looked blue in the distance.
+divide.v147.97	Please divide the cake into eight equal pieces.
+double.v147.98	The room has a double window facing the sea.
+doubt.v147.99	There is no doubt that the team worked hard.
+draft.v147.100	The first draft of the letter was too long.
+drag.v147.101	They had to drag the heavy box up the steps.
+drift.v147.102	The small boat began to drift toward the shore.
+drop.v147.103	Please do not drop the glass on the stone floor.
+due.v147.104	The report is due on Friday afternoon.
+earn.v147.105	The team worked hard to earn the respect of the town.
+ease.v147.106	The new stairs brought ease to the older visitors.
+edge.v147.107	A small flower grew on the edge of the path.
+effect.v147.108	The new lights had a calm effect on the square.
+effort.v147.109	Her effort to learn the poem impressed everyone.
+elect.v147.110	The club will elect a new secretary next week.
+employ.v147.111	The workshop will employ two local students this summer.
+empty.v147.112	The old hall stood empty after the festival.
+engage.v147.113	A good story can engage children for hours.
+enjoy.v147.114	We enjoy a quiet walk after Friday dinner.
+enter.v147.115	Please knock before you enter the teacher's office.
+equal.v147.116	The two rooms are equal in size and light.
+escape.v147.117	The steam began to escape from the old kettle.
+event.v147.118	The school fair is our biggest event of the year.
+evidence.v147.119	The footprints are evidence that a fox passed by.
+exact.v147.120	Give me the exact number of chairs needed.
+examine.v147.121	The doctor will examine your throat and ears.
+example.v147.122	Her careful work is an example to the whole class.
+exchange.v147.123	We can exchange books at the little cabinet.
+excuse.v147.124	A late bus is not a good excuse for missing the test.
+exercise.v147.125	Morning exercise helps us stay awake in class.
+exist.v147.126	Some old farms still exist along the valley.
+expect.v147.127	We expect the package to arrive on Monday.
+expert.v147.128	A local expert explained how the old clock works.
+explain.v147.129	Can you explain the last step again?
+express.v147.130	Writing poems helps her express her feelings.
+extend.v147.131	The school plans to extend the reading room.
+extra.v147.132	We brought extra water for the long hike.
+fail.v147.133	Do not fail to lock the door when you leave.
+familiar.v147.134	The song sounded familiar to everyone in the room.
+fault.v147.135	The broken window was not the boy's fault.
+favor.v147.136	Could you do me a favor and carry this bag?
+fear.v147.137	The dark forest filled the child with fear.
+feed.v147.138	We feed the birds in the garden every winter.
+figure.v147.139	A tall figure stood at the end of the bridge.
+finance.v147.140	The club keeps its finance records in a small book.
+firm.v147.141	The old table is firm enough for the machine.
+fit.v147.142	These boots fit my brother very well.
+flat.v147.143	A flat stone made a good table for the picnic.
+float.v147.144	A few leaves float slowly down the stream.
+flow.v147.145	The river flows quietly past the old mill.
+focus.v147.146	Please focus on the main idea of the passage.
+form.v147.147	The children form a line beside the gate.
+forward.v147.148	The little boat moved slowly forward.
+friendly.v147.149	The friendly librarian helped us find the right shelf.
+fund.v147.150	The school fund bought new books for the library.
+future.v147.151	We planted the trees for the future of the town.
+gain.v147.152	Reading widely will help you gain confidence.
+gather.v147.153	The family gathers in the kitchen every Sunday.
+general.v147.154	The general idea of the book is easy to follow.

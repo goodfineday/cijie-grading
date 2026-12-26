@@ -1,0 +1,71 @@
+distant|adj|in the distant hills|在远处的山里|distant 是形容词，表“遥远的”；distance 是名词，注意别混用|neutral|A small village sits in the distant hills.|一个小村庄坐落在远处的山里。
+fairly|adv|fairly easy|相当容易|fairly 表“相当”，语气比 quite 弱；也可表“公平地”|neutral|The first puzzle was fairly easy for the whole class.|第一道谜题对全班来说相当容易。
+fat|adj|a fat cat|一只胖猫|fat 作形容词表“胖的”，比较级 fatter 双写 t；作名词表脂肪|neutral|A fat cat slept on the warm windowsill.|一只胖猫在温暖的窗台上睡觉。
+fate|noun|accept one's fate|接受命运|fate 多作不可数名词，常与 by fate 连用；不要与 fate 的形容词 fatal 混用|formal|The old story is about a sailor who accepts his fate.|这个古老的故事讲的是一位接受命运的水手。
+greatly|adv|greatly improved|大大改善|greatly 是副词，修饰动词或分词，不修饰名词|formal|Her handwriting has greatly improved this term.|这学期她的书写大大进步了。
+handsome|adj|a handsome young man|英俊的年轻人|handsome 多修饰男性；修饰女性一般用 beautiful 或 pretty|neutral|A handsome young man opened the gate for us.|一位英俊的年轻人为我们开了门。
+harm|noun|do harm to|对……有害|harm 不可数，常用 do harm to 或 do no harm|neutral|Too much screen time can do harm to the eyes.|看屏幕太久会伤害眼睛。
+hearing|noun|in hearing|听得见|hearing 不可数，a good hearing 表听力好；也可表“听证会”|neutral|The teacher's voice was clear and within hearing.|老师的声音清楚，大家都听得见。
+loss|noun|the loss of|……的失去|loss 可数或不可数，常搭配 the loss of；动词是 lose，形容词是 lost|formal|The village was sad about the loss of its old tree.|村里人为失去那棵老树而难过。
+marriage|noun|a happy marriage|幸福的婚姻|marriage 可数或不可数，动词是 marry，注意拼写 double r|neutral|Her grandparents have had a happy marriage for fifty years.|她的祖父母已经幸福地结婚五十年了。
+meat|noun|fresh meat|新鲜的肉|meat 通常不可数，不说 a meat；表示不同种类的肉可作可数|neutral|The market sells fresh meat and vegetables every morning.|这个市场每天早上卖鲜肉和蔬菜。
+movement|noun|a slow movement|缓慢的动作|movement 可数或不可数，指移动或运动；动词是 move|neutral|The movement of the clouds warned us of a storm.|云层的移动预示着暴风雨要来。
+naturally|adv|naturally beautiful|天然美丽|naturally 是副词，表“自然地”或“天生地”；形容词是 natural|neutral|This area is naturally beautiful in every season.|这个地区四季都天然美丽。
+otherwise|adv|otherwise, ...|否则……|otherwise 是副词，常放在句首或句中表“否则”；也可表“在其他方面”|neutral|Finish your homework now, otherwise you will stay up late.|现在把作业做完，否则你会熬夜。
+passage|noun|a narrow passage|一条窄通道|passage 可数，指通道或文章段落；不要与 passenger（乘客）混用|neutral|A narrow passage leads from the garden to the street.|一条窄通道从花园通到街上。
+regard|verb|regard A as B|把A看作B|regard 常用 regard...as...；regard...to be... 很少用，考试和写作优先用 regard...as...|formal|We regard the old library as a treasure of the town.|我们把这座老图书馆视为镇上的珍宝。
+relief|noun|a sigh of relief|松了一口气|relief 不可数，常用 to one's relief 或 a sigh of relief；动词是 relieve|neutral|She gave a sigh of relief when the rain stopped.|雨停时她松了一口气。
+rope|noun|a thick rope|一根粗绳|rope 可数或不可数，指绳子；jump rope 表跳绳|neutral|The children tied the box with a thick rope.|孩子们用一根粗绳把箱子捆好。
+splendid|adj|a splendid view|壮丽的景色|splendid 是形容词，表“壮丽的”或“极好的”，口语中也可表“很棒”|formal|We enjoyed a splendid view from the top of the hill.|我们在山顶欣赏到壮丽的景色。
+sufficient|adj|sufficient time|足够的时间|sufficient 是形容词，表“足够的”，后接不可数或复数名词；enough 更口语|formal|We had sufficient time to finish the reading.|我们有足够的时间完成阅读。
+tent|noun|put up a tent|搭帐篷|tent 可数，搭帐篷用 put up 或 set up a tent，不用 make a tent|neutral|They put up a tent beside the lake before dark.|天黑前他们在湖边搭好了帐篷。
+actually|adv|actually, ...|实际上……|actually 是副词，表“实际上”，常用来纠正或补充；不用于修饰名词|neutral|Actually, the museum is closed on Mondays.|实际上，博物馆周一闭馆。
+awful|adj|an awful noise|可怕的噪音|awful 是形容词，表“糟糕的”；口语中很常用，别与 awesome（很棒的）混淆|informal|The traffic was awful after the heavy rain.|大雨过后交通糟透了。
+circle|noun|a circle of friends|一圈朋友|circle 可数，指圆圈或圈子；作动词表环绕|neutral|The children sat in a circle and shared their books.|孩子们围坐成一圈分享自己的书。
+color|noun|bright color|鲜艳的颜色|color 是美式拼写，英式写 colour；作动词表给……着色|neutral|The poster uses bright color to catch the eye.|这张海报用鲜艳的颜色吸引眼球。
+confidence|noun|with confidence|自信地|confidence 不可数，形容词是 confident；常用 have confidence in|neutral|She answered the question with confidence.|她自信地回答了问题。
+dust|noun|a cloud of dust|一团灰尘|dust 不可数，不说 a dust；作动词表掸去灰尘|neutral|A cloud of dust rose behind the old cart.|旧马车后面扬起一团灰尘。
+former|adj|a former teacher|以前的老师|former 作形容词表“以前的”，常置于名词前；former 也可表“前者”|formal|Our former headmaster still visits the library.|我们以前的校长还会来图书馆。
+grand|adj|a grand building|宏伟的建筑|grand 是形容词，表宏伟或盛大；较口语的“很棒”也可用 grand|neutral|The town built a grand hall for concerts.|镇上建了一座宏伟的音乐厅。
+hide|verb|hide behind|躲在……后面|hide 的过去式是 hid，过去分词 hidden；hide and seek 表捉迷藏|neutral|The rabbit tried to hide behind the bushes.|兔子想躲在灌木丛后面。
+loose|adj|a loose tooth|一颗松动的牙|loose 是形容词，表“松的”；lose 是动词“丢失”，注意拼写与发音不同|neutral|The little boy showed me his loose tooth.|小男孩给我看他那颗松动的牙。
+mental|adj|mental health|心理健康|mental 是形容词，表“精神的”或“脑力的”；不要与 metal（金属）混淆|formal|The school cares about both physical and mental health.|学校关心身体和心理健康。
+possession|noun|in possession of|拥有|possession 可数或不可数，短语 in possession of 表拥有；动词是 possess|formal|The library is in possession of an old map.|图书馆藏有一张古地图。
+servant|noun|a faithful servant|忠实的仆人|servant 可数，表仆人；public servant 表公务员|formal|The old story tells of a faithful servant.|这个古老的故事讲的是忠实的仆人。
+tale|noun|a fairy tale|童话故事|tale 可数，fairy tale 表童话；tell a tale 表讲故事|neutral|Grandma told us a tale about a clever fox.|奶奶给我们讲了一个聪明狐狸的故事。
+tender|adj|a tender heart|一颗温柔的心|tender 作形容词表温柔的或柔嫩的；作动词表正式提出|formal|She has a tender heart for lost animals.|她对走失的动物有一颗温柔的心。
+amount|noun|a large amount of|大量的|amount 常与不可数名词连用，a large amount of water；number 与可数名词连用|neutral|The garden needs a large amount of water in summer.|夏天花园需要大量的水。
+bridge|noun|a stone bridge|一座石桥|bridge 可数，常与 across 或 over 连用；作动词表架桥、弥合|neutral|A stone bridge crosses the narrow river.|一座石桥横跨这条窄河。
+college|noun|go to college|上大学|college 表上大学时一般不加冠词；表具体一所学院时可加 a|neutral|Her sister hopes to go to college next year.|她的姐姐希望明年上大学。
+conduct|verb|conduct an experiment|做实验|conduct 是较正式动词，常搭配 experiment, survey；作名词表行为|formal|The students conducted a small survey in the park.|学生们在公园里做了一项小调查。
+driven|adj|a driven student|有干劲的学生|driven 作形容词表“有驱动力的”，来自 drive 的过去分词；也用于 be driven to do|formal|She is a driven student who never gives up easily.|她是个有干劲的学生，从不轻易放弃。
+excited|adj|be excited about|对……感到兴奋|excited 修饰人，指“感到兴奋的”；exciting 修饰物，指“令人兴奋的”|neutral|The pupils are excited about the school trip.|小学生们对学校旅行感到兴奋。
+fool|noun|make a fool of|愚弄|fool 可数，指傻瓜；作动词表愚弄；foolish 是形容词|informal|Do not make a fool of yourself by cheating.|别作弊让自己出丑。
+gently|adv|gently touch|轻轻触摸|gently 是副词，修饰动词；形容词是 gentle|neutral|She gently closed the book and looked up.|她轻轻合上书，抬起头来。
+imagine|verb|imagine doing|想象做……|imagine 后接动名词，不接不定式；imagine sb doing sth 表想象某人做某事|neutral|Can you imagine living on a small island?|你能想象住在一个小岛上吗？
+martin|noun|a busy martin|一只忙碌的燕子|martin 指一种燕子；Martin 作男子名时首字母大写|neutral|A busy martin built its nest under the roof.|一只忙碌的燕子把窝筑在屋檐下。
+message|noun|leave a message|留个口信|message 可数，常搭配 leave a message 或 take a message；不用 say a message|neutral|Please leave a message if I am not at home.|如果我不在家，请留个口信。
+plate|noun|a clean plate|一只干净的盘子|plate 可数，指盘子或碟子；也可表车牌 plate number|neutral|She put the warm bread on a clean plate.|她把温热的面包放在一只干净的盘子里。
+possibly|adv|possibly true|可能是真的|possibly 是副词，表“可能地”，常与 can 或 may 连用；形容词是 possible|neutral|Could you possibly tell me the way to the station?|你能告诉我去年站的路吗？
+pray|verb|pray for|为……祈祷|pray 是动词，后接 for 表祈求；pray to sb 表向某人祈祷|neutral|The villagers prayed for rain during the long dry season.|旱季里村民们祈求下雨。
+quarter|noun|a quarter of|四分之一|quarter 可数，a quarter of 后接名词；一刻钟用 a quarter past/to|neutral|A quarter of the class chose the same book.|全班四分之一的人选了同一本书。
+upper|adj|the upper floor|楼上一层|upper 是形容词，常置于名词前；不要与 up 或 upon 混用|neutral|The reading room is on the upper floor of the library.|阅览室在图书馆的楼上。
+access|noun|access to|使用……的机会；通往……|access 不可数，后接介词 to，不说 access of；动词是 access|formal|Every student should have access to the online library.|每个学生都应该能用上在线图书馆。
+author|noun|a famous author|一位著名作家|author 可数，指作者；writer 更泛指写作者，两者都可|neutral|The author visited our school and signed books.|那位作者来到我们学校并签了书。
+canoe|noun|paddle a canoe|划独木舟|canoe 可数，指独木舟；划独木舟常用 paddle a canoe|neutral|They paddled a canoe across the quiet lake.|他们划着独木舟穿过平静的湖面。
+development|noun|economic development|经济发展|development 可数或不可数，动词是 develop；常与 of 连用|academic|The report describes the development of the village over ten years.|报告描述了这个村庄十年的发展。
+explain|verb|explain sth to sb|向某人解释某事|explain 后接 to sb，不说 explain sb sth；名词是 explanation|neutral|The teacher explained the rule to the class again.|老师又给全班解释了一遍这条规则。
+funny|adj|a funny story|一个有趣的故事|funny 是形容词，表滑稽或奇怪的；副词是 funnily，但很少用|neutral|He told us a funny story about his cat.|他给我们讲了一个关于他家猫的趣事。
+grandfather|noun|my grandfather|我的祖父|grandfather 可数，口语中常用 grandpa；指外祖父也可用 grandfather|neutral|My grandfather likes to tell us old stories.|我爷爷喜欢给我们讲老故事。
+honest|adj|an honest answer|诚实的回答|honest 是形容词，注意 h 不发音，冠词用 an honest；名词是 honesty|neutral|She gave an honest answer to the teacher's question.|她如实回答了老师的问题。
+lesson|noun|a useful lesson|有益的一课|lesson 可数，指课或教训；说“上课”常用 have a lesson|neutral|The mistake taught us a useful lesson.|这个错误给我们上了有益的一课。
+nervous|adj|be nervous about|对……紧张|nervous 修饰人，后接 about；nervous 也可表“神经的”，较正式|neutral|Many students feel nervous about the final test.|许多学生对期末考试感到紧张。
+noble|adj|a noble idea|高尚的想法|noble 是形容词，表高尚或贵族的；名词是 nobility|formal|Helping others without reward is a noble idea.|不求回报地帮助他人是高尚的想法。
+parent|noun|a single parent|单亲家长|parent 可数，指父亲或母亲；表示“父母双方”用 parents|neutral|A single parent may find it hard to attend night classes.|单亲家长可能很难参加夜校。
+pity|noun|what a pity|真可惜|pity 表“可惜”时常用 What a pity!；表“同情”不可数，常用 have pity on|neutral|What a pity that the trip was canceled!|旅行取消了，真可惜！
+private|adj|a private garden|私人花园|private 是形容词，表“私人的”，反义词 public；副词 privately|neutral|The school has a private garden for reading.|学校有一个供阅读的私家花园。
+sail|noun|set sail|启航|sail 作名词表帆或航行，set sail 表启航；作动词表航行|neutral|The boat set sail at sunrise.|小船在日出时启航。
+useful|adj|useful for doing|对做……有用|useful 是形容词，常用 be useful for/to；名词是 use，动词是 use|neutral|A small notebook is useful for taking notes.|小笔记本记笔记很有用。
+advantage|noun|take advantage of|利用|advantage 可数，常搭配 take advantage of；反义词是 disadvantage|neutral|We should take advantage of the sunny morning to read outside.|我们应该利用晴朗的早晨到外面读书。
+advice|noun|a piece of advice|一条建议|advice 不可数，不说 an advice；动词是 advise，形容词是 advisable|neutral|The librarian gave me a piece of advice about choosing books.|图书管理员给了我一条选书的建议。
+anyway|adv|anyway, ...|无论如何……|anyway 是副词，常放在句首或句末表“不管怎样”；不修饰名词|informal|It was raining; anyway, we still went to the library.|当时在下雨；不管怎样，我们还是去了图书馆。

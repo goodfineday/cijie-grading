@@ -1,0 +1,200 @@
+phrase.0070	The guest will show up at noon.
+phrase.0071	Switch on the light when you enter.
+phrase.0072	The plane will take off at nine.
+phrase.0073	Many students take part in the sports day.
+phrase.0074	The concert will take place in the hall.
+phrase.0075	You can try on the new shoes.
+phrase.0076	Please turn down the radio a little.
+phrase.0077	Turn up the volume so everyone can hear.
+phrase.0078	We can work out the answer together.
+phrase.0079	Please wrap up the gift in blue paper.
+phrase.0080	Do not stay up late before a test.
+phrase.0081	We read a lot of books in summer.
+phrase.0082	A number of parents came to the show.
+phrase.0083	According to the map, the lake is near.
+phrase.0084	The bakery is across from the post office.
+phrase.0085	After all, practice makes the work easier.
+phrase.0086	She practiced the song again and again.
+phrase.0087	The runner stayed ahead of the others.
+phrase.0088	Leaves lay all over the playground.
+phrase.0089	All right, we can meet at four.
+phrase.0090	She brought her brother along with her.
+phrase.0091	Call me as soon as you arrive.
+phrase.0092	He walked to school as usual.
+phrase.0093	Drink at least two cups of water.
+phrase.0094	Please come here at once.
+phrase.0095	At present, the library is being repaired.
+phrase.0096	Keep the medicine away from the fire.
+phrase.0097	The dog ran back and forth along the fence.
+phrase.0098	The game stopped because of the rain.
+phrase.0099	Before long, the sun came out again.
+phrase.0100	We found the little shop by accident.
+phrase.0101	By the way, your book is on the desk.
+phrase.0102	Our school is close to the park.
+phrase.0103	The seeds grew day by day.
+phrase.0104	The village is far from the busy city.
+phrase.0105	First of all, read the question carefully.
+phrase.0106	Many birds, for example ducks, swim well.
+phrase.0107	Children can enter the museum for free.
+phrase.0108	We hear the bell from time to time.
+phrase.0109	In addition, the room has a big window.
+phrase.0110	Take a raincoat in case it rains.
+phrase.0111	The two friends have much in common.
+phrase.0112	In fact, the test was not hard.
+phrase.0113	In general, birds sing in the morning.
+phrase.0114	She got up early in order to catch the bus.
+phrase.0115	He used a pencil in place of a pen.
+phrase.0116	The class sang in public at the festival.
+phrase.0117	She helped me, and I gave her a book in return.
+phrase.0118	In short, the plan is simple and safe.
+phrase.0119	We arrived in time for the first class.
+phrase.0120	The little boat was in trouble in the storm.
+phrase.0121	Let's walk instead of taking the bus.
+phrase.0122	She just now finished her drawing.
+phrase.0123	Little by little, the sky turned pink.
+phrase.0124	More and more students join the reading club.
+phrase.0125	The shop is no longer open at night.
+phrase.0126	No wonder you are tired after the long walk.
+phrase.0127	Of course you can borrow my pen.
+phrase.0128	On average, we read two books a month.
+phrase.0129	We go to school on foot.
+phrase.0130	The train arrived on time.
+phrase.0131	Try once again and you will get it.
+phrase.0132	We eat noodles once in a while.
+phrase.0133	The classmates help one another.
+phrase.0134	The cat jumped out of the box.
+phrase.0135	She read the poem over and over.
+phrase.0136	Please answer right away if you can.
+phrase.0137	So far, we have collected ten stamps.
+phrase.0138	Sooner or later, the truth will come out.
+phrase.0139	Fruits such as apples and pears grow here.
+phrase.0140	Thanks to your help, we finished early.
+phrase.0141	The kite moved up and down in the wind.
+phrase.0142	I used to walk to school with my brother.
+phrase.0143	I will help you with pleasure.
+phrase.0144	Without doubt, she is the best singer here.
+phrase.0145	The class will work on a new project.
+phrase.0146	I agree with your idea.
+phrase.0147	We arrive at the station at nine.
+phrase.0148	Let's begin with a short warm-up song.
+phrase.0149	You should believe in your own ability.
+phrase.0150	These books belong to the school library.
+phrase.0151	We care about the plants in our garden.
+phrase.0152	Please check in at the front desk.
+phrase.0153	We compare this picture with the first one.
+phrase.0154	Please concentrate on your reading.
+phrase.0155	The bridge can connect the island with the town.
+phrase.0156	You can count on me for help.
+phrase.0157	Many children dream of flying a plane.
+phrase.0158	Fill out this form and bring it back.
+phrase.0159	Please get in touch with the teacher if you need help.
+phrase.0160	We should get rid of the old boxes.
+phrase.0161	Let's go over the notes before the quiz.
+phrase.0162	The teacher will hand out the test papers.
+phrase.0163	I hope to hear from you soon.
+phrase.0164	Hold up the picture so everyone can see.
+phrase.0165	Please keep away from the deep water.
+phrase.0166	Keep in mind that the shop closes at six.
+phrase.0167	Do not laugh at someone's mistake.
+phrase.0168	This path can lead to the lake.
+phrase.0169	Let's look around the museum first.
+phrase.0170	Younger students look up to their good helpers.
+phrase.0171	She wants to make friends with the new student.
+phrase.0172	After the break, we move on to the next lesson.
+phrase.0173	We pay for the tickets at the gate.
+phrase.0174	The class will prepare for the sports day.
+phrase.0175	Farmers rely on rain and sun.
+phrase.0176	I run into my old teacher at the market.
+phrase.0177	We set out for the hills at dawn.
+phrase.0178	The new book will take up little space.
+phrase.0179	Can you think of another example?
+phrase.0180	The little seed can turn into a tall plant.
+phrase.0181	Can you account for the missing pages in the report?
+phrase.0182	The whole class seemed to break into laughter at the same moment.
+phrase.0183	The new bridge will bring about shorter trips for farmers.
+phrase.0184	She learned the poem by heart before the festival.
+phrase.0185	Walk faster so we can catch up with the others.
+phrase.0186	Our group hopes to come up with a clever name for the garden.
+phrase.0187	The storm cut off the power for several hours.
+phrase.0188	We can do without sugar in this recipe.
+phrase.0189	He does not want to fall behind in the reading challenge.
+phrase.0190	It took her a week to get over the bad cold.
+phrase.0191	We need to go through the list before we print it.
+phrase.0192	Extra practice can make up for the missed lessons.
+phrase.0193	The family likes to pass down songs from one generation to the next.
+phrase.0194	Please set aside ten minutes to check your answers.
+phrase.0195	The vice captain will take over while she is away.
+phrase.0196	The librarian will look into the missing book report.
+phrase.0197	We set off at dawn to reach the top before noon.
+phrase.0198	He would not give in, even after three failed tries.
+phrase.0199	Do not leave out the last question on the page.
+phrase.0200	The old songs still live on in the village.
+phrase.0201	Please bring back the books before Monday.
+phrase.0202	A little rain helped bring down the dust.
+phrase.0203	The school will bring in new bikes for the safety class.
+phrase.0204	The teacher brought out a map of the river.
+phrase.0205	I will call back after dinner.
+phrase.0206	The long journey calls for a good night's sleep.
+phrase.0207	The family called in a mechanic to fix the pump.
+phrase.0208	The teacher called on the shy pupil by name.
+phrase.0209	She cares for the plants while her neighbour is away.
+phrase.0210	The river can carry away small branches in a storm.
+phrase.0211	The team carried through the plan despite the cold.
+phrase.0212	The old basket began to come apart at the edge.
+phrase.0213	The temperature came down after sunset.
+phrase.0214	The label came off in the warm water.
+phrase.0215	Could you come over and help with the table?
+phrase.0216	The wind came round from the north before noon.
+phrase.0217	The small hospital came through the storm without damage.
+phrase.0218	The bill came to twenty pounds.
+phrase.0219	The farm cut back on water use during the drought.
+phrase.0220	Please do not cut in while someone is speaking.
+phrase.0221	The children cut out paper stars for the window.
+phrase.0222	Cut up the apples before adding them to the bowl.
+phrase.0223	The noise from the street died down after midnight.
+phrase.0224	The town will do away with the old paper form.
+phrase.0225	They plan to do up the old shed this summer.
+phrase.0226	The cat drew back when the door swung open.
+phrase.0227	The speaker drew on her own school memories.
+phrase.0228	The dog barked loudly to drive off the fox.
+phrase.0229	I will drop off your umbrella on my way home.
+phrase.0230	Two players had to drop out because of illness.
+phrase.0231	The cheap box fell apart in the rain.
+phrase.0232	A large branch fell down during the storm.
+phrase.0233	Do not fall for a story that has no evidence.
+phrase.0234	The two friends fell out over a small game.
+phrase.0235	I feel like walking along the river today.
+phrase.0236	Please fill up the bottle before we leave.
+phrase.0237	The guide got the safety rule across with a simple drawing.
+phrase.0238	The small bird got away before the cat reached it.
+phrase.0239	Get down from the wall before it starts to rain.
+phrase.0240	The bus got into the station ten minutes late.
+phrase.0241	We got out of the car to check the map.
+phrase.0242	She got through the final test with a high score.
+phrase.0243	The family gave away old books to the school.
+phrase.0244	Please give back the key when you finish.
+phrase.0245	The wet leaves gave off a strong, earthy smell.
+phrase.0246	Volunteers gave out water at the finish line.
+phrase.0247	Go ahead and read your answer aloud.
+phrase.0248	The headache went away after a short sleep.
+phrase.0249	We had to go back for the forgotten key.
+phrase.0250	We should go by the safety rules on the boat.
+phrase.0251	The sun went down behind the hill.
+phrase.0252	The alarm went off during the cooking lesson.
+phrase.0253	The lights went out for a few seconds.
+phrase.0254	Prices went up after the dry season.
+phrase.0255	The tiny club grew into a large group of volunteers.
+phrase.0256	The children quickly grow out of their winter coats.
+phrase.0257	The teacher handed back the tests on Friday.
+phrase.0258	The family handed down a small wooden clock.
+phrase.0259	The guide handed over the tickets at the gate.
+phrase.0260	Please hang up the coat behind the door.
+phrase.0261	A fallen branch held back the water for an hour.
+phrase.0262	Hold down the paper while the wind blows.
+phrase.0263	Please hold onto the rail as you climb.
+phrase.0264	Please keep off the new grass.
+phrase.0265	The sign tells visitors to keep out of the workshop.
+phrase.0266	Try to keep to the marked path in the forest.
+phrase.0267	I promised to come and I will not let you down.
+phrase.0268	Please open the window and let in some fresh air.
+phrase.0269	The farmer let out the chickens at dawn.

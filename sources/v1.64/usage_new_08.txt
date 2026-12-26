@@ -1,0 +1,78 @@
+obtain|verb|obtain permission|获得许可|obtain 是动词，表获得，较正式；日常口语常用 get|formal|You must obtain permission before entering the old hall.|进入旧礼堂前你必须获得许可。
+pause|noun|a short pause|短暂的停顿|pause 作名词表暂停；作动词表暂停，常用 pause for a moment|neutral|After a short pause, the speaker went on.|短暂停顿后，演讲者继续讲下去。
+shelter|verb|shelter from|躲避|shelter 作动词常与 from 连用，表躲避；作名词表避难处|neutral|The travellers sheltered from the rain under a stone bridge.|旅行者在石桥下躲雨。
+slip|verb|slip on|在……上滑倒|slip 是动词，表滑倒或滑落；过去式 slipped，双写 p；名词是 slippage|neutral|Be careful not to slip on the wet steps.|小心别在湿台阶上滑倒。
+swiftly|adv|move swiftly|迅速移动|swiftly 是副词，表迅速地；形容词是 swift|neutral|The small boat moved swiftly down the river.|小船顺流迅速而下。
+team|noun|a team of|一队……|team 可数，指团队或队；作动词表合作，常用 team up with|neutral|A team of students cleaned the riverside path.|一队学生清理了河边的小路。
+wake|verb|wake up|醒来；唤醒|wake 是动词，表醒来或唤醒；过去式 woke 或 waked，过去分词 woken 或 waked|neutral|I usually wake up at half past six.|我通常六点半醒来。
+wicked|adj|a wicked plan|一个邪恶的计划|wicked 是形容词，表邪恶的或淘气的；名词是 wickedness|neutral|The story is about a wicked plan to steal the treasure.|这个故事讲的是一场偷宝藏的邪恶计划。
+wisdom|noun|the wisdom of|……的智慧|wisdom 不可数，形容词是 wise；注意拼写，去掉 e 加 dom|formal|The old farmer is respected for his wisdom.|那位老农因智慧而受人尊敬。
+worthy|adj|be worthy of|值得|worthy 是形容词，后接 of；常用 be worthy of praise|formal|The little act of kindness is worthy of praise.|这一小小的善举值得称赞。
+absence|noun|in the absence of|在……不在时|absence 不可数，形容词是 absent；反义是 presence|formal|In the absence of the teacher, the monitor kept order.|老师不在时，班长维持了秩序。
+anxiety|noun|with anxiety|焦虑地|anxiety 不可数或可数，形容词是 anxious，副词是 anxiously|formal|She waited for the exam results with anxiety.|她焦虑地等待考试成绩。
+brush|verb|brush teeth|刷牙|brush 作动词表刷；作名词表刷子，a brush 指一把刷子|neutral|Remember to brush your teeth twice a day.|记得每天刷两次牙。
+card|noun|a birthday card|一张生日贺卡|card 可数，指卡片、纸牌；注意与 cart（小车）区分|neutral|She made a birthday card for her friend.|她为朋友做了一张生日贺卡。
+claim|verb|claim to do|声称做|claim 是动词，表声称或索取；claim to do 表声称做到；名词是 claim|formal|He claimed to have seen the old cave.|他声称见过那个古老的洞穴。
+council|noun|the school council|校务委员会|council 可数，指委员会或议会；注意与 cancel（取消）区分|formal|The city council approved the new reading room.|市议会批准了新的阅览室。
+dirty|adj|dirty hands|脏手|dirty 是形容词，表脏的；动词是 dirt，名词是 dirt|neutral|Wash your dirty hands before you eat.|吃饭前洗洗你的脏手。
+discovery|noun|a new discovery|一项新发现|discovery 可数，动词是 discover；复数 discoveries，把 y 变 i 加 es|neutral|The old map led to an important discovery.|这张古地图引出了一项重要发现。
+earnest|adj|an earnest student|一个认真的学生|earnest 是形容词，表认真的或诚挚的；副词是 earnestly|formal|The earnest student asked a thoughtful question.|那个认真的学生问了一个有深度的问题。
+haste|noun|in haste|匆忙地|haste 不可数，指匆忙；动词是 hasten；in haste 表匆忙地|formal|He packed his bag in haste and left.|他匆忙收拾好包就离开了。
+household|noun|a large household|一个大家庭|household 可数，指家庭或一家人；作形容词表家用的|neutral|The whole household gathered for the spring dinner.|全家人都聚在一起吃春宴。
+mention|verb|mention the plan|提到那个计划|mention 是动词，表提到；mention sth to sb；名词是 mention|neutral|Did she mention the plan at the meeting?|她在会上提到那个计划了吗？
+mud|noun|thick mud|厚厚的泥|mud 不可数，指泥；形容词是 muddy|neutral|The heavy rain turned the path into thick mud.|大雨把小路变成了厚厚的泥。
+necessity|noun|a basic necessity|基本必需品|necessity 可数或不可数，形容词是 necessary；复数 necessities|formal|Clean water is a basic necessity of life.|干净的水是生活的基本必需品。
+pine|noun|a tall pine|一棵高大的松树|pine 可数，指松树；作动词表渴望，常用 pine for|neutral|A tall pine stands beside the old house.|一棵高大的松树立在老屋旁。
+seed|noun|a small seed|一粒小种子|seed 可数，指种子；作动词表播种；注意与 need 区分|neutral|The child planted a small seed in a cup.|孩子在一只杯子里种下一粒小种子。
+spare|adj|spare time|空闲时间|spare 作形容词表空闲的或备用的；作动词表抽出或饶恕|neutral|She spends her spare time reading old poems.|她把空闲时间用来读古诗。
+steel|noun|a bridge of steel|一座钢桥|steel 不可数，指钢；注意与 steal（偷）区分|neutral|The factory makes steel for bridges and trains.|这家工厂生产用于桥梁和火车的钢材。
+string|noun|a piece of string|一段细绳|string 可数或不可数，指细绳；a string of 表一串|neutral|She tied the parcel with a piece of string.|她用一段细绳捆好包裹。
+wave|noun|a huge wave|一个巨浪|wave 作名词表波浪或挥手；作动词表挥手或波动|neutral|A huge wave hit the side of the boat.|一个巨浪打在船舷上。
+wheel|noun|a wooden wheel|一只木轮|wheel 可数，指轮子；作动词表转动或推动，常用 wheelbarrow|neutral|The old cart had a wooden wheel.|那辆旧车有一只木轮。
+wolf|noun|a grey wolf|一只灰狼|wolf 可数，复数 wolves，把 f 变 v 加 es；注意同类的 leaf, life|neutral|A grey wolf watched the sheep from the hill.|一只灰狼在山坡上盯着羊群。
+astonishment|noun|in astonishment|惊讶地|astonishment 不可数，动词是 astonish，形容词是 astonished；to one's astonishment 表令某人惊讶的是|formal|She looked at the old letter in astonishment.|她惊讶地看着那封旧信。
+bath|noun|take a bath|洗澡|bath 可数，指洗澡或浴缸；动词是 bathe，形容词是 bathed|neutral|He likes to take a bath after football practice.|他喜欢在足球训练后洗个澡。
+becoming|adj|a becoming smile|得体的微笑|becoming 作形容词表得体的或合适的；要与动词 become 的现在分词区分|formal|She answered with a becoming smile.|她报以得体的微笑。
+brilliant|adj|a brilliant idea|一个绝妙的主意|brilliant 是形容词，表极好的或聪颖的；副词是 brilliantly|neutral|What a brilliant idea for the science fair!|科学展的这个主意真棒！
+continue|verb|continue doing|继续做|continue 后可接 doing 或 to do，意思基本相同；注意拼写|neutral|The children continued reading after lunch.|午饭后孩子们继续阅读。
+custom|noun|a local custom|当地习俗|custom 可数，指习俗；作“定制”时是形容词 custom-made；名词是 customer（顾客）|neutral|It is a local custom to eat dumplings at the festival.|节日吃饺子是当地习俗。
+deer|noun|a young deer|一只小鹿|deer 可数，单复同形，复数仍是 deer；不说 deers|neutral|A young deer stood quietly at the edge of the wood.|一只小鹿静静地站在树林边。
+driving|noun|a driving lesson|一节驾驶课|driving 作名词表驾驶或行车；driving licence 表驾照|neutral|My uncle teaches driving at the local school.|我叔叔在本地学校教驾驶。
+faithful|adj|be faithful to|忠于|faithful 是形容词，表忠诚的；名词是 faith；副词是 faithfully|formal|The old dog stayed faithful to its master.|那只老狗对主人十分忠诚。
+feed|verb|feed the birds|喂鸟|feed 是动词，表喂养；过去式和过去分词是 fed；注意与 feel 区分|neutral|The students feed the birds in the park in winter.|冬天学生们在公园里喂鸟。
+innocent|adj|an innocent child|一个无辜的孩子|innocent 是形容词，表无辜的或天真的；名词是 innocence|neutral|The law protects an innocent person.|法律保护无辜的人。
+judgment|noun|make a judgment|作出判断|judgment 是名词，动词是 judge；英式也写 judgement；make a judgment 表作判断|formal|Good readers make a careful judgment about a text.|好的读者会对文本作出审慎的判断。
+mate|noun|a school mate|一名同学|mate 可数，指伙伴或配偶；英式口语 friend 可说 mate|informal|He met an old school mate at the book fair.|他在书展上遇到一位老同学。
+medicine|noun|take medicine|吃药|medicine 不可数时表药；作“医学”时也不可数；形容词是 medical|neutral|The doctor told him to take the medicine after meals.|医生让他饭后服药。
+noon|noun|at noon|在中午|noon 不可数，常与 at 连用；中午12点用 at noon 或 at 12 o'clock|neutral|The bell rings at noon every day.|每天中午响铃。
+portion|noun|a portion of|一份……|portion 可数，指部分或份；常用 a portion of food|formal|She saved a portion of the rice for dinner.|她留了一份米饭作晚饭。
+raise|verb|raise money|筹钱|raise 是动词，表举起或筹集；作名词时多为美式，表加薪；注意与 rise 区分|neutral|The class raised money to buy books for the village school.|全班筹钱为村校买书。
+remarkable|adj|a remarkable story|一个非凡的故事|remarkable 是形容词，表非凡的；副词是 remarkably|formal|The old town has a remarkable history.|这座古镇有着非凡的历史。
+safely|adv|arrive safely|安全到达|safely 是副词，表安全地；形容词是 safe，名词是 safety|neutral|The children arrived home safely before the storm.|孩子们在暴风雨前安全到家。
+science|noun|science class|科学课|science 不可数，指科学；形容词是 scientific；注意与 since 区分|neutral|Science class is on Tuesday afternoon.|科学课在周二下午。
+shed|verb|shed leaves|落叶|shed 作动词表流出或脱落，过去式仍是 shed；作名词表棚子|formal|These trees shed their leaves in late autumn.|这些树在深秋落叶。
+suggestion|noun|make a suggestion|提建议|suggestion 可数，动词是 suggest；suggest doing，不说 suggest sb to do|neutral|May I make a suggestion about the reading list?|我能对阅读书单提个建议吗？
+sum|noun|a sum of money|一笔钱|sum 可数，指总和或金额；in sum 表总之；动词是 summarize|formal|The school spent a large sum on new books.|学校花了一大笔钱买新书。
+treasure|noun|a hidden treasure|一份隐藏的宝藏|treasure 可数或不可数，指宝藏或珍宝；作动词表珍视|neutral|The story tells of a hidden treasure in the cave.|这个故事讲述了洞穴里的一份隐藏宝藏。
+trick|noun|play a trick on|捉弄|trick 可数，指把戏或诡计；play a trick on sb 表捉弄某人；作动词表欺骗|neutral|Do not play a trick on your new classmate.|不要捉弄你的新同学。
+understanding|noun|a deeper understanding|更深的理解|understanding 可数或不可数，动词是 understand；作形容词表“善解人意的”，也可表示“理解”|formal|Reading widely leads to a deeper understanding of life.|广泛阅读能让人对生活有更深的理解。
+unhappy|adj|an unhappy ending|一个不幸的结局|unhappy 是形容词，表不快乐的；前缀 un- 表否定；反义 happy|neutral|The story has an unhappy ending, so I cried.|这个故事结局不幸，所以我把哭了。
+alike|adj|look alike|看起来相像|alike 是形容词，一般只作表语，不作定语；不说 an alike pair|neutral|The twin brothers look alike but think differently.|这对双胞胎兄弟长得像，但想法不同。
+bar|noun|a bar of chocolate|一块巧克力|bar 可数，指条、棒或酒吧；a bar of 表一条或一块；作动词表阻挡|neutral|She bought a bar of chocolate for her sister.|她给妹妹买了一块巧克力。
+check|verb|check the answer|检查答案|check 是动词，表检查或核对；作名词在英式表支票，即 checks|neutral|Please check your answers before you hand in the paper.|交卷前请检查答案。
+cheek|noun|a rosy cheek|红润的脸颊|cheek 可数，指脸颊；注意与 chick（小鸡）区分|neutral|The cold wind made her cheek rosy.|冷风把她的脸颊吹得红润。
+conclusion|noun|in conclusion|总之；最后|conclusion 可数，动词是 conclude；in conclusion 表最后，用于总结|formal|In conclusion, the plan will save both time and paper.|最后，这个计划既省时又省纸。
+desk|noun|at the desk|在书桌前|desk 可数，指书桌或课桌；常与 at 连用，如 sit at the desk|neutral|The teacher sat at the desk and wrote the date.|老师坐在桌前写下了日期。
+flag|noun|a national flag|一面国旗|flag 可数，指旗帜；作动词表变弱或标记；注意与 flash 区分|neutral|A national flag flew above the old gate.|一面国旗在老大门上方飘扬。
+gift|noun|a birthday gift|一份生日礼物|gift 可数，指礼物或天赋；常用 gift for 表有……的天赋|neutral|The little girl gave her mother a birthday gift.|小女孩送给妈妈一份生日礼物。
+heap|noun|a heap of|一堆……|heap 可数，指一堆；heaps of 表许多，较口语|neutral|A heap of dry leaves lay beside the wall.|墙边有一堆干树叶。
+manage|verb|manage to do|设法做到|manage 是动词，表管理或设法做到；manage to do 表成功做到；名词是 management|neutral|We managed to finish the poster before dark.|我们设法在天黑前完成了海报。
+mercy|noun|show mercy to|对……仁慈|mercy 不可数，指仁慈；形容词是 merciful；have mercy on 也表怜悯|formal|The old story teaches us to show mercy to others.|这个古老的故事教导我们要对他人仁慈。
+nation|noun|a great nation|一个伟大的国家|nation 可数，指国家或民族；形容词是 national|formal|Every nation has its own songs and stories.|每个国家都有自己的歌谣和故事。
+park|noun|the city park|城市公园|park 可数，指公园；作动词表停放车辆，如 park the car|neutral|We often walk in the city park on Sundays.|我们星期天常在城市公园散步。
+priest|noun|a village priest|村里的牧师|priest 可数，指牧师或神父；注意与 chief（首领）区分|formal|The old priest rang the bell at noon.|那位老牧师在中午敲响了钟。
+promptly|adv|arrive promptly|准时到达|promptly 是副词，表迅速地或及时地；形容词是 prompt|formal|Please reply promptly to the invitation.|请及时回复邀请。
+properly|adv|do it properly|把它做好|properly 是副词，表适当地或正确地；形容词是 proper|neutral|You must hold the pen properly when you write.|写字时要正确地握笔。
+range|noun|a range of|一系列|range 可数，指范围或一系列；常用 a wide range of|formal|The library offers a wide range of books for children.|图书馆为孩子们提供各种各样的书。
+rapid|adj|rapid change|迅速的变化|rapid 是形容词，表快速的；副词是 rapidly|formal|The town has seen rapid change in recent years.|这座小镇近年来变化迅速。
+sacred|adj|a sacred song|一首神圣的歌|sacred 是形容词，表神圣的；注意与 scared（害怕的）区分|formal|The old square is a sacred place for the villagers.|旧广场对村民来说是神圣的地方。

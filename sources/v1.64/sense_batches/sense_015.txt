@@ -1,0 +1,200 @@
+phrase.1470	Do not run away when you face a problem.
+phrase.1471	The reporter will raise a question about safety.
+phrase.1472	The club meets to exchange ideas and news.
+phrase.1473	Writing helps young learners express ideas clearly.
+phrase.1474	In the lab, students learn by doing experiments.
+phrase.1475	The team had to learn a lesson from the loss.
+phrase.1476	It takes patience to learn a language well.
+phrase.1477	Everyone should learn a skill for daily life.
+phrase.1478	The teachers spare no effort to help each child.
+phrase.1479	He chose to devote time to volunteer work.
+phrase.1480	Many pupils spend time on sports after school.
+phrase.1481	Do not waste time waiting for a perfect plan.
+phrase.1482	A short list can save time in the library.
+phrase.1483	Busy parents should make time for reading with children.
+phrase.1484	We did not run out of time in the exam.
+phrase.1485	Please hand in the form ahead of time.
+phrase.1486	She spoke in public for the first time today.
+phrase.1487	He rang the bell for the last time.
+phrase.1488	You can borrow two books at a time.
+phrase.1489	Reading habits improve over time with practice.
+phrase.1490	As time goes by, the village grows quieter.
+phrase.1491	Time flies when we are busy with a good book.
+phrase.1492	More people are concerned about clean air.
+phrase.1493	Young children are capable of deep thinking.
+phrase.1494	We are grateful to our teachers for their patience.
+phrase.1495	The villagers were thankful to the young doctor.
+phrase.1496	He was absent from class because of a cold.
+phrase.1497	These oranges are rich in vitamin C.
+phrase.1498	She is strong in maths and music.
+phrase.1499	Many students are weak in listening at first.
+phrase.1500	The visitors were amazed at the ancient wall.
+phrase.1501	The fans were disappointed at the final score.
+phrase.1502	The boys are crazy about model planes.
+phrase.1503	The new pupils are eager to make friends.
+phrase.1504	The team is anxious to hear the result.
+phrase.1505	Students are allowed to use the lab after class.
+phrase.1506	Each visitor is expected to sign in at the desk.
+phrase.1507	All players are required to follow the rules.
+phrase.1508	The travelers were forced to wait for the storm.
+phrase.1509	We managed to catch a glimpse of the deer in the woods.
+phrase.1510	She bought a pair of new shoes for the trip.
+phrase.1511	He wrote his name on a piece of paper.
+phrase.1512	Add a bit of sugar to the hot milk.
+phrase.1513	A few students stayed in the classroom after class.
+phrase.1514	There is still a little water in the cup.
+phrase.1515	The little dog follows its owner all the time.
+phrase.1516	The children are fond of playing in the snow.
+phrase.1517	The teacher was satisfied with our group work.
+phrase.1518	All the winter coats are on sale this week.
+phrase.1519	We met an old friend on the way to the park.
+phrase.1520	He learned to swim at the age of six.
+phrase.1521	The tired boy fell asleep in the car.
+phrase.1522	We should always help people in need.
+phrase.1523	Chinese astronauts have worked in space for months.
+phrase.1524	The girl looked at the gift in surprise.
+phrase.1525	I hope to visit the moon in the future.
+phrase.1526	People traveled by horse in the past.
+phrase.1527	Many old photos are on show at the museum.
+phrase.1528	This dictionary is out of date and needs replacing.
+phrase.1529	The small boat soon went out of sight.
+phrase.1530	The factory closed and many workers are out of work.
+phrase.1531	She spoke loudly so that everyone could hear her.
+phrase.1532	How about going for a walk after dinner?
+phrase.1533	Why not join our reading club this term?
+phrase.1534	I would like to visit your school someday.
+phrase.1535	The new students are used to the school life.
+phrase.1536	Please take a look at my new drawing.
+phrase.1537	We stopped under a tree to take a rest.
+phrase.1538	The teachers will have a meeting this afternoon.
+phrase.1539	Many students have a headache before a big exam.
+phrase.1540	We often have a conversation about our future.
+phrase.1541	I hope you will have a good trip to the coast.
+phrase.1542	You will have a chance to show your talent.
+phrase.1543	I have an idea for the class project.
+phrase.1544	Every child should have a dream for the future.
+phrase.1545	I have a problem with my maths homework.
+phrase.1546	We have a music lesson on Wednesday afternoon.
+phrase.1547	We will have a test on the last unit tomorrow.
+phrase.1548	To sum up, the trip was both fun and educational.
+phrase.1549	For one thing, the plan is too expensive.
+phrase.1550	She speaks English and French as well.
+phrase.1551	In a word, hard work leads to success.
+phrase.1552	Compared with last year, our city is much cleaner.
+phrase.1553	At the beginning of the term, we made a study plan.
+phrase.1554	The road is closed for the moment.
+phrase.1555	The hall was quiet for a moment.
+phrase.1556	The doctor will be here in a moment.
+phrase.1557	The workers repaired the road day and night.
+phrase.1558	The farmers work in the fields year after year.
+phrase.1559	By and by, the rain stopped and the sun came out.
+phrase.1560	We had a friendly talk face to face.
+phrase.1561	The mother had a heart to heart talk with her son.
+phrase.1562	Small flowers grew here and there on the hill.
+phrase.1563	The story of the hero spread far and wide.
+phrase.1564	The missing children returned home safe and sound.
+phrase.1565	We keep in touch with our old classmates online.
+phrase.1566	You should always keep your promise to others.
+phrase.1567	People may lose touch with old friends after moving away.
+phrase.1568	The puppy ran after the ball across the lawn.
+phrase.1569	The country plans to send up a new satellite.
+phrase.1570	The project took a great deal of time and effort.
+phrase.1571	The library offers a variety of books for readers.
+phrase.1572	The camp offers a wide range of outdoor activities.
+phrase.1573	As far as I know, the meeting is on Friday.
+phrase.1574	I do not mind the noise at all.
+phrase.1575	He saved the child at the risk of his own life.
+phrase.1576	The team is committed to protecting the river.
+phrase.1577	Young children are curious about everything around them.
+phrase.1578	She is engaged in writing a report on air quality.
+phrase.1579	Each classroom is equipped with a new computer.
+phrase.1580	Children should not be exposed to too much screen time.
+phrase.1581	The students are familiar with the new library rules.
+phrase.1582	Some plants are sensitive to changes in temperature.
+phrase.1583	The outdoor plan is subject to the weather.
+phrase.1584	Students are supposed to finish the reading before Friday.
+phrase.1585	She is willing to help her classmates with maths.
+phrase.1586	Believe it or not, the little dog won the race.
+phrase.1587	I took your umbrella by mistake this morning.
+phrase.1588	By the time we arrived, the film had begun.
+phrase.1589	Please carry on with your work after a short break.
+phrase.1590	Compared to last winter, this one is much warmer.
+phrase.1591	The meeting ended up with a group photo.
+phrase.1592	From then on, he never forgot his teacher's words.
+phrase.1593	The milk will go bad if you leave it out.
+phrase.1594	Something went wrong with the old machine.
+phrase.1595	Every student should have access to the online library.
+phrase.1596	The old man may have difficulty in climbing the stairs.
+phrase.1597	We have no choice but to leave early tomorrow.
+phrase.1598	Some students have trouble with long grammar exercises.
+phrase.1599	The school held a concert in honour of the old teacher.
+phrase.1600	They planted a tree in memory of the famous scientist.
+phrase.1601	The result is in no way satisfactory to us.
+phrase.1602	She left early in order that she could catch the train.
+phrase.1603	The students are working hard in preparation for the exam.
+phrase.1604	He is a teacher in the sense of helping others learn.
+phrase.1605	Schools should keep pace with new technology.
+phrase.1606	I lost track of time while reading the novel.
+phrase.1607	He can speak French, not to mention English.
+phrase.1608	Now that you are here, let us start the discussion.
+phrase.1609	The match was put off on the grounds of heavy rain.
+phrase.1610	You can join the team only if you pass the test.
+phrase.1611	The boy opened the box out of curiosity.
+phrase.1612	Going camping in such weather is out of the question.
+phrase.1613	To start with, we need to make a clear plan.
+phrase.1614	Many students feel nervous when they study under pressure.
+phrase.1615	What if we miss the last bus home?
+phrase.1616	The group advocates for cleaner parks.
+phrase.1617	He argued with his brother about the game.
+phrase.1618	Schools attach importance to reading habits.
+phrase.1619	New rules can have an impact on traffic.
+phrase.1620	I cannot make sense of this long note.
+phrase.1621	The course puts emphasis on speaking practice.
+phrase.1622	We must take into account the cost of travel.
+phrase.1623	Young trees tend to grow toward light.
+phrase.1624	The number of readers is growing fast.
+phrase.1625	They decided on a quiet beach for the trip.
+phrase.1626	I was glad to hear of your success.
+phrase.1627	Parents play a role in shaping reading habits.
+phrase.1628	The hills are covered with fresh snow.
+phrase.1629	The hall was filled with music and laughter.
+phrase.1630	The small boat is made of wood.
+phrase.1631	This paper is made from old cloth.
+phrase.1632	The old town is known as a quiet place.
+phrase.1633	This room is used for group meetings.
+phrase.1634	The film is based on a true story.
+phrase.1635	The team is made up of eight students.
+phrase.1636	He missed the bus; as a consequence, he was late.
+phrase.1637	As regards safety, the new rule is clear.
+phrase.1638	The delay was attributed to heavy rain.
+phrase.1639	Quiet rooms are conducive to careful study.
+phrase.1640	Her story is consistent with the evidence.
+phrase.1641	The village is dependent on spring water.
+phrase.1642	Many English words are derived from Latin.
+phrase.1643	Too much screen time is detrimental to sleep.
+phrase.1644	These two species are distinguished from each other by size.
+phrase.1645	One mile is equivalent to about 1.6 kilometres.
+phrase.1646	Risk is inherent in every new project.
+phrase.1647	Many students are involved in the music club.
+phrase.1648	The road is liable to flooding after rain.
+phrase.1649	Tired drivers are prone to small mistakes.
+phrase.1650	The old bridge is regarded as a local treasure.
+phrase.1651	The question is relevant to our discussion.
+phrase.1652	Young plants are susceptible to cold winds.
+phrase.1653	The school acted in conjunction with local families.
+phrase.1654	The road was icy; in consequence, the bus stopped.
+phrase.1655	In essence, the two plans are the same.
+phrase.1656	The cost was in excess of our budget.
+phrase.1657	In general terms, the result is encouraging.
+phrase.1658	The group voted in opposition to the plan.
+phrase.1659	In respect of cost, the first plan wins.
+phrase.1660	The data lend support to our earlier idea.
+phrase.1661	Young volunteers make a contribution to the community.
+phrase.1662	We must make allowance for possible delays.
+phrase.1663	The trip was canceled on the grounds that snow was heavy.
+phrase.1664	The new road paved the way for local trade.
+phrase.1665	Please read the notes prior to the talk.
+phrase.1666	You may borrow it provided that you return it Friday.
+phrase.1667	We chose to walk rather than wait for the bus.
+phrase.1668	The team did not resort to easy excuses.
+phrase.1669	The new study sheds light on how children learn.

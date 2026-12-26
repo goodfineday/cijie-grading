@@ -1,0 +1,69 @@
+wooden|adj|a wooden box|一个木箱|wooden 是形容词，表木制的；wood 是名词，表木头|neutral|The old farmer made a wooden box for his tools.|老农夫做了一个木箱装工具。
+accept|verb|accept an offer|接受邀请|accept 是动词，表接受；receive 表收到，注意区别|neutral|She accepted our invitation to the reading club.|她接受了我们读书俱乐部的邀请。
+adventure|noun|a great adventure|一次伟大的冒险|adventure 可数，指冒险经历；形容词是 adventurous|neutral|The trip to the island was a great adventure.|那次海岛之旅是一次伟大的冒险。
+affair|noun|a family affair|家庭事务|affair 可数，指事务或事件；常用复数 affairs 表事务|formal|Planning the concert was a family affair.|筹划音乐会成了一家人的事。
+basket|noun|a wicker basket|一个柳条篮|basket 可数，指篮子；basketball 指篮球，注意拼写|neutral|She carried fresh fruit in a wicker basket.|她用柳条篮装着新鲜水果。
+calm|adj|stay calm|保持冷静|calm 是形容词，表平静的；副词是 calmly；作动词表使平静|neutral|Please stay calm during the fire drill.|消防演习时请保持冷静。
+clever|adj|a clever idea|一个聪明的想法|clever 是形容词，表聪明的；comparative cleverer，也可用 more clever|neutral|That is a clever idea for saving water.|那是一个省水的聪明办法。
+concerned|adj|be concerned about|担心|concerned 修饰人表担心的，后接 about；也可表相关的，作后置定语|neutral|Parents are concerned about too much screen time.|家长担心看屏幕时间太长。
+craft|noun|a local craft|当地手工艺|craft 可数或不可数，表手工艺或手艺；也可指船或飞行器|neutral|Basket weaving is a useful craft in the village.|编篮子是这个村里一门有用的手艺。
+curiosity|noun|out of curiosity|出于好奇|curiosity 不可数，形容词是 curious；out of curiosity 表出于好奇|neutral|The boy opened the box out of curiosity.|男孩出于好奇打开了盒子。
+engine|noun|a car engine|汽车发动机|engine 可数，指发动机；engineer 指工程师，注意区分|neutral|The small boat has a quiet engine.|这条小船有一台安静的发动机。
+existence|noun|in existence|存在|existence 不可数，动词是 exist；come into existence 表产生|formal|The old library has been in existence for a century.|这座老图书馆已存在一个世纪了。
+farmer|noun|a local farmer|当地农民|farmer 可数，指农民；farm 是农场，farming 是农业|neutral|The local farmer sells fresh eggs at the market.|当地农民在集市上卖新鲜鸡蛋。
+fill|verb|fill with|用……装满|fill 是动词，常用 fill...with...；be filled with 表充满|neutral|Please fill the bottle with clean water.|请把瓶子装满干净的水。
+firm|noun|a small firm|一家小公司|firm 作名词表公司或商行；作形容词表坚定的，注意词性|neutral|Her uncle works for a small design firm.|她叔叔在一家小设计公司工作。
+footnote|noun|a short footnote|一条简短的脚注|footnote 可数，指脚注；常与 at the bottom of the page 连用|academic|A short footnote explained the old place name.|一条简短的脚注解释了那个古老的地名。
+hero|noun|a local hero|一位当地英雄|hero 可数，复数 heroes；指女主角也可用 heroine|neutral|The young doctor became a local hero.|那位年轻医生成了当地的英雄。
+key|noun|the key to|……的钥匙；……的关键|key 可数，常与 to 连用；作形容词表关键的，如 key point|neutral|Reading is the key to learning a language.|阅读是学习语言的关键。
+labor|noun|hard labor|艰苦的劳动|labor 是美式拼写，英式写 labour；通常不可数|formal|The building of the bridge took years of hard labor.|建这座桥花了好几年的艰苦劳动。
+member|noun|a club member|俱乐部成员|member 可数，常与 of 连用；membership 指会员资格|neutral|Every member of the club has a library card.|俱乐部每位成员都有一张借书证。
+ocean|noun|the deep ocean|深海|ocean 可数，指大洋；sea 指海，ocean 更大更正式|neutral|The river carries fresh water to the ocean.|这条河把淡水送入海洋。
+precious|adj|precious time|宝贵的时间|precious 是形容词，表珍贵的；不要与 previous（以前的）混淆|neutral|The old letters are precious to the family.|这些旧信对这家人来说很珍贵。
+prisoner|noun|a prisoner of war|战俘|prisoner 可数，指囚犯；prison 是监狱，注意词形|neutral|The story tells of a prisoner who loved books.|故事讲的是一个爱读书的囚犯。
+savage|adj|a savage storm|猛烈的风暴|savage 作形容词表凶猛的或猛烈的；作名词指“野蛮人”，现代使用需谨慎|formal|A savage storm hit the small coastal town.|一场猛烈的风暴袭击了这个海滨小镇。
+shoot|verb|shoot a film|拍电影|shoot 的过去式是 shot，过去分词 shot；作动词表射击、拍摄或投篮|neutral|The class will shoot a short film about the river.|全班将拍一部关于这条河的短片。
+truly|adv|truly understand|真正理解|truly 是副词，表真正地；形容词是 true，注意去掉 e 加 ly|neutral|I truly enjoyed the visit to the old library.|我真的很喜欢那次老图书馆之行。
+volume|noun|turn down the volume|调低音量|volume 可数或不可数，表音量或体积；也可指卷、册|neutral|Please turn down the volume after nine.|九点后请把音量调低。
+bark|noun|the bark of a tree|树皮|bark 作名词表树皮；也可表狗叫声；作动词表吠叫|neutral|The bark of the old tree was rough and gray.|那棵老树的树皮粗糙而灰白。
+beach|noun|a sandy beach|一片沙滩|beach 可数，指海滩；on the beach 表在海滩上|neutral|They collected small shells on the sandy beach.|他们在沙滩上捡小贝壳。
+birth|noun|the birth of|……的诞生|birth 可数或不可数，动词是 bear；give birth to 表生出|neutral|The town celebrated the birth of a new library.|镇上庆祝一座新图书馆的诞生。
+bottle|noun|a water bottle|一个水瓶|bottle 可数，指瓶子；a bottle of 表一瓶|neutral|Please bring a water bottle for the walk.|步行时请带一个水瓶。
+cart|noun|a hand cart|一辆手推车|cart 可数，指手推车或马车；作动词表搬运|neutral|The farmer pushed a hand cart full of vegetables.|农民推着一辆装满蔬菜的手推车。
+cent|noun|a few cents|几分钱|cent 可数，指分；百分数用 percent，注意区别|neutral|The old stamp cost only a few cents.|这张旧邮票只值几分钱。
+double|verb|double in size|尺寸翻倍|double 作动词表翻倍；作形容词表双倍的，如 a double room|neutral|The small plant doubled in size in a month.|这株小植物一个月里尺寸翻了一倍。
+dreadful|adj|dreadful weather|糟糕的天气|dreadful 是形容词，表可怕的或糟糕的；比 bad 语气强|neutral|We stayed indoors because of the dreadful weather.|因为天气糟透了，我们待在室内。
+famous|adj|be famous for|因……而闻名|famous 是形容词，be famous for 表因……闻名，be famous as 表作为……闻名|neutral|The small town is famous for its sweet peaches.|这座小镇以香甜的桃子闻名。
+glory|noun|for the glory of|为了……的荣耀|glory 不可数，形容词是 glorious；常与 for 连用|formal|The team played for the glory of their school.|球队为了学校的荣誉而战。
+level|noun|at the same level|在同一水平|level 可数，指水平、级别或楼层；作形容词表平的|neutral|The two classes are at the same reading level.|两个班的阅读水平相同。
+measure|noun|take measures|采取措施|measure 作名词表措施，常用复数 measures；作动词表测量|neutral|The city took measures to protect the old trees.|该市采取措施保护老树。
+mission|noun|a rescue mission|一次救援任务|mission 可数，指使命或任务；也可指代表团|formal|The team finished its rescue mission before dark.|队伍天黑前完成了救援任务。
+palace|noun|a royal palace|一座王宫|palace 可数，指宫殿；与 palace 搭配常用 royal|neutral|The old palace is open to visitors in summer.|这座古老宫殿夏天对游客开放。
+passion|noun|a passion for|对……的热爱|passion 可数或不可数，形容词是 passionate；常用 a passion for|neutral|She has a passion for old maps and stories.|她热爱古地图和古老故事。
+reckon|verb|reckon that|认为|reckon 是动词，口语中表“认为”或“估算”；较正式写作可用 consider|informal|I reckon the train will be a few minutes late.|我猜火车会晚几分钟。
+sailor|noun|a brave sailor|勇敢的水手|sailor 可数，指水手；sail 是动词或名词|neutral|The old song tells of a brave sailor.|这首老歌讲述了一位勇敢的水手。
+salt|noun|a little salt|一点盐|salt 不可数，不说 a salt；作动词表加盐；形容词是 salty|neutral|Add a little salt to the hot soup.|往热汤里加一点盐。
+sell|verb|sell well|卖得好|sell 的过去式是 sold，过去分词 sold；sell well 表畅销，用主动表被动|neutral|The school book sale sold well this year.|今年的学校图书义卖卖得很好。
+sorrow|noun|in sorrow|悲伤地|sorrow 不可数，形容词是 sorrowful；in sorrow 表悲伤地|formal|The old woman looked at the photo in sorrow.|老妇人悲伤地看着那张照片。
+stern|adj|a stern teacher|严厉的老师|stern 作形容词表严厉的；作名词表船尾；注意发音|formal|The stern teacher told us to follow the safety rules.|严厉的老师叫我们遵守安全规则。
+sunshine|noun|bright sunshine|明媚的阳光|sunshine 不可数，由 sun 和 shine 构成；in the sunshine 表在阳光下|neutral|The children read in the bright sunshine.|孩子们在明媚的阳光下读书。
+weary|adj|a weary traveler|疲惫的旅人|weary 是形容词，表疲倦的；动词是 wear，但意义不同|formal|A weary traveler rested under the old tree.|一位疲惫的旅人在老树下休息。
+attitude|noun|an attitude to|对……的态度|attitude 可数，后接 to 或 toward；常用 a positive attitude|neutral|She has a positive attitude toward learning.|她对学习持有积极的态度。
+beast|noun|a wild beast|一头野兽|beast 可数，指野兽；也可指残忍的人，现代使用注意语境|neutral|The story tells of a gentle beast in the forest.|故事讲的是森林里一头温顺的野兽。
+branch|noun|a tree branch|一根树枝|branch 可数，指树枝或分支机构；动词表分岔|neutral|A bird landed on a low branch.|一只鸟落在低矮的树枝上。
+collection|noun|a collection of|一批收藏|collection 可数，指收藏或收集；动词是 collect|neutral|The library has a collection of old maps.|图书馆藏有一批古地图。
+conscious|adj|be conscious of|意识到|conscious 是形容词，表有意识的或清醒的；名词是 consciousness|formal|She was conscious of the need to save water.|她意识到节水的必要。
+crew|noun|a train crew|列车乘务组|crew 可数，作集体名词，谓语可用单数或复数；指全体工作人员|formal|The crew worked calmly during the storm.|暴风雨中全体船员保持镇定地工作。
+crown|noun|a golden crown|一顶金王冠|crown 可数，指王冠；作动词表加冕|neutral|The old story tells of a king and his golden crown.|这个古老的故事讲的是国王和他的金王冠。
+delighted|adj|be delighted to do|高兴做|delighted 修饰人，表高兴的；后接 to do 或 with|neutral|We are delighted to visit the science museum.|我们很高兴参观科学博物馆。
+discover|verb|discover that|发现|discover 是动词，表发现；名词是 discovery；过去式 discovered|neutral|The students discovered a small path behind the school.|学生们在学校后面发现了一条小路。
+extent|noun|to some extent|在某种程度上|extent 不可数，常用 to some extent；形容词是 extensive|formal|To some extent, practice matters more than talent.|在某种程度上，练习比天赋更重要。
+fence|noun|a wooden fence|一道木篱笆|fence 可数，指篱笆；作动词表击剑，注意语境|neutral|A low stone fence runs around the garden.|一堵低矮的石篱笆围着花园。
+gain|verb|gain experience|获得经验|gain 作动词表获得或增加；作名词表收益或增加|formal|The students gained useful experience in the garden.|学生们在花园里获得了有用的经验。
+giant|noun|a friendly giant|一位友好的巨人|giant 作名词表巨人，作形容词表巨大的；a giant panda 表大熊猫|neutral|The story is about a friendly giant who loves flowers.|故事讲的是一位喜爱花朵的友好巨人。
+grief|noun|in grief|悲伤地|grief 不可数，动词是 grieve；in grief 表处于悲痛中|formal|The family was in grief after losing their old horse.|失去老马后这家人沉浸在悲痛中。
+infant|noun|a newborn infant|一个新生婴儿|infant 可数，指婴儿，较正式；日常口语常用 baby|formal|The nurse weighed the infant carefully.|护士仔细给婴儿称了体重。
+list|noun|a shopping list|购物清单|list 可数，指名单或清单；作动词表列出|neutral|Please make a list of the books you need.|请把你需要的书列个清单。
+match|noun|a football match|一场足球赛|match 可数，指比赛或火柴；作动词表匹配|neutral|Our class won the football match yesterday.|我们班昨天赢了足球比赛。
+native|adj|native language|母语|native 是形容词，表本地的或母语的；作名词表本地人|neutral|Her native language is Chinese, and she is learning English.|她的母语是汉语，她在学英语。
+nevertheless|adv|nevertheless, ...|尽管如此|nevertheless 是副词，表让步“尽管如此”，较正式；类似 however|formal|The test was hard; nevertheless, the class did well.|考试很难；尽管如此，全班考得不错。

@@ -1,0 +1,127 @@
+{
+  "version": "1.65.0",
+  "note": "v1.65 留出探针由 AI 辅助独立挑选，未参与选词；仅作事后方向性覆盖检查，不是官方课标或第三方外部证据。",
+  "caveat": "留出探针由 AI 辅助自行挑选，未参与 v1.65 预设选词；覆盖结果只说明预设对这批词的包含情况，不构成真人外部效度、第三方基准或官方课标覆盖率。",
+  "used_for_selection": false,
+  "original_probe_overlap": {
+    "primary_holdout": 0,
+    "junior_holdout": 0,
+    "academic_holdout": 0
+  },
+  "sets": {
+    "primary_holdout": {
+      "n": 60,
+      "in_lexicon": 60,
+      "missing_from_lexicon": [],
+      "overlap_with_original_probes": 0,
+      "by_preset": {
+        "primary_basic": 0.45,
+        "primary_core": 1.0,
+        "junior_basic": 1.0,
+        "junior_core": 1.0,
+        "senior_compulsory": 1.0,
+        "senior_basic": 1.0,
+        "senior_selective": 1.0,
+        "senior_core": 1.0,
+        "senior_elective": 1.0,
+        "cet4_core": 1.0,
+        "cet6_core": 1.0
+      },
+      "relevant_presets": [
+        "primary_basic",
+        "primary_core"
+      ],
+      "relevant_coverage": {
+        "primary_basic": {
+          "covered": 27,
+          "coverage": 0.45
+        },
+        "primary_core": {
+          "covered": 60,
+          "coverage": 1.0
+        }
+      }
+    },
+    "junior_holdout": {
+      "n": 80,
+      "in_lexicon": 80,
+      "missing_from_lexicon": [],
+      "overlap_with_original_probes": 0,
+      "by_preset": {
+        "primary_basic": 0.0,
+        "primary_core": 0.0,
+        "junior_basic": 0.5875,
+        "junior_core": 0.65,
+        "senior_compulsory": 0.7375,
+        "senior_basic": 0.9,
+        "senior_selective": 0.9125,
+        "senior_core": 0.9375,
+        "senior_elective": 0.9625,
+        "cet4_core": 0.975,
+        "cet6_core": 0.9875
+      },
+      "relevant_presets": [
+        "junior_basic",
+        "junior_core"
+      ],
+      "relevant_coverage": {
+        "junior_basic": {
+          "covered": 47,
+          "coverage": 0.5875
+        },
+        "junior_core": {
+          "covered": 52,
+          "coverage": 0.65
+        }
+      }
+    },
+    "academic_holdout": {
+      "n": 103,
+      "in_lexicon": 103,
+      "missing_from_lexicon": [],
+      "overlap_with_original_probes": 0,
+      "by_preset": {
+        "primary_basic": 0.0,
+        "primary_core": 0.0,
+        "junior_basic": 0.0,
+        "junior_core": 0.0,
+        "senior_compulsory": 0.0971,
+        "senior_basic": 0.6117,
+        "senior_selective": 0.7282,
+        "senior_core": 0.9806,
+        "senior_elective": 1.0,
+        "cet4_core": 1.0,
+        "cet6_core": 1.0
+      },
+      "relevant_presets": [
+        "senior_basic",
+        "senior_selective",
+        "senior_core",
+        "cet4_core",
+        "cet6_core"
+      ],
+      "relevant_coverage": {
+        "senior_basic": {
+          "covered": 63,
+          "coverage": 0.6117
+        },
+        "senior_selective": {
+          "covered": 75,
+          "coverage": 0.7282
+        },
+        "senior_core": {
+          "covered": 101,
+          "coverage": 0.9806
+        },
+        "cet4_core": {
+          "covered": 103,
+          "coverage": 1.0
+        },
+        "cet6_core": {
+          "covered": 103,
+          "coverage": 1.0
+        }
+      }
+    }
+  }
+}

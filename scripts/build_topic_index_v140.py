@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from cijie.curriculum_topics import TOPIC_DEFS, TOPIC_EN, TOPIC_ZH, academic_suffix_topic, topics_for_word  # noqa: E402
 from cijie.curriculum_topics_v164 import supplemental_topics  # noqa: E402
+from cijie.curriculum_topics_v165 import apply_precision_overrides  # noqa: E402
 
 
 def main() -> int:
@@ -56,6 +57,10 @@ def main() -> int:
             if sup:
                 ts = sup
                 method = "v1.64_meaning_cue"
+        before = list(ts)
+        ts = apply_precision_overrides(w, ts)
+        if ts != before:
+            method = "v1.65_precision_override"
         method_counts[method if ts else "untagged"] += 1
         per_word[w.lower()] = ts
         for t in ts:

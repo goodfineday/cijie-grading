@@ -1,0 +1,296 @@
+[
+  {
+    "type": "core",
+    "id": "apple",
+    "en": "I put a red apple in my lunch box.",
+    "zh": "我把一个红苹果放进了午餐盒。",
+    "note": "苹果"
+  },
+  {
+    "type": "core",
+    "id": "ostler",
+    "en": "The ostler led the horses into the stable.",
+    "zh": "马夫把马牵进了马厩。",
+    "note": "马夫"
+  },
+  {
+    "type": "core",
+    "id": "skip",
+    "en": "Do not skip breakfast.",
+    "zh": "不要不吃早餐。",
+    "note": "跳过；跳绳"
+  },
+  {
+    "type": "core",
+    "id": "queue",
+    "en": "Please join the queue outside.",
+    "zh": "请到外面排队。",
+    "note": "队列"
+  },
+  {
+    "type": "core",
+    "id": "blessing",
+    "en": "Good health is a blessing.",
+    "zh": "身体健康是一种福气。",
+    "note": "祝福"
+  },
+  {
+    "type": "core",
+    "id": "accidentally",
+    "en": "He accidentally deleted the file before saving.",
+    "zh": "他在保存前不小心删掉了文件。",
+    "note": "意外地"
+  },
+  {
+    "type": "core",
+    "id": "cistern",
+    "en": "Rainwater collects in the old cistern.",
+    "zh": "雨水积存在旧蓄水池里。",
+    "note": "蓄水池"
+  },
+  {
+    "type": "core",
+    "id": "postgraduate",
+    "en": "She started a postgraduate program in urban planning.",
+    "zh": "她开始读城市规划专业的研究生。",
+    "note": "研究生的；研究生"
+  },
+  {
+    "type": "core",
+    "id": "multilayer",
+    "en": "The seed coat is a multilayer structure that blocks water.",
+    "zh": "种皮是一种阻止水分的多层结构。",
+    "note": "多层的"
+  },
+  {
+    "type": "core",
+    "id": "excellently",
+    "en": "The young cook handled the soup excellently.",
+    "zh": "这位年轻厨师把汤做得非常出色。",
+    "note": "极好地；出色地"
+  },
+  {
+    "type": "core",
+    "id": "cryptic",
+    "en": "His cryptic note left everyone guessing what he meant.",
+    "zh": "他隐晦的便条让每个人都猜不透他的意思。",
+    "note": "神秘的；隐晦的"
+  },
+  {
+    "type": "core",
+    "id": "disconcert",
+    "en": "A sudden change of schedule can disconcert new pupils.",
+    "zh": "日程突然变动会让新来的学生感到不安。",
+    "note": "使不安；使迷惑"
+  },
+  {
+    "type": "usage",
+    "id": "make|make a decision",
+    "en": "We need to make a decision before noon.",
+    "zh": "我们得在中午之前作出决定。",
+    "note": "做决定 / 不要说 do a decision，英语固定搭配是 make a decision"
+  },
+  {
+    "type": "usage",
+    "id": "apologize|apologize for",
+    "en": "She apologized for the careless mistake.",
+    "zh": "她为这个粗心的错误道了歉。",
+    "note": "为某事道歉 / 道歉原因用 for，不说 apologize to being late"
+  },
+  {
+    "type": "usage",
+    "id": "life|all one's life",
+    "en": "My grandfather lived in the village all his life.",
+    "zh": "我祖父一生都住在这个村子里。",
+    "note": "一生 / all one's life 表示一生，注意 one's 随主语变化"
+  },
+  {
+    "type": "usage",
+    "id": "money|much money",
+    "en": "We do not have much money for the trip.",
+    "zh": "我们没有多少钱去旅行。",
+    "note": "很多钱 / money 不可数，不说 many moneys，用 much money"
+  },
+  {
+    "type": "usage",
+    "id": "spirit|in high spirits",
+    "en": "The students were in high spirits after the match.",
+    "zh": "比赛后学生们情绪高涨。",
+    "note": "情绪高涨 / in high spirits 中 spirits 用复数"
+  },
+  {
+    "type": "usage",
+    "id": "towards|towards the door",
+    "en": "He walked towards the door slowly.",
+    "zh": "他慢慢朝门口走去。",
+    "note": "朝门 / towards 与 toward 同义，英式更常用 towards"
+  },
+  {
+    "type": "usage",
+    "id": "breakfast|have breakfast",
+    "en": "We have breakfast together at seven.",
+    "zh": "我们七点一起吃早饭。",
+    "note": "吃早餐 / 三餐前不加冠词，have breakfast 不加 the"
+  },
+  {
+    "type": "usage",
+    "id": "ice|a piece of ice",
+    "en": "A piece of ice floated in the glass.",
+    "zh": "一块冰浮在玻璃杯里。",
+    "note": "一块冰 / ice 不可数，计量用 a piece of"
+  },
+  {
+    "type": "usage",
+    "id": "excited|be excited about",
+    "en": "The pupils are excited about the school trip.",
+    "zh": "小学生们对学校旅行感到兴奋。",
+    "note": "对……感到兴奋 / excited 修饰人，指“感到兴奋的”；exciting 修饰物，指“令人兴奋的”"
+  },
+  {
+    "type": "usage",
+    "id": "craft|a local craft",
+    "en": "Basket weaving is a useful craft in the village.",
+    "zh": "编篮子是这个村里一门有用的手艺。",
+    "note": "当地手工艺 / craft 可数或不可数，表手工艺或手艺；也可指船或飞行器"
+  },
+  {
+    "type": "usage",
+    "id": "waste|waste time",
+    "en": "Do not waste paper on tiny mistakes.",
+    "zh": "不要为小错误浪费纸张。",
+    "note": "浪费时间 / waste 是动词，表浪费；waste time doing sth 表浪费时间做某事；名词是 waste"
+  },
+  {
+    "type": "usage",
+    "id": "institution|a public institution",
+    "en": "The library is a public institution open to every resident.",
+    "zh": "这家图书馆是向所有居民开放的公共机构。",
+    "note": "公共机构 / institution 可数；表示“机构”时用 an institution，表示“制度”时也可用。"
+  },
+  {
+    "type": "sense",
+    "id": "bank.1",
+    "en": "The bank opens at nine in the morning.",
+    "zh": "这家银行早上九点开门。",
+    "note": "银行"
+  },
+  {
+    "type": "sense",
+    "id": "figure.1",
+    "en": "The final figure on the page surprised the class.",
+    "zh": "页面上的最后一个数字让全班感到惊讶。",
+    "note": "数字；人物"
+  },
+  {
+    "type": "sense",
+    "id": "deal.v147.79",
+    "en": "We need to deal with the leaking roof first.",
+    "zh": "我们需要先处理漏雨的屋顶。",
+    "note": "处理；应付"
+  },
+  {
+    "type": "sense",
+    "id": "recognize.v147.341",
+    "en": "I did not recognize the old street after the repairs.",
+    "zh": "修路后我认不出那条老街了。",
+    "note": "认出；承认"
+  },
+  {
+    "type": "sense",
+    "id": "wet.v147.603",
+    "en": "His shoes were wet after the walk in the grass.",
+    "zh": "在草丛里走过后，他的鞋湿了。",
+    "note": "湿的；潮湿的"
+  },
+  {
+    "type": "sense",
+    "id": "report.v154.2",
+    "en": "She reported the broken streetlight to the city.",
+    "zh": "她向市政府报告了那盏坏掉的路灯。",
+    "note": "举报；投诉"
+  },
+  {
+    "type": "phrase",
+    "id": "phrase.0203",
+    "en": "The school will bring in new bikes for the safety class.",
+    "zh": "学校将为安全课引进新车。",
+    "note": "引入；赚得；带入"
+  },
+  {
+    "type": "phrase",
+    "id": "phrase.0465",
+    "en": "The story relates to a problem many families face.",
+    "zh": "这个故事涉及许多家庭面临的一个问题。",
+    "note": "与……有关；与……有联系"
+  },
+  {
+    "type": "phrase",
+    "id": "phrase.0727",
+    "en": "Last but not least, thank you to all the parent helpers.",
+    "zh": "最后但同样重要的一点，感谢所有来帮忙的家长。",
+    "note": "最后但同样重要的是"
+  },
+  {
+    "type": "phrase",
+    "id": "phrase.0989",
+    "en": "He tends to toy with his pen while thinking.",
+    "zh": "思考时他总爱摆弄钢笔。",
+    "note": "摆弄；轻率考虑"
+  },
+  {
+    "type": "phrase",
+    "id": "phrase.1251",
+    "en": "Once upon a time, a quiet river ran through the town.",
+    "zh": "从前，一条安静的河流穿过小镇。",
+    "note": "从前；很久以前"
+  },
+  {
+    "type": "phrase",
+    "id": "phrase.1513",
+    "en": "A few students stayed in the classroom after class.",
+    "zh": "课后几个学生留在教室里。",
+    "note": "一些；几个"
+  },
+  {
+    "type": "passage",
+    "id": "g1_garden_window",
+    "en": "Mina looks out of the kitchen window. A small garden is behind the house. Green beans climb a thin stick. A red flower opens in the sun. Mina fills a blue can with water. She waters the beans and the flower. A bee comes to the red flower. Mina smiles and says,",
+    "zh": "米娜从厨房的窗户向外看。房子后面有一座小菜园。绿豆苗顺着细竹竿往上爬。一朵红花在阳光下绽开。米娜把蓝色的水壶装满水。她给豆苗和花浇水。一只蜜蜂飞到红花上。米娜笑着说：“早上好，小菜园。”",
+    "note": "The Garden Window / G1"
+  },
+  {
+    "type": "passage",
+    "id": "g3_school_concert",
+    "en": "Listen to the announcement for the school concert. The concert begins on Friday at two o'clock in the school hall. The band will play three songs. The choir will sing one song in the middle. Please arrive ten minutes early and find your seat. After the concert",
+    "zh": "请听学校音乐会的通知。音乐会于星期五下午两点在学校礼堂开始。乐队将演奏三首歌曲，合唱团将在中间唱一首歌。请提前十分钟到达并找到自己的座位。音乐会后，家长们可以在院子里和学生们见面，一起分享蛋糕。",
+    "note": "The School Concert / G3"
+  },
+  {
+    "type": "passage",
+    "id": "g6_garden_interview",
+    "en": "Director: Why do you want to join our community garden team?\nStudent: I enjoy growing vegetables, and I want to learn how to plan a garden for many families.\nDirector: Have you organized any group work?\nStudent: Yes. At school, I kept a cleaning schedule for o",
+    "zh": "主任：你为什么想加入我们的社区花园团队？\n学生：我喜欢种菜，也想学会怎样为许多家庭规划花园。\n主任：你组织过集体工作吗？\n学生：组织过。在学校，我负责安排班级的清洁值日表，有人缺席时我会调整。\n主任：这份工作开始得很早，每周两次。你能兼顾学习吗？\n学生：能。我会在前一天晚上完成作业，并按时到岗。\n主任：很好。我们看重可",
+    "note": "The Garden Internship Interview / G6"
+  },
+  {
+    "type": "passage",
+    "id": "g4_river_cleanup",
+    "en": "Last Sunday, forty students and their families met at the river bridge. They wore gloves and carried large bags. Their goal was simple: pick up rubbish along the bank before it reached the water. Some students found plastic bottles inside the reeds. Others pul",
+    "zh": "上周日，四十名学生和家长在河桥边集合。他们戴着手套，提着大袋子。他们的目标很简单：在垃圾进入河水之前，把河岸上的垃圾捡干净。有些学生在芦苇丛里发现了塑料瓶，还有些人从泥里拽出了纸片和旧绳子。当地一家商店送来了热饮，一位老师负责统计每种垃圾的数量。到中午，河岸变得干干净净。统计结果交给了镇里，以便在小路旁增设更多垃圾桶。",
+    "note": "The River Cleanup / G4"
+  },
+  {
+    "type": "passage",
+    "id": "g7_letter_to_editor",
+    "en": "Editor: Your letter contains a strong claim. You say the town should turn the empty station into a young people's space. What is your evidence?\nWriter: I spent three Saturdays counting visitors at the station. Fewer than ten people passed each hour, while the ",
+    "zh": "编辑：你的来信提出了一个很有力度的主张。你说镇里应该把空置的车站改造成青少年活动空间。你的依据是什么？\n作者：我花了三个星期六在车站数人流。每小时经过的人不到十个，而附近的青少年中心每天下午都因为人满而把孩子拒之门外。\n编辑：这很有用，但仅凭一个车站并不能证明全镇都需要一个新中心。\n作者：确实。所以我还访谈了六个家庭和",
+    "note": "A Letter to the Editor / G7"
+  },
+  {
+    "type": "passage",
+    "id": "g3_lost_library_card",
+    "en": "Priya: Daniel, I cannot find my library card.\nDaniel: When did you last use it?\nPriya: After lunch. I borrowed a book about volcanoes.\nDaniel: Did you put it in your coat pocket?\nPriya: I think so. Wait, I changed my coat before games.\nDaniel: Let's check the ",
+    "zh": "普里娅：丹尼尔，我找不到我的借书卡了。\n丹尼尔：你最后一次用它是什么时候？\n普里娅：午饭后。我借了一本关于火山的书。\n丹尼尔：你把它放进外套口袋了吗？\n普里娅：我想是的。等等，我在上体育课前换了外套。\n丹尼尔：我们去看看教室的挂钩。\n普里娅：在这儿！我挂外套时卡掉出来了。\n丹尼尔：太好了。下次把它放在书包里。",
+    "note": "The Library Card / G3"
+  }
+]

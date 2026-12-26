@@ -1,0 +1,200 @@
+bank.1	The bank opens at nine in the morning.
+bank.2	We sat on the bank and watched the boats.
+light.1	Morning light filled the room.
+light.2	This box is light enough to carry alone.
+book.1	I borrowed a book about birds.
+book.2	Please book a table for six tonight.
+right.1	Your first answer is right.
+right.2	Turn right at the small bridge.
+left.1	The library is on the left.
+left.2	She left her umbrella on the bus.
+watch.1	We watch the birds from the window.
+watch.2	My watch is five minutes fast.
+play.1	The children play tag in the yard at noon.
+play.2	Our class prepared a short play.
+set.1	Please set the cups on the table.
+set.2	He bought a set of coloured pencils.
+kind.1	It was kind of her to wait for us.
+kind.2	What kind of music do you like?
+fine.1	I feel fine after a good sleep.
+fine.2	There is a fine for parking here.
+mean.1	What does this word mean in Chinese?
+mean.2	It is mean to laugh at someone's mistake.
+park.1	We had a picnic in the park.
+park.2	You can park your bike behind the shop.
+train.1	The train leaves at seven thirty.
+train.2	She trains her dog to sit quietly.
+change.1	The wind changed direction in the afternoon.
+change.2	Keep the change, please.
+order.1	Put the pictures in the right order.
+order.2	We ordered two bowls of noodles.
+class.1	Our class has twenty-eight students.
+class.2	This ticket is for first-class travel.
+run.1	The children run around the playground.
+run.2	Her parents run a small bookshop.
+take.1	Please take this box to the office.
+take.2	We take the bus to school every day.
+get.1	I get a new book on my birthday.
+get.2	We get to the station at noon.
+make.1	We make paper flowers in art class.
+make.2	The funny story can make us laugh.
+head.1	She put a warm hat on her head.
+head.2	We head toward the gate after lunch.
+hand.1	Wash your hand before you eat.
+hand.2	Please hand me a pencil.
+face.1	A smile appeared on her face.
+face.2	We face a hard task together.
+point.1	The teacher wrote a point on the board.
+point.2	He will point at the map.
+rest.1	We rest under the tree after lunch.
+rest.2	I read the rest of the story.
+matter.1	This is a small matter, not a big problem.
+matter.2	It can matter that we arrive on time.
+present.1	She gave me a small present for my birthday.
+present.2	The students present their ideas to the class.
+store.1	The store on the corner sells fresh bread.
+store.2	We store the winter coats in a large box.
+close.1	The library is close to our school.
+close.2	Please close the window before the rain.
+fair.1	The quiz has fair and clear rules.
+fair.2	The book fair opens on Friday.
+last.1	The last bus leaves at ten.
+last.2	The meeting will last one hour.
+case.1	He kept his pencils in a small case.
+case.2	In that case, we should leave earlier.
+date.1	We set a date for the class trip.
+date.2	They went on a date to the museum.
+free.1	Are you free this afternoon?
+free.2	The story tells how they free the trapped bird.
+open.1	The door is open, so come in.
+open.2	Please open your books to page ten.
+clear.1	The sky is clear this morning.
+clear.2	We clear the table after dinner.
+hard.1	This puzzle is hard, but fun.
+hard.2	She studies hard for the test.
+fast.1	The fast train reaches the city at noon.
+fast.2	The little bird can fly fast.
+early.1	We took an early bus to the park.
+early.2	Please arrive early for the show.
+late.1	He was late for class yesterday.
+late.2	The bus came late after the storm.
+high.1	A high wall stands around the garden.
+high.2	The kite flew high above the trees.
+deep.1	The lake is deep and cold.
+deep.2	The roots grow deep into the soil.
+well.1	She sings well in the school choir.
+well.2	Grandpa feels well after a short rest.
+wrong.1	The wrong answer is easy to fix.
+wrong.2	The story teaches right from wrong.
+own.1	The house has its own small garden.
+own.2	They own a small farm near the river.
+return.1	We return home before dark.
+return.2	Please return the books to the library.
+leave.1	We leave school at half past three.
+leave.2	She is on leave this week.
+mind.1	A new idea came into his mind.
+mind.2	Do you mind if I open the window?
+rock.1	A smooth rock lay beside the path.
+rock.2	The wind can rock the small boat.
+wave.1	A big wave rolled onto the beach.
+wave.2	She will wave to us from the bus.
+plant.1	This plant needs water and light.
+plant.2	We plant young trees every spring.
+water.1	Please drink a glass of water.
+water.2	We water the flowers after school.
+film.1	The film about birds starts at six.
+film.2	They film the river in the early morning.
+picture.1	A picture of the mountain hangs in the hall.
+picture.2	Picture a quiet beach and a blue sky.
+record.1	The runner set a new school record.
+record.2	Please record the weather for one week.
+sound.1	A soft sound came from the garden.
+sound.2	The idea may sound good to everyone.
+bark.1	The bark of the old tree felt rough and warm.
+bark.2	The little dog likes to bark at passing bicycles.
+bear.1	A brown bear walked slowly along the riverbank.
+bear.2	I cannot bear the noise from the street at night.
+match.1	The match starts at four on the main field.
+match.2	He struck one match to light the candle.
+spring.1	In spring, the hills are covered with small flowers.
+spring.2	The villagers bring bottles to the spring for drinking water.
+fly.1	We watched the birds fly over the lake at dusk.
+fly.2	A fly landed on the edge of my notebook.
+coach.1	The coach told the players to drink enough water.
+coach.2	They took a coach from the city to the seaside town.
+tip.1	Here is a useful tip for remembering new words.
+tip.2	We left a small tip for the driver on the table.
+fan.1	The fan on the desk kept the room cool.
+fan.2	She is a fan of old films about trains.
+duck.1	A yellow duck followed its mother across the pond.
+duck.2	He had to duck when the ball flew past his head.
+bow.1	The performers bow together at the end of the show.
+bow.2	She tied a blue bow in her hair before the party.
+address.1	Please write your address clearly on the envelope.
+address.2	The team met to address the problem before it grew worse.
+answer.1	I checked my answer before handing in the sheet.
+answer.2	Please answer the phone if it rings.
+attack.1	The dog barked at the stranger but did not attack.
+attack.2	He had a sudden attack of coughing in the hall.
+bad.1	The storm caused bad damage to the roof.
+bad.2	There is some bad in every careless choice.
+bar.1	They stopped for a cold drink at a small bar.
+bar.2	A fallen tree barred the path to the river.
+battle.1	The story describes a long battle for clean water.
+battle.2	Farmers battled the dry weather for weeks.
+beer.1	The café serves cold beer beside the river.
+beer.2	He ordered a beer and sat by the window.
+best.1	This is the best route to the village in winter.
+best.2	She performs best when she has time to prepare.
+better.1	A better plan would save both time and paper.
+better.2	The second group worked better after a short rest.
+clean.1	Please use a clean cup for the tea.
+clean.2	We clean the classroom every Friday.
+contract.1	Read the contract before you sign your name.
+contract.2	Metal tends to contract as it cools.
+court.1	The small court behind the school is used for basketball.
+court.2	A careless remark may court unnecessary trouble.
+credit.1	She earned credit for the extra work she did.
+credit.2	The team credited their coach for the improvement.
+dance.1	The children dance to the music in the hall.
+dance.2	The school dance begins at seven.
+decrease.1	The number of cars will decrease if buses are frequent.
+decrease.2	There was a clear decrease in wasted water.
+design.1	The bridge design uses simple, strong lines.
+design.2	The class will design a new playground game.
+dream.1	Her dream is to build a small library.
+dream.2	I often dream of travelling by train.
+drink.1	Drink some water after the long run.
+drink.2	He bought a cold drink at the station.
+email.1	I sent an email to confirm the meeting.
+email.2	Please email the file before noon.
+fire.1	The campers built a small fire near the tents.
+fire.2	The soldiers were ordered not to fire across the river.
+focus.1	Try to focus on one task at a time.
+focus.2	The focus of the lesson was water safety.
+full.1	The basket is full of fresh apples.
+full.2	After lunch, everyone felt full and sleepy.
+good.1	A good map is useful in the mountains.
+good.2	The new garden has brought good to the whole street.
+help.1	Please help the younger children cross the road.
+help.2	We asked the teacher for help with the project.
+increase.1	The town plans to increase the number of bike lanes.
+increase.2	There was a sharp increase in visitors this spring.
+long.1	The long bridge crosses the wide river.
+long.2	The children long for the first snow of winter.
+love.1	I love reading stories about the sea.
+love.2	Her love of music began at an early age.
+low.1	A low wall separates the garden from the road.
+low.2	The plane flew low over the fields.
+new.1	She wore a new coat to the ceremony.
+new.2	The new pupil was new to the town and to the school.
+object.1	A small metal object lay under the bench.
+object.2	Several parents object to the late starting time.
+old.1	The old man walks slowly along the river.
+old.2	They repaired the old wooden bridge last summer.
+paper.1	Write the answer on a clean sheet of paper.
+paper.2	They plan to paper the bedroom wall this weekend.
+permit.1	You need a permit to camp in the forest.
+permit.2	The rules do not permit swimming after dark.
+phone.1	My phone rang during the meeting.
+phone.2	Please phone your parents when you arrive.

@@ -1,0 +1,68 @@
+{
+  "version": "1.65.0",
+  "rows": 42,
+  "by_type": {
+    "core": {
+      "n": 12,
+      "mean_overall": 4.938,
+      "below_5_items": [
+        "sg165-002",
+        "sg165-007",
+        "sg165-010"
+      ]
+    },
+    "passage": {
+      "n": 6,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "phrase": {
+      "n": 6,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "sense": {
+      "n": 6,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "usage": {
+      "n": 12,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    }
+  },
+  "mean_scores": {
+    "accuracy_1_5": 5.0,
+    "naturalness_1_5": 4.976,
+    "age_fit_1_5": 4.952,
+    "translation_1_5": 5.0
+  },
+  "mean_overall": 4.982,
+  "pass_rate": 1.0,
+  "below_5_count": 3,
+  "below_5_sample": [
+    {
+      "item_id": "sg165-002",
+      "type": "core",
+      "source_id": "ostler",
+      "comment": "ostler 为古旧词，词条仍保留但适龄性一般；例句与译文准确。"
+    },
+    {
+      "item_id": "sg165-007",
+      "type": "core",
+      "source_id": "cistern",
+      "comment": "cistern 属低频具体名词，适龄性一般；例句自然、译文准确。"
+    },
+    {
+      "item_id": "sg165-010",
+      "type": "core",
+      "source_id": "excellently",
+      "comment": "handled the soup excellently 搭配略显生硬，建议后续改为 prepared/made the soup well 类表达。"
+    }
+  ],
+  "reviewer_type": "ai_simulated_teacher",
+  "synthetic": true,
+  "human_review": false,
+  "caveat": "本审计为 42 条分层样本的 AI 模拟教师评分，用于发现明显语义与译文问题；不是真人双盲评分，不构成全库语义准确率估计。"
+}

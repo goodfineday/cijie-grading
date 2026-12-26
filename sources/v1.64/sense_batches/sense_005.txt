@@ -1,0 +1,200 @@
+remark.v147.355	A kind remark from the teacher encouraged the boy.
+remind.v147.356	Please remind me to return the keys tomorrow.
+remove.v147.357	Please remove your shoes before entering the room.
+repeat.v147.358	Could you repeat the question a little slower?
+replace.v147.359	We need to replace the broken window before winter.
+reply.v147.360	She will reply to your letter by Friday.
+report.v147.361	The science report included three simple charts.
+represent.v147.362	Each class will represent one country at the fair.
+request.v147.363	The librarian answered our request for more books.
+require.v147.364	The job will require patience and careful work.
+research.v147.365	Their research explores how birds find their homes.
+reserve.v147.366	We will reserve two seats for the evening talk.
+resist.v147.367	The small tree could hardly resist the strong wind.
+respect.v147.368	We should respect the rules of the public library.
+respond.v147.369	The plant responds quickly to warm sunlight.
+result.v147.370	The result of the experiment surprised us all.
+retire.v147.371	My grandfather will retire from the factory next year.
+reveal.v147.372	The old map reveals a path we never noticed.
+review.v147.373	We review new words at the start of each lesson.
+reward.v147.374	A quiet morning walk is a reward after a busy week.
+rich.v147.375	The valley has rich soil for growing vegetables.
+ride.v147.376	We ride our bikes to school when the weather is clear.
+ring.v147.377	The school bell will ring at eight sharp.
+rise.v147.378	The sun will rise behind the eastern hills.
+risk.v147.379	Walking on wet rocks carries a real risk of slipping.
+road.v147.380	A narrow road connects the farm to the town.
+roll.v147.381	The ball can roll across the smooth floor.
+root.v147.382	One long root reached the water deep below.
+rough.v147.383	The rough path was difficult for the little cart.
+round.v147.384	They sat at a round table beside the window.
+route.v147.385	This route passes the old mill and the lake.
+rule.v147.386	One simple rule keeps the reading room quiet.
+rush.v147.387	Do not rush through the test without checking your answers.
+safe.v147.388	The bridge is safe for walkers and bicycles.
+sail.v147.389	The fishing boats sail early in the morning.
+sale.v147.390	The school book sale raised money for the library.
+sample.v147.391	The teacher showed a small sample of river water.
+save.v147.392	Please save your work before closing the computer.
+scene.v147.393	The painting shows a peaceful scene in the countryside.
+schedule.v147.394	The new schedule gives us more time for reading.
+scheme.v147.395	The town approved a scheme to plant trees along the road.
+score.v147.396	The team managed to score in the final minute.
+search.v147.397	We search the shelves for the missing atlas.
+season.v147.398	Spring is my favorite season in this valley.
+seat.v147.399	The new hall can seat four hundred visitors.
+secret.v147.400	The recipe's secret is a spoon of fresh honey.
+section.v147.401	The children's section is on the second floor.
+secure.v147.402	Make sure the rope is secure before you climb.
+seek.v147.403	The students seek help when the task is too hard.
+select.v147.404	Please select three books for the reading circle.
+sell.v147.405	The farm sells fresh eggs at the Saturday market.
+senior.v147.406	The senior students guide the younger ones at lunch.
+sense.v147.407	A sense of calm filled the early morning garden.
+separate.v147.408	Please separate the paper and plastic into two boxes.
+serious.v147.409	The doctor said the small injury was not serious.
+serve.v147.410	The small cafe serves hot soup on cold days.
+service.v147.411	The bus service to the village runs every hour.
+settle.v147.412	The two families settled the dispute over the fence.
+several.v147.413	Several birds gathered on the telephone wire.
+shake.v147.414	The strong wind began to shake the window frames.
+shape.v147.415	The cloud changed shape as the wind grew stronger.
+share.v147.416	The two classes share the small garden behind the school.
+sharp.v147.417	A sharp turn in the road surprised the driver.
+shelter.v147.418	The old shed gave the goats shelter from the rain.
+shift.v147.419	The wind began to shift toward the west.
+shine.v147.420	The morning sun began to shine through the clouds.
+ship.v147.421	The company will ship the books to the school.
+shock.v147.422	The sudden news came as a shock to the whole town.
+short.v147.423	We are short of chairs for the evening meeting.
+shoulder.v147.424	He carried the heavy bag on one shoulder.
+shout.v147.425	Please do not shout in the quiet reading room.
+shut.v147.426	Please shut the window before the rain comes in.
+side.v147.427	The narrow path runs along the side of the hill.
+sign.v147.428	A small sign marks the entrance to the garden.
+silent.v147.429	The whole hall became silent as the lights went down.
+similar.v147.430	The two drawings look similar at first glance.
+simple.v147.431	A simple meal of rice and vegetables was enough.
+single.v147.432	A single lamp lit the narrow staircase.
+sink.v147.433	The heavy stone will sink to the bottom of the pond.
+sit.v147.434	We sit under the old tree when the sun is strong.
+site.v147.435	The old mill site is now a quiet picnic spot.
+size.v147.436	The size of the box surprised everyone.
+skill.v147.437	Basket weaving is a useful skill in the village.
+skin.v147.438	The skin of the apple is thin and bright red.
+sky.v147.439	The sky turned pink and gold after sunset.
+slide.v147.440	The wet leaves made the boy slide on the path.
+slight.v147.441	There was a slight change in the wind before noon.
+slip.v147.442	Be careful not to slip on the wet stone steps.
+slow.v147.443	The bus began to slow as it reached the school.
+smart.v147.444	She found a smart way to save water in the garden.
+smell.v147.445	The kitchen began to smell of fresh bread.
+smile.v147.446	The old teacher would smile at every small success.
+smooth.v147.447	The smooth stones were warm under our feet.
+soft.v147.448	The soft light of evening filled the room.
+soil.v147.449	The soil in the valley is dark and rich.
+solar.v147.450	The school installed solar panels on the roof.
+solid.v147.451	The old bridge has a solid stone base.
+solve.v147.452	The class worked together to solve the puzzle.
+sort.v147.453	Please sort the books by size and subject.
+soul.v147.454	The quiet music seemed to speak to the soul.
+sour.v147.455	The green apple tasted sharp and sour.
+space.v147.456	There is enough space for a small reading corner.
+spare.v147.457	He keeps a spare pencil in his school bag.
+speech.v147.458	Her short speech thanked everyone who helped.
+speed.v147.459	The bicycle picked up speed on the downhill road.
+spell.v147.460	Can you spell the last name carefully?
+spend.v147.461	We spend Sunday mornings working in the garden.
+spirit.v147.462	The team showed a strong spirit after the loss.
+split.v147.463	The class will split into four small groups.
+sport.v147.464	Swimming is a popular sport in this coastal town.
+spot.v147.465	A quiet spot by the river is perfect for reading.
+spread.v147.466	The smell of soup began to spread through the house.
+square.v147.467	A small market fills the square on Saturdays.
+stage.v147.468	The choir stood on the stage under a warm light.
+stair.v147.469	The wooden stair creaked under his feet.
+stand.v147.470	The old lamp stands beside the reading chair.
+standard.v147.471	The school keeps a high standard of neat writing.
+star.v147.472	One bright star appeared above the dark hills.
+start.v147.473	The race will start at nine in the morning.
+state.v147.474	The old house is in a poor state after the storm.
+station.v147.475	The bus station is next to the public library.
+stay.v147.476	Please stay close to the group on the mountain path.
+steady.v147.477	A steady rain fell throughout the morning.
+steal.v147.478	The cat tried to steal a fish from the kitchen.
+steam.v147.479	Steam rose from the kettle on the stove.
+steel.v147.480	The bridge's steel beams held against the strong wind.
+step.v147.481	The first step is to measure the garden carefully.
+stick.v147.482	He used a long stick to reach the fruit.
+still.v147.483	The lake was still in the early morning air.
+stomach.v147.484	A warm drink settled his stomach after the long walk.
+stone.v147.485	A flat stone made a good seat by the stream.
+stop.v147.486	The rain will stop before the evening show.
+storm.v147.487	The storm brought branches down across the road.
+story.v147.488	The teacher read a story about a clever fox.
+straight.v147.489	A straight path runs from the gate to the well.
+strange.v147.490	A strange sound came from the empty attic.
+street.v147.491	The narrow street is lined with small shops.
+strength.v147.492	The team's greatest strength is its careful planning.
+stress.v147.493	Slow breathing can reduce stress before a test.
+stretch.v147.494	The desert can stretch for miles beyond the town.
+strict.v147.495	The teacher is strict about safety in the lab.
+strike.v147.496	The clock will strike twelve at noon.
+string.v147.497	She tied the parcel with a thin cotton string.
+strong.v147.498	A strong wind blew across the open field.
+struggle.v147.499	The small plant struggles to grow in dry soil.
+stuff.v147.500	Please clear your stuff from the shared table.
+succeed.v147.501	The team worked hard and managed to succeed.
+success.v147.502	The book fair was a great success.
+sudden.v147.503	A sudden change in the weather ended our picnic.
+suffer.v147.504	Young plants suffer when the soil stays too wet.
+suit.v147.505	The blue curtain will suit the small window.
+supply.v147.506	The farm will supply fresh vegetables to the school.
+support.v147.507	The old wall supports the weight of the heavy roof.
+suppose.v147.508	I suppose the train will be a few minutes late.
+surface.v147.509	The surface of the pond was covered with leaves.
+surprise.v147.510	The small party was a lovely surprise for her.
+survive.v147.511	Few flowers survive the first heavy frost.
+sweet.v147.512	The ripe melon tasted sweet and cool.
+swing.v147.513	The old gate began to swing in the evening wind.
+system.v147.514	The town has a simple system for collecting rainwater.
+talk.v147.515	We talk about books during lunch on Fridays.
+taste.v147.516	The soup tastes better with a little fresh herbs.
+teach.v147.517	My aunt will teach music at the village school.
+tear.v147.518	Be careful not to tear the old map along the fold.
+tell.v147.519	Please tell me how the story ends.
+tend.v147.520	Students tend to read more when books are nearby.
+term.v147.521	The new term begins on the first Monday of September.
+terrible.v147.522	The traffic was terrible after the heavy rain.
+thank.v147.523	I thank my classmates for their patient help.
+thick.v147.524	A thick fog covered the valley in the morning.
+thin.v147.525	The thin ice was not safe for walking.
+thing.v147.526	The first thing we need is a clear plan.
+think.v147.527	Think carefully before you choose the answer.
+thought.v147.528	A helpful thought came to him during the walk.
+threat.v147.529	The dry weather is a threat to young crops.
+throat.v147.530	Warm honey tea soothed his sore throat.
+throughout.v147.531	The festival runs throughout the first week of May.
+throw.v147.532	Please throw the ball gently to the little child.
+ticket.v147.533	She bought a ticket for the evening concert.
+tidy.v147.534	Keep your desk tidy before the class ends.
+tie.v147.535	Please tie the parcel with a strong string.
+tight.v147.536	The lid was tight and hard to open.
+time.v147.537	We had a wonderful time in the mountain village.
+tiny.v147.538	A tiny bird landed on the window ledge.
+tired.v147.539	The hikers felt tired after the long climb.
+title.v147.540	The title of the book is hidden under the dust.
+tone.v147.541	The soft tone of her voice calmed the child.
+tongue.v147.542	The cold ice made his tongue feel numb.
+tool.v147.543	A simple tool can make the work much easier.
+top.v147.544	Snow remained on the top of the mountain.
+total.v147.545	The total of the three classes was ninety students.
+touch.v147.546	Please do not touch the wet paint on the wall.
+tough.v147.547	The team faced a tough match in the rain.
+tour.v147.548	The morning tour visits the old mill and the harbor.
+tower.v147.549	The old clock tower can be seen from the station.
+track.v147.550	A narrow track leads from the farm to the river.
+trade.v147.551	The town's main trade is fishing and boat repair.
+traffic.v147.552	Traffic slows down near the school gate.
+trip.v147.553	Our class trip to the museum was both fun and useful.
+trouble.v147.554	The leaking tap caused trouble for the whole family.

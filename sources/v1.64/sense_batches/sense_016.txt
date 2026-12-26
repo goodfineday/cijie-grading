@@ -1,0 +1,46 @@
+phrase.1670	She spoke slowly so as to be understood.
+phrase.1671	The plan takes account of the weather.
+phrase.1672	The city took steps to protect the old trees.
+phrase.1673	The child will cling to his mother's hand.
+phrase.1674	The road in question is closed for repair.
+phrase.1675	The early frost caught the farmers off guard.
+phrase.1676	At a glance, the two maps look alike.
+phrase.1677	The new parking rule is now in force.
+phrase.1678	We are aware that the test will be harder.
+phrase.1679	She is confident of her final result.
+phrase.1680	The old guide is faithful to the original map.
+phrase.1681	The room is free from smoke and dust.
+phrase.1682	The test is independent of classroom teaching.
+phrase.1683	He is indifferent to the loud noise.
+phrase.1684	My cousin is keen on old trains.
+phrase.1685	The office is occupied with the new project.
+phrase.1686	Most parents are opposed to the change.
+phrase.1687	We are optimistic about the final result.
+phrase.1688	The coach is patient with younger players.
+phrase.1689	He is pessimistic about the road ahead.
+phrase.1690	The new reading room is popular with students.
+phrase.1691	She is serious about learning the violin.
+phrase.1692	We are thankful for your timely help.
+phrase.1693	He was unaware of the rule change.
+phrase.1694	She will make a complaint about the noisy machine.
+phrase.1695	Students should have a say in club activities.
+phrase.1696	You have a point about the time limit.
+phrase.1697	May I have a word with your teacher?
+phrase.1698	The new rule will take effect next month.
+phrase.1699	The teacher took notice of her quiet progress.
+phrase.1700	We paid a visit to the old library.
+phrase.1701	The city brought the new law into effect.
+phrase.1702	The new bridge came into use last spring.
+phrase.1703	The group came to a conclusion after a long talk.
+phrase.1704	Please give an account of what you saw.
+phrase.1705	Old friends should not lose touch so easily.
+phrase.1706	Do not lose heart after one failure.
+phrase.1707	He walks daily to lose weight safely.
+phrase.1708	The boys played a trick on their coach.
+phrase.1709	They put the blame on the broken sign.
+phrase.1710	Older students set a good example for newcomers.
+phrase.1711	The first runner set the pace for the team.
+phrase.1712	Farmers strike a balance between growth and nature.
+phrase.1713	The students took a stand against littering.
+phrase.1714	The diary throws light on life a century ago.
+phrase.1715	She makes a point of checking every answer.

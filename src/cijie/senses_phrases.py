@@ -27,6 +27,7 @@ from .senses_v153 import SENSE_V153_ENTRIES
 from .phrases_v153 import PHRASE_V153_ENTRIES
 from .senses_v154 import SENSE_V154_ENTRIES
 from .phrases_v154 import PHRASE_V154_ENTRIES
+from .senses_phrases_v165 import PHRASE_V165_ENTRIES, SENSE_V165_ENTRIES
 
 SENSE_ENTRIES: List[Dict[str, str]] = [
     {"word": "bank", "sense_id": "bank.1", "pos": "noun", "meaning_zh": "银行", "example_original": "The bank opens at nine in the morning.", "grade_band": "G1"},
@@ -167,6 +168,22 @@ for _e in PHRASE_V154_ENTRIES:
     PHRASE_ENTRIES.append(_e)
     _phrase_keys.add(_pk)
 
+# v1.65：新增 41 条高学段学术多义义项与 60 条学术搭配/逻辑短语，沿用同一去重规则。
+for _e in SENSE_V165_ENTRIES:
+    _key = (_e["word"].lower(), _e["pos"], _e["meaning_zh"])
+    if _e["sense_id"] in _sense_ids or _key in _sense_keys:
+        continue
+    SENSE_ENTRIES.append(_e)
+    _sense_ids.add(_e["sense_id"])
+    _sense_keys.add(_key)
+
+for _e in PHRASE_V165_ENTRIES:
+    _pk = _e["phrase"].strip().lower()
+    if _pk in _phrase_keys:
+        continue
+    PHRASE_ENTRIES.append(_e)
+    _phrase_keys.add(_pk)
+
 def _load_sense_zh() -> Dict[str, str]:
     """v1.64：加载义项/短语示例中文译文（原创译文，AI 辅助，synthetic=true）。"""
     import csv
@@ -185,9 +202,17 @@ def _load_sense_zh() -> Dict[str, str]:
 
 SENSE_EXAMPLE_ZH_V164 = _load_sense_zh()
 for _idx, _e in enumerate(PHRASE_ENTRIES, start=1):
-    _e["example_zh"] = SENSE_EXAMPLE_ZH_V164.get(f"phrase.{_idx:04d}", "")
+    if not _e.get("example_zh"):
+        _e["example_zh"] = SENSE_EXAMPLE_ZH_V164.get(f"phrase.{_idx:04d}", "")
+# v1.65 语义审校修正：bring in new bikes 的“新车”易被理解为机动车，改为“新自行车”。
+_PHRASE_ZH_FIXES_V165 = {"phrase.0203": "学校将为安全课引进新自行车。"}
+for _idx, _e in enumerate(PHRASE_ENTRIES, start=1):
+    _pid = f"phrase.{_idx:04d}"
+    if _pid in _PHRASE_ZH_FIXES_V165:
+        _e["example_zh"] = _PHRASE_ZH_FIXES_V165[_pid]
 for _e in SENSE_ENTRIES:
-    _e["example_zh"] = SENSE_EXAMPLE_ZH_V164.get(_e["sense_id"], "")
+    if not _e.get("example_zh"):
+        _e["example_zh"] = SENSE_EXAMPLE_ZH_V164.get(_e["sense_id"], "")
 
 SENSE_BY_ID: Dict[str, Dict[str, str]] = {e["sense_id"]: e for e in SENSE_ENTRIES}
 PHRASE_BY_TEXT: Dict[str, Dict[str, str]] = {e["phrase"]: e for e in PHRASE_ENTRIES}

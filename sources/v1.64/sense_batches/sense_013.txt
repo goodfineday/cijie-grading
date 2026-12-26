@@ -1,0 +1,200 @@
+phrase.1070	Bike riding is on the increase in the town center.
+phrase.1071	The cow was on the loose until a farmer closed the gate.
+phrase.1072	The escaped rabbit was on the run for two days.
+phrase.1073	The old theater is on the brink of closing.
+phrase.1074	The two sides were on the verge of an agreement.
+phrase.1075	The village lies on the edge of a wide forest.
+phrase.1076	The guards stayed on the alert during the storm.
+phrase.1077	The whole family is on the move before sunrise.
+phrase.1078	There was no delay on the part of the delivery team.
+phrase.1079	She was on the point of leaving when the phone rang.
+phrase.1080	He teaches piano on the side of his library job.
+phrase.1081	The train left at six on the dot.
+phrase.1082	On no account should visitors feed the animals.
+phrase.1083	The two schools are on good terms and share books.
+phrase.1084	Your application is on file until the end of the month.
+phrase.1085	It has been raining on and off since morning.
+phrase.1086	The town began planting trees on a large scale.
+phrase.1087	The new lock should settle the problem once and for all.
+phrase.1088	The team will finish the bridge one way or another.
+phrase.1089	The new road will open up the remote valley.
+phrase.1090	Many students opt for the early bus to avoid traffic.
+phrase.1091	Families may opt out of the paper newsletter.
+phrase.1092	The decorations were a little over the top but cheerful.
+phrase.1093	He decided to own up and pay for the broken cup.
+phrase.1094	The campers began to pack up before the rain arrived.
+phrase.1095	The old tree in the square passed away after the dry summer.
+phrase.1096	The small market passed off without any trouble.
+phrase.1097	The heat made one runner pass out near the finish.
+phrase.1098	The editor chose to pass over the small spelling error.
+phrase.1099	The early train will pass through three quiet villages.
+phrase.1100	Do not pass up the chance to visit the old mill.
+phrase.1101	The two friends met to patch up their quarrel.
+phrase.1102	Drivers should pay heed to the new speed signs.
+phrase.1103	The concert will pay tribute to the town's folk musicians.
+phrase.1104	The old paint began to peel off the wooden door.
+phrase.1105	The school will phase in the new timetable over two terms.
+phrase.1106	The town plans to phase out single-use plastic bags.
+phrase.1107	The older children should not pick on the new student.
+phrase.1108	The teacher quickly picked up on the change in her mood.
+phrase.1109	Leaflets began to pile up beside the classroom door.
+phrase.1110	It is hard to pin down the exact date of the old letter.
+phrase.1111	Everyone pitched in to move the heavy tables.
+phrase.1112	Small daily habits play a part in saving water.
+phrase.1113	The coach tried to play down the team's chances.
+phrase.1114	The final scene plays out in a quiet railway station.
+phrase.1115	The old car tends to play up in cold weather.
+phrase.1116	The guide pointed at the ancient bridge on the map.
+phrase.1117	Friends should not poke fun at each other's accents.
+phrase.1118	The hungry hikers polished off the whole pot of noodles.
+phrase.1119	She poured out her worries to her older sister.
+phrase.1120	The team decided to press ahead despite the delay.
+phrase.1121	Parents pressed for a safer crossing near the school.
+phrase.1122	The students prevailed on the principal to extend library hours.
+phrase.1123	Owls often prey on mice in the open fields.
+phrase.1124	A wooden stick helped prop up the leaning plant.
+phrase.1125	Residents protested against the plan to fill the pond.
+phrase.1126	The simple idea proved to be very useful.
+phrase.1127	The blue boat began to pull ahead near the bridge.
+phrase.1128	The children pulled apart the old toy to see the spring.
+phrase.1129	The army pulled back from the border town.
+phrase.1130	The train pulled in just as the rain started.
+phrase.1131	The team had to pull out of the contest.
+phrase.1132	The driver pulled over to ask for directions.
+phrase.1133	When the storm hit, the neighbors pulled together.
+phrase.1134	A taxi pulled up outside the museum.
+phrase.1135	Students pushed for a second water fountain.
+phrase.1136	The council pushed through the new park plan.
+phrase.1137	The guide managed to put across the safety rules clearly.
+phrase.1138	The new rule put an end to late-night noise.
+phrase.1139	The delay was put down to a fault in the signal.
+phrase.1140	Please put the files in order before you leave.
+phrase.1141	A little paint will put the old bench right.
+phrase.1142	The operator put the call through to the front desk.
+phrase.1143	The clear results put the rumor to rest.
+phrase.1144	It took the class an hour to puzzle out the riddle.
+phrase.1145	Visitors queue up early for the morning ferry.
+phrase.1146	The hall began to quiet down as the lights dimmed.
+phrase.1147	The shop managed to rack up record sales in spring.
+phrase.1148	The classes range from pottery to robotics.
+phrase.1149	The school reached out to families affected by the flood.
+phrase.1150	Before the trip, we read up on local birds.
+phrase.1151	The new team will have to reckon with a tight schedule.
+phrase.1152	The journal helps students reflect on their own learning.
+phrase.1153	Many visitors regard the old bridge as the town's symbol.
+phrase.1154	The family began to run up a large bill for repairs.
+phrase.1155	The quiet village is a far cry from the busy city.
+phrase.1156	Checking the locks became a matter of course for him.
+phrase.1157	The new library is a stone's throw from the school.
+phrase.1158	Above all, keep calm during the test.
+phrase.1159	A senior student will act as guide for the visitors.
+phrase.1160	I knew all along that the key was in your bag.
+phrase.1161	All in all, the trip was a happy success.
+phrase.1162	The road was muddy, but we went all the same.
+phrase.1163	A small bakery is around the corner from the station.
+phrase.1164	As a matter of fact, I finished the book last night.
+phrase.1165	The plan is as follows: first read, then discuss.
+phrase.1166	As for the tickets, I will collect them tomorrow.
+phrase.1167	There is still some doubt as to the date.
+phrase.1168	My teacher asked after my grandmother's health.
+phrase.1169	We asked around to find the best repair shop.
+phrase.1170	Please attach the label to the front of the box.
+phrase.1171	He can read for two hours at a stretch.
+phrase.1172	The team wanted to finish the task at any cost.
+phrase.1173	Lamps stood at intervals along the path.
+phrase.1174	The story is at odds with the old record.
+phrase.1175	The small boat spent two days at sea.
+phrase.1176	He finished the race at the cost of a sore knee.
+phrase.1177	The children cheered at the sight of the snow.
+phrase.1178	At times, the busy road becomes very quiet.
+phrase.1179	He put the map back to front on the wall.
+phrase.1180	The summer sun beat down on the empty square.
+phrase.1181	What will become of the old cinema?
+phrase.1182	The kitten seemed to beg for a little milk.
+phrase.1183	Many volunteers worked behind the scenes to prepare the hall.
+phrase.1184	He had to bend down to pick up the paper.
+phrase.1185	Families are better off with a clean water supply.
+phrase.1186	Reading between the lines, we saw that he was worried.
+phrase.1187	The quality of the old wood is beyond doubt.
+phrase.1188	The apples hung high beyond reach.
+phrase.1189	Bit by bit, the garden began to look lovely.
+phrase.1190	The young bird tried to break away from the nest.
+phrase.1191	I need to brush up my French before the trip.
+phrase.1192	The teacher called out each student's name.
+phrase.1193	He tried to cover up the mistake with a smile.
+phrase.1194	The two sisters help each other with homework.
+phrase.1195	Either way, we need to leave before six.
+phrase.1196	Even though it was late, the lights were still on.
+phrase.1197	She has kept that notebook ever since college.
+phrase.1198	The new student soon began to fit in.
+phrase.1199	Let us sit under the tree for a while.
+phrase.1200	The new filter keeps the water free from dust.
+phrase.1201	The farmers will get in the wheat before the rain.
+phrase.1202	The old road gave way to a wider path.
+phrase.1203	He would never go back on a promise to a friend.
+phrase.1204	We always have a good time at the school fair.
+phrase.1205	Do you have any particular book in mind?
+phrase.1206	We have no choice but to wait for the next bus.
+phrase.1207	The children headed for the playground after class.
+phrase.1208	In comparison with last year, the river is cleaner.
+phrase.1209	The school stays in contact with every family.
+phrase.1210	The small birds are in danger during a storm.
+phrase.1211	The shop was in debt after the long closure.
+phrase.1212	Clean water is always in demand here.
+phrase.1213	The rainy season began in earnest in June.
+phrase.1214	She gave him a pencil in exchange for a notebook.
+phrase.1215	Most students were in favor of the reading corner.
+phrase.1216	The bus arrived in good time for the train.
+phrase.1217	The concert was held in honor of the old teacher.
+phrase.1218	The visitors stood in line outside the museum.
+phrase.1219	Please keep your books in order on the shelf.
+phrase.1220	Make sure the ladder is in place before climbing.
+phrase.1221	A big surprise was in store for the class.
+phrase.1222	He waited in vain for the bus after midnight.
+phrase.1223	The rule was made in the interest of safety.
+phrase.1224	They ate their lunch in the open.
+phrase.1225	She stayed in touch with her old classmates.
+phrase.1226	Please confirm the booking in writing.
+phrase.1227	Please keep down the noise after nine.
+phrase.1228	Do you know about the new reading program?
+phrase.1229	The factory had to lay off some workers.
+phrase.1230	Please lay out the map on the table.
+phrase.1231	We can learn from both mistakes and success.
+phrase.1232	Please leave the sleeping baby alone.
+phrase.1233	He can hardly walk, let alone climb the hill.
+phrase.1234	The boy finally let go of the kite string.
+phrase.1235	She began to look through the old photo album.
+phrase.1236	Make certain that the door is locked.
+phrase.1237	The path makes for the old mill by the river.
+phrase.1238	It is unkind to make fun of a classmate's accent.
+phrase.1239	The new hall was named after the old headmaster.
+phrase.1240	Never mind the small mistake; keep going.
+phrase.1241	No doubt, the garden will look lovely in spring.
+phrase.1242	No matter how hard it rains, the lesson will continue.
+phrase.1243	She visits the old market now and again.
+phrase.1244	You may borrow the book on condition that you return it.
+phrase.1245	Why on earth did the gate stay open all night?
+phrase.1246	It rained for three days on end.
+phrase.1247	A teacher was on hand to answer questions.
+phrase.1248	One should learn to solve problems on one's own.
+phrase.1249	The decision was made on the basis of the survey.
+phrase.1250	The young parents are always on the go.
+phrase.1251	Once upon a time, a quiet river ran through the town.
+phrase.1252	The walk takes an hour or so.
+phrase.1253	Other than a small scratch, the bike is perfect.
+phrase.1254	The game was canceled owing to the storm.
+phrase.1255	The customer agreed to pay up by Friday.
+phrase.1256	Quite a few visitors came to the spring fair.
+phrase.1257	Everyone may join regardless of age or background.
+phrase.1258	The old song reminds me of summer evenings.
+phrase.1259	We ran across an old friend at the market.
+phrase.1260	The clock ran out of power before midnight.
+phrase.1261	The boy ran up to the gate to meet his friend.
+phrase.1262	The school will send out the letters on Monday.
+phrase.1263	The storm set back the bridge repairs by a week.
+phrase.1264	The driver set down the box beside the door.
+phrase.1265	We had to settle for a simpler design.
+phrase.1266	He likes to show off his new bicycle.
+phrase.1267	The two runners crossed the line side by side.
+phrase.1268	You may stay so long as you keep quiet.
+phrase.1269	I cannot speak for the whole group, but I agree.

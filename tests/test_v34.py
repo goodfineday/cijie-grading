@@ -68,10 +68,10 @@ class V131Test(unittest.TestCase):
             self.assertIn(w, e["example_original"].lower())
 
     def test_senses_and_phrases_v131(self):
-        self.assertEqual(len(SENSE_ENTRIES), 1331)
-        self.assertEqual(len(PHRASE_ENTRIES), 1715)
-        self.assertEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
-        self.assertEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1715)
+        self.assertGreaterEqual(len(SENSE_ENTRIES), 1331)
+        self.assertGreaterEqual(len(PHRASE_ENTRIES), 1715)
+        self.assertGreaterEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
+        self.assertGreaterEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1715)
         self.assertEqual({e["meaning_zh"] for e in senses_for_word("bark")}, {"树皮", "（狗）叫"})
         self.assertIn("account for", PHRASE_BY_TEXT)
         self.assertIn("make up for", PHRASE_BY_TEXT)

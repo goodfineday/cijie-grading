@@ -77,7 +77,7 @@ def topic_words(topic: str) -> FrozenSet[str]:
     return _TOPIC_WORDS.get(topic, frozenset())
 
 
-def topics_for_word(word: str, family_base: str | None = None) -> list[str]:
+def topics_for_word(word: str, family_base: str | None = None, _apply_override: bool = True) -> list[str]:
     """返回一个词命中的全部原创话题 key（按 TOPIC_DEFS 顺序，去重）。
 
     v1.42：支持 ``family_base`` 词族回溯——当派生词本身没有直接主题线索时，
@@ -100,8 +100,16 @@ def topics_for_word(word: str, family_base: str | None = None) -> list[str]:
     if not hits and family_base:
         fb = str(family_base).strip().lower()
         if fb and fb != w:
-            return topics_for_word(fb)
-    return sorted(hits, key=lambda k: TOPIC_ORDER.get(k, 99))
+            return topics_for_word(fb, _apply_override=False)
+    ordered = sorted(hits, key=lambda k: TOPIC_ORDER.get(k, 99))
+    if not _apply_override:
+        return ordered
+    # v1.65：顶层查询与构建期索引使用同一套确定性纠错/补标，避免 API 与 TSV 不一致
+    try:
+        from .curriculum_topics_v165 import apply_precision_overrides
+        return apply_precision_overrides(w, ordered)
+    except Exception:
+        return ordered
 
 
 def topic_counts(words: Iterable[str]) -> Dict[str, int]:

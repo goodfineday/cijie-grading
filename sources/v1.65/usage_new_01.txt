@@ -1,0 +1,65 @@
+throughout|prep|throughout the year|全年；一年到头|throughout 后直接接时间名词，不加 in；不要说 in throughout the year。|neutral|The library stays open throughout the year.|这家图书馆全年开放。
+acquaintance|noun|a close acquaintance|一位熟人|acquaintance 指相识的人，不是亲密朋友；make someone's acquaintance 才是“结识某人”。|neutral|A close acquaintance helped me find the quiet reading room.|一位熟人帮我找到了那间安静的阅览室。
+assistance|noun|practical assistance|实际帮助|assistance 不可数，不说 an assistance；需要帮助常说 offer assistance to someone。|formal|The new students received practical assistance from the library staff.|新生们得到了图书馆工作人员的实际帮助。
+consciousness|noun|environmental consciousness|环保意识|表示“意识”时不可数，不说 an environmental consciousness；raise consciousness 指“提高意识”。|academic|The poster campaign raised environmental consciousness across the campus.|这场海报宣传活动提高了整个校园的环保意识。
+friendship|noun|a lifelong friendship|终生的友谊|friendship 通常不可数；表示一段具体的友情可用 a friendship，但不说 a lifelong friendships。|neutral|Their lifelong friendship began in a primary school science club.|他们终生的友谊始于小学的科学社团。
+instruction|noun|clear instruction|清晰的指示|instruction 表示“指导”时不可数；表示“用法说明”常用复数 instructions。|neutral|Read the clear instruction before you start the experiment.|开始实验前请先阅读清晰的指示。
+intelligence|noun|artificial intelligence|人工智能|intelligence 表示“智力、智能”时不可数，不说 an intelligence；指“情报”时也可作不可数名词。|academic|The class debated how artificial intelligence might change daily work.|班里讨论了人工智能可能如何改变日常工作。
+connection|noun|a direct connection|直接联系|表示“与……的联系”常用 connection with/to，不说 connection of；a connection between A and B 最自然。|neutral|The report shows a direct connection between sleep and concentration.|这份报告显示了睡眠与专注力之间的直接联系。
+consideration|noun|careful consideration|仔细考虑|consideration 表示“考虑”时不可数；take ... into consideration 是固定搭配，不说 take ... into consider。|formal|The committee gave careful consideration to the students' suggestion.|委员会仔细考虑了学生们的建议。
+admiration|noun|deep admiration|深深的钦佩|admiration 不可数，通常说 in admiration of 或 with admiration；不说 an admiration。|formal|The visitors watched the young pianist with deep admiration.|参观者们怀着深深的钦佩观看这位年轻钢琴家的演奏。
+employment|noun|full-time employment|全职工作|employment 表示“就业”时不可数；find employment 指“找到工作”，不说 find an employment。|formal|The training course prepares adults for full-time employment.|这门培训课程帮助成年人做好全职工作的准备。
+examination|noun|a final examination|期末考试|examination 表示“考试”可数；表示“检查”也常用 an examination of ...。|neutral|We have a final examination in history next Friday.|下周五我们有一场历史期末考试。
+description|noun|a brief description|简要描述|description 可数；表示“……的描述”用 a description of ...，不用 description about。|neutral|Please write a brief description of the picture in fifty words.|请用五十个词写出对这幅图的简要描述。
+disappointment|noun|deep disappointment|深深的失望|disappointment 不可数；表示“令人失望的人或事”时可说 a disappointment。|neutral|She tried not to show her deep disappointment after the race.|比赛后她尽量不流露出深深的失望。
+expedition|noun|a research expedition|科考探险|expedition 可数；go on an expedition 是固定搭配，不说 go to an expedition。|formal|The students followed a research expedition to the icy coast online.|学生们在线关注了一支前往冰海岸的科考探险队。
+conscience|noun|a clear conscience|问心无愧|conscience 可数，通常说 a clear/guilty conscience；不说 have a clean conscious。|neutral|He returned the lost wallet and slept with a clear conscience.|他归还了丢失的钱包，心安理得地睡了一觉。
+possibility|noun|a real possibility|真实的可能性|possibility 可数；表示“……的可能性”用 the possibility of doing，不用 possibility to do。|neutral|There is a real possibility that the school will add a robotics club.|学校很有可能会增设一个机器人社团。
+protection|noun|environmental protection|环境保护|protection 不可数；表示“保护……免受……”用 protection from/against，不用 protection of ... from 混淆。|neutral|The town planted more trees as part of its environmental protection plan.|镇上种了更多树，作为环境保护计划的一部分。
+consequence|noun|a serious consequence|严重后果|consequence 可数；as a consequence 表示“因此”，后面接结果，不接原因。|formal|Ignoring the safety rule can have a serious consequence.|忽视安全规则可能带来严重后果。
+department|noun|the research department|研究部门|department 可数；表示“某公司的某部门”用 the ... department，不加 of 时更自然。|neutral|She works in the research department of a small software company.|她在一家小型软件公司的研究部门工作。
+discussion|noun|a lively discussion|热烈的讨论|discussion 表示“讨论”可数；have a discussion about/on ...，不用 discuss about。|neutral|Our class had a lively discussion about online learning.|我们班就在线学习展开了热烈的讨论。
+distribution|noun|fair distribution|公平分配|distribution 表示“分配”时不可数；表示“分布”也常用 the distribution of ...。|academic|The chart compares the fair distribution of water among three villages.|这张图表比较了三个村庄之间水资源的公平分配。
+observation|noun|close observation|仔细观察|observation 表示“观察”时不可数；表示“观察到的结果”时可数。|academic|A week of close observation revealed how the birds used the feeder.|一周的仔细观察揭示了这些鸟如何使用喂食器。
+detective|noun|a private detective|私家侦探|detective 可数；表示职业身份时通常加 a/an，不说 work as detective。|neutral|The story follows a private detective who solves small mysteries.|这个故事讲述了一位破解小谜团的私家侦探。
+intellectual|noun|a leading intellectual|一位杰出知识分子|intellectual 作名词指“知识分子”，可数；作形容词是“智力的、知识分子的”。|formal|The lecture was given by a leading intellectual in language education.|这场讲座由语言教育领域的一位杰出学者主讲。
+settlement|noun|a peaceful settlement|和平解决|settlement 表示“解决办法”时可数；reach a settlement 指“达成和解”。|formal|Both sides worked hard to reach a peaceful settlement.|双方努力达成和平解决。
+association|noun|a close association|密切的联系|association 表示“联系”时常用 association with/between；表示“协会”时可数。|formal|The study found a close association between daily reading and vocabulary size.|研究发现每日阅读与词汇量之间存在密切联系。
+invitation|noun|a formal invitation|正式邀请|invitation 可数；表示“邀请某人做某事”用 an invitation to do，不用 invitation of doing。|neutral|I received a formal invitation to the science exhibition.|我收到了科学展览的正式邀请。
+neighborhood|noun|a quiet neighborhood|安静的街区|neighborhood 可数；in the neighborhood 表示“在附近”，不说 in the neighbor。|neutral|They moved to a quiet neighborhood near the river.|他们搬到了河边一个安静的街区。
+community|noun|the local community|当地社区|community 可数；表示“社区成员”时常用 the local community，谓语可用单数或复数。|neutral|The local community built a small garden beside the station.|当地社区在车站旁建了一个小花园。
+generation|noun|the younger generation|年轻一代|generation 可数；表示“一代人”用 a generation of ...，不用 a generation people。|neutral|The younger generation is learning to use digital tools responsibly.|年轻一代正在学习负责任地使用数字工具。
+responsibility|noun|shared responsibility|共同责任|responsibility 可数或不可数；表示“对……负责”用 responsibility for，不用 responsibility of doing。|formal|Protecting the river is a shared responsibility of every family.|保护河流是每个家庭的共同责任。
+equipment|noun|scientific equipment|科学设备|equipment 不可数，不说 equipments 或 an equipment；一件设备可说 a piece of equipment。|neutral|The school bought new scientific equipment for the physics lab.|学校为物理实验室购买了新的科学设备。
+instrument|noun|a musical instrument|乐器|instrument 可数；表示“演奏乐器”用 play an instrument，不加 the（泛指时）。|neutral|Every student in the band plays at least one musical instrument.|乐队里每个学生至少会演奏一种乐器。
+introduction|noun|a brief introduction|简短介绍|introduction 可数；表示“对……的介绍”用 an introduction to ...，不用 introduction of ... 表示学科入门。|neutral|The teacher gave a brief introduction to the new course.|老师对新课程作了简短介绍。
+organization|noun|an international organization|国际组织|organization 可数；拼写用 organization（美）或 organisation（英），同一篇文章保持一致。|formal|The students wrote a report about an international organization that protects wetlands.|学生们写了一份关于一个保护湿地的国际组织的报告。
+arrangement|noun|a practical arrangement|切实的安排|arrangement 表示“安排”常用复数 arrangements；make arrangements for ... 是固定搭配。|neutral|We made a practical arrangement for sharing the classroom computers.|我们为共享教室电脑做了切实的安排。
+obedience|noun|strict obedience|严格服从|obedience 不可数；表示“服从……”用 obedience to，不用 obedience for。|formal|The robot follows strict obedience to its safety rules.|这台机器人严格遵守安全规则。
+performance|noun|a strong performance|出色的表现|performance 表示“表现”时不可数或可数；表示“演出”时可数。|neutral|Her strong performance in the debate surprised the audience.|她在辩论中的出色表现让观众感到惊讶。
+preparation|noun|careful preparation|充分准备|preparation 表示“准备”时常用复数 preparations；in preparation for ... 是固定搭配。|neutral|Careful preparation made the group project go smoothly.|充分的准备使小组项目顺利进行。
+reputation|noun|a good reputation|良好声誉|reputation 可数；have a reputation for ... 表示“因……而闻名”，不用 reputation of doing。|formal|The clinic has a good reputation for listening to patients.|这家诊所以认真倾听病人而享有良好声誉。
+application|noun|a practical application|实际应用|application 表示“申请”时可数，表示“应用”时常用 application of ... to ...。|academic|The lesson focused on a practical application of geometry in design.|这节课重点讲了几何在设计中的实际应用。
+characteristic|noun|a key characteristic|关键特征|characteristic 可数；表示“……的特征”用 a characteristic of ...，不用 characteristic for。|academic|Curiosity is a key characteristic of a successful researcher.|好奇心是成功研究者的一个关键特征。
+conviction|noun|a strong conviction|坚定的信念|conviction 表示“信念”时可数；表示“定罪”时通常不可数，注意语境。|formal|She spoke with a strong conviction that education can change lives.|她怀着教育能改变人生的坚定信念发言。
+occupation|noun|the main occupation|主要职业|occupation 可数；问职业用 What is your occupation?，比 What is your job? 更正式。|formal|Farming is still the main occupation in many mountain villages.|在许多山村，务农仍是主要职业。
+proportion|noun|a large proportion|很大比例|a large proportion of + 名词，谓语单复数看后面的名词；不用 a large proportion people。|academic|A large proportion of students walk or cycle to school.|很大比例的学生步行或骑自行车上学。
+commission|noun|an official commission|官方委员会|commission 表示“委员会”时可数；表示“佣金”时可数或不可数。|formal|An official commission will review the safety of the old bridge.|一个官方委员会将审查这座旧桥的安全性。
+experiment|noun|a controlled experiment|对照实验|experiment 可数；do/conduct an experiment 是固定搭配，不说 make an experiment。|academic|The class designed a controlled experiment to test paper strength.|同学们设计了一个对照实验来测试纸张强度。
+headquarters|noun|the main headquarters|总部|headquarters 形式上是复数，常作单数或复数；一般不加 a，除非说 a new headquarters。|formal|The company moved its main headquarters to a smaller city.|这家公司把总部搬到了一个较小的城市。
+reflection|noun|careful reflection|认真反思|reflection 表示“反思”时不可数；表示“反映”或“映像”时可数。|formal|After careful reflection, he changed his study plan.|经过认真反思，他改变了学习计划。
+destruction|noun|widespread destruction|大范围破坏|destruction 不可数；表示“对……的破坏”用 destruction of ...，不用 destruction to ...。|formal|The storm caused widespread destruction along the coast.|风暴沿海岸造成了大范围破坏。
+philosophy|noun|ancient philosophy|古代哲学|philosophy 表示“哲学”时不可数；表示“人生哲学”时可说 a philosophy of life。|academic|The course introduces ancient philosophy through short original dialogues.|这门课程通过原创短对话介绍古代哲学。
+profession|noun|the medical profession|医学行业|profession 可数；表示“从事某职业”用 enter/go into a profession，不用 join a profession。|formal|More young people are choosing to enter the medical profession.|越来越多年轻人选择进入医学行业。
+recognition|noun|public recognition|公众认可|recognition 表示“认可”时不可数；beyond recognition 表示“认不出来”。|formal|The volunteers finally received public recognition for their work.|志愿者们的工作终于得到了公众认可。
+resistance|noun|strong resistance|强烈抵制|resistance 表示“抵制”时不可数；表示“对……的抵制”用 resistance to ...，不用 resistance against ... 更常见。|formal|The plan met strong resistance from some local shop owners.|该计划遭到了一些当地店主的强烈抵制。
+selection|noun|a careful selection|精心挑选|selection 表示“挑选”时不可数；表示“精选集”时可数。|neutral|The shop offers a careful selection of local fruit.|这家店提供精心挑选的当地水果。
+enjoyment|noun|great enjoyment|极大的乐趣|enjoyment 不可数；take enjoyment in ... 较正式，日常更常说 enjoy doing。|neutral|The children listened to the story with great enjoyment.|孩子们津津有味地听着故事。
+enterprise|noun|a social enterprise|社会企业|enterprise 表示“企业”时可数；表示“进取心”时不可数。|formal|The students visited a social enterprise that repairs old bicycles.|学生们参观了一家修理旧自行车的社会企业。
+hesitation|noun|a slight hesitation|些许犹豫|hesitation 不可数；without hesitation 是固定搭配，不说 without any hesitate。|neutral|After a slight hesitation, she raised her hand to answer.|稍一犹豫后，她举手回答了问题。
+objection|noun|a strong objection|强烈反对|objection 可数；表示“对……的反对”用 objection to ...，不用 objection against ... 更常见。|formal|The residents raised a strong objection to the noisy plan.|居民们对这项嘈杂的计划提出了强烈反对。
+attendance|noun|regular attendance|定期出勤|attendance 表示“出勤”时不可数；表示“出席人数”时可数。|formal|Regular attendance helps students follow the course comfortably.|定期出勤有助于学生轻松跟上课程。
+conference|noun|an international conference|国际会议|conference 可数；at a conference 表示“在会议上”，不用 in a conference。|neutral|Two teachers presented their classroom ideas at an international conference.|两位老师在国际会议上介绍了他们的课堂创意。
+communication|noun|clear communication|清晰沟通|communication 表示“沟通”时不可数；表示“信息”时可数，常用 communications。|formal|Clear communication between teammates prevents small mistakes.|队友之间清晰沟通可以避免小错误。
+investigation|noun|a careful investigation|仔细调查|investigation 可数；表示“对……的调查”用 investigation into/of ...，不用 investigation for ...。|formal|The school began a careful investigation into the missing books.|学校开始仔细调查图书丢失一事。
+management|noun|effective management|有效管理|management 表示“管理”时不可数；表示“管理层”时可作单数或复数。|formal|Effective management of time helped the team finish early.|有效的时间管理帮助团队提前完成。

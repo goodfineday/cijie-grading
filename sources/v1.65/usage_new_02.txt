@@ -1,0 +1,65 @@
+opposition|noun|strong opposition|强烈反对|opposition 表示“反对”时不可数；表示“对……的反对”常用 opposition to ...，不用 opposition against ... 更常见。|formal|The idea of closing the playground met strong opposition.|关闭游乐场的想法遭到了强烈反对。
+resolution|noun|a peaceful resolution|和平解决|resolution 表示“解决”时可数；表示“决心”时常说 make a resolution to do。|formal|The two sides hope to find a peaceful resolution soon.|双方希望尽快找到和平解决办法。
+civilization|noun|an ancient civilization|古代文明|civilization 表示“文明”时可数或不可数；表示一种文明用 an ancient civilization。|academic|The museum shows how an ancient civilization used river water.|博物馆展示了古代文明如何利用河水。
+conception|noun|a clear conception|清晰的理解|conception 表示“理解、构想”常与 of 连用；表示“受孕”时不可数，注意语境。|formal|The diagram gave us a clear conception of the water cycle.|这张示意图让我们对水循环有了清晰的理解。
+constitution|noun|a written constitution|成文宪法|constitution 表示“宪法”时可数；表示“体质”时也可数，注意搭配。|formal|The club wrote a short constitution for its meetings.|俱乐部为会议制定了一份简短的章程。
+independence|noun|financial independence|经济独立|independence 不可数；表示“从……独立”用 independence from，不用 independence of ... 更常见。|formal|The part-time job gave her a taste of financial independence.|这份兼职让她尝到了经济独立的滋味。
+indifference|noun|complete indifference|完全漠不关心|indifference 不可数；表示“对……漠不关心”用 indifference to，不用 indifference for。|formal|The students were upset by the complete indifference of the officials.|官员们的完全漠不关心让学生们很难过。
+temperature|noun|a high temperature|高温|temperature 可数；量体温说 take someone's temperature，发烧说 have a temperature。|neutral|A high temperature kept the outdoor game indoors.|高温使户外活动改在室内进行。
+distinction|noun|a clear distinction|明显区别|distinction 可数；表示“A 与 B 的区别”用 distinction between A and B。|academic|The lesson drew a clear distinction between facts and opinions.|这节课明确区分了事实与观点。
+invention|noun|a useful invention|有用的发明|invention 表示“发明物”时可数；表示“发明”这一行为时不可数。|neutral|The wheel was a useful invention for ancient farmers.|对古代农民来说，轮子是一项有用的发明。
+narrative|noun|a personal narrative|个人叙述|narrative 可数；表示“关于……的叙述”用 narrative of/about，不用 narrative on（除非学术标题）。|academic|The final task was to write a personal narrative about a mistake.|期末任务是写一篇关于一次错误的个人叙述。
+reception|noun|a warm reception|热情接待|reception 表示“接待”时通常不可数；表示“招待会”时可数。|formal|The visiting students received a warm reception at the town hall.|来访学生在市政厅受到热情接待。
+privilege|noun|a special privilege|特殊待遇|privilege 可数；表示“做某事的特权”用 privilege to do，不用 privilege of doing 更常见。|formal|Studying abroad was a special privilege, not a routine choice.|出国学习是一种特殊机会，而不是寻常选择。
+threshold|noun|a high threshold|很高的门槛|threshold 可数；表示“做某事的门槛”用 threshold for doing，不用 threshold to do。|academic|The science prize sets a high threshold for original thinking.|这个科学奖对原创思考设定了很高的门槛。
+comparison|noun|a fair comparison|公平比较|comparison 可数；in comparison with 是固定搭配；compare A with B 不用 compare A to B 表示同类比较。|neutral|A fair comparison requires the same amount of time for both groups.|公平比较需要给两组相同的时间。
+fireplace|noun|beside the fireplace|在壁炉旁|fireplace 可数；表示“在壁炉旁”用 beside/by the fireplace，不用 in the fireplace（那是在炉膛里）。|neutral|The family read stories beside the fireplace on winter nights.|冬夜里，一家人坐在壁炉旁读故事。
+inspection|noun|a careful inspection|仔细检查|inspection 可数或不可数；表示“对……的检查”用 inspection of ...，不用 inspection on ...。|formal|A careful inspection found a small crack in the bridge.|仔细检查发现桥上有一道小裂缝。
+institution|noun|a public institution|公共机构|institution 可数；表示“机构”时用 an institution，表示“制度”时也可用。|formal|The library is a public institution open to every resident.|这家图书馆是向所有居民开放的公共机构。
+intellect|noun|a sharp intellect|敏锐的才智|intellect 表示“才智”时不可数；表示“有才智的人”时可数。|formal|The puzzle was designed to challenge a sharp intellect.|这个谜题旨在挑战敏锐的才智。
+recollection|noun|a clear recollection|清晰的回忆|recollection 可数或不可数；表示“对……的回忆”用 recollection of ...，不用 recollection about ...。|formal|She had a clear recollection of her first day at school.|她对上学第一天有清晰的回忆。
+significance|noun|great significance|重大意义|significance 不可数；表示“对……的意义”用 significance for/to ...，不用 significance to do。|academic|The discovery has great significance for local water management.|这项发现对当地水资源管理具有重大意义。
+assistant|noun|a research assistant|研究助理|assistant 可数；表示“某人的助理”用 assistant to someone，不用 assistant of someone。|formal|A research assistant helped the students record the data.|一名研究助理帮助学生记录数据。
+assurance|noun|a firm assurance|明确保证|assurance 可数或不可数；表示“保证……”可用 assurance that ...，不用 assurance of that ...。|formal|The principal gave a firm assurance that the library would stay open.|校长明确保证图书馆会继续开放。
+continent|noun|the largest continent|最大的洲|continent 可数；表示“在某个洲”用 on the continent，不用 in the continent。|neutral|Asia is the largest continent by both area and population.|亚洲按面积和人口都是最大的洲。
+imitation|noun|a poor imitation|拙劣的模仿|imitation 表示“模仿”时不可数；表示“仿制品”时可数。|neutral|The plastic watch was a poor imitation of the real one.|这块塑料手表是对真表的拙劣模仿。
+accordance|noun|in accordance with|按照；依据|accordance 主要用于 in accordance with；日常英语更常用 according to，注意二者不能混用。|formal|The experiment was carried out in accordance with the safety guide.|实验按照安全指南进行。
+apparatus|noun|a piece of apparatus|一件实验器材|apparatus 通常不可数；计数要用 a piece of apparatus，不说 an apparatus。|academic|Each group received a piece of apparatus for measuring rainfall.|每个小组都收到了一件测量降雨的器材。
+establishment|noun|the establishment of|……的建立|establishment 表示“建立”时不可数；表示“机构”时可数。|formal|The establishment of a school garden took three months.|学校花园的建立用了三个月。
+inspiration|noun|a source of inspiration|灵感来源|inspiration 表示“灵感”时不可数；表示“鼓舞人心的人或事”时可数。|neutral|The old painter's sketchbook became a source of inspiration for the class.|这位老画家的速写本成了全班同学的灵感来源。
+limitation|noun|a clear limitation|明显局限|limitation 表示“局限”时可数；表示“限制”时也可用 limitations on ...。|academic|A clear limitation of the study is its small sample size.|这项研究的一个明显局限是样本量小。
+spectacle|noun|a wonderful spectacle|壮观的景象|spectacle 可数；表示“景象”时用 a spectacle，注意不要与 spectator（观众）混淆。|formal|The night sky over the lake was a wonderful spectacle.|湖面上方的夜空是壮观的景象。
+succession|noun|a succession of|一连串的|succession 表示“连续”常用 a succession of；in succession 表示“连续地”。|formal|A succession of warm days melted the snow on the roof.|一连串温暖的日子融化了屋顶上的雪。
+supervision|noun|under close supervision|在密切监督下|supervision 不可数；表示“在……监督下”用 under the supervision of ...，不用 under supervision of ... 更常见。|formal|The younger children used the tools under close supervision.|年龄较小的孩子在密切监督下使用工具。
+certainty|noun|with certainty|确定地|certainty 表示“确定性”时不可数；表示“确定的事”时可数。|formal|We cannot say with certainty when the old tree will bloom.|我们无法确定这棵老树何时开花。
+construction|noun|under construction|正在建设中|construction 表示“施工”时不可数；表示“建筑物”时可数。|neutral|The new bridge is still under construction.|新桥仍在建设中。
+disturbance|noun|a minor disturbance|轻微干扰|disturbance 可数或不可数；表示“对……的干扰”用 disturbance to ...，不用 disturbance of ... 更常见。|formal|A minor disturbance in the lab delayed the measurement by ten minutes.|实验室里的一次轻微干扰使测量推迟了十分钟。
+entertainment|noun|family entertainment|家庭娱乐|entertainment 不可数；表示“娱乐活动”时通常不可数，不说 an entertainment（除非指一场演出）。|neutral|The town provides free family entertainment in the park each summer.|每年夏天，镇上在公园提供免费的家庭娱乐活动。
+multitude|noun|a multitude of|许多|multitude 可数；a multitude of + 复数名词，谓语用复数；不用 multitude people。|formal|A multitude of small choices can change the final result.|许多小小的选择可以改变最终结果。
+appreciation|noun|a deeper appreciation|更深的欣赏|appreciation 表示“欣赏、理解”时不可数；表示“感谢”时常用 appreciation of/for ...。|formal|The gallery visit gave the students a deeper appreciation of local art.|参观美术馆让学生们更深刻地欣赏当地艺术。
+apprehension|noun|a sense of apprehension|一丝忧虑|apprehension 表示“忧虑”时不可数；表示“理解”时较正式，注意语境。|formal|She felt a sense of apprehension before her first speech.|第一次演讲前，她感到一丝忧虑。
+destination|noun|a popular destination|热门目的地|destination 可数；表示“到达某地”用 arrive at a destination，不用 arrive to a destination。|neutral|The small island has become a popular destination for cyclists.|这座小岛已成为骑行者的热门目的地。
+impatience|noun|a hint of impatience|一丝不耐烦|impatience 不可数；with impatience 表示“不耐烦地”，不用 with impatient。|neutral|The teacher heard a hint of impatience in his voice.|老师听出他的声音里有一丝不耐烦。
+liability|noun|limited liability|有限责任|liability 表示“责任”时可数或不可数；表示“对……的责任”用 liability for ...，不用 liability to do。|formal|The notice explained the company's limited liability for damaged goods.|告示说明了公司对损坏货物的有限责任。
+production|noun|food production|粮食生产|production 表示“生产”时不可数；表示“产量”时可数。|academic|Better irrigation increased food production in the dry region.|更好的灌溉提高了干旱地区的粮食产量。
+residence|noun|a student residence|学生宿舍|residence 表示“住所”时可数；表示“居住”时不可数，in residence 指“驻校”。|neutral|The new student residence stands beside the sports ground.|新学生宿舍位于操场旁边。
+confession|noun|an honest confession|坦诚的承认|confession 可数；表示“承认……”可用 confession of/that ...，不用 confession about ... 更自然。|neutral|His honest confession surprised the whole team.|他坦诚的承认让全队都很惊讶。
+landscape|noun|a mountain landscape|山地景观|landscape 可数；表示“在一片风景中”用 in the landscape，不用 on the landscape。|neutral|The painter loved the mountain landscape in early morning light.|画家喜爱晨光中的山地景观。
+combination|noun|a winning combination|制胜组合|combination 可数；表示“A 与 B 的结合”用 combination of A and B，不用 combination between。|neutral|Water and sunlight are a winning combination for young plants.|水和阳光是幼苗生长的制胜组合。
+complaint|noun|a formal complaint|正式投诉|complaint 可数；make a complaint about ... 是固定搭配，不用 complaint to ... 表示内容。|formal|The residents made a formal complaint about the late-night noise.|居民们就深夜噪音提出了正式投诉。
+execution|noun|careful execution|认真执行|execution 表示“执行”时不可数；表示“处决”时可数，注意语境区别。|formal|A good plan still needs careful execution.|好计划仍需认真执行。
+injustice|noun|a sense of injustice|不公感|injustice 表示“不公”时不可数；表示“不公正的事”时可数。|formal|The story left the readers with a strong sense of injustice.|这个故事让读者强烈感到不公。
+staircase|noun|a narrow staircase|狭窄的楼梯|staircase 可数；表示“在楼梯上”用 on the staircase，不用 in the staircase。|neutral|A narrow staircase leads to the quiet room above the library.|一段狭窄的楼梯通向图书馆上方的安静房间。
+explosion|noun|a loud explosion|一声巨响的爆炸|explosion 可数；表示“爆炸”用 an explosion，不用 an explode（那是动词）。|neutral|A loud explosion shook the windows during the safety film.|播放安全影片时，一声爆炸巨响震动了窗户。
+hospitality|noun|warm hospitality|热情款待|hospitality 不可数；表示“对客人的款待”用 hospitality to/towards guests，不用 hospitality of guests。|formal|We will never forget the warm hospitality of the village families.|我们永远不会忘记村里家庭的热情款待。
+innocence|noun|a look of innocence|无辜的神情|innocence 不可数；表示“清白、天真”时不用复数。|neutral|The little dog looked at us with a look of innocence.|小狗带着无辜的神情看着我们。
+lighthouse|noun|a white lighthouse|白色灯塔|lighthouse 可数；表示“在灯塔上”用 in the lighthouse，指内部；on the lighthouse 指顶部。|neutral|A white lighthouse stands at the end of the rocky path.|一座白色灯塔立在岩石小路的尽头。
+loneliness|noun|a sense of loneliness|孤独感|loneliness 不可数；表示“孤独感”用 a sense of loneliness，不说 a loneliness。|neutral|Writing letters helped the old sailor ease his sense of loneliness.|写信帮助老水手缓解了孤独感。
+distributed|verb|distributed across the region|分布在该地区|distribute 表示“分发、分布”时常用 distribute ... to/among ...；被动 be distributed across。|academic|The seeds were distributed across the region by wind and birds.|这些种子被风和小鸟传播到该地区各处。
+established|adj|an established tradition|既有的传统|established 作形容词表示“已确立的、成熟的”；表示“建立于某年”用 was established in，不用 established at。|formal|The autumn reading week is an established tradition at our school.|秋季阅读周是我们学校既有的传统。
+unconscious|adj|fall unconscious|失去知觉|unconscious 表示“昏迷的”时作表语；表示“未意识到的”用 be unconscious of ...，不用 unconscious to ...。|neutral|The patient fell unconscious for a few seconds after the fall.|摔倒后病人失去知觉了几秒钟。
+disappointed|adj|deeply disappointed|深感失望|disappointed 修饰人；表示“令人失望的”用 disappointing，不要说 I am disappointing。|neutral|We were deeply disappointed when the trip was cancelled.|旅行取消时，我们深感失望。
+unexpected|adj|an unexpected result|意想不到的结果|unexpected 修饰事物；表示“对……感到意外”用 be surprised at/by，不用 be unexpected at。|academic|An unexpected result led the class to repeat the test.|一个意想不到的结果让全班重做了测试。
+independent|adj|independent research|独立研究|independent 表示“独立于……”用 independent of，不用 independent from（美式口语偶尔用，但考试中 of 更稳）。|academic|The final project asks students to do independent research.|期末项目要求学生进行独立研究。
+sensitive|adj|sensitive to criticism|对批评敏感|sensitive 表示“对……敏感”用 sensitive to，不用 sensitive for；表示“体贴的”也可说 a sensitive friend。|neutral|A good editor is sensitive to small changes in tone.|好编辑对语气上的细微变化很敏感。
+convenient|adj|a convenient location|便利的位置|convenient 修饰事物或时间；表示“某人方便”通常说 it is convenient for someone，不说 someone is convenient。|neutral|The new clinic has a convenient location near the bus stop.|新诊所位于公交站附近，位置便利。

@@ -1,0 +1,200 @@
+phrase.0670	Please hold the line while I check the schedule.
+phrase.0671	In addition to math, she enjoys painting and music.
+phrase.0672	In spite of the cold, the team finished the race.
+phrase.0673	The match was moved indoors on account of the rain.
+phrase.0674	The path closed as a result of the heavy snow.
+phrase.0675	The kit includes a map as well as a small compass.
+phrase.0676	In case of fire, use the stairs instead of the lift.
+phrase.0677	The teacher put her in charge of the art corner.
+phrase.0678	The birds flew south in search of warmer weather.
+phrase.0679	The old fence is in need of a fresh coat of paint.
+phrase.0680	On top of the hill, the wind felt much stronger.
+phrase.0681	The top shelf is out of reach for small children.
+phrase.0682	The second lift is out of order this morning.
+phrase.0683	The small fire was out of control before the rain came.
+phrase.0684	The bright red chair looks out of place in the quiet room.
+phrase.0685	She arrived out of breath after running up the hill.
+phrase.0686	My piano skills are out of practice after the long break.
+phrase.0687	Fresh strawberries are expensive when they are out of season.
+phrase.0688	Keep a pencil at hand while you read the notes.
+phrase.0689	He is a teacher at heart, even after leaving the school.
+phrase.0690	The short walk takes at most twenty minutes.
+phrase.0691	We met our old neighbor by chance at the station.
+phrase.0692	She left in a hurry and forgot her umbrella.
+phrase.0693	The team won three matches in a row.
+phrase.0694	Please book the tickets in advance for the weekend show.
+phrase.0695	Her conclusion is in agreement with the earlier report.
+phrase.0696	The student on duty is in charge while the teacher steps out.
+phrase.0697	In effect, the new rule means fewer cars in the square.
+phrase.0698	Fold the paper in half before cutting the shape.
+phrase.0699	She kept the situation in hand during the busy sale.
+phrase.0700	The result is still in doubt until the final vote.
+phrase.0701	The design is in line with the school's safety rules.
+phrase.0702	The old tree has been in poor health since last summer.
+phrase.0703	The children prepared the surprise in secret.
+phrase.0704	The harbor was finally in sight after the long crossing.
+phrase.0705	The class read the poem in silence for a few minutes.
+phrase.0706	The shop has the blue model in stock today.
+phrase.0707	Each student spoke in turn about the poem.
+phrase.0708	All passengers on board were asked to fasten their belts.
+phrase.0709	Her father flew to the coast on business for two days.
+phrase.0710	The nurse on duty answered the phone at midnight.
+phrase.0711	The keeper stayed on guard at the entrance all night.
+phrase.0712	The family was on holiday in the mountains last week.
+phrase.0713	The project is on hold until the new budget is approved.
+phrase.0714	All members must adhere to the club's safety rules.
+phrase.0715	The class agreed on a simple design for the poster.
+phrase.0716	The new course aims at helping students read faster.
+phrase.0717	The clean-up plan will appeal to families who love the park.
+phrase.0718	Do your parents approve of the after-school walk?
+phrase.0719	Several students complained about the noisy fan in the hall.
+phrase.0720	The new building must conform to the latest safety code.
+phrase.0721	She learned to cope with a busy homework schedule.
+phrase.0722	The first puzzle was a piece of cake for the whole class.
+phrase.0723	We eat at that fancy cafe once in a blue moon.
+phrase.0724	In other words, the plan saves time but costs more.
+phrase.0725	To be honest, I enjoyed the book more than the film.
+phrase.0726	A short quiz appears at the end of each chapter.
+phrase.0727	Last but not least, thank you to all the parent helpers.
+phrase.0728	The two drawings are more or less the same size.
+phrase.0729	We still visit the old library now and then.
+phrase.0730	The children finished the jigsaw in no time.
+phrase.0731	The class, as a whole, agreed to clean the garden.
+phrase.0732	In a sense, every map tells a story about its makers.
+phrase.0733	In the second place, the path is safer than the road.
+phrase.0734	On the one hand, the trip is fun; on the other, it is costly.
+phrase.0735	To some extent, practice matters more than talent.
+phrase.0736	The harvest depends to a great extent on spring rain.
+phrase.0737	In a way, the old song reminds me of home.
+phrase.0738	By all means, use the dictionary if you need it.
+phrase.0739	In any case, remember to bring a warm coat.
+phrase.0740	In this case, the smaller bus is the better choice.
+phrase.0741	In that case, we should leave ten minutes earlier.
+phrase.0742	Take an extra bottle of water just in case.
+phrase.0743	Please return the form in person to the school office.
+phrase.0744	She thanked the volunteer in private after the event.
+phrase.0745	The library received thirty new books in total.
+phrase.0746	The report was read in full during the meeting.
+phrase.0747	The success came in part from careful planning.
+phrase.0748	The two boxes are different in size but equal in weight.
+phrase.0749	The cloud is strange in shape but soft in color.
+phrase.0750	The simple wooden desk is always in style.
+phrase.0751	The music stayed in tune with the slow dance.
+phrase.0752	To begin with, we should check the map before leaving.
+phrase.0753	In contrast, the second method uses much less water.
+phrase.0754	The course focuses on speaking as opposed to memorizing lists.
+phrase.0755	Players must abide by the rules of the school tournament.
+phrase.0756	The doctor advised him to abstain from sugary drinks for a month.
+phrase.0757	The town council will act on the survey results next week.
+phrase.0758	Our old printer tends to act up when the paper tray is low.
+phrase.0759	The driver must answer for any damage caused by careless parking.
+phrase.0760	At any rate, we should arrive before the library closes.
+phrase.0761	The walk will take an hour at best if the path stays dry.
+phrase.0762	The friendly guide made the younger visitors feel at ease.
+phrase.0763	The report showed that neither driver was at fault.
+phrase.0764	She learned about village life at first hand during her stay.
+phrase.0765	The story follows a fox that is still at large in the town.
+phrase.0766	The committee discussed the plan at length before voting.
+phrase.0767	The rescue team kept their boats at the ready all night.
+phrase.0768	Members can borrow tools at will from the shared workshop.
+phrase.0769	The two sides refused to back down during the negotiation.
+phrase.0770	The crowd had to back off when the gate swung open.
+phrase.0771	It is unfair to back out after the team has bought the materials.
+phrase.0772	Please back up your files before updating the computer.
+phrase.0773	We can bank on the early train arriving on time.
+phrase.0774	With so much practice, she is bound to improve.
+phrase.0775	The island is composed of three small rocky hills.
+phrase.0776	Every full-time student is entitled to a library card.
+phrase.0777	Bear in mind that the museum closes early on Mondays.
+phrase.0778	The new measurements bear out the earlier prediction.
+phrase.0779	Please bear with us while the technician repairs the line.
+phrase.0780	Stop beating around the bush and tell us what happened.
+phrase.0781	A sudden wind can blow out the candles on the table.
+phrase.0782	The argument will blow over once everyone has had some rest.
+phrase.0783	Workers had to blow up the rock to clear the new tunnel.
+phrase.0784	The milk began to boil over when nobody watched the pot.
+phrase.0785	The quiet village borders on a wide, shallow lake.
+phrase.0786	The small shop managed to bounce back after a slow winter.
+phrase.0787	The bakery plans to branch out into cooking classes.
+phrase.0788	A young horse may break away if the gate is left open.
+phrase.0789	Try not to break in while your partner is explaining the idea.
+phrase.0790	The two countries agreed to break off the trade talks.
+phrase.0791	The ice began to break up as the river warmed.
+phrase.0792	The school will bring forward the meeting to Tuesday morning.
+phrase.0793	Too much screen time can bring on tired eyes.
+phrase.0794	The referee brought the match to an end at sunset.
+phrase.0795	The manager brushed aside the concerns and continued the plan.
+phrase.0796	I need to brush up on my French before the trip.
+phrase.0797	The new course will build on the skills learned last term.
+phrase.0798	I happened to bump into my old teacher at the market.
+phrase.0799	The long season caused several players to burn out.
+phrase.0800	The children burst into laughter when the puppet appeared.
+phrase.0801	The investors decided to buy out the small family firm.
+phrase.0802	A square is by definition a shape with four equal sides.
+phrase.0803	The potter shapes each bowl by hand.
+phrase.0804	The little boy is curious by nature and asks many questions.
+phrase.0805	The path was rocky by turns and soft with leaves.
+phrase.0806	The old song can call forth memories of summer camp.
+phrase.0807	Take a deep breath and calm down before you speak.
+phrase.0808	The young actor managed to carry off the difficult role.
+phrase.0809	Unused leave can carry over to the next year.
+phrase.0810	The engineer hopes to carve out a career in clean energy.
+phrase.0811	The missing records cast doubt on the official count.
+phrase.0812	The simple game may catch on among the students.
+phrase.0813	Through the fog we can catch sight of the lighthouse.
+phrase.0814	The new library tries to cater to young and old readers.
+phrase.0815	The discussion will center on water and energy saving.
+phrase.0816	The dog likes to chase after birds in the park.
+phrase.0817	She took a day to chew over the job offer.
+phrase.0818	Each neighbor chipped in to repair the shared fence.
+phrase.0819	We spent Saturday clearing out the old shed.
+phrase.0820	The night patrol watched the storm close in on the harbor.
+phrase.0821	Nobody knows exactly how the change came about.
+phrase.0822	He can come across as strict, but he is very kind.
+phrase.0823	It took a week for my older brother to come around to the idea.
+phrase.0824	Good secondhand books can be hard to come by.
+phrase.0825	Several students came down with colds after the trip.
+phrase.0826	Two witnesses came forward to help the police.
+phrase.0827	The poetry club came into being after a single lunchtime meeting.
+phrase.0828	The snow-covered peaks came into view above the clouds.
+phrase.0829	The quiet square comes to life after the evening bell.
+phrase.0830	When I hear that song, my first school comes to mind.
+phrase.0831	The quarrel came to nothing after both sides apologized.
+phrase.0832	A useful question came up during the reading circle.
+phrase.0833	The project came up against several unexpected delays.
+phrase.0834	The charity drive came up short of its goal by a few boxes.
+phrase.0835	The extra lesson aims to compensate for the missing class.
+phrase.0836	All food shops must comply with the new safety rules.
+phrase.0837	It is hard to conceive of a city without green spaces.
+phrase.0838	She can confide in her aunt when school feels difficult.
+phrase.0839	The virus forced the team to confine its work to the lab.
+phrase.0840	The class gathered to congratulate her on winning the prize.
+phrase.0841	The parents must consent to the museum visit in writing.
+phrase.0842	True courage often consists in admitting a mistake.
+phrase.0843	Farmers in the valley contend with sudden floods every spring.
+phrase.0844	The bright sign contrasts with the gray stone wall.
+phrase.0845	The old barn was converted into a bright studio.
+phrase.0846	The evidence convinced us of the need for early repairs.
+phrase.0847	Let the cake cool down before you spread the cream.
+phrase.0848	Small problems crop up when a plan is rushed.
+phrase.0849	Please cross out the wrong number and write the correct one.
+phrase.0850	The child cried out when the balloon floated away.
+phrase.0851	A narrow path cuts across the field to the river.
+phrase.0852	The school plans to cut back on paper use next term.
+phrase.0853	Try to cut down on unnecessary car trips.
+phrase.0854	The sudden rain cut short our game on the field.
+phrase.0855	It began to dawn on me that the keys were still inside.
+phrase.0856	The teacher will deal out the cards for the memory game.
+phrase.0857	We decided against hiking because of the icy path.
+phrase.0858	From the footprints we can deduce which way the animal went.
+phrase.0859	Thick walls help the old castle defend against winter winds.
+phrase.0860	Younger members often defer to the older fishermen on tides.
+phrase.0861	The little girl delights in drawing faces on pebbles.
+phrase.0862	The film departs from the book in its ending.
+phrase.0863	The long drought deprived the fields of water.
+phrase.0864	These mountain goats descend from a small ancient herd.
+phrase.0865	The lesson helps students differentiate between fact and opinion.
+phrase.0866	The reporter began to dig into the company's records.
+phrase.0867	We had to dig out the old photos from the bottom drawer.
+phrase.0868	The gardeners will dig up a few stones and a lost spoon.
+phrase.0869	The family likes to dine out on Friday evenings.

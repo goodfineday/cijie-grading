@@ -13,6 +13,7 @@ from typing import Any, Dict, Iterable, List, Optional, Sequence
 
 from .lemmatize import candidate_lemmas
 from .passages_v164 import EXTRA_TEXTS, PASSAGE_ZH
+from .passages_v165 import EXTRA_TEXTS_V165
 from .text_profile import load_lexicon_rows
 
 FRAMEWORK = "CGM-PASSAGES-1.0"
@@ -370,6 +371,9 @@ for _item in EXTRA_TEXTS:
     if not _item.get("zh"):
         _item["zh"] = PASSAGE_ZH.get(_item["id"], "")
 TEXTS.extend(EXTRA_TEXTS)
+
+# v1.65：每学段再加 2 篇原创文本，共 49 篇（G1–G7 每学段 7 篇）；译文随条目直接提供。
+TEXTS.extend(EXTRA_TEXTS_V165)
 
 
 def _word_stats(text: str, lexicon_rows: Sequence[Dict[str, str]]) -> Dict[str, Any]:

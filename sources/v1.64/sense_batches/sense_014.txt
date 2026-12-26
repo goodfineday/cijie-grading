@@ -1,0 +1,200 @@
+phrase.1270	The students speak out against wasting water.
+phrase.1271	The town will spend a large sum on the new library.
+phrase.1272	If the drawing goes wrong, we can start over.
+phrase.1273	Children should stay away from the deep pool.
+phrase.1274	The crowd stepped aside to let the cart pass.
+phrase.1275	The guide explained the process step by step.
+phrase.1276	The old coach decided to step down after the season.
+phrase.1277	The school plans to step up its recycling program.
+phrase.1278	A small branch can stick out over the path.
+phrase.1279	Please take away the empty cups.
+phrase.1280	The shop will take back the broken lamp.
+phrase.1281	He took down the old posters from the wall.
+phrase.1282	The town takes pride in its old library.
+phrase.1283	We ran under the trees to take shelter from the rain.
+phrase.1284	Good work always takes time.
+phrase.1285	Please do not talk back to your grandparents.
+phrase.1286	A good teacher never talks down to young children.
+phrase.1287	The two friends decided to talk out their problem.
+phrase.1288	Please tear up the old menu and recycle it.
+phrase.1289	He would never tell on a friend for a small mistake.
+phrase.1290	The river rises up to the old stone wall.
+phrase.1291	The children turned the box upside down to look inside.
+phrase.1292	What about holding the meeting in the library?
+phrase.1293	The small boat crossed the lake with ease.
+phrase.1294	The farmers work the same fields year in and year out.
+phrase.1295	We go shopping with our parents on Sunday.
+phrase.1296	The boys go swimming in the school pool.
+phrase.1297	My uncle and I go fishing at the weekend.
+phrase.1298	Our family will go camping near the lake.
+phrase.1299	Most children go to school on foot here.
+phrase.1300	We go home together after the last lesson.
+phrase.1301	I usually get home before six o'clock.
+phrase.1302	Many pupils walk to school every morning.
+phrase.1303	Can you ride a bike to the park?
+phrase.1304	The sun is very strong at noon in summer.
+phrase.1305	The little town looks lovely at night.
+phrase.1306	Reading a little every day helps a lot.
+phrase.1307	We play ball games after school.
+phrase.1308	Please ask the teacher after class.
+phrase.1309	Lunch is free for all pupils at school.
+phrase.1310	There are many interesting books at home.
+phrase.1311	Please listen carefully in class.
+phrase.1312	He likes to read a story in bed.
+phrase.1313	We have breakfast at seven in the morning.
+phrase.1314	The students have lunch in the dining hall.
+phrase.1315	They have dinner together every evening.
+phrase.1316	Let us have a rest under that big tree.
+phrase.1317	Have a look at this picture of my cat.
+phrase.1318	The game is easy, so have a try.
+phrase.1319	We take a photo in front of the school gate.
+phrase.1320	My parents take a walk after supper.
+phrase.1321	Please take a seat and wait a moment.
+phrase.1322	We take a bus to the museum every fall.
+phrase.1323	The boy can make the bed by himself.
+phrase.1324	They will make a cake for the party.
+phrase.1325	Close your eyes and make a wish.
+phrase.1326	We clean the room together on Saturday.
+phrase.1327	I sweep the floor after dinner every day.
+phrase.1328	My sister likes to water the flowers.
+phrase.1329	Please set the table before our guests arrive.
+phrase.1330	We should brush teeth twice a day.
+phrase.1331	The children get dressed before breakfast.
+phrase.1332	They play football on the grass after school.
+phrase.1333	My father and I play chess on Saturday.
+phrase.1334	My cousin can play the piano beautifully.
+phrase.1335	I often listen to music before bed.
+phrase.1336	We watch TV for half an hour after dinner.
+phrase.1337	She likes to read a book by the window.
+phrase.1338	The class will sing a song for the visitors.
+phrase.1339	I usually do homework before dinner.
+phrase.1340	The children also do housework at the weekend.
+phrase.1341	My brother will do the dishes tonight.
+phrase.1342	Let us have a picnic in the shade of a tree.
+phrase.1343	The class will have a party to celebrate.
+phrase.1344	I may have a cold after the long trip.
+phrase.1345	The child did not have a fever at night.
+phrase.1346	Everyone can have fun at the school sports meet.
+phrase.1347	Visitors take photos of the old bridge.
+phrase.1348	Can you take a picture of the group?
+phrase.1349	The players take a shower after the match.
+phrase.1350	We will take a test on Friday morning.
+phrase.1351	Could you take a message for my teacher?
+phrase.1352	Everyone may make a mistake when learning.
+phrase.1353	Please do not make a noise during the reading.
+phrase.1354	Let us make a plan for the project.
+phrase.1355	He walked to the hall to make a call.
+phrase.1356	Please make a list of the books you need.
+phrase.1357	She likes to keep a diary in English.
+phrase.1358	A true friend can keep a secret.
+phrase.1359	Wear a coat to keep warm in the wind.
+phrase.1360	Please keep quiet in the reading room.
+phrase.1361	You may catch a cold in the cold rain.
+phrase.1362	We need to catch a bus before seven.
+phrase.1363	Dry grass can catch fire very easily.
+phrase.1364	It is my job to feed the dog each morning.
+phrase.1365	My father will walk the dog after dinner.
+phrase.1366	We take turns to wash the dishes.
+phrase.1367	Please wash hands before you eat.
+phrase.1368	I take out the trash every evening.
+phrase.1369	You should see a doctor if the cough lasts.
+phrase.1370	She began to feel better after a good sleep.
+phrase.1371	The workers feel tired after the long day.
+phrase.1372	Many students feel happy when the bell rings.
+phrase.1373	We feel sorry for the lost little bird.
+phrase.1374	The parents feel proud of their children.
+phrase.1375	Do not be afraid of asking questions.
+phrase.1376	We should be proud of our own progress.
+phrase.1377	The hall will be full of music tonight.
+phrase.1378	Farmers are busy with the harvest in autumn.
+phrase.1379	Fresh air and exercise are good for children.
+phrase.1380	Too much sugar can be bad for your teeth.
+phrase.1381	This answer may be different from that one.
+phrase.1382	Please be kind to the new classmate.
+phrase.1383	We should be polite to older people.
+phrase.1384	Be careful with the hot water in the kitchen.
+phrase.1385	Do not be worried about one small mistake.
+phrase.1386	Try not to be late for the morning meeting.
+phrase.1387	The team must be ready for the final game.
+phrase.1388	The coach was angry with the careless players.
+phrase.1389	Good teachers are strict with their students.
+phrase.1390	The small town is famous for its sweet peaches.
+phrase.1391	The shopkeepers here are friendly to visitors.
+phrase.1392	A clear plan will be helpful to the group.
+phrase.1393	This little dictionary may be useful to you.
+phrase.1394	Enough sleep is important to growing children.
+phrase.1395	Clean water is necessary for every living thing.
+phrase.1396	The short story is suitable for young readers.
+phrase.1397	We are going to visit the science museum tomorrow.
+phrase.1398	We plan to go hiking in the hills.
+phrase.1399	They go skating on the frozen lake in winter.
+phrase.1400	My brother and I go cycling along the river.
+phrase.1401	You can do a good job on the science project.
+phrase.1402	Take a deep breath before you begin speaking.
+phrase.1403	He has to take medicine three times a day.
+phrase.1404	The mouse did not make a sound in the night.
+phrase.1405	Grandfather likes to make tea after lunch.
+phrase.1406	The students plan to make money by selling old books.
+phrase.1407	You must make a choice before the deadline.
+phrase.1408	He will make a promise to finish the work today.
+phrase.1409	Running every morning helps her keep fit.
+phrase.1410	Keep clean and tidy during the school trip.
+phrase.1411	Wear a helmet to keep safe on the road.
+phrase.1412	Open the window to keep cool in summer.
+phrase.1413	We left early to catch a train to the city.
+phrase.1414	The young keeper can catch a ball well.
+phrase.1415	Walk faster, or we will miss the bus.
+phrase.1416	She ran fast so as not to miss the train.
+phrase.1417	The student on duty will clean the blackboard.
+phrase.1418	We helped clean the window before the festival.
+phrase.1419	My sister and I wash the clothes on Sunday.
+phrase.1420	He had to take time off because of illness.
+phrase.1421	Many speakers feel nervous before a big event.
+phrase.1422	The pupils feel excited about the coming trip.
+phrase.1423	The students feel bored when the lesson drags.
+phrase.1424	The new boy may feel lonely at first.
+phrase.1425	The teacher was angry at the noisy behavior.
+phrase.1426	We should be confident in our own ability.
+phrase.1427	The children are tired of the same old game.
+phrase.1428	The village was short of water last summer.
+phrase.1429	This word may be similar to that one in spelling.
+phrase.1430	Be careful of the low branch on the path.
+phrase.1431	You should be sure of the facts first.
+phrase.1432	Be sure to lock the door when you leave.
+phrase.1433	We will be glad to help with the show.
+phrase.1434	I am sorry to hear about the lost book.
+phrase.1435	You are free to choose your own topic.
+phrase.1436	The boys play basketball after the last lesson.
+phrase.1437	Let us play a game to review the new words.
+phrase.1438	He can play the guitar and sing well.
+phrase.1439	The young girl will play the violin at the concert.
+phrase.1440	Students should play sports to stay healthy.
+phrase.1441	We will watch a film about ocean life.
+phrase.1442	She decided to write a letter to her teacher.
+phrase.1443	He tried to write a diary every night.
+phrase.1444	The little girl can draw a picture of her home.
+phrase.1445	The children like to draw pictures in art class.
+phrase.1446	The pupils dance to music in the playground.
+phrase.1447	Group members should share ideas openly.
+phrase.1448	Please answer a question with a full sentence.
+phrase.1449	Feel free to ask a question at any time.
+phrase.1450	We need to learn by heart a few short poems.
+phrase.1451	If you study hard, you will make progress.
+phrase.1452	The farmers work hard during the busy season.
+phrase.1453	The team will try hard to win the final match.
+phrase.1454	Over fifty students will take part in the debate.
+phrase.1455	The city will take steps to protect the river.
+phrase.1456	Schools should take measures to reduce waste.
+phrase.1457	A good planner does not take a risk without reason.
+phrase.1458	She decided to take a chance in the speech contest.
+phrase.1459	He will make a point about the importance of teamwork.
+phrase.1460	The paint will make a mess if you hurry.
+phrase.1461	The student will make an apology to his classmate.
+phrase.1462	Could I make a suggestion about the schedule?
+phrase.1463	We should make the most of our school library.
+phrase.1464	The family worked hard to make ends meet.
+phrase.1465	Small steps can help you achieve a goal.
+phrase.1466	It is easier to read more if you set a goal.
+phrase.1467	She worked for years to realize a dream.
+phrase.1468	You can achieve a dream through practice.
+phrase.1469	The students worked together to solve a problem.
