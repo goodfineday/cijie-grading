@@ -1,0 +1,50 @@
+beloved|adj|a beloved teacher|深受喜爱的老师|beloved 是形容词“深受喜爱的”，常作定语；注意不要与 loved（被爱的）简单等同。|neutral|The beloved teacher kept every card her students had made.|这位深受喜爱的老师保留着学生做的每一张卡片。
+birthday|noun|a birthday party|生日聚会|birthday 是可数名词，注意拼写是 birth+day；表示“过生日”用 celebrate one's birthday。|neutral|We planned a small birthday party for our grandmother.|我们为奶奶筹划了一个小小的生日聚会。
+bite|noun|take a bite|咬一口|bite 作名词可数，take a bite of 表示“咬一口”；作动词过去式 bit，过去分词 bitten。|neutral|The hungry boy took a big bite of the warm bread.|饥饿的男孩咬了一大口热面包。
+calmly|adv|speak calmly|平静地说|calmly 是副词“平静地”；形容词 calm 可表示“镇静的、无风的”。|neutral|She spoke calmly and helped everyone find a seat.|她平静地说话，帮大家找座位。
+careless|adj|a careless mistake|粗心的错误|careless 是形容词“粗心的”，由 care + less 构成；注意 -less 表示“没有”。|neutral|One careless mistake changed the answer on the whole page.|一个粗心的错误改变了整页的答案。
+committed|adj|be committed to doing|致力于做某事|committed 表示“坚定的、投入的”，常用 be committed to doing，其中 to 是介词。|formal|The volunteers are committed to keeping the park clean all year.|志愿者们致力于全年保持公园干净。
+daring|adj|a daring plan|大胆的计划|daring 是形容词“大胆的”，可修饰人或行动；dare 是动词或情态动词。|neutral|The daring plan was to cross the river before sunrise.|这个大胆的计划是在日出前过河。
+distinctly|adv|remember distinctly|清楚地记得|distinctly 是副词“清楚地、明显地”；形容词 distinct 表示“不同的、清晰的”。|neutral|I distinctly remember hearing laughter from the garden that night.|我清楚地记得那晚听到花园里传来的笑声。
+electric|adj|an electric train|电动火车|electric 表示“电动的、用电的”；electrical 常表示“与电有关的”，注意区分。|neutral|The electric train runs quietly along the river bank.|这列电动火车沿着河岸安静地行驶。
+haven|noun|a safe haven|安全的避风港|haven 是可数名词“避风港、安全场所”；常与 safe 搭配。|neutral|The small library became a safe haven on that rainy afternoon.|那个下雨的午后，小图书馆成了安全的避风港。
+horrible|adj|a horrible smell|难闻的气味|horrible 是形容词“可怕的、糟糕的”；副词 horribly 表示“非常、可怕地”。|neutral|A horrible smell came from the old drain in the yard.|院子里旧排水沟传来一股难闻的气味。
+internet|noun|surf the internet|上网|internet 通常小写，前面一般不用 a；表示“在网上”用 on the internet。|neutral|The students used the internet to find old photos of the town.|学生们用互联网查找这座小镇的老照片。
+knock|verb|knock at the door|敲门|knock at/on the door 表示“敲门”；knock down 表示“撞倒、拆掉”。|neutral|Someone knocked at the door just as we finished dinner.|我们刚吃完晚饭，有人敲响了门。
+lantern|noun|a paper lantern|纸灯笼|lantern 是可数名词“灯笼、提灯”；注意不要把 lantern 写成 lanturn。|neutral|A red paper lantern hung beside the tea house entrance.|茶馆入口旁挂着一盏红纸灯笼。
+lover|noun|a music lover|音乐爱好者|lover 指“爱好者”时可数；表示“恋人”时也用它，需看语境；music lover 常指爱好者。|neutral|My uncle is a music lover who collects old records.|我叔叔是个音乐爱好者，收藏老唱片。
+pressure|noun|under pressure|在压力下|pressure 通常不可数，表示“压力”；under pressure 表示“在压力下”，不说 under a pressure。|neutral|The team worked well under pressure and finished on time.|团队在压力下配合得很好，按时完成了任务。
+retreat|verb|retreat from|从……撤退|retreat 作动词表示“撤退、退却”，常用 retreat from；作名词表示“静修、退避处”。|formal|The soldiers retreated from the bridge before the flood arrived.|士兵们在洪水到来前从桥上撤退。
+site|noun|a building site|建筑工地|site 是可数名词“地点、场地、网站”；website 是“网站”，sight 是“视力、景象”，注意三词区分。|neutral|The old factory site will become a small public garden.|旧厂址将变成一个小型公共花园。
+species|noun|an endangered species|濒危物种|species 单复数同形，a species / many species；谓语单复数看意义。|academic|The lake is home to an endangered species of fish.|这个湖是一种濒危鱼类的家园。
+sunny|adj|a sunny day|晴朗的一天|sunny 是形容词“晴朗的、阳光充足的”，由 sun 双写 n 加 y；注意拼写。|neutral|It was a sunny day, so we ate lunch in the yard.|那天阳光明媚，我们在院子里吃午饭。
+timber|noun|a timber bridge|木桥|timber 是不可数名词“木材、木料”；也指“树木”，作“栋梁”时比喻人。|neutral|The old timber bridge was repaired by the villagers last spring.|去年春天村民修好了这座旧木桥。
+toy|noun|a wooden toy|木制玩具|toy 是可数名词，作定语时单数，如 a toy car；注意不要写成 toyes。|neutral|The baby laughed when the wooden toy rolled across the floor.|木制玩具滚过地板时，宝宝笑了。
+whale|noun|a blue whale|蓝鲸|whale 是可数名词“鲸”；注意发音与 wail（哀号）区分。|neutral|The children learned how a blue whale breathes at the water's surface.|孩子们了解了蓝鲸如何在水面呼吸。
+abruptly|adv|stop abruptly|突然停止|abruptly 是副词“突然地、生硬地”；形容词 abrupt 表示“突然的、唐突的”。|formal|The music stopped abruptly when the power went out.|停电时音乐突然停了。
+brow|noun|wipe one's brow|擦额头|brow 是可数名词“额头、眉毛”；常用 one's brow，也可用 eyebrows 表示“眉毛”。|neutral|The farmer stopped to wipe his brow under the hot sun.|农夫在烈日下停下来擦额头。
+bullet|noun|a bullet train|子弹头列车|bullet 是“子弹”，可数；bullet train 是“子弹头列车、动车”，注意固定搭配。|neutral|The bullet train carried us to the coast in two hours.|子弹头列车两小时就把我们送到了海边。
+chain|noun|a bicycle chain|自行车链条|chain 是可数名词“链条、连锁”；a chain of 表示“一连串”。|neutral|The bicycle chain came off, so we walked it to the repair shop.|自行车链条掉了，所以我们把它推到修理店。
+comply|verb|comply with|遵守|comply 是不及物动词，必须接 with，不直接接宾语；comply with rules 表示“遵守规则”。|formal|All visitors must comply with the museum's photography rules.|所有参观者都必须遵守博物馆的摄影规定。
+confess|verb|confess to doing|承认做了某事|confess 后接 to doing 或 that 从句；表示“承认错误”时更正式。|formal|The boy confessed to breaking the window while playing football.|男孩承认踢足球时打破了窗户。
+consent|noun|give consent to|同意|consent 是不可数名词“同意”，常用 give consent to；作动词时 consent to do。|formal|The parents gave consent to the students' trip to the science center.|家长们同意学生去科技中心参观。
+exciting|adj|an exciting match|激动人心的比赛|exciting 修饰物，表示“令人兴奋的”；excited 修饰人，表示“感到兴奋的”。|neutral|The last five minutes of the match were really exciting.|比赛最后五分钟真是激动人心。
+gracious|adj|a gracious host|和蔼好客的主人|gracious 是形容词“亲切的、有礼貌的”，常修饰人或态度；注意与 graceful（优雅的）区分。|formal|Our gracious host welcomed every guest at the garden gate.|和蔼好客的主人在花园门口迎接每位客人。
+host|noun|a kind host|和善的主人|host 是可数名词“主人、主持人”；hostess 指女主人；host country 指“东道国”。|neutral|The host served warm tea and told us about the village history.|主人端上热茶，给我们讲村庄的历史。
+lane|noun|a narrow lane|狭窄的小巷|lane 是可数名词“小巷、车道”；fast lane 指“快车道”，注意不要与 line 混淆。|neutral|A narrow lane leads from the main road to the old mill.|一条狭窄的小巷从主路通向老磨坊。
+lawyer|noun|a young lawyer|年轻律师|lawyer 是可数名词“律师”；注意 law 是“法律”，lawyer 的拼写中保留 ay。|neutral|The young lawyer offered free advice at the community center.|这位年轻律师在社区中心提供免费咨询。
+notion|noun|the notion that|……的观念|notion 是可数名词“观念、想法”，常用 the notion that 接同位语从句；比 idea 更正式。|academic|The old notion that children should be seen and not heard is changing.|孩子只该被看见不该被听见的旧观念正在改变。
+poem|noun|write a poem|写一首诗|poem 是可数名词“诗”；poet 是“诗人”，poetry 是“诗歌总称”，注意区分。|neutral|The girl wrote a short poem about the first snow.|女孩写了一首关于初雪的小诗。
+pond|noun|a quiet pond|安静的池塘|pond 是可数名词“池塘”，比 pool 更自然；注意不要与 pound（磅）混淆。|neutral|Ducks swam slowly across the quiet pond behind the school.|鸭子慢慢游过学校后面安静的池塘。
+pool|noun|a swimming pool|游泳池|pool 是可数名词“水池、游泳池”；也可表示“共用资源”，如 a pool of knowledge。|neutral|The children cooled off in the small pool on the sunny afternoon.|晴朗的午后孩子们在小水池里凉快。
+pound|noun|a pound of apples|一磅苹果|pound 是重量单位“磅”或货币“英镑”；注意与动词 pound（猛击）区分。|neutral|The farmer sold us a pound of fresh apples for the pie.|农夫卖给我们一磅新鲜苹果做派。
+ranch|noun|a cattle ranch|养牛场|ranch 是可数名词“大牧场”，常见于北美语境；英式英语中常用 farm。|neutral|The family runs a small cattle ranch near the hills.|这家人经营着山附近的一个小养牛场。
+rarely|adv|rarely miss|很少错过|rarely 是频率副词“很少”，本身含否定意味，句首时句子要部分倒装。|neutral|She rarely misses the morning bus because she leaves early.|她很少错过早班车，因为她出门早。
+recall|verb|recall doing|回忆起做过某事|recall 后接动名词或 that 从句，表示“回忆起”；recall to do 不表示“记得做过”。|neutral|I still recall walking to school with my grandfather.|我仍记得和爷爷一起走路去上学。
+reed|noun|a tall reed|高高的芦苇|reed 是可数名词“芦苇”；注意与 read（读）同音，但拼写不同。|neutral|The tall reeds bent gently in the evening wind.|高高的芦苇在晚风中轻轻弯下。
+root|noun|the root of a tree|树根|root 是可数名词“根、根源”；take root 表示“生根、扎根”。|neutral|The old tree's roots pushed above the ground near the wall.|老树的根在墙边伸出了地面。
+scared|adj|scared of the dark|害怕黑暗|scared 是形容词“害怕的”，常用 be scared of；scary 表示“吓人的”，修饰物。|neutral|The little girl was scared of the dark until she got a night light.|小女孩怕黑，直到有了一盏小夜灯。
+secretary|noun|a company secretary|公司秘书|secretary 是可数名词“秘书、部长”；注意拼写 secretary 中的 -ar-。|neutral|The school secretary arranged the meeting room for the parents.|学校秘书为家长安排了会议室。
+slope|noun|a gentle slope|缓坡|slope 是可数名词“斜坡、坡度”；表示“倾斜”也可作动词。|neutral|The sheep moved slowly down the gentle slope toward the stream.|羊群慢慢走下缓坡，朝小溪去。
+witness|noun|a witness to|……的目击者|witness 是可数名词“目击者、证人”，常用 a witness to；作动词表示“目击”。|formal|The old gardener was a witness to the fire at the barn.|老园丁是谷仓火灾的目击者。
+appetite|noun|a good appetite|好胃口|appetite 通常不可数或单数，常与 have/lose 搭配；an appetite for 表示“对……的渴望”。|neutral|Fresh air gave the hikers a good appetite at lunch.|新鲜空气让徒步者在午饭时胃口很好。

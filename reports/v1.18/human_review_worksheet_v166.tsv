@@ -1,0 +1,169 @@
+﻿item_id	item_type	source_id	grade_band	text_en	text_zh	meta	reviewer_id	review_date	accuracy_1_5	naturalness_1_5	age_fit_1_5	translation_1_5	overall_pass	comment
+sg166-001	core	ostler	G5	In the old story, the ostler fed the horses before sunrise.	在那个古老的故事里，马夫在日出前喂马。	马夫（旧时用语）								
+sg166-002	core	cistern	G5	During the dry summer, the village saved rainwater in a stone cistern.	干旱的夏天，村里把雨水储存在石砌蓄水池里。	蓄水池；储水箱								
+sg166-003	core	excellently	G7	She performed excellently in the school play and won warm applause.	她在校园剧中表演得非常出色，赢得了热烈掌声。	极好地；出色地								
+sg166-004	core	train	G1	The train arrived five minutes late.	火车晚到了五分钟。	火车；训练								
+sg166-005	core	tooth	G1	Brush each tooth after breakfast.	早饭后把每颗牙都刷干净。	牙齿								
+sg166-006	core	very	G1	The soup is very hot.	汤非常烫。	非常								
+sg166-007	core	sometimes	G1	Sometimes we walk home together.	有时我们一起步行回家。	有时								
+sg166-008	core	short	G1	We took a short break after lunch.	午饭后我们休息了一小会儿。	短的；矮的								
+sg166-009	core	weak	G2	The weak bird rests in the nest.	那只虚弱的小鸟在巢里休息。	虚弱的；弱的								
+sg166-010	core	different	G2	This box has a different shape.	这个盒子形状不一样。	不同的								
+sg166-011	core	golf	G2	My grandpa plays golf on Sundays.	我爷爷每周日打高尔夫球。	高尔夫球								
+sg166-012	core	toast	G2	I ate toast with butter.	我吃了涂黄油的面包片。	吐司；烤面包								
+sg166-013	core	pleased	G3	The teacher was pleased with us.	老师对我们很满意。	高兴的								
+sg166-014	core	trade	G3	The two towns trade fruit for fresh fish.	这两个镇子用水果换新鲜的鱼。	贸易；交换								
+sg166-015	core	trust	G3	Good friends trust each other.	好朋友彼此信任。	信任								
+sg166-016	core	growth	G3	The chart shows the growth of our garden plants.	图表展示了我们花园里植物的生长情况。	成长；增长								
+sg166-017	core	falcon	G4	A falcon flew over the ridge.	一只猎鹰飞过山脊。	猎隼								
+sg166-018	core	seldom	G4	She seldom drinks coffee after dinner.	她晚饭后很少喝咖啡。	很少								
+sg166-019	core	ordeal	G4	Waiting for the exam results was a long ordeal.	等待考试结果是一段漫长的煎熬。	严峻考验；折磨								
+sg166-020	core	scarcely	G4	We had scarcely sat down when the bell rang.	我们刚坐下，铃就响了。	几乎不；勉强								
+sg166-021	core	sluggish	G5	Cold weather made the old engine sluggish.	寒冷的天气让那台旧发动机变得迟钝。	迟缓的；懒散的								
+sg166-022	core	mocha	G5	He ordered a mocha with less sugar.	他点了一杯少糖的摩卡。	摩卡咖啡								
+sg166-023	core	pueblo	G5	The pueblo has thick walls and flat roofs.	这座普韦布洛传统民居有着厚实的墙壁和平顶。	普韦布洛（美洲原住民传统村落）								
+sg166-024	core	wearer	G5	The bracelet has a small tag for the wearer.	这只手镯上有一个给佩戴者看的小标签。	穿戴者								
+sg166-025	core	cultural	G6	The festival shows local cultural traditions.	这个节日展示了当地的文化传统。	文化的								
+sg166-026	core	banister	G6	Hold the banister while walking down the old stairs.	下旧楼梯时请扶着扶手。	楼梯扶手								
+sg166-027	core	secondly	G6	Secondly, the plan saves water without raising costs.	其次，这个计划在不增加成本的情况下节约用水。	其次；第二								
+sg166-028	core	extricate	G6	The driver had to extricate the kite from the tall tree.	司机只好把那只风筝从高树上弄下来。	使摆脱；解救								
+sg166-029	core	lapidary	G7	The lapidary cut the opal into a smooth oval.	这位宝石匠把蛋白石切割成光滑的椭圆形。	宝石匠；宝石加工的								
+sg166-030	core	exclusion	G7	The rule led to the exclusion of late entries.	这条规定导致晚交的作品被排除在外。	排除；排斥								
+sg166-031	core	nationwide	G7	The campaign has nationwide support.	这项活动在全国范围内得到支持。	全国性的								
+sg166-032	core	inelastic	G7	The old demand for salt is relatively inelastic.	旧时对盐的需求相对缺乏弹性。	无弹性的；缺乏伸缩性的								
+sg166-033	usage	foster	G6	Open discussions can foster independent thinking in young learners.	开放讨论能培养低龄学习者的独立思考。	foster independent thinking | 培养独立思考 | foster 表示“培养、促进”直接接宾语；常用于能力、关系、氛围，不用于具体物品。								
+sg166-034	usage	adapt	G5	Plants must adapt to the new climate or move to cooler places.	植物必须适应新气候，否则就得迁往更凉爽的地方。	adapt to the new climate | 适应新气候 | adapt 表示“适应”用 adapt to；表示“改编某物”用 adapt something for/from，注意介词不同。								
+sg166-035	usage	extended	G5	The weather forced us to plan an extended stay in the mountain village.	天气迫使我们计划在山村多住一段时间。	an extended stay | 延长停留 | extended 表示“延长的、扩展的”，注意区分 extend（动词）与 extended（形容词）。								
+sg166-036	usage	meadow	G3	Wild flowers cover the meadow behind the farm in early summer.	初夏时，农场后面的草地上开满了野花。	a wide meadow | 宽阔的草地 | meadow 指长草的开阔草地，可数；注意与 grassland 的泛指意味区分。								
+sg166-037	usage	overcome	G5	With steady practice, we can overcome a fear of speaking in public.	通过持续练习，我们可以克服当众发言的恐惧。	overcome a difficulty | 克服困难 | overcome 的过去式是 overcame，过去分词是 overcome，不是 overcomed。								
+sg166-038	usage	dig	G3	The dog likes to dig a hole under the fence in the afternoon.	下午狗喜欢在栅栏下挖洞。	dig a hole | 挖一个洞 | dig 的过去式和分词是 dug，不是 digged；dig up 表示“挖出”。								
+sg166-039	usage	earn	G3	The baker works early to earn a living for his family.	面包师起早工作，养家糊口。	earn a living | 谋生 | earn 表示“赚得、赢得”，过去式/分词 earned；earn a living 表示“谋生”。								
+sg166-040	usage	practice	G4	The class put the new method into practice.	班上把这种新方法付诸实践。	put into practice | 把……付诸实践 | put sth into practice 中 practice 前不加 the								
+sg166-041	usage	life	G3	My grandfather lived in the village all his life.	我祖父一生都住在这个村子里。	all one's life | 一生 | all one's life 表示一生，注意 one's 随主语变化								
+sg166-042	usage	innocence	G6	The little dog looked at us with a look of innocence.	小狗带着无辜的神情看着我们。	a look of innocence | 无辜的神情 | innocence 不可数；表示“清白、天真”时不用复数。								
+sg166-043	usage	lover	G3	My uncle is a music lover who collects old records.	我叔叔是个音乐爱好者，收藏老唱片。	a music lover | 音乐爱好者 | lover 指“爱好者”时可数；表示“恋人”时也用它，需看语境；music lover 常指爱好者。								
+sg166-044	usage	compare	G5	The report compares the two methods with care.	这份报告仔细比较了这两种方法。	compare...with... | 把……与……比较 | compare A with B 表示比较异同，compare A to B 常表示比喻								
+sg166-045	usage	exhausted	G5	We felt exhausted after carrying the books up to the third floor.	把书搬到三楼后，我们感到筋疲力尽。	feel exhausted after | 在……后感到筋疲力尽 | exhausted 是形容词“筋疲力尽的”，修饰人；exhausting 表示“令人疲惫的”，注意 -ed 与 -ing 区别。								
+sg166-046	usage	ignorance	G5	He apologized for his mistake and said it came out of ignorance.	他为自己的错误道歉，说那是出于不了解。	out of ignorance | 出于无知 | ignorance 是不可数名词，指“无知、不了解”；不要说 an ignorance，也不要把 ignore（忽视）混淆。								
+sg166-047	usage	gratitude	G5	The students wrote cards to express gratitude to their school librarian.	学生们写卡片向学校图书管理员表达感谢。	express gratitude to | 向……表达感谢 | gratitude 是不可数名词，常用 express/show gratitude to sb for sth，不说 a gratitude。								
+sg166-048	usage	extraordinary	G6	The young researcher made an extraordinary discovery with simple tools.	这位年轻研究者用简单工具做出了一项非凡的发现。	an extraordinary discovery | 非凡的发现 | extraordinary 是形容词“非凡的”，注意拼写 extra+ordinary，不是 extrodinary。								
+sg166-049	usage	ideal	G4	The quiet park is an ideal place for reading on Sunday morning.	这个安静的公园是周日早晨读书的理想场所。	an ideal place | 理想的地方 | ideal 是形容词“理想的”，注意不要与 idea（主意）混淆；ideal for 表示“适合……”。								
+sg166-050	usage	land	G3	The bird landed on the narrow branch.	那只鸟落在了窄窄的树枝上。	land on | 降落在 | land on 后接表面，表示降落在某处								
+sg166-051	usage	short	G1	The shop is short of fresh fruit today.	这家商店今天新鲜水果不够。	be short of | 缺少 | be short of 表示缺少，short 后接 of								
+sg166-052	usage	straight	G4	Go straight and turn left at the corner.	直走，到拐角处向左转。	go straight | 直走 | straight 作副词不加 -ly，不说 go straightly								
+sg166-053	usage	character	G4	His quiet reply was in character.	他平静的回答符合他的性格。	in character | 符合性格 | in character 表示符合某人性格，out of character 表示反常								
+sg166-054	usage	often	G4	We often play football after school.	我们放学后常常踢足球。	often + verb | 经常 | often 表示频率，可放主语后或句末，注意别与 always 混用								
+sg166-055	usage	stick	G2	He used a stick to draw in the sand.	他用一根小棍在沙地上画画。	a stick | 一根棍子 | stick 可数，作动词意为粘贴，过去式 stuck								
+sg166-056	usage	fast	G4	The train runs fast.	火车跑得飞快。	fast + verb | 快地 | fast 形容词和副词同形，不说 fastly								
+sg166-057	usage	tell	G4	Please tell us about your holiday.	请给我们讲讲你的假期。	tell someone about | 告诉某人…… | tell 后先接人再接 about，不说 tell about it to me								
+sg166-058	usage	speak	G3	She can speak English and French.	她会说英语和法语。	speak English | 说英语 | 语言名称前不加 the，不说 speak the English								
+sg166-059	usage	take	G3	She takes care of her little sister.	她照顾她的小妹妹。	take care of | 照顾 | 表示“照顾”时 care 后必须加 of，不说 take care my sister								
+sg166-060	usage	whistle	G3	The boy whistled a cheerful tune while he fed the chickens.	男孩一边喂鸡一边吹着欢快的曲调。	whistle a tune | 吹口哨 | whistle 的过去式和分词是 whistled；注意不要漏掉 -t-，也不要与 whisper（低声说）混淆。								
+sg166-061	usage	ship	G2	They travelled to the island by ship.	他们坐船去了那座岛。	by ship | 乘船 | 交通方式用 by + 交通工具单数，不加冠词								
+sg166-062	usage	party	G3	We sang two songs at the party.	我们在聚会上唱了两首歌。	at the party | 在聚会上 | at the party 表示在聚会现场，party 前加 the								
+sg166-063	usage	dress	G1	She wore a red dress to the party.	她穿着一条红裙子去参加聚会。	a red dress | 一条红裙子 | dress 作连衣裙可数，作衣服统称不可数								
+sg166-064	usage	sharp	G5	The knife is sharp enough to cut bread.	这把刀很锋利，足以切开面包。	sharp enough to | 锋利得足以…… | sharp 可指刀刃锋利或感官敏锐；sharp enough to do 表示锋利（或敏锐）得足以做某事。								
+sg166-065	sense	advocate.1	G6	Many doctors advocate walking to school for exercise.	许多医生提倡步行上学来锻炼身体。	advocate | 提倡；主张								
+sg166-066	sense	discriminate.1	G7	No club may discriminate against students by gender or income.	任何社团都不得因性别或收入歧视学生。	discriminate | 歧视；区别对待								
+sg166-067	sense	concentrate.1	G7	It is hard to concentrate when the room is noisy.	房间吵闹时很难集中注意力。	concentrate | 集中；专心								
+sg166-068	sense	evaluate.1	G6	The judges will evaluate each model on design and function.	评委将从设计和功能两方面评价每个模型。	evaluate | 评价；评估								
+sg166-069	sense	commodity.1	G7	Clean water is a precious commodity in the dry region.	在干旱地区，干净的水是珍贵的资源。	commodity | 商品；有用的东西								
+sg166-070	sense	assess.2	G7	Workers assessed the old bridge before the repair.	工人们在维修前对旧桥做了评估。	assess | 估算；估价								
+sg166-071	sense	eliminate.1	G7	The village aims to eliminate plastic bags from the market.	这个村庄力争从市场上消除塑料袋。	eliminate | 消除；淘汰								
+sg166-072	sense	dominate.1	G6	One tall tree dominates the small garden.	一棵高树在小花园里格外显眼。	dominate | 支配；占主导								
+sg166-073	sense	dominate.2	G7	The church tower dominates the skyline of the small town.	教堂塔楼高耸于小镇的天际线之上。	dominate | 高耸于；俯视								
+sg166-074	sense	attribute.1	G6	Scientists attribute the lake's change to warmer winters.	科学家把湖泊的变化归因于更温暖的冬天。	attribute | 把……归因于								
+sg166-075	sense	top.v147.544	G3	Snow remained on the top of the mountain.	山顶上还留着雪。	top | 顶部；上方								
+sg166-076	sense	worry.v147.618	G3	Do not worry about the small delay.	不要为这点小延误担心。	worry | 担心；担忧								
+sg166-077	sense	rest.v152.1	G2	A short rest after lunch helps us focus.	午饭后短暂休息有助于我们集中注意力。	rest | 休息；歇息								
+sg166-078	sense	firm.v147.141	G6	The old table is firm enough for the machine.	这张旧桌子足够结实，能放机器。	firm | 坚定的；稳固的								
+sg166-079	sense	crash.v147.72	G5	The waves crash against the rocks at high tide.	涨潮时海浪拍打着岩石。	crash | 碰撞；坠毁								
+sg166-080	sense	speech.v147.458	G5	Her short speech thanked everyone who helped.	她简短的讲话感谢了所有提供帮助的人。	speech | 演讲；言语								
+sg166-081	phrase	phrase.1783	G7	It rained for five consecutive days.	雨连续下了五天。	consecutive days | 连续几天								
+sg166-082	phrase	phrase.1800	G6	Good lighting can enhance the quality of a photograph.	良好的光线可以提升照片质量。	enhance the quality of | 提升……的质量								
+sg166-083	phrase	phrase.0835	G6	The extra lesson aims to compensate for the missing class.	这节加课旨在补上缺的那节课。	compensate for | 补偿；弥补								
+sg166-084	phrase	phrase.1779	G6	Historians attribute the town's growth to the new railway.	历史学家把小镇的发展归因于新铁路。	attribute A to B | 把 A 归因于 B								
+sg166-085	phrase	phrase.1784	G6	A considerable amount of old paper was recycled.	相当多的旧纸被回收利用。	a considerable amount of | 相当大量的								
+sg166-086	phrase	phrase.0502	G5	The moon emerged from behind the clouds.	月亮从云层后露了出来。	emerge from | 从……中出现；摆脱								
+sg166-087	phrase	phrase.1803	G5	The small play exceeded all our expectations.	这部小剧超出了我们所有人的预期。	exceed expectations | 超出预期								
+sg166-088	phrase	phrase.0506	G7	The festival coincides with the first week of summer.	这个节日恰逢夏季第一周。	coincide with | 与……同时发生；与……一致								
+sg166-089	phrase	phrase.1785	G7	Plastic waste constitutes a threat to sea birds.	塑料垃圾对海鸟构成威胁。	constitute a threat to | 构成对……的威胁								
+sg166-090	phrase	phrase.1776	G7	The club allocated half its budget to books.	俱乐部把一半预算拨给了图书。	allocate something to | 把……分配给								
+sg166-091	phrase	phrase.1541	G2	I hope you will have a good trip to the coast.	祝你海边之旅愉快。	have a good trip | 旅途愉快								
+sg166-092	phrase	phrase.1259	G5	We ran across an old friend at the market.	我们在市场上偶遇了一位老朋友。	run across | 偶然遇到；穿过								
+sg166-093	phrase	phrase.0040	G2	Come along with us to the library.	跟我们一起去图书馆吧。	come along | 一起来；进展								
+sg166-094	phrase	phrase.1330	G1	We should brush teeth twice a day.	我们应该每天刷两次牙。	brush teeth | 刷牙								
+sg166-095	phrase	phrase.0750	G5	The simple wooden desk is always in style.	这张简朴的木桌永不过时。	in style | 流行；有风格								
+sg166-096	phrase	phrase.0023	G2	Think about it before you answer.	回答之前先想一想。	think about | 考虑；思考								
+sg166-097	passage	g2_shopping_list	G2	"The Shopping List | Dad: We need soup for dinner. Can you read the list?
+Lily: Yes. We have carrots, but we need two potatoes.
+Dad: And what else?
+Lily: We need a small bag of rice. Oh, the list says one tomato too.
+Dad: Good. Let's find a basket and pick them together.
+Lily: I will put the tomato on top so it does not get hurt."	"爸爸：我们晚饭需要做汤。你能读一下清单吗？
+莉莉：好的。我们有胡萝卜，但还需要两个土豆。
+爸爸：还有别的吗？
+莉莉：我们需要一小袋米。哦，清单上还写着一个西红柿。
+爸爸：好。我们找个篮子，一起挑吧。
+莉莉：我把西红柿放在最上面，这样它就不会被压坏。"	food								
+sg166-098	passage	g4_old_radio	G4	The Old Radio | In the corner of our kitchen sits an old radio. My grandfather says it is older than my father. Last Saturday it suddenly went silent. Everyone thought it was broken for good. Grandpa opened the back and found a little dust inside. He cleaned it gently with a soft brush and changed one wire. Then music filled the kitchen again. Now we turn it on every breakfast, and Grandpa tells us what songs he heard as a boy.	我家厨房的角落里放着一台旧收音机。爷爷说它比我爸爸年纪还大。上周六，它突然不响了。大家都以为它彻底坏了。爷爷打开后盖，发现里面有些灰尘。他用软刷轻轻清理，还换了一根线。接着，音乐又充满了厨房。现在我们每天早饭时都打开它，爷爷会讲他小时候听过的歌。	family								
+sg166-099	passage	g6_river_cleanup_data	G6	What the River Cleanup Showed | Last Sunday, forty volunteers collected rubbish along the river. Their goal was not only to clean the bank but also to understand where the waste came from. Every bag was weighed and recorded. Most of the waste was plastic bottles, followed by food wrappers and fishing line. The volunteers then marked each collection point on a map. The results showed that two new bins near the footbridge reduced litter by nearly half. Based on this evidence, the town plans to place more bins along the busiest walking paths before the summer holiday.	上周日，四十名志愿者沿河收集垃圾。他们的目标不仅是清理河岸，还想了解垃圾从哪里来。每个垃圾袋都称了重并记录。垃圾大多是塑料瓶，其次是食品包装和钓鱼线。随后，志愿者把每个收集点标在地图上。结果显示，人行桥附近新增的两个垃圾桶让垃圾减少了近一半。基于这些证据，镇上计划在暑假前在步道人流最多的路段增设垃圾桶。	environment								
+sg166-100	passage	g5_solar_cooker	G5	The Solar Cooker Test | The science club wanted to know whether a simple solar cooker could warm water on a cloudy day. We covered a small box with black paper, placed a glass jar of water inside, and put the cooker near the window. We measured the water every ten minutes and wrote the results in a table. On the sunny test day the water rose by six degrees. On the cloudy day it rose by only one. Our conclusion was clear: sunlight is the main factor, and black paper helps the box take in more heat.	科学社团想知道，一个简单的太阳能灶在阴天是否也能把水加热。我们用黑纸包住一个小盒子，在里面放一玻璃罐水，再把太阳能灶放在窗边。我们每十分钟测一次水温，并把结果记进表格。晴天测试那天，水温上升了六度；阴天只上升了一度。我们的结论很清楚：阳光是主要因素，黑纸能帮助盒子吸收更多热量。	science								
+sg166-101	passage	g2_lost_mitten	G2	The Lost Mitten | Nora lost one blue mitten at school. She looked in her desk and under the chairs. Her friend Leo helped her look in the hall. Then Nora saw something blue in the lost-and-found box. It was her mitten! A teacher had found it near the art room. Nora wrote a thank-you note and put it on the box.	诺拉在学校丢了一只蓝手套。她找了课桌里和椅子下面。她的朋友利奥帮她在走廊里找。后来诺拉在失物招领箱里看见了蓝色的东西。正是她的手套！是一位老师在美术教室附近捡到的。诺拉写了一张感谢条，贴在箱子上。	school								
+sg166-102	passage	g4_seed_swap	G4	The Seed Swap | Every spring our town holds a seed swap in the park. People bring seeds from their gardens and trade them with neighbors. This year I brought sunflower seeds and received three small packets of tomato and bean seeds. An older gardener showed me how to write the planting date on each packet. By the end of the morning, the long table was almost empty. I cannot wait to see what grows from my new seeds.	每年春天，我们镇都会在公园举办种子交换活动。人们带来自家花园的种子，和邻居交换。今年我带了向日葵种子，换到了三小包西红柿和豆子种子。一位年长的园丁教我如何在每个包上写播种日期。到上午结束时，长桌几乎空了。我迫不及待想看看新种子会长出什么。	community								
+sg166-103	passage	g5_tide_pool_survey	G5	The Tide Pool Survey | Every low tide, a group of student volunteers visits the rocky shore to survey the tide pools. They do not collect animals; instead, they count snails, watch hermit crabs, and record what they see on waterproof sheets. They also note any plastic bottles or fishing line caught between the rocks. Later, they map their findings and share them with the town's coastal group. The work is slow, but the records help everyone understand how the shore changes over the year.	每次退潮，一群学生志愿者都会来到岩石海岸，调查潮池。他们不采集动物，而是数蜗牛、观察寄居蟹，并把看到的情况记在防水记录板上。他们还会记下卡在岩石间的塑料瓶或钓鱼线。之后，他们把发现绘成图，交给镇上的海岸保护小组。这项工作很慢，但这些记录帮助大家了解海岸一年之中是怎样变化的。	environment								
+sg166-104	passage	g3_lost_library_card	G3	"The Library Card | Priya: Daniel, I cannot find my library card.
+Daniel: When did you last use it?
+Priya: After lunch. I borrowed a book about volcanoes.
+Daniel: Did you put it in your coat pocket?
+Priya: I think so. Wait, I changed my coat before games.
+Daniel: Let's check the classroom hook.
+Priya: Here it is! The card fell out when I hung up my coat.
+Daniel: Good. Keep it in your bag next time."	"普里娅：丹尼尔，我找不到我的借书卡了。
+丹尼尔：你最后一次用它是什么时候？
+普里娅：午饭后。我借了一本关于火山的书。
+丹尼尔：你把它放进外套口袋了吗？
+普里娅：我想是的。等等，我在上体育课前换了外套。
+丹尼尔：我们去看看教室的挂钩。
+普里娅：在这儿！我挂外套时卡掉出来了。
+丹尼尔：太好了。下次把它放在书包里。"	school								
+sg166-105	passage	g1_garden_window	G1	"The Garden Window | Mina looks out of the kitchen window. A small garden is behind the house. Green beans climb a thin stick. A red flower opens in the sun. Mina fills a blue can with water. She waters the beans and the flower. A bee comes to the red flower. Mina smiles and says, ""Good morning, little garden."""	米娜从厨房的窗户向外看。房子后面有一座小菜园。绿豆苗顺着细竹竿往上爬。一朵红花在阳光下绽开。米娜把蓝色的水壶装满水。她给豆苗和花浇水。一只蜜蜂飞到红花上。米娜笑着说：“早上好，小菜园。”	nature								
+sg166-106	passage	g1_breakfast_eggs	G1	"Breakfast for Two | Bo: Dad, I can help with breakfast.
+Dad: Thank you, Bo. Please bring two eggs.
+Bo: Here they are. Are they for us?
+Dad: Yes. One for you and one for me.
+Bo: I like my egg with bread.
+Dad: Good. The bread is on the table.
+Bo: Yum! Breakfast is ready!"	"博：爸爸，我可以帮忙做早餐。
+爸爸：谢谢你，博。请拿两个鸡蛋来。
+博：给你。是给我们的吗？
+爸爸：是的。一个给你，一个给我。
+博：我喜欢鸡蛋配面包。
+爸爸：好。面包在桌子上。
+博：真香！早餐做好啦！"	food								
+sg166-107	passage	g4_bridge_repair	G4	The Bridge Repair | After the storm, the footbridge across the stream was not safe. Three boards were loose, and the handrail was bent. Neighbors met on Saturday morning to repair it together. An aunt who works as an engineer checked every bolt and showed the children how to hold a tool safely. Some people carried wood, some painted the rail, and others brought warm tea. By late afternoon, the bridge was steady again. The children crossed it slowly, proud that their small hands had helped.	暴风雨过后，小溪上的步行桥不安全了。三块木板松了，扶手也弯了。星期六早上，邻居们聚在一起修桥。一位当工程师的阿姨检查了每一颗螺栓，还教孩子们怎样安全地使用工具。有人搬木头，有人给扶手刷漆，还有人端来热茶。到傍晚时分，桥又稳稳当当的了。孩子们慢慢走过桥，为自己的一双小手也出了力而感到自豪。	society								
+sg166-108	passage	g6_school_debate	G6	"The School Debate | Ms. Lin: Our topic today is: should our school start a weekly repair hour?
+Aron: I agree. Broken chairs and lamps fill our storage room. Repairing them saves money and teaches skills.
+Bea: I worry about time. We already have many lessons, and repairs can be dangerous.
+Aron: We could begin with simple things, like button sewing and book mending, and work with a teacher.
+Bea: That sounds safer. But who decides what is too dangerous?
+Ms. Lin: A good point. A clear list of safe tasks and a trained adult could answer both concerns.
+Aron: Then let's test it for four weeks and bring back the results."	"林老师：今天的辩题是：我们学校要不要每周设一节维修课？
+阿伦：我同意。坏椅子和坏台灯塞满了储藏室。修理既能省钱，又能教我们技能。
+比娅：我担心时间。我们的课已经很多了，而且修理可能有危险。
+阿伦：我们可以从简单的事情开始，比如钉纽扣、补图书，并由老师带着做。
+比娅：那样更安全。但谁来判定什么算太危险？
+林老师：说得好。一份明确的安全任务清单，加上一位受过培训的成年人，可以回应双方的担忧。
+阿伦：那我们就试四周，再把结果带回来。"	school								
+sg166-109	core	morgue	G6	The hospital keeps a quiet morgue.	医院有一间安静的停尸房。	停尸房								
+sg166-110	core	autoimmune	G7	An autoimmune response happens when the body attacks its own tissues.	当身体攻击自身组织时，就会发生自身免疫反应。	自身免疫的								
+sg166-111	core	stumble	G5	Be careful not to stumble over the loose stone.	小心别被那块松动的石头绊倒。	绊倒；结巴								
+sg166-112	core	federally	G7	The clinic is federally funded and open to all.	这家诊所由联邦资助，向所有人开放。	由联邦政府（资助或管理）								
+sg166-113	core	cobble	G5	Workers cobble the lane with rounded stones.	工人们用圆石铺那条小巷。	用圆石铺（路）；鹅卵石								
+sg166-114	core	casino	G5	The old casino is now a hotel.	那座旧赌场现在是一家酒店。	赌场								
+sg166-115	usage	lighthouse	G6	A white lighthouse stands at the end of the rocky path.	一座白色灯塔立在岩石小路的尽头。	a white lighthouse | 白色灯塔 | lighthouse 可数；表示“在灯塔上”用 in the lighthouse，指内部；on the lighthouse 指顶部。								
+sg166-116	usage	achieve	G5	She worked hard to achieve her goal.	她努力工作以实现自己的目标。	achieve a goal | 实现目标 | achieve a goal 表示实现目标，不用 achieve a success 的搭配错误								
+sg166-117	usage	out	G1	She took a book out of her bag.	她从包里拿出一本书。	out of | 从……出来；缺乏 | out of 表示从内部出来或没有，后接名词								
+sg166-118	usage	put	G1	I cannot put up with such loud noise.	我受不了这么大的噪音。	put up with | 忍受 | up with 不可拆开，不说 put up loud noise with								
+sg166-119	usage	grow	G2	The small plant grew into a strong tree.	那株小苗长成了一棵壮实的树。	grow into | 长成；成长为 | grow 的过去式是 grew，过去分词是 grown								
+sg166-120	usage	angry	G1	She was angry with herself for being late.	她因为迟到而生自己的气。	angry with | 生……的气 | angry with sb 表示对人生气，angry at sth 表示对事生气								

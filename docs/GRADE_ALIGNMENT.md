@@ -1,4 +1,7 @@
-# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.65）
+# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.66）
+
+> v1.66 当前版本：用法层 2,335 条 / 2,103 词（top2000/3000/5000 覆盖 82.0%/66.1%/41.62%），义项/短语 3,216 条（1,412 + 1,804，全部含唯一中文译文），分级短文 63 篇（每学段 9 篇），语义金标准 120 条 AI 模拟双评（均分 4.992，不是真人双评），AI 模拟审校留痕 21,367 条（synthetic=true / human_review=false）；所有 AI 辅助内容 `human_review=false`、例句中文译文 `example_zh` 全覆盖；没有真实学生数据。
+
 
 ## 1. 定位
 
@@ -13,7 +16,8 @@ CGF-1.4 回答「这个词本身有多难」；GAI-1.2 回答「在中国学生�
 \]
 
 \[
-GAI(w)=100\left(0.60\cdot rac{CJI(w)}{100}+0.40\cdot(1-	ext{ease}(w))
+GAI(w)=100\left(0.60\cdot 
+rac{CJI(w)}{100}+0.40\cdot(1-	ext{ease}(w))
 ight)
 \]
 
@@ -135,3 +139,9 @@ python -m cijie school-presets --input data/cijie_lexicon.tsv --preset primary_c
 - 新增三套**独立留出探针**（`src/cijie/holdout_probes_v165.py`，未参与选词、`used_for_selection=false`）用于事后检查：primary_core 100%（60/60）、junior_basic 58.75%（47/80）、junior_core **65.0%（52/80）**、senior_basic 61.17%、senior_selective 72.82%、senior_core **98.06%（101/103）**、cet4_core/cet6_core 100%。它们由 AI 辅助挑选，不是官方课标或第三方效度证据；`junior_core` 的 65.0% 是真实短板信号，已如实写入 `reports/v1.18/holdout_eval_v165.json`，未为追求数字调整预设或破坏 CJI 单调性。
 - 话题索引重建为 8,829 行 / 8,412 词（53.40%），新增精度覆盖只影响话题标签，不改变学段归属与 CJI。
 - v1.65 仍没有真实学生数据；11 档仍是原创可配置累计预设，不是官方课标词表。
+
+## v1.66 更新说明（2026-12-26）
+
+- 版本 1.66.0；学段框架仍为 GAI-1.2 与 v1.62 锚点优先策略，未为数字调整预设。
+- 独立留出探针：`primary_core` 100%、`junior_core` 65.0%（52/80）、`senior_core` 98.06%（101/103）、`cet4_core`/`cet6_core` 100%；`junior_core` 仍是真实短板。
+- 四套原创探针仍为方向性自检（小学 100% / 初中 99.35% / 高中 100% / 高中进阶 100%）；不是官方课标词表。

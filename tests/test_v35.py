@@ -117,7 +117,7 @@ class V132Test(unittest.TestCase):
         self.assertEqual(manifest["schema_version"], "cijie-data-contract-1.1")
         self.assertEqual(manifest["lexicon_version"], cijie.__version__)
         counts = manifest["counts"]
-        self.assertEqual((counts["lexicon"], counts["lexicon_clean"], counts["core_content"], counts["senses_phrases"], counts["content_provenance"]), (15753, 15753, 15753, 3146, 15753))
+        self.assertEqual((counts["lexicon"], counts["lexicon_clean"], counts["core_content"], counts["senses_phrases"], counts["content_provenance"]), (15753, 15753, 15753, 3216, 15753))
         self.assertGreaterEqual(counts["word_topics"], 6595)
         self.assertGreaterEqual(counts["words_tagged"], 6333)
         self.assertGreaterEqual(counts["usage_notes"], 1311)

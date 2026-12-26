@@ -1,0 +1,15 @@
+{
+  "version": "1.66.0",
+  "worksheet": "reports/v1.18/human_review_worksheet_v166.tsv",
+  "rows": 120,
+  "by_type": {
+    "core": 38,
+    "passage": 12,
+    "phrase": 16,
+    "sense": 16,
+    "usage": 38
+  },
+  "instructions": "至少 2 位真人教师独立填写四位评分列（1-5 整数）与 comment；不得查看 AI 评分或其他评分员结果；完成后运行 scripts/analyze_human_review_v166.py 汇总。",
+  "synthetic": false,
+  "note": "工作表为空白真人采集工具，不代表已经获得真人数据；任何 AI 模拟分不得填入冒充真人。"
+}

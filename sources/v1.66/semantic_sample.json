@@ -1,0 +1,1082 @@
+[
+  {
+    "item_id": "sg166-001",
+    "item_type": "core",
+    "source_id": "ostler",
+    "grade_band": "G5",
+    "text_en": "In the old story, the ostler fed the horses before sunrise.",
+    "text_zh": "在那个古老的故事里，马夫在日出前喂马。",
+    "meta": "马夫（旧时用语）"
+  },
+  {
+    "item_id": "sg166-002",
+    "item_type": "core",
+    "source_id": "cistern",
+    "grade_band": "G5",
+    "text_en": "During the dry summer, the village saved rainwater in a stone cistern.",
+    "text_zh": "干旱的夏天，村里把雨水储存在石砌蓄水池里。",
+    "meta": "蓄水池；储水箱"
+  },
+  {
+    "item_id": "sg166-003",
+    "item_type": "core",
+    "source_id": "excellently",
+    "grade_band": "G7",
+    "text_en": "She performed excellently in the school play and won warm applause.",
+    "text_zh": "她在校园剧中表演得非常出色，赢得了热烈掌声。",
+    "meta": "极好地；出色地"
+  },
+  {
+    "item_id": "sg166-004",
+    "item_type": "core",
+    "source_id": "train",
+    "grade_band": "G1",
+    "text_en": "The train arrived five minutes late.",
+    "text_zh": "火车晚到了五分钟。",
+    "meta": "火车；训练"
+  },
+  {
+    "item_id": "sg166-005",
+    "item_type": "core",
+    "source_id": "tooth",
+    "grade_band": "G1",
+    "text_en": "Brush each tooth after breakfast.",
+    "text_zh": "早饭后把每颗牙都刷干净。",
+    "meta": "牙齿"
+  },
+  {
+    "item_id": "sg166-006",
+    "item_type": "core",
+    "source_id": "very",
+    "grade_band": "G1",
+    "text_en": "The soup is very hot.",
+    "text_zh": "汤非常烫。",
+    "meta": "非常"
+  },
+  {
+    "item_id": "sg166-007",
+    "item_type": "core",
+    "source_id": "sometimes",
+    "grade_band": "G1",
+    "text_en": "Sometimes we walk home together.",
+    "text_zh": "有时我们一起步行回家。",
+    "meta": "有时"
+  },
+  {
+    "item_id": "sg166-008",
+    "item_type": "core",
+    "source_id": "short",
+    "grade_band": "G1",
+    "text_en": "We took a short break after lunch.",
+    "text_zh": "午饭后我们休息了一小会儿。",
+    "meta": "短的；矮的"
+  },
+  {
+    "item_id": "sg166-009",
+    "item_type": "core",
+    "source_id": "weak",
+    "grade_band": "G2",
+    "text_en": "The weak bird rests in the nest.",
+    "text_zh": "那只虚弱的小鸟在巢里休息。",
+    "meta": "虚弱的；弱的"
+  },
+  {
+    "item_id": "sg166-010",
+    "item_type": "core",
+    "source_id": "different",
+    "grade_band": "G2",
+    "text_en": "This box has a different shape.",
+    "text_zh": "这个盒子形状不一样。",
+    "meta": "不同的"
+  },
+  {
+    "item_id": "sg166-011",
+    "item_type": "core",
+    "source_id": "golf",
+    "grade_band": "G2",
+    "text_en": "My grandpa plays golf on Sundays.",
+    "text_zh": "我爷爷每周日打高尔夫球。",
+    "meta": "高尔夫球"
+  },
+  {
+    "item_id": "sg166-012",
+    "item_type": "core",
+    "source_id": "toast",
+    "grade_band": "G2",
+    "text_en": "I ate toast with butter.",
+    "text_zh": "我吃了涂黄油的面包片。",
+    "meta": "吐司；烤面包"
+  },
+  {
+    "item_id": "sg166-013",
+    "item_type": "core",
+    "source_id": "pleased",
+    "grade_band": "G3",
+    "text_en": "The teacher was pleased with us.",
+    "text_zh": "老师对我们很满意。",
+    "meta": "高兴的"
+  },
+  {
+    "item_id": "sg166-014",
+    "item_type": "core",
+    "source_id": "trade",
+    "grade_band": "G3",
+    "text_en": "The two towns trade fruit for fresh fish.",
+    "text_zh": "这两个镇子用水果换新鲜的鱼。",
+    "meta": "贸易；交换"
+  },
+  {
+    "item_id": "sg166-015",
+    "item_type": "core",
+    "source_id": "trust",
+    "grade_band": "G3",
+    "text_en": "Good friends trust each other.",
+    "text_zh": "好朋友彼此信任。",
+    "meta": "信任"
+  },
+  {
+    "item_id": "sg166-016",
+    "item_type": "core",
+    "source_id": "growth",
+    "grade_band": "G3",
+    "text_en": "The chart shows the growth of our garden plants.",
+    "text_zh": "图表展示了我们花园里植物的生长情况。",
+    "meta": "成长；增长"
+  },
+  {
+    "item_id": "sg166-017",
+    "item_type": "core",
+    "source_id": "falcon",
+    "grade_band": "G4",
+    "text_en": "A falcon flew over the ridge.",
+    "text_zh": "一只猎鹰飞过山脊。",
+    "meta": "猎隼"
+  },
+  {
+    "item_id": "sg166-018",
+    "item_type": "core",
+    "source_id": "seldom",
+    "grade_band": "G4",
+    "text_en": "She seldom drinks coffee after dinner.",
+    "text_zh": "她晚饭后很少喝咖啡。",
+    "meta": "很少"
+  },
+  {
+    "item_id": "sg166-019",
+    "item_type": "core",
+    "source_id": "ordeal",
+    "grade_band": "G4",
+    "text_en": "Waiting for the exam results was a long ordeal.",
+    "text_zh": "等待考试结果是一段漫长的煎熬。",
+    "meta": "严峻考验；折磨"
+  },
+  {
+    "item_id": "sg166-020",
+    "item_type": "core",
+    "source_id": "scarcely",
+    "grade_band": "G4",
+    "text_en": "We had scarcely sat down when the bell rang.",
+    "text_zh": "我们刚坐下，铃就响了。",
+    "meta": "几乎不；勉强"
+  },
+  {
+    "item_id": "sg166-021",
+    "item_type": "core",
+    "source_id": "sluggish",
+    "grade_band": "G5",
+    "text_en": "Cold weather made the old engine sluggish.",
+    "text_zh": "寒冷的天气让那台旧发动机变得迟钝。",
+    "meta": "迟缓的；懒散的"
+  },
+  {
+    "item_id": "sg166-022",
+    "item_type": "core",
+    "source_id": "mocha",
+    "grade_band": "G5",
+    "text_en": "He ordered a mocha with less sugar.",
+    "text_zh": "他点了一杯少糖的摩卡。",
+    "meta": "摩卡咖啡"
+  },
+  {
+    "item_id": "sg166-023",
+    "item_type": "core",
+    "source_id": "pueblo",
+    "grade_band": "G5",
+    "text_en": "The pueblo has thick walls and flat roofs.",
+    "text_zh": "这座普韦布洛传统民居有着厚实的墙壁和平顶。",
+    "meta": "普韦布洛（美洲原住民传统村落）"
+  },
+  {
+    "item_id": "sg166-024",
+    "item_type": "core",
+    "source_id": "wearer",
+    "grade_band": "G5",
+    "text_en": "The bracelet has a small tag for the wearer.",
+    "text_zh": "这只手镯上有一个给佩戴者看的小标签。",
+    "meta": "穿戴者"
+  },
+  {
+    "item_id": "sg166-025",
+    "item_type": "core",
+    "source_id": "cultural",
+    "grade_band": "G6",
+    "text_en": "The festival shows local cultural traditions.",
+    "text_zh": "这个节日展示了当地的文化传统。",
+    "meta": "文化的"
+  },
+  {
+    "item_id": "sg166-026",
+    "item_type": "core",
+    "source_id": "banister",
+    "grade_band": "G6",
+    "text_en": "Hold the banister while walking down the old stairs.",
+    "text_zh": "下旧楼梯时请扶着扶手。",
+    "meta": "楼梯扶手"
+  },
+  {
+    "item_id": "sg166-027",
+    "item_type": "core",
+    "source_id": "secondly",
+    "grade_band": "G6",
+    "text_en": "Secondly, the plan saves water without raising costs.",
+    "text_zh": "其次，这个计划在不增加成本的情况下节约用水。",
+    "meta": "其次；第二"
+  },
+  {
+    "item_id": "sg166-028",
+    "item_type": "core",
+    "source_id": "extricate",
+    "grade_band": "G6",
+    "text_en": "The driver had to extricate the kite from the tall tree.",
+    "text_zh": "司机只好把那只风筝从高树上弄下来。",
+    "meta": "使摆脱；解救"
+  },
+  {
+    "item_id": "sg166-029",
+    "item_type": "core",
+    "source_id": "lapidary",
+    "grade_band": "G7",
+    "text_en": "The lapidary cut the opal into a smooth oval.",
+    "text_zh": "这位宝石匠把蛋白石切割成光滑的椭圆形。",
+    "meta": "宝石匠；宝石加工的"
+  },
+  {
+    "item_id": "sg166-030",
+    "item_type": "core",
+    "source_id": "exclusion",
+    "grade_band": "G7",
+    "text_en": "The rule led to the exclusion of late entries.",
+    "text_zh": "这条规定导致晚交的作品被排除在外。",
+    "meta": "排除；排斥"
+  },
+  {
+    "item_id": "sg166-031",
+    "item_type": "core",
+    "source_id": "nationwide",
+    "grade_band": "G7",
+    "text_en": "The campaign has nationwide support.",
+    "text_zh": "这项活动在全国范围内得到支持。",
+    "meta": "全国性的"
+  },
+  {
+    "item_id": "sg166-032",
+    "item_type": "core",
+    "source_id": "inelastic",
+    "grade_band": "G7",
+    "text_en": "The old demand for salt is relatively inelastic.",
+    "text_zh": "旧时对盐的需求相对缺乏弹性。",
+    "meta": "无弹性的；缺乏伸缩性的"
+  },
+  {
+    "item_id": "sg166-033",
+    "item_type": "usage",
+    "source_id": "foster",
+    "grade_band": "G6",
+    "text_en": "Open discussions can foster independent thinking in young learners.",
+    "text_zh": "开放讨论能培养低龄学习者的独立思考。",
+    "meta": "foster independent thinking | 培养独立思考 | foster 表示“培养、促进”直接接宾语；常用于能力、关系、氛围，不用于具体物品。"
+  },
+  {
+    "item_id": "sg166-034",
+    "item_type": "usage",
+    "source_id": "adapt",
+    "grade_band": "G5",
+    "text_en": "Plants must adapt to the new climate or move to cooler places.",
+    "text_zh": "植物必须适应新气候，否则就得迁往更凉爽的地方。",
+    "meta": "adapt to the new climate | 适应新气候 | adapt 表示“适应”用 adapt to；表示“改编某物”用 adapt something for/from，注意介词不同。"
+  },
+  {
+    "item_id": "sg166-035",
+    "item_type": "usage",
+    "source_id": "extended",
+    "grade_band": "G5",
+    "text_en": "The weather forced us to plan an extended stay in the mountain village.",
+    "text_zh": "天气迫使我们计划在山村多住一段时间。",
+    "meta": "an extended stay | 延长停留 | extended 表示“延长的、扩展的”，注意区分 extend（动词）与 extended（形容词）。"
+  },
+  {
+    "item_id": "sg166-036",
+    "item_type": "usage",
+    "source_id": "meadow",
+    "grade_band": "G3",
+    "text_en": "Wild flowers cover the meadow behind the farm in early summer.",
+    "text_zh": "初夏时，农场后面的草地上开满了野花。",
+    "meta": "a wide meadow | 宽阔的草地 | meadow 指长草的开阔草地，可数；注意与 grassland 的泛指意味区分。"
+  },
+  {
+    "item_id": "sg166-037",
+    "item_type": "usage",
+    "source_id": "overcome",
+    "grade_band": "G5",
+    "text_en": "With steady practice, we can overcome a fear of speaking in public.",
+    "text_zh": "通过持续练习，我们可以克服当众发言的恐惧。",
+    "meta": "overcome a difficulty | 克服困难 | overcome 的过去式是 overcame，过去分词是 overcome，不是 overcomed。"
+  },
+  {
+    "item_id": "sg166-038",
+    "item_type": "usage",
+    "source_id": "dig",
+    "grade_band": "G3",
+    "text_en": "The dog likes to dig a hole under the fence in the afternoon.",
+    "text_zh": "下午狗喜欢在栅栏下挖洞。",
+    "meta": "dig a hole | 挖一个洞 | dig 的过去式和分词是 dug，不是 digged；dig up 表示“挖出”。"
+  },
+  {
+    "item_id": "sg166-039",
+    "item_type": "usage",
+    "source_id": "earn",
+    "grade_band": "G3",
+    "text_en": "The baker works early to earn a living for his family.",
+    "text_zh": "面包师起早工作，养家糊口。",
+    "meta": "earn a living | 谋生 | earn 表示“赚得、赢得”，过去式/分词 earned；earn a living 表示“谋生”。"
+  },
+  {
+    "item_id": "sg166-040",
+    "item_type": "usage",
+    "source_id": "practice",
+    "grade_band": "G4",
+    "text_en": "The class put the new method into practice.",
+    "text_zh": "班上把这种新方法付诸实践。",
+    "meta": "put into practice | 把……付诸实践 | put sth into practice 中 practice 前不加 the"
+  },
+  {
+    "item_id": "sg166-041",
+    "item_type": "usage",
+    "source_id": "life",
+    "grade_band": "G3",
+    "text_en": "My grandfather lived in the village all his life.",
+    "text_zh": "我祖父一生都住在这个村子里。",
+    "meta": "all one's life | 一生 | all one's life 表示一生，注意 one's 随主语变化"
+  },
+  {
+    "item_id": "sg166-042",
+    "item_type": "usage",
+    "source_id": "innocence",
+    "grade_band": "G6",
+    "text_en": "The little dog looked at us with a look of innocence.",
+    "text_zh": "小狗带着无辜的神情看着我们。",
+    "meta": "a look of innocence | 无辜的神情 | innocence 不可数；表示“清白、天真”时不用复数。"
+  },
+  {
+    "item_id": "sg166-043",
+    "item_type": "usage",
+    "source_id": "lover",
+    "grade_band": "G3",
+    "text_en": "My uncle is a music lover who collects old records.",
+    "text_zh": "我叔叔是个音乐爱好者，收藏老唱片。",
+    "meta": "a music lover | 音乐爱好者 | lover 指“爱好者”时可数；表示“恋人”时也用它，需看语境；music lover 常指爱好者。"
+  },
+  {
+    "item_id": "sg166-044",
+    "item_type": "usage",
+    "source_id": "compare",
+    "grade_band": "G5",
+    "text_en": "The report compares the two methods with care.",
+    "text_zh": "这份报告仔细比较了这两种方法。",
+    "meta": "compare...with... | 把……与……比较 | compare A with B 表示比较异同，compare A to B 常表示比喻"
+  },
+  {
+    "item_id": "sg166-045",
+    "item_type": "usage",
+    "source_id": "exhausted",
+    "grade_band": "G5",
+    "text_en": "We felt exhausted after carrying the books up to the third floor.",
+    "text_zh": "把书搬到三楼后，我们感到筋疲力尽。",
+    "meta": "feel exhausted after | 在……后感到筋疲力尽 | exhausted 是形容词“筋疲力尽的”，修饰人；exhausting 表示“令人疲惫的”，注意 -ed 与 -ing 区别。"
+  },
+  {
+    "item_id": "sg166-046",
+    "item_type": "usage",
+    "source_id": "ignorance",
+    "grade_band": "G5",
+    "text_en": "He apologized for his mistake and said it came out of ignorance.",
+    "text_zh": "他为自己的错误道歉，说那是出于不了解。",
+    "meta": "out of ignorance | 出于无知 | ignorance 是不可数名词，指“无知、不了解”；不要说 an ignorance，也不要把 ignore（忽视）混淆。"
+  },
+  {
+    "item_id": "sg166-047",
+    "item_type": "usage",
+    "source_id": "gratitude",
+    "grade_band": "G5",
+    "text_en": "The students wrote cards to express gratitude to their school librarian.",
+    "text_zh": "学生们写卡片向学校图书管理员表达感谢。",
+    "meta": "express gratitude to | 向……表达感谢 | gratitude 是不可数名词，常用 express/show gratitude to sb for sth，不说 a gratitude。"
+  },
+  {
+    "item_id": "sg166-048",
+    "item_type": "usage",
+    "source_id": "extraordinary",
+    "grade_band": "G6",
+    "text_en": "The young researcher made an extraordinary discovery with simple tools.",
+    "text_zh": "这位年轻研究者用简单工具做出了一项非凡的发现。",
+    "meta": "an extraordinary discovery | 非凡的发现 | extraordinary 是形容词“非凡的”，注意拼写 extra+ordinary，不是 extrodinary。"
+  },
+  {
+    "item_id": "sg166-049",
+    "item_type": "usage",
+    "source_id": "ideal",
+    "grade_band": "G4",
+    "text_en": "The quiet park is an ideal place for reading on Sunday morning.",
+    "text_zh": "这个安静的公园是周日早晨读书的理想场所。",
+    "meta": "an ideal place | 理想的地方 | ideal 是形容词“理想的”，注意不要与 idea（主意）混淆；ideal for 表示“适合……”。"
+  },
+  {
+    "item_id": "sg166-050",
+    "item_type": "usage",
+    "source_id": "land",
+    "grade_band": "G3",
+    "text_en": "The bird landed on the narrow branch.",
+    "text_zh": "那只鸟落在了窄窄的树枝上。",
+    "meta": "land on | 降落在 | land on 后接表面，表示降落在某处"
+  },
+  {
+    "item_id": "sg166-051",
+    "item_type": "usage",
+    "source_id": "short",
+    "grade_band": "G1",
+    "text_en": "The shop is short of fresh fruit today.",
+    "text_zh": "这家商店今天新鲜水果不够。",
+    "meta": "be short of | 缺少 | be short of 表示缺少，short 后接 of"
+  },
+  {
+    "item_id": "sg166-052",
+    "item_type": "usage",
+    "source_id": "straight",
+    "grade_band": "G4",
+    "text_en": "Go straight and turn left at the corner.",
+    "text_zh": "直走，到拐角处向左转。",
+    "meta": "go straight | 直走 | straight 作副词不加 -ly，不说 go straightly"
+  },
+  {
+    "item_id": "sg166-053",
+    "item_type": "usage",
+    "source_id": "character",
+    "grade_band": "G4",
+    "text_en": "His quiet reply was in character.",
+    "text_zh": "他平静的回答符合他的性格。",
+    "meta": "in character | 符合性格 | in character 表示符合某人性格，out of character 表示反常"
+  },
+  {
+    "item_id": "sg166-054",
+    "item_type": "usage",
+    "source_id": "often",
+    "grade_band": "G4",
+    "text_en": "We often play football after school.",
+    "text_zh": "我们放学后常常踢足球。",
+    "meta": "often + verb | 经常 | often 表示频率，可放主语后或句末，注意别与 always 混用"
+  },
+  {
+    "item_id": "sg166-055",
+    "item_type": "usage",
+    "source_id": "stick",
+    "grade_band": "G2",
+    "text_en": "He used a stick to draw in the sand.",
+    "text_zh": "他用一根小棍在沙地上画画。",
+    "meta": "a stick | 一根棍子 | stick 可数，作动词意为粘贴，过去式 stuck"
+  },
+  {
+    "item_id": "sg166-056",
+    "item_type": "usage",
+    "source_id": "fast",
+    "grade_band": "G4",
+    "text_en": "The train runs fast.",
+    "text_zh": "火车跑得飞快。",
+    "meta": "fast + verb | 快地 | fast 形容词和副词同形，不说 fastly"
+  },
+  {
+    "item_id": "sg166-057",
+    "item_type": "usage",
+    "source_id": "tell",
+    "grade_band": "G4",
+    "text_en": "Please tell us about your holiday.",
+    "text_zh": "请给我们讲讲你的假期。",
+    "meta": "tell someone about | 告诉某人…… | tell 后先接人再接 about，不说 tell about it to me"
+  },
+  {
+    "item_id": "sg166-058",
+    "item_type": "usage",
+    "source_id": "speak",
+    "grade_band": "G3",
+    "text_en": "She can speak English and French.",
+    "text_zh": "她会说英语和法语。",
+    "meta": "speak English | 说英语 | 语言名称前不加 the，不说 speak the English"
+  },
+  {
+    "item_id": "sg166-059",
+    "item_type": "usage",
+    "source_id": "take",
+    "grade_band": "G3",
+    "text_en": "She takes care of her little sister.",
+    "text_zh": "她照顾她的小妹妹。",
+    "meta": "take care of | 照顾 | 表示“照顾”时 care 后必须加 of，不说 take care my sister"
+  },
+  {
+    "item_id": "sg166-060",
+    "item_type": "usage",
+    "source_id": "whistle",
+    "grade_band": "G3",
+    "text_en": "The boy whistled a cheerful tune while he fed the chickens.",
+    "text_zh": "男孩一边喂鸡一边吹着欢快的曲调。",
+    "meta": "whistle a tune | 吹口哨 | whistle 的过去式和分词是 whistled；注意不要漏掉 -t-，也不要与 whisper（低声说）混淆。"
+  },
+  {
+    "item_id": "sg166-061",
+    "item_type": "usage",
+    "source_id": "ship",
+    "grade_band": "G2",
+    "text_en": "They travelled to the island by ship.",
+    "text_zh": "他们坐船去了那座岛。",
+    "meta": "by ship | 乘船 | 交通方式用 by + 交通工具单数，不加冠词"
+  },
+  {
+    "item_id": "sg166-062",
+    "item_type": "usage",
+    "source_id": "party",
+    "grade_band": "G3",
+    "text_en": "We sang two songs at the party.",
+    "text_zh": "我们在聚会上唱了两首歌。",
+    "meta": "at the party | 在聚会上 | at the party 表示在聚会现场，party 前加 the"
+  },
+  {
+    "item_id": "sg166-063",
+    "item_type": "usage",
+    "source_id": "dress",
+    "grade_band": "G1",
+    "text_en": "She wore a red dress to the party.",
+    "text_zh": "她穿着一条红裙子去参加聚会。",
+    "meta": "a red dress | 一条红裙子 | dress 作连衣裙可数，作衣服统称不可数"
+  },
+  {
+    "item_id": "sg166-064",
+    "item_type": "usage",
+    "source_id": "sharp",
+    "grade_band": "G5",
+    "text_en": "The knife is sharp enough to cut bread.",
+    "text_zh": "这把刀很锋利，足以切开面包。",
+    "meta": "sharp enough to | 锋利得足以…… | sharp 可指刀刃锋利或感官敏锐；sharp enough to do 表示锋利（或敏锐）得足以做某事。"
+  },
+  {
+    "item_id": "sg166-065",
+    "item_type": "sense",
+    "source_id": "advocate.1",
+    "grade_band": "G6",
+    "text_en": "Many doctors advocate walking to school for exercise.",
+    "text_zh": "许多医生提倡步行上学来锻炼身体。",
+    "meta": "advocate | 提倡；主张"
+  },
+  {
+    "item_id": "sg166-066",
+    "item_type": "sense",
+    "source_id": "discriminate.1",
+    "grade_band": "G7",
+    "text_en": "No club may discriminate against students by gender or income.",
+    "text_zh": "任何社团都不得因性别或收入歧视学生。",
+    "meta": "discriminate | 歧视；区别对待"
+  },
+  {
+    "item_id": "sg166-067",
+    "item_type": "sense",
+    "source_id": "concentrate.1",
+    "grade_band": "G7",
+    "text_en": "It is hard to concentrate when the room is noisy.",
+    "text_zh": "房间吵闹时很难集中注意力。",
+    "meta": "concentrate | 集中；专心"
+  },
+  {
+    "item_id": "sg166-068",
+    "item_type": "sense",
+    "source_id": "evaluate.1",
+    "grade_band": "G6",
+    "text_en": "The judges will evaluate each model on design and function.",
+    "text_zh": "评委将从设计和功能两方面评价每个模型。",
+    "meta": "evaluate | 评价；评估"
+  },
+  {
+    "item_id": "sg166-069",
+    "item_type": "sense",
+    "source_id": "commodity.1",
+    "grade_band": "G7",
+    "text_en": "Clean water is a precious commodity in the dry region.",
+    "text_zh": "在干旱地区，干净的水是珍贵的资源。",
+    "meta": "commodity | 商品；有用的东西"
+  },
+  {
+    "item_id": "sg166-070",
+    "item_type": "sense",
+    "source_id": "assess.2",
+    "grade_band": "G7",
+    "text_en": "Workers assessed the old bridge before the repair.",
+    "text_zh": "工人们在维修前对旧桥做了评估。",
+    "meta": "assess | 估算；估价"
+  },
+  {
+    "item_id": "sg166-071",
+    "item_type": "sense",
+    "source_id": "eliminate.1",
+    "grade_band": "G7",
+    "text_en": "The village aims to eliminate plastic bags from the market.",
+    "text_zh": "这个村庄力争从市场上消除塑料袋。",
+    "meta": "eliminate | 消除；淘汰"
+  },
+  {
+    "item_id": "sg166-072",
+    "item_type": "sense",
+    "source_id": "dominate.1",
+    "grade_band": "G6",
+    "text_en": "One tall tree dominates the small garden.",
+    "text_zh": "一棵高树在小花园里格外显眼。",
+    "meta": "dominate | 支配；占主导"
+  },
+  {
+    "item_id": "sg166-073",
+    "item_type": "sense",
+    "source_id": "dominate.2",
+    "grade_band": "G7",
+    "text_en": "The church tower dominates the skyline of the small town.",
+    "text_zh": "教堂塔楼高耸于小镇的天际线之上。",
+    "meta": "dominate | 高耸于；俯视"
+  },
+  {
+    "item_id": "sg166-074",
+    "item_type": "sense",
+    "source_id": "attribute.1",
+    "grade_band": "G6",
+    "text_en": "Scientists attribute the lake's change to warmer winters.",
+    "text_zh": "科学家把湖泊的变化归因于更温暖的冬天。",
+    "meta": "attribute | 把……归因于"
+  },
+  {
+    "item_id": "sg166-075",
+    "item_type": "sense",
+    "source_id": "top.v147.544",
+    "grade_band": "G3",
+    "text_en": "Snow remained on the top of the mountain.",
+    "text_zh": "山顶上还留着雪。",
+    "meta": "top | 顶部；上方"
+  },
+  {
+    "item_id": "sg166-076",
+    "item_type": "sense",
+    "source_id": "worry.v147.618",
+    "grade_band": "G3",
+    "text_en": "Do not worry about the small delay.",
+    "text_zh": "不要为这点小延误担心。",
+    "meta": "worry | 担心；担忧"
+  },
+  {
+    "item_id": "sg166-077",
+    "item_type": "sense",
+    "source_id": "rest.v152.1",
+    "grade_band": "G2",
+    "text_en": "A short rest after lunch helps us focus.",
+    "text_zh": "午饭后短暂休息有助于我们集中注意力。",
+    "meta": "rest | 休息；歇息"
+  },
+  {
+    "item_id": "sg166-078",
+    "item_type": "sense",
+    "source_id": "firm.v147.141",
+    "grade_band": "G6",
+    "text_en": "The old table is firm enough for the machine.",
+    "text_zh": "这张旧桌子足够结实，能放机器。",
+    "meta": "firm | 坚定的；稳固的"
+  },
+  {
+    "item_id": "sg166-079",
+    "item_type": "sense",
+    "source_id": "crash.v147.72",
+    "grade_band": "G5",
+    "text_en": "The waves crash against the rocks at high tide.",
+    "text_zh": "涨潮时海浪拍打着岩石。",
+    "meta": "crash | 碰撞；坠毁"
+  },
+  {
+    "item_id": "sg166-080",
+    "item_type": "sense",
+    "source_id": "speech.v147.458",
+    "grade_band": "G5",
+    "text_en": "Her short speech thanked everyone who helped.",
+    "text_zh": "她简短的讲话感谢了所有提供帮助的人。",
+    "meta": "speech | 演讲；言语"
+  },
+  {
+    "item_id": "sg166-081",
+    "item_type": "phrase",
+    "source_id": "phrase.1783",
+    "grade_band": "G7",
+    "text_en": "It rained for five consecutive days.",
+    "text_zh": "雨连续下了五天。",
+    "meta": "consecutive days | 连续几天"
+  },
+  {
+    "item_id": "sg166-082",
+    "item_type": "phrase",
+    "source_id": "phrase.1800",
+    "grade_band": "G6",
+    "text_en": "Good lighting can enhance the quality of a photograph.",
+    "text_zh": "良好的光线可以提升照片质量。",
+    "meta": "enhance the quality of | 提升……的质量"
+  },
+  {
+    "item_id": "sg166-083",
+    "item_type": "phrase",
+    "source_id": "phrase.0835",
+    "grade_band": "G6",
+    "text_en": "The extra lesson aims to compensate for the missing class.",
+    "text_zh": "这节加课旨在补上缺的那节课。",
+    "meta": "compensate for | 补偿；弥补"
+  },
+  {
+    "item_id": "sg166-084",
+    "item_type": "phrase",
+    "source_id": "phrase.1779",
+    "grade_band": "G6",
+    "text_en": "Historians attribute the town's growth to the new railway.",
+    "text_zh": "历史学家把小镇的发展归因于新铁路。",
+    "meta": "attribute A to B | 把 A 归因于 B"
+  },
+  {
+    "item_id": "sg166-085",
+    "item_type": "phrase",
+    "source_id": "phrase.1784",
+    "grade_band": "G6",
+    "text_en": "A considerable amount of old paper was recycled.",
+    "text_zh": "相当多的旧纸被回收利用。",
+    "meta": "a considerable amount of | 相当大量的"
+  },
+  {
+    "item_id": "sg166-086",
+    "item_type": "phrase",
+    "source_id": "phrase.0502",
+    "grade_band": "G5",
+    "text_en": "The moon emerged from behind the clouds.",
+    "text_zh": "月亮从云层后露了出来。",
+    "meta": "emerge from | 从……中出现；摆脱"
+  },
+  {
+    "item_id": "sg166-087",
+    "item_type": "phrase",
+    "source_id": "phrase.1803",
+    "grade_band": "G5",
+    "text_en": "The small play exceeded all our expectations.",
+    "text_zh": "这部小剧超出了我们所有人的预期。",
+    "meta": "exceed expectations | 超出预期"
+  },
+  {
+    "item_id": "sg166-088",
+    "item_type": "phrase",
+    "source_id": "phrase.0506",
+    "grade_band": "G7",
+    "text_en": "The festival coincides with the first week of summer.",
+    "text_zh": "这个节日恰逢夏季第一周。",
+    "meta": "coincide with | 与……同时发生；与……一致"
+  },
+  {
+    "item_id": "sg166-089",
+    "item_type": "phrase",
+    "source_id": "phrase.1785",
+    "grade_band": "G7",
+    "text_en": "Plastic waste constitutes a threat to sea birds.",
+    "text_zh": "塑料垃圾对海鸟构成威胁。",
+    "meta": "constitute a threat to | 构成对……的威胁"
+  },
+  {
+    "item_id": "sg166-090",
+    "item_type": "phrase",
+    "source_id": "phrase.1776",
+    "grade_band": "G7",
+    "text_en": "The club allocated half its budget to books.",
+    "text_zh": "俱乐部把一半预算拨给了图书。",
+    "meta": "allocate something to | 把……分配给"
+  },
+  {
+    "item_id": "sg166-091",
+    "item_type": "phrase",
+    "source_id": "phrase.1541",
+    "grade_band": "G2",
+    "text_en": "I hope you will have a good trip to the coast.",
+    "text_zh": "祝你海边之旅愉快。",
+    "meta": "have a good trip | 旅途愉快"
+  },
+  {
+    "item_id": "sg166-092",
+    "item_type": "phrase",
+    "source_id": "phrase.1259",
+    "grade_band": "G5",
+    "text_en": "We ran across an old friend at the market.",
+    "text_zh": "我们在市场上偶遇了一位老朋友。",
+    "meta": "run across | 偶然遇到；穿过"
+  },
+  {
+    "item_id": "sg166-093",
+    "item_type": "phrase",
+    "source_id": "phrase.0040",
+    "grade_band": "G2",
+    "text_en": "Come along with us to the library.",
+    "text_zh": "跟我们一起去图书馆吧。",
+    "meta": "come along | 一起来；进展"
+  },
+  {
+    "item_id": "sg166-094",
+    "item_type": "phrase",
+    "source_id": "phrase.1330",
+    "grade_band": "G1",
+    "text_en": "We should brush teeth twice a day.",
+    "text_zh": "我们应该每天刷两次牙。",
+    "meta": "brush teeth | 刷牙"
+  },
+  {
+    "item_id": "sg166-095",
+    "item_type": "phrase",
+    "source_id": "phrase.0750",
+    "grade_band": "G5",
+    "text_en": "The simple wooden desk is always in style.",
+    "text_zh": "这张简朴的木桌永不过时。",
+    "meta": "in style | 流行；有风格"
+  },
+  {
+    "item_id": "sg166-096",
+    "item_type": "phrase",
+    "source_id": "phrase.0023",
+    "grade_band": "G2",
+    "text_en": "Think about it before you answer.",
+    "text_zh": "回答之前先想一想。",
+    "meta": "think about | 考虑；思考"
+  },
+  {
+    "item_id": "sg166-097",
+    "item_type": "passage",
+    "source_id": "g2_shopping_list",
+    "grade_band": "G2",
+    "text_en": "The Shopping List | Dad: We need soup for dinner. Can you read the list?\nLily: Yes. We have carrots, but we need two potatoes.\nDad: And what else?\nLily: We need a small bag of rice. Oh, the list says one tomato too.\nDad: Good. Let's find a basket and pick them together.\nLily: I will put the tomato on top so it does not get hurt.",
+    "text_zh": "爸爸：我们晚饭需要做汤。你能读一下清单吗？\n莉莉：好的。我们有胡萝卜，但还需要两个土豆。\n爸爸：还有别的吗？\n莉莉：我们需要一小袋米。哦，清单上还写着一个西红柿。\n爸爸：好。我们找个篮子，一起挑吧。\n莉莉：我把西红柿放在最上面，这样它就不会被压坏。",
+    "meta": "food"
+  },
+  {
+    "item_id": "sg166-098",
+    "item_type": "passage",
+    "source_id": "g4_old_radio",
+    "grade_band": "G4",
+    "text_en": "The Old Radio | In the corner of our kitchen sits an old radio. My grandfather says it is older than my father. Last Saturday it suddenly went silent. Everyone thought it was broken for good. Grandpa opened the back and found a little dust inside. He cleaned it gently with a soft brush and changed one wire. Then music filled the kitchen again. Now we turn it on every breakfast, and Grandpa tells us what songs he heard as a boy.",
+    "text_zh": "我家厨房的角落里放着一台旧收音机。爷爷说它比我爸爸年纪还大。上周六，它突然不响了。大家都以为它彻底坏了。爷爷打开后盖，发现里面有些灰尘。他用软刷轻轻清理，还换了一根线。接着，音乐又充满了厨房。现在我们每天早饭时都打开它，爷爷会讲他小时候听过的歌。",
+    "meta": "family"
+  },
+  {
+    "item_id": "sg166-099",
+    "item_type": "passage",
+    "source_id": "g6_river_cleanup_data",
+    "grade_band": "G6",
+    "text_en": "What the River Cleanup Showed | Last Sunday, forty volunteers collected rubbish along the river. Their goal was not only to clean the bank but also to understand where the waste came from. Every bag was weighed and recorded. Most of the waste was plastic bottles, followed by food wrappers and fishing line. The volunteers then marked each collection point on a map. The results showed that two new bins near the footbridge reduced litter by nearly half. Based on this evidence, the town plans to place more bins along the busiest walking paths before the summer holiday.",
+    "text_zh": "上周日，四十名志愿者沿河收集垃圾。他们的目标不仅是清理河岸，还想了解垃圾从哪里来。每个垃圾袋都称了重并记录。垃圾大多是塑料瓶，其次是食品包装和钓鱼线。随后，志愿者把每个收集点标在地图上。结果显示，人行桥附近新增的两个垃圾桶让垃圾减少了近一半。基于这些证据，镇上计划在暑假前在步道人流最多的路段增设垃圾桶。",
+    "meta": "environment"
+  },
+  {
+    "item_id": "sg166-100",
+    "item_type": "passage",
+    "source_id": "g5_solar_cooker",
+    "grade_band": "G5",
+    "text_en": "The Solar Cooker Test | The science club wanted to know whether a simple solar cooker could warm water on a cloudy day. We covered a small box with black paper, placed a glass jar of water inside, and put the cooker near the window. We measured the water every ten minutes and wrote the results in a table. On the sunny test day the water rose by six degrees. On the cloudy day it rose by only one. Our conclusion was clear: sunlight is the main factor, and black paper helps the box take in more heat.",
+    "text_zh": "科学社团想知道，一个简单的太阳能灶在阴天是否也能把水加热。我们用黑纸包住一个小盒子，在里面放一玻璃罐水，再把太阳能灶放在窗边。我们每十分钟测一次水温，并把结果记进表格。晴天测试那天，水温上升了六度；阴天只上升了一度。我们的结论很清楚：阳光是主要因素，黑纸能帮助盒子吸收更多热量。",
+    "meta": "science"
+  },
+  {
+    "item_id": "sg166-101",
+    "item_type": "passage",
+    "source_id": "g2_lost_mitten",
+    "grade_band": "G2",
+    "text_en": "The Lost Mitten | Nora lost one blue mitten at school. She looked in her desk and under the chairs. Her friend Leo helped her look in the hall. Then Nora saw something blue in the lost-and-found box. It was her mitten! A teacher had found it near the art room. Nora wrote a thank-you note and put it on the box.",
+    "text_zh": "诺拉在学校丢了一只蓝手套。她找了课桌里和椅子下面。她的朋友利奥帮她在走廊里找。后来诺拉在失物招领箱里看见了蓝色的东西。正是她的手套！是一位老师在美术教室附近捡到的。诺拉写了一张感谢条，贴在箱子上。",
+    "meta": "school"
+  },
+  {
+    "item_id": "sg166-102",
+    "item_type": "passage",
+    "source_id": "g4_seed_swap",
+    "grade_band": "G4",
+    "text_en": "The Seed Swap | Every spring our town holds a seed swap in the park. People bring seeds from their gardens and trade them with neighbors. This year I brought sunflower seeds and received three small packets of tomato and bean seeds. An older gardener showed me how to write the planting date on each packet. By the end of the morning, the long table was almost empty. I cannot wait to see what grows from my new seeds.",
+    "text_zh": "每年春天，我们镇都会在公园举办种子交换活动。人们带来自家花园的种子，和邻居交换。今年我带了向日葵种子，换到了三小包西红柿和豆子种子。一位年长的园丁教我如何在每个包上写播种日期。到上午结束时，长桌几乎空了。我迫不及待想看看新种子会长出什么。",
+    "meta": "community"
+  },
+  {
+    "item_id": "sg166-103",
+    "item_type": "passage",
+    "source_id": "g5_tide_pool_survey",
+    "grade_band": "G5",
+    "text_en": "The Tide Pool Survey | Every low tide, a group of student volunteers visits the rocky shore to survey the tide pools. They do not collect animals; instead, they count snails, watch hermit crabs, and record what they see on waterproof sheets. They also note any plastic bottles or fishing line caught between the rocks. Later, they map their findings and share them with the town's coastal group. The work is slow, but the records help everyone understand how the shore changes over the year.",
+    "text_zh": "每次退潮，一群学生志愿者都会来到岩石海岸，调查潮池。他们不采集动物，而是数蜗牛、观察寄居蟹，并把看到的情况记在防水记录板上。他们还会记下卡在岩石间的塑料瓶或钓鱼线。之后，他们把发现绘成图，交给镇上的海岸保护小组。这项工作很慢，但这些记录帮助大家了解海岸一年之中是怎样变化的。",
+    "meta": "environment"
+  },
+  {
+    "item_id": "sg166-104",
+    "item_type": "passage",
+    "source_id": "g3_lost_library_card",
+    "grade_band": "G3",
+    "text_en": "The Library Card | Priya: Daniel, I cannot find my library card.\nDaniel: When did you last use it?\nPriya: After lunch. I borrowed a book about volcanoes.\nDaniel: Did you put it in your coat pocket?\nPriya: I think so. Wait, I changed my coat before games.\nDaniel: Let's check the classroom hook.\nPriya: Here it is! The card fell out when I hung up my coat.\nDaniel: Good. Keep it in your bag next time.",
+    "text_zh": "普里娅：丹尼尔，我找不到我的借书卡了。\n丹尼尔：你最后一次用它是什么时候？\n普里娅：午饭后。我借了一本关于火山的书。\n丹尼尔：你把它放进外套口袋了吗？\n普里娅：我想是的。等等，我在上体育课前换了外套。\n丹尼尔：我们去看看教室的挂钩。\n普里娅：在这儿！我挂外套时卡掉出来了。\n丹尼尔：太好了。下次把它放在书包里。",
+    "meta": "school"
+  },
+  {
+    "item_id": "sg166-105",
+    "item_type": "passage",
+    "source_id": "g1_garden_window",
+    "grade_band": "G1",
+    "text_en": "The Garden Window | Mina looks out of the kitchen window. A small garden is behind the house. Green beans climb a thin stick. A red flower opens in the sun. Mina fills a blue can with water. She waters the beans and the flower. A bee comes to the red flower. Mina smiles and says, \"Good morning, little garden.\"",
+    "text_zh": "米娜从厨房的窗户向外看。房子后面有一座小菜园。绿豆苗顺着细竹竿往上爬。一朵红花在阳光下绽开。米娜把蓝色的水壶装满水。她给豆苗和花浇水。一只蜜蜂飞到红花上。米娜笑着说：“早上好，小菜园。”",
+    "meta": "nature"
+  },
+  {
+    "item_id": "sg166-106",
+    "item_type": "passage",
+    "source_id": "g1_breakfast_eggs",
+    "grade_band": "G1",
+    "text_en": "Breakfast for Two | Bo: Dad, I can help with breakfast.\nDad: Thank you, Bo. Please bring two eggs.\nBo: Here they are. Are they for us?\nDad: Yes. One for you and one for me.\nBo: I like my egg with bread.\nDad: Good. The bread is on the table.\nBo: Yum! Breakfast is ready!",
+    "text_zh": "博：爸爸，我可以帮忙做早餐。\n爸爸：谢谢你，博。请拿两个鸡蛋来。\n博：给你。是给我们的吗？\n爸爸：是的。一个给你，一个给我。\n博：我喜欢鸡蛋配面包。\n爸爸：好。面包在桌子上。\n博：真香！早餐做好啦！",
+    "meta": "food"
+  },
+  {
+    "item_id": "sg166-107",
+    "item_type": "passage",
+    "source_id": "g4_bridge_repair",
+    "grade_band": "G4",
+    "text_en": "The Bridge Repair | After the storm, the footbridge across the stream was not safe. Three boards were loose, and the handrail was bent. Neighbors met on Saturday morning to repair it together. An aunt who works as an engineer checked every bolt and showed the children how to hold a tool safely. Some people carried wood, some painted the rail, and others brought warm tea. By late afternoon, the bridge was steady again. The children crossed it slowly, proud that their small hands had helped.",
+    "text_zh": "暴风雨过后，小溪上的步行桥不安全了。三块木板松了，扶手也弯了。星期六早上，邻居们聚在一起修桥。一位当工程师的阿姨检查了每一颗螺栓，还教孩子们怎样安全地使用工具。有人搬木头，有人给扶手刷漆，还有人端来热茶。到傍晚时分，桥又稳稳当当的了。孩子们慢慢走过桥，为自己的一双小手也出了力而感到自豪。",
+    "meta": "society"
+  },
+  {
+    "item_id": "sg166-108",
+    "item_type": "passage",
+    "source_id": "g6_school_debate",
+    "grade_band": "G6",
+    "text_en": "The School Debate | Ms. Lin: Our topic today is: should our school start a weekly repair hour?\nAron: I agree. Broken chairs and lamps fill our storage room. Repairing them saves money and teaches skills.\nBea: I worry about time. We already have many lessons, and repairs can be dangerous.\nAron: We could begin with simple things, like button sewing and book mending, and work with a teacher.\nBea: That sounds safer. But who decides what is too dangerous?\nMs. Lin: A good point. A clear list of safe tasks and a trained adult could answer both concerns.\nAron: Then let's test it for four weeks and bring back the results.",
+    "text_zh": "林老师：今天的辩题是：我们学校要不要每周设一节维修课？\n阿伦：我同意。坏椅子和坏台灯塞满了储藏室。修理既能省钱，又能教我们技能。\n比娅：我担心时间。我们的课已经很多了，而且修理可能有危险。\n阿伦：我们可以从简单的事情开始，比如钉纽扣、补图书，并由老师带着做。\n比娅：那样更安全。但谁来判定什么算太危险？\n林老师：说得好。一份明确的安全任务清单，加上一位受过培训的成年人，可以回应双方的担忧。\n阿伦：那我们就试四周，再把结果带回来。",
+    "meta": "school"
+  },
+  {
+    "item_id": "sg166-109",
+    "item_type": "core",
+    "source_id": "morgue",
+    "grade_band": "G6",
+    "text_en": "The hospital keeps a quiet morgue.",
+    "text_zh": "医院有一间安静的停尸房。",
+    "meta": "停尸房"
+  },
+  {
+    "item_id": "sg166-110",
+    "item_type": "core",
+    "source_id": "autoimmune",
+    "grade_band": "G7",
+    "text_en": "An autoimmune response happens when the body attacks its own tissues.",
+    "text_zh": "当身体攻击自身组织时，就会发生自身免疫反应。",
+    "meta": "自身免疫的"
+  },
+  {
+    "item_id": "sg166-111",
+    "item_type": "core",
+    "source_id": "stumble",
+    "grade_band": "G5",
+    "text_en": "Be careful not to stumble over the loose stone.",
+    "text_zh": "小心别被那块松动的石头绊倒。",
+    "meta": "绊倒；结巴"
+  },
+  {
+    "item_id": "sg166-112",
+    "item_type": "core",
+    "source_id": "federally",
+    "grade_band": "G7",
+    "text_en": "The clinic is federally funded and open to all.",
+    "text_zh": "这家诊所由联邦资助，向所有人开放。",
+    "meta": "由联邦政府（资助或管理）"
+  },
+  {
+    "item_id": "sg166-113",
+    "item_type": "core",
+    "source_id": "cobble",
+    "grade_band": "G5",
+    "text_en": "Workers cobble the lane with rounded stones.",
+    "text_zh": "工人们用圆石铺那条小巷。",
+    "meta": "用圆石铺（路）；鹅卵石"
+  },
+  {
+    "item_id": "sg166-114",
+    "item_type": "core",
+    "source_id": "casino",
+    "grade_band": "G5",
+    "text_en": "The old casino is now a hotel.",
+    "text_zh": "那座旧赌场现在是一家酒店。",
+    "meta": "赌场"
+  },
+  {
+    "item_id": "sg166-115",
+    "item_type": "usage",
+    "source_id": "lighthouse",
+    "grade_band": "G6",
+    "text_en": "A white lighthouse stands at the end of the rocky path.",
+    "text_zh": "一座白色灯塔立在岩石小路的尽头。",
+    "meta": "a white lighthouse | 白色灯塔 | lighthouse 可数；表示“在灯塔上”用 in the lighthouse，指内部；on the lighthouse 指顶部。"
+  },
+  {
+    "item_id": "sg166-116",
+    "item_type": "usage",
+    "source_id": "achieve",
+    "grade_band": "G5",
+    "text_en": "She worked hard to achieve her goal.",
+    "text_zh": "她努力工作以实现自己的目标。",
+    "meta": "achieve a goal | 实现目标 | achieve a goal 表示实现目标，不用 achieve a success 的搭配错误"
+  },
+  {
+    "item_id": "sg166-117",
+    "item_type": "usage",
+    "source_id": "out",
+    "grade_band": "G1",
+    "text_en": "She took a book out of her bag.",
+    "text_zh": "她从包里拿出一本书。",
+    "meta": "out of | 从……出来；缺乏 | out of 表示从内部出来或没有，后接名词"
+  },
+  {
+    "item_id": "sg166-118",
+    "item_type": "usage",
+    "source_id": "put",
+    "grade_band": "G1",
+    "text_en": "I cannot put up with such loud noise.",
+    "text_zh": "我受不了这么大的噪音。",
+    "meta": "put up with | 忍受 | up with 不可拆开，不说 put up loud noise with"
+  },
+  {
+    "item_id": "sg166-119",
+    "item_type": "usage",
+    "source_id": "grow",
+    "grade_band": "G2",
+    "text_en": "The small plant grew into a strong tree.",
+    "text_zh": "那株小苗长成了一棵壮实的树。",
+    "meta": "grow into | 长成；成长为 | grow 的过去式是 grew，过去分词是 grown"
+  },
+  {
+    "item_id": "sg166-120",
+    "item_type": "usage",
+    "source_id": "angry",
+    "grade_band": "G1",
+    "text_en": "She was angry with herself for being late.",
+    "text_zh": "她因为迟到而生自己的气。",
+    "meta": "angry with | 生……的气 | angry with sb 表示对人生气，angry at sth 表示对事生气"
+  }
+]

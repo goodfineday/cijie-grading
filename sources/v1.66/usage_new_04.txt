@@ -1,0 +1,50 @@
+bitterly|adv|bitterly cold|刺骨地冷|bitterly 是副词“苦苦地、刺骨地”，常修饰 cry/complain/cold；bitter 是形容词“苦的、痛苦的”。|neutral|The wind blew bitterly cold across the empty playground.|寒风刺骨地吹过空荡荡的操场。
+cream|noun|a cup of cream|一杯奶油|cream 通常不可数，表示“奶油、乳霜”；ice cream 是可数或不可数皆可。|neutral|She added a little cream to the hot soup before serving.|上桌前她在热汤里加了一点奶油。
+detail|noun|in detail|详细地|detail 是可数名词“细节”；in detail 表示“详细地”，不说 in details。|formal|The guide explained the history of the bridge in detail.|导游详细讲解了这座桥的历史。
+errand|noun|run an errand|跑腿办事|errand 是可数名词“差事、跑腿”；run an errand 或 go on an errand 是常用搭配。|neutral|My mother asked me to run an errand for her after school.|妈妈让我放学后替她跑一趟腿。
+female|adj|a female scientist|女科学家|female 表示“女性的、雌性的”，可作形容词或名词；male 是“男性的”，注意拼写。|neutral|The exhibition honors a female scientist who studied wild plants.|展览致敬了一位研究野生植物的女科学家。
+fifth|num|the fifth day|第五天|fifth 是序数词“第五”，注意拼写 five → fifth，不是 fiveth；fifth 也可作名词“五分之一”。|neutral|The fifth day of the trip was the coolest one.|旅行的第五天是最凉爽的一天。
+goose|noun|a wild goose|一只野鹅|goose 是可数名词，复数是不规则形式 geese，不是 gooses。|neutral|A wild goose landed on the pond just before sunset.|日落前一只野鹅落在了池塘上。
+happily|adv|live happily|快乐地生活|happily 是副词“快乐地、幸运地”；形容词 happy；注意变 y 为 i 加 ly。|neutral|The two brothers played happily along the shallow stream.|兄弟俩在浅浅的小溪边快乐地玩耍。
+missing|adj|a missing page|缺失的一页|missing 是形容词“丢失的、缺少的”，常作表语或定语；注意与 missed（错过的）区分。|neutral|The librarian found the missing page inside another book.|图书管理员在另一本书里找到了缺失的那一页。
+platform|noun|a train platform|火车月台|platform 是可数名词“月台、平台”；on the platform 表示“在站台上”，不用 in。|neutral|We waited on the platform until the last train arrived.|我们在站台上等到最后一班火车进站。
+proceed|verb|proceed with|继续进行|proceed 是不及物动词“继续进行、前往”，常用 proceed with/to；比 go on 更正式。|formal|After a short break, the meeting proceeded with the next report.|短暂休息后，会议继续进行下一项报告。
+retired|adj|a retired teacher|退休教师|retired 是形容词“退休的”，由 retire 的过去分词转化；注意 retire 表示“退休、撤退”。|neutral|The retired teacher still visits the school library every Friday.|这位退休教师每周五仍会来学校图书馆。
+ruin|verb|ruin the plan|破坏计划|ruin 作动词表示“毁坏、破坏”，可直接接宾语；作名词表示“废墟、毁灭”。|neutral|A sudden heavy rain ruined our plan for a picnic.|一场突如其来的大雨破坏了我们的野餐计划。
+spy|noun|a spy story|间谍故事|spy 是可数名词“间谍”；作动词表示“暗中观察、发现”，如 spy a bird。|neutral|My father enjoys reading a spy story before bed.|我爸爸喜欢睡前读间谍故事。
+suitable|adj|suitable for|适合……的|suitable 是形容词“合适的”，常用 be suitable for sb/sth 或 suitable to do。|neutral|This picture book is suitable for younger readers.|这本图画书适合较小的读者。
+telephone|noun|answer the telephone|接电话|telephone 是可数名词“电话”；answer the telephone 表示“接电话”，不说 receive the telephone。|neutral|Please answer the telephone while I finish cooking.|我做完饭前请接一下电话。
+tightly|adv|hold tightly|紧紧握住|tightly 是副词“紧紧地”，由 tight + ly 构成；注意不要写成 tightely。|neutral|The child held tightly to his mother's hand in the crowd.|人群中孩子紧紧握着妈妈的手。
+unlike|prep|unlike her brother|不像她哥哥|unlike 是介词“不像”，后接名词或代词；注意不要与 dislike（不喜欢）混淆。|neutral|Unlike her brother, she prefers quiet books to loud games.|不像她哥哥，她更喜欢安静的书而不是热闹的游戏。
+weakness|noun|a strength and a weakness|优点也是弱点|weakness 是可数名词“弱点、缺点”；表示“虚弱”时不可数。|neutral|Being too kind can be a strength and a weakness at the same time.|太善良有时既是优点也是弱点。
+angrily|adv|speak angrily|生气地说|angrily 是副词“生气地”，由 angry 变 y 为 i 加 ly；形容词 angry 后接 with sb 或 at sth。|neutral|The man spoke angrily when he saw the broken fence.|那人看到坏掉的栅栏时生气地说话了。
+balance|noun|keep one's balance|保持平衡|balance 表示“平衡”时常用 keep/lose one's balance；表示“余额”时可数。|neutral|The little girl kept her balance on the narrow wooden beam.|小女孩在窄木梁上保持住了平衡。
+cellar|noun|a dark cellar|黑暗的地窖|cellar 是可数名词“地窖、地下室”；注意与 seller（卖家）发音区分。|neutral|The old house has a cool cellar where apples are stored.|这座老房子有一个凉爽的地窖，用来储放苹果。
+cure|verb|cure a disease|治愈疾病|cure 作动词表示“治愈”，可直接接人或病；表示“治好某人的病”用 cure sb of sth。|neutral|The new medicine helped cure the farmer's fever quickly.|新药很快治好了农夫的发烧。
+damage|noun|do damage to|对……造成损害|damage 作“损害”时不可数，常说 do damage to；作动词可直接接宾语。|neutral|The heavy storm did serious damage to the village roofs.|大风暴对村里的屋顶造成严重损害。
+deed|noun|a good deed|一件好事|deed 是可数名词“行为、事迹”；do a good deed 表示“做一件好事”。|neutral|Helping the old neighbor carry water was a simple good deed.|帮老邻居提水是一件简单的好事。
+flood|noun|a flash flood|突发洪水|flood 是可数名词“洪水”；表示“大量涌入”也可用 a flood of。|neutral|A flash flood washed away the small bridge after the rain.|雨后一场突发洪水冲走了小桥。
+glimpse|verb|glimpse a figure|瞥见一个人影|glimpse 是动词“瞥见”，强调短暂地看到；catch a glimpse of 是常用名词搭配。|neutral|She glimpsed a deer at the edge of the forest.|她瞥见森林边有一只鹿。
+glow|verb|glow softly|柔和地发光|glow 是不及物动词“发光、发亮”；glow with pride 表示“自豪得容光焕发”。|neutral|The paper lanterns began to glow softly at dusk.|黄昏时纸灯笼开始柔和地发光。
+largely|adv|largely because|很大程度上因为|largely 是副词“主要地、很大程度上”；常修饰形容词、动词或 because 从句。|formal|The event succeeded largely because the whole village helped.|活动成功很大程度上是因为全村人都来帮忙。
+lazy|adj|a lazy afternoon|慵懒的午后|lazy 是形容词“懒惰的、慵懒的”；注意与 lazily（副词）区分。|neutral|We spent a lazy afternoon reading under the old tree.|我们在老树下度过了一个慵懒的读书午后。
+mist|noun|morning mist|晨雾|mist 通常不可数，指“薄雾”；misty 是形容词“有雾的”。|neutral|Morning mist covered the fields like a soft grey blanket.|晨雾像一条柔软的灰毯子覆盖着田野。
+patch|noun|a patch of grass|一小块草地|patch 是可数名词“小块、补丁、斑块”；a patch of 常用于土地、颜色或光。|neutral|The children sat on a patch of grass beside the stream.|孩子们坐在溪边一小块草地上。
+perform|verb|perform a play|表演戏剧|perform 是动词“表演、执行、表现”；名词 performance；注意不要写成 preform。|neutral|The class will perform a short play at the school festival.|全班将在学校艺术节上表演一个短剧。
+remove|verb|remove something from|从……移走某物|remove 是及物动词“移走、去除”，不说 remove away；常用 remove sth from sth。|neutral|Please remove your shoes before entering the reading room.|进阅览室前请脱鞋。
+stretch|verb|stretch one's arms|伸懒腰|stretch 表示“伸展、拉长”，可直接接宾语；stretch out 表示“伸展开”。|neutral|The students stood up to stretch their arms after the long lesson.|上完长课后，学生们站起来伸展手臂。
+swallow|verb|swallow a pill|吞下药片|swallow 表示“吞咽”；也可指燕子，作名词时是可数名词，注意语境。|neutral|He swallowed the medicine with a full glass of water.|他用一整杯水吞下了药。
+thread|noun|a piece of thread|一根线|thread 作“线”通常不可数，用 a piece of thread；作动词表示“穿针、穿过”。|neutral|She tied the key to a long piece of thread.|她用一根长线把钥匙系了起来。
+total|adj|the total cost|总费用|total 是形容词“总的、全部的”；作名词表示“总数”，作动词表示“总计达”。|neutral|Please add up the total cost before we decide.|我们决定前请把总费用加起来。
+trousers|noun|a pair of trousers|一条裤子|trousers 总是复数形式，表示一条裤子用 a pair of trousers，谓语用复数。|neutral|He put on a clean pair of trousers for the ceremony.|他换上一条干净的裤子参加仪式。
+university|noun|a local university|当地大学|university 是可数名词“大学”；说上大学用 go to university，不加 the。|neutral|My sister hopes to study history at a local university.|我姐姐希望在当地大学学历史。
+avenue|noun|a tree-lined avenue|林荫大道|avenue 是可数名词“大道、途径”；注意拼写 avenue 中 -ue 在末尾。|neutral|We walked along the tree-lined avenue to the museum.|我们沿着林荫大道走向博物馆。
+bid|verb|bid farewell to|向……告别|bid 表示“出价、投标”或“致意”，bid farewell to 是正式表达“告别”；过去式可为 bid。|formal|The students bid farewell to their teacher at the gate.|学生们在门口向老师告别。
+chiefly|adv|chiefly because|主要是因为|chiefly 是副词“主要地、首先”；比 mainly 更正式，常修饰原因或用途。|formal|The trip was chiefly a chance to learn local history.|这次旅行主要是一次学习当地历史的机会。
+concealed|adj|a concealed door|隐藏的门|concealed 是形容词“隐藏的、隐蔽的”；动词 conceal 表示“隐藏”，比 hide 更正式。|formal|A concealed door led from the hall to the small garden.|一扇隐藏的门从大厅通向小花园。
+deadly|adj|a deadly disease|致命的疾病|deadly 是形容词“致命的”；注意不是“死去的”，dead 才是“死的”。|formal|Clean water helped stop the deadly disease from spreading.|干净的水帮助阻止了这种致命疾病传播。
+determination|noun|great determination|坚定的决心|determination 是不可数名词，常用 show/with great determination；determine 是动词。|formal|She showed great determination in learning to ride the bike.|她学骑自行车时表现出坚定的决心。
+dig|verb|dig a hole|挖一个洞|dig 的过去式和分词是 dug，不是 digged；dig up 表示“挖出”。|neutral|The dog likes to dig a hole under the fence in the afternoon.|下午狗喜欢在栅栏下挖洞。
+distinct|adj|a distinct sound|清晰可辨的声音|distinct 是形容词“清楚不同的、明显的”；be distinct from 表示“与……不同”。|formal|There is a distinct difference between the two kinds of soil.|这两种土壤有清楚的区别。
+eagle|noun|a golden eagle|金雕|eagle 是可数名词“鹰”；注意与 eager（渴望的）拼写和发音区分。|neutral|A golden eagle circled high above the mountain valley.|一只金雕在山谷上空高高盘旋。
+earn|verb|earn a living|谋生|earn 表示“赚得、赢得”，过去式/分词 earned；earn a living 表示“谋生”。|neutral|The baker works early to earn a living for his family.|面包师起早工作，养家糊口。

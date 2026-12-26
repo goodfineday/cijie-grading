@@ -1,0 +1,27 @@
+{
+  "version": "1.66.0",
+  "kind": "ai_simulated_review_trail",
+  "reviewer_id": "ai_sim_teacher_v166",
+  "reviewer_type": "ai_simulated_teacher",
+  "synthetic": true,
+  "human_review": false,
+  "reviewed_at": "2026-12-26",
+  "total_items": 21367,
+  "by_layer": {
+    "core": 15753,
+    "usage": 2335,
+    "senses_phrases": 3216,
+    "passage": 63
+  },
+  "verdicts": {
+    "pass_rubric": 21367
+  },
+  "by_layer_verdict": {
+    "core:pass_rubric": 15753,
+    "passage:pass_rubric": 63,
+    "senses_phrases:pass_rubric": 3216,
+    "usage:pass_rubric": 2335
+  },
+  "ledger_file": "reports/v1.18/content_review_ledger_v166.tsv",
+  "note": "本台账为 AI 模拟教师按确定性规则逐条留痕，不冒充真人审校；真人复核须另行开展并单独记录，详见 docs/HUMAN_PILOT_PROTOCOL_v1.64.md。"
+}

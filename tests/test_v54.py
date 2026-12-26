@@ -28,13 +28,13 @@ class TestV54(unittest.TestCase):
     def test_senses_and_phrases_totals(self):
         self.assertGreaterEqual(len(SENSE_ENTRIES), 1331)
         self.assertGreaterEqual(len(PHRASE_ENTRIES), 1715)
-        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 3146)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 3216)
         self.assertGreaterEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
         self.assertGreaterEqual(len({e["phrase"].strip().lower() for e in PHRASE_ENTRIES}), 1715)
         self.assertEqual(sum(1 for e in SENSE_ENTRIES if ".v152." in e["sense_id"]), 100)
         self.assertEqual(sum(1 for e in SENSE_ENTRIES if ".v153." in e["sense_id"]), 80)
         self.assertEqual(sum(1 for e in SENSE_ENTRIES if ".v154." in e["sense_id"]), 80)
-        self.assertEqual(len({e["example_original"] for e in SENSE_ENTRIES + PHRASE_ENTRIES}), 3146)
+        self.assertEqual(len({e["example_original"] for e in SENSE_ENTRIES + PHRASE_ENTRIES}), 3216)
 
     def test_usage_layer_expansion(self):
         self.assertGreaterEqual(len(USAGE_NOTES), 1311)
@@ -80,12 +80,12 @@ class TestV54(unittest.TestCase):
         out = ROOT / "dist_data" / f"cijie-{cijie.__version__}"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["lexicon_version"], cijie.__version__)
-        self.assertEqual(manifest["counts"]["senses_phrases"], 3146)
+        self.assertEqual(manifest["counts"]["senses_phrases"], 3216)
         self.assertEqual(manifest["counts"]["usage_notes"], len(USAGE_NOTES))
         self.assertEqual(manifest["counts"]["content_provenance"], 15753)
         with (out / "senses_phrases.jsonl").open("r", encoding="utf-8") as fh:
             sp = [json.loads(line) for line in fh if line.strip()]
-        self.assertEqual(len(sp), 3146)
+        self.assertEqual(len(sp), 3216)
         with (out / "usage_notes.jsonl").open("r", encoding="utf-8") as fh:
             usage = [json.loads(line) for line in fh if line.strip()]
         self.assertEqual(len(usage), len(USAGE_NOTES))

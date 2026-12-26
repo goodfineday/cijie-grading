@@ -1,0 +1,83 @@
+{
+  "version": "1.66.0",
+  "lexicon_words": 15753,
+  "tagged_words": 8413,
+  "coverage_all_words": 0.5341,
+  "content_words": 15511,
+  "content_words_tagged": 8389,
+  "coverage_content_words": 0.5408,
+  "word_topic_rows": 8830,
+  "multi_topic_words": 398,
+  "tagged_by_grade": {
+    "G1": {
+      "tagged": 208,
+      "total": 400,
+      "coverage": 0.52
+    },
+    "G2": {
+      "tagged": 264,
+      "total": 400,
+      "coverage": 0.66
+    },
+    "G3": {
+      "tagged": 752,
+      "total": 1579,
+      "coverage": 0.4763
+    },
+    "G4": {
+      "tagged": 635,
+      "total": 1608,
+      "coverage": 0.3949
+    },
+    "G5": {
+      "tagged": 886,
+      "total": 2491,
+      "coverage": 0.3557
+    },
+    "G6": {
+      "tagged": 1883,
+      "total": 3788,
+      "coverage": 0.4971
+    },
+    "G7": {
+      "tagged": 3785,
+      "total": 5487,
+      "coverage": 0.6898
+    }
+  },
+  "topic_counts": {
+    "self_family": 118,
+    "school_learning": 246,
+    "language_media": 319,
+    "food_health": 490,
+    "body_sports": 399,
+    "emotion_character": 502,
+    "animals_plants": 338,
+    "nature_weather": 354,
+    "home_living": 400,
+    "clothing_shopping": 207,
+    "travel_transport": 314,
+    "time_calendar": 187,
+    "science_math_tech": 705,
+    "art_music": 385,
+    "society_business": 1097,
+    "culture_history": 465,
+    "geography_places": 215,
+    "academic_inquiry": 2089
+  },
+  "gold_sample": {
+    "rows": 98,
+    "primary_present_accuracy": 1.0,
+    "primary_n": 72,
+    "negative_specificity": 1.0,
+    "negative_n": 12,
+    "override_exact_accuracy": 1.0,
+    "override_n": 14,
+    "mismatches": [],
+    "label_origin": "ai_simulated_teacher",
+    "synthetic": true,
+    "human_review": false,
+    "caveat": "金标准样本由 AI 模拟教师构造，用于规则回归与明显错误排查，不替代真人双盲标注，也不构成全库精确率/召回率估计。"
+  },
+  "note": "覆盖率按全词表与内容词（剔除功能词/数词）两种口径报告；大量未标注词为通用词、功能词或低频派生词，属设计允许的无话题词。"
+}

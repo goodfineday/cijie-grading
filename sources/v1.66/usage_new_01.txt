@@ -1,0 +1,50 @@
+extended|adj|an extended stay|延长停留|extended 表示“延长的、扩展的”，注意区分 extend（动词）与 extended（形容词）。|neutral|The weather forced us to plan an extended stay in the mountain village.|天气迫使我们计划在山村多住一段时间。
+frequent|adj|a frequent visitor|常客|frequent 是形容词“频繁的”；表示“经常做某事”用 a frequent visitor，不说 a frequently visitor。|neutral|The old bookshop is a frequent stopping point for local readers.|这家旧书店是当地读者经常停留的地方。
+genius|noun|a mathematical genius|数学天才|genius 指“天才”时可数，也可指“天才般的才华”不可数；表示“做某事的天赋”用 genius for。|neutral|Her genius for explaining difficult ideas impressed the whole class.|她讲解难题的天赋让全班印象深刻。
+meadow|noun|a wide meadow|宽阔的草地|meadow 指长草的开阔草地，可数；注意与 grassland 的泛指意味区分。|neutral|Wild flowers cover the meadow behind the farm in early summer.|初夏时，农场后面的草地上开满了野花。
+medium|noun|a creative medium|创作媒介|medium 表示“媒介、手段”时复数为 media；表示“中等”时通常作形容词。|academic|Photography became a powerful medium for telling the village's story.|摄影成了讲述这个村庄故事的强大媒介。
+overcome|verb|overcome a difficulty|克服困难|overcome 的过去式是 overcame，过去分词是 overcome，不是 overcomed。|neutral|With steady practice, we can overcome a fear of speaking in public.|通过持续练习，我们可以克服当众发言的恐惧。
+permit|verb|permit someone to do|允许某人做某事|permit 后接动名词或 permit someone to do；名词 permit 表示“许可证”。|formal|The park does not permit visitors to feed the wild birds.|公园不允许游客喂食野生鸟类。
+regret|noun|feel regret for|为……感到后悔|feel regret for/at 是固定表达；作动词时后接动名词或 that 从句，不接 to do 表示已做之事。|neutral|He felt deep regret for missing his friend's final performance.|他因错过朋友最后的演出而深感后悔。
+relieved|adj|feel relieved about|对……感到宽慰|relieved 表示“如释重负的”，主语通常是人；be relieved to hear 是常用结构。|neutral|We were relieved to hear that the lost dog had come home.|听说走失的狗回了家，我们都松了一口气。
+rob|verb|rob someone of something|抢走某人某物|rob 的宾语是人或地点，不是被抢的物品；表示“抢走某物”用 rob sb of sth。|neutral|The storm robbed the coastal town of its electricity for two days.|暴风雨使这个沿海小镇停电两天。
+standard|noun|meet the standard|达到标准|standard 作名词表示“标准”，常与 meet/reach 搭配；作形容词表示“标准的、常规的”。|neutral|Every essay is checked against the same standard before it is shared.|每篇作文在分享前都按同一标准检查。
+steal|verb|steal something from|从……偷走某物|steal 的宾语是被偷的东西；steal 的过去式 stole，过去分词 stolen。|neutral|Someone tried to steal a bicycle from the school gate last night.|昨晚有人试图从学校门口偷走一辆自行车。
+tie|verb|tie something to|把……系在……上|tie 表示“系、捆”，过去式和过去分词都是 tied；tie 作名词还可表示“领带、平局”。|neutral|Please tie the label firmly to the suitcase before we leave.|出发前请把标签牢牢系在行李箱上。
+trace|noun|leave a trace|留下痕迹|trace 作名词表示“痕迹、踪迹”，常用 leave a trace；作动词表示“追踪、查明”。|neutral|The hikers left no trace except a few footprints in the snow.|徒步者除了雪地上的几个脚印外没有留下痕迹。
+weapon|noun|a sharp weapon|锋利的武器|weapon 是可数名词，常说 a weapon against 表示“对付……的手段”。|neutral|Clear communication is the best weapon against rumors.|清晰的沟通是对付谣言最好的武器。
+wedding|noun|a wedding ceremony|婚礼仪式|wedding 指婚礼仪式或庆典，可数；marriage 指婚姻关系，注意区分。|neutral|The whole village helped prepare the wedding ceremony in the town hall.|全村人帮忙在礼堂筹备婚礼仪式。
+amid|prep|amid the noise|在喧闹声中|amid 是介词，后接名词，不接从句；表示“在……之中”常用 amidst/among 作近义表达。|formal|Amid the noise of the market, the old painter quietly finished his sketch.|在市场喧闹声中，老画家安静地画完了速写。
+bedroom|noun|a quiet bedroom|安静的卧室|bedroom 是可数名词，注意定语位置：a bedroom window，不说 a window bedroom。|neutral|The small bedroom is bright in the morning because it faces east.|这间小卧室朝东，早晨很明亮。
+bone|noun|a broken bone|骨折|bone 作“骨头”可数，作“骨质”不可数；break a bone 是常用搭配。|neutral|The doctor said the puppy's broken bone would heal in a few weeks.|医生说小狗的骨折几周后就会愈合。
+bunch|noun|a bunch of flowers|一束花|a bunch of 可接花、钥匙、葡萄等；表示“一群”口语中也常用，但正式写作宜用 a group of。|neutral|She carried a bunch of yellow flowers to the teacher's desk.|她捧着一束黄花走到讲台前。
+cautiously|adv|cautiously open the door|小心地开门|cautiously 是副词，修饰动词；形容词是 cautious，注意不发成 cautions。|neutral|The boy cautiously opened the door and peeked into the dark room.|男孩小心地打开门，朝黑屋子里看了一眼。
+collar|noun|a shirt collar|衬衫领子|collar 指衣领或动物的项圈，可数；注意不要与 color（颜色）拼写混淆。|neutral|The tailor turned down the collar to make the jacket look softer.|裁缝把领子翻下来，让这件夹克看起来更柔和。
+definite|adj|a definite answer|明确的答复|definite 是形容词“明确的”；副词 definitely 表示“肯定地”，拼写中不要漏掉 e。|neutral|We still need a definite answer before we book the tickets.|订票前我们仍然需要一个明确的答复。
+dot|noun|a small dot|一个小点|dot 是可数名词；on the dot 表示“准时”，dot 作动词表示“点缀”。|neutral|A small red dot marks the meeting point on the map.|地图上的一个小红点标出了集合地点。
+dread|verb|dread doing something|害怕做某事|dread 后接动名词或名词，表示“害怕、担心”；dread to do 较少见。|neutral|Many students dread speaking first, but practice makes it easier.|很多学生害怕第一个发言，但练习会让它变容易。
+extraordinary|adj|an extraordinary discovery|非凡的发现|extraordinary 是形容词“非凡的”，注意拼写 extra+ordinary，不是 extrodinary。|neutral|The young researcher made an extraordinary discovery with simple tools.|这位年轻研究者用简单工具做出了一项非凡的发现。
+furniture|noun|a piece of furniture|一件家具|furniture 是不可数名词，不说 a furniture；计数要用 a piece of furniture。|neutral|The family bought a piece of old furniture for the study.|这家人为书房买了一件旧家具。
+grasp|verb|grasp the main idea|抓住主旨|grasp 作动词可表示“抓住”或“理解”；表示“理解”时相当于 understand，但更强调掌握。|neutral|After reading twice, the students could grasp the main idea of the article.|读了两遍后，学生们能抓住文章的主旨。
+grin|verb|grin at someone|对某人咧嘴笑|grin 的过去式和分词是 grinned，需双写 n；grin 通常表示露齿笑，不一定是嘲笑。|neutral|The boy grinned at his sister when he won the spelling game.|男孩赢了拼写游戏时朝姐姐咧嘴一笑。
+guest|noun|a special guest|特邀客人|guest 是可数名词，表示“客人、嘉宾”；host 是“主人”，注意对应。|neutral|The school invited a local doctor as a special guest for the talk.|学校邀请当地一位医生作为特邀嘉宾参加讲座。
+ideal|adj|an ideal place|理想的地方|ideal 是形容词“理想的”，注意不要与 idea（主意）混淆；ideal for 表示“适合……”。|neutral|The quiet park is an ideal place for reading on Sunday morning.|这个安静的公园是周日早晨读书的理想场所。
+ignorance|noun|out of ignorance|出于无知|ignorance 是不可数名词，指“无知、不了解”；不要说 an ignorance，也不要把 ignore（忽视）混淆。|neutral|He apologized for his mistake and said it came out of ignorance.|他为自己的错误道歉，说那是出于不了解。
+intelligent|adj|an intelligent answer|聪慧的回答|intelligent 是形容词“聪明的、智能的”；名词形式是 intelligence。|neutral|The class praised the intelligent answer that connected the two stories.|全班称赞那个把两个故事联系起来的聪慧回答。
+messenger|noun|a reliable messenger|可靠的送信人|messenger 是可数名词，指“信使、送信人”；message 是“消息”，注意区分。|neutral|In the old story, a reliable messenger carried the letter across the river.|在那个古老的故事里，一位可靠的送信人把信带过了河。
+mostly|adv|mostly sunny|大部分时间晴朗|mostly 是副词“主要地、大部分”，位置通常在 be 动词后或实义动词前。|neutral|The week was mostly sunny, with one short shower on Thursday.|这周大部分时间晴朗，只在周四下了一场小雨。
+outer|adj|the outer wall|外墙|outer 是形容词“外部的”，反义词是 inner；注意不要与 outing（外出）混淆。|neutral|A fresh coat of paint made the outer wall look new again.|一层新漆让外墙又看上去像新的一样。
+poverty|noun|live in poverty|生活贫困|poverty 是不可数名词，“贫困”；in poverty 表示“处于贫困中”，不说 in a poverty。|formal|The charity works to help families move out of poverty through education.|这家慈善机构通过教育帮助家庭摆脱贫困。
+scheme|noun|a reading scheme|阅读计划|scheme 在英式英语中常指“计划、方案”，可数；在美式英语中也可指“阴谋”，需看语境。|neutral|The library launched a reading scheme for children during the summer holiday.|图书馆在暑假为孩子们推出了阅读计划。
+strain|verb|strain one's eyes|使眼睛疲劳|strain 作动词表示“拉紧、使劳损”，常接 one's eyes/voice/back；作名词表示“压力、拉伤”。|neutral|Reading in dim light can strain your eyes after a while.|在昏暗光线下读书过久会使眼睛疲劳。
+strongly|adv|strongly recommend|强烈推荐|strongly 是副词，常修饰 recommend、support、believe 等动词；注意程度比 firmly 更侧重“强烈”。|neutral|The teacher strongly recommends keeping a reading diary this term.|老师强烈建议这学期坚持写阅读日记。
+tip|noun|a useful tip|实用小贴士|tip 可表示“小贴士、尖端、小费”；表示“给建议”常说 a tip on/for doing something。|neutral|Here is a useful tip for remembering new words in stories.|这里有一条在故事中记新词的实用小贴士。
+vague|adj|a vague memory|模糊的记忆|vague 是形容词“模糊的、不明确的”；副词 vaguely 表示“模糊地”。|neutral|She had only a vague memory of the house where she was born.|她对出生的那座房子只有模糊的记忆。
+abroad|adv|study abroad|出国学习|abroad 是副词，前面不加 to；说 go abroad，不说 go to abroad。|neutral|My cousin hopes to study abroad for one year after high school.|我表姐希望高中毕业后出国学习一年。
+activity|noun|an outdoor activity|户外活动|activity 是可数名词，复数为 activities；表示“活动”时常用 outdoor/after-school 等修饰。|neutral|The students planned an outdoor activity to learn about local plants.|学生们策划了一次户外活动来认识当地植物。
+argument|noun|a strong argument|有力论点|argument 可表示“争吵”或“论点”；表示“论据”时可数，常与 have/make/present 搭配。|neutral|The writer presents a strong argument in the second paragraph.|作者在第二段提出了一个有力的论点。
+bench|noun|a park bench|公园长椅|bench 是可数名词，指“长椅”；在法庭语境中还可指“法官席”，阅读时注意语境。|neutral|An old man fed pigeons beside the park bench every morning.|每天早晨都有一位老人在公园长椅旁喂鸽子。
+clerk|noun|a hotel clerk|酒店职员|clerk 是可数名词，指“职员、办事员”；美式英语中常读／klɜːrk／，英式常读／klɑːk／。|neutral|The hotel clerk kindly showed us the shortest way to the station.|酒店职员热心地给我们指了去车站最近的路。
+crack|verb|crack an egg|打鸡蛋|crack 表示“裂开、敲开”；作名词表示“裂缝”；crack open 常指“打开”。|neutral|Please crack the eggs into a bowl before you add the flour.|加面粉前请先把鸡蛋打进碗里。
+crime|noun|commit a crime|犯罪|crime 是可数名词，常与 commit 搭配；表示“犯罪活动”时也可作不可数名词。|neutral|The story shows how a small choice can lead to a serious crime.|这个故事展示了一个小选择如何导致严重的犯罪。
+curiously|adv|look curiously at|好奇地看着|curiously 是副词“好奇地”；形容词 curious 后接 about 或 to do。|neutral|The puppy looked curiously at the mirror for a long moment.|小狗好奇地看了镜子好一会儿。

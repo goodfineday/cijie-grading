@@ -1,0 +1,50 @@
+disposition|noun|a cheerful disposition|开朗的性格|disposition 指“性情、性格”，也可表示“处理、安排”；表示性格时可数。|formal|Her cheerful disposition made new students feel welcome.|她开朗的性格让新同学感到受欢迎。
+exhausted|adj|feel exhausted after|在……后感到筋疲力尽|exhausted 是形容词“筋疲力尽的”，修饰人；exhausting 表示“令人疲惫的”，注意 -ed 与 -ing 区别。|neutral|We felt exhausted after carrying the books up to the third floor.|把书搬到三楼后，我们感到筋疲力尽。
+expense|noun|at the expense of|以……为代价|expense 是“花费、费用”；at the expense of 表示“以……为代价”，注意不要漏掉 the。|formal|He finished the project on time, but at the expense of his sleep.|他按时完成了项目，但以睡眠为代价。
+favorite|adj|my favorite season|我最喜欢的季节|favorite 本身已含“最喜欢的”，一般不再说 the most favorite；美式拼写 favorite，英式 favourite。|neutral|Autumn is my favorite season because the air turns cool and clear.|秋天是我最喜欢的季节，因为空气变得凉爽清透。
+governor|noun|a state governor|州长|governor 是可数名词，指“州长、省长、总督”等；interview 的拼写不要与 governor 混淆。|neutral|The governor opened the new public library in the town center.|州长为中心城区的新公共图书馆揭幕。
+gratitude|noun|express gratitude to|向……表达感谢|gratitude 是不可数名词，常用 express/show gratitude to sb for sth，不说 a gratitude。|formal|The students wrote cards to express gratitude to their school librarian.|学生们写卡片向学校图书管理员表达感谢。
+guilty|adj|feel guilty about|对……感到内疚|guilty 表示“内疚的、有罪的”；be guilty of 表示“犯有……罪”，注意介词搭配。|neutral|He felt guilty about forgetting to return his friend's notes.|他因忘记归还朋友的笔记而内疚。
+lightning|noun|a flash of lightning|一道闪电|lightning 是不可数名词，指“闪电”；注意不要与 lightening（变亮）混淆。|neutral|A flash of lightning lit up the whole valley for a second.|一道闪电把整个山谷照亮了一瞬。
+misery|noun|end the misery|结束痛苦|misery 表示“痛苦、悲惨”，常用 in misery；表示“苦难的经历”时可数。|neutral|The warm meal and dry clothes ended the travelers' misery.|热饭和干衣服结束了旅客们的痛苦。
+observe|verb|observe carefully|仔细观察|observe 表示“观察”时可直接接宾语；也可表示“遵守（规则、节日）”，注意语境。|academic|The class went outside to observe how the ants carried their food.|全班到外面观察蚂蚁如何搬运食物。
+operation|noun|a rescue operation|救援行动|operation 可表示“手术、行动、操作、运算”；表示“动手术”常说 have an operation on。|neutral|The rescue operation lasted three hours and ended successfully.|救援行动持续了三小时并圆满结束。
+physician|noun|a family physician|家庭医生|physician 是可数名词，指“医生、内科医生”，比 doctor 更正式；physicist 是“物理学家”，注意区分。|formal|The family physician advised him to walk more and rest well.|家庭医生建议他多走路、好好休息。
+porch|noun|sit on the porch|坐在门廊上|porch 是可数名词，指房屋入口的门廊；常用 on the porch，不说 in the porch。|neutral|My grandfather likes to sit on the porch and watch the sunset.|我爷爷喜欢坐在门廊上看日落。
+principle|noun|in principle|原则上|principle 是“原则、原理”；principal 是“校长、主要的”，注意拼写和含义区别。|formal|In principle, every student should have the same chance to join the trip.|原则上，每个学生都应有同样的机会参加这次旅行。
+prospect|noun|the prospect of|……的前景|prospect 表示“前景、可能性”时常用 the prospect of doing；作“前景”复数 prospects。|formal|The prospect of visiting the science museum excited the whole class.|有望去参观科学博物馆，这令全班很兴奋。
+reference|noun|for future reference|供以后参考|reference 是“参考、提及、推荐信”；with reference to 是正式表达“关于”。|formal|Keep these notes in your folder for future reference.|把这些笔记放在文件夹里，供以后参考。
+repeat|verb|repeat after|跟着……重复|repeat 是及物动词，直接接宾语；repeat again 语义重复，宜用 say again。|neutral|The teacher asked us to repeat the sentence after the recording.|老师让我们跟着录音重复这个句子。
+response|noun|in response to|作为对……的回应|response 是可数名词，常用 in response to；respond 是动词，后接 to。|formal|The school added more bike racks in response to students' suggestions.|学校回应学生的建议，增加了自行车架。
+sailing|noun|go sailing|去航海|sailing 是不可数名词，指“帆船运动、航行”；go sailing 表示“去进行帆船运动”。|neutral|We went sailing with our cousins on the lake last summer.|去年夏天我们和表兄弟在湖上玩帆船。
+scarce|adj|become scarce|变得稀少|scarce 是形容词“稀少的、不足的”；be scarce 或 become scarce，注意与 scarce 形近的 scare（害怕）区分。|formal|Clean water becomes scarce during the long dry season.|在漫长的旱季，干净的水变得稀少。
+smart|adj|a smart idea|聪明的主意|smart 可表示“聪明的”或“整洁时髦的”；美式英语中更常指“聪明”，英式常指“衣冠楚楚的”。|neutral|That was a smart idea: we can share one umbrella.|那是个聪明的主意：我们可以共用一把伞。
+steep|adj|a steep hill|陡峭的山坡|steep 是形容词“陡峭的、急剧的”；修饰坡度用 steep，不用 high。|neutral|The path became steep after we passed the small wooden bridge.|过了那座小木桥后，小路变得陡峭起来。
+straw|noun|a drinking straw|吸管|straw 作“吸管”可数，作“稻草”不可数；a straw hat 是“草帽”。|neutral|The waiter brought a paper straw instead of a plastic one.|服务员送来了一根纸吸管而不是塑料吸管。
+van|noun|a delivery van|送货车|van 是可数名词，指厢式货车或面包车；注意不要把 van 与 van（先锋）的少见含义混淆。|neutral|A delivery van stopped in front of the bakery at dawn.|一辆送货车在黎明时停在面包店门前。
+whistle|verb|whistle a tune|吹口哨|whistle 的过去式和分词是 whistled；注意不要漏掉 -t-，也不要与 whisper（低声说）混淆。|neutral|The boy whistled a cheerful tune while he fed the chickens.|男孩一边喂鸡一边吹着欢快的曲调。
+writer|noun|a famous writer|著名作家|writer 是可数名词，由 write 去 e 加 -r；注意 write 的拼写中只有一个 t。|neutral|The local writer visited our school and read a story aloud.|当地作家来到我们学校，朗声读了一个故事。
+apply|verb|apply for a job|申请工作|apply for 表示“申请”；apply to 表示“适用于”或“向……申请”；apply to do 表示“申请做”。|neutral|She decided to apply for a summer reading volunteer job.|她决定申请一份暑期阅读志愿者的工作。
+backward|adv|step backward|后退一步|backward 作副词表示“向后”，英式也写 backwards；注意与后向的形容词用法一致。|neutral|The shy boy stepped backward when the big dog barked.|大狗一叫，害羞的男孩后退了一步。
+blanket|noun|a warm blanket|温暖的毯子|blanket 是可数名词，指“毯子”；a blanket of snow 比喻“一层厚厚的雪”。|neutral|The old woman wrapped the sleeping child in a warm blanket.|老妇人给熟睡的孩子裹上一条温暖的毯子。
+chin|noun|rest one's chin on|把下巴搁在……上|chin 是可数名词，指“下巴”；注意不要与 shin（小腿前部）混淆。|neutral|He rested his chin on his hand and listened to the story.|他用手托着下巴听故事。
+coal|noun|a piece of coal|一块煤|coal 通常不可数，表示一块煤用 a piece/lump of coal；a coal fire 是“煤火”。|neutral|The old train burned coal as it climbed the mountain.|这列老火车爬山时烧煤。
+distress|noun|in distress|处于困境中|distress 是不可数名词，指“痛苦、困境”；in distress 常用于遇险、需要帮助。|formal|The sailors sent a signal to show they were in distress.|水手们发出信号表示他们遇险了。
+enormous|adj|an enormous task|巨大的任务|enormous 是形容词“巨大的”，相当于 very large；注意不要与 enormous 拼写近似词混淆。|neutral|Cleaning the whole hall was an enormous task for six students.|打扫整个大厅对六个学生来说是项巨大的任务。
+exact|adj|the exact time|确切的时间|exact 是形容词“精确的”；exactly 是副词“恰好、正是”，口语中常用于确认。|neutral|Please write down the exact time when the train leaves.|请写下火车出发的确切时间。
+fearful|adj|fearful of|害怕……的|fearful 是形容词“害怕的、担心的”，常用 be fearful of；与 afraid of 近义，但更正式。|neutral|The small bird was fearful of the noise but did not fly away.|小鸟害怕那声音，但没有飞走。
+fetch|verb|fetch some water|去取些水|fetch 表示“去取来”，包含“去+回”两层动作；注意不要与 take（带走）混淆。|neutral|He ran to the kitchen to fetch some water for his mother.|他跑到厨房给妈妈取水。
+lap|noun|a small child on one's lap|膝上的小孩|lap 指坐着时的大腿部位；表示“一圈跑道”或“舔”时也是 lap，注意语境。|neutral|The kitten slept on the girl's lap during the whole bus ride.|小猫在女孩膝上睡了一路。
+leap|noun|a big leap|一大步|leap 是“跳跃、飞跃”，可数；a leap forward 表示“向前的一大步”。|neutral|Learning to swim was a big leap for the timid little boy.|学会游泳对这个胆小的男孩来说是一大步。
+majority|noun|the majority of|大多数|majority 表示“大多数”，常用 the majority of + 复数名词；谓语通常用复数。|formal|The majority of students chose the museum for the class trip.|大多数学生选择了博物馆作为班级郊游地点。
+mood|noun|in a good mood|心情好|mood 是可数名词，“心情”；in a good/bad mood 表示“心情好／不好”。|neutral|She was in a good mood because her poem won a prize.|她心情很好，因为她的诗得了奖。
+mount|verb|mount a horse|上马|mount 表示“登上、骑上、安装”；表示“增加”时也常接 up，如 tension mounted。|neutral|The young rider mounted the horse carefully with the teacher's help.|小骑手在老师帮助下小心地上了马。
+primitive|adj|primitive tools|原始工具|primitive 是形容词“原始的、简陋的”；注意与 primary（主要的、初级的）区分。|formal|The museum displays primitive tools made of stone and wood.|博物馆展出了用石头和木头制成的原始工具。
+push|verb|push the door open|把门推开|push 是“推”，反义词 pull（拉）；push 还可作名词表示“推动”。|neutral|The boxes were heavy, so we had to push them together.|箱子很重，所以我们得一起推。
+quantity|noun|a large quantity of|大量的|quantity 表示“数量”，可数；a large quantity of 后接不可数或复数名词，谓语随名词变化。|formal|The factory ordered a large quantity of paper for the new notebooks.|工厂为新笔记本订购了大量纸张。
+region|noun|a mountainous region|山区|region 是可数名词“地区、区域”；regional 是形容词“地区的”。|neutral|This region is famous for its apples and cool summer nights.|这个地区以苹果和凉爽的夏夜闻名。
+source|noun|a reliable source|可靠来源|source 是可数名词“来源、源头”；表示“消息来源”常用 a reliable source。|academic|The reporter checked the story with a reliable source before publishing.|记者发表前用可靠来源核实了这个报道。
+spell|verb|spell a word|拼写单词|spell 的过去式是 spelled 或 spelt；作名词表示“咒语、一段时间”，如 a spell of rain。|neutral|Can you spell your new classmate's name correctly?|你能正确拼写新同学的名字吗？
+virtue|noun|the virtue of patience|耐心的美德|virtue 是可数名词“美德”，也可表示“优点”；by virtue of 是正式短语“凭借”。|formal|The story teaches the virtue of patience through a farmer's long wait.|这个故事通过一位农夫的漫长等待讲述耐心的美德。
+worship|noun|a place of worship|礼拜场所|worship 作名词通常不可数，指“礼拜、敬拜”；place of worship 指教堂、寺庙等。|formal|People of different faiths visited the old place of worship.|不同信仰的人们参观了这座古老的礼拜场所。
+article|noun|a newspaper article|报纸文章|article 可表示“文章、物品、冠词”；表示“一篇”用 an article，因为以元音音素开头。|neutral|She read an article about protecting rivers before the class debate.|班级辩论前她读了一篇关于保护河流的文章。

@@ -1,0 +1,176 @@
+{
+  "version": "1.66.0",
+  "rows": 120,
+  "by_type": {
+    "core": {
+      "n": 38,
+      "mean_overall": 4.974,
+      "below_5_items": [
+        "sg166-001",
+        "sg166-109",
+        "sg166-112",
+        "sg166-114"
+      ]
+    },
+    "passage": {
+      "n": 12,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "phrase": {
+      "n": 16,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "sense": {
+      "n": 16,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    },
+    "usage": {
+      "n": 38,
+      "mean_overall": 5.0,
+      "below_5_items": []
+    }
+  },
+  "mean_scores": {
+    "accuracy_1_5": 5.0,
+    "naturalness_1_5": 5.0,
+    "age_fit_1_5": 4.967,
+    "translation_1_5": 5.0
+  },
+  "mean_overall": 4.992,
+  "pass_rate": 1.0,
+  "below_5_count": 4,
+  "below_5_sample": [
+    {
+      "item_id": "sg166-001",
+      "type": "core",
+      "source_id": "ostler",
+      "comment": "B:古旧行业词，现代生活复现率低，建议作为拓展词而非必学词。"
+    },
+    {
+      "item_id": "sg166-109",
+      "type": "core",
+      "source_id": "morgue",
+      "comment": "B:涉及死亡场景，G6 学生可理解但需教师淡化处理。"
+    },
+    {
+      "item_id": "sg166-112",
+      "type": "core",
+      "source_id": "federally",
+      "comment": "B:涉及联邦行政概念，G7 可理解但需要背景说明。"
+    },
+    {
+      "item_id": "sg166-114",
+      "type": "core",
+      "source_id": "casino",
+      "comment": "B:涉及赌博场景，G5 仅作词义识别，不建议扩展。"
+    }
+  ],
+  "dual_rater": {
+    "raters": [
+      "ai_simulated_semantic_accuracy_rater",
+      "ai_simulated_age_naturalness_rater"
+    ],
+    "cells": 480,
+    "exact_agreement": 0.9917,
+    "within_1_agreement": 1.0,
+    "quadratic_weighted_kappa_all_cells": 0.0,
+    "pabak_all_cells": 0.9833,
+    "kappa_note": "评分高度偏向 5 分且仅 5 处 5/4 分歧，普通 kappa 会出现病程率悖论（接近 0）；同时报告 PABAK 与精确一致率，避免误读。",
+    "per_dimension": {
+      "accuracy_1_5": {
+        "rater_a_mean": 5.0,
+        "rater_b_mean": 5.0,
+        "exact_agreement": 1.0,
+        "within_1_agreement": 1.0,
+        "quadratic_weighted_kappa": 1.0,
+        "pabak": 1.0
+      },
+      "naturalness_1_5": {
+        "rater_a_mean": 5.0,
+        "rater_b_mean": 5.0,
+        "exact_agreement": 1.0,
+        "within_1_agreement": 1.0,
+        "quadratic_weighted_kappa": 1.0,
+        "pabak": 1.0
+      },
+      "age_fit_1_5": {
+        "rater_a_mean": 5.0,
+        "rater_b_mean": 4.967,
+        "exact_agreement": 0.9667,
+        "within_1_agreement": 1.0,
+        "quadratic_weighted_kappa": 0.0,
+        "pabak": 0.9333
+      },
+      "translation_1_5": {
+        "rater_a_mean": 5.0,
+        "rater_b_mean": 5.0,
+        "exact_agreement": 1.0,
+        "within_1_agreement": 1.0,
+        "quadratic_weighted_kappa": 1.0,
+        "pabak": 1.0
+      }
+    },
+    "disagreement_n": 4,
+    "disagreements": [
+      {
+        "item_id": "sg166-001",
+        "type": "core",
+        "source_id": "ostler",
+        "diffs": {
+          "age_fit_1_5": [
+            5,
+            4
+          ]
+        },
+        "a_comment": "语义准确、译文完整，未见明显问题。",
+        "b_comment": "古旧行业词，现代生活复现率低，建议作为拓展词而非必学词。"
+      },
+      {
+        "item_id": "sg166-109",
+        "type": "core",
+        "source_id": "morgue",
+        "diffs": {
+          "age_fit_1_5": [
+            5,
+            4
+          ]
+        },
+        "a_comment": "语义准确、译文完整，未见明显问题。",
+        "b_comment": "涉及死亡场景，G6 学生可理解但需教师淡化处理。"
+      },
+      {
+        "item_id": "sg166-112",
+        "type": "core",
+        "source_id": "federally",
+        "diffs": {
+          "age_fit_1_5": [
+            5,
+            4
+          ]
+        },
+        "a_comment": "语义准确、译文完整，未见明显问题。",
+        "b_comment": "涉及联邦行政概念，G7 可理解但需要背景说明。"
+      },
+      {
+        "item_id": "sg166-114",
+        "type": "core",
+        "source_id": "casino",
+        "diffs": {
+          "age_fit_1_5": [
+            5,
+            4
+          ]
+        },
+        "a_comment": "语义准确、译文完整，未见明显问题。",
+        "b_comment": "涉及赌博场景，G5 仅作词义识别，不建议扩展。"
+      }
+    ]
+  },
+  "reviewer_type": "ai_simulated_teacher_dual",
+  "synthetic": true,
+  "human_review": false,
+  "caveat": "120 条分层样本由两位 AI 模拟评分员分别按语义准确/自然适龄 rubric 评分并取保守共识（min），用于发现明显语义与译文问题；不是真人双盲评分或真人信度，不构成全库语义准确率估计。"
+}

@@ -27,7 +27,7 @@ class TestV44(unittest.TestCase):
         self.assertGreaterEqual(len(PHRASE_ENTRIES), 1715)
         self.assertGreaterEqual(len({e["sense_id"] for e in SENSE_ENTRIES}), 1331)
         self.assertGreaterEqual(len({e["phrase"] for e in PHRASE_ENTRIES}), 1715)
-        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 3146)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 3216)
 
     def test_academic_topic(self):
         self.assertEqual(len(TOPIC_DEFS), 18)
@@ -51,7 +51,7 @@ class TestV44(unittest.TestCase):
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["lexicon_version"], __version__)
         counts = manifest["counts"]
-        self.assertEqual((counts["lexicon"], counts["lexicon_clean"], counts["core_content"], counts["senses_phrases"], counts["content_provenance"]), (15753, 15753, 15753, 3146, 15753))
+        self.assertEqual((counts["lexicon"], counts["lexicon_clean"], counts["core_content"], counts["senses_phrases"], counts["content_provenance"]), (15753, 15753, 15753, 3216, 15753))
         self.assertGreaterEqual(counts["word_topics"], 6595)
         self.assertGreaterEqual(counts["words_tagged"], 6333)
         self.assertGreaterEqual(counts["usage_notes"], 1311)

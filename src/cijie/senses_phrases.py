@@ -184,6 +184,24 @@ for _e in PHRASE_V165_ENTRIES:
     PHRASE_ENTRIES.append(_e)
     _phrase_keys.add(_pk)
 
+# v1.66：新增 40 条高学段学术多义义项与 40 条学术搭配/逻辑短语，沿用同一去重规则。
+from .senses_phrases_v166 import PHRASE_V166_ENTRIES, SENSE_V166_ENTRIES
+
+for _e in SENSE_V166_ENTRIES:
+    _key = (_e["word"].lower(), _e["pos"], _e["meaning_zh"])
+    if _e["sense_id"] in _sense_ids or _key in _sense_keys:
+        continue
+    SENSE_ENTRIES.append(_e)
+    _sense_ids.add(_e["sense_id"])
+    _sense_keys.add(_key)
+
+for _e in PHRASE_V166_ENTRIES:
+    _pk = _e["phrase"].strip().lower()
+    if _pk in _phrase_keys:
+        continue
+    PHRASE_ENTRIES.append(_e)
+    _phrase_keys.add(_pk)
+
 def _load_sense_zh() -> Dict[str, str]:
     """v1.64：加载义项/短语示例中文译文（原创译文，AI 辅助，synthetic=true）。"""
     import csv

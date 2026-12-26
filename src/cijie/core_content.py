@@ -583,6 +583,19 @@ for _entry in CORE_ENTRIES:
             if _ov.get(_k):
                 _entry[_k] = _ov[_k]
 
+# v1.66：AI 模拟教师复审后的 3 条适龄性/搭配定点修复。
+try:
+    from .content_overrides_v166 import CORE_CONTENT_OVERRIDES_V166 as _OV_V166
+except Exception:  # pragma: no cover
+    _OV_V166 = []
+_ov166_map = {str(e.get("word", "")).strip().lower(): e for e in _OV_V166}
+for _entry in CORE_ENTRIES:
+    _ov = _ov166_map.get(str(_entry.get("word", "")).strip().lower())
+    if _ov:
+        for _k in ("meaning_zh", "example_original", "example_zh"):
+            if _ov.get(_k):
+                _entry[_k] = _ov[_k]
+
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 
 

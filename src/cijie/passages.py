@@ -14,6 +14,7 @@ from typing import Any, Dict, Iterable, List, Optional, Sequence
 from .lemmatize import candidate_lemmas
 from .passages_v164 import EXTRA_TEXTS, PASSAGE_ZH
 from .passages_v165 import EXTRA_TEXTS_V165
+from .passages_v166 import EXTRA_TEXTS_V166
 from .text_profile import load_lexicon_rows
 
 FRAMEWORK = "CGM-PASSAGES-1.0"
@@ -374,6 +375,9 @@ TEXTS.extend(EXTRA_TEXTS)
 
 # v1.65：每学段再加 2 篇原创文本，共 49 篇（G1–G7 每学段 7 篇）；译文随条目直接提供。
 TEXTS.extend(EXTRA_TEXTS_V165)
+
+# v1.66：每学段再加 2 篇原创文本，共 63 篇（G1–G7 每学段 9 篇）；低学段控制超纲词。
+TEXTS.extend(EXTRA_TEXTS_V166)
 
 
 def _word_stats(text: str, lexicon_rows: Sequence[Dict[str, str]]) -> Dict[str, Any]:

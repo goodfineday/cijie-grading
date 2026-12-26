@@ -1,0 +1,1082 @@
+[
+  {
+    "item_id": "sg166-001",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 4,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "古旧行业词，现代生活复现率低，建议作为拓展词而非必学词。"
+  },
+  {
+    "item_id": "sg166-002",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-003",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-004",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-005",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-006",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-007",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-008",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-009",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-010",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-011",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-012",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-013",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-014",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-015",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-016",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-017",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-018",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-019",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-020",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-021",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-022",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-023",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-024",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-025",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-026",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-027",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-028",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-029",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-030",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-031",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-032",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-033",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-034",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-035",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-036",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-037",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-038",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-039",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-040",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-041",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-042",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-043",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-044",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-045",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-046",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-047",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-048",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-049",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-050",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-051",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-052",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-053",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-054",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-055",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-056",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-057",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-058",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-059",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-060",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-061",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-062",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-063",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-064",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-065",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-066",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-067",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-068",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-069",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-070",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-071",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-072",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-073",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-074",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-075",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-076",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-077",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-078",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-079",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-080",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-081",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-082",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-083",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-084",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-085",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-086",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-087",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-088",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-089",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-090",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-091",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-092",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-093",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-094",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-095",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-096",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-097",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-098",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-099",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-100",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-101",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-102",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-103",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-104",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-105",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-106",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-107",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-108",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-109",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 4,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "涉及死亡场景，G6 学生可理解但需教师淡化处理。"
+  },
+  {
+    "item_id": "sg166-110",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-111",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-112",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 4,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "涉及联邦行政概念，G7 可理解但需要背景说明。"
+  },
+  {
+    "item_id": "sg166-113",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-114",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 4,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "涉及赌博场景，G5 仅作词义识别，不建议扩展。"
+  },
+  {
+    "item_id": "sg166-115",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-116",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-117",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-118",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-119",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  },
+  {
+    "item_id": "sg166-120",
+    "b_accuracy_1_5": 5,
+    "b_naturalness_1_5": 5,
+    "b_age_fit_1_5": 5,
+    "b_translation_1_5": 5,
+    "b_pass": "true",
+    "b_comment": "语言自然、适龄性可接受，未见明显问题。"
+  }
+]

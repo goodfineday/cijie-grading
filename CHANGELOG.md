@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.66.0] — 2026-12-26
+
+- **用法层 +200 条**：新增 `sources/v1.66/usage_new_01..04.txt`（top3000–5000 中高频），`scripts/export_usage_v166.py` 合并至 **2,335 条 / 2,103 词**；词频前 2,000 / 3,000 / 5,000 词覆盖 **82.0% / 66.1% / 41.62%**；修复 `sharp` 1 条搭配标签。
+- **义项/短语扩容**：`src/cijie/senses_phrases_v166.py` 新增 41 义项 + 40 短语源条目，去重后净增 41 + 29，合计 **3,216 条（1,412 + 1,804）**，全部含唯一中文译文。
+- **核心内容定点修复 8 条**：`content_overrides_v166.py` 修复 `ostler/cistern/excellently/lapidary/cobble/federally/mocha/pueblo`，重导出 15,753 条核心内容。
+- **分级短文扩至 63 篇**：`src/cijie/passages_v166.py` 新增 14 篇（每学段 9 篇）；`passages_audit_v166.py` 专名单列并可识别率 99.57%，每篇输出超学段词中文预教清单。
+- **AI 模拟双评金标准**：120 条分层样本，两位 AI 模拟评分员独立评分后保守共识，均分 4.992，4 条适龄性 4 分；精确一致率 99.17%，PABAK 0.9833（普通 kappa 病程率悖论已说明）；新增空白真人审校工作表与 `analyze_human_review_v166.py`。
+- **审计与文档**：`quality_audit_v166.json` 通过（15,753 + 2,335 + 3,216 译文全覆盖）；`content_review_ledger_v166.tsv` **21,367 条** `pass_rubric`（`synthetic=true / human_review=false`）；新增 `UPGRADE_NOTES_v1.66.md`、`COMPLIANCE_AND_CONTENT_v1.66.md`、`CONTENT_REVIEW_TRAIL_v1.66.md`、`HUMAN_REVIEW_KIT_v1.66.md`、`PROVENANCE_v1.66.md`、`docs/legal/*_v1.66.md`、`reports/v1.18/RELEASE_REPORT_v1.66.0.md`、`tests/test_v66.py` 与 `rebuild_v166.py`。
+- **版本与元数据**：包版本、`pyproject.toml`、`CITATION.cff`、`.zenodo.json`、`NOTICE` 统一 1.66.0；数据契约与学习包重建至 `dist_data/cijie-1.66.0/`。
+- **诚实边界**：仍无真人教师双评与真实学生数据；`junior_core` 65.0% 短板未变；话题索引 8,830 行 / 8,413 词（53.41%）与 98 条 AI 模拟话题金标准不变；软著/商标/时间戳/律师意见未提交；IPA 暂不作阻塞项；不宣称绝对零法律风险。
+
 ## [1.65.0] — 2026-12-26
 
 ### 可复现性、高学段深度、独立验证与法律权属材料包

@@ -91,7 +91,7 @@ EXTRA_TEXTS_V165: List[Dict[str, Any]] = [
         ],
     },
     {
-        "id": "g2_bus_stop_sign",
+        "id": "g2_new_bus_stop",
         "grade_band": "G2",
         "kind": "listening",
         "title": "The New Bus Stop",

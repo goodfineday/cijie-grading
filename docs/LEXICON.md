@@ -1,4 +1,7 @@
-# 分级词库（v1.65 双版本）
+# 分级词库（v1.66 双版本）
+
+> v1.66 当前版本：用法层 2,335 条 / 2,103 词（top2000/3000/5000 覆盖 82.0%/66.1%/41.62%），义项/短语 3,216 条（1,412 + 1,804，全部含唯一中文译文），分级短文 63 篇（每学段 9 篇），语义金标准 120 条 AI 模拟双评（均分 4.992，不是真人双评），AI 模拟审校留痕 21,367 条（synthetic=true / human_review=false）；所有 AI 辅助内容 `human_review=false`、例句中文译文 `example_zh` 全覆盖；没有真实学生数据。
+
 
 **状态：15,753 词条 / 13,320 个保守词族 / 60 列**。候选词由本项目按通用主题、学术层级与基础学习需求自拟，**未从教材单元词表、词典、考试大纲、商业词库或任何官方课标词表复制**；`zipf` 全部来自本项目自建词频画像 **CiJie-Original-Frequency-1.4**（公版文本聚合计数 + 65 篇原创语料；现代独有词采用经验贝叶斯收缩），构建、评测、诊断与默认路径均**不调用 wordfreq**（v1.33 已删除 wordfreq 兼容代码）。
 
@@ -92,3 +95,9 @@ clean-room 版与默认版共享同一词表、词频、标注与 CGF-1.4 代码
 - 数据契约：`dist_data/cijie-1.65.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）；学习包 11 档 / 31,100 行。
 - 重建与导出：`scripts/rebuild_v165.py`（一键）、`scripts/export_usage_v165.py`、`scripts/export_senses_phrases_v165.py`、`scripts/build_topic_index_v140.py`、`scripts/export_data_contract_v140.py`、`scripts/export_stage_packs_v154.py`；报告见 `reports/v1.18/*_v165.json`（历史报告保留）。
 - 许可与来源见根目录 `NOTICE`、`LICENSE`、`LICENSE-DOCS.md`、`docs/PROVENANCE.md`。
+
+## v1.66 更新说明（2026-12-26）
+
+- 版本 1.66.0；主词库 15,753 词不变；核心内容 `example_zh` 15,753 条全覆盖。
+- 用法层 2,335 条 / 2,103 词（+200 条 top3000–5000），义项/短语 3,216 条（1,412 + 1,804），短文 63 篇，话题 8,830 行 / 8,413 词。
+- AI 模拟审校 21,367 条，`synthetic=true / human_review=false`；词库 IPA 逐词来源保留，暂不作为完全自有版权阻塞项。

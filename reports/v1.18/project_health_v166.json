@@ -1,0 +1,1359 @@
+{
+  "version": "1.66.0",
+  "data_version": "1.66.0",
+  "lexicon": {
+    "n_words": 15753,
+    "grade_counts": {
+      "G1": 400,
+      "G7": 5487,
+      "G6": 3788,
+      "G5": 2491,
+      "G4": 1608,
+      "G3": 1579,
+      "G2": 400
+    },
+    "ipa_coverage": 1.0,
+    "ipa_sources": {
+      "cmudict_ipa": 14609,
+      "misaki_lexicon_ipa": 1055,
+      "cijie_manual_ipa": 52,
+      "cmudict_spelling_variant": 37
+    },
+    "ipa_audit_ok": true
+  },
+  "core_content": {
+    "n_entries": 15753,
+    "by_band": {
+      "G1": 400,
+      "G3": 1579,
+      "G2": 400,
+      "G4": 1608,
+      "G5": 2491,
+      "G6": 3788,
+      "G7": 5487
+    },
+    "coverage_by_band": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 1.0,
+      "G7": 1.0
+    },
+    "g1_g5_full": true,
+    "g1_g6_full": true,
+    "g6_coverage": 1.0,
+    "g7_coverage": 1.0,
+    "high_frequency_core_coverage": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 1.0,
+      "G7": 1.0
+    },
+    "high_frequency_core_coverage_top1250": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 1.0,
+      "G7": 1.0
+    },
+    "high_frequency_core_coverage_top1500": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 1.0,
+      "G7": 1.0
+    },
+    "high_frequency_core_coverage_top1750": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 1.0,
+      "G7": 1.0
+    },
+    "high_frequency_core_coverage_top2750": {
+      "G1": 1.0,
+      "G2": 1.0,
+      "G3": 1.0,
+      "G4": 1.0,
+      "G5": 1.0,
+      "G6": 1.0,
+      "G7": 1.0
+    },
+    "probe_core_missing_n": 0,
+    "probe_core_missing": []
+  },
+  "senses_phrases": {
+    "n_entries": 3216,
+    "by_type": {
+      "sense": 1412,
+      "phrase": 1804
+    }
+  },
+  "usage_layer": {
+    "n_notes": 2335,
+    "words_covered": 2103,
+    "top_frequency_tiers": {
+      "top_500": 1.0,
+      "top_1000": 1.0,
+      "top_2000": 0.82,
+      "top_3000": 0.661,
+      "top_5000": 0.4162
+    },
+    "human_review": false,
+    "synthetic": true,
+    "with_example_zh": 2335
+  },
+  "example_translations": {
+    "core_total": 15753,
+    "core_with_example_zh": 15753,
+    "core_translation_coverage": 1.0,
+    "usage_total": 2335,
+    "usage_with_example_zh": 2335,
+    "usage_translation_coverage": 1.0,
+    "audit_passed": true,
+    "synthetic": true,
+    "human_review": false
+  },
+  "provenance": {
+    "rows": 15753,
+    "unique_words": 15753,
+    "core_coverage": 1.0
+  },
+  "validity_evidence": {
+    "g2_g3_mean_diff": 0.7584,
+    "g2_g3_bootstrap_ci95": [
+      -0.1425,
+      1.7312
+    ],
+    "synthetic_delta_r2": 0.0439,
+    "real_incremental_validity_available": false
+  },
+  "topics": {
+    "n_rows": 8830,
+    "n_words": 8413,
+    "word_coverage": 0.5341
+  },
+  "curriculum_alignment": {
+    "ok": true,
+    "presets_n": 11,
+    "all_presets_core_100": true,
+    "probe_coverage": {
+      "primary": 1.0,
+      "junior": 0.9935,
+      "senior": 1.0,
+      "senior_advanced": 1.0
+    },
+    "band_cji_medians": {
+      "G1": 32.7,
+      "G2": 35.35,
+      "G3": 37.4,
+      "G4": 45.7,
+      "G5": 51.8,
+      "G6": 59.8,
+      "G7": 76.0
+    },
+    "band_cji_means": {
+      "G1": 33.86,
+      "G2": 37.9,
+      "G3": 37.14,
+      "G4": 45.53,
+      "G5": 51.69,
+      "G6": 60.34,
+      "G7": 76.63
+    },
+    "selection_policy": "v1.62",
+    "anchor_policy_note": "v1.62 起预设选词 = 锁定 G1+G2 + 原创学段锚点（按 CJI 上限）+ 纯词频/轻微词形奖励兜底；移除 22 话题统一 +0.65 与种子 +10。探针同时作为锚点来源与回归检查，覆盖率只表示方向性锚点覆盖，不是独立外部效度证据。"
+  },
+  "ai_editorial_review": {
+    "human_review": false,
+    "core_checked": 15753,
+    "core_issues": 0,
+    "senses_phrases_checked": 3046,
+    "senses_phrases_issues": 0
+  },
+  "ai_simulated_usage_review": {
+    "synthetic": true,
+    "human_review": false,
+    "sample_size": 21304,
+    "passed": null,
+    "failed": null
+  },
+  "ai_simulated_external_validation": {
+    "synthetic": true,
+    "human_review": false,
+    "panel_correlations": {
+      "frequency_vs_cji": -0.7842,
+      "form_vs_cji": -0.8192,
+      "curriculum_vs_cji": 0.8738
+    },
+    "probes": {
+      "primary": 1.0,
+      "junior": 0.9935,
+      "senior": 1.0,
+      "senior_advanced": 1.0
+    }
+  },
+  "clean_room_sensitivity": {
+    "comparison": "default (CMU/Misaki IPA) vs clean-room (no third-party IPA, P=spelling-estimate)",
+    "n_words": 15753,
+    "pearson_r_cji": 0.9991,
+    "mean_cji_default": 59.56,
+    "mean_cji_clean": 60.13,
+    "mean_abs_delta_cji": 0.69,
+    "p50_abs_delta_cji": 0.6,
+    "p95_abs_delta_cji": 1.7,
+    "max_abs_delta_cji": 3.7,
+    "stage_agreement": 0.944,
+    "grade_agreement": 0.9679,
+    "grade_moves_top10": [
+      [
+        "G5->G6",
+        143
+      ],
+      [
+        "G4->G5",
+        137
+      ],
+      [
+        "G6->G7",
+        125
+      ],
+      [
+        "G3->G4",
+        64
+      ],
+      [
+        "G7->G6",
+        14
+      ],
+      [
+        "G6->G5",
+        9
+      ],
+      [
+        "G5->G4",
+        6
+      ],
+      [
+        "G4->G3",
+        3
+      ],
+      [
+        "G3->G2",
+        2
+      ],
+      [
+        "G2->G3",
+        2
+      ]
+    ],
+    "clean_stage_counts": {
+      "S1": 157,
+      "S5": 2456,
+      "S4": 2488,
+      "S3": 4712,
+      "S6": 3992,
+      "S2": 1948
+    },
+    "clean_grade_counts": {
+      "G1": 400,
+      "G7": 5598,
+      "G6": 3806,
+      "G5": 2493,
+      "G4": 1538,
+      "G3": 1518,
+      "G2": 400
+    },
+    "caveat": "clean 版以拼写估计替代 IPA，P 维可靠性 r=0.76 低于音标版，仅用于对第三方音标零依赖的发行场景；默认版精度更高。"
+  },
+  "curriculum_matrix": {
+    "ok": true,
+    "presets": 11
+  },
+  "stage_packs": {
+    "available": true,
+    "presets": 11,
+    "rows": 31100,
+    "with_core": 31100,
+    "with_sense": 7881,
+    "with_phrase": 5726,
+    "with_usage": 17585
+  },
+  "independent_holdout_v166": {
+    "version": "1.66.0",
+    "note": "v1.65 留出探针由 AI 辅助独立挑选，未参与选词；仅作事后方向性覆盖检查，不是官方课标或第三方外部证据。",
+    "caveat": "留出探针由 AI 辅助自行挑选，未参与 v1.66 预设选词；覆盖结果只说明预设对这批词的包含情况，不构成真人外部效度、第三方基准或官方课标覆盖率。",
+    "used_for_selection": false,
+    "original_probe_overlap": {
+      "primary_holdout": 0,
+      "junior_holdout": 0,
+      "academic_holdout": 0
+    },
+    "sets": {
+      "primary_holdout": {
+        "n": 60,
+        "in_lexicon": 60,
+        "missing_from_lexicon": [],
+        "overlap_with_original_probes": 0,
+        "by_preset": {
+          "primary_basic": 0.45,
+          "primary_core": 1.0,
+          "junior_basic": 1.0,
+          "junior_core": 1.0,
+          "senior_compulsory": 1.0,
+          "senior_basic": 1.0,
+          "senior_selective": 1.0,
+          "senior_core": 1.0,
+          "senior_elective": 1.0,
+          "cet4_core": 1.0,
+          "cet6_core": 1.0
+        },
+        "relevant_presets": [
+          "primary_basic",
+          "primary_core"
+        ],
+        "relevant_coverage": {
+          "primary_basic": {
+            "covered": 27,
+            "coverage": 0.45
+          },
+          "primary_core": {
+            "covered": 60,
+            "coverage": 1.0
+          }
+        }
+      },
+      "junior_holdout": {
+        "n": 80,
+        "in_lexicon": 80,
+        "missing_from_lexicon": [],
+        "overlap_with_original_probes": 0,
+        "by_preset": {
+          "primary_basic": 0.0,
+          "primary_core": 0.0,
+          "junior_basic": 0.5875,
+          "junior_core": 0.65,
+          "senior_compulsory": 0.7375,
+          "senior_basic": 0.9,
+          "senior_selective": 0.9125,
+          "senior_core": 0.9375,
+          "senior_elective": 0.9625,
+          "cet4_core": 0.975,
+          "cet6_core": 0.9875
+        },
+        "relevant_presets": [
+          "junior_basic",
+          "junior_core"
+        ],
+        "relevant_coverage": {
+          "junior_basic": {
+            "covered": 47,
+            "coverage": 0.5875
+          },
+          "junior_core": {
+            "covered": 52,
+            "coverage": 0.65
+          }
+        }
+      },
+      "academic_holdout": {
+        "n": 103,
+        "in_lexicon": 103,
+        "missing_from_lexicon": [],
+        "overlap_with_original_probes": 0,
+        "by_preset": {
+          "primary_basic": 0.0,
+          "primary_core": 0.0,
+          "junior_basic": 0.0,
+          "junior_core": 0.0,
+          "senior_compulsory": 0.0971,
+          "senior_basic": 0.6117,
+          "senior_selective": 0.7282,
+          "senior_core": 0.9806,
+          "senior_elective": 1.0,
+          "cet4_core": 1.0,
+          "cet6_core": 1.0
+        },
+        "relevant_presets": [
+          "senior_basic",
+          "senior_selective",
+          "senior_core",
+          "cet4_core",
+          "cet6_core"
+        ],
+        "relevant_coverage": {
+          "senior_basic": {
+            "covered": 63,
+            "coverage": 0.6117
+          },
+          "senior_selective": {
+            "covered": 75,
+            "coverage": 0.7282
+          },
+          "senior_core": {
+            "covered": 101,
+            "coverage": 0.9806
+          },
+          "cet4_core": {
+            "covered": 103,
+            "coverage": 1.0
+          },
+          "cet6_core": {
+            "covered": 103,
+            "coverage": 1.0
+          }
+        }
+      }
+    }
+  },
+  "topic_precision_v166": {
+    "version": "1.66.0",
+    "lexicon_words": 15753,
+    "tagged_words": 8413,
+    "coverage_all_words": 0.5341,
+    "content_words": 15511,
+    "content_words_tagged": 8389,
+    "coverage_content_words": 0.5408,
+    "word_topic_rows": 8830,
+    "multi_topic_words": 398,
+    "tagged_by_grade": {
+      "G1": {
+        "tagged": 208,
+        "total": 400,
+        "coverage": 0.52
+      },
+      "G2": {
+        "tagged": 264,
+        "total": 400,
+        "coverage": 0.66
+      },
+      "G3": {
+        "tagged": 752,
+        "total": 1579,
+        "coverage": 0.4763
+      },
+      "G4": {
+        "tagged": 635,
+        "total": 1608,
+        "coverage": 0.3949
+      },
+      "G5": {
+        "tagged": 886,
+        "total": 2491,
+        "coverage": 0.3557
+      },
+      "G6": {
+        "tagged": 1883,
+        "total": 3788,
+        "coverage": 0.4971
+      },
+      "G7": {
+        "tagged": 3785,
+        "total": 5487,
+        "coverage": 0.6898
+      }
+    },
+    "topic_counts": {
+      "self_family": 118,
+      "school_learning": 246,
+      "language_media": 319,
+      "food_health": 490,
+      "body_sports": 399,
+      "emotion_character": 502,
+      "animals_plants": 338,
+      "nature_weather": 354,
+      "home_living": 400,
+      "clothing_shopping": 207,
+      "travel_transport": 314,
+      "time_calendar": 187,
+      "science_math_tech": 705,
+      "art_music": 385,
+      "society_business": 1097,
+      "culture_history": 465,
+      "geography_places": 215,
+      "academic_inquiry": 2089
+    },
+    "gold_sample": {
+      "rows": 98,
+      "primary_present_accuracy": 1.0,
+      "primary_n": 72,
+      "negative_specificity": 1.0,
+      "negative_n": 12,
+      "override_exact_accuracy": 1.0,
+      "override_n": 14,
+      "mismatches": [],
+      "label_origin": "ai_simulated_teacher",
+      "synthetic": true,
+      "human_review": false,
+      "caveat": "金标准样本由 AI 模拟教师构造，用于规则回归与明显错误排查，不替代真人双盲标注，也不构成全库精确率/召回率估计。"
+    },
+    "note": "覆盖率按全词表与内容词（剔除功能词/数词）两种口径报告；大量未标注词为通用词、功能词或低频派生词，属设计允许的无话题词。"
+  },
+  "semantic_audit_v166": {
+    "version": "1.66.0",
+    "rows": 120,
+    "by_type": {
+      "core": {
+        "n": 38,
+        "mean_overall": 4.974,
+        "below_5_items": [
+          "sg166-001",
+          "sg166-109",
+          "sg166-112",
+          "sg166-114"
+        ]
+      },
+      "passage": {
+        "n": 12,
+        "mean_overall": 5.0,
+        "below_5_items": []
+      },
+      "phrase": {
+        "n": 16,
+        "mean_overall": 5.0,
+        "below_5_items": []
+      },
+      "sense": {
+        "n": 16,
+        "mean_overall": 5.0,
+        "below_5_items": []
+      },
+      "usage": {
+        "n": 38,
+        "mean_overall": 5.0,
+        "below_5_items": []
+      }
+    },
+    "mean_scores": {
+      "accuracy_1_5": 5.0,
+      "naturalness_1_5": 5.0,
+      "age_fit_1_5": 4.967,
+      "translation_1_5": 5.0
+    },
+    "mean_overall": 4.992,
+    "pass_rate": 1.0,
+    "below_5_count": 4,
+    "below_5_sample": [
+      {
+        "item_id": "sg166-001",
+        "type": "core",
+        "source_id": "ostler",
+        "comment": "B:古旧行业词，现代生活复现率低，建议作为拓展词而非必学词。"
+      },
+      {
+        "item_id": "sg166-109",
+        "type": "core",
+        "source_id": "morgue",
+        "comment": "B:涉及死亡场景，G6 学生可理解但需教师淡化处理。"
+      },
+      {
+        "item_id": "sg166-112",
+        "type": "core",
+        "source_id": "federally",
+        "comment": "B:涉及联邦行政概念，G7 可理解但需要背景说明。"
+      },
+      {
+        "item_id": "sg166-114",
+        "type": "core",
+        "source_id": "casino",
+        "comment": "B:涉及赌博场景，G5 仅作词义识别，不建议扩展。"
+      }
+    ],
+    "dual_rater": {
+      "raters": [
+        "ai_simulated_semantic_accuracy_rater",
+        "ai_simulated_age_naturalness_rater"
+      ],
+      "cells": 480,
+      "exact_agreement": 0.9917,
+      "within_1_agreement": 1.0,
+      "quadratic_weighted_kappa_all_cells": 0.0,
+      "pabak_all_cells": 0.9833,
+      "kappa_note": "评分高度偏向 5 分且仅 5 处 5/4 分歧，普通 kappa 会出现病程率悖论（接近 0）；同时报告 PABAK 与精确一致率，避免误读。",
+      "per_dimension": {
+        "accuracy_1_5": {
+          "rater_a_mean": 5.0,
+          "rater_b_mean": 5.0,
+          "exact_agreement": 1.0,
+          "within_1_agreement": 1.0,
+          "quadratic_weighted_kappa": 1.0,
+          "pabak": 1.0
+        },
+        "naturalness_1_5": {
+          "rater_a_mean": 5.0,
+          "rater_b_mean": 5.0,
+          "exact_agreement": 1.0,
+          "within_1_agreement": 1.0,
+          "quadratic_weighted_kappa": 1.0,
+          "pabak": 1.0
+        },
+        "age_fit_1_5": {
+          "rater_a_mean": 5.0,
+          "rater_b_mean": 4.967,
+          "exact_agreement": 0.9667,
+          "within_1_agreement": 1.0,
+          "quadratic_weighted_kappa": 0.0,
+          "pabak": 0.9333
+        },
+        "translation_1_5": {
+          "rater_a_mean": 5.0,
+          "rater_b_mean": 5.0,
+          "exact_agreement": 1.0,
+          "within_1_agreement": 1.0,
+          "quadratic_weighted_kappa": 1.0,
+          "pabak": 1.0
+        }
+      },
+      "disagreement_n": 4,
+      "disagreements": [
+        {
+          "item_id": "sg166-001",
+          "type": "core",
+          "source_id": "ostler",
+          "diffs": {
+            "age_fit_1_5": [
+              5,
+              4
+            ]
+          },
+          "a_comment": "语义准确、译文完整，未见明显问题。",
+          "b_comment": "古旧行业词，现代生活复现率低，建议作为拓展词而非必学词。"
+        },
+        {
+          "item_id": "sg166-109",
+          "type": "core",
+          "source_id": "morgue",
+          "diffs": {
+            "age_fit_1_5": [
+              5,
+              4
+            ]
+          },
+          "a_comment": "语义准确、译文完整，未见明显问题。",
+          "b_comment": "涉及死亡场景，G6 学生可理解但需教师淡化处理。"
+        },
+        {
+          "item_id": "sg166-112",
+          "type": "core",
+          "source_id": "federally",
+          "diffs": {
+            "age_fit_1_5": [
+              5,
+              4
+            ]
+          },
+          "a_comment": "语义准确、译文完整，未见明显问题。",
+          "b_comment": "涉及联邦行政概念，G7 可理解但需要背景说明。"
+        },
+        {
+          "item_id": "sg166-114",
+          "type": "core",
+          "source_id": "casino",
+          "diffs": {
+            "age_fit_1_5": [
+              5,
+              4
+            ]
+          },
+          "a_comment": "语义准确、译文完整，未见明显问题。",
+          "b_comment": "涉及赌博场景，G5 仅作词义识别，不建议扩展。"
+        }
+      ]
+    },
+    "reviewer_type": "ai_simulated_teacher_dual",
+    "synthetic": true,
+    "human_review": false,
+    "caveat": "120 条分层样本由两位 AI 模拟评分员分别按语义准确/自然适龄 rubric 评分并取保守共识（min），用于发现明显语义与译文问题；不是真人双盲评分或真人信度，不构成全库语义准确率估计。"
+  },
+  "passage_quality_v166": {
+    "version": "1.66.0",
+    "kind": "ai_rubric_and_lexical_audit",
+    "synthetic": true,
+    "human_review": false,
+    "passages": 63,
+    "by_band": {
+      "G1": {
+        "n": 9,
+        "mean_words": 55.9,
+        "min_words": 48,
+        "max_words": 65,
+        "all_have_zh": true,
+        "all_have_2q": true,
+        "mean_known_ratio": 0.9957,
+        "mean_above_grade_ratio": 0.2146
+      },
+      "G2": {
+        "n": 9,
+        "mean_words": 64.7,
+        "min_words": 54,
+        "max_words": 74,
+        "all_have_zh": true,
+        "all_have_2q": true,
+        "mean_known_ratio": 0.9911,
+        "mean_above_grade_ratio": 0.1169
+      },
+      "G3": {
+        "n": 9,
+        "mean_words": 74.2,
+        "min_words": 59,
+        "max_words": 85,
+        "all_have_zh": true,
+        "all_have_2q": true,
+        "mean_known_ratio": 0.9953,
+        "mean_above_grade_ratio": 0.0375
+      },
+      "G4": {
+        "n": 9,
+        "mean_words": 81.0,
+        "min_words": 69,
+        "max_words": 92,
+        "all_have_zh": true,
+        "all_have_2q": true,
+        "mean_known_ratio": 0.9958,
+        "mean_above_grade_ratio": 0.0343
+      },
+      "G5": {
+        "n": 9,
+        "mean_words": 91.0,
+        "min_words": 73,
+        "max_words": 102,
+        "all_have_zh": true,
+        "all_have_2q": true,
+        "mean_known_ratio": 0.9921,
+        "mean_above_grade_ratio": 0.0153
+      },
+      "G6": {
+        "n": 9,
+        "mean_words": 101.4,
+        "min_words": 89,
+        "max_words": 124,
+        "all_have_zh": true,
+        "all_have_2q": true,
+        "mean_known_ratio": 0.9977,
+        "mean_above_grade_ratio": 0.0073
+      },
+      "G7": {
+        "n": 9,
+        "mean_words": 137.0,
+        "min_words": 112,
+        "max_words": 167,
+        "all_have_zh": true,
+        "all_have_2q": true,
+        "mean_known_ratio": 0.9984,
+        "mean_above_grade_ratio": 0.0
+      }
+    },
+    "all_words": 5447,
+    "lemma_known_ratio": 0.9957,
+    "above_grade_ratio_of_known": 0.0442,
+    "proper_name_tokens": 126,
+    "top_unknown_words": [
+      [
+        "o'clock",
+        2
+      ],
+      [
+        "stem",
+        2
+      ],
+      [
+        "loaf",
+        1
+      ],
+      [
+        "hull",
+        1
+      ],
+      [
+        "flashlight",
+        1
+      ],
+      [
+        "rocky",
+        1
+      ],
+      [
+        "waterproof",
+        1
+      ],
+      [
+        "checklist",
+        1
+      ],
+      [
+        "planetarium",
+        1
+      ],
+      [
+        "growers",
+        1
+      ],
+      [
+        "mat",
+        1
+      ],
+      [
+        "sunlit",
+        1
+      ],
+      [
+        "schoolbag",
+        1
+      ],
+      [
+        "nineteenth",
+        1
+      ],
+      [
+        "rota",
+        1
+      ],
+      [
+        "pulp",
+        1
+      ],
+      [
+        "windowsill",
+        1
+      ],
+      [
+        "centimetres",
+        1
+      ],
+      [
+        "recordings",
+        1
+      ],
+      [
+        "pollinators",
+        1
+      ],
+      [
+        "lent",
+        1
+      ]
+    ],
+    "top_proper_names": [
+      [
+        "nora",
+        10
+      ],
+      [
+        "kai",
+        8
+      ],
+      [
+        "ben",
+        8
+      ],
+      [
+        "sam",
+        7
+      ],
+      [
+        "mina",
+        6
+      ],
+      [
+        "pip",
+        6
+      ],
+      [
+        "bo",
+        5
+      ],
+      [
+        "daniel",
+        5
+      ],
+      [
+        "sofia",
+        5
+      ],
+      [
+        "lina",
+        4
+      ],
+      [
+        "maya",
+        4
+      ],
+      [
+        "leo",
+        4
+      ],
+      [
+        "ella",
+        4
+      ],
+      [
+        "owen",
+        4
+      ],
+      [
+        "rosa",
+        4
+      ],
+      [
+        "priya",
+        4
+      ],
+      [
+        "ethan",
+        4
+      ],
+      [
+        "toby",
+        3
+      ],
+      [
+        "mia",
+        3
+      ],
+      [
+        "aron",
+        3
+      ],
+      [
+        "hugo",
+        3
+      ],
+      [
+        "rina",
+        3
+      ],
+      [
+        "ana",
+        2
+      ],
+      [
+        "lin",
+        2
+      ],
+      [
+        "bea",
+        2
+      ]
+    ],
+    "top_above_grade_words": [
+      [
+        "let",
+        4
+      ],
+      [
+        "together",
+        4
+      ],
+      [
+        "volunteer",
+        4
+      ],
+      [
+        "class",
+        4
+      ],
+      [
+        "block",
+        4
+      ],
+      [
+        "cup",
+        4
+      ],
+      [
+        "bean",
+        3
+      ],
+      [
+        "little",
+        3
+      ],
+      [
+        "picture",
+        3
+      ],
+      [
+        "last",
+        3
+      ],
+      [
+        "share",
+        3
+      ],
+      [
+        "science",
+        3
+      ],
+      [
+        "plastic",
+        3
+      ],
+      [
+        "neighbor",
+        3
+      ],
+      [
+        "splash",
+        3
+      ],
+      [
+        "sensor",
+        3
+      ],
+      [
+        "ivy",
+        3
+      ],
+      [
+        "sunflower",
+        3
+      ],
+      [
+        "line",
+        3
+      ],
+      [
+        "check",
+        3
+      ],
+      [
+        "paper",
+        3
+      ],
+      [
+        "lily",
+        3
+      ],
+      [
+        "garden",
+        2
+      ],
+      [
+        "idea",
+        2
+      ],
+      [
+        "beside",
+        2
+      ]
+    ],
+    "repeated_5_or_8_grams": 5,
+    "problems": [],
+    "warnings": [],
+    "notes": "词表匹配使用精确词形 + 规则词形还原候选；专有名词单列；每篇 above_grade_words 为预教清单，仅作难度提示，不是外部分级结论。",
+    "passed": true
+  },
+  "content_quality_v166": {
+    "version": "1.66.0",
+    "core_entries": 15753,
+    "core_unique_words": 15753,
+    "core_examples_unique": 15753,
+    "core_duplicate_examples": 0,
+    "core_examples_with_zh": 15753,
+    "core_unique_zh": 15753,
+    "core_duplicate_zh_long": [],
+    "senses_phrases_entries": 3216,
+    "sense_entries": 1412,
+    "phrase_entries": 1804,
+    "duplicate_sense_ids": [],
+    "duplicate_phrase_texts": [],
+    "exact_duplicate_examples_all": 0,
+    "exact_duplicate_examples_sample": [],
+    "ngram8_total": 22861,
+    "ngram8_unique": 22844,
+    "ngram8_repeated_gram_types": 17,
+    "ngram8_repeated_instance_ratio": 0.0015,
+    "ngram8_repeated_sample": [
+      [
+        "an eye on the soup for a minute",
+        2
+      ],
+      [
+        "arch stands at the entrance to the old",
+        2
+      ],
+      [
+        "contrast the second method uses much less water",
+        2
+      ],
+      [
+        "do not judge a book by its cover",
+        2
+      ],
+      [
+        "heavy rain can cause small rivers to rise",
+        2
+      ],
+      [
+        "is hard to conceive of a city without",
+        2
+      ],
+      [
+        "it is hard to conceive of a city",
+        2
+      ],
+      [
+        "keep an eye on the soup for a",
+        2
+      ],
+      [
+        "shoes were wet after the walk in the",
+        2
+      ],
+      [
+        "stands at the entrance to the old city",
+        2
+      ],
+      [
+        "the chief reason for the delay was the",
+        2
+      ],
+      [
+        "the old mill site is now a quiet",
+        2
+      ],
+      [
+        "we are short of chairs for the evening",
+        2
+      ],
+      [
+        "we sat on the bank and watched the",
+        2
+      ],
+      [
+        "write your name at the top of the",
+        2
+      ]
+    ],
+    "core_grade_mismatch_n": 0,
+    "core_grade_mismatch_sample": [],
+    "g7_high_zipf_watchlist": [
+      {
+        "word": "consequently",
+        "zipf": 4.27
+      },
+      {
+        "word": "unfortunately",
+        "zipf": 4.26
+      },
+      {
+        "word": "considerably",
+        "zipf": 4.24
+      },
+      {
+        "word": "comparatively",
+        "zipf": 4.23
+      },
+      {
+        "word": "deliberately",
+        "zipf": 4.23
+      },
+      {
+        "word": "unconsciously",
+        "zipf": 4.23
+      }
+    ],
+    "g6_low_zipf_watchlist": [
+      {
+        "word": "aerosol",
+        "zipf": 0.59
+      },
+      {
+        "word": "airfield",
+        "zipf": 0.59
+      },
+      {
+        "word": "antigen",
+        "zipf": 0.59
+      },
+      {
+        "word": "aphid",
+        "zipf": 0.59
+      },
+      {
+        "word": "aquifer",
+        "zipf": 0.59
+      },
+      {
+        "word": "artwork",
+        "zipf": 0.59
+      },
+      {
+        "word": "avian",
+        "zipf": 0.59
+      },
+      {
+        "word": "avocado",
+        "zipf": 0.59
+      },
+      {
+        "word": "bagel",
+        "zipf": 0.59
+      },
+      {
+        "word": "bailout",
+        "zipf": 0.59
+      },
+      {
+        "word": "banger",
+        "zipf": 0.59
+      },
+      {
+        "word": "batik",
+        "zipf": 0.59
+      },
+      {
+        "word": "bikini",
+        "zipf": 0.59
+      },
+      {
+        "word": "biomass",
+        "zipf": 0.59
+      },
+      {
+        "word": "biome",
+        "zipf": 0.59
+      },
+      {
+        "word": "bistro",
+        "zipf": 0.59
+      },
+      {
+        "word": "blogger",
+        "zipf": 0.59
+      },
+      {
+        "word": "bollard",
+        "zipf": 0.59
+      },
+      {
+        "word": "burnout",
+        "zipf": 0.59
+      },
+      {
+        "word": "burrito",
+        "zipf": 0.59
+      },
+      {
+        "word": "canola",
+        "zipf": 0.59
+      },
+      {
+        "word": "cashew",
+        "zipf": 0.59
+      },
+      {
+        "word": "catwalk",
+        "zipf": 0.59
+      },
+      {
+        "word": "combo",
+        "zipf": 0.59
+      },
+      {
+        "word": "crofter",
+        "zipf": 0.59
+      },
+      {
+        "word": "cupcake",
+        "zipf": 0.59
+      },
+      {
+        "word": "debunk",
+        "zipf": 0.59
+      },
+      {
+        "word": "dojo",
+        "zipf": 0.59
+      },
+      {
+        "word": "dopamine",
+        "zipf": 0.59
+      },
+      {
+        "word": "downtime",
+        "zipf": 0.59
+      }
+    ],
+    "usage_notes_entries": 2335,
+    "usage_notes_words": 2103,
+    "usage_top2000_coverage": 0.82,
+    "usage_top2000_hits": 1640,
+    "usage_topn_coverage": {
+      "2000": {
+        "hits": 1640,
+        "coverage": 0.82
+      },
+      "3000": {
+        "hits": 1983,
+        "coverage": 0.661
+      },
+      "5000": {
+        "hits": 2081,
+        "coverage": 0.4162
+      }
+    },
+    "topic_rows": 8830,
+    "topic_words_tagged": 8413,
+    "topic_coverage": 0.5341,
+    "passages_n": 63,
+    "passages_with_zh": 63,
+    "passages_by_band": {
+      "G1": 9,
+      "G2": 9,
+      "G3": 9,
+      "G4": 9,
+      "G5": 9,
+      "G6": 9,
+      "G7": 9
+    },
+    "notes": [
+      "n-gram 自检仅检查项目内部重复/模板化，不等同于外部查重或法律意见。",
+      "学段/词性异常清单只作下一轮校准线索，不修改 CGF-1.4/GAI-1.2 冻结模型。",
+      "词频为 CiJie-Original-Frequency-1.4，完全由本项目脚本统计公版+原创语料生成。"
+    ]
+  },
+  "ip_manifest_v166": {
+    "version": "1.66.0",
+    "generated_on": "2026-12-26",
+    "files": 305,
+    "total_bytes": 64936275,
+    "combined_sha256": "ecf0a66c851d9c0d2cb3738bab9c0641689a1fdfb5147ca0383e44880f605688",
+    "scope": "核心数据、源码数据副本、文档与顶层许可/元数据文件；不含 .git、dist、out、缓存与临时文件。",
+    "purpose": "用于作品登记、时间戳/公证或律师尽调时的文件同一性核验；本清单本身不产生法定登记效力。",
+    "not_completed": [
+      "软件著作权登记",
+      "作品自愿登记",
+      "商标注册",
+      "可信时间戳/公证",
+      "律师法律意见书"
+    ]
+  },
+  "honest_boundaries": [
+    "主词库 IPA 100% 覆盖：CMUdict 14,609 + 拼写变体 37 + Misaki 1,055 + 本项目手工校订 52；v1.66 暂不将 IPA 完全自有版权作为阻塞项，clean-room 版仅作敏感性对照。",
+    "G1–G7 原创核心内容 100%（15,753/15,753）；词频前 2,750 覆盖率均 100%。",
+    "义项/短语共 3,216 条（义项 1,412 / 短语 1,804），用法易错层 2,335 条覆盖 2,103 词；高频前 500/1,000/2,000/3,000 词用法覆盖 100.0%/100.0%/82.0%/66.1%，全库摊薄深度仍低，深度资源优先覆盖高频与学术搭配。",
+    "逐条来源台账覆盖核心内容 15,753/15,753；human_review=false，AI 辅助生成必须如实标注。",
+    "缺少外部 AoA 逐词原始表，真实逐词增量效度暂不可计算；报告中的增量诊断来自 AI 模拟教师面板（synthetic=true / human_review=false）。",
+    "四套学段探针同时作为选词锚点来源与回归检查，不是官方课标词表，也不是独立效度金标准；v1.66 另建三套独立留出探针（primary 60 / junior 80 / academic 103，与原探针 0 重叠、used_for_selection=false），结果为 junior_core 65.0%（52/80）、senior_core 98.06%（101/103）、cet4_core/cet6_core 100%、primary_core 100%，属于偏保守的真实短板信号，不能粉饰成 100%。",
+    "11 档预设仍是本项目原创可配置累计档，不是官方课标词表；v1.66 为保护 CJI 单调性与原有锚点测试，未为追求留出数字而调整初中预设。",
+    "AI 模拟审校全部标记 synthetic=true / human_review=false，不能冒充真人研究；v1.66 审校台账覆盖 15,753 核心 + 2,335 用法 + 3,216 义项/短语 + 63 篇短文，但仍是规则审校与 AI 模拟。",
+    "v1.66 中文译文与英文例句均为本项目 AI 原创合成内容（无外部机翻接口接入），仍需真人教师终审与专业法律意见评估；语义金标准扩至 120 条并由两位 AI 模拟评分员独立双评（共识均分 4.992，4 条非满分均如实保留为适龄性/搭配改进线索），仍不是真人双盲信度。",
+    "G2/G3 绝对难度带均值存在轻微倒挂（bootstrap 95% CI 跨 0），中位数递增；本报告不隐藏该限制。",
+    "真实学生数据、真人教师双评、律师意见、软件著作权/商标/DOI 尚未完成；AI 模拟审校与合成效度不能冒充这些外部证据。v1.66 已形成软著、商标、隐私与监护人同意、律师尽调材料草稿，但均未提交或生效。",
+    "AI 辅助生成内容的可版权性需结合实际人工编辑与专业法律意见评估；本项目不宣称绝对零法律风险或“已完全确权”。",
+    "v1.66 话题索引覆盖 53.41%（8,413/15,753 词，8,830 行）；新增精度覆盖规则并修复 badminton/cellist/costal/bonnet 等明确误标，但话题金标准 98 条（72 主话题 / 12 负例 / 14 纠错）均为 AI 模拟教师标注，三项 100% 只代表样本内审计，不是全库精确率估计或真人双人标注。",
+    "v1.66 分级短文扩至 63 篇（G1–G7 每学段 9 篇），全部含原创中文译文与 2 道以上理解题；专有名词单列后词表可识别率 0.9957；每篇 above_grade_words 附中文释义作为预教清单；内部 n-gram 重复占比 0.0015，不等同于外部查重。"
+  ]
+}
