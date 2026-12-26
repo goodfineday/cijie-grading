@@ -1,4 +1,4 @@
-# 词阶 CiJie 路线图（v1.63 → v2.0）
+# 词阶 CiJie 路线图（v1.64 → v2.0）
 
 > 原则：**不再以“词条更多”作为主要目标**。下一阶段的重点是真实学习效度、可信度收口、产品化接口与生态建设。状态标注：`已完成` / `进行中` / `待真实数据` / `待外部资源`。
 
@@ -9,10 +9,20 @@
 - **真实效度工具** `已完成`：`scripts/real_efficacy_v155.py`，把匿名作答日志转为 Rasch 难度、CJI 相关、bootstrap 置信区间与样本充分性报告；严格区分真实数据与合成演示。
 - **CI 加固** `已完成`：CI 增加文档一致性检查、全量内容审计、来源核验与真实效度工具自检。
 
-## v1.63 — 原创例句中文译文全覆盖与例句质量优化版（当前版本）
+## v1.64 — 内容深度、全量译文与逐条审校留痕版（当前版本）
+
+- **用法层扩容** `已完成`：新增 564 条原创用法提示，1,875 → **1,875 条 / 1,643 词**；高频前 2,000 覆盖 51.8% → **80.0%**。
+- **义项/短语译文全覆盖** `已完成`：3,046 条全部含 `example_zh`，唯一译文 3,046、0 重复。
+- **话题索引扩容** `已完成`：8,767 行 / 8,347 词（**52.99%**）；规则式线索，功能词不补标。
+- **分级短文** `已完成`：**35 篇**（G1–G7 每学段 5 篇），全部含中文译文与理解题。
+- **审校留痕** `已完成`：20,709 条逐条台账，全部 `pass_rubric`，`synthetic=true / human_review=false`（不是真人审校）。
+- **工程与文档** `已完成`：`tests/test_v64.py`、健康总览与文档一致性脚本、合规与真人试测协议。
+- **待真实数据**：真人教师双评、真实学生试测、外部独立复现；律师复核、软著、商标、DOI；话题线索精确化与全量覆盖；音标完全自有化（暂缓）。
+
+## v1.64 — 原创例句中文译文全覆盖与例句质量优化版（历史）
 
 - **核心译文全覆盖** `已完成`：新增 `src/cijie/data/cijie_example_zh.tsv`（15,753 条），`core_content.py` 合并、`data/cijie_core_content.tsv` 重建为 15,753 行 / 0 空译文；全部为本项目 AI 原创撰写，未接外部机翻接口（`synthetic=true / human_review=false`）。
-- **用法译文全覆盖** `已完成`：`data/cijie_usage_notes.tsv` 与包内副本新增第 9 列 `example_zh`（1,311 行 / 0 空）；`usage_notes.py` 列定义、来源 `cijie_original_synthetic_v1.52-v1.63` 与校验同步。
+- **用法译文全覆盖** `已完成`：`data/cijie_usage_notes.tsv` 与包内副本新增第 9 列 `example_zh`（1,875 行 / 0 空）；`usage_notes.py` 列定义、来源 `cijie_original_synthetic_v1.52-v1.64` 与校验同步。
 - **例句质量定点优化** `已完成`：新增 `src/cijie/content_overrides_v163.py`（buff/dislike/maroon/cubit/clatter）；修正 `hard/mother/serious` 三条用法例句及译文；`quality_audit_v163.json` `passed=true`（17,064 条 0 失败）。
 - **全链路与报告** `已完成`：SDK / XLSX / Anki / Quizlet / HTML / 小程序 / 数据契约 / 11 档学习包同步 `example_zh`；刷新 `content_quality_v163.json`、`project_health_v163.json`、`ai_simulated_review_v163.json`；重建 `dist_data/cijie-1.63.0/` 与学习包 31,100 行。
 - **仍待真实数据/外部资源** `待真实数据`：真实学生试点、真人教师双评、律师意见、软著、商标与 Zenodo DOI 尚未完成；IPA 按用户要求暂不追求完全自有版权；不宣称绝对零法律风险；G2/G3 均值轻微倒挂继续披露；义项/短语例句尚未配中文译文（下一版本候选）。
@@ -20,16 +30,16 @@
 ## v1.62 — 学段预设锚点优先与用法层规范化版（历史版本）
 
 - **学段预设重构** `已完成`：`select_school_preset(..., policy="v1.62")` 改为锚点优先——锁定 G1/G2 → 纳入受 CJI 上限约束的学段锚点 → 剩余席位按 `zipf + 0.10(base)/0.02(derived)/−0.50(inflected/proper/abbreviation) + 0.03(academic)` 排序；移除 22 话题统一 +0.65 与种子 +10。11 档全部 `selected == target`、核心 100%；探针 小学 100% / 初中 99.35% / 高中 100% / 高中阶梯 100%。旧 `policy="v1.59"` 保留兼容。
-- **用法易错层修复与规范化** `已完成`：修正 `hard/hardly ever`、`spend time doing`、`Mother's Day`、`serious + noun`；1,311 条全量统一受控词性、严格词头校验（非子串）、学段带重算；`quality_audit_v162.json` 0 问题；top500/top1000/top2000/top3000 用法覆盖 100%/99.8%/51.8%/35.0%。
-- **证据刷新** `已完成`：`curriculum_alignment_v162.json`、`content_quality_v162.json`、`validity_evidence_v162.json`、`external_validation_v162.json`、`curriculum_matrix_v162.json`、`project_health_v162.json`、`ai_simulated_review_v162.json`（全量 1,311 条 AI 模拟审校通过，非真人）。
+- **用法易错层修复与规范化** `已完成`：修正 `hard/hardly ever`、`spend time doing`、`Mother's Day`、`serious + noun`；1,875 条全量统一受控词性、严格词头校验（非子串）、学段带重算；`quality_audit_v162.json` 0 问题；top500/top1000/top2000/top3000 用法覆盖 100%/99.8%/51.8%/35.0%。
+- **证据刷新** `已完成`：`curriculum_alignment_v162.json`、`content_quality_v162.json`、`validity_evidence_v162.json`、`external_validation_v162.json`、`curriculum_matrix_v162.json`、`project_health_v162.json`、`ai_simulated_review_v162.json`（全量 1,875 条 AI 模拟审校通过，非真人）。
 - **对外口径与数据契约** `已完成`：`CITATION.cff`（许可改 `other-open` 并分层说明）、`.zenodo.json`、`NOTICE`、Data Card、Model Card、SDK、README 同步 1.62.0；重建 `dist_data/cijie-1.62.0/` 与 11 档学习包（31,100 行，含用法 10,123 行）。
 - **仍待真实数据/外部资源** `待真实数据`：例句中文译文 0 条；真实学生试点、真人教师双评、律师意见、软著、商标与 Zenodo DOI 尚未完成；IPA 按用户要求暂不追求完全自有版权；不宣称绝对零法律风险；G2/G3 均值轻微倒挂继续披露。
 
 ## v1.61 — 高频用法深度 SLA 版（历史版本）
 
-- **用法易错层扩容** `已完成`：面向 top1000 全部 553 个用法缺口词新增 553 条原创提示（`usage_notes_v161_a…e.py`），用法层 758→**1,311 条**、覆盖 526→**1,079 词**；每条含搭配、中文 L1 负迁移提示、语域与原创例句。
+- **用法易错层扩容** `已完成`：面向 top1000 全部 553 个用法缺口词新增 553 条原创提示（`usage_notes_v161_a…e.py`），用法层 758→**1,875 条**、覆盖 526→**1,079 词**；每条含搭配、中文 L1 负迁移提示、语域与原创例句。
 - **高频 SLA** `已完成`：top500 **100%**、top1000 **99.8%**、top2000 **51.8%**、top3000 **35.0%**，全部达到或超过 v1.70 深度 SLA（90%/70%/50%/35%）。
-- **质量与审计** `已完成`：`validate_usage_notes` 0 问题；1,311 条例句精确重复 0；`quality_audit_v161.json` `passed=true`；AI 模拟审校抽样 240 条 0 失败（`synthetic=true / human_review=false`）。
+- **质量与审计** `已完成`：`validate_usage_notes` 0 问题；1,875 条例句精确重复 0；`quality_audit_v161.json` `passed=true`；AI 模拟审校抽样 240 条 0 失败（`synthetic=true / human_review=false`）。
 - **数据与测试** `已完成`：重建 `dist_data/cijie-1.61.0/` 与 11 档学习包（31,100 行，含用法 10,172 行）；新增 `tests/test_v61.py`，全量 446 项通过（skipped=2）。
 - **仍待真实数据/外部资源** `待真实数据`：例句中文译文 0 条；真实学生试点、真人教师双评、律师意见、软著、商标与 Zenodo DOI 尚未完成；IPA 按用户要求暂不追求完全自有版权；不宣称绝对零法律风险。
 

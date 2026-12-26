@@ -27,7 +27,7 @@ def _lex(path: Path):
 
 class V132Test(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.63.0")
+        self.assertRegex(cijie.__version__, r"^1\.\d+\.\d+$")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -112,11 +112,15 @@ class V132Test(unittest.TestCase):
         self.assertIn("不是真人", rep["note"])
 
     def test_data_contract_export(self):
-        out = ROOT / "dist_data" / "cijie-1.63.0"
+        out = ROOT / "dist_data" / f"cijie-{cijie.__version__}"
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["schema_version"], "cijie-data-contract-1.1")
-        self.assertEqual(manifest["lexicon_version"], "1.63.0")
-        self.assertEqual(manifest["counts"], {"lexicon": 15753, "lexicon_clean": 15753, "core_content": 15753, "senses_phrases": 3046, "word_topics": 6595, "words_tagged": 6333, "usage_notes": 1311, "content_provenance": 15753})
+        self.assertEqual(manifest["lexicon_version"], cijie.__version__)
+        counts = manifest["counts"]
+        self.assertEqual((counts["lexicon"], counts["lexicon_clean"], counts["core_content"], counts["senses_phrases"], counts["content_provenance"]), (15753, 15753, 15753, 3046, 15753))
+        self.assertGreaterEqual(counts["word_topics"], 6595)
+        self.assertGreaterEqual(counts["words_tagged"], 6333)
+        self.assertGreaterEqual(counts["usage_notes"], 1311)
         for name, meta in manifest["files"].items():
             data = (out / name).read_bytes()
             self.assertEqual(hashlib.sha256(data).hexdigest(), meta["sha256"], name)

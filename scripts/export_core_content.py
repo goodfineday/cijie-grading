@@ -37,21 +37,21 @@ def main() -> int:
         {
             "type": "sense", "id": e["sense_id"], "text": e["word"], "pos": e["pos"],
             "meaning_zh": e["meaning_zh"], "example_original": e["example_original"],
-            "grade_band": e["grade_band"],
+            "grade_band": e["grade_band"], "example_zh": e.get("example_zh", ""),
         }
         for e in SENSE_ENTRIES
     ] + [
         {
             "type": "phrase", "id": f"phrase.{idx:04d}", "text": e["phrase"], "pos": "phrase",
             "meaning_zh": e["meaning_zh"], "example_original": e["example_original"],
-            "grade_band": e["grade_band"],
+            "grade_band": e["grade_band"], "example_zh": e.get("example_zh", ""),
         }
         for idx, e in enumerate(PHRASE_ENTRIES, start=1)
     ]
     with sp_path.open("w", encoding="utf-8-sig", newline="") as fh:
         writer = csv.DictWriter(
             fh, delimiter="\t",
-            fieldnames=["type", "id", "text", "pos", "meaning_zh", "example_original", "grade_band"],
+            fieldnames=["type", "id", "text", "pos", "meaning_zh", "example_original", "grade_band", "example_zh"],
         )
         writer.writeheader()
         writer.writerows(rows)

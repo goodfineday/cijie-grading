@@ -28,7 +28,7 @@ def _run_cli(argv):
 
 class TestV58Exporters(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.63.0")
+        self.assertRegex(cijie.__version__, r"^1\.\d+\.\d+$")
         for name in (
             "export_learning_pack", "preset_word_list", "EXPORT_SCHEMA",
             "init_learner_state", "apply_responses", "build_daily_plan", "diagnose_state",
@@ -57,7 +57,7 @@ class TestV58Exporters(unittest.TestCase):
             self.assertEqual(set(res["formats"]), set(exporters.DEFAULT_FORMATS))
             manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual(manifest["schema"], "cijie-export-1.0")
-            self.assertEqual(manifest["version"], "1.63.0")
+            self.assertEqual(manifest["version"], cijie.__version__)
             self.assertEqual(manifest["count"], 2)
             self.assertEqual(manifest["generated_at"], "2026-12-25")
             self.assertTrue(manifest["synthetic"])

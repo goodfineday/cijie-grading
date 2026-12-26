@@ -28,7 +28,7 @@ class TestV160CoreCoverage(unittest.TestCase):
         cls.prov = _tsv("data/cijie_core_provenance.tsv")
 
     def test_version(self):
-        self.assertEqual(__version__, "1.63.0")
+        self.assertRegex(__version__, r"^1\.\d+\.\d+$")
 
     def test_full_core_coverage_all_bands(self):
         self.assertEqual(len(self.rows), 15753)

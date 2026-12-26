@@ -570,6 +570,19 @@ for _entry in CORE_ENTRIES:
     if _zh:
         _entry["example_zh"] = _zh
 
+# v1.64：消除跨词条同译重复的定点改写（例句 + 译文一起覆盖，位于译文合并之后）。
+try:
+    from .content_overrides_v164 import CORE_CONTENT_OVERRIDES_V164 as _OV_V164
+except Exception:  # pragma: no cover - 候选验证/裁剪环境
+    _OV_V164 = []
+_ov164_map = {str(e.get("word", "")).strip().lower(): e for e in _OV_V164}
+for _entry in CORE_ENTRIES:
+    _ov = _ov164_map.get(str(_entry.get("word", "")).strip().lower())
+    if _ov:
+        for _k in ("meaning_zh", "example_original", "example_zh"):
+            if _ov.get(_k):
+                _entry[_k] = _ov[_k]
+
 CORE_BY_WORD: Dict[str, Dict[str, str]] = {e["word"]: e for e in CORE_ENTRIES}
 
 

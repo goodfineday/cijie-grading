@@ -1,8 +1,8 @@
-# 词阶 CiJie 来源台账与商业合规说明（v1.63）
+# 词阶 CiJie 来源台账与商业合规说明（v1.64）
 
 > 结论先行：**算法、选词、标注、学段配额、原创释义/例句/短文/对话/听力脚本、义项/短语、用法提示与学段学习包归作者所有，采用可商用的 CiJie Original Content License 1.0；代码为 MIT。商业小程序可以使用。** 但本文件不构成法律意见：CMUdict、Misaki、Wang & Chen (2020) 等第三方成分仍受各自许可约束，未人工复核的自动标注仍是“预标注”，律师复核、软著与商标尚未办理。
 
-## 1. 来源矩阵（v1.63 当前状态）
+## 1. 来源矩阵（v1.64 当前状态）
 
 | 内容 | 位置/字段 | 来源 | 许可/状态 | 商业使用提示 |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@
 | 学段配额 G1–G7 与 11 档学段预设 | `grade_alignment.py` | 本项目原创可配置预设 | `CiJie-Original-Content-1.0` | 是“建议配额/累计预设”，不是官方课标 |
 | 原创核心内容 | `core_content*.py`、`data/cijie_core_content.tsv` | 本项目独立撰写（AI 辅助 + 规则审计） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 15,753 条；G1–G7 全部 100%（v1.60 新增 1,846 条 G7，批次 1.60） |
 | 原创义项/短语 | `senses_*.py`、`phrases_*.py`、`senses_phrases.py`、`data/cijie_senses_phrases.tsv` | 本项目独立撰写 | `CiJie-Original-Content-1.0` | 1,331 义项 + 1,715 短语 = 3,046 条 |
-| 原创用法易错提示 | `usage_notes*.py`、`data/cijie_usage_notes.tsv` | 本项目独立撰写（AI 辅助 + 规则审计；v1.62 全量规范化与源头修正；v1.63 补例句译文） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 1,311 条 / 1,079 词；top500/1000/2000/3000 覆盖 100%/99.8%/51.8%/35.0%；受控词性、词头校验、学段带 ≥ 词头 |
+| 原创用法易错提示 | `usage_notes*.py`、`data/cijie_usage_notes.tsv` | 本项目独立撰写（AI 辅助 + 规则审计；v1.62 全量规范化与源头修正；v1.64 新增 564 条） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 1,311 条 / 1,079 词；top500/1000/2000/3000 覆盖 100%/99.8%/51.8%/35.0%；受控词性、词头校验、学段带 ≥ 词头 |
 | 原创例句中文译文 | `src/cijie/data/cijie_example_zh.tsv`、`usage_notes[].example_zh` | 本项目 AI 原创撰写（未接外部机翻接口；规则审计 + 定点修订） | `CiJie-Original-Content-1.0`；`synthetic=true / human_review=false` | 核心 15,753 + 用法 1,311 = 17,064 条；`quality_audit_v163.json` 0 失败 |
 | 学段学习包 | `dist_data/cijie-*/stage_packs/` | 由上述原创数据按预设派生 | `CiJie-Original-Content-1.0` | 11 档 / 31,100 行；非官方课标词表 |
 | 原创分级短文/对话/听力脚本、词卡/练习纸模板 | `passages.py`、`materials.py`、`reports/v1.17/passages/**` | 本项目独立创作 | `CiJie-Original-Content-1.0` | 不对应任何教材单元/课文 |
@@ -35,7 +35,7 @@
 
 - **许可层面**：原创内容采用可商用许可，作者自用不受限制；第三方成分各自保留许可。
 - **事实层面**：当前 15,753 词中 `auto_assisted_unreviewed` 15,441 词、`curated_overrides_unreviewed` 312 词；`pos` 覆盖 100%，但全部为规则自动生成、未经真人复核（`human_review=false`）；IPA 为词典参考 + 人工校订 + 规则生成。
-- **内容层面**：核心 15,753 条（G1–G7 全覆盖，含 15,753 条原创中文译文）；义项/短语 3,046 条、用法 1,311 条 / 1,079 词（含 1,311 条例句译文），全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
+- **内容层面**：核心 15,753 条（G1–G7 全覆盖，含 15,753 条原创中文译文）；义项/短语 3,046 条、用法 1,875 条 / 1,643 词（含 1,875 条例句译文）、义项/短语 3,046 条（含 3,046 条译文）、分级短文 35 篇（含译文），全库摊薄深度仍低；新增内容多为 AI 辅助撰写并经规则审计，`human_review=false`。
 - **发布层面**：面向用户时保留 `review_status`、`ipa_source` 与“自动辅助/参考分级”说明；儿童内容优先抽审；高 stakes 分班前对低置信 GAI 词复核。
 
 ## 4. 第三方署名文本（可直接放入 About / 版权页）
@@ -146,3 +146,11 @@ python scripts/doc_consistency_v161.py
 - **核心内容 8,313 条**：新增 G6/G7 主题包各 40 条（G6 560/3,431=16.32%、G7 560/5,129=10.92%），总覆盖 52.77%；审计 0 问题。
 - **wordfreq 退出实验**：自有语料 + 本地 6 本公有领域小说（文本未入库）替换 `zipf`，覆盖 69.95%，外部 L2 AoA 0.4678 → 0.3532，判定 `not_adopted`；主词库 `zipf` 未替换。详见 `docs/WORDFREQ_EXIT_PLAN_v1.27.md`。
 - **真人研究分析器**：支持 ≥2 评分者与 Bootstrap 95% CI；3 评分者 × 300 条、45 人 × 200 词模拟演练（非真人）。
+
+
+## v1.64 更新（来源与审校）
+
+- 新增内容均为本项目 AI 辅助原创：用法 564 条（1,875 总）、义项/短语译文 3,046 条、分级短文 17 篇（35 总）及其余中文译文；未接外部机翻接口，未引入新第三方数据源；全部 `synthetic=true / human_review=false`。
+- 审校留痕：`reports/v1.18/content_review_ledger_v164.tsv` 20,709 条，AI 模拟教师按规则逐条判定；不是真人审校。
+- 合规自检：来源矩阵、原创红线、IPA 说明、审校/证据边界与商业化前动作见 `docs/COMPLIANCE_AND_CONTENT_v1.64.md`；真人试测流程见 `docs/HUMAN_PILOT_PROTOCOL_v1.64.md`。
+- 未完成且不得宣称：真人教师双评、真实学生数据、外部独立复现、律师意见、软著、商标、DOI；不宣称绝对零法律风险。

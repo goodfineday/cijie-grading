@@ -17,7 +17,7 @@ from cijie.senses_phrases import PHRASE_ENTRIES, SENSE_ENTRIES
 
 class TestV50(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "1.63.0")
+        self.assertRegex(__version__, r"^1\.\d+\.\d+$")
 
     def test_core_content_15753(self):
         self.assertEqual(len(CORE_ENTRIES), 15753)

@@ -1,8 +1,8 @@
-"""原创分级短文、对话与听力脚本库（CGM-PASSAGES-1.0，v1.16）。
+"""原创分级短文、对话与听力脚本库（CGM-PASSAGES-1.0，v1.16；v1.64 扩充至 G1–G7 35 篇）。
 
 所有文本均为本项目独立创作的虚构场景，不对应任何教材单元、课文、角色或练习；
-话题与词汇难度按 G1–G6 梯度编写，可商用。生成器可输出 Markdown 与清单，
-并统计文本词数、词库覆盖率与平均 CJI，便于教师抽查与量化验收。
+话题与词汇难度按 G1–G7 梯度编写，可商用。v1.64 起每篇附原创中文译文。
+生成器可输出 Markdown 与清单，并统计文本词数、词库覆盖率与平均 CJI，便于教师抽查与量化验收。
 """
 
 from __future__ import annotations
@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence
 
 from .lemmatize import candidate_lemmas
+from .passages_v164 import EXTRA_TEXTS, PASSAGE_ZH
 from .text_profile import load_lexicon_rows
 
 FRAMEWORK = "CGM-PASSAGES-1.0"
@@ -361,6 +362,15 @@ TEXTS: List[Dict[str, Any]] = [
     },
 ]
 
+# v1.64：为原有 18 篇补齐原创中文译文，并扩充至 G1–G7 每学段 5 篇（共 35 篇）
+for _item in TEXTS:
+    if not _item.get("zh"):
+        _item["zh"] = PASSAGE_ZH.get(_item["id"], "")
+for _item in EXTRA_TEXTS:
+    if not _item.get("zh"):
+        _item["zh"] = PASSAGE_ZH.get(_item["id"], "")
+TEXTS.extend(EXTRA_TEXTS)
+
 
 def _word_stats(text: str, lexicon_rows: Sequence[Dict[str, str]]) -> Dict[str, Any]:
     import re
@@ -402,7 +412,7 @@ def build_passages(
         "framework": FRAMEWORK,
         "content_license": CONTENT_LICENSE,
         "originality": "全部短文、对话与听力脚本均为本项目独立创作；不对应任何教材单元、课文或角色。",
-        "grade_note": "G1–G6 是原创文本复杂度梯度（篇幅、句式与话题），不是词级 CJI 的严格等距；词级平均 CJI 仅温和上升，语法复杂度不由 CJI 单独测量。",
+        "grade_note": "G1–G7 是原创文本复杂度梯度（篇幅、句式与话题），不是词级 CJI 的严格等距；词级平均 CJI 仅温和上升，语法复杂度不由 CJI 单独测量。",
         "n_texts": len(selected),
         "items": [],
     }
@@ -422,6 +432,10 @@ def build_passages(
             "",
             item["text"],
             "",
+        ]
+        if item.get("zh"):
+            md += ["## 中文译文（原创辅助译文）", "", item["zh"], ""]
+        md += [
             "## 理解题",
             "",
         ]
@@ -446,7 +460,9 @@ def build_passages(
                 "grade_band": item["grade_band"],
                 "kind": item["kind"],
                 "title": item["title"],
+                "title_zh": item.get("title_zh", ""),
                 "theme": item["theme"],
+                "has_zh": bool(item.get("zh")),
                 "file": str(path.relative_to(out)).replace("\\", "/"),
                 "stats": stats,
             }

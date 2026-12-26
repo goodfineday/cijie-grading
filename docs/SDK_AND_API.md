@@ -1,7 +1,7 @@
-# 词阶 CiJie SDK 与本地 API（v1.63）
+# 词阶 CiJie SDK 与本地 API（v1.64）
 
-> 版本：`1.63.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
-> 这是面向老师、家长与开发者的**最小可用接入层**：把 15,753 词的原创分级词库、11 档学段预设、3,046 条义项/短语、1,311 条用法提示（含例句译文）与匿名作答采集，收敛成少量函数与端点。
+> 版本：`1.64.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
+> 这是面向老师、家长与开发者的**最小可用接入层**：把 15,753 词的原创分级词库、11 档学段预设、3,046 条义项/短语、1,875 条用法提示（含例句译文）、3,046 条义项/短语译文与 35 篇分级短文与匿名作答采集，收敛成少量函数与端点。
 >
 > **边界先行**：CJI 是相对难度排序指标，不是精确测量；11 档预设是原创可配置累计预设，**不是官方课标词表或考试范围**；释义、例句、义项、短语与用法为 AI 辅助原创内容（`synthetic=true / human_review=false`）；v1.63 起 `lookup_word` / `batch_grade` 返回 `example_zh`，XLSX（“例句译文”列）、Anki 背面、Quizlet 释义、打印 HTML 与小程序离线包均附带译文。真实学生效度数据尚未采集。IPA 来自 CMUdict 14,609 词 + 拼写变体 37 词 + Misaki 1,055 词 + 本项目校订 52 词（共 15,753 词、100% 覆盖）；按项目当前决策暂不追求 IPA 完全自有版权，本项目不宣称绝对零法律风险。
 
@@ -259,3 +259,10 @@ curl.exe http://127.0.0.1:8787/v1/responses/summary
 - 规则预检审校队列见 [`docs/CONTENT_REVIEW_QUEUE_v1.56.md`](CONTENT_REVIEW_QUEUE_v1.56.md)，它不修改核心内容，也不等于真人审校。
 - 报告 schema：`cijie-wordlist-report-1.0`、`cijie-text-report-1.0`、`cijie-pilot-kit-1.0`；SDK 字段在 1.x 内保持向后兼容，新增字段只追加不删除。
 - 数据与许可边界见 [`LICENSE-CONTENT.md`](../LICENSE-CONTENT.md)、[`NOTICE`](../NOTICE)、[`docs/DATA_CARD.md`](DATA_CARD.md)、[`docs/MODEL_CARD.md`](MODEL_CARD.md)。
+
+## v1.64 接口同步说明
+
+- 版本 `1.64.0`；`lookup_word` / `batch_grade` 返回字段保持向后兼容，`example_zh` 覆盖核心 15,753 条、用法 1,875 条、义项/短语 3,046 条；`topic_tags` 来自扩容后的 8,767 行话题索引（8,347 词，52.99%）；`passages` 提供 35 篇 G1–G7 分级短文与中文译文。
+- 学段预设策略保持 `policy="v1.59"` / `v1.62` 锚点优先；CGF-1.4 / GAI-1.2 未改。
+- 数据契约路径更新为 `dist_data/cijie-1.64.0/`；下游请读取 manifest 动态计数，不硬编码 1,311 / 6,333 等旧数字。
+- 全部内容 `synthetic=true / human_review=false`，不是真人审校；无真实学生数据。

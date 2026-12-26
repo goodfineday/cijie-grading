@@ -223,8 +223,8 @@ def _word_record(row: Mapping[str, Any], *, include_content: bool = True, max_se
     rec["phrases_n"] = len(phrases)
     rec["usage_notes_n"] = len(usage)
     if include_content:
-        rec["senses"] = [{"pos": s.get("pos"), "meaning_zh": s.get("meaning_zh"), "example_original": s.get("example_original"), "grade_band": s.get("grade_band")} for s in senses[:max_senses]]
-        rec["phrases"] = [{"phrase": p.get("phrase"), "meaning_zh": p.get("meaning_zh"), "example_original": p.get("example_original"), "grade_band": p.get("grade_band")} for p in phrases[:max_phrases]]
+        rec["senses"] = [{"pos": s.get("pos"), "meaning_zh": s.get("meaning_zh"), "example_original": s.get("example_original"), "example_zh": s.get("example_zh", ""), "grade_band": s.get("grade_band")} for s in senses[:max_senses]]
+        rec["phrases"] = [{"phrase": p.get("phrase"), "meaning_zh": p.get("meaning_zh"), "example_original": p.get("example_original"), "example_zh": p.get("example_zh", ""), "grade_band": p.get("grade_band")} for p in phrases[:max_phrases]]
         rec["usage_notes"] = [{"collocation": u.get("collocation"), "collocation_zh": u.get("collocation_zh"), "l1_pitfall_zh": u.get("l1_pitfall_zh"), "register": u.get("register"), "grade_band": u.get("grade_band"), "example_original": u.get("example_original"), "example_zh": u.get("example_zh")} for u in usage[:max_usage]]
     rec["difficulty_notes"] = _difficulty_notes(row, senses, usage)
     return rec

@@ -64,13 +64,13 @@ USAGE_POS_CANONICAL: Dict[str, str] = {
 USAGE_POS_SET = frozenset(USAGE_POS_CANONICAL.values())
 
 USAGE_PROVENANCE: Dict[str, Any] = {
-    "origin": "cijie_original_synthetic_v1.52-v1.63",
+    "origin": "cijie_original_synthetic_v1.52-v1.64",
     "generation_method": "ai_assisted_original_authorship",
     "validation": "rule_based_token_boundary_grade_example_case_pos_audit",
     "synthetic": True,
     "human_review": False,
     "license": "CiJie-Original-Content-1.0",
-    "note": "AI 辅助原创并规则校验，未冒充真人研究；正式商用前建议教师抽检。",
+    "note": "AI 辅助原创并规则校验，v1.64 完成高频用法扩容；未冒充真人研究，正式商用前建议教师抽检。",
 }
 
 _IRREGULAR_FORMS: Dict[str, set[str]] = {
@@ -135,6 +135,23 @@ _IRREGULAR_FORMS: Dict[str, set[str]] = {
     "will": {"would"},
     "can": {"could"},
     "may": {"might"},
+    "shake": {"shook", "shaken"},
+    "shoot": {"shot"},
+    "wake": {"woke", "woken"},
+    "draw": {"drew", "drawn"},
+    "throw": {"threw", "thrown"},
+    "drive": {"drove", "driven"},
+    "catch": {"caught"},
+    "build": {"built"},
+    "strike": {"struck"},
+    "hide": {"hid", "hidden"},
+    "tear": {"tore", "torn"},
+    "seek": {"sought"},
+    "feed": {"fed"},
+    "flee": {"fled"},
+    "kneel": {"knelt"},
+    "deal": {"dealt"},
+    "mean": {"meant"},
 }
 _TOKEN_RE = re.compile(r"[A-Za-z][A-Za-z'\-]*")
 

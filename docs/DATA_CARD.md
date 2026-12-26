@@ -1,4 +1,4 @@
-# 词阶 CiJie Data Card（v1.63）
+# 词阶 CiJie Data Card（v1.64）
 
 > v1.63 在 15,753 词主词库与既有学段/用法层之上完成**原创例句中文译文全量补齐**：15,753 条核心英文例句与 1,311 条用法例句全部配有本项目 AI 原创中文译文（`example_zh`，`synthetic=true / human_review=false`，未接外部机翻接口），并定点修正 `buff/dislike/maroon/cubit/clatter` 与 `hard/mother/serious` 等例句质量问题；SDK、XLSX/Anki/Quizlet/HTML/小程序导出、数据契约与 11 档学习包全部同步 `example_zh`。所有内容仍为 AI 辅助原创并经规则校验，真实学生作答仍未采集。
 
@@ -9,21 +9,21 @@
 | `data/cijie_lexicon.tsv` | 15,753 词 × 60 列 | 主词库：IPA、词性、语域、具象度、词频、CJI、GAI、学段、话题、复核状态 |
 | `data/cijie_core_content.tsv` | 15,753 条 | 原创中文释义 + 英文例句 + 中文译文（G1–G7 全部 100%，0 空译文） |
 | `data/cijie_senses_phrases.tsv` | 3,046 条 | 1,331 义项 + 1,715 短语/固定表达 |
-| `data/cijie_usage_notes.tsv` | 1,311 条 / 1,079 词 | 用法易错提示、中文 L1 负迁移说明、语域、学段与例句中文译文 |
+| `data/cijie_usage_notes.tsv` | 1,875 条 / 1,643 词 | 用法易错提示、中文 L1 负迁移说明、语域、学段与例句中文译文 |
 | `src/cijie/data/cijie_example_zh.tsv` | 15,753 条 | 核心例句原创中文译文（表头 `word\texample_zh`） |
 | `data/cijie_word_topics.tsv` | 6,595 行 / 6,333 词 | 话题多标签索引（40.20%） |
 | `data/cijie_core_provenance.tsv` | 15,753 行 | 核心内容逐条来源台账（100%，新 1,846 条批次 1.60） |
 | `data/cijie_lexicon_clean.tsv` | 15,753 词 | clean-room 对照（无第三方 IPA，不用于学习产品） |
-| `dist_data/cijie-1.63.0/stage_packs/` | 11 档 / 31,100 行 | 学段学习包（JSONL + TSV + manifest；含用法 10,123 行） |
+| `dist_data/cijie-1.64.0/stage_packs/` | 11 档 / 31,100 行 | 学段学习包（JSONL + TSV + manifest；含用法 10,123 行） |
 
 - 词库 UTF-8 TSV，60 列；主词库同时随包分发于 `src/cijie/data/` 与 `src/cijie/` 文本模块。
-- 数据契约：`dist_data/cijie-1.63.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）；`content.example_zh`、`usage_notes[].example_zh` 与学习包扁平表 `example_zh` 列同步新增。
+- 数据契约：`dist_data/cijie-1.64.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）；`content.example_zh`、`usage_notes[].example_zh` 与学习包扁平表 `example_zh` 列同步新增。
 
 ## 2. 来源与收集方式
 
 - **选词**：由项目按通用主题、学术层级与基础学习需求自拟候选并独立整理，未复制教材单元词表、词典、考纲或商业词库。
 - **词频**：`CiJie-Original-Frequency-1.4`，基于 Project Gutenberg 版权到期英文文本（977 本，文本不随库分发）与 65 篇项目原创语料（约 10,700 词）统计；`own_profile` 14,743 + `own_modern_supplement` 1,010。现代补充词采用经验贝叶斯收缩（先验 zipf=2.0、K=10,000），置信度为 medium。
-- **原创内容**：15,753 条核心释义/例句、15,753 条核心例句中文译文、1,311 条用法提示及例句译文、3,046 条义项/短语均为项目独立撰写（AI 辅助起草 + 规则校验 + 历史错误条目定点修复），未复制词典、教材、教辅或题库，未接入外部机翻接口；全部 `human_review=false` 如实标注，无真人审校。
+- **原创内容**：15,753 条核心释义/例句、15,753 条核心例句中文译文、1,875 条用法提示及例句译文、3,046 条义项/短语中文译文、35 篇分级短文及译文、3,046 条义项/短语均为项目独立撰写（AI 辅助起草 + 规则校验 + 历史错误条目定点修复），未复制词典、教材、教辅或题库，未接入外部机翻接口；全部 `human_review=false` 如实标注，无真人审校。
 - **IPA**：CMUdict 14,609 词 + Misaki 1,055 词（Apache-2.0，构建期参考）+ 本项目人工校订 52 词 + CMUdict 拼写变体 37 词（来源标签 `cmudict_spelling_variant`）；无 eSpeak。音标按用户要求暂不追求完全自有版权。
 - **外部效标**：仅使用 Wang & Chen (2020) 聚合统计（CC BY 4.0，n=1,740），不分发原始数据。
 
@@ -77,3 +77,13 @@
 - 数据版本随软件版本发布；数据契约 schema `cijie-data-contract-1.1`。
 - 构建、审计、报告与学习包导出脚本位于 `scripts/`，发布报告位于 `reports/v1.18/`。
 - 问题与修订建议请通过 GitHub Issue 提交；路线图见 `docs/ROADMAP.md`。
+
+## v1.64 数据更新说明（2026-12-26）
+
+- **版本**：1.64.0；`dist_data/cijie-1.64.0/`；学习包 11 档 / 31,100 行，字段随源数据保持兼容。
+- **核心内容**：15,753 条核心释义/原创英文例句，`example_zh` 15,753/15,753 全覆盖（0 空、0 重复）；G1–G7 核心覆盖均 100%。
+- **义项/短语**：3,046 条（义项 1,331 + 短语 1,715），`example_zh` 3,046/3,046 全覆盖、唯一译文 3,046；全部 `synthetic=true / human_review=false`。
+- **用法层**：1,875 条 / 1,643 词，高频前 2,000 词覆盖 80.0%；新增 564 条均通过词头、词性、译文与重复校验。
+- **话题索引**：8,767 行 / 8,347 词（52.99%），使用 `curriculum_topics_v164.py` 的自有中文释义线索；功能词不补标，仍非全量。
+- **分级短文**：35 篇原创短文/对话/听力（G1–G7 每学段 5 篇），全部含中文译文与理解题，词库覆盖率 ≥0.85。
+- **审校留痕**：`reports/v1.18/content_review_ledger_v164.tsv` 20,709 条，全部 `synthetic=true / human_review=false`；**没有真实学生数据、没有真人双评、没有外部效度金标准**；真人试测与律师/软著/商标/DOI 均未完成；不宣称绝对零法律风险。

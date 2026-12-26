@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.64.0] — 2026-12-26
+
+### 内容深度、全量译文与逐条审校留痕
+
+- **用法层扩容**：新增 564 条原创用法易错提示，用法层由 1,311 条 / 1,079 词扩至 **1,875 条 / 1,643 词**；词频前 2,000 词用法覆盖率 51.8% → **80.0%**；`scripts/export_usage_v164.py` 全量校验并同步 `data/cijie_usage_notes.tsv` 与 `src/cijie/data/cijie_usage_notes.tsv`；`usage_notes.py` 补入不规则动词形式与 v1.64 来源说明。
+- **义项/短语译文全覆盖**：`data/cijie_senses_phrases.tsv` 3,046 条（1,331 义项 + 1,715 短语）全部含 `example_zh`，唯一译文 3,046、0 空、0 重复。
+- **话题索引扩容**：新增 `src/cijie/curriculum_topics_v164.py`，在 `scripts/build_topic_index_v140.py` 接入自有释义高精度线索补标；`data/cijie_word_topics.tsv` 重建为 **8,767 行 / 8,347 词（52.99%）**，原 6,595 行 / 6,333 词（40.20%）。
+- **分级短文扩充**：新增 `src/cijie/passages_v164.py`（17 篇新原创短文 + 35 篇中文译文 + 理解题）；`passages.py` 接入后共 **35 篇，G1–G7 每学段 5 篇，全部含中文译文**。
+- **核心去重与定点修订**：`content_overrides_v164.py` 调整 `center` 例句避免跨层重复；核心英文例句与中文译文重复均为 0。
+- **全量审计与留痕**：新增 `scripts/quality_audit_v164.py`（`passed=true`，核心 15,753 + 用法 1,875 + 义项短语 3,046 全量译文检查）、`scripts/content_quality_audit_v164.py`、`scripts/review_trail_v164.py`；生成 `quality_audit_v164.json`、`ai_simulated_review_v164.json`、`content_quality_v164.json`、`content_review_ledger_v164.tsv`（20,709 条，全部 `pass_rubric`，`synthetic=true / human_review=false`）。
+- **工程与文档**：新增 `scripts/project_health_v164.py`、`scripts/doc_consistency_v164.py`、`tests/test_v64.py`；新增 `docs/CONTENT_QUALITY_v1.64.md`、`docs/PROJECT_HEALTH_v1.64.md`、`docs/CONTENT_REVIEW_TRAIL_v1.64.md`、`docs/HUMAN_PILOT_PROTOCOL_v1.64.md`、`docs/COMPLIANCE_AND_CONTENT_v1.64.md`、`docs/UPGRADE_NOTES_v1.64.md` 与 `reports/v1.18/RELEASE_REPORT_v1.64.0.md`；README、Data Card、Model Card、SDK/API、LEXICON、GRADE_ALIGNMENT、PROVENANCE、ROADMAP、NOTICE、CITATION.cff、.zenodo.json 同步至 1.64.0。
+- **诚实边界**：全部内容 `synthetic=true / human_review=false`；没有真实学生数据；真人教师双评、律师复核、软著、商标与 DOI 未完成；IPA 按用户要求暂不追求完全自有版权；11 档为原创可配置预设，不是官方课标词表；不宣称绝对零法律风险。
+
 ## [1.63.0] — 2026-12-26
 
 ### 原创例句中文译文全量补齐 + 例句质量定点优化 + 多端导出同步

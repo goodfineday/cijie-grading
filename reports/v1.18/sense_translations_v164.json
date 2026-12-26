@@ -1,0 +1,16 @@
+{
+  "version": "1.64.0",
+  "rows": 3046,
+  "translated": 3046,
+  "unique_zh": 3046,
+  "duplicate_zh": 0,
+  "errors": [],
+  "error_count": 0,
+  "provenance": {
+    "origin": "cijie_original_ai_assisted_zh_v1.64",
+    "synthetic": true,
+    "human_review": false,
+    "note": "中文译文为本项目基于原创英文例句独立撰写、由 AI 辅助批量产出并经规则校验；非人工逐条审校，不冒充实测真人审校。"
+  },
+  "passed": true
+}

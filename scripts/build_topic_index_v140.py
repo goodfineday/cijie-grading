@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from cijie.curriculum_topics import TOPIC_DEFS, TOPIC_EN, TOPIC_ZH, academic_suffix_topic, topics_for_word  # noqa: E402
+from cijie.curriculum_topics_v164 import supplemental_topics  # noqa: E402
 
 
 def main() -> int:
@@ -30,16 +31,32 @@ def main() -> int:
     with lex_path.open("r", encoding="utf-8-sig", newline="") as fh:
         rows = list(csv.DictReader(fh, delimiter="\t"))
 
+    core_path = ROOT / "data" / "cijie_core_content.tsv"
+    meaning = {}
+    if core_path.exists():
+        with core_path.open("r", encoding="utf-8-sig", newline="") as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                meaning[(row.get("word") or "").strip().lower()] = (row.get("meaning_zh") or "").strip()
+
     out_rows: list[dict[str, str]] = []
     per_word: dict[str, list[str]] = {}
+    method_counts: Counter = Counter()
     for r in rows:
         w = str(r.get("word", "")).strip()
         if not w:
             continue
         ts = topics_for_word(w, family_base=r.get("word_family_id", ""))
         grade = str(r.get("grade_band", r.get("grade", ""))).strip()
+        method = "v1.40_theme"
         if not ts and grade in ("G6", "G7") and academic_suffix_topic(w):
             ts = ["academic_inquiry"]
+            method = "v1.43_academic_suffix"
+        if not ts:
+            sup = supplemental_topics(w, meaning.get(w.lower(), ""), grade, str(r.get("pos", "")))
+            if sup:
+                ts = sup
+                method = "v1.64_meaning_cue"
+        method_counts[method if ts else "untagged"] += 1
         per_word[w.lower()] = ts
         for t in ts:
             out_rows.append({"word": w, "topic": t, "topic_zh": TOPIC_ZH.get(t, ""), "topic_en": TOPIC_EN.get(t, "")})
@@ -66,7 +83,8 @@ def main() -> int:
         "topic_order": [k for k, *_ in TOPIC_DEFS],
         "topic_labels_zh": TOPIC_ZH,
         "topic_counts": dict(sorted(topic_counts.items(), key=lambda kv: (-kv[1], kv[0]))),
-        "note": "18 个原创课程话题为多标签归类，不来自任何教材单元或官方附录；无主题线索的功能词/通用词没有标签。",
+        "tag_method_counts": dict(sorted(method_counts.items())),
+        "note": "18 个原创课程话题为多标签归类，不来自任何教材单元或官方附录；v1.64 起对无主题线索的词按自有中文释义的高精度线索与形态规则补标，功能词/通用词仍可无标签。",
     }
     sp = Path(args.summary)
     if not sp.is_absolute():

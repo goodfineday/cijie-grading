@@ -167,6 +167,28 @@ for _e in PHRASE_V154_ENTRIES:
     PHRASE_ENTRIES.append(_e)
     _phrase_keys.add(_pk)
 
+def _load_sense_zh() -> Dict[str, str]:
+    """v1.64：加载义项/短语示例中文译文（原创译文，AI 辅助，synthetic=true）。"""
+    import csv
+    from pathlib import Path
+
+    path = Path(__file__).with_name("data") / "cijie_senses_phrases_zh.tsv"
+    if not path.exists():
+        return {}
+    out: Dict[str, str] = {}
+    with path.open("r", encoding="utf-8-sig", newline="") as fh:
+        for r in csv.DictReader(fh, delimiter="\t"):
+            if r.get("id") and r.get("example_zh"):
+                out[r["id"]] = r["example_zh"]
+    return out
+
+
+SENSE_EXAMPLE_ZH_V164 = _load_sense_zh()
+for _idx, _e in enumerate(PHRASE_ENTRIES, start=1):
+    _e["example_zh"] = SENSE_EXAMPLE_ZH_V164.get(f"phrase.{_idx:04d}", "")
+for _e in SENSE_ENTRIES:
+    _e["example_zh"] = SENSE_EXAMPLE_ZH_V164.get(_e["sense_id"], "")
+
 SENSE_BY_ID: Dict[str, Dict[str, str]] = {e["sense_id"]: e for e in SENSE_ENTRIES}
 PHRASE_BY_TEXT: Dict[str, Dict[str, str]] = {e["phrase"]: e for e in PHRASE_ENTRIES}
 

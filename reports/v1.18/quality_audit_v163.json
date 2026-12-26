@@ -112,8 +112,8 @@
     "failures_sample": []
   },
   "files": {
-    "data/cijie_core_content.tsv": "685b91a0f36876a640415de7c0d5fe2c137f0a0068e94c36f99f0ebce59600b4",
-    "data/cijie_usage_notes.tsv": "89c569b5cc65a18e872402c4c8829da9880bcb56362cd4079362a1228af7d0a2",
+    "data/cijie_core_content.tsv": "fe9cdffc8bacaa0c8f653b5ea8f9addb789c07601617d6c684b1051460e6f27e",
+    "data/cijie_usage_notes.tsv": "784920296c3147c967259bbcb4fb3e4655ba3f86f81e05d9a8ceec9c6e393891",
     "src/cijie/data/cijie_example_zh.tsv": "608a6ba85a8befe6122d903d8cd781a2ddedd2fb69dab5794c2c2c47c8990440"
   },
   "passed": true

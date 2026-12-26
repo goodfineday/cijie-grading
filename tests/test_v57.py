@@ -54,7 +54,7 @@ def _request(url: str, payload=None, method=None, raw_body=None):
 
 class TestV57SDK(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.63.0")
+        self.assertRegex(cijie.__version__, r"^1\.\d+\.\d+$")
         for name in ("lookup_word", "batch_grade", "analyze_wordlist", "analyze_text", "analyze_real_efficacy"):
             self.assertTrue(hasattr(cijie, name), name)
 
@@ -101,7 +101,7 @@ class TestV57SDK(unittest.TestCase):
 
     def test_analyze_wordlist_demo(self):
         rep = sdk.analyze_wordlist(DEMO_WORDS, target_preset="junior_core", days=7, include_markdown=True)
-        self.assertEqual(rep["version"], "1.63.0")
+        self.assertEqual(rep["version"], cijie.__version__)
         self.assertEqual(rep["summary"]["n_matched"], 30)
         self.assertEqual(rep["summary"]["n_unknown"], 0)
         self.assertEqual(rep["recommended_preset"], "junior_core")
@@ -173,7 +173,7 @@ class TestV57API(unittest.TestCase):
     def test_health_presets_and_word(self):
         code, body, headers = _request(self.base + "/health")
         self.assertEqual(code, 200)
-        self.assertEqual(body["version"], "1.63.0")
+        self.assertEqual(body["version"], cijie.__version__)
         self.assertEqual(body["service"], "cijie-api")
         self.assertEqual(headers.get("Access-Control-Allow-Origin"), "*")
         code, body, _ = _request(self.base + "/v1/presets")
@@ -282,7 +282,7 @@ class TestV57Pilot(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             man = pilot.write_pilot_kit(td, preset="primary_core", participants=6, items=12, seed=7)
             self.assertEqual(man["schema"], "cijie-pilot-kit-1.0")
-            self.assertEqual(man["version"], "1.63.0")
+            self.assertEqual(man["version"], cijie.__version__)
             self.assertFalse(man["contains_real_data"])
             self.assertEqual(man["participants"], 6)
             self.assertEqual(man["items"], 12)
