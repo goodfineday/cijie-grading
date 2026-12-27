@@ -24,8 +24,8 @@ def _rows(path: Path):
 
 class TestV164Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.74.0")
-        self.assertIn('version = "1.74.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.75.0")
+        self.assertIn('version = "1.75.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
 
     def test_core_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -38,20 +38,20 @@ class TestV164Data(unittest.TestCase):
 
     def test_senses_phrases_translations(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 4284)
+        self.assertEqual(len(sp), 4419)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 4284)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1812, "phrase": 2472})
+        self.assertEqual(len({r["example_zh"] for r in sp}), 4419)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1873, "phrase": 2546})
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 3085)
+        self.assertEqual(len(usage), 3115)
         self.assertEqual(len(usage), len(USAGE_NOTES))
-        self.assertEqual(len({r["word"].lower() for r in usage}), 2822)
-        self.assertEqual(len(USAGE_BY_WORD), 2822)
+        self.assertEqual(len({r["word"].lower() for r in usage}), 2852)
+        self.assertEqual(len(USAGE_BY_WORD), 2852)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 3085)
-        self.assertEqual(len({r["example_original"] for r in usage}), 3085)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 3115)
+        self.assertEqual(len({r["example_original"] for r in usage}), 3115)
         self.assertEqual((ROOT / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"),
                          (ROOT / "src" / "cijie" / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"))
         cq = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v164.json").read_text(encoding="utf-8"))

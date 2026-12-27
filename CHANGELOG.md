@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.75.0] — 2026-12-27
+
+### 高中核心深度再补 · 4,419 条义项/短语 · G6/G7 用法 3,115 条 · 双学段教师包与模拟走查 · 23,378 条全层台账
+
+- **高中学段原创扩层**：新增 `src/cijie/senses_phrases_v175.py`、`senses_phrases_v175_a.py`、`senses_phrases_v175_b.py`，覆盖 40 个 G6/G7 高中核心实词（28 个 G6 + 12 个 G7），新增 **61 条义项 + 74 条短语**；义项/短语合计由 4,284 条（1,812 + 2,472）增至 **4,419 条（1,873 + 2,546）**，G6 861 / G7 197，全部配唯一原创中文译文（`duplicate_zh=0`）；origin 标注 `cijie_original_ai_assisted_v1.75`，新增例句与译文精确唯一、跨层不重复，全部 `synthetic=true / human_review=false`。
+- **G6/G7 用法补强**：新增 `sources/v1.75/usage_new_a.txt` **30 条**原创用法（27 个 G6 + 3 个 G7）；用法层由 3,085 条 / 2,822 词增至 **3,115 条 / 2,852 词**，分学段 G1 251 / G2 414 / G3 1,057 / G4 402 / G5 465 / G6 389 / G7 137；词频前 2,000 / 3,000 / 5,000 覆盖 **95.95% / 83.47% / 55.08%**。
+- **学段深度提升**：`grade_depth_profile_v175.json` 11 档画像刷新；`junior_core` 义项 **52.44%** / 短语 **60.28%** / 用法 100.0% / 话题 54.56%，缺口队列降至 **1,070 词**、三层完整 **730 词（40.56%；缺用法 0 / 缺义项 856 / 缺短语 715）**；`senior_basic` 用法 85.83% / 义项 38.90% / 短语 43.53%，`senior_selective` 用法 84.74% / 义项 37.94% / 短语 42.48%，`senior_core` 用法 78.23% / 义项 34.40% / 短语 38.60%；`junior_basic` 义项 55.50% / 短语 63.50%；不使用 holdout 选词。
+- **双学段教师包与端到端走查**：`teacher_pack_review_v175.py` 生成 `out/v175/teacher_demo_junior/`（`junior_core` 40 词）与 `out/v175/teacher_demo_senior/`（v1.75 高中 40 词）两个演示包，各 7 文件（含自包含 A4 `print_pack.html`）+ ZIP，**22/22** 自动检查通过，AI 模拟教师可用性综合 **4.583/5**（`real_classroom_trial=false`）；新增 `teacher_workflow_walkthrough_v175.py` 以 4 个 AI 模拟 persona 走查双学段教师包、40/40 词 SDK 检索与 2 条 CAT 流程（各 18 题），全部 `synthetic=true / human_review=false`。
+- **全层来源与审计**：`full_content_provenance_v175.tsv/.json` **23,378 行**（核心 15,753 + 用法 3,115 + 义项短语 4,419 + 短文 91），未归因 0；`quality_audit_v175.json` 通过（核心 15,753 / 用法 3,115 / 义项短语 4,419 全部缺译文 0、重复英文例句 0、重复译文 0、校验失败 0）；逐条 AI 模拟审校台账 **23,378 条**全部 `pass_rubric`；500 条分层 AI 模拟双评均分 **4.984**、below4=0、精确一致率 0.988、PABAK 1.0（`synthetic=true / human_review=false`，不是真人）；复核优先队列 high 0 / medium 403 / low 733（导出 300）。
+- **效度边界**：独立留出 `junior_core` 仍为 **65.0%（52/80）**、`senior_core` 98.06%、`primary_core` / `cet4_core` / `cet6_core` 100%，保持 `used_for_selection=false`；CAT 模拟（600×120，平均 18.185 题，RMSE 0.3457）与学习增益模拟（240 人，增益差 4.2978、d=0.8104、保持差 2.7716）保持 `calibration_gate.eligible=false`；5 位 AI 模拟专家面板综合 4.0/5（`research_prototype_pre_pilot`）；仍无真实学生数据、真人教师双评、伦理批准/监护人同意、律师意见、软著/商标/时间戳/DOI；11 档预设不是官方课标；IPA 按用户决定暂不作完全自有版权阻塞项；不宣称绝对零法律风险。
+- **产品与数据同步**：学段学习包 31,100 行同步更新（含义项 10,839 行、含短语 12,475 行、含用法 23,128 行）；数据契约 `senses_phrases=4,419`、`usage_notes=3,115`；`dist_data/cijie-1.75.0/` 重建。
+- **工程、文档与构建**：更新 `scripts/*_v175.py`、`docs/*_v1.75.md` 与法务材料、README、NOTICE（三处字节一致）、CITATION.cff、.zenodo.json、pyproject.toml；新增 `tests/test_v75.py`；全量重建 `ALL STEPS PASSED`。
+
 ## [1.74.0] — 2026-12-27
 
 ### 高中学段深度补齐 · 4,284 条义项/短语 · 跨预设多学段缺口队列 · 23,213 条全层台账 · 教师包与模拟证据同步

@@ -1,0 +1,75 @@
+"""v1.75 高中学段原创义项与短语增强 A 组（G6 核心实词 20 个）。
+
+全部英文例句与中文译文均为本项目原创、AI 辅助撰写并规则校验；
+provenance 统一 synthetic=true / human_review=false，不冒充真人审校。
+"""
+
+SENSE_RAW = [
+    ("conversation", "conversation.v175.1", "noun", "交谈；谈话", "A short conversation with the librarian helped me find the right book.", "G6", "和图书管理员的一次简短交谈帮我找到了合适的书。"),
+    ("difference", "difference.v175.1", "noun", "差别；差异", "The main difference between the two plans is their cost.", "G6", "这两个计划的主要差别在于成本。"),
+    ("importance", "importance.v175.1", "noun", "重要性；重要意义", "The report explains the importance of protecting drinking water.", "G6", "这份报告说明了保护饮用水的重要性。"),
+    ("comfortable", "comfortable.v175.1", "adj", "舒适的；舒服的", "A comfortable seat and good light make reading easier.", "G6", "舒适的座位和良好的光线让阅读更轻松。"),
+    ("comfortable", "comfortable.v175.2", "adj", "自在的；不紧张的", "After a few minutes, the new student felt comfortable speaking in class.", "G6", "几分钟后，这位新生在课堂上发言就感到自在了。"),
+    ("permission", "permission.v175.1", "noun", "许可；准许", "We need written permission before taking photos inside the museum.", "G6", "在博物馆内拍照前，我们需要获得书面许可。"),
+    ("everywhere", "everywhere.v175.1", "adv", "到处；处处", "Tiny wildflowers appeared everywhere after the spring rain.", "G6", "春雨过后，到处都冒出了小野花。"),
+    ("thoroughly", "thoroughly.v175.1", "adv", "彻底地；完全地", "The volunteers cleaned the river bank thoroughly before the festival.", "G6", "节日前志愿者们彻底清理了河岸。"),
+    ("thoroughly", "thoroughly.v175.2", "adv", "非常；十分", "We thoroughly enjoyed the evening concert by the lake.", "G6", "我们非常喜欢湖边的那场晚间音乐会。"),
+    ("delightful", "delightful.v175.1", "adj", "令人愉快的；可爱的", "The garden path led us to a delightful little tea house.", "G6", "花园的小路把我们带到一间令人愉快的小茶馆。"),
+    ("acquaintance", "acquaintance.v175.1", "noun", "相识的人；熟人", "A business acquaintance introduced me to the local history club.", "G6", "一位业务上认识的朋友把我介绍给了当地的历史俱乐部。"),
+    ("acquaintance", "acquaintance.v175.2", "noun", "认识；了解", "My acquaintance with the city began during a summer volunteer programme.", "G6", "我对这座城市的了解始于一次暑期志愿活动。"),
+    ("disappointment", "disappointment.v175.1", "noun", "失望；沮丧", "She tried to hide her disappointment when the trip was postponed.", "G6", "旅行被推迟时，她努力掩饰自己的失望。"),
+    ("disappointment", "disappointment.v175.2", "noun", "令人失望的人或事", "The rainy weather was a disappointment for the visiting team.", "G6", "阴雨天气让来访的队伍感到很失望。"),
+    ("department", "department.v175.1", "noun", "部门；处；科", "Please send your question to the customer service department.", "G6", "请把您的问题发送给客户服务部门。"),
+    ("department", "department.v175.2", "noun", "（大学的）系", "The history department will hold a public lecture on Friday.", "G6", "历史系将于周五举办一场公开讲座。"),
+    ("distribution", "distribution.v175.1", "noun", "分配；分发", "The fair distribution of books gave every village school a library corner.", "G6", "图书的公平分配让每所乡村学校都有了一个图书角。"),
+    ("distribution", "distribution.v175.2", "noun", "分布；分布状态", "The map shows the distribution of forests across the region.", "G6", "这张地图显示了该地区森林的分布情况。"),
+    ("experienced", "experienced.v175.1", "adj", "有经验的；熟练的", "An experienced guide warned us about the sudden change in weather.", "G6", "一位经验丰富的向导提醒我们天气会突然变化。"),
+    ("accordingly", "accordingly.v175.1", "adv", "因此；相应地", "The final score was lower than expected, and the team adjusted its plan accordingly.", "G6", "最终得分低于预期，团队因此相应调整了计划。"),
+    ("educational", "educational.v175.1", "adj", "教育的；教育方面的", "The city library offers free educational programmes for teenagers.", "G6", "市图书馆为青少年提供免费的教育项目。"),
+    ("educational", "educational.v175.2", "adj", "有教育意义的", "Visiting the old waterworks was an educational experience for the whole class.", "G6", "参观老水厂对全班来说是一次有教育意义的经历。"),
+    ("additional", "additional.v175.1", "adj", "额外的；附加的", "Students who need additional help may join the afternoon study group.", "G6", "需要额外帮助的学生可以参加下午的学习小组。"),
+    ("intellectual", "intellectual.v175.1", "adj", "智力的；脑力的", "Solving the puzzle required patience and intellectual effort.", "G6", "解开这个谜题需要耐心和脑力付出。"),
+    ("intellectual", "intellectual.v175.2", "adj", "有学识的；知识分子的", "The salon became a meeting place for intellectual young writers.", "G6", "这个沙龙成了有学识的年轻作家聚会的场所。"),
+    ("settlement", "settlement.v175.1", "noun", "解决；和解", "After weeks of talks, the two sides finally reached a peaceful settlement.", "G6", "经过数周会谈，双方终于达成了和平解决方案。"),
+    ("settlement", "settlement.v175.2", "noun", "定居点；小村落", "Archaeologists found remains of an ancient settlement near the river.", "G6", "考古学家在河边发现了一处古代定居点的遗迹。"),
+]
+
+PHRASE_RAW = [
+    ("gain experience", "获得经验", "Volunteering at the shelter helped me gain experience in teamwork.", "G6", "在收容所做志愿者帮助我积累了团队合作经验。", "experience"),
+    ("work experience", "工作经历", "A short period of work experience can help students choose a career.", "G6", "一段短期的工作经历能帮助学生选择职业。", "experience"),
+    ("join a conversation", "加入交谈", "It is polite to listen first before you join a conversation.", "G6", "加入交谈前先倾听是有礼貌的表现。", "conversation"),
+    ("positive influence", "积极影响", "A patient coach can have a positive influence on young players.", "G6", "有耐心的教练能对年轻队员产生积极影响。", "influence"),
+    ("have an influence on", "对……有影响", "Parents' reading habits have an influence on their children.", "G6", "父母的阅读习惯会对孩子产生影响。", "influence"),
+    ("of great importance", "非常重要", "Clean rivers are of great importance to every nearby village.", "G6", "清洁的河流对附近每个村庄都非常重要。", "importance"),
+    ("feel comfortable", "感到自在；感到舒适", "New students soon feel comfortable in the school reading room.", "G6", "新同学很快就在学校阅览室里感到自在了。", "comfortable"),
+    ("ask for permission", "请求许可", "Visitors should ask for permission before entering the research area.", "G6", "参观者进入研究区域前应请求许可。", "permission"),
+    ("everywhere else", "其他所有地方", "The streets were quiet here, but everywhere else was crowded.", "G6", "这里的街道很安静，但其他所有地方都很拥挤。", "everywhere"),
+    ("almost everywhere", "几乎到处", "Paper cups can be found almost everywhere during the sports meeting.", "G6", "运动会期间几乎到处都能看到纸杯。", "everywhere"),
+    ("check thoroughly", "彻底检查", "The teacher asked us to check thoroughly for spelling mistakes.", "G6", "老师要求我们彻底检查拼写错误。", "thoroughly"),
+    ("thoroughly enjoy", "非常喜欢", "The younger children thoroughly enjoy the story about the lost kite.", "G6", "小孩子们非常喜欢那个关于遗失风筝的故事。", "thoroughly"),
+    ("delightful surprise", "令人愉快的惊喜", "The small gift from her pen friend was a delightful surprise.", "G6", "笔友寄来的小礼物是一个令人愉快的惊喜。", "delightful"),
+    ("delightful experience", "愉快的经历", "Travelling by slow train through the hills was a delightful experience.", "G6", "乘慢车穿过山丘是一段愉快的经历。", "delightful"),
+    ("make the acquaintance of", "结识；认识", "During the book fair, I managed to make the acquaintance of a young illustrator.", "G6", "在书展上，我结识了一位年轻的插画家。", "acquaintance"),
+    ("a casual acquaintance", "泛泛之交；熟人", "He is not a close friend but a casual acquaintance from the chess club.", "G6", "他不是密友，只是国际象棋俱乐部的一位熟人。", "acquaintance"),
+    ("to our disappointment", "令我们失望的是", "To our disappointment, the outdoor film night was cancelled.", "G6", "令我们失望的是，露天电影之夜取消了。", "disappointment"),
+    ("bitter disappointment", "极大的失望", "The lost final match brought bitter disappointment to the whole team.", "G6", "输掉决赛给全队带来了极大的失望。", "disappointment"),
+    ("department store", "百货商店", "The old department store on the corner has been turned into a bookstore.", "G6", "街角那家老百货商店已改造成书店。", "department"),
+    ("sales department", "销售部", "She sent her feedback to the sales department by email.", "G6", "她通过电子邮件把反馈发给了销售部。", "department"),
+    ("fair distribution", "公平分配", "The fair distribution of resources remains a key question for the town.", "G6", "资源的公平分配仍是这个镇的关键问题。", "distribution"),
+    ("distribution of", "……的分布；……的分配", "Students drew a chart to show the distribution of rainfall in summer.", "G6", "学生们画了一张图表来展示夏季降雨的分布。", "distribution"),
+    ("experienced teacher", "经验丰富的教师", "An experienced teacher knows when to slow down and repeat a key point.", "G6", "经验丰富的教师知道何时放慢速度并重复重点。", "experienced"),
+    ("highly experienced", "非常有经验的", "The rescue team is highly experienced in mountain safety.", "G6", "这支救援队在山区安全方面非常有经验。", "experienced"),
+    ("act accordingly", "相应行事", "Read the safety rules carefully and act accordingly.", "G6", "仔细阅读安全规则并相应行事。", "accordingly"),
+    ("adjust accordingly", "相应调整", "The plan changed, so our schedule must adjust accordingly.", "G6", "计划变了，因此我们的日程表必须相应调整。", "accordingly"),
+    ("educational value", "教育价值", "The documentary has great educational value for students of geography.", "G6", "这部纪录片对学习地理的学生具有很大的教育价值。", "educational"),
+    ("educational programme", "教育项目", "The museum runs an educational programme on traditional crafts.", "G6", "博物馆开设了一个关于传统手工艺的教育项目。", "educational"),
+    ("additional information", "额外信息；补充信息", "Please visit the school website for additional information about the trip.", "G6", "请访问学校网站获取此次出行的补充信息。", "additional"),
+    ("additional cost", "额外费用", "The workshop is free, and no additional cost is required for materials.", "G6", "工作坊免费，材料不需要额外费用。", "additional"),
+    ("intellectual property", "知识产权", "The young designer learned how to protect her intellectual property.", "G6", "这位年轻设计师学会了如何保护自己的知识产权。", "intellectual"),
+    ("intellectual ability", "智力；思维能力", "Reading widely can strengthen a student's intellectual ability.", "G6", "广泛阅读能增强学生的思维能力。", "intellectual"),
+    ("reach a settlement", "达成和解；达成协议", "The neighbours hope to reach a settlement about the shared garden.", "G6", "邻居们希望就共享花园达成和解。", "settlement"),
+    ("ancient settlement", "古代定居点", "The museum displays tools from an ancient settlement beside the lake.", "G6", "博物馆展出了湖边一处古代定居点的工具。", "settlement"),
+]
+
+SENSE_V175_A = SENSE_RAW
+PHRASE_V175_A = PHRASE_RAW

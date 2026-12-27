@@ -32,24 +32,24 @@ def _rows(path: Path):
 
 class TestV171Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.74.0")
-        self.assertIn('version = "1.74.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.74.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.75.0")
+        self.assertIn('version = "1.75.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.75.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.74.0")
+        self.assertEqual(zen["version"], "1.75.0")
         self.assertEqual(zen["publication_date"], "2026-12-27")
         self.assertTrue(hasattr(cijie, "TEACHER_PACK_SCHEMA"))
         self.assertTrue(callable(cijie.export_teacher_pack))
 
     def test_usage_v171(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 3085)
-        self.assertEqual(len({r["word"].lower() for r in usage}), 2822)
+        self.assertEqual(len(usage), 3115)
+        self.assertEqual(len({r["word"].lower() for r in usage}), 2852)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 3085)
-        self.assertEqual(len({r["example_original"] for r in usage}), 3085)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 3115)
+        self.assertEqual(len({r["example_original"] for r in usage}), 3115)
         self.assertEqual(dict(Counter(r["grade_band"] for r in usage)),
-                         {"G1": 251, "G2": 414, "G3": 1057, "G4": 402, "G5": 465, "G6": 362, "G7": 134})
+                         {"G1": 251, "G2": 414, "G3": 1057, "G4": 402, "G5": 465, "G6": 389, "G7": 137})
         self.assertEqual((ROOT / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"),
                          (ROOT / "src" / "cijie" / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"))
         for fn, want in (("usage_new_01.txt", 56), ("usage_new_02.txt", 56), ("usage_new_03.txt", 56),
@@ -61,10 +61,10 @@ class TestV171Data(unittest.TestCase):
 
     def test_senses_phrases_v171_and_lookup(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 4284)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1812, "phrase": 2472})
+        self.assertEqual(len(sp), 4419)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1873, "phrase": 2546})
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 4284)
+        self.assertEqual(len({r["example_zh"] for r in sp}), 4419)
         # 大写短语查找修复：字典键统一小写，phrase_for_text 可命中
         self.assertTrue(all(k == k.lower() for k in PHRASE_BY_TEXT))
         hit = phrase_for_text("on Saturday morning")
@@ -247,9 +247,9 @@ class TestV171Reports(unittest.TestCase):
         self.assertEqual(len(ip["combined_sha256"]), 64)
 
     def test_doc_consistency(self):
-        script = ROOT / "scripts" / "doc_consistency_v174.py"
+        script = ROOT / "scripts" / "doc_consistency_v175.py"
         self.assertTrue(script.exists())
-        spec = importlib.util.spec_from_file_location("doc_consistency_v174_t", script)
+        spec = importlib.util.spec_from_file_location("doc_consistency_v175_t", script)
         mod = importlib.util.module_from_spec(spec)
         assert spec and spec.loader
         spec.loader.exec_module(mod)
