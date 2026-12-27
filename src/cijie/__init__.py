@@ -18,9 +18,10 @@ v1.74 面向高中学段深度与学生证据链继续扩层：围绕 senior_cor
 v1.75 面向高中学段深度与双学段教师闭环继续扩层：从 senior_core 跨预设缺口队列精选 40 个 G6/G7 核心学术与多义实词（28 个 G6 + 12 个 G7），新增 61 条原创义项与 74 条原创搭配短语（义项/短语层达 4,419 条：1,873 义项 + 2,546 短语，全部含唯一中文译文且例句/译文跨层不重复）；新增 30 条 G6/G7 原创用法易错提示（用法层达 3,115 条 / 2,852 词）；junior_core 义项覆盖 52.44%、短语覆盖 60.28%、缺口词降至 1,070（三层完整 730 词，40.56%），senior_basic/senior_core 义项覆盖提升至 38.90%/34.40%、短语覆盖提升至 43.53%/38.60%、用法覆盖提升至 85.83%/78.23%；全内容层来源/审校台账扩至 23,378 条（15,753 核心 + 3,115 用法 + 4,419 义项短语 + 91 短文）；教师产品包升级为初中 junior_core 与高中 senior_core 双学段 40 词演示评审（各 7 文件 + manifest + ZIP，含 A4 自包含可打印讲义），并新增 AI 模拟教师/学生端到端走查；全部新增内容为原创/AI 辅助并经规则校验，仍标 synthetic=true / human_review=false；真实学生数据、真人教师双评、伦理审批、软著/商标/律师意见/DOI 仍未完成，不宣称绝对零法律风险。
 v1.76 从“数量覆盖”转向“学段真实性 + 外证优先 + 证据分级”：面向真实初/高中学段（G4/G5）40 个高频教学实词新增 49 条原创义项与 68 条原创短语（义项/短语层达 4,535 条：1,921 义项 + 2,614 短语），新增 30 条 G4/G5 原创用法（用法层达 3,145 条 / 2,852 词）；新增教学有效目标口径（功能词/屈折词形不强制义项短语）、G1–G7 原始学段带深度画像、G4/G5 学段缺口队列、证据分级 evidence_level 与生成溯源清单、学习者画像与测评蓝图；全量模拟审校扩展至 800 条（20% 双评），仍全部标记 synthetic=true / human_review=false，无真实学生数据，不宣称绝对零法律风险。
 v1.77 面向“科学分级 + 真实学段 + 可审计外证”收口：新增三层教学目标（depth/usage/recognition）与期望深度/充分度、6 词可审计词性覆盖层、11 档与 G1–G7 深度画像、优先缺口队列（depth 33,938 / usage 1,180）、多维内容 lint（blockers=0）、91 篇短文可解码性审计、23,524 行逐条复核状态与真人教师证据工具包（240 主评 + 24 锚题 + 40 对难度比较，0 条真人数据）；内容总量保持 15,753 / 3,145 / 4,535 / 91；全部 AI 辅助内容仍 synthetic=true / human_review=false，无真实学生数据，不宣称绝对零法律风险。
+v1.78 从“内容基础设施”迈出学习闭环第一步：新增小升初英语衔接 300 词学习包（名词 140 / 动词 90 / 形容词 70；全部具备核心释义、原创例句与中文译文、用法提示与双题型检索；242 词同时具备义项与短语，58 词具备其中一层）、12 题 3 分钟启发式定级、28 天透明间隔计划、单文件离线学习应用（dist/cijie-learning-loop-v1.78.html，无外链/无第三方脚本/无内嵌音频）、6 篇 G3/G4 可解码性 ≥95% 分级阅读、本地匿名周报与 JSON 导出、300 行原创录音脚本（0 个随包音频）、真人空白试点工具包（A/B 各 20 题、前后测无词重叠）与诚实标注的 12 人合成流程走查；学习闭环仍为 AI 辅助原创、待真人复核与真实试点，未宣称学习效果；v1.78 不修改词库总量（15,753 / 3,145 / 4,535 / 91）与分层数据。
 """
 
-__version__ = "1.77.0"
+__version__ = "1.78.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -32,6 +33,25 @@ from .teacher_pack import TEACHER_PACK_SCHEMA, export_teacher_pack
 from .evidence import CURRENT_EVIDENCE_LEVEL, evidence_profile
 from .review_status import item_review_status, review_status_summary
 from .teaching_tiers_v177 import classify_teaching_tier, depth_adequacy, depth_demand  # noqa: E402
+from .learning_loop_v178 import (  # noqa: E402
+    DIAGNOSTIC_SCHEMA,
+    LAUNCH_PACK_SCHEMA,
+    LAUNCH_PLAN_SCHEMA,
+    LEARNING_LOOP_SCHEMA,
+    PLAN_REVIEW_OFFSETS,
+    build_depth_a_rows,
+    build_diagnostic_items,
+    build_launch_cards,
+    build_launch_pack,
+    build_launch_plan,
+    build_learner_summary,
+    markdown_pilot_form,
+    pack_stats,
+    render_pilot_form_items,
+    score_diagnostic,
+    select_launch_words,
+    select_reading_passages,
+)
 from .review import (
     DIAGNOSIS_SCHEMA,
     PLAN_SCHEMA,
@@ -141,6 +161,23 @@ __all__ = [
     "save_learner_state",
     "load_response_rows",
     "validate_learner_id",
+    "LEARNING_LOOP_SCHEMA",
+    "LAUNCH_PACK_SCHEMA",
+    "LAUNCH_PLAN_SCHEMA",
+    "DIAGNOSTIC_SCHEMA",
+    "PLAN_REVIEW_OFFSETS",
+    "select_launch_words",
+    "build_launch_cards",
+    "build_diagnostic_items",
+    "score_diagnostic",
+    "build_launch_plan",
+    "build_launch_pack",
+    "pack_stats",
+    "build_depth_a_rows",
+    "select_reading_passages",
+    "render_pilot_form_items",
+    "markdown_pilot_form",
+    "build_learner_summary",
 ]
 
 

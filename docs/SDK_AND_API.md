@@ -1,5 +1,7 @@
 # 词阶 CiJie SDK 与本地 API（v1.75）
 
+> **v1.78 更新（2026-12-27）**：版本 `1.78.0`；顶层 API 新增学习闭环模块 `learning_loop_v178`（`select_launch_words` / `build_launch_cards` / `build_diagnostic_items` / `score_diagnostic` / `build_launch_plan` / `build_launch_pack` / `build_learner_summary` 等）；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.78.md`。
+
 > **v1.77 更新（2026-12-27）**：版本 `1.77.0`；`lookup_word` 新增 `content_review_status` 与 `content_human_reviewed` 字段；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.77.md`。
 
 

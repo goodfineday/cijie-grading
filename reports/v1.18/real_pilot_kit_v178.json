@@ -1,0 +1,26 @@
+{
+  "version": "1.78.0",
+  "kind": "real_pilot_kit_blank",
+  "status": "awaiting_human_data",
+  "real_human_data": false,
+  "synthetic": true,
+  "human_review": false,
+  "form_a_items": 20,
+  "form_b_items": 20,
+  "form_word_overlap": [],
+  "form_a_bands": [
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+  ],
+  "form_b_bands": [
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "kit_markdown": "docs/REAL_PILOT_KIT_v1.78.md",
+  "kit_html": "dist/cijie-v1.78-real-pilot-kit.html",
+  "kit_html_bytes": 18115,
+  "note": "空白真人试点工具包；不包含任何真实师生数据；只能用于可行性预试点，不能证明学习效果。"
+}

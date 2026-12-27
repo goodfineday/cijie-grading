@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.77.0
+version: 1.78.0
 date-released: "2026-12-27"
 license: other-open
 authors:
@@ -20,20 +20,27 @@ abstract: >-
   Chinese learner grade-alignment layer (GAI-1.2): a 15,753-word graded lexicon
   with 100% standard American IPA coverage, 15,753 original core gloss/example
   entries with original Chinese translations (G1-G7 core coverage 100%),
-  4,153 senses/phrases with unique Chinese translations (1,761 senses + 2,392
-  phrases), 3,085 usage notes covering 2,822 words (top-2000/3000/5000 coverage
-  95.90%/82.90%/54.56%), 91 graded passages (13 per band G1-G7) with Chinese
+  4,535 senses/phrases with unique Chinese translations (1,921 senses + 2,614
+  phrases), 3,145 usage notes covering 2,852 words (top-2000/3000/5000 coverage
+  95.95%/83.47%/55.08%), 91 graded passages (13 per band G1-G7) with Chinese
   translations and comprehension questions, 263 above-grade pre-teaching rows,
   9,314 topic-index rows over 8,848 words (56.17%), and 11 school-stage learning
   packs (31,100 rows). It uses an original frequency profile
   (CiJie-Original-Frequency-1.4) computed from public-domain Project Gutenberg
   texts and 65 original CiJie corpus texts; no wordfreq or third-party frequency
-  table is used. Version 1.73 adds 99 original senses and 170 original phrases
-  covering 85 high-frequency junior_core words; junior_core coverage is usage
-  100.0% / senses 51.22% / phrases 58.28% / topics 54.56%, leaving 1,102 of
-  1,800 words with at least one gap (698 complete, 38.78%; 878 missing senses,
-  751 missing phrases). A 23,082-row full-layer provenance/review ledger records
-  every item as synthetic=true / human_review=false. Version 1.73 also exposes
+  table is used. Version 1.78 adds a working minimal English-learning loop for
+  the primary-to-junior transition: a 300-word depth-A sample (140 nouns, 90
+  verbs, 70 adjectives; all 300 with gloss, original example, Chinese
+  translation, usage note and two retrieval item types; 242/300 with both a
+  sense and a phrase), a 12-item heuristic placement check, a transparent
+  28-day spaced plan, six decodable G3/G4 passages (>=95% coverage), a
+  single-file offline HTML app (no network, no third-party scripts/fonts/media,
+  zero bundled audio), a 300-row original recording script, and a blank
+  human-pilot kit (two 20-item forms with zero word overlap,
+  awaiting_human_data). A 23,524-row full-layer provenance/review ledger records
+  every item as synthetic=true / human_review=false; a 12-profile synthetic
+  walkthrough is a software stress test, not evidence of learning effects.
+  Version 1.73 exposes
   an interactive CAT prototype through CLI (`cijie cat start/answer/status`) and
   local HTTP API (`/v1/cat/session`, `/v1/cat/answer`); its parameters are
   CJI-mapped simulation values (synthetic_parameters=true, real_evidence=false),

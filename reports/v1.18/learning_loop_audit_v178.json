@@ -1,0 +1,124 @@
+{
+  "version": "1.78.0",
+  "kind": "learning_loop_offline_audit",
+  "synthetic": true,
+  "human_review": false,
+  "passed": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "pack_counts",
+      "ok": true,
+      "detail": "cards=300 diag=12 passages=6"
+    },
+    {
+      "name": "unique_words",
+      "ok": true,
+      "detail": "unique card words"
+    },
+    {
+      "name": "pos_balance",
+      "ok": true,
+      "detail": "{'adj': 70, 'noun': 140, 'verb': 90}"
+    },
+    {
+      "name": "core_fields_100pct",
+      "ok": true,
+      "detail": "every card has zh/ex/ex_zh/ipa/usage"
+    },
+    {
+      "name": "depth_basic_100pct",
+      "ok": true,
+      "detail": "every card has >=1 sense/phrase and both quizzes"
+    },
+    {
+      "name": "depth_both_reported",
+      "ok": true,
+      "detail": "basic=300 both=242"
+    },
+    {
+      "name": "quiz_options_valid",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "diagnostic_valid",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "diagnostic_balanced",
+      "ok": true,
+      "detail": "['G2', 'G3', 'G4']"
+    },
+    {
+      "name": "passages_decodable",
+      "ok": true,
+      "detail": "n=6 bands=['G3', 'G4']"
+    },
+    {
+      "name": "html_exists_and_size",
+      "ok": true,
+      "detail": "bytes=496809"
+    },
+    {
+      "name": "html_offline_no_external_urls",
+      "ok": true,
+      "detail": "urls=[] placeholder=False"
+    },
+    {
+      "name": "html_no_external_resources",
+      "ok": true,
+      "detail": "refs=[]"
+    },
+    {
+      "name": "html_has_honesty_markers",
+      "ok": true,
+      "detail": "honesty markers present"
+    },
+    {
+      "name": "embedded_json_matches",
+      "ok": true,
+      "detail": "HTML embedded JSON matches build pack"
+    },
+    {
+      "name": "javascript_syntax_node_check",
+      "ok": true,
+      "detail": "node --check ok"
+    },
+    {
+      "name": "audio_script_only_no_bundled_audio",
+      "ok": true,
+      "detail": "audio_script_rows=300 bundled_mp3=0"
+    }
+  ],
+  "html_bytes": 496809,
+  "html_sha256": "ee27af897b73b38af26674c0eefb09284b7eb724922b54e2ca506ca0969fc9de",
+  "stats": {
+    "card_count": 300,
+    "diagnostic_count": 12,
+    "passage_count": 6,
+    "by_band": {
+      "G1": 115,
+      "G2": 80,
+      "G3": 101,
+      "G4": 4
+    },
+    "by_pos": {
+      "adj": 70,
+      "noun": 140,
+      "verb": 90
+    },
+    "with_sense": 272,
+    "with_phrase": 270,
+    "with_usage": 300,
+    "with_cloze_quiz": 300,
+    "depth_basic_complete": 300,
+    "depth_basic_complete_pct": 100.0,
+    "depth_both_complete": 242,
+    "depth_both_complete_pct": 80.67,
+    "synthetic": true,
+    "human_review": false
+  },
+  "note": "审计覆盖数据契约、组卷完整性、离线无外链与 JS 语法；不代表真人教学效度验证。"
+}

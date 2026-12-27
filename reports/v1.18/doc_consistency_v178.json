@@ -1,0 +1,187 @@
+{
+  "version": "1.78.0",
+  "ok": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "version_is_1_78_0",
+      "ok": true,
+      "detail": "package version=1.78.0"
+    },
+    {
+      "name": "version_in_pyproject.toml",
+      "ok": true,
+      "detail": "pyproject.toml"
+    },
+    {
+      "name": "version_in_CITATION.cff",
+      "ok": true,
+      "detail": "CITATION.cff"
+    },
+    {
+      "name": "version_in_.zenodo.json",
+      "ok": true,
+      "detail": ".zenodo.json"
+    },
+    {
+      "name": "pyproject_description_v178",
+      "ok": true,
+      "detail": "description has v1.78"
+    },
+    {
+      "name": "pyproject_package_data_templates",
+      "ok": true,
+      "detail": "templates package data"
+    },
+    {
+      "name": "readme_v178_current_block",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "readme_no_overclaims",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/UPGRADE_NOTES_v1.78.md",
+      "ok": true,
+      "detail": "ok (8274 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/LEARNING_LOOP_v1.78.md",
+      "ok": true,
+      "detail": "ok (3881 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/DEPTH_A_300_v1.78.md",
+      "ok": true,
+      "detail": "ok (3321 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/EVIDENCE_STATUS_v1.78.md",
+      "ok": true,
+      "detail": "ok (2165 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/REAL_PILOT_KIT_v1.78.md",
+      "ok": true,
+      "detail": "ok (6757 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/AI_SIMULATED_WALKTHROUGH_v1.78.md",
+      "ok": true,
+      "detail": "ok (1459 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/PROJECT_HEALTH_v1.78.md",
+      "ok": true,
+      "detail": "ok (2602 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/MODEL_CARD.md",
+      "ok": true,
+      "detail": "ok (13829 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/DATA_CARD.md",
+      "ok": true,
+      "detail": "ok (16065 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/ROADMAP.md",
+      "ok": true,
+      "detail": "ok (16745 chars)"
+    },
+    {
+      "name": "doc_tokens_CHANGELOG.md",
+      "ok": true,
+      "detail": "ok (147880 chars)"
+    },
+    {
+      "name": "doc_tokens_NOTICE",
+      "ok": true,
+      "detail": "ok (6239 chars)"
+    },
+    {
+      "name": "evidence_profile_guardrails",
+      "ok": true,
+      "detail": "level=synthetic_ai_assisted gate=False"
+    },
+    {
+      "name": "build_v178_stats",
+      "ok": true,
+      "detail": "{\"card_count\": 300, \"with_sense\": 272, \"with_phrase\": 270, \"depth_basic_complete\": 300, \"depth_both_complete\": 242}"
+    },
+    {
+      "name": "depth_tsv_300",
+      "ok": true,
+      "detail": "rows=300"
+    },
+    {
+      "name": "launch_pack_300",
+      "ok": true,
+      "detail": "cards=300"
+    },
+    {
+      "name": "app_file_matches_build",
+      "ok": true,
+      "detail": "bytes=496809 sha=ee27af897b73"
+    },
+    {
+      "name": "learning_loop_audit_v178",
+      "ok": true,
+      "detail": "passed=True checks=17 issues=[]"
+    },
+    {
+      "name": "pilot_kit_blank",
+      "ok": true,
+      "detail": "status=awaiting_human_data A=20 B=20"
+    },
+    {
+      "name": "walkthrough_synthetic_only",
+      "ok": true,
+      "detail": "profiles=12 interactions=8865"
+    },
+    {
+      "name": "audio_script_only_zero_audio",
+      "ok": true,
+      "detail": "rows=300 audio_files=0"
+    },
+    {
+      "name": "project_health_v178",
+      "ok": true,
+      "detail": "version=1.78.0"
+    },
+    {
+      "name": "MODEL_CARD.md_v175_frozen",
+      "ok": true,
+      "detail": "v1.75 frozen block"
+    },
+    {
+      "name": "DATA_CARD.md_v175_frozen",
+      "ok": true,
+      "detail": "v1.75 frozen block"
+    },
+    {
+      "name": "notice_src_copy_synced",
+      "ok": true,
+      "detail": "bytes=10829"
+    },
+    {
+      "name": "dist_data_1_78_manifest",
+      "ok": true,
+      "detail": "lexicon_version=1.78.0"
+    },
+    {
+      "name": "dist_data_stage_packs",
+      "ok": true,
+      "detail": "version=1.78.0 rows=31100"
+    },
+    {
+      "name": "dist_data_notice_synced",
+      "ok": true,
+      "detail": "bytes=10829"
+    }
+  ]
+}

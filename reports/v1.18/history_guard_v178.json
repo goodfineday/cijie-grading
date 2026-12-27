@@ -1,0 +1,41 @@
+{
+  "version": "1.78.0",
+  "ok": true,
+  "checks": [
+    {
+      "name": "MODEL_CARD.md_v175_block_restored",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v175_block_not_overwritten",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v178_current",
+      "ok": true,
+      "detail": "v1.78 block present"
+    },
+    {
+      "name": "DATA_CARD.md_v175_block_restored",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v175_block_not_overwritten",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v178_current",
+      "ok": true,
+      "detail": "v1.78 block present"
+    },
+    {
+      "name": "readme_single_current",
+      "ok": true,
+      "detail": "current_blocks=1"
+    }
+  ]
+}

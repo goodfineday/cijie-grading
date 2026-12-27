@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.78.0] — 2026-12-27
+
+### 学习闭环 MVP · 300 词深度样板 · 离线单文件应用 · 空白真人试点工具包
+
+- **学习闭环引擎**：新增 `src/cijie/learning_loop_v178.py`（300 词学习包、12 题启发式定级、28 天透明间隔计划、词义/完形检索题、周报摘要、试点试卷生成、阅读篇目筛选）并导出到 `cijie` 顶层 API。
+- **小升初衔接 300 词 A 级深度样板**：从 `junior_core` 教学 depth 实词中按 140 名词 / 90 动词 / 70 形容词配额选词，103 个仅用于选词的编辑排除项过滤疑似屈折/同形与文学旧式词（不改动词库）；300/300 具备核心释义、原创例句、中文译文、用法提示与双题型检索；300/300 至少具备义项或短语之一；242/300（80.67%）义项与短语双层都有，0 词两层都缺。
+- **离线学习应用**：新增模板 `src/cijie/templates/learning_loop_v178.html` 与 `scripts/build_learning_app_v178.py`，生成 `dist/cijie-learning-loop-v1.78.html`（无外链、无第三方脚本/字体/图片/音频、无登录）；包含定级测、词卡、检索检测、28 天计划、G3/G4 可解码阅读、周报、JSON 导入导出与打印；学习记录仅存本机 localStorage。
+- **可解码阅读与音频边界**：应用只选 v1.77 审计 ≥95% 的 6 篇 G3/G4 短文；新增 `reports/v1.18/audio_recording_script_v178.tsv` 300 行原创录音脚本，0 个随包音频；本地朗读仅调用设备系统语音。
+- **真人证据工具包（空白）**：新增 `scripts/build_real_pilot_kit_v178.py`，生成 `docs/REAL_PILOT_KIT_v1.78.md`、`dist/cijie-v1.78-real-pilot-kit.html` 与 `reports/v1.18/real_pilot_kit_v178.json`；A/B 各 20 题且单词零重叠，含教师说明、监护人同意/学生同意、4 周记录表与评分表，状态 `awaiting_human_data`。
+- **合成流程走查（非效果证据）**：新增 `scripts/ai_sim_walkthrough_v178.py`，12 个虚构画像走完定级→28 天计划→周报；起点 G1 1 / G2 7 / G3 4，8,865 次模拟交互，0 空白天；结果明确标注软件压力测试，不是学习效果证据。
+- **质量审计与测试**：新增 `audit_learning_loop_v178.py`（17 项检查）、`smoke_app_logic_v178.py`（Node 桩 DOM 冒烟完成第 1–2 天学习队列）、`tests/test_v78.py`、重建入口 `scripts/rebuild_v178.py` 与 `scripts/doc_consistency_v178.py`。
+
 ## [1.77.0] — 2026-12-27
 
 ### 科学分级深化 · 三层教学目标 · 词性覆盖层 · 缺口队列 · 内容 lint · 短文可解码性 · 真人证据工具包 · 逐条复核状态

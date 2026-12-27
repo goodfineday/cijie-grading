@@ -1,0 +1,598 @@
+{
+  "version": "1.78.0",
+  "schema": "cijie-ai-simulated-walkthrough-1.0",
+  "kind": "ai_simulated_software_walkthrough_NOT_LEARNING_EFFICACY",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "calibrated": false,
+  "diagnostic_schema": "cijie-diagnostic-1.0",
+  "profiles": 12,
+  "start_band_distribution": {
+    "G1": 1,
+    "G2": 7,
+    "G3": 4
+  },
+  "total_simulated_interactions": 8865,
+  "aggregate_simulated_accuracy_pct": 63.0,
+  "empty_plan_days_total": 0,
+  "disclaimer": "本报告由确定性脚本生成的 12 个合成学习者画像构成，仅用于软件流程压力测试与发现排程/渲染问题；不是真人研究，不是学习效果证据，不能用于宣传提分或效度结论。",
+  "profiles_detail": [
+    {
+      "synthetic_id": "sim_junior_basic_1",
+      "synthetic_label": "小升初基础 A",
+      "latent_ability_parameter_synthetic": 0.34,
+      "diagnostic": {
+        "score": 0,
+        "total": 12,
+        "percent": 0.0,
+        "level_key": "foundation",
+        "level_label": "基础起步",
+        "start_band": "G1"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 224,
+        "new_total": 224,
+        "review_events": 696,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 920,
+        "correct": 508,
+        "accuracy_pct": 55.2,
+        "words_touched": 224,
+        "words_with_strength_ge_0_6": 43,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 83
+          },
+          "W2": {
+            "attempts": 224,
+            "correct": 131
+          },
+          "W3": {
+            "attempts": 280,
+            "correct": 147
+          },
+          "W4": {
+            "attempts": 280,
+            "correct": 147
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_junior_basic_2",
+      "synthetic_label": "小升初基础 B",
+      "latent_ability_parameter_synthetic": 0.4,
+      "diagnostic": {
+        "score": 5,
+        "total": 12,
+        "percent": 41.7,
+        "level_key": "bridge",
+        "level_label": "稳步衔接",
+        "start_band": "G2"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 185,
+        "new_total": 185,
+        "review_events": 650,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 835,
+        "correct": 448,
+        "accuracy_pct": 53.7,
+        "words_touched": 185,
+        "words_with_strength_ge_0_6": 44,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 78
+          },
+          "W2": {
+            "attempts": 224,
+            "correct": 108
+          },
+          "W3": {
+            "attempts": 280,
+            "correct": 162
+          },
+          "W4": {
+            "attempts": 195,
+            "correct": 100
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_junior_basic_3",
+      "synthetic_label": "小升初基础 C",
+      "latent_ability_parameter_synthetic": 0.44,
+      "diagnostic": {
+        "score": 8,
+        "total": 12,
+        "percent": 66.7,
+        "level_key": "bridge",
+        "level_label": "稳步衔接",
+        "start_band": "G2"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 185,
+        "new_total": 185,
+        "review_events": 650,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 835,
+        "correct": 478,
+        "accuracy_pct": 57.2,
+        "words_touched": 185,
+        "words_with_strength_ge_0_6": 48,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 77
+          },
+          "W2": {
+            "attempts": 224,
+            "correct": 146
+          },
+          "W3": {
+            "attempts": 280,
+            "correct": 158
+          },
+          "W4": {
+            "attempts": 195,
+            "correct": 97
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_junior_basic_4",
+      "synthetic_label": "小升初基础 D",
+      "latent_ability_parameter_synthetic": 0.48,
+      "diagnostic": {
+        "score": 5,
+        "total": 12,
+        "percent": 41.7,
+        "level_key": "bridge",
+        "level_label": "稳步衔接",
+        "start_band": "G2"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 185,
+        "new_total": 185,
+        "review_events": 650,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 835,
+        "correct": 472,
+        "accuracy_pct": 56.5,
+        "words_touched": 185,
+        "words_with_strength_ge_0_6": 49,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 73
+          },
+          "W2": {
+            "attempts": 224,
+            "correct": 132
+          },
+          "W3": {
+            "attempts": 280,
+            "correct": 163
+          },
+          "W4": {
+            "attempts": 195,
+            "correct": 104
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_junior_mid_1",
+      "synthetic_label": "小升初中等 A",
+      "latent_ability_parameter_synthetic": 0.54,
+      "diagnostic": {
+        "score": 8,
+        "total": 12,
+        "percent": 66.7,
+        "level_key": "bridge",
+        "level_label": "稳步衔接",
+        "start_band": "G2"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 185,
+        "new_total": 185,
+        "review_events": 650,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 835,
+        "correct": 497,
+        "accuracy_pct": 59.5,
+        "words_touched": 185,
+        "words_with_strength_ge_0_6": 59,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 74
+          },
+          "W2": {
+            "attempts": 224,
+            "correct": 132
+          },
+          "W3": {
+            "attempts": 280,
+            "correct": 171
+          },
+          "W4": {
+            "attempts": 195,
+            "correct": 120
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_junior_mid_2",
+      "synthetic_label": "小升初中等 B",
+      "latent_ability_parameter_synthetic": 0.58,
+      "diagnostic": {
+        "score": 6,
+        "total": 12,
+        "percent": 50.0,
+        "level_key": "bridge",
+        "level_label": "稳步衔接",
+        "start_band": "G2"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 185,
+        "new_total": 185,
+        "review_events": 650,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 835,
+        "correct": 541,
+        "accuracy_pct": 64.8,
+        "words_touched": 185,
+        "words_with_strength_ge_0_6": 63,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 96
+          },
+          "W2": {
+            "attempts": 224,
+            "correct": 143
+          },
+          "W3": {
+            "attempts": 280,
+            "correct": 184
+          },
+          "W4": {
+            "attempts": 195,
+            "correct": 118
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_junior_mid_3",
+      "synthetic_label": "小升初中等 C",
+      "latent_ability_parameter_synthetic": 0.62,
+      "diagnostic": {
+        "score": 8,
+        "total": 12,
+        "percent": 66.7,
+        "level_key": "bridge",
+        "level_label": "稳步衔接",
+        "start_band": "G2"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 185,
+        "new_total": 185,
+        "review_events": 650,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 835,
+        "correct": 557,
+        "accuracy_pct": 66.7,
+        "words_touched": 185,
+        "words_with_strength_ge_0_6": 73,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 92
+          },
+          "W2": {
+            "attempts": 224,
+            "correct": 150
+          },
+          "W3": {
+            "attempts": 280,
+            "correct": 185
+          },
+          "W4": {
+            "attempts": 195,
+            "correct": 130
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_junior_mid_4",
+      "synthetic_label": "小升初中等 D",
+      "latent_ability_parameter_synthetic": 0.66,
+      "diagnostic": {
+        "score": 9,
+        "total": 12,
+        "percent": 75.0,
+        "level_key": "accelerate",
+        "level_label": "加速提升",
+        "start_band": "G3"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 105,
+        "new_total": 105,
+        "review_events": 420,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 525,
+        "correct": 319,
+        "accuracy_pct": 60.8,
+        "words_touched": 105,
+        "words_with_strength_ge_0_6": 39,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 89
+          },
+          "W2": {
+            "attempts": 217,
+            "correct": 119
+          },
+          "W3": {
+            "attempts": 123,
+            "correct": 83
+          },
+          "W4": {
+            "attempts": 49,
+            "correct": 28
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_grade7_1",
+      "synthetic_label": "初一提升 A",
+      "latent_ability_parameter_synthetic": 0.7,
+      "diagnostic": {
+        "score": 8,
+        "total": 12,
+        "percent": 66.7,
+        "level_key": "bridge",
+        "level_label": "稳步衔接",
+        "start_band": "G2"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 185,
+        "new_total": 185,
+        "review_events": 650,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 835,
+        "correct": 621,
+        "accuracy_pct": 74.4,
+        "words_touched": 185,
+        "words_with_strength_ge_0_6": 102,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 106
+          },
+          "W2": {
+            "attempts": 224,
+            "correct": 160
+          },
+          "W3": {
+            "attempts": 280,
+            "correct": 212
+          },
+          "W4": {
+            "attempts": 195,
+            "correct": 143
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_grade7_2",
+      "synthetic_label": "初一提升 B",
+      "latent_ability_parameter_synthetic": 0.74,
+      "diagnostic": {
+        "score": 9,
+        "total": 12,
+        "percent": 75.0,
+        "level_key": "accelerate",
+        "level_label": "加速提升",
+        "start_band": "G3"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 105,
+        "new_total": 105,
+        "review_events": 420,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 525,
+        "correct": 362,
+        "accuracy_pct": 69.0,
+        "words_touched": 105,
+        "words_with_strength_ge_0_6": 56,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 96
+          },
+          "W2": {
+            "attempts": 217,
+            "correct": 157
+          },
+          "W3": {
+            "attempts": 123,
+            "correct": 78
+          },
+          "W4": {
+            "attempts": 49,
+            "correct": 31
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_grade7_3",
+      "synthetic_label": "初一提升 C",
+      "latent_ability_parameter_synthetic": 0.78,
+      "diagnostic": {
+        "score": 10,
+        "total": 12,
+        "percent": 83.3,
+        "level_key": "accelerate",
+        "level_label": "加速提升",
+        "start_band": "G3"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 105,
+        "new_total": 105,
+        "review_events": 420,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 525,
+        "correct": 384,
+        "accuracy_pct": 73.1,
+        "words_touched": 105,
+        "words_with_strength_ge_0_6": 62,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 97
+          },
+          "W2": {
+            "attempts": 217,
+            "correct": 154
+          },
+          "W3": {
+            "attempts": 123,
+            "correct": 98
+          },
+          "W4": {
+            "attempts": 49,
+            "correct": 35
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "synthetic_id": "sim_grade7_4",
+      "synthetic_label": "初一提升 D",
+      "latent_ability_parameter_synthetic": 0.82,
+      "diagnostic": {
+        "score": 10,
+        "total": 12,
+        "percent": 83.3,
+        "level_key": "accelerate",
+        "level_label": "加速提升",
+        "start_band": "G3"
+      },
+      "plan": {
+        "days": 28,
+        "daily_new": 8,
+        "pool_total": 105,
+        "new_total": 105,
+        "review_events": 420,
+        "empty_days": 0
+      },
+      "simulated": {
+        "interactions": 525,
+        "correct": 400,
+        "accuracy_pct": 76.2,
+        "words_touched": 105,
+        "words_with_strength_ge_0_6": 67,
+        "by_week": {
+          "W1": {
+            "attempts": 136,
+            "correct": 107
+          },
+          "W2": {
+            "attempts": 217,
+            "correct": 163
+          },
+          "W3": {
+            "attempts": 123,
+            "correct": 93
+          },
+          "W4": {
+            "attempts": 49,
+            "correct": 37
+          }
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    }
+  ]
+}
