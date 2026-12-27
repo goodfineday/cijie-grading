@@ -1,0 +1,124 @@
+{
+  "version": "1.76.0",
+  "date": "2026-12-27",
+  "artifact": "v1.76 original content additions (G4/G5 40 teaching words)",
+  "authorship": "AI-assisted original authoring in this repository's workflow; no third-party text copied",
+  "generator": "AI assistant + deterministic Python validation scripts",
+  "base_model_version": "not recorded in repository; no claim of determinism or reproducibility of exact wording from a fixed model version",
+  "synthetic": true,
+  "human_review": false,
+  "origins": {
+    "senses_phrases": "cijie_original_ai_assisted_v1.76",
+    "usage": "cijie_original_ai_assisted_v1.76"
+  },
+  "counts": {
+    "sense_entries_added": 49,
+    "phrase_entries_added": 68,
+    "usage_entries_added": 30,
+    "distinct_words": 40
+  },
+  "word_lists": [
+    "advantage",
+    "anxious",
+    "anyway",
+    "anywhere",
+    "attention",
+    "beginning",
+    "character",
+    "closely",
+    "consider",
+    "delicate",
+    "determined",
+    "difficult",
+    "difficulty",
+    "direction",
+    "directly",
+    "explain",
+    "gently",
+    "instance",
+    "interested",
+    "knowledge",
+    "material",
+    "ordinary",
+    "otherwise",
+    "patience",
+    "possibly",
+    "presence",
+    "president",
+    "probably",
+    "satisfied",
+    "section",
+    "silence",
+    "somehow",
+    "somewhat",
+    "straight",
+    "struggle",
+    "surprised",
+    "terrible",
+    "therefore",
+    "thinking",
+    "together"
+  ],
+  "validation": {
+    "scripts": [
+      "scripts/export_senses_phrases_v167.py",
+      "scripts/export_usage_v171.py",
+      "scripts/quality_audit_v176.py",
+      "scripts/doc_consistency_v176.py"
+    ],
+    "rules": "phrase verbatim in example, unique example/translation, length ratio, sentence length, no duplicate cross-layer examples; see quality_audit_v176.json"
+  },
+  "limitations": [
+    "No human teacher review yet",
+    "No real student data",
+    "No claim of zero legal risk",
+    "AI-authored materials copyrightability is a legal question requiring qualified counsel"
+  ],
+  "files": [
+    {
+      "path": "src/cijie/senses_phrases_v176_a.py",
+      "sha256": "2adbad068aa5d17a39dfb846306f71890fb84d7140097e3815c21637246e0254",
+      "bytes": 11666
+    },
+    {
+      "path": "src/cijie/senses_phrases_v176_b.py",
+      "sha256": "54de8145a2355ca02705e74d7601bf8b1230a9a2080f59b47d9de8ba207ec35e",
+      "bytes": 11325
+    },
+    {
+      "path": "src/cijie/senses_phrases_v176.py",
+      "sha256": "b9ecd9020446317aa6100ecfe9bc84f7eda0732f696d45639370803ad4cd0ab9",
+      "bytes": 1311
+    },
+    {
+      "path": "sources/v1.76/usage_new_a.txt",
+      "sha256": "0277282b99d661d6a3ffd1a357935392117b0d1ae49493c867705d07e8d35966",
+      "bytes": 8376
+    },
+    {
+      "path": "src/cijie/teaching_targets.py",
+      "sha256": "683a2debeb6f4cd9952207fc2c938cc2c53efc707fee50886cbe02d4d93eaf9f",
+      "bytes": 2354
+    },
+    {
+      "path": "src/cijie/evidence.py",
+      "sha256": "e6b03e2d89dacd5fc2b14c2080c9fd2c2751627119362024232f5911ef03899e",
+      "bytes": 3195
+    },
+    {
+      "path": "scripts/grade_depth_profile_v176.py",
+      "sha256": "d8397d62b9f4d696bd9928513aee10970931b9790fe3394e24d2f4f6d079232f",
+      "bytes": 12052
+    },
+    {
+      "path": "scripts/junior_gap_queue_v176.py",
+      "sha256": "f20edf0d89c9a3fdf02a6a0ab3c9391624dcc928d515897ff38e6f8000231842",
+      "bytes": 7917
+    },
+    {
+      "path": "scripts/doc_consistency_v176.py",
+      "sha256": "6a93648fe3ddd7676a462b890b3932447b229ff6320f095bccd9afb074266232",
+      "bytes": 24557
+    }
+  ]
+}

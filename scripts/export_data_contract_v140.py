@@ -15,6 +15,7 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 from cijie import __version__ as LEXICON_VERSION
+from cijie.evidence import evidence_profile
 from cijie.grade_alignment import gai_level_posterior
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -183,12 +184,16 @@ def main() -> None:
     if notice_src.exists():
         shutil.copy2(notice_src, out_dir / "NOTICE")
 
+    evidence = evidence_profile()
+    evidence_path = out_dir / "evidence_profile.json"
+    evidence_path.write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     manifest = {
         "schema_version": SCHEMA_VERSION,
         "lexicon_version": LEXICON_VERSION,
         "algorithm_version": "CGF-1.4",
         "grade_framework": "GAI-1.2",
         "generated_for": "CiJie mini-program / material pipeline data contract",
+        "evidence_profile": evidence,
         "counts": {
             "lexicon": len(lex),
             "lexicon_clean": len(clean_lex),
@@ -211,7 +216,7 @@ def main() -> None:
     }
     manifest["files"] = {
         p.name: {"bytes": p.stat().st_size, "sha256": sha256_file(p)}
-        for p in (lex_path, clean_path, core_path, sp_path, topics_path, usage_path, provenance_path, schema_path)
+        for p in (lex_path, clean_path, core_path, sp_path, topics_path, usage_path, provenance_path, schema_path, evidence_path)
     }
     stage_dir = out_dir / "stage_packs"
     if stage_dir.exists():

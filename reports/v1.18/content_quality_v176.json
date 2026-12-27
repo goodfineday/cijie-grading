@@ -1,0 +1,228 @@
+{
+  "version": "1.76.0",
+  "kind": "deterministic_structural_quality_dashboard",
+  "synthetic": false,
+  "note": "本报告是确定性统计指标，不是真人语义审校；synthetic=false 表示指标由真实数据计算，不表示有人工评审。",
+  "usage_coverage": {
+    "top2000": {
+      "words": 2000,
+      "covered": 1919,
+      "coverage_pct": 95.95,
+      "content_words": 1798,
+      "content_covered": 1721,
+      "content_coverage_pct": 95.72
+    },
+    "top3000": {
+      "words": 3000,
+      "covered": 2504,
+      "coverage_pct": 83.47,
+      "content_words": 2783,
+      "content_covered": 2294,
+      "content_coverage_pct": 82.43
+    },
+    "top5000": {
+      "words": 5000,
+      "covered": 2754,
+      "coverage_pct": 55.08,
+      "content_words": 4774,
+      "content_covered": 2536,
+      "content_coverage_pct": 53.12
+    }
+  },
+  "layers": {
+    "core": {
+      "rows": 15753,
+      "unique_examples": 15753,
+      "unique_zh": 15753,
+      "sentence_words_mean": 7.68,
+      "sentence_words_median": 8,
+      "sentence_words_p95": 11.0,
+      "translation_ratio_mean": 1.707,
+      "translation_ratio_p05": 1.1429,
+      "translation_ratio_p95": 2.3333,
+      "translation_ratio_outliers": 525,
+      "top_opening_trigrams": [
+        [
+          "she wore a",
+          25
+        ],
+        [
+          "the story is",
+          24
+        ],
+        [
+          "the museum displays",
+          21
+        ],
+        [
+          "the school will",
+          19
+        ],
+        [
+          "he gave a",
+          18
+        ],
+        [
+          "the story follows",
+          18
+        ],
+        [
+          "the shop sells",
+          17
+        ],
+        [
+          "he used a",
+          15
+        ]
+      ],
+      "template_opening_share_gt5": 0.0604,
+      "repeated_exact_examples": 0
+    },
+    "usage": {
+      "rows": 3145,
+      "unique_examples": 3145,
+      "unique_zh": 3145,
+      "sentence_words_mean": 8.51,
+      "sentence_words_median": 8,
+      "sentence_words_p95": 11.0,
+      "translation_ratio_mean": 1.469,
+      "translation_ratio_p05": 1.0,
+      "translation_ratio_p95": 2.0,
+      "translation_ratio_outliers": 8,
+      "top_opening_trigrams": [
+        [
+          "the story is",
+          9
+        ],
+        [
+          "she bought a",
+          8
+        ],
+        [
+          "the little girl",
+          8
+        ],
+        [
+          "there is a",
+          8
+        ],
+        [
+          "she is a",
+          6
+        ],
+        [
+          "she has a",
+          6
+        ],
+        [
+          "the teacher gave",
+          6
+        ],
+        [
+          "the old story",
+          6
+        ]
+      ],
+      "template_opening_share_gt5": 0.0219,
+      "repeated_exact_examples": 0
+    },
+    "senses_phrases": {
+      "rows": 4535,
+      "unique_examples": 4535,
+      "unique_zh": 4535,
+      "sentence_words_mean": 9.06,
+      "sentence_words_median": 9,
+      "sentence_words_p95": 12.0,
+      "translation_ratio_mean": 1.442,
+      "translation_ratio_p05": 1.0,
+      "translation_ratio_p95": 2.0,
+      "translation_ratio_outliers": 8,
+      "top_opening_trigrams": [
+        [
+          "the school will",
+          14
+        ],
+        [
+          "the class will",
+          10
+        ],
+        [
+          "we need to",
+          10
+        ],
+        [
+          "the old bridge",
+          9
+        ],
+        [
+          "there is a",
+          8
+        ],
+        [
+          "the new library",
+          8
+        ],
+        [
+          "the small boat",
+          8
+        ],
+        [
+          "we had a",
+          7
+        ]
+      ],
+      "template_opening_share_gt5": 0.0273,
+      "repeated_exact_examples": 0
+    },
+    "passages": {
+      "n_texts": 91,
+      "by_grade": {
+        "G1": 13,
+        "G2": 13,
+        "G3": 13,
+        "G4": 13,
+        "G5": 13,
+        "G6": 13,
+        "G7": 13
+      },
+      "by_kind": {
+        "dialogue": 21,
+        "listening": 12,
+        "passage": 58
+      },
+      "by_theme": {
+        "animals": 1,
+        "arts": 1,
+        "community": 10,
+        "culture": 3,
+        "daily": 2,
+        "environment": 9,
+        "family": 4,
+        "food": 6,
+        "history": 1,
+        "media": 3,
+        "music": 1,
+        "nature": 6,
+        "safety": 1,
+        "school": 11,
+        "science": 14,
+        "society": 6,
+        "technology": 3,
+        "travel": 3,
+        "weather": 5,
+        "work": 1
+      },
+      "all_have_zh": true,
+      "all_have_2_questions": true
+    }
+  },
+  "counts": {
+    "lexicon": 15753,
+    "core": 15753,
+    "usage": 3145,
+    "usage_words": 2852,
+    "senses": 1921,
+    "phrases": 2614,
+    "passages": 91
+  }
+}

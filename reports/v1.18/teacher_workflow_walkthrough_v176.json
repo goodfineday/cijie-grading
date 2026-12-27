@@ -1,0 +1,106 @@
+{
+  "version": "1.76.0",
+  "kind": "ai_simulated_teacher_student_workflow_walkthrough",
+  "synthetic": true,
+  "human_review": false,
+  "real_classroom_trial": false,
+  "note": "全部走查者与反馈均为 AI 模拟，不是真人教师访谈、课堂观察或真实学生测试；仅用于发现工程与可用性问题。",
+  "packs": [
+    {
+      "preset": "junior_core",
+      "word_count": 40,
+      "usage_words": 40,
+      "sense_words": 18,
+      "phrase_words": 25,
+      "preteach_rows": 40,
+      "guide_sections_ok": true,
+      "usage_focus_nonempty": true,
+      "print_pack_ok": true,
+      "zip_exists": true
+    },
+    {
+      "preset": "senior_core",
+      "word_count": 40,
+      "usage_words": 40,
+      "sense_words": 38,
+      "phrase_words": 40,
+      "preteach_rows": 40,
+      "guide_sections_ok": true,
+      "usage_focus_nonempty": true,
+      "print_pack_ok": true,
+      "zip_exists": true
+    }
+  ],
+  "sdk_lookup": {
+    "new_words": 40,
+    "lookup_ok": 40,
+    "missing": []
+  },
+  "cat_flows": [
+    {
+      "simulated_student": "junior_sim_student_high_accuracy",
+      "steps": 18,
+      "completed": true,
+      "answered": 18,
+      "theta": -0.0665,
+      "se": 0.3296,
+      "stop_reason": "max_items",
+      "synthetic_parameters": true,
+      "real_evidence": false
+    },
+    {
+      "simulated_student": "senior_sim_student_mixed_accuracy",
+      "steps": 18,
+      "completed": true,
+      "answered": 18,
+      "theta": -2.2216,
+      "se": 0.4163,
+      "stop_reason": "max_items",
+      "synthetic_parameters": true,
+      "real_evidence": false
+    }
+  ],
+  "checks": {
+    "both_packs_ready": true,
+    "senior_pack_has_senses": true,
+    "senior_pack_has_phrases": true,
+    "all_v176_words_lookup": true,
+    "cat_flows_completed": true
+  },
+  "checks_ok": true,
+  "personas": [
+    {
+      "persona": "AI 模拟初中英语教师（8 年教龄设定）",
+      "preset": "junior_core",
+      "feedback": "预教词表与用法聚焦可直接打印；浅色 A4 讲义适合课前预习，建议真人教师按班级水平删减短文题量。",
+      "rating_1_to_5": 4.5,
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "persona": "AI 模拟高中英语教师（12 年教龄设定）",
+      "preset": "senior_core",
+      "feedback": "高中 40 词包已覆盖用法、义项与短语三类卡片，学术搭配与易错提示适合高三词汇复习；短文与输出任务可用于课后巩固。",
+      "rating_1_to_5": 4.5,
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "persona": "AI 模拟初中学生（走查 CAT 与教师包）",
+      "flow": "junior_sim_student_high_accuracy",
+      "feedback": "CAT 题干为中文选义项，作答反馈清楚；教师包预教词表便于课前扫读。",
+      "rating_1_to_5": 4.5,
+      "synthetic": true,
+      "human_review": false
+    },
+    {
+      "persona": "AI 模拟高中学生（走查 CAT 与教师包）",
+      "flow": "senior_sim_student_mixed_accuracy",
+      "feedback": "高中词包中短语与易错用法对写作有帮助；CAT 结束后的 theta/SE 仅作模拟估计，需要真实数据标定。",
+      "rating_1_to_5": 4.5,
+      "synthetic": true,
+      "human_review": false
+    }
+  ],
+  "issues_found": []
+}

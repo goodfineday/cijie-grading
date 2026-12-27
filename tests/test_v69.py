@@ -29,23 +29,23 @@ def _rows(path: Path):
 
 class TestV169Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.75.0")
-        self.assertIn('version = "1.75.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.75.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(_json(".zenodo.json")["version"], "1.75.0")
+        self.assertEqual(cijie.__version__, "1.76.0")
+        self.assertIn('version = "1.76.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.76.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(_json(".zenodo.json")["version"], "1.76.0")
         self.assertEqual(cijie.CGF_VERSION if hasattr(cijie, "CGF_VERSION") else "CGF-1.4", "CGF-1.4")
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 3115)
-        self.assertEqual(len(USAGE_NOTES), 3115)
+        self.assertEqual(len(usage), 3145)
+        self.assertEqual(len(USAGE_NOTES), 3145)
         self.assertEqual(len({r["word"].lower() for r in usage}), 2852)
         self.assertEqual(len(USAGE_BY_WORD), 2852)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 3115)
-        self.assertEqual(len({r["example_original"] for r in usage}), 3115)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 3145)
+        self.assertEqual(len({r["example_original"] for r in usage}), 3145)
         self.assertEqual(Counter(r["grade_band"] for r in usage),
-                         {"G1": 251, "G2": 414, "G3": 1057, "G4": 402, "G5": 465, "G6": 389, "G7": 137})
+                         {"G1": 251, "G2": 414, "G3": 1057, "G4": 415, "G5": 481, "G6": 390, "G7": 137})
         self.assertEqual((ROOT / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"),
                          (ROOT / "src" / "cijie" / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"))
         src = ROOT / "sources" / "v1.69" / "usage_new_01.txt"
@@ -220,23 +220,23 @@ class TestV169Reports(unittest.TestCase):
         self.assertEqual(rs["data_assets"]["usage_rows"], 2645)
 
     def test_dist_contract_and_stage_packs(self):
-        m = _json("dist_data/cijie-1.75.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.75.0")
-        self.assertEqual(m["counts"]["usage_notes"], 3115)
+        m = _json("dist_data/cijie-1.76.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.76.0")
+        self.assertEqual(m["counts"]["usage_notes"], 3145)
         self.assertEqual(m["counts"]["word_topics"], 9314)
-        self.assertEqual(m["counts"]["senses_phrases"], 4419)
+        self.assertEqual(m["counts"]["senses_phrases"], 4535)
         self.assertEqual(m["counts"]["core_content"], 15753)
-        st = _json("dist_data/cijie-1.75.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.75.0")
+        st = _json("dist_data/cijie-1.76.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.76.0")
         self.assertEqual(st["totals"], {"presets": 11, "rows": 31100, "with_core": 31100,
-                                        "with_sense": 10839, "with_phrase": 12475, "with_usage": 23128})
+                                        "with_sense": 11082, "with_phrase": 12794, "with_usage": 23128})
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
-        self.assertEqual(nr, (ROOT / "dist_data" / "cijie-1.75.0" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
+        self.assertEqual(nr, (ROOT / "dist_data" / "cijie-1.76.0" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        self.assertIn("v1.75.0", nt)
-        self.assertIn("23,378", nt)
-        self.assertIn("3,115", nt)
+        self.assertIn("v1.76.0", nt)
+        self.assertIn("23,524", nt)
+        self.assertIn("3,145", nt)
         self.assertIn("9,314", nt)
 
     def test_docs_and_ip_manifest(self):

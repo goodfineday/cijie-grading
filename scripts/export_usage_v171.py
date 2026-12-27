@@ -1,4 +1,4 @@
-"""v1.71 基础上，v1.75 新增 30 条 G6/G7 学段用法条（高中 senior_core 缺口实词）。
+"""v1.71 基础上，v1.76 新增 30 条 G4/G5 学段实词用法条（初/高中教学核心缺口实词）。
 
 输入（全部纳入版本控制）：
 - sources/v1.64/usage_base_1311.tsv：v1.63 末的 1,311 条基线；
@@ -46,6 +46,7 @@ BATCH_DIRS = (
     ROOT / "sources" / "v1.70",
     ROOT / "sources" / "v1.71",
     ROOT / "sources" / "v1.75",
+    ROOT / "sources" / "v1.76",
 )
 
 

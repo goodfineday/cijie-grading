@@ -35,25 +35,25 @@ def _rows(path: Path):
 
 class TestV168Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.75.0")
-        self.assertIn('version = "1.75.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.76.0")
+        self.assertIn('version = "1.76.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
         cit = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertIn("version: 1.75.0", cit)
+        self.assertIn("version: 1.76.0", cit)
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.75.0")
+        self.assertEqual(zen["version"], "1.76.0")
         self.assertEqual(zen["publication_date"], "2026-12-27")
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 3115)
-        self.assertEqual(len(USAGE_NOTES), 3115)
+        self.assertEqual(len(usage), 3145)
+        self.assertEqual(len(USAGE_NOTES), 3145)
         self.assertEqual(len({r["word"].lower() for r in usage}), 2852)
         self.assertEqual(len(USAGE_BY_WORD), 2852)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 3115)
-        self.assertEqual(len({r["example_original"] for r in usage}), 3115)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 3145)
+        self.assertEqual(len({r["example_original"] for r in usage}), 3145)
         self.assertEqual(Counter(r["grade_band"] for r in usage),
-                         {"G1": 251, "G2": 414, "G3": 1057, "G4": 402, "G5": 465, "G6": 389, "G7": 137})
+                         {"G1": 251, "G2": 414, "G3": 1057, "G4": 415, "G5": 481, "G6": 390, "G7": 137})
         self.assertEqual((ROOT / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"),
                          (ROOT / "src" / "cijie" / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"))
         src = ROOT / "sources" / "v1.69" / "usage_new_01.txt"
@@ -243,34 +243,34 @@ class TestV168Reports(unittest.TestCase):
 
 class TestV168Contracts(unittest.TestCase):
     def test_dist_contract(self):
-        dist = ROOT / "dist_data" / "cijie-1.75.0"
-        manifest = _json("dist_data/cijie-1.75.0/manifest.json")
-        self.assertEqual(manifest["lexicon_version"], "1.75.0")
+        dist = ROOT / "dist_data" / "cijie-1.76.0"
+        manifest = _json("dist_data/cijie-1.76.0/manifest.json")
+        self.assertEqual(manifest["lexicon_version"], "1.76.0")
         counts = manifest["counts"]
         self.assertEqual(counts["lexicon"], 15753)
         self.assertEqual(counts["core_content"], 15753)
-        self.assertEqual(counts["senses_phrases"], 4419)
+        self.assertEqual(counts["senses_phrases"], 4535)
         self.assertEqual(counts["word_topics"], 9314)
-        self.assertEqual(counts["usage_notes"], 3115)
+        self.assertEqual(counts["usage_notes"], 3145)
         self.assertEqual(counts["content_provenance"], 15753)
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         nd = (dist / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         np_ = (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, nd)
         self.assertEqual(nr, np_)
-        st = _json("dist_data/cijie-1.75.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.75.0")
+        st = _json("dist_data/cijie-1.76.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.76.0")
         self.assertEqual(st["totals"]["presets"], 11)
         self.assertEqual(st["totals"]["rows"], 31100)
         self.assertEqual(st["totals"]["with_core"], 31100)
-        self.assertEqual(st["totals"]["with_sense"], 10839)
-        self.assertEqual(st["totals"]["with_phrase"], 12475)
+        self.assertEqual(st["totals"]["with_sense"], 11082)
+        self.assertEqual(st["totals"]["with_phrase"], 12794)
         self.assertEqual(st["totals"]["with_usage"], 23128)
 
     def test_doc_consistency(self):
-        script = ROOT / "scripts" / "doc_consistency_v175.py"
+        script = ROOT / "scripts" / "doc_consistency_v176.py"
         self.assertTrue(script.exists())
-        spec = importlib.util.spec_from_file_location("doc_consistency_v175_t", script)
+        spec = importlib.util.spec_from_file_location("doc_consistency_v176_t", script)
         mod = importlib.util.module_from_spec(spec)
         assert spec and spec.loader
         spec.loader.exec_module(mod)
@@ -296,10 +296,10 @@ class TestV168Contracts(unittest.TestCase):
         ):
             self.assertTrue((ROOT / rel).exists(), rel)
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        for tok in ("v1.75 当前版本", "3,115", "2,852", "91 篇", "4.984", "18.185", "23,378", "没有真实学生数据"):
+        for tok in ("v1.76 当前版本", "3,145", "2,852", "91 篇", "4.9916", "18.185", "23,524", "没有真实学生数据"):
             self.assertIn(tok, readme)
         notice = (ROOT / "NOTICE").read_text(encoding="utf-8")
-        for tok in ("1.75.0", "3,115", "2,852", "4,419", "9,314", "91 篇"):
+        for tok in ("1.76.0", "3,145", "2,852", "4,535", "9,314", "91 篇"):
             self.assertIn(tok, notice)
         for rel in ("README.md", "NOTICE", "docs/UPGRADE_NOTES_v1.68.md"):
             text = (ROOT / rel).read_text(encoding="utf-8")

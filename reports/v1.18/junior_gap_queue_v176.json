@@ -1,0 +1,835 @@
+{
+  "version": "1.76.0",
+  "preset": "junior_core",
+  "selection_basis": "preset membership + zipf + content counts; teaching targets only; holdout probes not used",
+  "preset_words": 1800,
+  "eligible_targets": 1568,
+  "teaching_targets": 1568,
+  "excluded_non_teaching": 232,
+  "sensitive_excluded": 0,
+  "gap_words": 812,
+  "complete_words": 756,
+  "complete_coverage_pct": 48.21,
+  "missing_usage_words": 0,
+  "missing_sense_words": 619,
+  "missing_phrase_words": 561,
+  "top_priority": [
+    {
+      "rank": 1,
+      "word": "very",
+      "zipf": 6.27,
+      "grade_band": "G1",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 2,
+      "word": "too",
+      "zipf": 6.01,
+      "grade_band": "G1",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 3,
+      "word": "always",
+      "zipf": 5.79,
+      "grade_band": "G1",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 4,
+      "word": "yes",
+      "zipf": 5.75,
+      "grade_band": "G1",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 5,
+      "word": "perhaps",
+      "zipf": 5.59,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 6,
+      "word": "however",
+      "zipf": 5.57,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 7,
+      "word": "sir",
+      "zipf": 5.56,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 8,
+      "word": "often",
+      "zipf": 5.55,
+      "grade_band": "G1",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 9,
+      "word": "dear",
+      "zipf": 5.54,
+      "grade_band": "G2",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 10,
+      "word": "really",
+      "zipf": 5.48,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 11,
+      "word": "indeed",
+      "zipf": 5.46,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 12,
+      "word": "sometimes",
+      "zipf": 5.45,
+      "grade_band": "G1",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 13,
+      "word": "thus",
+      "zipf": 5.44,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 14,
+      "word": "fellow",
+      "zipf": 5.41,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 15,
+      "word": "already",
+      "zipf": 5.4,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 16,
+      "word": "lord",
+      "zipf": 5.32,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 17,
+      "word": "frank",
+      "zipf": 5.31,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 18,
+      "word": "nearly",
+      "zipf": 5.3,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 19,
+      "word": "spoke",
+      "zipf": 5.3,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 20,
+      "word": "quickly",
+      "zipf": 5.25,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 21,
+      "word": "certainly",
+      "zipf": 5.23,
+      "grade_band": "G5",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 22,
+      "word": "ago",
+      "zipf": 5.22,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 23,
+      "word": "further",
+      "zipf": 5.2,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 24,
+      "word": "hardly",
+      "zipf": 5.19,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 25,
+      "word": "beside",
+      "zipf": 5.17,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 26,
+      "word": "self",
+      "zipf": 5.16,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 27,
+      "word": "finally",
+      "zipf": 5.12,
+      "grade_band": "G4",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 28,
+      "word": "presently",
+      "zipf": 5.12,
+      "grade_band": "G5",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 29,
+      "word": "learned",
+      "zipf": 5.12,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 30,
+      "word": "likely",
+      "zipf": 5.11,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 31,
+      "word": "professor",
+      "zipf": 5.09,
+      "grade_band": "G5",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 32,
+      "word": "born",
+      "zipf": 5.09,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 33,
+      "word": "easily",
+      "zipf": 5.09,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 34,
+      "word": "whatever",
+      "zipf": 5.09,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 35,
+      "word": "decided",
+      "zipf": 5.08,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 36,
+      "word": "gentleman",
+      "zipf": 5.06,
+      "grade_band": "G4",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 37,
+      "word": "colonel",
+      "zipf": 5.05,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 38,
+      "word": "heaven",
+      "zipf": 5.01,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 39,
+      "word": "latter",
+      "zipf": 5.0,
+      "grade_band": "G3",
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 40,
+      "word": "darkness",
+      "zipf": 4.99,
+      "grade_band": "G5",
+      "missing_layers": "sense;phrase"
+    }
+  ],
+  "excluded_non_teaching_sample": [
+    {
+      "word": "being",
+      "grade_band": "G1",
+      "reason": "inflected"
+    },
+    {
+      "word": "the",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "and",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "was",
+      "grade_band": "G1",
+      "reason": "inflected"
+    },
+    {
+      "word": "his",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "you",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "for",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "had",
+      "grade_band": "G1",
+      "reason": "inflected"
+    },
+    {
+      "word": "that",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "but",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "her",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "him",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "she",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "with",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "all",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "are",
+      "grade_band": "G1",
+      "reason": "inflected"
+    },
+    {
+      "word": "have",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "they",
+      "grade_band": "G1",
+      "reason": "function_word"
+    },
+    {
+      "word": "were",
+      "grade_band": "G1",
+      "reason": "inflected"
+    },
+    {
+      "word": "who",
+      "grade_band": "G1",
+      "reason": "function_word"
+    }
+  ],
+  "excluded_reasons": {
+    "function_word": 152,
+    "inflected": 15,
+    "num_or_interj": 49,
+    "proper_name": 16
+  },
+  "tsv": "reports/v1.18/junior_gap_queue_v176.tsv",
+  "note": "队列用于下一轮内容建设与教师复核排序，不是官方教材词表或考试范围；已排除功能词/屈折/专名/缩写；内容层 synthetic=true / human_review=false。",
+  "grade_band_queues": {
+    "G4": {
+      "words": 1608,
+      "eligible_targets": 1578,
+      "teaching_targets": 1552,
+      "excluded_non_teaching": 30,
+      "sensitive_excluded": 26,
+      "gap_words": 1481,
+      "complete_words": 71,
+      "complete_coverage_pct": 4.57,
+      "missing_usage_words": 1255,
+      "missing_sense_words": 1431,
+      "missing_phrase_words": 1412,
+      "sensitive_excluded_sample": [
+        "attack",
+        "battle",
+        "blood",
+        "bloody",
+        "crime",
+        "fear",
+        "fight",
+        "fighter",
+        "gang",
+        "gay",
+        "gun",
+        "hate",
+        "injury",
+        "insane",
+        "knife"
+      ],
+      "top_priority": [
+        {
+          "rank": 1,
+          "word": "sergeant",
+          "zipf": 4.51,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 2,
+          "word": "gravely",
+          "zipf": 4.47,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 3,
+          "word": "chimney",
+          "zipf": 4.45,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 4,
+          "word": "railroad",
+          "zipf": 4.45,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 5,
+          "word": "naughty",
+          "zipf": 4.38,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 6,
+          "word": "awfully",
+          "zipf": 4.35,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 7,
+          "word": "twilight",
+          "zipf": 4.35,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 8,
+          "word": "majesty",
+          "zipf": 4.34,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 9,
+          "word": "juvenile",
+          "zipf": 4.34,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 10,
+          "word": "congress",
+          "zipf": 4.33,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 11,
+          "word": "granny",
+          "zipf": 4.33,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 12,
+          "word": "manly",
+          "zipf": 4.33,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 13,
+          "word": "turkey",
+          "zipf": 4.32,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 14,
+          "word": "wildly",
+          "zipf": 4.32,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 15,
+          "word": "manhood",
+          "zipf": 4.3,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 16,
+          "word": "folly",
+          "zipf": 4.28,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 17,
+          "word": "mortal",
+          "zipf": 4.28,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 18,
+          "word": "cavalry",
+          "zipf": 4.26,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 19,
+          "word": "revolver",
+          "zipf": 4.26,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 20,
+          "word": "schooner",
+          "zipf": 4.25,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 21,
+          "word": "confined",
+          "zipf": 4.25,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 22,
+          "word": "pudding",
+          "zipf": 4.24,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 23,
+          "word": "shepherd",
+          "zipf": 4.23,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 24,
+          "word": "dusty",
+          "zipf": 4.23,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 25,
+          "word": "faintly",
+          "zipf": 4.23,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 26,
+          "word": "arrest",
+          "zipf": 4.22,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 27,
+          "word": "parlor",
+          "zipf": 4.22,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 28,
+          "word": "lofty",
+          "zipf": 4.22,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 29,
+          "word": "furnish",
+          "zipf": 4.21,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 30,
+          "word": "grimly",
+          "zipf": 4.21,
+          "missing_layers": "usage;sense;phrase"
+        }
+      ]
+    },
+    "G5": {
+      "words": 2491,
+      "eligible_targets": 2454,
+      "teaching_targets": 2410,
+      "excluded_non_teaching": 37,
+      "sensitive_excluded": 44,
+      "gap_words": 2339,
+      "complete_words": 71,
+      "complete_coverage_pct": 2.95,
+      "missing_usage_words": 2097,
+      "missing_sense_words": 2290,
+      "missing_phrase_words": 2210,
+      "sensitive_excluded_sample": [
+        "abuse",
+        "alcohol",
+        "assault",
+        "beer",
+        "bomb",
+        "bomber",
+        "breast",
+        "cancer",
+        "casino",
+        "cocaine",
+        "criminal",
+        "dead",
+        "deadly",
+        "death",
+        "die"
+      ],
+      "top_priority": [
+        {
+          "rank": 1,
+          "word": "doubtless",
+          "zipf": 4.55,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 2,
+          "word": "appointed",
+          "zipf": 4.53,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 3,
+          "word": "remaining",
+          "zipf": 4.52,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 4,
+          "word": "compelled",
+          "zipf": 4.51,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 5,
+          "word": "upstairs",
+          "zipf": 4.49,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 6,
+          "word": "developed",
+          "zipf": 4.49,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 7,
+          "word": "disturbed",
+          "zipf": 4.48,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 8,
+          "word": "dressing",
+          "zipf": 4.47,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 9,
+          "word": "mistaken",
+          "zipf": 4.47,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 10,
+          "word": "likewise",
+          "zipf": 4.38,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 11,
+          "word": "sentiment",
+          "zipf": 4.35,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 12,
+          "word": "speedily",
+          "zipf": 4.35,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 13,
+          "word": "telegraph",
+          "zipf": 4.34,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 14,
+          "word": "downward",
+          "zipf": 4.33,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 15,
+          "word": "element",
+          "zipf": 4.31,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 16,
+          "word": "sickness",
+          "zipf": 4.31,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 17,
+          "word": "corporal",
+          "zipf": 4.3,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 18,
+          "word": "policeman",
+          "zipf": 4.29,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 19,
+          "word": "tenderly",
+          "zipf": 4.29,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 20,
+          "word": "hitherto",
+          "zipf": 4.29,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 21,
+          "word": "blessing",
+          "zipf": 4.28,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 22,
+          "word": "formerly",
+          "zipf": 4.28,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 23,
+          "word": "overhead",
+          "zipf": 4.28,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 24,
+          "word": "wrath",
+          "zipf": 4.27,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 25,
+          "word": "dwelling",
+          "zipf": 4.26,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 26,
+          "word": "heavenly",
+          "zipf": 4.25,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 27,
+          "word": "whatsoever",
+          "zipf": 4.25,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 28,
+          "word": "contented",
+          "zipf": 4.24,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 29,
+          "word": "machinery",
+          "zipf": 4.24,
+          "missing_layers": "usage;sense;phrase"
+        },
+        {
+          "rank": 30,
+          "word": "fiercely",
+          "zipf": 4.24,
+          "missing_layers": "usage;sense;phrase"
+        }
+      ]
+    }
+  },
+  "grade_band_tsv": "reports/v1.18/grade_band_gap_queue_v176.tsv"
+}

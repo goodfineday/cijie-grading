@@ -1,0 +1,956 @@
+{
+  "rv176-007": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-012": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-017": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-023": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-030": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-031": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-036": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-045": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-048": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-054": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-070": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 4
+  },
+  "rv176-080": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-092": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-096": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-107": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-109": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-116": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-123": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-128": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-137": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-140": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-142": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-148": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-149": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-151": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-154": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-158": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-160": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-162": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-164": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-169": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-171": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-173": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-183": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 4
+  },
+  "rv176-188": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-191": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-193": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-195": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-197": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-203": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-210": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-215": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-234": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-236": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-240": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-241": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-242": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-243": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-245": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-255": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-257": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-258": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 4
+  },
+  "rv176-260": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-261": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-268": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-275": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-283": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 4,
+    "translation_1_5": 5
+  },
+  "rv176-287": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-288": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-299": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-305": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-306": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-309": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-310": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-316": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-318": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-319": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-330": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-332": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-349": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-353": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-360": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-365": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-383": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-384": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-386": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-389": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-414": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-419": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-422": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-423": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-428": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-431": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-432": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-438": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-449": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-454": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-457": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-459": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-460": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-464": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-466": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-471": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-473": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-475": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-479": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-486": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-488": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-490": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-491": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-495": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-504": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-510": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-515": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-516": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-532": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-543": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-544": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-556": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-560": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-564": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-566": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-572": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-576": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-582": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-583": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-587": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-595": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-597": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-601": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-609": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-611": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-612": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-618": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-619": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-621": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-633": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-638": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-649": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-650": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-652": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-656": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-657": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-671": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-681": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-696": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-697": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-699": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-703": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-704": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-706": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-714": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-739": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-745": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-751": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-752": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-756": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-757": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-766": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-770": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-771": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-775": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-776": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-778": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-782": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-783": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-790": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-792": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  },
+  "rv176-796": {
+    "accuracy_1_5": 5,
+    "naturalness_1_5": 5,
+    "age_fit_1_5": 5,
+    "translation_1_5": 5
+  }
+}

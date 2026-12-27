@@ -2,6 +2,21 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.76.0] — 2026-12-27
+
+### 真实学段优先 · G4/G5 40 个实词 + 49 义项/68 短语/30 用法 · 教学有效目标口径 · 证据分级 · 800 条模拟审校 · 23,524 条全层台账
+
+- **真实学段原创扩层**：新增 `src/cijie/senses_phrases_v176_a.py`（G4 20 词）、`senses_phrases_v176_b.py`（G5 20 词）与聚合模块 `senses_phrases_v176.py`，共新增 **49 条义项 + 68 条短语**；义项/短语合计由 4,419 条（1,873 + 2,546）增至 **4,535 条（1,921 + 2,614）**，全部配唯一原创中文译文（`duplicate_zh=0`），origin 为 `cijie_original_ai_assisted_v1.76`，新增例句与译文精确唯一、跨层不重复，全部 `synthetic=true / human_review=false`。
+- **G4/G5 用法补强**：新增 `sources/v1.76/usage_new_a.txt` **30 条**原创用法；用法层由 3,115 条 / 2,852 词增至 **3,145 条 / 2,852 词**，分学段 G1 251 / G2 414 / G3 1,057 / G4 415 / G5 481 / G6 390 / G7 137；高频前 2,000 / 3,000 / 5,000 覆盖 **95.95% / 83.47% / 55.08%** 保持。
+- **口径升级（v1.76 核心方法论）**：新增 `src/cijie/teaching_targets.py`，定义教学有效目标（排除功能词 prep/pron/det/conj/aux/modal/art、数词/感叹词、屈折词形/专名/缩写），不再把 he/was/two 等功能词列为缺义项/缺短语；`grade_depth_profile_v176` 新增 G1–G7 原始学段带画像、教学有效目标覆盖、多义/多短语加权与平均每实词义项/短语数；`junior_gap_queue_v176` 与 `preset_gap_queue_v176` 全面改用教学有效目标口径，初/高中学段带队列排除 medium/high 内容风险词。
+- **学段深度读数**：`junior_core` 1,568 教学实词：教学用法 **100.0%** / 教学义项 **60.52%** / 教学短语 **64.22%**（全词口径义项 53.94% / 短语 62.06%）；教学有效目标缺口队列 **812 词 / 三层完整 756 词（48.21%；缺用法 0 / 缺义项 619 / 缺短语 561；排除非教学目标 232 词）**。G4 真实学段带（1,578 教学实词）教学用法 19.84% / 义项 8.11% / 短语 9.0%；G5（2,454 教学实词）13.41% / 4.93% / 8.19%；G6 8.47% / 3.03% / 4.22%；G7 1.76% / 0.5% / 1.12%——真实学段深度短板被显式暴露。
+- **证据分级与表述护栏**：新增 `src/cijie/evidence.py`，`CURRENT_EVIDENCE_LEVEL=synthetic_ai_assisted`，`evidence_profile()` 输出 evidence_level、human_reviewed=false、real_student_data=false、calibrated=false、calibration_gate_eligible=false、allowed/forbidden claims 与 next_required_evidence；SDK `lookup_word` 输出新增字段；数据契约 manifest 写入 `evidence_profile` 并新增 `evidence_profile.json`；阶段包 manifest 与项目健康总报告同步透传。
+- **模拟审校扩展**：AI 模拟审校样本由 500 条扩展至 **800 条**（核心 280 / 用法 245 / 义项 92 / 短语 92 / 短文 91），其中 **159 条（19.88%）** 进行第二位规则代理双评；全体均分 **4.9916**、pass≥4 100%、below4 0、双评精确一致率 **0.9969**、PABAK 1.0（synthetic=true / human_review=false，不是真人审校）；人工复核工作表同步扩至 800 行。
+- **全层来源与审计**：`full_content_provenance_v176` **23,524 行**（核心 15,753 + 用法 3,145 + 义项短语 4,535 + 短文 91），未归因 0；`quality_audit_v176` 通过（全部缺译文 0 / 重复英文例句 0 / 重复译文 0 / 校验失败 0）；逐条 AI 模拟审校台账 **23,524 条**。
+- **效度边界**：独立留出探针 junior_core 65.0%（52/80）、senior_core 98.06%、primary_core / cet4_core / cet6_core 100% 保持，`used_for_selection=false`；CAT 模拟 600×120（平均 18.185 题、RMSE 0.3457）与学习增益模拟（240 人，增益差 4.2978、d=0.8104、保持差 2.7716）保持 `calibration_gate.eligible=false`；5 位 AI 模拟专家面板综合 4.0/5（`research_prototype_pre_pilot`）；仍无真实学生数据、真人教师双评、伦理批准/监护人同意、律师意见、软著/商标/时间戳/DOI；11 档预设不是官方课标；IPA 按用户决定暂不作为完全自有版权阻塞项；不宣称绝对零法律风险。
+- **产品与数据同步**：学段学习包 31,100 行同步更新（含义项 11,082 行、含短语 12,794 行、含用法 23,128 行）；数据契约 `senses_phrases=4,535`、`usage_notes=3,145`；`dist_data/cijie-1.76.0/` 重建。
+- **工程、文档与构建**：更新 `scripts/*_v176.py`、`docs/*_v1.76.md` 与法务材料、README、NOTICE（三处字节一致）、CITATION.cff、.zenodo.json、pyproject.toml；新增 `tests/test_v76.py`；全量重建 `ALL STEPS PASSED`。
+
 ## [1.75.0] — 2026-12-27
 
 ### 高中核心深度再补 · 4,419 条义项/短语 · G6/G7 用法 3,115 条 · 双学段教师包与模拟走查 · 23,378 条全层台账

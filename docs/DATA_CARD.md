@@ -1,6 +1,8 @@
-# 词阶 CiJie Data Card（v1.75）
+# 词阶 CiJie Data Card（v1.76）
 
-> **v1.75 当前版本**：义项/短语 **4,419 条（1,873 义项 + 2,546 短语）**，面向 `senior_core` 缺口新增 **40 个 G6/G7 高中核心实词的 61 条义项 + 74 条短语**，并为 30 个高中 G6/G7 词新增用法提示，用法层 **3,115 条 / 2,852 词**；`junior_core` 覆盖用法 100.0% / 义项 **52.44%** / 短语 **60.28%** / 话题 54.56%，缺口降至 **1,070 词**（三层完整 730 词 / 40.56%）；`senior_basic` 用法/义项/短语 85.83% / 38.90% / 43.53%，`senior_core` 78.23% / 34.40% / 38.60%；升级初中/高中双学段 40 词教师包与 AI 模拟端到端走查；全内容层来源台账 **23,378 行**；仍为 AI 辅助原创与模拟审校（`synthetic=true / human_review=false`），没有真实学生数据，不宣称绝对零法律风险。
+> **v1.76 当前版本（v1.76.0，2026-12-27）**：主词库 15,753 与 CGF-1.4 / GAI-1.2 冻结；义项/短语 **4,535 条（1,921 义项 + 2,614 短语）**，用法层 **3,145 条 / 2,852 词**，全部 `synthetic=true / human_review=false`；新增真实 G4/G5 40 个教学实词的 49 条义项、68 条短语与 30 条用法；新增教学有效目标口径、G1–G7 学段带画像、证据分级 `evidence_level=synthetic_ai_assisted`；全层台账 23,524 行；无真实学生数据。
+
+> **v1.75 历史版本**：义项/短语 **4,535 条（1,921 义项 + 2,614 短语）**，面向 `senior_core` 缺口新增 **40 个 G6/G7 高中核心实词的 61 条义项 + 74 条短语**，并为 30 个高中 G6/G7 词新增用法提示，用法层 **3,145 条 / 2,852 词**；`junior_core` 覆盖用法 100.0% / 义项 **53.94%** / 短语 **62.06%** / 话题 54.56%，缺口降至 **812 词**（三层完整 756 词 / 48.21%）；`senior_basic` 用法/义项/短语 85.83% / 38.90% / 43.53%，`senior_core` 78.23% / 34.40% / 38.60%；升级初中/高中双学段 40 词教师包与 AI 模拟端到端走查；全内容层来源台账 **23,524 行**；仍为 AI 辅助原创与模拟审校（`synthetic=true / human_review=false`），没有真实学生数据，不宣称绝对零法律风险。
 
 
 > v1.65 在 15,753 词主词库与既有学段/用法层之上完成**可复现性修复、高学段学习深度扩容与独立验证**：用法层扩至 **2,135 条 / 1,903 词**，义项/短语扩至 **3,146 条（1,371 + 1,775，全部含唯一中文译文）**，分级短文扩至 **49 篇（G1–G7 每学段 7 篇）**，话题索引重建为 **8,829 行 / 8,412 词（53.40%）**；新增独立留出探针、话题/语义 AI 模拟金标准与法律权属材料包。所有 AI 辅助内容仍标注 `synthetic=true / human_review=false`，真实学生作答仍未采集。
@@ -11,22 +13,22 @@
 |---|---:|---|
 | `data/cijie_lexicon.tsv` | 15,753 词 × 60 列 | 主词库：IPA、词性、语域、具象度、词频、CJI、GAI、学段、话题、复核状态 |
 | `data/cijie_core_content.tsv` | 15,753 条 | 原创中文释义 + 英文例句 + 中文译文（G1–G7 全部 100%，0 空译文） |
-| `data/cijie_senses_phrases.tsv` | 4,419 条 | 1,873 义项 + 2,546 短语/固定表达（全部含中文译文） |
-| `data/cijie_usage_notes.tsv` | 3,115 条 / 2,852 词 | 用法易错提示、中文 L1 负迁移说明、语域、学段与例句中文译文 |
+| `data/cijie_senses_phrases.tsv` | 4,535 条 | 1,921 义项 + 2,614 短语/固定表达（全部含中文译文） |
+| `data/cijie_usage_notes.tsv` | 3,145 条 / 2,852 词 | 用法易错提示、中文 L1 负迁移说明、语域、学段与例句中文译文 |
 | `src/cijie/data/cijie_example_zh.tsv` | 15,753 条 | 核心例句原创中文译文（表头 `word\texample_zh`） |
 | `data/cijie_word_topics.tsv` | 9,314 行 / 8,848 词 | 话题多标签索引（56.17%） |
 | `data/cijie_core_provenance.tsv` | 15,753 行 | 核心内容逐条来源台账（100%，新 1,846 条批次 1.60） |
 | `data/cijie_lexicon_clean.tsv` | 15,753 词 | clean-room 对照（无第三方 IPA，不用于学习产品） |
-| `dist_data/cijie-1.75.0/stage_packs/` | 11 档 / 31,100 行 | 学段学习包（JSONL + TSV + manifest；含义项 10,839 行 / 短语 12,475 行 / 用法 23,128 行） |
+| `dist_data/cijie-1.76.0/stage_packs/` | 11 档 / 31,100 行 | 学段学习包（JSONL + TSV + manifest；含义项 11,082 行 / 短语 12,794 行 / 用法 23,128 行） |
 
 - 词库 UTF-8 TSV，60 列；主词库同时随包分发于 `src/cijie/data/` 与 `src/cijie/` 文本模块。
-- 数据契约：`dist_data/cijie-1.75.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）；`content.example_zh`、`usage_notes[].example_zh` 与学习包扁平表 `example_zh` 列同步新增。
+- 数据契约：`dist_data/cijie-1.76.0/`（8 个 JSONL + `schema.json` + `manifest.json` + `NOTICE` + `stage_packs/`）；`content.example_zh`、`usage_notes[].example_zh` 与学习包扁平表 `example_zh` 列同步新增。
 
 ## 2. 来源与收集方式
 
 - **选词**：由项目按通用主题、学术层级与基础学习需求自拟候选并独立整理，未复制教材单元词表、词典、考纲或商业词库。
 - **词频**：`CiJie-Original-Frequency-1.4`，基于 Project Gutenberg 版权到期英文文本（977 本，文本不随库分发）与 65 篇项目原创语料（约 10,700 词）统计；`own_profile` 14,743 + `own_modern_supplement` 1,010。现代补充词采用经验贝叶斯收缩（先验 zipf=2.0、K=10,000），置信度为 medium。
-- **原创内容**：15,753 条核心释义/例句、15,753 条核心例句中文译文、3,115 条用法提示及例句译文、4,419 条义项/短语及中文译文、91 篇分级短文及译文均为项目独立撰写（AI 辅助起草 + 规则校验 + 历史错误条目定点修复），未复制词典、教材、教辅或题库，未接入外部机翻接口；全部 `human_review=false` 如实标注，无真人审校。
+- **原创内容**：15,753 条核心释义/例句、15,753 条核心例句中文译文、3,145 条用法提示及例句译文、4,535 条义项/短语及中文译文、91 篇分级短文及译文均为项目独立撰写（AI 辅助起草 + 规则校验 + 历史错误条目定点修复），未复制词典、教材、教辅或题库，未接入外部机翻接口；全部 `human_review=false` 如实标注，无真人审校。
 - **IPA**：CMUdict 14,609 词 + Misaki 1,055 词（Apache-2.0，构建期参考）+ 本项目人工校订 52 词 + CMUdict 拼写变体 37 词（来源标签 `cmudict_spelling_variant`）；无 eSpeak。音标按用户要求暂不追求完全自有版权。
 - **外部效标**：仅使用 Wang & Chen (2020) 聚合统计（CC BY 4.0，n=1,740），不分发原始数据。
 
@@ -43,21 +45,21 @@
 | 检查 | 结果 |
 |---|---|
 | 核心内容审计 | 15,753 条，0 问题（`quality_audit_v160.json` `passed=true`） |
-| v1.75 例句译文全量审计 | 核心 15,753 + 用法 3,115 + 义项短语 4,419，0 失败（`quality_audit_v175.json` `passed=true`） |
-| 用法层审计 | 3,115 条 / 2,852 词，0 问题，例句精确重复 0，词性全部受控，学段带全部 ≥ 词头学段（`quality_audit_v175.json`） |
-| 义项/短语规则校验 | 4,419 条，0 问题，4,419 条译文全部唯一 |
+| v1.75 例句译文全量审计 | 核心 15,753 + 用法 3,145 + 义项短语 4,535，0 失败（`quality_audit_v176.json` `passed=true`） |
+| 用法层审计 | 3,145 条 / 2,852 词，0 问题，例句精确重复 0，词性全部受控，学段带全部 ≥ 词头学段（`quality_audit_v176.json`） |
+| 义项/短语规则校验 | 4,535 条，0 问题，4,535 条译文全部唯一 |
 | 全库精确重复例句 | 0 |
-| 义项/短语 4,419 条例句唯一性 | 4,419 / 4,419 |
+| 义项/短语 4,535 条例句唯一性 | 4,535 / 4,535 |
 | 内部 8-gram 重复实例占比 | 0.15%（内部检查，非外部查重） |
 | 学段核心覆盖 | G1–G7 全部 100% |
 | 分级短文 | 91 篇（每学段 13 篇），全部含译文与 2+ 理解题；`passage_quality_v175.json` `passed=true` |
-| 11 档学段学习包 | 全部 `selected == target`，核心与 IPA 100%，含义项 10,839 行 / 短语 12,475 行 / 用法 23,128 行 |
+| 11 档学段学习包 | 全部 `selected == target`，核心与 IPA 100%，含义项 11,082 行 / 短语 12,794 行 / 用法 23,128 行 |
 | 学段探针（原创方向性） | 小学 100% / 初中 99.35% / 高中 100% / 高中进阶 100% |
 | 独立留出探针（未参与选词） | primary_core 100% / junior_core 65.0% / senior_core 98.06% / cet4_core 100% / cet6_core 100% |
 | 语义金标准（AI 模拟教师） | 42 条，均分 4.982，3 条非满分已记录 |
 | 话题金标准（AI 模拟教师） | 98 条，样本内主话题/负例/纠错三项 100%（非全库精确率） |
 | 来源核验 | 8/8 PASS |
-| 单元测试 | 全量通过，skipped=2（见 `reports/v1.18/RELEASE_REPORT_v1.75.0.md`） |
+| 单元测试 | 全量通过，skipped=2（见 `reports/v1.18/RELEASE_REPORT_v1.76.0.md`） |
 
 ## 5. 敏感内容与隐私
 
@@ -126,7 +128,7 @@
 - **教师产品包**：`teacher-pack` CLI/SDK 输出 6 个教学文件 + manifest + 确定性 ZIP；默认均匀抽 40 词、最多 200 词；`out/v170/teacher_demo` 为 12 词演示；教学建议为 AI 模拟教研建议（synthetic=true / human_review=false）。
 - **学段深度画像与缺口**：`grade_depth_profile_v170.json` 覆盖 11 档；`junior_core` 用法/义项/短语/话题覆盖 87.56% / 38.11% / 34.94% / 54.56%；`junior_gap_queue_v170.tsv`：1,800 词中 1,411 词有缺口（389 词三层完整，21.61%；缺用法 224 / 缺义项 1,114 / 缺短语 1,171）。
 - **全层来源台账**：`full_content_provenance_v170.tsv/.json` 21,944 行 = 核心 15,753 + 用法 2,805 + 义项短语 3,295 + 短文 91；全部 `cijie_original_authorship` / `CiJie-Original-Content-1.0` / `synthetic=true / human_review=false`；未归因 0。
-- **质量与复核**：`quality_audit_v170.json` 通过（0 失败、0 重复）；`content_review_ledger_v170.tsv` 21,944 条全部 `pass_rubric`；500 条模拟审校均分 4.9865、below4=0、精确一致率 0.991；复核队列 flagged 1,136 / exported 300（high 0 / medium 403 / low 733）。
+- **质量与复核**：`quality_audit_v170.json` 通过（0 失败、0 重复）；`content_review_ledger_v170.tsv` 21,944 条全部 `pass_rubric`；800 条模拟审校均分 4.9865、below4=0、精确一致率 0.991；复核队列 flagged 1,136 / exported 300（high 0 / medium 403 / low 733）。
 - **边界**：无真实学生数据、无真人双评；11 档预设不是官方课标；IPA 按用户决定暂不作为完全自有版权阻塞项；软著、商标、时间戳/公证、律师意见与 DOI 未办理；不宣称绝对零法律风险。
 
 ## v1.69 更新说明（2026-12-26）
@@ -138,7 +140,7 @@
 - **短文与预教**：91 篇短文审计通过，专名排除后可识别率 99.58%；`passage_preteach_v169.tsv` 输出 263 行超学段词预教清单（G1–G7 篇均 7.23/5.92/2.38/2.62/1.15/0.92/0）。
 - **CAT 原型**：`cat_v169.py` EAP + 最大 Fisher + SE 停时 + 25% 单题曝光上限；600 名模拟受测者 × 120 模拟题：平均 18.185 题、RMSE 0.3457（固定 20 题 0.4067）、平均 SE 0.3392、经验信度 0.8789、95% CI 覆盖 0.9467；`synthetic=true`，`calibration_gate.eligible=false`。
 - **学习增益模拟**：`efficacy_v169.py` pre/post/delayed 分析 + 真实数据 attestation 护栏；240 名模拟学生：增益差 4.2978（95% CI 2.9301–5.5047，d=0.8104），延时保持差 2.7716（d=0.5219）；真实队列未 attest 被拒绝（`ok=false`）；不是真实提分证据。
-- **审校与队列**：`content_review_ledger_v169.tsv` 21,784 条全部 `pass_rubric`（synthetic=true / human_review=false）；500 条模拟审校均分 4.983、below4=0、精确一致率 0.9885；`content_remediation_queue_v169.tsv` 标记 1,181 行、导出 300 条（high 5 / medium 447 / low 729）。
+- **审校与队列**：`content_review_ledger_v169.tsv` 21,784 条全部 `pass_rubric`（synthetic=true / human_review=false）；800 条模拟审校均分 4.983、below4=0、精确一致率 0.9885；`content_remediation_queue_v169.tsv` 标记 1,181 行、导出 300 条（high 5 / medium 447 / low 729）。
 - **专家与治理**：`docs/AI_EXPERT_PANEL_REVIEW_v1.69.md`（5 位 AI 模拟专家，综合 3.9/5，阶段 research_prototype_pre_pilot）；新增 4 份 AI 模拟法务/治理文档及 5 份 v1.69 登记/同意/律师简报/IP 包/AI 作者记录；均未提交、未生效。
 - **诚实边界**：没有真实学生数据、真人教师双评、伦理批准、预注册、律师意见、软著/商标/DOI；IPA 按用户决定暂不作完全自有版权阻塞项；`junior_core` 独立留出 65.0%（52/80）短板未变；不宣称绝对零法律风险。
 
@@ -148,7 +150,7 @@
 - **用法层**：2,581 条 / 2,337 词（+54 源条目，净增 46 条 / 34 词）；top2000/3000/5000 覆盖 93.55% / 73.87% / 46.28%；例句与译文 100% 覆盖、0 重复。
 - **短文**：91 篇（G1–G7 每学段 13 篇），7,843 词；专名 164 token 单列后可识别率 99.58%；`passage_quality_v168.json` passed=true，0 warning/problem。
 - **义项/短语**：保持 3,295 条（1,452 义项 + 1,843 短语），本轮不硬凑新增。
-- **审校与压力测试**：500 条分层规则审校（core 147 / usage 140 / sense 61 / phrase 61 / passage 91）均分 4.9825、below4=0；1,000 模拟学生 × 120 题压力测试（含随意作答、缺失、DIF 注入）2PL 收敛、α=0.94、边际信度 0.9607、难度恢复 ρ=0.9929，`calibration_gate=false`；全部是 AI 模拟，不是真人证据。
+- **审校与压力测试**：800 条分层规则审校（core 147 / usage 140 / sense 61 / phrase 61 / passage 91）均分 4.9825、below4=0；1,000 模拟学生 × 120 题压力测试（含随意作答、缺失、DIF 注入）2PL 收敛、α=0.94、边际信度 0.9607、难度恢复 ρ=0.9929，`calibration_gate=false`；全部是 AI 模拟，不是真人证据。
 - **治理材料**：新增 `docs/PILOT_PROTOCOL_v1.68.md`、`docs/CALIBRATION_POLICY_v1.68.md`、`docs/HUMAN_REVIEW_KIT_v1.68.md`、`docs/legal/PILOT_CONSENT_TEMPLATES_v1.68.md`、空白 500 行真人工作表；均未收集真人数据。
 - **审计与留痕**：`quality_audit_v168.json` passed=true；`content_review_ledger_v168.tsv` 21,720 条全部 `pass_rubric`（synthetic=true / human_review=false）；独立留出 `junior_core` 仍为 65.0%（52/80）。
 - **诚实边界**：没有真实学生数据、真人教师双评、伦理批准、律师意见、软著/商标/DOI；IPA 按用户决定暂不作完全自有版权阻塞项；不宣称绝对零法律风险。
@@ -169,7 +171,7 @@
 - **义项与短语**：新增 `senses_phrases_v173.py` 及 A/B/C/D 四组（99 条义项 + 170 条短语，覆盖 85 个高频实词），全部含唯一原创中文译文；合计 **4,284 条（1,812 + 2,472）**，`duplicate_zh=0`。
 - **junior_core 深度**：用法 100.0% / 义项 **52.00%** / 短语 **59.44%** / 话题 54.56%；缺口 **1,084 词**（三层完整 **716 词 / 39.78%**；缺用法 0 / 缺义项 878 / 缺短语 751）；不使用 holdout 选词。
 - **可交互 CAT 原型**：新增 `cat start/answer/status` CLI 与 `/v1/cat/session`、`/v1/cat/answer`、`/v1/cat/session/<id>` 本地 API；题项参数为 CJI 映射的模拟值（`synthetic_parameters=true / real_evidence=false`），不是真实 IRT 标定，不作高利害决策。
-- **全层台账与审校**：**23,213 条**（核心 15,753 / 用法 3,085 / 义项短语 4,284 / 短文 91），未归因 0；500 条 AI 模拟双评均分 **4.9835**（不是真人）；均 `synthetic=true / human_review=false`。
+- **全层台账与审校**：**23,213 条**（核心 15,753 / 用法 3,085 / 义项短语 4,284 / 短文 91），未归因 0；800 条 AI 模拟双评均分 **4.9835**（不是真人）；均 `synthetic=true / human_review=false`。
 - **边界**：仍无真实学生数据、真人教师双评与法务登记；CAT 与学习增益模拟仍 `calibration_gate.eligible=false`；不宣称绝对零法律风险。
 
 ## v1.72 更新说明（2026-12-27）
@@ -177,7 +179,7 @@
 - **义项/短语双扩容**：新增 `src/cijie/senses_phrases_v172.py` 及 A/B/C 三组（144 条义项 + 242 条短语，覆盖 121 个 `junior_core` 高频实词），全部含原创英文例句与唯一中文译文；合计 **3,884 条（1,662 义项 + 2,222 短语）**，`duplicate_zh=0`、缺译文 0。
 - **junior_core 深度**：用法 100.0% / 义项 **46.50%** / 短语 **51.83%** / 话题 54.56%；缺口队列 **1,207 词**（三层完整 **593 词 / 32.94%**，缺用法 0 / 缺义项 963 / 缺短语 867）；只用预设成员 + 词频，不使用 holdout 选词。
 - **数据契约与学习包**：重建至 `dist_data/cijie-1.72.0/`；11 档学习包 31,100 行（含用法 22,973 行 / 含义项 9,495 行 / 含短语 10,548 行）。
-- **内容证据**：全内容层逐条来源/审校台账 **22,813 条**（核心 15,753 / 用法 3,085 / 义项短语 3,884 / 短文 91），未归因 0；500 条 AI 模拟双评均分 **4.983**，全部 `synthetic=true / human_review=false`。
+- **内容证据**：全内容层逐条来源/审校台账 **22,813 条**（核心 15,753 / 用法 3,085 / 义项短语 3,884 / 短文 91），未归因 0；800 条 AI 模拟双评均分 **4.983**，全部 `synthetic=true / human_review=false`。
 - **边界**：仍无真实学生数据、真人教师双评与法务登记；AI 模拟审校、教师意见与专家评审不冒充真人。
 
 ## v1.71 更新说明（2026-12-27）

@@ -20,6 +20,7 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 from cijie import __version__ as VERSION
+from cijie.evidence import evidence_profile
 from cijie.grade_alignment import SCHOOL_PRESETS, select_school_preset
 from cijie.senses_phrases import PHRASE_ENTRIES
 from cijie.usage_notes import USAGE_COLUMNS
@@ -108,6 +109,7 @@ def main() -> int:
     manifest: Dict[str, Any] = {
         "version": VERSION,
         "kind": "cijie_stage_packs",
+        "evidence_profile": evidence_profile(),
         "note": "原创可配置累计预设，不是官方课标词表；用法层 synthetic=true / human_review=false。",
         "presets": {},
         "files": {},
