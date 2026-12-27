@@ -28,22 +28,22 @@ def _rows(p: Path):
 
 class TestV166Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.70.0")
-        self.assertIn('version = "1.70.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.70.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertIn('"version": "1.70.0"', (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.71.0")
+        self.assertIn('version = "1.71.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.71.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertIn('"version": "1.71.0"', (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 2805)
-        self.assertEqual(len(USAGE_NOTES), 2805)
-        self.assertEqual(len({r["word"].lower() for r in usage}), 2561)
-        self.assertEqual(len(USAGE_BY_WORD), 2561)
+        self.assertEqual(len(usage), 3085)
+        self.assertEqual(len(USAGE_NOTES), 3085)
+        self.assertEqual(len({r["word"].lower() for r in usage}), 2822)
+        self.assertEqual(len(USAGE_BY_WORD), 2822)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 2805)
-        self.assertEqual(len({r["example_original"] for r in usage}), 2805)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 3085)
+        self.assertEqual(len({r["example_original"] for r in usage}), 3085)
         c = Counter(r["grade_band"] for r in usage)
-        self.assertEqual(c, {"G1": 215, "G2": 289, "G3": 1033, "G4": 393, "G5": 447, "G6": 321, "G7": 107})
+        self.assertEqual(c, {"G1": 251, "G2": 414, "G3": 1057, "G4": 402, "G5": 465, "G6": 362, "G7": 134})
         for i in range(1, 5):
             src = ROOT / "sources" / "v1.66" / f"usage_new_0{i}.txt"
             self.assertTrue(src.exists())
@@ -56,15 +56,15 @@ class TestV166Data(unittest.TestCase):
 
     def test_senses_phrases_expansion(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 3295)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1452, "phrase": 1843})
-        self.assertEqual(len(SENSE_ENTRIES), 1452)
-        self.assertEqual(len(PHRASE_ENTRIES), 1843)
+        self.assertEqual(len(sp), 3498)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1518, "phrase": 1980})
+        self.assertEqual(len(SENSE_ENTRIES), 1518)
+        self.assertEqual(len(PHRASE_ENTRIES), 1980)
         self.assertEqual(len(SENSE_V166_ENTRIES), 41)
         self.assertEqual(len(PHRASE_V166_ENTRIES), 40)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 3295)
-        self.assertEqual(len({r["example_original"] for r in sp}), 3295)
+        self.assertEqual(len({r["example_zh"] for r in sp}), 3498)
+        self.assertEqual(len({r["example_original"] for r in sp}), 3498)
 
     def test_core_overrides_and_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -234,7 +234,7 @@ class TestV166Reports(unittest.TestCase):
         ):
             self.assertTrue((ROOT / rel).exists(), rel)
         for rel, tokens in {
-            "README.md": ["v1.70 当前版本", "2,805", "3,295", "91 篇", "4.9865", "没有真实学生数据"],
+            "README.md": ["v1.71 当前版本", "3,085", "3,498", "91 篇", "4.9855", "没有真实学生数据"],
             "docs/UPGRADE_NOTES_v1.66.md": ["1.66.0", "2,335", "3,216", "63", "AI 模拟", "不是真人"],
             "CHANGELOG.md": ["## [1.67.0]", "## [1.66.0]", "2,535", "3,295", "4.994"],
             "dist_data/cijie-1.66.0/NOTICE": ["1.66.0", "8,830"],
@@ -253,7 +253,7 @@ class TestV166Reports(unittest.TestCase):
         self.assertNotIn("human_review\": true", (ROOT / "reports" / "v1.18" / "content_review_summary_v166.json").read_text(encoding="utf-8"))
 
     def test_doc_consistency(self):
-        script = ROOT / "scripts" / "doc_consistency_v170.py"
+        script = ROOT / "scripts" / "doc_consistency_v171.py"
         self.assertTrue(script.exists())
         # 直接运行检查（快）
         import subprocess, sys

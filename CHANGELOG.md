@@ -2,6 +2,20 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.71.0] — 2026-12-27
+
+### junior_core 用法缺口清零 · G6/G7 用法 3,085 条 · 义项短语 3,498 条 · A4 打印教师讲义 · 22,427 条全层来源/审校台账
+
+- **用法层扩容与缺口清零**：新增 `sources/v1.71/usage_new_01..05.txt` 共 284 条原创用法（224 条补齐 `junior_core` 全部缺用法词 + 60 条 G6/G7）；`scripts/export_usage_v171.py` 保留 v1.70 批次并全量幂等去重，合计 **3,085 条 / 2,822 词**（G1 251 / G2 414 / G3 1,057 / G4 402 / G5 465 / G6 362 / G7 134）；top500/1000/2000/3000/5000 覆盖 **100.00% / 100.00% / 95.90% / 82.90% / 54.56%**；双份 TSV 字节一致。
+- **义项/短语扩容与查找修复**：新增 `src/cijie/senses_phrases_v171.py`：66 条义项 + 143 条短语源条目（14 条重复跳过，净增 129 条）；合计 **3,498 条（1,518 义项 + 1,980 短语）**，全部含唯一中文译文；修复 `PHRASE_BY_TEXT` 未转小写导致 `phrase_for_text()` 查不到含大写字母短语的 bug；来源 origin 标注 `cijie_original_ai_assisted_v1.71`。
+- **教师产品包打印讲义**：`src/cijie/teacher_pack.py` 新增自包含、离线、A4 打印友好 `print_pack.html`（预教词表、最多 6 条用法卡片、首篇原创短文与译文、理解题参考答案、造句任务、版权与合成声明），`teacher-pack` 输出增至 **7 个文件** + manifest + 确定性 ZIP；`out/v171/teacher_demo/` 冒烟通过。
+- **学段深度与缺口队列**：`grade_depth_profile_v171.json` 覆盖 11 档；`junior_core` 用法/义项/短语/话题覆盖 **100.0% / 39.78% / 42.61% / 54.56%**；`junior_gap_queue_v171.tsv/.json`：1,800 词中 1,354 词至少缺一层，三层完整 446 词（24.78%），缺用法 0 / 缺义项 1,084 / 缺短语 1,033；只用预设成员+词频，不使用 holdout 选词。
+- **学段学习包与 SDK 对齐**：`scripts/export_stage_packs_v154.py` 改用 `_phrase_index()`，短语与 SDK 一样挂到显式 word 与全部实词中心词；11 档阶段包 31,100 行，`with_sense=8,308 / with_phrase=8,901 / with_usage=22,973`（`junior_core` 用法 1,800 / 义项 716 / 短语 767 与画像一致）。
+- **全内容层来源台账**：`full_content_provenance_v171.tsv/.json` **22,427 行** = 核心 15,753 + 用法 3,085 + 义项短语 3,498 + 短文 91；全部 `cijie_original_authorship` / `CiJie-Original-Content-1.0` / `synthetic=true / human_review=false`，未归因 0。
+- **审计、模拟审校与专家评审**：`quality_audit_v171.json` 通过（缺译文 0、重复例句 0、重复译文 0）；逐条 AI 模拟台账 **22,427 条**全部 `pass_rubric`；500 条分层模拟双评均分 **4.9855**、below4=0、精确一致率 0.99；复核队列 high 0 / medium 403 / low 733；5 位 AI 模拟专家评审综合 **4.0/5**（`research_prototype_pre_pilot`），均 `synthetic=true / human_review=false`。
+- **效度与边界**：独立留出 `junior_core` **65.0%（52/80）** 短板未变、`senior_core` 98.06%（101/103）、`primary_core`/`cet4_core`/`cet6_core` 100%；CAT（600×120 模拟，平均 18.185 题，RMSE 0.3457）与学习增益模拟（240 人，增益差 4.2978、d=0.8104、保持差 2.7716）沿用并保持 `calibration_gate.eligible=false`；仍无真实学生数据、无真人教师双评、无伦理批准/预注册/律师意见/软著/商标/DOI；11 档预设不是官方课标；IPA 按用户决定暂不作完全自有版权阻塞项；不宣称绝对零法律风险。
+- **工程、文档与构建**：版本号、`pyproject.toml`、`CITATION.cff`、`.zenodo.json`、`NOTICE`（三处字节一致）统一 **1.71.0**；新增/更新 `UPGRADE_NOTES_v1.71.md`、`CONTENT_QUALITY_v1.71.md`、`PROVENANCE_v1.71.md`、`COMPLIANCE_AND_CONTENT_v1.71.md`、`CONTENT_REVIEW_TRAIL_v1.71.md`、`HUMAN_REVIEW_KIT_v1.71.md`、`PILOT_PROTOCOL_v1.71.md`、`CALIBRATION_POLICY_v1.71.md`、`PROJECT_HEALTH_v1.71.md`、`AI_EXPERT_PANEL_REVIEW_v1.71.md`、`GRADE_DEPTH_PROFILE_v1.71.md`、`RELEASE_REPORT_v1.71.0.md` 与 v1.71 法务准备材料；`tests/test_v71.py`；数据契约与阶段包重建至 `dist_data/cijie-1.71.0/`。
+
 ## [1.70.0] — 2026-12-27
 
 ### 教师产品包 · G4/G5 用法 2,805 条 · 11 档学段深度画像 · junior_core 缺口队列 · 21,944 条全层来源台账 · 复核队列降噪

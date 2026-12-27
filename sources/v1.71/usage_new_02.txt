@@ -1,0 +1,56 @@
+shelf|noun|on the top shelf|在最上层架子上|shelf 的复数是不规则形式 shelves；表示放在架子上用 on the shelf|neutral|The atlas is on the top shelf near the window.|那本地图册在靠窗的最上层架子上。
+january|noun|in January|在一月|月份名称前用介词 in，且 January 首字母必须大写|neutral|Our winter reading challenge starts in January.|我们的冬季阅读挑战在一月开始。
+noisy|adj|a noisy classroom|吵闹的教室|noisy 是形容词；形容天气或环境“很吵”用 It is noisy，不用 It noises|neutral|The hallway becomes noisy just before the bell rings.|铃响前走廊变得很吵闹。
+baseball|noun|play baseball|打棒球|表示进行球类运动常用 play baseball，球类名词前一般不加 the|neutral|The older students play baseball on the field after school.|高年级学生放学后在场上打棒球。
+butterfly|noun|a colourful butterfly|一只色彩鲜艳的蝴蝶|butterfly 的复数是 butterflies，把 y 变 i 再加 -es|neutral|A colourful butterfly landed on the yellow flower.|一只色彩鲜艳的蝴蝶落在黄花上。
+friday|noun|on Friday|在星期五|星期名称前用介词 on，且 Friday 首字母必须大写|neutral|The week seems to end quickly on Friday.|星期五这一天，一周似乎过得很快。
+tiger|noun|a young tiger|一只幼虎|tiger 是可数名词；young 放在名词前表示“年幼的”|neutral|A young tiger practised climbing a fallen tree.|一只幼虎练习爬一棵倒下的树。
+playground|noun|on the playground|在操场上|playground 是可数名词；表示在操场这一平面上用 on the playground|neutral|Children shared jump ropes on the playground.|孩子们在操场上一起跳绳。
+drum|noun|play the drum|打鼓|表示演奏乐器要用 play the drum，乐器前通常加 the|neutral|My brother is learning to play the drum in the school band.|我弟弟正在学校乐队学打鼓。
+sixth|num|the sixth day|第六天|序数词 sixth 前通常加 the，表示顺序“第六”|neutral|The sixth day of the trip was the sunniest.|旅行的第六天阳光最好。
+beef|noun|beef noodles|牛肉面|beef 作“牛肉”讲时通常不可数；beef noodles 表示牛肉面|neutral|The little restaurant serves beef noodles with fresh greens.|那家小餐馆供应配新鲜青菜的牛肉面。
+candy|noun|a piece of candy|一块糖|candy 表示糖果总称时多不可数；表示“一块糖”用 a piece of candy|neutral|She saved one piece of candy for her little cousin.|她留了一块糖给表弟。
+toe|noun|a big toe|大脚趾|toe 指脚趾；手指是 finger，不要混用|neutral|He hurt a big toe while running barefoot on the sand.|他在沙地上光脚跑时伤了大脚趾。
+cheese|noun|a slice of cheese|一片奶酪|cheese 通常不可数；计量时用 a slice of cheese 或 a piece of cheese|neutral|A slice of cheese melted slowly on the hot soup.|一片奶酪在热汤里慢慢融化了。
+tooth|noun|a front tooth|一颗门牙|tooth 的复数是 teeth；表示“刷牙”用 brush one's teeth|neutral|She lost a front tooth during a lively game of tag.|她在激烈的捉人游戏里掉了一颗门牙。
+ninety|num|ninety percent|百分之九十|百分数由基数词加 percent 构成；percent 前不用加 the|neutral|Ninety percent of the students brought their own water bottles.|百分之九十的学生自带水杯。
+seventh|num|the seventh week|第七周|序数词 seventh 前通常加 the；表示“第七”不要写成 seven|neutral|The seventh week of term is a reading festival.|学期的第七周是阅读节。
+attract|verb|attract attention|引起注意|attract 是及物动词，直接接 attention；表示“吸引某人注意”用 attract attention|neutral|The bright poster attracted attention from every passer-by.|那张鲜艳的海报吸引了每位路人的注意。
+cupboard|noun|in the cupboard|在橱柜里|cupboard 表示存放物品的柜子；东西放在里面用 in，不是 on|neutral|The spare light bulbs are in the cupboard under the stairs.|备用灯泡在楼梯下的橱柜里。
+february|noun|in February|在二月|月份名称前用介词 in，且 February 首字母必须大写；注意拼写中的 r|neutral|The school holds a winter concert in February.|学校在二月举办冬季音乐会。
+drawer|noun|in the top drawer|在最上面的抽屉里|drawer 是可数名词；东西放在抽屉里用 in the drawer|neutral|My old stamps are kept in the top drawer of the desk.|我的旧邮票放在书桌最上面的抽屉里。
+expensive|adj|too expensive|太贵了|expensive 是形容词，放在名词前或系动词后；价格高不说 price is expensive|neutral|That wooden model is too expensive for our class project.|那个木制模型对我们的班级项目来说太贵了。
+painter|noun|a famous painter|一位著名画家|painter 指画家或粉刷工；具体含义由上下文决定|neutral|A famous painter visited our art room and drew a quiet street.|一位著名画家来到我们的美术室，画了一条安静的街道。
+ant|noun|a worker ant|一只工蚁|ant 以元音音素开头，单数前用 an；worker ant 指工蚁|neutral|An ant carried a crumb twice its size across the path.|一只蚂蚁搬着比自己大两倍的面包屑穿过小路。
+kite|noun|fly a kite|放风筝|表示“放风筝”用 fly a kite，不用 play a kite|neutral|The wind was just right to fly a kite at the beach.|海边的风正好适合放风筝。
+insect|noun|a small insect|一只小昆虫|insect 以元音音素开头，单数前用 an；它是可数名词|neutral|A small insect rested on the leaf without moving.|一只小昆虫一动不动地停在叶子上。
+skirt|noun|a long skirt|一条长裙|skirt 是可数名词；描述长度时形容词放在名词前|neutral|She wore a long skirt to the school concert.|她穿着一条长裙去参加学校音乐会。
+eighth|num|the eighth row|第八排|序数词 eighth 前通常加 the；拼写时只保留一个 t|neutral|Our seats were in the eighth row near the aisle.|我们的座位在靠近过道的第八排。
+spoon|noun|a wooden spoon|一把木勺|spoon 是可数名词；表示“用勺子搅拌”可用 stir with a spoon|neutral|Stir the soup with a wooden spoon so it does not stick.|用木勺搅拌汤，免得粘锅。
+crab|noun|a small crab|一只小螃蟹|crab 是可数名词；单数前要加 a 或 the|neutral|A small crab hurried sideways into a rock pool.|一只小螃蟹横着匆匆爬进了岩石水洼。
+snowy|adj|a snowy morning|一个下雪的早晨|snowy 是形容词，表示“下雪的、多雪的”；动词或名词是 snow|neutral|On a snowy morning, the first bus arrived ten minutes late.|一个下雪的早晨，第一班公交车晚了十分钟。
+climate|noun|a mild climate|温和的气候|climate 指一个地区长期的天气特征；weather 指某时的天气，两者不要混用|neutral|The island has a mild climate all year round.|这个岛全年气候温和。
+champion|noun|a chess champion|一位国际象棋冠军|champion 指冠军；表示“某项目的冠军”可用 a champion in 或直接加项目名词|neutral|The young chess champion thanked her coach after the final.|这位年轻的国际象棋冠军赛后感谢了她的教练。
+thirsty|adj|feel thirsty|感到口渴|表示“口渴”用 feel thirsty 或 be thirsty，不能说 have thirsty|neutral|The runners felt thirsty after climbing the long hill.|跑者们爬完长长的山坡后感到口渴。
+nineteen|num|nineteen minutes|十九分钟|基数词 nineteen 后接可数名词复数；-teen 结尾表示十几|neutral|The ferry ride across the river takes nineteen minutes.|乘渡船过河需要十九分钟。
+museum|noun|visit a museum|参观博物馆|museum 是可数名词；表示“参观博物馆”用 visit a museum|neutral|Our class will visit a museum about ancient tools.|我们班将参观一座古代工具博物馆。
+potato|noun|a baked potato|一个烤土豆|potato 的复数是 potatoes，在词尾加 -es|neutral|A baked potato with beans made a warm lunch.|一个配豆子的烤土豆成了一顿热乎的午饭。
+thursday|noun|on Thursday|在星期四|星期名称前用介词 on，且 Thursday 首字母必须大写|neutral|The library stays open late on Thursday.|图书馆星期四开放到很晚。
+repair|verb|repair a bicycle|修自行车|repair 是及物动词，直接接被修理的物品；不用 repair for a bicycle|neutral|He learned to repair a bicycle at the community workshop.|他在社区工坊学会了修自行车。
+rainbow|noun|a rainbow after the rain|雨后的彩虹|rainbow 是可数名词；表示“雨后彩虹”用 a rainbow after the rain|neutral|A rainbow after the rain stretched over the valley.|雨后的彩虹横跨山谷。
+scissors|noun|a pair of scissors|一把剪刀|scissors 通常以复数形式出现；计量时用 a pair of scissors|neutral|A pair of scissors is kept in the art cupboard.|美术柜里放着一把剪刀。
+tuesday|noun|on Tuesday|在星期二|星期名称前用介词 on，且 Tuesday 首字母必须大写|neutral|We have a short spelling check on Tuesday.|我们星期二有一次简短的拼写检查。
+wednesday|noun|on Wednesday|在星期三|星期名称前用介词 on，且 Wednesday 首字母必须大写；注意拼写中的 d|neutral|The school garden team waters the beds on Wednesday.|学校菜园小组星期三给菜畦浇水。
+juice|noun|a glass of juice|一杯果汁|juice 通常不可数；表示“一杯果汁”用 a glass of juice|neutral|A glass of juice came with her afternoon snack.|她的下午点心配了一杯果汁。
+toast|noun|two slices of toast|两片吐司|toast 表示“烤面包片”时通常不可数；计量用 a slice of toast|neutral|Two slices of toast were enough for his quick breakfast.|两片吐司就够他匆匆吃顿早饭。
+truck|noun|a delivery truck|一辆送货卡车|truck 是可数名词；表示“送货卡车”用 a delivery truck|neutral|A delivery truck stopped outside the school kitchen.|一辆送货卡车停在学校厨房外。
+data|noun|collect data|收集数据|data 常作不可数名词或复数名词；学术写作中谓语常用复数，日常英语也常用单数|neutral|The students collected data about water use at home.|学生们收集了家庭用水数据。
+volunteer|verb|volunteer to help|自愿帮忙|表示“自愿做某事”用 volunteer to do，不能写成 volunteer doing|neutral|Several students volunteered to help at the book fair.|几名学生自愿在书展帮忙。
+jam|noun|strawberry jam|草莓酱|jam 表示果酱时通常不可数；表示“交通堵塞”时可数，如 a traffic jam|neutral|Strawberry jam spread over the warm bread quickly.|草莓酱很快就涂满了热面包。
+singer|noun|a folk singer|一位民谣歌手|singer 指歌手；表示“某类歌手”可用 folk singer、pop singer 等|neutral|A folk singer performed two songs at the school fair.|一位民谣歌手在校庆集市上唱了两首歌。
+tennis|noun|play tennis|打网球|表示进行网球运动用 play tennis，球类名词前一般不加 the|neutral|They play tennis on the outdoor courts every Sunday.|他们每周日在室外球场打网球。
+umbrella|noun|an umbrella|一把雨伞|umbrella 以元音音素开头，单数前用 an；复数是 umbrellas|neutral|An umbrella was drying beside the classroom door.|一把雨伞在教室门旁晾着。
+software|noun|a software program|一个软件程序|software 通常不可数，不能写成 a software；表示“一个软件程序”可说 a software program|neutral|The school installed a software program for coding practice.|学校安装了一个用于编程练习的软件程序。
+rainy|adj|a rainy day|一个雨天|rainy 是形容词；表示“下雨天”说 a rainy day，不说 a rain day|neutral|We stayed inside and played board games on a rainy day.|雨天我们待在屋里玩桌游。
+ruler|noun|a plastic ruler|一把塑料尺|ruler 是可数名词；注意它还可指“统治者”，要看上下文判断|neutral|A plastic ruler rolled off the desk and fell onto the floor.|一把塑料尺从桌上滚落到了地板。
+cabinet|noun|a file cabinet|一个文件柜|cabinet 指柜子；表示“文件柜”用 a file cabinet，语境决定具体用途|neutral|The extra notebooks are stored in a file cabinet in the office.|备用笔记本存放在办公室的文件柜里。

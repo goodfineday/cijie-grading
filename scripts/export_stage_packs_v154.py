@@ -88,25 +88,11 @@ def main() -> int:
             "grade_band": r.get("grade_band", ""),
         })
 
-    # 短语没有独立 word 字段的历史条目，按首个实词回挂到词条；实在无法回挂则跳过。
-    phrases: Dict[str, List[Dict[str, str]]] = {}
-    _stop = {"a", "an", "the", "to", "of", "in", "on", "at", "for", "with", "up", "down", "out", "off", "by", "from", "as", "and", "or", "be", "is", "are", "was", "were"}
-    for e in PHRASE_ENTRIES:
-        head = str(e.get("word", "")).strip().lower()
-        if not head:
-            tokens = re.findall(r"[a-z][a-z'-]*", str(e.get("phrase", "")).lower())
-            candidates = [t for t in tokens if t not in _stop and t in lex_words]
-            if not candidates:
-                candidates = [t for t in tokens if t in lex_words]
-            head = candidates[0] if candidates else ""
-        if not head:
-            continue
-        phrases.setdefault(head, []).append({
-            "phrase": e.get("phrase", ""),
-            "meaning_zh": e.get("meaning_zh", ""),
-            "example_original": e.get("example_original", ""),
-            "grade_band": e.get("grade_band", ""),
-        })
+    # v1.71：与 SDK 的 `_phrase_index()` 保持一致，短语挂到显式 word 与全部实词中心词，
+    # 避免同一短语在 sdk 能查到、在学段学习包里却只挂到首个词。
+    from cijie.sdk import _phrase_index
+
+    phrases: Dict[str, List[Dict[str, str]]] = _phrase_index()
     usage: Dict[str, List[Dict[str, str]]] = {}
     for r in usage_rows:
         w = (r.get("word") or "").strip().lower()

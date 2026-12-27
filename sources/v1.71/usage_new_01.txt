@@ -1,0 +1,56 @@
+fifteen|num|fifteen minutes|十五分钟|基数词 fifteen 后接可数名词复数；表示时长时 minute 要用复数|neutral|Fifteen minutes of reading before bed helps me relax.|睡前读十五分钟书能帮我放松。
+per|prep|per person|每人|per 表示“每、每一”，后面接单数名词，如 per person、per day|neutral|The museum ticket costs ten yuan per person.|博物馆门票每人十元。
+bye|interj|bye for now|先再见啦|bye 用于告别；bye for now 表示暂时告别，之后还会联系|informal|I waved and said, "Bye for now!" at the school gate.|我在校门口挥手说了声“先再见啦！”
+eleven|num|eleven students|十一名学生|基数词 eleven 后接可数名词复数；不要写成 eleven student|neutral|Eleven students answered the quick maths quiz correctly.|十一名学生正确完成了速算小测。
+fourth|num|the fourth floor|四楼|序数词 fourth 前通常加 the，表示顺序“第四”|neutral|Our reading room is on the fourth floor of the library.|我们的阅览室在图书馆四楼。
+fourteen|num|fourteen days|十四天|基数词 fourteen 后接可数名词复数；fortnight 也表示十四天|neutral|The science project took fourteen days from start to finish.|这个科学项目从头到尾花了十四天。
+saturday|noun|on Saturday|在星期六|星期名称前用介词 on，且 Saturday 首字母必须大写|neutral|We practise basketball on Saturday morning.|我们星期六上午练篮球。
+june|noun|in June|在六月|月份名称前用介词 in，且 June 首字母必须大写|neutral|The school art show opens in June.|学校艺术展在六月开幕。
+august|noun|in August|在八月|月份名称前用介词 in，且 August 首字母必须大写|neutral|The nights stay warm in August here.|这里八月的夜晚仍然很暖和。
+july|noun|in July|在七月|月份名称前用介词 in，且 July 首字母必须大写|neutral|Our family visits the lake in July.|我们一家七月去湖边。
+sixty|num|sixty seconds|六十秒|基数词 sixty 后接可数名词复数；sixty 表示“六十”|neutral|A full minute has sixty seconds.|完整的一分钟有六十秒。
+april|noun|in April|在四月|月份名称前用介词 in，且 April 首字母必须大写|neutral|The cherry trees bloom in April.|樱花树在四月开花。
+autumn|noun|in autumn|在秋天|表示季节时常用 in autumn；英式英语常用 autumn，美式英语常用 fall|neutral|The leaves turn golden in autumn.|秋天树叶变成金黄色。
+eighteen|num|eighteen books|十八本书|基数词 eighteen 后接可数名词复数；eighteen 表示“十八”|neutral|The class donated eighteen books to the reading corner.|全班给阅读角捐了十八本书。
+sixteen|num|sixteen players|十六名队员|基数词 sixteen 后接可数名词复数；不要漏掉 -teen|neutral|Sixteen players joined the football training camp.|十六名队员参加了足球训练营。
+driver|noun|bus driver|公交车司机|driver 表示“司机”，常见搭配为 bus driver；具体指某位司机时可用姓氏加 Driver|neutral|The bus driver waited until everyone was seated.|公交车司机等到大家都坐好才开车。
+dad|noun|my dad|我爸爸|dad 常用于日常口语；说“我爸爸”时用 my dad，不在 dad 后直接加姓名|informal|My dad taught me how to repair a bike chain.|我爸爸教我怎么修自行车链条。
+pig|noun|a pig|一头猪|pig 是可数名词，单数前要加 a 或 the，复数直接加 -s|neutral|A pig rolled over in the mud beside the fence.|一头猪在栅栏旁的泥地里打了个滚。
+egg|noun|an egg|一个鸡蛋|egg 以元音音素开头，单数前用 an 而不是 a|neutral|I added an egg to the pancake batter.|我往煎饼面糊里加了一个鸡蛋。
+hello|interj|hello there|你好呀|hello 用于问候，可单独使用；hello there 更亲切，适合熟人或课堂互动|informal|She smiled and called, "Hello there!" from the doorway.|她站在门口微笑着喊：“你好呀！”
+frog|noun|a green frog|一只绿青蛙|frog 是可数名词，单数前要加 a 或 the；green 作定语放在名词前|neutral|A green frog jumped from the lily pad into the pond.|一只绿青蛙从睡莲叶上跳进了池塘。
+owl|noun|a night owl|夜猫子|owl 本义是猫头鹰；a night owl 比喻习惯晚睡的人|informal|My cousin is a night owl who reads until midnight.|我表哥是个夜猫子，常看书到半夜。
+pet|noun|keep a pet|养宠物|表示“养宠物”常用 keep a pet 或 have a pet，不用 feed a pet 来表示饲养|neutral|Our family keeps a pet rabbit on the balcony.|我们家在阳台上养了一只宠物兔。
+radio|noun|listen to the radio|听收音机|radio 表示广播或收音机；表示“听广播”用 listen to the radio，要保留 the|neutral|Grandpa likes to listen to the radio after dinner.|爷爷喜欢晚饭后听收音机。
+september|noun|in September|在九月|月份名称前用介词 in，且 September 首字母必须大写|neutral|The new library card arrives in September.|新的图书馆借书证在九月发放。
+goat|noun|a mountain goat|一只山羊|goat 是可数名词；mountain goat 指山羊，sheep 则指绵羊，不要混用|neutral|A mountain goat stood calmly on the narrow rock.|一只山羊稳稳地站在狭窄的岩石上。
+jacket|noun|put on a jacket|穿上夹克|表示“穿上”的动作常用 put on a jacket；“穿着”的状态用 wear a jacket|neutral|Put on a jacket before you go outside this evening.|今晚出门前穿上一件夹克。
+seventy|num|seventy pages|七十页|基数词 seventy 后接可数名词复数；seventy 表示“七十”|neutral|She read seventy pages of the adventure story yesterday.|她昨天读了七十页冒险故事。
+thirteen|num|thirteen seats|十三个座位|基数词 thirteen 后接可数名词复数；teen 结尾表示十几|neutral|Thirteen seats were saved for the visiting students.|为来访学生留了十三个座位。
+glasses|noun|a pair of glasses|一副眼镜|表示“一副眼镜”用 a pair of glasses，谓语动词随 pair 变化|neutral|A pair of glasses was left on the piano bench.|钢琴凳上落了一副眼镜。
+monday|noun|on Monday|在星期一|星期名称前用介词 on，且 Monday 首字母必须大写|neutral|Our science club meets on Monday afternoon.|我们科学社在星期一下午活动。
+october|noun|in October|在十月|月份名称前用介词 in，且 October 首字母必须大写|neutral|The school garden looks bright in October.|学校菜园在十月色彩明亮。
+today|adv|today's lesson|今天的课|today 可作时间副词；today's 是所有格，表示“今天的”，后面接名词|neutral|Today's lesson begins with a short listening game.|今天的课以一个简短的听力游戏开始。
+frost|noun|heavy frost|浓霜|frost 多作不可数名词表示“霜”；形容程度可用 heavy frost 或 a hard frost|neutral|Heavy frost covered the grass before sunrise.|日出前浓霜覆盖了草地。
+student|noun|a first-year student|一年级学生|student 是可数名词；first-year 作定语时用连字符，后接 student|neutral|A first-year student showed us where the music room was.|一名一年级学生带我们找到了音乐教室。
+fog|noun|thick fog|浓雾|fog 多作不可数名词；表示雾很浓常用 thick fog，不用 big fog|neutral|Thick fog hid the far side of the lake.|浓雾遮住了湖的对岸。
+pencil|noun|a sharp pencil|一支削尖的铅笔|pencil 是可数名词；描述特征时形容词放在名词前，如 a sharp pencil|neutral|Please bring a sharp pencil to the drawing test.|请带一支削尖的铅笔参加绘画测验。
+chicken|noun|chicken soup|鸡汤|chicken 表示“鸡肉”时不可数；表示“鸡”这种动物时可数，a chicken 指一只鸡|neutral|On cold days, my aunt cooks chicken soup with ginger.|天冷时，我姑姑会用姜炖鸡汤。
+bat|noun|a baseball bat|一根棒球棒|bat 有两个常见义项：球棒和蝙蝠，具体含义要看上下文|neutral|He carried a baseball bat to the afternoon practice.|他带着一根棒球棒去参加下午的训练。
+orange|noun|an orange juice|一杯橙汁|orange 可指橙子或橙色；表示“橙汁”时说 orange juice，不可数|neutral|She ordered orange juice with her breakfast.|她早餐点了一杯橙汁。
+player|noun|team player|有团队精神的队员|player 指运动员或队员；team player 还常用来形容善于合作的人|neutral|A good team player listens before giving advice.|优秀的团队合作者会先倾听再提建议。
+shoe|noun|a running shoe|一只跑鞋|shoe 通常成双出现；单只说 a shoe，一双说 a pair of shoes|neutral|One running shoe was drying beside the back door.|一只跑鞋正在后门旁晾干。
+monkey|noun|a clever monkey|一只聪明的猴子|monkey 是可数名词；描述习性时形容词放在名词前|neutral|A clever monkey opened the box without making a sound.|一只聪明的猴子悄无声息地打开了盒子。
+tomorrow|adv|tomorrow morning|明天早上|tomorrow 本身可作时间副词，前面一般不加介词；tomorrow morning 前也不加 in|neutral|We will visit the science museum tomorrow morning.|我们明天早上要去参观科学博物馆。
+november|noun|in November|在十一月|月份名称前用介词 in，且 November 首字母必须大写|neutral|The first frost often comes in November.|初霜常常在十一月出现。
+hi|interj|hi everyone|大家好|hi 是日常问候语，比 hello 更随意；向多人问好可说 hi everyone|informal|Hi everyone, please open your notebooks to page ten.|大家好，请把笔记本翻到第十页。
+seventeen|num|seventeen minutes|十七分钟|基数词 seventeen 后接可数名词复数；注意 -teen 的拼写|neutral|The walk to the station takes seventeen minutes.|步行去车站要十七分钟。
+culture|noun|local culture|当地文化|culture 指文化时多作不可数名词；表示多种文化时可用 cultures|neutral|The festival helps visitors learn about local culture.|这个节日帮助游客了解当地文化。
+sofa|noun|on the sofa|在沙发上|sofa 是可数名词；表示坐在沙发表面用 on the sofa，不用 in the sofa|neutral|The cat fell asleep on the sofa beside my schoolbag.|猫在书包旁的沙发上睡着了。
+elephant|noun|an elephant|一头大象|elephant 以元音音素开头，单数前用 an；复数加 -s|neutral|An elephant can drink a large amount of water each day.|一头大象每天能喝下大量的水。
+map|noun|read a map|看地图|表示“看地图、查地图”常用 read a map，不用 look a map|neutral|We stopped at the corner to read a map.|我们在拐角停下来看地图。
+curtain|noun|draw the curtain|拉上窗帘|表示“拉窗帘”可用 draw the curtain 或 pull the curtain；打开窗帘用 open the curtain|neutral|Please draw the curtain before the film starts.|电影开始前请把窗帘拉上。
+december|noun|in December|在十二月|月份名称前用介词 in，且 December 首字母必须大写|neutral|The town holds a lantern walk in December.|镇上在十二月举行灯笼漫步活动。
+soup|noun|a bowl of soup|一碗汤|soup 通常不可数；计量时用 a bowl of soup，复数形式 soups 指不同种类的汤|neutral|A bowl of soup warmed us up after the windy walk.|顶风散步后，一碗汤让我们暖和起来。
+eighty|num|eighty steps|八十级台阶|基数词 eighty 后接可数名词复数；eighty 表示“八十”|neutral|We counted eighty steps to the top of the tower.|我们数着走了八十级台阶到达塔顶。
+rice|noun|a bowl of rice|一碗米饭|rice 是不可数名词，不能用 a rice 表示“一碗饭”|neutral|He ate a bowl of rice with vegetables for lunch.|他午饭吃了一碗米饭配蔬菜。

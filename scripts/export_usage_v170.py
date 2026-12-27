@@ -43,6 +43,7 @@ BATCH_DIRS = (
     ROOT / "sources" / "v1.68",
     ROOT / "sources" / "v1.69",
     ROOT / "sources" / "v1.70",
+    ROOT / "sources" / "v1.71",
 )
 
 

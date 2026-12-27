@@ -1451,6 +1451,72 @@ sense	function.v167.1	function	noun	功能；函数	The main function of the new
 sense	generation.v167.1	generation	noun	一代人；产生	This story has been passed down from one generation to the next.	G5	这个故事一代代传了下来。
 sense	glance.v167.1	glance	verb	瞥一眼	She glanced at the clock and hurried to the classroom.	G5	她瞥了一眼钟，匆匆赶往教室。
 sense	greet.v167.1	greet	verb	问候；迎接	The students greeted the visiting teacher with a warm song.	G3	学生们用一首温暖的歌迎接来访的老师。
+sense	orange.v171.1	orange	noun	橙子；橙色的果实	She peeled an orange and shared the pieces with her desk mate.	G1	她剥了一个橙子，和同桌分着吃。
+sense	orange.v171.2	orange	adj	橙色的	The team wore orange caps during the autumn walk.	G1	秋季徒步时，队员们戴着橙色的帽子。
+sense	bat.v171.1	bat	noun	蝙蝠	A bat flew across the garden just after sunset.	G2	日落刚过，一只蝙蝠飞过了花园。
+sense	bat.v171.2	bat	noun	球棒	He wiped the dust off his bat before the match.	G2	比赛前他擦掉了球棒上的灰。
+sense	glasses.v171.1	glasses	noun	眼镜	Her new glasses help her see the board clearly.	G1	她的新眼镜帮她清楚地看黑板。
+sense	glasses.v171.2	glasses	noun	玻璃杯（glass 的复数）	Two clean glasses stood upside down on the drying rack.	G2	两只干净的玻璃杯倒扣在沥水架上。
+sense	toast.v171.1	toast	noun	吐司；烤面包片	He spread butter on warm toast and ate it slowly.	G2	他把黄油涂在热吐司上，慢慢吃着。
+sense	toast.v171.2	toast	verb	为……干杯	The whole class raised their cups to toast the retiring teacher.	G3	全班举起杯子，为退休的老师干杯。
+sense	jam.v171.1	jam	noun	果酱	She made jam from the plums in their garden.	G2	她用自家园子里的李子做了果酱。
+sense	jam.v171.2	jam	verb	挤进；卡住	The last box did not jam into the crowded cupboard.	G3	最后一个箱子并没有卡在塞满的柜子里。
+sense	map.v171.1	map	noun	地图	A hand-drawn map showed the way to the old well.	G2	一张手绘地图标出了去老井的路。
+sense	map.v171.2	map	verb	绘制地图；规划	The students mapped the trees along the riverbank.	G4	学生们绘制了河岸边的树木分布图。
+sense	chicken.v171.1	chicken	noun	鸡	A brown chicken walked across the farmyard with her chicks.	G1	一只棕色的鸡带着小鸡穿过农家院子。
+sense	chicken.v171.2	chicken	noun	鸡肉	We added chicken and mushrooms to the hot pot.	G2	我们往火锅里加了鸡肉和蘑菇。
+sense	snow.v171.1	snow	noun	雪	Fresh snow covered the path before breakfast.	G1	早饭前新雪覆盖了小路。
+sense	snow.v171.2	snow	verb	下雪	It began to snow while we were waiting for the bus.	G1	我们等公交车时开始下雪了。
+sense	rain.v171.1	rain	noun	雨	The steady rain made the playground shine.	G1	绵绵的雨让操场亮闪闪的。
+sense	rain.v171.2	rain	verb	下雨	It may rain later, so bring a light coat.	G1	晚点可能下雨，带件薄外套吧。
+sense	white.v171.1	white	adj	白色的	A white feather floated down onto the lake.	G1	一根白色的羽毛飘落到湖面上。
+sense	white.v171.2	white	noun	白色	The room is painted in soft white and pale blue.	G2	房间刷成了柔和的白色和淡蓝色。
+sense	black.v171.1	black	adj	黑色的	A black cat slept quietly under the bench.	G1	一只黑猫安静地睡在长椅下。
+sense	black.v171.2	black	noun	黑色	She chose black for the cover of her sketchbook.	G2	她为速写本选了黑色封面。
+sense	red.v171.1	red	adj	红色的	A red lantern hung beside the gate.	G1	门边挂着一盏红灯笼。
+sense	red.v171.2	red	noun	红色	The artist mixed red and yellow to make orange.	G2	画家把红色和黄色混合调出橙色。
+sense	green.v171.1	green	adj	绿色的	Green leaves began to appear on the willow branches.	G1	柳枝上开始冒出绿叶。
+sense	green.v171.2	green	noun	绿色	The garden looks peaceful in every shade of green.	G2	菜园在深浅不一的绿色中显得宁静。
+sense	gold.v171.1	gold	noun	黄金	The old ring was made of gold and kept in a wooden box.	G3	这枚旧戒指是黄金做的，放在木盒里。
+sense	gold.v171.2	gold	adj	金色的	Gold leaves covered the path in late autumn.	G2	深秋时金色的叶子铺满了小路。
+sense	rose.v171.1	rose	noun	玫瑰	A pink rose opened beside the garden wall.	G2	花园墙边开了一朵粉玫瑰。
+sense	rose.v171.2	rose	verb	升起（rise 的过去式）	The hot-air balloon rose slowly above the field.	G3	热气球缓缓升到田野上空。
+sense	brown.v171.1	brown	adj	棕色的	A brown paper bag held the fresh bread.	G1	一个棕色纸袋装着新鲜面包。
+sense	brown.v171.2	brown	noun	棕色	The leaves turn brown when the cold wind arrives.	G2	冷风吹来时，树叶变成了棕色。
+sense	yellow.v171.1	yellow	adj	黄色的	A yellow kite danced above the beach.	G1	一只黄风筝在海滩上空飞舞。
+sense	yellow.v171.2	yellow	noun	黄色	Yellow is the colour of the school bus.	G2	黄色是校车的颜色。
+sense	grey.v171.1	grey	adj	灰色的	A grey cloud moved slowly over the hills.	G1	一片灰云缓缓移过山丘。
+sense	grey.v171.2	grey	noun	灰色	The fence was painted a quiet grey.	G2	栅栏刷成了安静的灰色。
+sense	gray.v171.1	gray	adj	灰色的（美式拼写）	The gray stone bridge crosses the narrow river.	G1	那座灰色石桥横跨窄窄的河面。
+sense	gray.v171.2	gray	noun	灰色（美式拼写）	He mixed white and black to make gray.	G2	他把白色和黑色混合调出了灰色。
+sense	hot.v171.1	hot	adj	热的	The soup is still hot, so blow on it first.	G1	汤还很热，先吹一吹再喝。
+sense	hot.v171.2	hot	adj	辣的	This pepper is too hot for my little brother.	G2	这种辣椒对我弟弟来说太辣了。
+sense	flower.v171.1	flower	noun	花	A small flower grew between two stones.	G1	一朵小花从两块石头之间长了出来。
+sense	flower.v171.2	flower	verb	开花	These lilies flower in early summer.	G3	这些百合在初夏开花。
+sense	game.v171.1	game	noun	游戏	The children invented a word game for the rainy afternoon.	G1	孩子们为下雨的下午发明了一个文字游戏。
+sense	game.v171.2	game	noun	比赛；一场	Our team won the second game by one point.	G2	我们队以一分之差赢了第二场比赛。
+sense	club.v171.1	club	noun	俱乐部；社团	The chess club meets in the library every Wednesday.	G2	国际象棋社每周三在图书馆活动。
+sense	club.v171.2	club	noun	棍棒	The old club was kept beside the fireplace.	G3	那根旧木棒放在壁炉旁。
+sense	drum.v171.1	drum	noun	鼓	A bright red drum stood at the front of the stage.	G1	舞台前方放着一面鲜红的鼓。
+sense	drum.v171.2	drum	verb	击鼓；敲鼓	He likes to drum on the table when a song is playing.	G3	放歌时他喜欢在桌上敲鼓点。
+sense	volunteer.v171.1	volunteer	verb	自愿做	Many students volunteer to guide visitors at the museum.	G6	许多学生自愿在博物馆为游客引导。
+sense	volunteer.v171.2	volunteer	noun	志愿者	A volunteer showed the older visitors where to sit.	G5	一名志愿者带年长的游客去了座位。
+sense	repair.v171.1	repair	verb	修理	The shop will repair the broken chair before Friday.	G5	商店会在星期五前修好那把坏椅子。
+sense	repair.v171.2	repair	noun	修理；维修	The old clock needs a careful repair.	G5	那座旧钟需要仔细修理。
+sense	ruler.v171.1	ruler	noun	尺子	She used a ruler to draw a straight line.	G1	她用尺子画了一条直线。
+sense	ruler.v171.2	ruler	noun	统治者	The story tells of a wise ruler who listened to farmers.	G4	这个故事讲一位倾听农民声音的贤明统治者。
+sense	player.v171.1	player	noun	运动员；选手	The young player practised passing with her teammate.	G2	这名年轻选手和队友练习传球。
+sense	player.v171.2	player	noun	播放器	The small player can store more than a hundred songs.	G4	这个小播放器能存一百多首歌。
+sense	painter.v171.1	painter	noun	画家	The painter mixed blue and white for the winter sky.	G2	画家调出蓝白两色来画冬日天空。
+sense	painter.v171.2	painter	noun	油漆工	A painter put a fresh coat on the classroom door.	G3	油漆工给教室门刷了一层新漆。
+sense	champion.v171.1	champion	noun	冠军	The team celebrated after becoming the city champion.	G2	球队成为市冠军后庆祝了一番。
+sense	champion.v171.2	champion	verb	捍卫；拥护	She has long championed clean water for her village.	G7	她长期为村里的清洁用水奔走呼吁。
+sense	review.v171.1	review	verb	复习；回顾	Please review the key steps before the practical test.	G5	实操测验前请复习关键步骤。
+sense	review.v171.2	review	noun	复习；评论	Her book review appeared in the school magazine.	G5	她的书评发表在校刊上。
+sense	tidy.v171.1	tidy	adj	整洁的	His desk is always tidy, with pencils in a row.	G2	他的书桌总是很整洁，铅笔排成一行。
+sense	tidy.v171.2	tidy	verb	整理	We tidy the reading corner every Friday afternoon.	G2	我们每周五下午整理阅读角。
+sense	organize.v171.1	organize	verb	组织	The students organized a charity book sale for the village.	G6	学生们为村里组织了一场慈善书展。
+sense	organize.v171.2	organize	verb	整理；安排	She organized her notes by topic before the exam.	G6	考试前她按主题整理了笔记。
 phrase	phrase.0001	get up		起床	I get up at six on school days.	G1	上学日我六点起床。
 phrase	phrase.0002	go to bed		上床睡觉	The children go to bed before nine.	G1	孩子们九点前上床睡觉。
 phrase	phrase.0003	look after		照看；照顾	Could you look after my cat this weekend?	G2	这个周末你能帮我照看猫吗？
@@ -3294,3 +3360,140 @@ phrase	phrase.1840	strive for		努力争取	The young athletes strive for steady
 phrase	phrase.1841	subscribe to		订阅；赞同	Our class subscribes to a science magazine for the reading corner.	G6	我们班为阅读角订阅了一本科学杂志。
 phrase	phrase.1842	on the threshold of		即将；在……开端	The town stands on the threshold of a greener future.	G7	这个小镇正站在更绿色未来的门槛上。
 phrase	phrase.1843	in keeping with		与……一致	Her calm answer was in keeping with her character.	G7	她冷静的回答与她的性格一致。
+phrase	phrase.1844	orange juice		橙汁	A glass of orange juice came with the breakfast set.	G1	早餐套餐配了一杯橙汁。
+phrase	phrase.1845	orange light		橙色的灯光	The orange light of sunset filled the kitchen.	G2	落日的橙色灯光洒满了厨房。
+phrase	phrase.1846	a baseball bat		一根棒球棒	A baseball bat leaned against the wall of the sports shed.	G2	一根棒球棒靠在体育器材棚的墙上。
+phrase	phrase.1847	a pair of glasses		一副眼镜	He put a pair of glasses on the desk before reading.	G1	他读书前把一副眼镜放在书桌上。
+phrase	phrase.1848	a piece of toast		一片吐司	She ate a piece of toast with tea before school.	G2	上学前她就着茶吃了一片吐司。
+phrase	phrase.1849	toast to		为……干杯	The students raised their cups to toast to the end of the term.	G3	学生们举杯为本学期结束干杯。
+phrase	phrase.1850	a jar of jam		一罐果酱	A jar of jam stood beside the bread on the table.	G2	一罐果酱放在桌上的面包旁。
+phrase	phrase.1851	traffic jam		交通堵塞	A traffic jam kept the school bus on the bridge for ten minutes.	G3	交通堵塞让校车在桥上停了十分钟。
+phrase	phrase.1852	a map of		一张……的地图	We drew a map of the school garden for new students.	G2	我们为新同学画了一张学校菜园的地图。
+phrase	phrase.1853	on the map		在地图上	The small island is only a dot on the map.	G2	那个小岛在地图上只是一个小点。
+phrase	phrase.1854	chicken soup		鸡汤	A bowl of chicken soup warmed her up after the rain.	G1	淋雨后一碗鸡汤让她暖和起来。
+phrase	phrase.1855	fried chicken		炸鸡	The smell of fried chicken filled the kitchen.	G2	炸鸡的香味充满了厨房。
+phrase	phrase.1856	heavy snow		大雪	Heavy snow closed the mountain road for two days.	G1	大雪使山路封闭了两天。
+phrase	phrase.1857	in the snow		在雪地里	The children built a small castle in the snow.	G1	孩子们在雪地里堆了一座小城堡。
+phrase	phrase.1858	heavy rain		大雨	Heavy rain turned the path into a small stream.	G1	大雨把小路变成了一条小溪。
+phrase	phrase.1859	white as snow		洁白如雪	The petals looked white as snow in the morning light.	G2	晨光中花瓣洁白如雪。
+phrase	phrase.1860	black and white		黑白的	Our class made a black and white poster for the notice board.	G2	我们班为公告栏做了一张黑白海报。
+phrase	phrase.1861	in red		穿着红色	The lead singer appeared in red for the final song.	G2	领唱在最后一首歌时穿着红色登场。
+phrase	phrase.1862	green space		绿地	The new park adds green space to our neighbourhood.	G2	新公园为社区增添了绿地。
+phrase	phrase.1863	a gold medal		一枚金牌	She won a gold medal in the long jump.	G2	她在跳远比赛中赢得一枚金牌。
+phrase	phrase.1864	a red rose		一朵红玫瑰	He placed a red rose in a glass of water.	G2	他把一朵红玫瑰插进一杯水里。
+phrase	phrase.1865	brown bread		全麦面包；棕色面包	They served brown bread with butter and cheese.	G2	他们端上了配黄油和奶酪的全麦面包。
+phrase	phrase.1866	a yellow card		一张黄牌	The referee showed a yellow card for the rough tackle.	G3	裁判因粗鲁的铲球出示了一张黄牌。
+phrase	phrase.1867	a grey sky		灰色的天空	A grey sky hung over the harbour all morning.	G2	整个上午，灰色的天空笼罩着港口。
+phrase	phrase.1868	turn gray		变成灰色	His hair began to turn gray in his forties.	G4	他四十多岁时头发开始变灰。
+phrase	phrase.1869	hot water		热水	She poured hot water into the teapot and waited.	G1	她把热水倒进茶壶里等着。
+phrase	phrase.1870	a hot day		炎热的一天	We stayed near the fountain on a hot day.	G1	炎热的一天，我们待在喷泉附近。
+phrase	phrase.1871	a bunch of flowers		一束花	He bought a bunch of flowers for his teacher.	G1	他给老师买了一束花。
+phrase	phrase.1872	flowers open		花朵开放	The flowers open early when the spring sun returns.	G2	春天太阳回来时，花朵很早就开放了。
+phrase	phrase.1873	a football game		一场足球赛	The whole town came to watch the football game.	G1	全镇的人都来看这场足球赛。
+phrase	phrase.1874	a board game		一款桌游	We played a board game while the storm passed.	G2	暴风雨过去时，我们玩了一款桌游。
+phrase	phrase.1875	a book club		读书会	The book club meets in the school library every month.	G2	读书会每月在学校图书馆活动。
+phrase	phrase.1876	join a club		加入一个社团	She decided to join a club that protects local birds.	G2	她决定加入一个保护本地鸟类的社团。
+phrase	phrase.1877	play the drum		打鼓	He began to play the drum in the school band.	G1	他开始在学校乐队打鼓。
+phrase	phrase.1878	drum up		鼓动；激起	The volunteers tried to drum up support for the river clean-up.	G6	志愿者们努力为清理河流争取支持。
+phrase	phrase.1879	repair a bike		修理自行车	He learned to repair a bike at the community centre.	G5	他在社区中心学会了修自行车。
+phrase	phrase.1880	under repair		正在维修	The footbridge is under repair until the end of the month.	G5	这座人行桥正在维修，月底前完工。
+phrase	phrase.1881	a ruler and a pencil		一把尺子和一支铅笔	Each student received a ruler and a pencil for the maths test.	G1	每名学生领到一把尺子和一支铅笔参加数学测验。
+phrase	phrase.1882	a team player		有团队精神的队员	She is a team player who always encourages others.	G2	她很有团队精神，总是鼓励别人。
+phrase	phrase.1883	an oil painting by a painter		一位画家画的油画	The hall displayed an oil painting by a local painter.	G2	大厅里展出了一位本地画家的油画。
+phrase	phrase.1884	a chess champion		国际象棋冠军	A chess champion visited the club and played ten games at once.	G2	一位国际象棋冠军来到社团，同时下了十盘棋。
+phrase	phrase.1885	review notes		复习笔记	She likes to review notes with a cup of warm milk.	G5	她喜欢配一杯热牛奶复习笔记。
+phrase	phrase.1886	a tidy room		整洁的房间	A tidy room makes it easier to find your books.	G2	整洁的房间让你更容易找到书。
+phrase	phrase.1887	organize a trip		组织一次出行	The geography club organized a trip to the wetlands.	G6	地理社组织了一次湿地出行。
+phrase	phrase.1888	per day		每天	He drinks about six glasses of water per day.	G3	他每天大约喝六杯水。
+phrase	phrase.1889	per cent		百分之……	Nearly eighty per cent of the class walks to school.	G3	班里近百分之八十的学生步行上学。
+phrase	phrase.1890	say bye		说再见	She waved to say bye before boarding the bus.	G1	上车前她挥手说再见。
+phrase	phrase.1891	fourteen days		十四天	The reading challenge lasts fourteen days in winter.	G2	冬季阅读挑战持续十四天。
+phrase	phrase.1892	on Saturday morning		在星期六上午	We clean the school garden on Saturday morning.	G2	我们星期六上午清理学校菜园。
+phrase	phrase.1893	in early June		在六月初	The swallows return to the village in early June.	G2	燕子在六月初回到村里。
+phrase	phrase.1894	in late August		在八月下旬	The harvest fair takes place in late August.	G2	丰收集市在八月下旬举行。
+phrase	phrase.1895	in mid-July		在七月中旬	The summer camp opens in mid-July.	G2	夏令营在七月中旬开营。
+phrase	phrase.1896	in early April		在四月初	The first tea leaves are picked in early April.	G2	头批茶叶在四月初采摘。
+phrase	phrase.1897	a cold autumn		一个寒冷的秋天	The farmers prepared extra hay for a cold autumn.	G2	农民们为寒冷的秋天多备了干草。
+phrase	phrase.1898	a bus driver		公交车司机	The bus driver helped an older passenger carry her bag.	G2	公交车司机帮一位年长乘客提包。
+phrase	phrase.1899	a pet dog		一只宠物狗	Their pet dog waits by the door every afternoon.	G1	他们的宠物狗每天下午都在门边等候。
+phrase	phrase.1900	listen to the radio		听收音机	My grandfather listens to the radio while cooking.	G1	我爷爷做饭时听收音机。
+phrase	phrase.1901	a goat farm		山羊农场	The children visited a goat farm outside the town.	G2	孩子们参观了城外的山羊农场。
+phrase	phrase.1902	a winter jacket		一件冬季夹克	He packed a winter jacket for the mountain trip.	G2	他为山路旅行装了一件冬季夹克。
+phrase	phrase.1903	in October		在十月	The leaves turn red in October.	G1	树叶在十月变红。
+phrase	phrase.1904	a pair of shoes		一双鞋	She put a pair of shoes by the front door.	G1	她把一双鞋放在前门旁。
+phrase	phrase.1905	a clever monkey		一只聪明的猴子	A clever monkey used a stick to reach the fruit.	G2	一只聪明的猴子用树枝够到了水果。
+phrase	phrase.1906	tomorrow afternoon		明天下午	The science show will begin tomorrow afternoon.	G1	科学展演将在明天下午开始。
+phrase	phrase.1907	in November		在十一月	The town holds its lantern festival in November.	G2	镇子在十一月举办灯笼节。
+phrase	phrase.1908	local culture		当地文化	The museum introduces local culture through everyday objects.	G3	博物馆通过日常物品介绍当地文化。
+phrase	phrase.1909	a sofa bed		沙发床	The small room has a sofa bed for guests.	G3	这个小房间有一张给客人用的沙发床。
+phrase	phrase.1910	an elephant herd		一群大象	An elephant herd crossed the river at dusk.	G2	黄昏时一群大象过了河。
+phrase	phrase.1911	read a map		看地图	We stopped to read a map at the crossroads.	G2	我们在十字路口停下来看地图。
+phrase	phrase.1912	draw the curtains		拉上窗帘	Please draw the curtains before the film begins.	G2	电影开始前请拉上窗帘。
+phrase	phrase.1913	in December		在十二月	The first snow usually falls in December.	G2	第一场雪通常在十二月下。
+phrase	phrase.1914	a bowl of soup		一碗汤	A bowl of soup was waiting on the table after school.	G1	放学后桌上等着一碗汤。
+phrase	phrase.1915	a bowl of rice		一碗米饭	He ordered a bowl of rice and some green vegetables.	G1	他点了一碗米饭和一些青菜。
+phrase	phrase.1916	on the shelf		在架子上	The new atlas is on the shelf beside the dictionary.	G2	新地图册在字典旁的架子上。
+phrase	phrase.1917	in January		在一月	The winter reading programme begins in January.	G2	冬季阅读计划在一月开始。
+phrase	phrase.1918	a noisy street		一条吵闹的街道	The once noisy street became quiet after the market closed.	G2	集市散后，原本吵闹的街道安静下来。
+phrase	phrase.1919	play baseball		打棒球	The students play baseball on the field after lunch.	G2	学生们午饭后在场上打棒球。
+phrase	phrase.1920	a butterfly garden		蝴蝶园	The school planted a butterfly garden beside the wall.	G2	学校在墙边建了一个蝴蝶园。
+phrase	phrase.1921	on Friday evening		在星期五晚上	We watched a short play on Friday evening.	G2	我们星期五晚上看了一出短剧。
+phrase	phrase.1922	a tiger reserve		老虎保护区	A tiger reserve protects forests and nearby rivers.	G3	老虎保护区保护森林和附近河流。
+phrase	phrase.1923	on the playground		在操场上	The children played skipping games on the playground.	G2	孩子们在操场上玩跳绳游戏。
+phrase	phrase.1924	a beef noodle shop		一家牛肉面馆	A beef noodle shop opened near the school gate.	G2	校门口附近开了一家牛肉面馆。
+phrase	phrase.1925	a piece of candy		一块糖	She offered a piece of candy to the crying child.	G1	她给哭泣的孩子递了一块糖。
+phrase	phrase.1926	a cheese sandwich		一个奶酪三明治	He packed a cheese sandwich and an apple for lunch.	G2	他午饭带了一个奶酪三明治和一个苹果。
+phrase	phrase.1927	brush one's teeth		刷牙	Children should brush their teeth after breakfast and before bed.	G1	孩子们应该在早饭后和睡前刷牙。
+phrase	phrase.1928	a cupboard door		一扇橱柜门	The cupboard door squeaked when she opened it.	G2	她打开橱柜门时，门吱吱作响。
+phrase	phrase.1929	in February		在二月	The school skiing trip is planned for February.	G2	学校的滑雪旅行安排在二月。
+phrase	phrase.1930	a desk drawer		书桌抽屉	He kept his stamps in a desk drawer for years.	G2	他把邮票在书桌抽屉里放了好多年。
+phrase	phrase.1931	an expensive restaurant		一家昂贵的餐厅	They chose a small café instead of an expensive restaurant.	G4	他们选了一家小咖啡馆，而不是昂贵的餐厅。
+phrase	phrase.1932	an ant colony		一个蚁群	An ant colony can carry food many times its weight.	G3	一个蚁群能搬运比自身重很多倍的食物。
+phrase	phrase.1933	fly a kite		放风筝	The best place to fly a kite is the open field.	G1	放风筝最好的地方是开阔的田野。
+phrase	phrase.1934	a flying insect		一只飞虫	A flying insect landed on the window glass.	G2	一只飞虫落在了窗玻璃上。
+phrase	phrase.1935	a school skirt		一条校裙	She hung her school skirt behind the door.	G1	她把校裙挂在了门后。
+phrase	phrase.1936	a wooden spoon		一把木勺	He stirred the sauce with a wooden spoon.	G2	他用木勺搅了搅酱汁。
+phrase	phrase.1937	a snowy roof		积雪的屋顶	A snowy roof made the old house look like a postcard.	G2	积雪的屋顶让老房子像一张明信片。
+phrase	phrase.1938	a mild climate		温和的气候	A mild climate allows flowers to bloom in winter.	G4	温和的气候让花儿在冬天也能开放。
+phrase	phrase.1939	a world champion		世界冠军	The swimmer became a world champion at nineteen.	G2	这位游泳运动员十九岁成为世界冠军。
+phrase	phrase.1940	feel thirsty		感到口渴	The hikers began to feel thirsty after the long climb.	G1	长途攀登后，徒步者开始感到口渴。
+phrase	phrase.1941	visit a museum		参观博物馆	Our class will visit a museum of local history.	G2	我们班将参观一座地方历史博物馆。
+phrase	phrase.1942	a baked potato		一个烤土豆	A baked potato with cheese made a quick dinner.	G2	一个加奶酪的烤土豆成了一顿快捷晚餐。
+phrase	phrase.1943	on Thursday afternoon		在星期四下午	The reading group meets on Thursday afternoon.	G2	阅读小组在星期四下午活动。
+phrase	phrase.1944	a rainbow after the rain		雨后的彩虹	A rainbow after the rain appeared above the hills.	G2	雨后的彩虹出现在山丘上空。
+phrase	phrase.1945	in the top drawer		在最上面的抽屉里	The spare keys are kept in the top drawer of the desk.	G2	备用钥匙放在书桌最上面的抽屉里。
+phrase	phrase.1946	on Tuesday morning		在星期二上午	We have a short music lesson on Tuesday morning.	G2	我们星期二上午有一节简短的音乐课。
+phrase	phrase.1947	on Wednesday afternoon		在星期三下午	The art club paints on Wednesday afternoon.	G2	美术社在星期三下午画画。
+phrase	phrase.1948	strawberry jam		草莓酱	He spread strawberry jam on a slice of toast.	G2	他把草莓酱涂在一片吐司上。
+phrase	phrase.1949	a music player		一个音乐播放器	She listens to stories on a music player before bed.	G3	她睡前用音乐播放器听故事。
+phrase	phrase.1950	a tennis racket		一把网球拍	He left a tennis racket beside the sports bag.	G2	他把一把网球拍落在了运动包旁。
+phrase	phrase.1951	a software update		一次软件更新	A software update fixed the sound problem on the laptop.	G4	一次软件更新修复了笔记本电脑的声音问题。
+phrase	phrase.1952	a rainy weekend		一个下雨的周末	They planned a rainy weekend of cooking and reading.	G2	他们安排了一个做饭、读书的雨天周末。
+phrase	phrase.1953	in the cabinet		在柜子里	The first-aid box is kept in the cabinet by the door.	G2	急救箱放在门边的柜子里。
+phrase	phrase.1954	at a concert		在音乐会上	The youth orchestra played three pieces at a concert.	G2	青年管弦乐团在音乐会上演奏了三首曲子。
+phrase	phrase.1955	a seafood restaurant		一家海鲜餐厅	A small seafood restaurant overlooks the harbour.	G2	一家小海鲜餐厅俯瞰着港口。
+phrase	phrase.1956	a giant panda		一只大熊猫	A giant panda munched bamboo in the shade.	G2	一只大熊猫在阴凉处嚼着竹子。
+phrase	phrase.1957	a glass of juice		一杯果汁	She drank a glass of juice after the run.	G1	跑完步后她喝了一杯果汁。
+phrase	phrase.1958	a slice of toast		一片吐司	He ate a slice of toast while waiting for the bus.	G2	他边等公交车边吃了一片吐司。
+phrase	phrase.1959	a delivery truck		一辆送货卡车	A delivery truck brought new desks to the school.	G2	一辆送货卡车把新书桌运到了学校。
+phrase	phrase.1960	collect data		收集数据	The students collected data on how much water they used.	G4	学生们收集了自己用水量的数据。
+phrase	phrase.1961	volunteer to help		自愿帮忙	Several parents volunteered to help at the sports day.	G6	几位家长自愿在运动会帮忙。
+phrase	phrase.1962	a folk singer		一位民谣歌手	A folk singer sang about rivers and old friends.	G2	一位民谣歌手唱起了河流和老朋友。
+phrase	phrase.1963	an outdoor concert		一场户外音乐会	An outdoor concert drew a large crowd to the park.	G2	一场户外音乐会吸引了很多人到公园。
+phrase	phrase.1964	a bus ticket		一张公交车票	Keep your bus ticket until you get off.	G2	下车前请保留好公交车票。
+phrase	phrase.1965	a polite reply		一个有礼貌的回复	He wrote a polite reply to the invitation.	G3	他给邀请写了一个有礼貌的回复。
+phrase	phrase.1966	improve rapidly		迅速提高	Her reading speed began to improve rapidly with daily practice.	G5	每天练习后，她的阅读速度开始迅速提高。
+phrase	phrase.1967	invite a friend		邀请一位朋友	She decided to invite a friend to the school concert.	G3	她决定邀请一位朋友去学校音乐会。
+phrase	phrase.1968	argue over		为……争论	The children argued over who should feed the class rabbit.	G4	孩子们为谁该喂班级兔子争论起来。
+phrase	phrase.1969	deal with stress		应对压力	Taking a short walk can help you deal with stress.	G5	短暂散步能帮你应对压力。
+phrase	phrase.1970	heavy traffic		繁忙的交通	Heavy traffic delayed the school bus by twenty minutes.	G3	繁忙的交通让校车晚了二十分钟。
+phrase	phrase.1971	invent a machine		发明一台机器	The students tried to invent a machine to sort waste.	G4	学生们尝试发明一台给垃圾分拣的机器。
+phrase	phrase.1972	organize a book fair		组织一场书展	The school will organize a book fair next month.	G6	学校下个月将组织一场书展。
+phrase	phrase.1973	below zero		零度以下	The temperature dropped below zero overnight.	G4	夜里气温降到了零度以下。
+phrase	phrase.1974	a bike lane		一条自行车道	A new bike lane runs along the river.	G3	一条新的自行车道沿着河边延伸。
+phrase	phrase.1975	finish homework		完成作业	He likes to finish homework before dinner.	G1	他喜欢在晚饭前完成作业。
+phrase	phrase.1976	review a lesson		复习一节课	We review a lesson by explaining it to a partner.	G5	我们通过给同伴讲解来复习一节课。
+phrase	phrase.1977	solve a puzzle		解出一道谜题	It took the group ten minutes to solve a puzzle.	G4	小组花了十分钟解出一道谜题。
+phrase	phrase.1978	tidy a desk		整理书桌	She likes to tidy a desk before starting a new project.	G2	她喜欢在开始新项目前整理书桌。
+phrase	phrase.1979	reduce waste		减少浪费	The canteen started a campaign to reduce waste.	G5	食堂发起了一项减少浪费的活动。
+phrase	phrase.1980	connect to		连接到	Connect the tablet to the speaker before the lesson.	G4	上课前把平板电脑连接到音箱。

@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import hashlib
+import html
 import json
 import re
 import shutil
@@ -34,6 +35,7 @@ PACK_FILES = (
     "review_checklist.md",
     "passage_lesson.md",
     "parent_report_template.md",
+    "print_pack.html",
 )
 _TOKEN_RE = re.compile(r"[A-Za-z][A-Za-z'-]*")
 
@@ -139,7 +141,7 @@ def _render_guide(
         f"- 含用法易错重点：{usage_words} 词；含多义义项：{sense_words} 词；含固定短语：{phrase_words} 词",
         f"- 内容标记为 high/medium 的词：{flags} 个（请按校内规范复核）",
         f"- 推荐课堂短文：{len(passages)} 篇（见 `passage_lesson.md`，均附原创中文译文与理解题）",
-        "- 配套文件：`preteach_list.tsv`（预教词表）、`usage_focus.md`（用法重点）、`review_checklist.md`（复核清单）、`passage_lesson.md`（短文课卡）、`parent_report_template.md`（家长报告模板）。",
+        "- 配套文件：`preteach_list.tsv`（预教词表）、`usage_focus.md`（用法重点）、`review_checklist.md`（复核清单）、`passage_lesson.md`（短文课卡）、`parent_report_template.md`（家长报告模板）、`print_pack.html`（课堂打印版，浏览器打开后直接打印）。",
         "",
         "## 2. 建议教学流程（5 课时循环，AI 模拟教研建议）",
         "",
@@ -331,6 +333,163 @@ def _render_parent_template(records: Sequence[Mapping[str, Any]]) -> str:
     return "\n".join(lines) + "\n"
 
 
+_PRINT_CSS = """
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 28px; color: #17211b; background: #fff;
+  font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; line-height: 1.58; }
+.sheet { max-width: 860px; margin: 0 auto; }
+.kicker { font: 600 12px/1.3 "Segoe UI", Arial, sans-serif; letter-spacing: .14em;
+  text-transform: uppercase; color: #315c49; margin-bottom: 6px; }
+h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: .02em; }
+h2 { font-size: 17px; margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #26352d; }
+h3 { font-size: 14px; margin: 12px 0 4px; }
+.meta { font: 12.5px/1.5 "Segoe UI", Arial, sans-serif; color: #4b5a52; margin-bottom: 14px; }
+.note { border-left: 3px solid #6b7f73; padding: 6px 10px; background: #f4f7f5; font-size: 12.5px; margin: 10px 0 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+th, td { text-align: left; vertical-align: top; border-bottom: .6px solid #b8c4bc; padding: 5px 6px; }
+th { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; color: #315c49; }
+.ipa { font-family: "Segoe UI", Arial, sans-serif; color: #435249; white-space: nowrap; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
+.card { border: .7px solid #aebcb3; padding: 9px 11px; page-break-inside: avoid; }
+.card h3 { margin-top: 0; }
+.en { font-family: Georgia, "Times New Roman", serif; }
+.zh { color: #3f4c45; }
+.pitfall { font-size: 12px; color: #4a3d2b; background: #faf6ec; padding: 5px 7px; margin-top: 4px; }
+ol, ul { margin: 5px 0 5px 20px; padding: 0; }
+li { margin: 3px 0; }
+.passage p { margin: 6px 0; }
+.questions li { margin-bottom: 7px; }
+.answer { font-size: 12px; color: #4b5a52; }
+.lines { margin-top: 8px; }
+.line { border-bottom: .8px solid #6c7a72; height: 30px; }
+.wordbank { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; border: .7px dashed #6c7a72;
+  padding: 7px 9px; margin: 6px 0 8px; }
+.footer { margin-top: 22px; padding-top: 8px; border-top: .7px solid #aebcb3; font-size: 11px; color: #5c6a62; }
+@media print {
+  @page { size: A4; margin: 14mm 13mm; }
+  body { padding: 0; font-size: 11.5pt; }
+  .sheet { max-width: none; }
+  h2 { break-after: avoid; }
+  .page-break { break-before: page; }
+  .no-print { display: none; }
+}
+"""
+
+
+def _render_print_pack(
+    *,
+    preset: Optional[str],
+    label: str,
+    records: Sequence[Mapping[str, Any]],
+    passages: Sequence[Mapping[str, Any]],
+    generated_at: Optional[str],
+) -> str:
+    """生成自包含、可离线打印的 A4 课堂讲义（v1.71）。"""
+    e = lambda v: html.escape(str(v if v is not None else ""), quote=True)
+    version = e(__version__)
+    shown = records[:24]
+    usages: List[Tuple[Mapping[str, Any], Mapping[str, Any]]] = []
+    for rec in records:
+        for u in rec.get("usage_notes") or []:
+            usages.append((rec, u))
+            if len(usages) >= 6:
+                break
+        if len(usages) >= 6:
+            break
+    passage = passages[0] if passages else None
+    word_bank = " / ".join(e(r.get("word", "")) for r in records[:10])
+
+    parts: List[str] = [
+        "<!doctype html>",
+        '<html lang="zh-CN">',
+        "<head>",
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        f"<title>词阶 CiJie 课堂打印版 · {e(label)}</title>",
+        f"<style>{_PRINT_CSS}</style>",
+        "</head>",
+        "<body>",
+        '<main class="sheet">',
+        '<div class="kicker">CiJie Teacher Pack · Printable Lesson Sheet</div>',
+        "<h1>词阶 CiJie 课堂打印版</h1>",
+        f'<div class="meta">学段来源：{e(label)}' + (f"（预设 {e(preset)}）" if preset else "（自定义词表）")
+        + f" · 词数 {len(records)} · 生成日期 {e(generated_at or '未指定')}</div>",
+        '<div class="note">本讲义由「词阶 CiJie」原创内容层生成，文本许可 ' + e(CONTENT_LICENSE)
+        + "。所有例句、提示与练习均为 AI 辅助原创（synthetic=true / human_review=false），不是真实教材、真题或真人课堂验证；正式公开使用前请由教师人工复核。</div>",
+        "<h2>一、课前预教词表</h2>",
+        '<table><thead><tr><th>#</th><th>单词</th><th>音标</th><th>词性 / 学段</th><th>中文释义</th></tr></thead><tbody>',
+    ]
+    for i, r in enumerate(shown, 1):
+        parts.append(
+            f"<tr><td>{i}</td><td class=\"en\"><strong>{e(r.get('word'))}</strong></td>"
+            f"<td class=\"ipa\">/{e(r.get('ipa'))}/</td>"
+            f"<td>{e(r.get('pos'))} · {e(r.get('grade_band'))}</td>"
+            f"<td>{e(r.get('meaning_zh'))}</td></tr>"
+        )
+    parts.append("</tbody></table>")
+    if len(records) > len(shown):
+        parts.append(f'<div class="meta">本页展示前 {len(shown)} 词，完整 {len(records)} 词见 preteach_list.tsv。</div>')
+
+    parts.append("<h2>二、用法聚焦（教师讲解 3–5 条即可）</h2>")
+    if usages:
+        parts.append('<div class="grid">')
+        for rec, u in usages:
+            parts.append(
+                '<div class="card">'
+                f"<h3>{e(rec.get('word'))} · {e(u.get('collocation'))} <span class=\"zh\">（{e(u.get('collocation_zh'))}）</span></h3>"
+                f"<div class=\"en\">{e(u.get('example_original'))}</div>"
+                f"<div class=\"zh\">{e(u.get('example_zh'))}</div>"
+                f"<div class=\"pitfall\">易错提示：{e(u.get('l1_pitfall_zh'))}</div>"
+                "</div>"
+            )
+        parts.append("</div>")
+    else:
+        parts.append('<div class="note">本包所选词暂无用法条目，可使用下方短文与口头造句任务。</div>')
+
+    if passage:
+        parts.append('<div class="page-break"></div>')
+        parts.append("<h2>三、原创短文课卡</h2>")
+        parts.append(
+            f"<h3>{e(passage.get('title'))} <span class=\"meta\">（{e(passage.get('grade_band'))} · {e(passage.get('theme'))}）</span></h3>"
+        )
+        parts.append('<div class="passage en">')
+        for para in str(passage.get("text") or "").split("\n"):
+            if para.strip():
+                parts.append(f"<p>{e(para.strip())}</p>")
+        parts.append("</div>")
+        if passage.get("zh"):
+            parts.append(f'<div class="zh"><strong>中文译文：</strong>{e(passage.get("zh"))}</div>')
+        qs = passage.get("questions") or []
+        if qs:
+            parts.append('<h3>理解题（教师答案见每题下方）</h3><ol class="questions">')
+            for q in qs:
+                parts.append(
+                    f"<li>{e(q.get('q'))}<div class=\"answer\">参考答案：{e(q.get('answer'))}</div></li>"
+                )
+            parts.append("</ol>")
+
+    parts += [
+        "<h2>四、课堂输出任务</h2>",
+        '<div class="wordbank">词库：' + word_bank + "</div>",
+        "<ol>",
+        "<li>从上面的词库中选 3 个词，各写 1 个发生在校园或家庭里的原创句子。</li>",
+        "<li>从“用法聚焦”中选 2 个搭配，改写主语或地点后口头说给同伴听。</li>",
+        "<li>合上材料，用 3 句话复述短文的主要情节或观点。</li>",
+        "</ol>",
+        '<div class="lines">',
+        '<div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>',
+        "</div>",
+        '<div class="footer">词阶 CiJie v' + version
+        + " · 本文件为自包含离线打印页，不加载外部字体、脚本或图片；完整说明见教师指南。"
+        + " 版权与边界：原创内容层，synthetic=true / human_review=false。</div>",
+        "</main>",
+        "</body>",
+        "</html>",
+    ]
+    return "\n".join(parts)
+
+
 def _write_bundle_zip(bundle_path: Path, entries: Mapping[str, Path], manifest_path: Path) -> None:
     bundle_path.parent.mkdir(parents=True, exist_ok=True)
     items: List[Tuple[str, Path]] = [(rel, entries[rel]) for rel in sorted(entries)]
@@ -407,6 +566,16 @@ def export_teacher_pack(
         entries["passage_lesson.md"] = _write_text_lf(staging / "passage_lesson.md", _render_passages(passages, selected_words))
         entries["parent_report_template.md"] = _write_text_lf(
             staging / "parent_report_template.md", _render_parent_template(records)
+        )
+        entries["print_pack.html"] = _write_text_lf(
+            staging / "print_pack.html",
+            _render_print_pack(
+                preset=preset,
+                label=label,
+                records=records,
+                passages=passages,
+                generated_at=generated_at,
+            ),
         )
 
         # preteach_list.tsv：UTF-8 BOM + LF，便于 Excel 直接打开。

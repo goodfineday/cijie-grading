@@ -33,10 +33,10 @@ def _json(rel: str) -> dict:
 
 class TestV165Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.70.0")
-        self.assertIn('version = "1.70.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("1.70.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertIn("1.70.0", (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.71.0")
+        self.assertIn('version = "1.71.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("1.71.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertIn("1.71.0", (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
 
     def test_core_and_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -47,32 +47,32 @@ class TestV165Data(unittest.TestCase):
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 2805)
+        self.assertEqual(len(usage), 3085)
         self.assertEqual(len(usage), len(USAGE_NOTES))
-        self.assertEqual(len({r["word"].lower() for r in usage}), 2561)
-        self.assertEqual(len(USAGE_BY_WORD), 2561)
+        self.assertEqual(len({r["word"].lower() for r in usage}), 2822)
+        self.assertEqual(len(USAGE_BY_WORD), 2822)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 2805)
-        self.assertEqual(len({r["example_original"] for r in usage}), 2805)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 3085)
+        self.assertEqual(len({r["example_original"] for r in usage}), 3085)
         self.assertEqual((ROOT / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"),
                          (ROOT / "src" / "cijie" / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"))
         self.assertEqual(Counter(r["grade_band"] for r in usage),
-                         {"G1": 215, "G2": 289, "G3": 1033, "G4": 393, "G5": 447, "G6": 321, "G7": 107})
+                         {"G1": 251, "G2": 414, "G3": 1057, "G4": 402, "G5": 465, "G6": 362, "G7": 134})
 
     def test_senses_phrases_expansion(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 3295)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1452, "phrase": 1843})
+        self.assertEqual(len(sp), 3498)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1518, "phrase": 1980})
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 3295)
-        self.assertEqual(len(SENSE_ENTRIES), 1452)
-        self.assertEqual(len(PHRASE_ENTRIES), 1843)
+        self.assertEqual(len({r["example_zh"] for r in sp}), 3498)
+        self.assertEqual(len(SENSE_ENTRIES), 1518)
+        self.assertEqual(len(PHRASE_ENTRIES), 1980)
         self.assertEqual(len(SENSE_V165_ENTRIES), 41)
         self.assertEqual(len(PHRASE_V165_ENTRIES), 60)
         self.assertTrue(all(e.get("example_zh") and e.get("synthetic") is True and e.get("human_review") is False
                             for e in SENSE_V165_ENTRIES + PHRASE_V165_ENTRIES))
         self.assertEqual(Counter(r["grade_band"] for r in sp),
-                         {"G1": 266, "G2": 386, "G3": 584, "G4": 653, "G5": 646, "G6": 607, "G7": 153})
+                         {"G1": 314, "G2": 486, "G3": 606, "G4": 666, "G5": 658, "G6": 614, "G7": 154})
         by_id = {r["id"]: r for r in sp}
         self.assertIn("自行车", by_id["phrase.0203"]["example_zh"])
         self.assertNotIn("新车", by_id["phrase.0203"]["example_zh"])
@@ -254,7 +254,7 @@ class TestV165Reports(unittest.TestCase):
             text = p.read_text(encoding="utf-8")
             for tok in tokens:
                 self.assertIn(tok, text, (rel, tok))
-        spec = importlib.util.spec_from_file_location("doc_consistency_v170", ROOT / "scripts" / "doc_consistency_v170.py")
+        spec = importlib.util.spec_from_file_location("doc_consistency_v171", ROOT / "scripts" / "doc_consistency_v171.py")
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         out = mod.check()

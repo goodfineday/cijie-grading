@@ -1,0 +1,63 @@
+goodbye|interj|say goodbye to|向……道别|表示“向某人道别”用 say goodbye to somebody，to 不能省略|neutral|We said goodbye to our teacher at the school gate.|我们在校门口向老师道别。
+ninth|num|the ninth month|第九个月|序数词 ninth 前通常加 the；拼写时去掉 nine 的 e|neutral|September is the ninth month of the year.|九月是一年中的第九个月。
+twentieth|num|the twentieth century|二十世纪|序数词 twentieth 前通常加 the；表示“二十世纪”用 the twentieth century|neutral|The old bridge was rebuilt in the twentieth century.|这座老桥在二十世纪重建过。
+circumstance|noun|under the circumstance|在这种情况下|表示“在这种情况下”常用 under the circumstance 或 in this circumstance，注意介词搭配|formal|Under the circumstance, the outdoor concert was moved indoors.|在这种情况下，户外音乐会被移到了室内。
+emergency|noun|in an emergency|在紧急情况下|emergency 是可数名词；表示“在紧急情况下”用 in an emergency|neutral|In an emergency, students should follow the teacher's instructions quietly.|紧急情况下，学生应安静地听从老师指挥。
+security|noun|airport security|机场安检|security 表示“安全、安保”时通常不可数；airport security 指机场安检部门或程序|formal|Airport security checked every bag before boarding began.|登机开始前，机场安检检查了每个包。
+behaviour|noun|good behaviour|良好行为|behaviour 是英式拼写，美式常用 behavior；表示行为表现时通常不可数|formal|Good behaviour in the science lab keeps everyone safe.|科学实验室里的良好行为能保障每个人的安全。
+apartment|noun|a small apartment|一套小公寓|apartment 是美式英语，英式常用 flat；表示“一套公寓”用 an apartment|neutral|They rented a small apartment near the university.|他们在大学附近租了一套小公寓。
+geography|noun|a geography lesson|一节地理课|geography 是学科名称，通常不可数，前面一般不加 the|neutral|Our geography lesson focused on rivers and flood plains.|我们的地理课重点讲河流与洪泛平原。
+recognise|verb|recognise a face|认出一张面孔|recognise 是英式拼写，美式常用 recognize；后直接接宾语，不用 recognise to|formal|I recognised her face from the class photo, though we had never met.|我从班级照片里认出了她的脸，虽然我们从没见过。
+neighbour|noun|a helpful neighbour|一位乐于助人的邻居|neighbour 是英式拼写，美式常用 neighbor；表示邻居用 a neighbour|neutral|A helpful neighbour carried the heavy box upstairs for us.|一位乐于助人的邻居帮我们把重箱子搬上了楼。
+obviously|adv|obviously wrong|显然错了|obviously 是副词，常修饰形容词或整个句子；放在句首时用逗号隔开|neutral|The answer was obviously wrong, so he checked the steps again.|答案显然错了，于是他又检查了一遍步骤。
+ambitious|adj|an ambitious plan|一个雄心勃勃的计划|ambitious 表示“有雄心的、目标高的”，可修饰人或计划；不是贬义词|neutral|The town put forward an ambitious plan to plant a thousand trees.|镇上提出了一项种一千棵树的宏大计划。
+passenger|noun|a train passenger|一名火车乘客|passenger 指乘客；表示乘火车的人可用 a train passenger|neutral|A train passenger noticed smoke near the carriage window.|一名火车乘客注意到车厢窗边有烟。
+criticism|noun|accept criticism|接受批评|criticism 通常不可数；表示“对……的批评”用 criticism of，不用 criticism to|formal|A good writer can accept criticism and improve the draft.|优秀的写作者能接受批评并改进草稿。
+artistic|adj|artistic talent|艺术天赋|artistic 是形容词，表示“艺术的、有艺术才能的”；名词是 art 或 artist|neutral|The festival gave young people a chance to show their artistic talent.|艺术节给了年轻人展示艺术才能的机会。
+irregular|adj|an irregular shape|不规则的形状|irregular 表示“不规则的、不规律的”；反义词是 regular|neutral|The pond has an irregular shape, with three small bays.|这个池塘形状不规则，有三个小湾。
+enthusiastic|adj|be enthusiastic about|对……充满热情|表示“对某事充满热情”用 be enthusiastic about，不用 be enthusiastic for|neutral|The students were enthusiastic about the new astronomy club.|学生们对新成立的天文社充满热情。
+fashionable|adj|a fashionable street|一条时尚的街道|fashionable 表示“时尚的、流行的”；可修饰人、衣服或地点|neutral|The old market street has become a fashionable place to spend weekends.|这条老集市街成了周末休闲的时尚去处。
+embarrassed|adj|feel embarrassed|感到尴尬|表示“因某事感到尴尬”用 feel embarrassed about 或 by，不用 feel embarrass|neutral|She felt embarrassed when she called the wrong name in class.|她在课堂上叫错名字时感到很尴尬。
+astonishing|adj|an astonishing discovery|一个惊人的发现|astonishing 修饰事物，表示“令人惊讶的”；人感到惊讶常用 astonished|formal|The team made an astonishing discovery in the dry riverbed.|团队在干涸的河床里有了惊人发现。
+picturesque|adj|a picturesque village|一个风景如画的村庄|picturesque 形容景色优美如画，多用于书面语和旅游介绍|formal|A picturesque village lies between the lake and the pine forest.|一个风景如画的村庄坐落在湖与松林之间。
+personally|adv|personally speaking|就个人而言|personally 可表示“亲自”或“就个人而言”；作插入语时常用逗号隔开|neutral|Personally speaking, I prefer the quieter route along the river.|就个人而言，我更喜欢沿河那条较安静的路线。
+originally|adv|originally built|最初建造|originally 表示“起初、原来”，常与过去时连用，说明事物最初的状态|formal|The building was originally built as a small railway station.|这座建筑最初是作为一座小火车站建造的。
+faithfully|adv|serve faithfully|忠实地服务|faithfully 表示“忠实地、尽职地”；常用于描述长期坚持或履行职责|formal|The old librarian served the town faithfully for forty years.|这位老图书管理员为小镇忠实服务了四十年。
+vigorously|adv|argue vigorously|激烈地争论|vigorously 表示“有力地、充满活力地”，可修饰动作或辩论|formal|The two teams argued vigorously but stayed polite.|两队激烈争论，但始终保持礼貌。
+intensely|adv|intensely competitive|竞争非常激烈|intensely 表示“强烈地、非常”，常修饰形容词或情绪动词|formal|The final round became intensely competitive after the break.|休息过后，最后一轮竞争变得非常激烈。
+gratefully|adv|gratefully accept|感激地接受|gratefully 表示“感激地”，常修饰接受、感谢等动词|formal|The school gratefully accepted the donation of new books.|学校感激地接受了新书捐赠。
+painfully|adv|painfully slow|慢得令人难受|painfully 可表示“痛苦地”，也可加强语气表示“极其、令人难受地”|neutral|The download was painfully slow during the storm.|暴风雨期间下载慢得令人难受。
+specially|adv|specially designed|专门设计|specially 表示“专门地、特意地”；especially 表示“尤其”，两者不要混用|neutral|The path was specially designed for wheelchairs and bicycles.|这条小路是专门为轮椅和自行车设计的。
+honestly|adv|honestly speaking|说实话|honestly 可修饰动作表示“诚实地”，也可作插入语表示“说实话”|neutral|Honestly speaking, I had never seen such a clear night sky.|说实话，我从没见过如此清澈的夜空。
+secretly|adv|secretly prepare|秘密准备|secretly 表示“秘密地、偷偷地”，通常修饰动词，放在实义动词前或句末|neutral|The class secretly prepared a card for the retiring caretaker.|全班秘密为即将退休的校工准备了一张卡片。
+discouraged|adj|feel discouraged|感到气馁|discouraged 修饰人，表示“泄气的”；discouraging 修饰事物，表示“令人泄气的”|neutral|He felt discouraged after failing the first driving test, but tried again.|第一次驾照考试失败后他感到气馁，但还是又试了一次。
+encouragement|noun|words of encouragement|鼓励的话语|encouragement 通常不可数；表示“一句鼓励的话”可用 a word of encouragement|formal|A few words of encouragement helped the young speaker relax.|几句鼓励的话帮助年轻演讲者放松下来。
+unexpectedly|adv|end unexpectedly|意外结束|unexpectedly 表示“出乎意料地”，常修饰动词或整个句子|formal|The meeting ended unexpectedly early because of the snow.|会议因下雪意外提前结束。
+photograph|verb|photograph a bird|拍摄一只鸟|photograph 可作动词，直接接拍摄对象；作名词时常见搭配为 take a photograph of|neutral|He photographed a hawk resting on the fence post.|他拍下了一只停在栅栏柱上的鹰。
+inspector|noun|a safety inspector|一名安全检查员|inspector 指检查员或督察；表示职务时可用 safety inspector 等复合名词|formal|A safety inspector examined the fire exits before the concert.|一名安全检查员在音乐会前检查了消防出口。
+rebellion|noun|a peaceful rebellion|一场和平抗争|rebellion 可指武装叛乱，也可指对权威的公开反抗；语气较重，使用时注意语境|formal|The students' quiet rebellion took the form of wearing green ribbons.|学生们的无声抗争表现为佩戴绿丝带。
+willingly|adv|willingly help|乐意帮忙|willingly 表示“乐意地、自愿地”，常修饰动词；形容词是 willing|neutral|Several parents willingly helped set up the book fair.|几位家长乐意地帮忙布置书展。
+thoughtfully|adv|answer thoughtfully|深思熟虑地回答|thoughtfully 可表示“体贴地”，也可表示“深思熟虑地”，由上下文决定|neutral|She answered thoughtfully after reading the question twice.|她读了两遍题目后深思熟虑地回答。
+thoroughly|adv|check thoroughly|彻底检查|thoroughly 表示“彻底地、完全地”，常修饰检查、清洗、复习等动词|neutral|Please check thoroughly that all windows are closed before leaving.|离开前请彻底检查所有窗户是否关好。
+recognition|noun|gain recognition|获得认可|recognition 表示“认可、识别”时通常不可数；表示“对……的认可”用 recognition of|formal|The young scientist gained recognition for her work on clean water.|这位年轻科学家因净水研究获得认可。
+reflection|noun|a reflection in the water|水中的倒影|reflection 可指倒影、反射，也可指“反思”；具体含义看上下文|neutral|We saw the reflection of the old tower in the still lake.|我们在平静的湖面上看到了老塔的倒影。
+replacement|noun|a replacement part|一个替换零件|replacement 可作名词，表示“替换品”；表示“某物的替换品”用 a replacement for|neutral|The shop sent a replacement part for the broken pump.|商店为坏掉的水泵寄来了一个替换零件。
+reputation|noun|a good reputation|良好的声誉|reputation 通常不可数；表示“在某方面的声誉”用 reputation for|formal|The small library has a good reputation for its friendly service.|这家小图书馆因友善服务而享有良好声誉。
+resistance|noun|resistance to heat|耐热性|resistance 表示“抵抗、阻力”时通常不可数；表示“对……的抵抗”用 resistance to|formal|The new material showed strong resistance to heat and water.|这种新材料表现出很强的耐热和防水性。
+revolution|noun|an industrial revolution|一场工业革命|revolution 可指政治革命或根本性变革；表示“在某领域的变革”用 revolution in|formal|The internet brought a revolution in how people share information.|互联网给人们分享信息的方式带来了一场变革。
+significance|noun|the significance of|……的重要性|significance 通常不可数；表示“某事的重要性”用 the significance of，不用 significance for 表示重要程度|formal|The teacher explained the significance of keeping accurate records.|老师解释了保持准确记录的重要性。
+strategy|noun|a learning strategy|一种学习策略|strategy 是可数名词；表示“做某事的策略”用 a strategy for doing something|formal|Reviewing mistakes is a useful strategy for building vocabulary.|复习错题是积累词汇的有效策略。
+succession|noun|in succession|连续地|表示“连续地、接连地”用 in succession，不用 in successions|formal|The team won three matches in succession despite the rain.|尽管下雨，球队还是连续赢了三场比赛。
+suggestion|noun|a helpful suggestion|一条有用的建议|suggestion 是可数名词；表示“关于某事的建议”用 a suggestion about 或 for|neutral|She made a helpful suggestion about saving water in the canteen.|她就食堂节水提出了一条有用的建议。
+supervision|noun|under supervision|在监督下|supervision 通常不可数；表示“在某人监督下”用 under the supervision of|formal|The younger children crossed the road under the teacher's supervision.|年龄较小的孩子在老师监督下过马路。
+sympathetic|adj|be sympathetic to|对……表示同情|表示“对某人或某事同情”用 be sympathetic to 或 toward|formal|The manager was sympathetic to the students' request for a later deadline.|经理对学生延长截止日期的请求表示理解。
+temporary|adj|a temporary solution|一个临时解决方案|temporary 表示“临时的”，反义词是 permanent；可修饰方案、工作、建筑等|neutral|A temporary bridge was built while the old one was repaired.|老桥维修期间搭建了一座临时桥。
+transformation|noun|a complete transformation|一次彻底转变|transformation 指彻底的改变；表示“从 A 到 B 的转变”用 transformation from A to B|formal|The riverfront underwent a complete transformation over five years.|五年间，河岸地区经历了彻底转变。
+translation|noun|a careful translation|一份仔细的译文|translation 可指翻译行为或译文；表示“对原文的翻译”用 translation of|formal|The poem's translation into Chinese kept its gentle rhythm.|这首诗的中译保留了它柔和的节奏。
+tremendous|adj|tremendous progress|巨大的进步|tremendous 表示“巨大的、极好的”，语气较强，多用于书面或正式表达|formal|The students made tremendous progress in their first term.|学生们在第一学期取得了巨大进步。
+understanding|noun|reach an understanding|达成理解|understanding 表示“理解、谅解”时通常不可数；表示“对某事的理解”用 understanding of|formal|Years of joint projects helped the two schools reach an understanding.|多年的合作项目帮助两所学校达成了理解。
+universal|adj|universal access|普遍可及|universal 表示“普遍的、通用的”，可修饰权利、服务或规律|formal|The town aims to provide universal access to public libraries.|小镇致力于让公共图书馆服务普遍可及。
+unnecessary|adj|unnecessary waste|不必要的浪费|unnecessary 是形容词，表示“不必要的”；名词是 necessity|neutral|Leaving the lights on all day is unnecessary waste.|整天开着灯是不必要的浪费。
+unwilling|adj|be unwilling to|不愿意做|表示“不愿意做某事”用 be unwilling to do；反义是 be willing to do|formal|Some residents were unwilling to move the old notice board.|一些居民不愿意挪动那块旧告示牌。
+voluntary|adj|voluntary work|志愿工作|voluntary 表示“自愿的、志愿的”；名词是 volunteer 或 volunteerism|formal|Voluntary work at the animal shelter taught him patience.|在动物收容所做志愿工作教会了他耐心。
+wilderness|noun|a protected wilderness|一片受保护的荒野|wilderness 通常不可数，也可作可数名词表示“一片荒野”；多用于自然保护语境|formal|The park protects a wide wilderness of forest and wetland.|这个公园保护着一大片森林与湿地荒野。

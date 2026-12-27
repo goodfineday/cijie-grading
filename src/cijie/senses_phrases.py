@@ -220,6 +220,24 @@ for _e in PHRASE_V167_ENTRIES:
     PHRASE_ENTRIES.append(_e)
     _phrase_keys.add(_pk)
 
+# v1.71：新增 66 条小学/初中高频多义义项与 140 条缺口词搭配短语，沿用同一去重规则。
+from .senses_phrases_v171 import PHRASE_V171_ENTRIES, SENSE_V171_ENTRIES
+
+for _e in SENSE_V171_ENTRIES:
+    _key = (_e["word"].lower(), _e["pos"], _e["meaning_zh"])
+    if _e["sense_id"] in _sense_ids or _key in _sense_keys:
+        continue
+    SENSE_ENTRIES.append(_e)
+    _sense_ids.add(_e["sense_id"])
+    _sense_keys.add(_key)
+
+for _e in PHRASE_V171_ENTRIES:
+    _pk = _e["phrase"].strip().lower()
+    if _pk in _phrase_keys:
+        continue
+    PHRASE_ENTRIES.append(_e)
+    _phrase_keys.add(_pk)
+
 def _load_sense_zh() -> Dict[str, str]:
     """v1.64：加载义项/短语示例中文译文（原创译文，AI 辅助，synthetic=true）。"""
     import csv
@@ -251,7 +269,7 @@ for _e in SENSE_ENTRIES:
         _e["example_zh"] = SENSE_EXAMPLE_ZH_V164.get(_e["sense_id"], "")
 
 SENSE_BY_ID: Dict[str, Dict[str, str]] = {e["sense_id"]: e for e in SENSE_ENTRIES}
-PHRASE_BY_TEXT: Dict[str, Dict[str, str]] = {e["phrase"]: e for e in PHRASE_ENTRIES}
+PHRASE_BY_TEXT: Dict[str, Dict[str, str]] = {e["phrase"].strip().lower(): e for e in PHRASE_ENTRIES}
 
 
 def senses_for_word(word: str) -> List[Dict[str, str]]:

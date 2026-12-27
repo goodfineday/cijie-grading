@@ -31,26 +31,26 @@ def _rows(p: Path) -> list[dict]:
 
 class TestV167Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.70.0")
-        self.assertIn('version = "1.70.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.71.0")
+        self.assertIn('version = "1.71.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
         cit = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertIn("version: 1.70.0", cit)
+        self.assertIn("version: 1.71.0", cit)
         self.assertIn("cff-version: 1.2.0", cit)
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.70.0")
+        self.assertEqual(zen["version"], "1.71.0")
         self.assertEqual(zen["publication_date"], "2026-12-27")
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 2805)
-        self.assertEqual(len(USAGE_NOTES), 2805)
-        self.assertEqual(len({r["word"].lower() for r in usage}), 2561)
-        self.assertEqual(len(USAGE_BY_WORD), 2561)
+        self.assertEqual(len(usage), 3085)
+        self.assertEqual(len(USAGE_NOTES), 3085)
+        self.assertEqual(len({r["word"].lower() for r in usage}), 2822)
+        self.assertEqual(len(USAGE_BY_WORD), 2822)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 2805)
-        self.assertEqual(len({r["example_original"] for r in usage}), 2805)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 3085)
+        self.assertEqual(len({r["example_original"] for r in usage}), 3085)
         self.assertEqual(Counter(r["grade_band"] for r in usage),
-                         {"G1": 215, "G2": 289, "G3": 1033, "G4": 393, "G5": 447, "G6": 321, "G7": 107})
+                         {"G1": 251, "G2": 414, "G3": 1057, "G4": 402, "G5": 465, "G6": 362, "G7": 134})
         for i in range(1, 5):
             src = ROOT / "sources" / "v1.67" / f"usage_new_0{i}.txt"
             self.assertTrue(src.exists())
@@ -75,17 +75,17 @@ class TestV167Data(unittest.TestCase):
 
     def test_senses_phrases_expansion(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 3295)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1452, "phrase": 1843})
-        self.assertEqual(len(SENSE_ENTRIES), 1452)
-        self.assertEqual(len(PHRASE_ENTRIES), 1843)
+        self.assertEqual(len(sp), 3498)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1518, "phrase": 1980})
+        self.assertEqual(len(SENSE_ENTRIES), 1518)
+        self.assertEqual(len(PHRASE_ENTRIES), 1980)
         self.assertEqual(len(SENSE_V167_ENTRIES), 40)
         self.assertEqual(len(PHRASE_V167_ENTRIES), 40)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 3295)
-        self.assertEqual(len({r["example_original"] for r in sp}), 3295)
+        self.assertEqual(len({r["example_zh"] for r in sp}), 3498)
+        self.assertEqual(len({r["example_original"] for r in sp}), 3498)
         self.assertEqual(Counter(r["grade_band"] for r in sp),
-                         {"G1": 266, "G2": 386, "G3": 584, "G4": 653, "G5": 646, "G6": 607, "G7": 153})
+                         {"G1": 314, "G2": 486, "G3": 606, "G4": 666, "G5": 658, "G6": 614, "G7": 154})
         self.assertTrue(all(e.get("example_zh") and e.get("synthetic") is True and e.get("human_review") is False
                             for e in SENSE_V167_ENTRIES + PHRASE_V167_ENTRIES))
 
@@ -339,10 +339,10 @@ class TestV167Reports(unittest.TestCase):
         ):
             self.assertTrue((ROOT / rel).exists(), rel)
         for rel, tokens in {
-            "README.md": ["v1.70 当前版本", "2,805", "3,295", "91 篇", "4.9865", "18.185", "21,944", "没有真实学生数据", "不是官方课标"],
+            "README.md": ["v1.71 当前版本", "3,085", "3,498", "91 篇", "4.9855", "18.185", "22,427", "没有真实学生数据", "不是官方课标"],
             "docs/UPGRADE_NOTES_v1.67.md": ["1.67.0", "2,535", "3,295", "77 篇", "80 条", "2PL", "不是真人"],
             "CHANGELOG.md": ["## [1.67.0]", "2,535", "3,295", "4.994", "21,660", "synthetic_demo"],
-            "NOTICE": ["1.70.0", "2,805", "2,561", "3,295", "9,314", "91 篇"],
+            "NOTICE": ["1.71.0", "3,085", "2,822", "3,498", "9,314", "91 篇"],
         }.items():
             text = (ROOT / rel).read_text(encoding="utf-8")
             for tok in tokens:
@@ -353,9 +353,9 @@ class TestV167Reports(unittest.TestCase):
             self.assertNotIn("配套教材", text)
 
     def test_doc_consistency(self):
-        script = ROOT / "scripts" / "doc_consistency_v170.py"
+        script = ROOT / "scripts" / "doc_consistency_v171.py"
         self.assertTrue(script.exists())
-        spec = importlib.util.spec_from_file_location("doc_consistency_v170_t", script)
+        spec = importlib.util.spec_from_file_location("doc_consistency_v171_t", script)
         mod = importlib.util.module_from_spec(spec)
         assert spec and spec.loader
         spec.loader.exec_module(mod)
@@ -363,30 +363,30 @@ class TestV167Reports(unittest.TestCase):
         self.assertTrue(out["ok"], out["issues"])
 
     def test_dist_contract(self):
-        dist = ROOT / "dist_data" / "cijie-1.70.0"
-        manifest = _json("dist_data/cijie-1.70.0/manifest.json")
-        self.assertEqual(manifest["lexicon_version"], "1.70.0")
+        dist = ROOT / "dist_data" / "cijie-1.71.0"
+        manifest = _json("dist_data/cijie-1.71.0/manifest.json")
+        self.assertEqual(manifest["lexicon_version"], "1.71.0")
         counts = manifest["counts"]
         self.assertEqual(counts["lexicon"], 15753)
         self.assertEqual(counts["core_content"], 15753)
-        self.assertEqual(counts["senses_phrases"], 3295)
+        self.assertEqual(counts["senses_phrases"], 3498)
         self.assertEqual(counts["word_topics"], 9314)
         self.assertEqual(counts["words_tagged"], 8848)
-        self.assertEqual(counts["usage_notes"], 2805)
+        self.assertEqual(counts["usage_notes"], 3085)
         self.assertEqual(counts["content_provenance"], 15753)
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         nd = (dist / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         np_ = (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, nd)
         self.assertEqual(nr, np_)
-        st = _json("dist_data/cijie-1.70.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.70.0")
+        st = _json("dist_data/cijie-1.71.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.71.0")
         self.assertEqual(st["totals"]["presets"], 11)
         self.assertEqual(st["totals"]["rows"], 31100)
         self.assertEqual(st["totals"]["with_core"], 31100)
-        self.assertEqual(st["totals"]["with_sense"], 7993)
-        self.assertEqual(st["totals"]["with_phrase"], 5828)
-        self.assertEqual(st["totals"]["with_usage"], 20572)
+        self.assertEqual(st["totals"]["with_sense"], 8308)
+        self.assertEqual(st["totals"]["with_phrase"], 8901)
+        self.assertEqual(st["totals"]["with_usage"], 22973)
 
 
 if __name__ == "__main__":

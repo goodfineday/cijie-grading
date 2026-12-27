@@ -1,0 +1,53 @@
+watermelon|noun|a slice of watermelon|一片西瓜|watermelon 可数，指一个西瓜；表示“一片西瓜”用 a slice of watermelon|neutral|A slice of watermelon cooled us down after the long walk.|长途步行后，一片西瓜让我们凉快下来。
+tomato|noun|a ripe tomato|一个熟番茄|tomato 的复数是 tomatoes，词尾加 -es|neutral|A ripe tomato fell from the vine into her basket.|一个熟番茄从藤上掉进了她的篮子。
+thirtieth|num|the thirtieth day|第三十天|序数词 thirtieth 前通常加 the；表示“第三十”不要写成 thirty|neutral|The thirtieth day of the challenge was a quiet review day.|挑战的第三十天是安静的复习日。
+dolphin|noun|a jumping dolphin|一只跃起的海豚|dolphin 是可数名词；描述动态时可用现在分词 jumping 作定语|neutral|A jumping dolphin drew cheers from the children on the boat.|一只跃起的海豚引来船上孩子们的欢呼。
+innovation|noun|a useful innovation|一项有用的创新|innovation 表示“创新”时不可数，表示“一项创新成果”时可数|neutral|The simple water-saving tap was a useful innovation for the school.|这个简单的节水龙头对学校来说是一项有用的创新。
+math|noun|a math problem|一道数学题|math 是美式拼写，英式常写 maths；表示学科名称时一般不加 the|neutral|He solved a math problem while waiting for the bus.|他等公交车时解了一道数学题。
+jeans|noun|a pair of jeans|一条牛仔裤|jeans 常以复数形式出现；表示“一条牛仔裤”用 a pair of jeans|neutral|A pair of jeans hung over the back of his chair.|一条牛仔裤搭在他的椅背上。
+octopus|noun|an octopus|一只章鱼|octopus 以元音音素开头，单数前用 an；复数常用 octopuses|neutral|An octopus changed colour and disappeared behind the rock.|一只章鱼变了颜色，消失在岩石后面。
+mango|noun|a sweet mango|一个甜芒果|mango 的复数是 mangoes，通常加 -es|neutral|A sweet mango was cut into small cubes for dessert.|一个甜芒果被切成小块当甜点。
+robot|noun|a cleaning robot|一台清洁机器人|robot 是可数名词；表示用途可用 cleaning robot 作定语|neutral|A cleaning robot moved slowly along the library floor.|一台清洁机器人沿着图书馆地板慢慢移动。
+cookie|noun|a chocolate cookie|一块巧克力曲奇|cookie 是可数名词；美式 cookie 相当于英式 biscuit|neutral|A chocolate cookie was waiting on a plate for him.|一块巧克力曲奇在盘子里等着他。
+shorts|noun|a pair of shorts|一条短裤|shorts 常以复数形式出现；表示“一条短裤”用 a pair of shorts|neutral|A pair of shorts and a towel lay beside the pool.|一条短裤和一条毛巾放在泳池边。
+noodle|noun|a bowl of noodles|一碗面|noodle 常用复数 noodles 表示面条；表示“一碗面”用 a bowl of noodles|neutral|A bowl of noodles with vegetables was ready in ten minutes.|一碗蔬菜面十分钟就做好了。
+assessment|noun|a short assessment|一次简短评估|assessment 可数；表示“对某方面的评估”可用 assessment of，不用 assessment for|neutral|The teacher gave a short assessment of our reading progress.|老师对我们的阅读进步做了一次简短评估。
+weekend|noun|at the weekend|在周末|英式英语常用 at the weekend，美式英语常用 on the weekend|neutral|We often visit the city library at the weekend.|我们周末常去市图书馆。
+crayon|noun|a red crayon|一支红蜡笔|crayon 是可数名词；表示用蜡笔画画可用 draw with a crayon|neutral|A red crayon rolled under the table during art class.|美术课上，一支红蜡笔滚到了桌子下面。
+pollution|noun|air pollution|空气污染|pollution 通常不可数；表示污染类型可用 air pollution、water pollution 等|neutral|Air pollution becomes worse near busy roads during rush hour.|高峰时段，繁忙道路附近的空气污染会加重。
+penguin|noun|a little penguin|一只小企鹅|penguin 是可数名词；单数前要加 a 或 the|neutral|A little penguin slipped into the water without a splash.|一只小企鹅悄无声息地滑进了水里。
+airport|noun|at the airport|在机场|airport 是可数名词；表示在机场用 at the airport|neutral|Their flight was delayed, so they waited at the airport.|他们的航班延误了，于是就在机场等候。
+eraser|noun|a soft eraser|一块软橡皮|eraser 是可数名词；美式 eraser 对应英式 rubber|neutral|A soft eraser left no marks on the drawing paper.|一块软橡皮在画纸上没留下痕迹。
+noodles|noun|egg noodles|鸡蛋面|noodles 通常用复数；表示种类可用 egg noodles，谓语随复数变化|neutral|Egg noodles cook quickly in boiling water.|鸡蛋面在沸水里熟得很快。
+algorithm|noun|a simple algorithm|一个简单的算法|algorithm 是可数名词；表示“解决某问题的算法”常用 an algorithm for doing something|neutral|The students wrote a simple algorithm for sorting books by size.|学生们写了一个按大小给书排序的简单算法。
+burger|noun|a beef burger|一个牛肉汉堡|burger 是可数名词；a beef burger 指牛肉汉堡|neutral|A beef burger with lettuce was packed for the picnic.|一个夹生菜的牛肉汉堡装进了野餐盒。
+supermarket|noun|in the supermarket|在超市|supermarket 是可数名词；表示在超市里用 in 或 at the supermarket 均可|neutral|The paper bags are sold in the supermarket near the entrance.|纸袋在入口附近的超市出售。
+pizza|noun|a slice of pizza|一块披萨|pizza 可作不可数名词，表示“一块披萨”用 a slice of pizza|neutral|They shared a slice of pizza before the film started.|电影开始前，他们分吃了一块披萨。
+cake|noun|a piece of cake|一块蛋糕|cake 通常不可数；表示“一块蛋糕”用 a piece of cake，也可说 a slice of cake|neutral|She saved a piece of cake for her brother.|她给弟弟留了一块蛋糕。
+football|noun|play football|踢足球|表示进行足球运动用 play football，球类名词前一般不加 the|neutral|The boys play football on the grass after school.|男孩们放学后在草地上踢足球。
+shine|verb|shine brightly|明亮地照耀|shine 作“照耀”讲时可用副词 brightly 修饰；过去式常为 shone|neutral|The sun began to shine brightly after the rain.|雨后太阳开始明亮地照耀。
+piano|noun|play the piano|弹钢琴|表示演奏乐器要用 play the piano，乐器前通常加 the|neutral|My sister can play the piano and sing at the same time.|我姐姐能一边弹钢琴一边唱歌。
+button|noun|press the button|按按钮|button 可指纽扣或按钮；表示“按按钮”用 press the button|neutral|Press the button once and wait for the green light.|按一次按钮，然后等待绿灯。
+duck|noun|a yellow duck|一只黄鸭子|duck 是可数名词；作“鸭肉”讲时通常不可数|neutral|A yellow duck followed the children across the bridge.|一只黄鸭子跟着孩子们过了桥。
+polite|adj|be polite to|对……有礼貌|表示“对某人有礼貌”用 be polite to somebody，不用 be polite with somebody|neutral|It is polite to thank the driver when you get off.|下车时向司机道谢是有礼貌的。
+fan|noun|a football fan|一名足球迷|fan 可指风扇或迷；表示“球迷”用 a football fan，语境决定含义|neutral|A football fan wore a bright scarf on the cold morning.|一名足球迷在寒冷的早晨戴着鲜艳的围巾。
+improve|verb|improve quickly|提高得很快|improve 可作不及物动词，表示“变好、提高”；也可接宾语表示“改进某物”|neutral|Her handwriting began to improve quickly after daily practice.|每天练习后，她的书写开始很快提高。
+invite|verb|invite somebody to|邀请某人参加|表示“邀请某人参加某活动”用 invite somebody to + 活动，不用 invite somebody for the party|neutral|They invited us to the school garden open day.|他们邀请我们参加学校菜园开放日。
+violin|noun|play the violin|拉小提琴|表示演奏乐器用 play the violin，乐器前通常加 the|neutral|He practised the violin for twenty minutes after dinner.|晚饭后他练了二十分钟小提琴。
+argue|verb|argue about|因……争论|表示“就某事争论”用 argue about 或 argue over；argue with 指与某人争论|neutral|The friends argued about which route was shorter.|朋友们为哪条路线更短争论起来。
+stress|noun|deal with stress|应对压力|stress 表示“压力”时不可数；表示“强调”时可作动词，后直接接宾语|neutral|A short walk can help students deal with stress before exams.|考前短暂散步能帮助学生应对压力。
+traffic|noun|heavy traffic|交通繁忙|traffic 表示交通流量时不可数；表示“交通拥挤”用 heavy traffic，不用 crowded traffic|neutral|Heavy traffic made the bus slow on the bridge.|交通繁忙让公交车在桥上慢了下来。
+bus|noun|take a bus|乘公交车|表示“乘公交车”用 take a bus 或 by bus；by bus 中间不加冠词|neutral|We usually take a bus to the science museum.|我们通常乘公交车去科学博物馆。
+invent|verb|invent a machine|发明一台机器|invent 是及物动词，直接接发明物；表示“为某人发明”可用 invent something for somebody|neutral|The students tried to invent a machine that saves water.|学生们尝试发明一台节水机器。
+organize|verb|organize an activity|组织一项活动|organize 是及物动词；表示“为某人组织活动”可用 organize an activity for somebody|neutral|Our class will organize a book exchange next Friday.|我们班下周五将组织一次图书交换活动。
+zero|num|zero degrees|零度|zero 表示数字零；温度“零度”说 zero degrees，复数形式保留|neutral|The thermometer showed zero degrees before sunrise.|日出前温度计显示零度。
+guitar|noun|play the guitar|弹吉他|表示演奏乐器用 play the guitar，乐器前通常加 the|neutral|She brought her guitar to the evening campfire.|她把吉他带到了傍晚的篝火旁。
+photo|noun|take a photo|拍一张照片|表示“拍照”用 take a photo；photo 的复数是 photos，直接加 -s|neutral|He took a photo of the old bridge in the morning light.|他在晨光中给那座老桥拍了一张照片。
+bike|noun|ride a bike|骑自行车|表示“骑自行车”用 ride a bike；表示交通方式可用 by bike，中间不加冠词|neutral|They ride a bike to the sports centre on Sundays.|他们周日骑自行车去体育中心。
+homework|noun|do homework|做作业|homework 不可数，不能写成 a homework；表示“一项作业”可说 a piece of homework|neutral|He finished his homework before dinner and then read a comic.|他晚饭前做完作业，然后读了一本漫画。
+review|verb|review notes|复习笔记|review 作“复习、回顾”讲时直接接宾语 notes；表示“为考试复习”可用 review for an exam|neutral|She likes to review her notes on the bus ride home.|她喜欢在回家坐公交时复习笔记。
+solve|verb|solve a problem|解决一个问题|solve 是及物动词，直接接 problem；表示“为某人解决”可用 solve a problem for somebody|neutral|The team worked together to solve a puzzle in ten minutes.|小组合作十分钟解出了一道谜题。
+tidy|verb|tidy the room|整理房间|tidy 可作动词，表示“整理”；也可作形容词，表示“整洁的”|neutral|Please tidy the desk before you start the next task.|开始下一项任务前请整理好书桌。
+reduce|verb|reduce waste|减少浪费|reduce 是及物动词，直接接 waste；表示“把某物减少到某数”可用 reduce something to|neutral|The school aims to reduce waste in the lunch hall.|学校计划减少午餐大厅的浪费。
+film|noun|watch a film|看一部电影|film 可指电影；表示“看电影”用 watch a film，不用 see a film 更强调观看过程|neutral|We watched a short film about river clean-up teams.|我们看了一部关于护河队的短片。
+connect|verb|connect to|连接到|表示“把 A 连接到 B”用 connect A to B，不用 connect A with B 表示物理连接|neutral|Connect the speaker to the laptop before playing the song.|播放歌曲前把音箱连接到笔记本电脑上。

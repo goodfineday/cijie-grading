@@ -1,6 +1,6 @@
-# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.70）
+# 学段对齐层 GAI-1.2（Grade Alignment Index）与学段预设（v1.71）
 
-> v1.70 当前版本：用法层 2,805 条 / 2,561 词（G4 393 / G5 447；top2000/3000/5000 覆盖 95.00%/80.50%/50.76%），新增 `teacher-pack` 教师产品包（预教词表/用法重点/复核清单/原创短文课卡/家长报告模板/确定性 ZIP），11 档学段深度画像与 junior_core 缺口队列（1,411/1,800 词有缺口，389 词三层完整），全内容层 21,944 行逐条来源台账（未归因 0），复核队列降噪（high 0 / medium 403 / low 733），500 条分层 AI 模拟审校均分 4.9865、逐条模拟台账 21,944 条（synthetic=true / human_review=false），CAT 600×120 与学习增益 240 人仍为模拟（synthetic=true / human_data=false / real_evidence=false，calibration_gate.eligible=false）；没有真实学生数据，无真人教师双评，法务登记与律师意见未办理。
+> v1.71 当前版本：用法层 3,085 条 / 2,822 词（G1 251 / G2 414 / G3 1057 / G4 402 / G5 465 / G6 362 / G7 134；top2000/3000/5000 覆盖 95.90%/82.90%/54.56%），junior_core 用法缺口清零（100.0%），义项/短语 3,498 条（1,518 + 1,980），新增 `print_pack.html` A4 自包含打印教师讲义（7 文件教师包），11 档学段深度画像与 junior_core 缺口队列（1,354/1,800 词有缺口，446 词三层完整 / 24.78%），全内容层 22,427 行逐条来源台账（未归因 0），复核队列 high 0 / medium 403 / low 733，500 条分层 AI 模拟审校均分 4.9855、逐条模拟台账 22,427 条（synthetic=true / human_review=false），AI 模拟教师可用性 4.5/5；CAT 600×120 与学习增益 240 人仍为模拟（synthetic=true / human_data=false / real_evidence=false，calibration_gate.eligible=false）；没有真实学生数据，无真人教师双评，法务登记与律师意见未办理。
 
 
 ## 1. 定位
@@ -183,3 +183,13 @@ python -m cijie school-presets --input data/cijie_lexicon.tsv --preset primary_c
 - 版本 1.67.0；学段框架仍为 GAI-1.2 与 v1.62 锚点优先策略，主词库学段分布未变，未为数字调整预设。
 - 独立留出探针不变：`primary_core` 100%、`junior_core` 65.0%（52/80）、`senior_core` 98.06%（101/103）、`cet4_core`/`cet6_core` 100%；`junior_core` 仍是真实短板。
 - 新增 `validity_sim_v167.py` 在 `junior_core` 预设 100 词上做 AI 模拟学生 30,000 条作答的管线自检（`synthetic_demo`），不能替代真实学段效度研究；四套原创探针仍为方向性自检，不是官方课标词表。
+
+## v1.71 更新说明（2026-12-27）
+
+- **版本**：1.71.0；算法仍冻结 CGF-1.4 / GAI-1.2，主词库 15,753 词与学段分布不变。
+- **用法层**：新增 `sources/v1.71/usage_new_01..05.txt` 共 284 条（净增 280 条），合计 **3,085 条 / 2,822 词**；`junior_core` 1,800 词用法覆盖 **100.0%**（缺用法 0）。
+- **义项/短语**：新增 `src/cijie/senses_phrases_v171.py` 66 条义项 + 143 条短语源条目（净增 129 条短语），合计 **3,498 条（1,518 义项 + 1,980 短语）**，全部含唯一中文译文。
+- **教师产品包**：新增自包含 A4 打印讲义 `print_pack.html`（内联 CSS、无外链/脚本/图片、HTML 转义），教师包共 7 个文件 + `manifest.json` + 确定性 ZIP。
+- **数据契约与学习包**：重建至 `dist_data/cijie-1.71.0/`（31,100 行；含义项 8,308 / 短语 8,901 / 用法 22,973 行），阶段包短语挂载与 SDK 一致。
+- **内容证据**：全内容层来源/审校台账 **22,427 条**（核心 15,753 / 用法 3,085 / 义项短语 3,498 / 短文 91），未归因 0；AI 模拟审校均分 4.9855，全部为 `synthetic=true / human_review=false`。
+- **缺口与边界**：`junior_core` 缺口队列 1,354 词（三层完整 446 词 / 24.78%；缺义项 1,084 / 缺短语 1,033 / 缺用法 0）；仍无真实学生数据、真人双评与法务登记。

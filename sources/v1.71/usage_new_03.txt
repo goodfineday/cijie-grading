@@ -1,0 +1,56 @@
+concert|noun|at a concert|在音乐会上|表示“在音乐会现场”常用 at a concert；表示参加演出可用 in a concert|neutral|The youth choir sang three songs at a concert last night.|青年合唱团昨晚在音乐会上演唱了三首歌。
+tenth|num|the tenth page|第十页|序数词 tenth 前通常加 the；表示“第十”不要写成 ten|neutral|The answer key is printed on the tenth page of the booklet.|答案印在小册子的第十页。
+restaurant|noun|at a restaurant|在餐馆|restaurant 是可数名词；表示在餐馆就餐用 at a restaurant 或 in a restaurant|neutral|We ordered noodles at a small restaurant near the station.|我们在车站附近的小餐馆点了面条。
+spider|noun|a garden spider|一只园蛛|spider 是可数名词；单数前要加 a 或 the|neutral|A garden spider built its web between two tomato plants.|一只园蛛在两株番茄之间结了网。
+panda|noun|a giant panda|一只大熊猫|panda 是可数名词；giant panda 指大熊猫|neutral|A giant panda chewed bamboo slowly in the shade.|一只大熊猫在阴凉处慢慢嚼着竹子。
+grandpa|noun|my grandpa|我爷爷|grandpa 是口语称呼；说“我爷爷”用 my grandpa，也可说 grandfather|informal|My grandpa keeps a neat garden behind his house.|我爷爷在屋后打理着一座整洁的菜园。
+vegetable|noun|fresh vegetables|新鲜蔬菜|vegetable 是可数名词，表示泛指时常用复数 vegetables|neutral|The soup contains fresh vegetables from the local market.|汤里有当地市场的新鲜蔬菜。
+waiter|noun|call the waiter|叫服务员|waiter 指男服务员；女服务员可用 waitress，正式场合也可用 server|neutral|We called the waiter to ask for another glass of water.|我们叫服务员再要一杯水。
+pork|noun|pork dumplings|猪肉饺子|pork 表示猪肉时不可数；pork dumplings 表示猪肉馅饺子|neutral|The stall sold hot pork dumplings in small paper boxes.|摊位把小份热气腾腾的猪肉饺子装在纸盒里卖。
+turtle|noun|a sea turtle|一只海龟|turtle 指龟类；sea turtle 指海龟，tortoise 多指陆龟|neutral|A sea turtle swam slowly past the boat.|一只海龟慢慢从船边游过。
+glue|noun|a bottle of glue|一瓶胶水|glue 通常不可数；计量时用 a bottle of glue 或 a tube of glue|neutral|We used a bottle of glue to fix the cardboard model.|我们用了一瓶胶水修纸板模型。
+theater|noun|at the theater|在剧院|theater 是美式拼写，英式常写 theatre；表示在剧院用 at the theater|neutral|The dance group performed at the theater on Friday evening.|舞蹈队星期五晚上在剧院演出。
+biscuit|noun|a chocolate biscuit|一块巧克力饼干|biscuit 是可数名词；英式 biscuit 相当于美式 cookie|neutral|She dipped a chocolate biscuit into her warm milk.|她把一块巧克力饼干蘸进热牛奶里。
+toilet|noun|go to the toilet|去洗手间|表示“去洗手间”常用 go to the toilet；toilet 指厕所或马桶，要结合语境理解|neutral|The sign says the toilet is beside the waiting room.|指示牌写着洗手间在候车室旁边。
+bean|noun|green beans|青豆角|bean 是可数名词；green beans 通常指青豆角，作蔬菜时用复数|neutral|She cut green beans into short pieces for the stir-fry.|她把青豆角切成小段准备炒菜。
+chocolate|noun|a bar of chocolate|一块巧克力|chocolate 通常不可数；表示“一块巧克力”用 a bar of chocolate|neutral|He shared a bar of chocolate with his classmates.|他和同学们分享了一块巧克力。
+glove|noun|a pair of gloves|一副手套|手套通常成对使用，表示“一副手套”用 a pair of gloves|neutral|A pair of gloves was left on the bus seat.|公交座位上落了一副手套。
+pants|noun|a pair of pants|一条裤子|pants 常以复数形式出现；表示“一条裤子”用 a pair of pants，不用 a pants|neutral|He put a pair of pants into his sports bag.|他把一条裤子放进了运动包。
+grandma|noun|my grandma|我奶奶|grandma 是口语称呼；说“我奶奶”用 my grandma，也可说 grandmother|informal|My grandma tells funny stories about her school days.|我奶奶常讲她学生时代的趣事。
+peach|noun|a ripe peach|一个熟桃|peach 是可数名词；复数是 peaches，词尾加 -es|neutral|A ripe peach fell softly into the grass.|一个熟桃轻轻落进了草丛。
+cloudy|adj|a cloudy sky|多云的天空|cloudy 是形容词；描述天气可用 It is cloudy，不用 It clouds|neutral|The sky stayed cloudy until the afternoon bell rang.|天空一直多云，直到下午铃响。
+grape|noun|a bunch of grapes|一串葡萄|grape 是可数名词，但成串出现；表示“一串葡萄”用 a bunch of grapes|neutral|A bunch of grapes sat in a bowl on the table.|桌上碗里放着一串葡萄。
+traditional|adj|traditional music|传统音乐|traditional 是形容词，表示“传统的”；名词是 tradition|neutral|The village band played traditional music at the harvest fair.|乡村乐队在丰收集市上演奏传统音乐。
+flute|noun|play the flute|吹长笛|表示演奏乐器用 play the flute，乐器前通常加 the|neutral|She began to play the flute at the age of eight.|她八岁开始吹长笛。
+pear|noun|a sweet pear|一个甜梨|pear 是可数名词；注意与 pair“一双、一对”拼写和读音区分|neutral|He packed a sweet pear for his afternoon snack.|他装了一个甜梨当下午点心。
+celebrate|verb|celebrate a festival|庆祝节日|celebrate 是及物动词，直接接节日或事件；不能说 celebrate for a festival|neutral|Families celebrate the festival with lanterns and sweet rice cakes.|家家户户用灯笼和甜米糕庆祝这个节日。
+golf|noun|play golf|打高尔夫球|表示进行高尔夫运动用 play golf，不加 the|neutral|My uncle plays golf early on Sunday mornings.|我叔叔周日清晨打高尔夫球。
+scarf|noun|a wool scarf|一条羊毛围巾|scarf 的复数是 scarves，也常用 scarfs；表示一条围巾用 a scarf|neutral|A wool scarf kept her warm on the windy ferry ride.|一条羊毛围巾让她在风大的渡船上保持温暖。
+canteen|noun|in the school canteen|在学校食堂|canteen 指食堂；表示在食堂里用 in the canteen，不用 at the canteen 强调内部|neutral|Students return their trays in the school canteen after lunch.|午饭后学生们在学校食堂归还餐盘。
+mum|noun|my mum|我妈妈|mum 是英式口语拼写，美式常写 mom；说“我妈妈”用 my mum|informal|My mum packed apples and sandwiches for the trip.|我妈妈为这次出行装了苹果和三明治。
+shark|noun|a reef shark|一条礁鲨|shark 是可数名词；表示鲨鱼种类可用 reef shark 等复合名词|neutral|A reef shark glided past the diver without turning.|一条礁鲨从潜水员身旁滑过，没有转身。
+athlete|noun|a young athlete|一名年轻运动员|athlete 指运动员，尤其擅长田径或体能项目；player 多指球类等项目选手|neutral|A young athlete trained on the track before sunrise.|一名年轻运动员日出前在跑道上训练。
+bathroom|noun|in the bathroom|在浴室里|bathroom 可指浴室或洗手间；表示在里面用 in the bathroom|neutral|The tap in the bathroom was still dripping after dinner.|晚饭后浴室的水龙头还在滴水。
+lemon|noun|a slice of lemon|一片柠檬|lemon 是可数名词；表示“一片柠檬”用 a slice of lemon|neutral|She added a slice of lemon to her glass of water.|她往水杯里加了一片柠檬。
+strawberry|noun|a fresh strawberry|一颗新鲜草莓|strawberry 的复数是 strawberries，把 y 变 i 再加 -es|neutral|A fresh strawberry topped the small birthday cake.|一颗新鲜草莓点缀在小生日蛋糕上。
+windy|adj|a windy afternoon|一个刮风的下午|windy 是形容词；描述天气用 It is windy，名词是 wind|neutral|The kite climbed high on a windy afternoon.|一个刮风的下午，风筝飞得很高。
+giraffe|noun|a tall giraffe|一只高大的长颈鹿|giraffe 是可数名词；以 g 开头但读音以辅音开头，单数前用 a|neutral|A tall giraffe reached leaves at the top of the tree.|一只高大的长颈鹿够到了树梢的叶子。
+technology|noun|modern technology|现代科技|technology 表示科技总称时通常不可数；表示不同技术时可用 technologies|neutral|Modern technology helps farmers check the soil without digging.|现代科技帮助农民不用挖土就能检查土壤。
+kangaroo|noun|a young kangaroo|一只幼袋鼠|kangaroo 是可数名词；复数加 -s，单数前用 a|neutral|A young kangaroo stayed close to its mother in the grass.|一只幼袋鼠在草丛里紧挨着妈妈。
+dessert|noun|a fruit dessert|一份水果甜点|dessert 指甜点；注意不要与 desert“沙漠”混淆，拼写和重音不同|neutral|A fruit dessert arrived at the end of the family meal.|家庭聚餐结束时上了一道水果甜点。
+salad|noun|a green salad|一份蔬菜沙拉|salad 可作不可数名词，也可表示一份沙拉；a green salad 指一份蔬菜沙拉|neutral|We shared a green salad before the main course.|主菜前我们分享了一份蔬菜沙拉。
+sweater|noun|a warm sweater|一件暖和的毛衣|sweater 是可数名词；描述特征时形容词放在名词前|neutral|He folded a warm sweater into the top of his bag.|他把一件暖和的毛衣叠好放在包的最上层。
+sandwich|noun|a cheese sandwich|一个奶酪三明治|sandwich 的复数是 sandwiches，词尾加 -es|neutral|She made a cheese sandwich for the train journey.|她为火车旅程做了一个奶酪三明治。
+okay|adj|feel okay|感觉还好|okay 可作形容词，表示“还好、没问题”；系动词后直接接 okay，不用 feel okays|informal|I felt okay after a short rest under the tree.|在树下休息了一会儿后，我感觉还好。
+mom|noun|my mom|我妈妈|mom 是美式口语拼写，英式常写 mum；说“我妈妈”用 my mom|informal|My mom checked that I had packed my bus card.|我妈妈检查了我有没有带公交卡。
+hobby|noun|a favourite hobby|最喜欢的爱好|hobby 的复数是 hobbies，把 y 变 i 再加 -es|neutral|Photography has become her favourite hobby this year.|摄影今年成了她最喜欢的爱好。
+onion|noun|a red onion|一个红洋葱|onion 以元音音素开头，单数前用 an；复数是 onions|neutral|She chopped a red onion for the tomato salad.|她切了一个红洋葱做番茄沙拉。
+digital|adj|digital tools|数字工具|digital 表示“数字的、数码的”；作定语放在名词前，如 digital tools|neutral|Our teacher showed us how to draw safely with digital tools.|老师教我们如何用数字工具安全绘画。
+zoo|noun|at the zoo|在动物园|zoo 是可数名词；表示在动物园里用 at the zoo，不用 in the zoo 更常见|neutral|The class watched the penguins at the zoo.|全班在动物园看了企鹅。
+notebook|noun|a maths notebook|一本数学笔记本|notebook 是可数名词；表示某学科笔记本可用 maths notebook 作定语|neutral|He wrote the new words in a maths notebook by mistake.|他误把新单词写进了一本数学笔记本。
+sock|noun|a pair of socks|一双袜子|袜子通常成双，表示“一双袜子”用 a pair of socks|neutral|A pair of socks was drying on the window rail.|一双袜子晾在窗栏上。
+cute|adj|cute animals|可爱的动物|cute 是形容词，可直接修饰名词，也可放在系动词后；不说 very much cute|neutral|The calendar shows cute animals from around the world.|日历上印着世界各地的可爱动物。
+carrot|noun|a sweet carrot|一根甜胡萝卜|carrot 是可数名词；表示“胡萝卜”时通常用 a carrot 或 carrots|neutral|He cut a sweet carrot into thin sticks for the lunch box.|他把一根甜胡萝卜切成细条放进饭盒。
+gym|noun|in the gym|在体育馆里|gym 指体育馆或健身房；表示在馆内用 in the gym|neutral|The badminton team practises in the gym on rainy days.|羽毛球队在下雨天到体育馆训练。
+banana|noun|a ripe banana|一根熟香蕉|banana 是可数名词；单数前用 a，复数加 -s|neutral|A ripe banana made a quick snack before swimming.|一根熟香蕉成了游泳前的快捷点心。
+classroom|noun|in the classroom|在教室里|classroom 是可数名词；表示在教室里用 in the classroom|neutral|The plants on the windowsill make our classroom feel lively.|窗台上的植物让我们教室显得生机勃勃。
