@@ -1,0 +1,18 @@
+{
+  "version": "1.79.0",
+  "kind": "offline_app_js_logic_smoke_v179",
+  "ok": true,
+  "detail": {
+    "steps": [],
+    "ok": true,
+    "day1History": 37,
+    "wrongWord": "man",
+    "extras": [
+      "man"
+    ],
+    "plan": {
+      "days": 42,
+      "weeks": 6
+    }
+  }
+}

@@ -22,6 +22,12 @@ def _json(rel: str) -> dict:
 
 
 def check() -> dict:
+    # v1.79 起当前版本一致性由 doc_consistency_v179 负责；旧版本快照仍运行本文件检查。
+    if _version() != "1.78.0":
+        import sys as _sys
+        _sys.path.insert(0, str(ROOT / "scripts"))
+        from doc_consistency_v179 import check as _check179
+        return _check179()
     issues: list[dict[str, str]] = []
     checks: list[dict] = []
 

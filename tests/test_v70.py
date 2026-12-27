@@ -30,11 +30,11 @@ def _rows(path: Path):
 
 class TestV170Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.78.0")
-        self.assertIn('version = "1.78.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.78.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.79.0")
+        self.assertIn('version = "1.79.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.79.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.78.0")
+        self.assertEqual(zen["version"], "1.79.0")
         self.assertEqual(zen["publication_date"], "2026-12-27")
         self.assertTrue(hasattr(cijie, "TEACHER_PACK_SCHEMA"))
         self.assertTrue(callable(cijie.export_teacher_pack))
@@ -179,18 +179,18 @@ class TestV170Reports(unittest.TestCase):
         rs = _json("reports/v1.18/registration_stats_v176.json")
         self.assertIs(rs["submitted"], False)
         self.assertEqual(rs["data_assets"]["usage_rows"], 3145)
-        m = _json("dist_data/cijie-1.78.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.78.0")
+        m = _json("dist_data/cijie-1.79.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.79.0")
         self.assertEqual(m["counts"]["usage_notes"], 3145)
-        st = _json("dist_data/cijie-1.78.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.78.0")
+        st = _json("dist_data/cijie-1.79.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.79.0")
         self.assertEqual(st["totals"], {"presets": 11, "rows": 31100, "with_core": 31100,
                                         "with_sense": 11082, "with_phrase": 12794, "with_usage": 23128})
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
-        self.assertEqual(nr, (ROOT / "dist_data" / "cijie-1.78.0" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
+        self.assertEqual(nr, (ROOT / "dist_data" / "cijie-1.79.0" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        for tok in ("v1.78.0", "3,145", "2,852", "23,524", "23,128"):
+        for tok in ("v1.79.0", "3,145", "2,852", "23,524", "23,128"):
             self.assertIn(tok, nt)
 
     def test_simulations_remain_honest(self):

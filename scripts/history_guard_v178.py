@@ -8,6 +8,10 @@ OUT = ROOT / "reports" / "v1.18" / "history_guard_v178.json"
 
 
 def main() -> int:
+    # v1.79 起历史守卫由 history_guard_v179 负责；旧版本快照仍运行本文件检查。
+    if "1.78.0" not in (ROOT / "pyproject.toml").read_text(encoding="utf-8"):
+        import subprocess, sys as _sys
+        return subprocess.call([_sys.executable, str(ROOT / "scripts" / "history_guard_v179.py")])
     checks = []
 
     def add(name: str, ok: bool, detail: str) -> None:

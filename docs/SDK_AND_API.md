@@ -1,5 +1,8 @@
 # 词阶 CiJie SDK 与本地 API（v1.75）
 
+> **v1.79 更新（2026-12-27）**：版本 `1.79.0`；顶层新增 v1.79 命名 API（`build_launch_pack_v179` / `pack_stats_v179` / `build_depth_a_rows_v179` / `update_mastery` / `select_extra_review` / `build_camp_plan` / `build_camp_summary` / `supplement_stats` 等），顶层 v1.78 API 保持原语义；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.79.md`。
+
+
 > **v1.78 更新（2026-12-27）**：版本 `1.78.0`；顶层 API 新增学习闭环模块 `learning_loop_v178`（`select_launch_words` / `build_launch_cards` / `build_diagnostic_items` / `score_diagnostic` / `build_launch_plan` / `build_launch_pack` / `build_learner_summary` 等）；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.78.md`。
 
 > **v1.77 更新（2026-12-27）**：版本 `1.77.0`；`lookup_word` 新增 `content_review_status` 与 `content_human_reviewed` 字段；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.77.md`。
@@ -357,3 +360,5 @@ curl.exe http://127.0.0.1:8787/v1/responses/summary
 - **数据契约与学习包**：重建至 `dist_data/cijie-1.71.0/`（31,100 行；含义项 8,308 / 短语 8,901 / 用法 22,973 行），阶段包短语挂载与 SDK 一致。
 - **内容证据**：全内容层来源/审校台账 **22,427 条**（核心 15,753 / 用法 3,085 / 义项短语 3,498 / 短文 91），未归因 0；AI 模拟审校均分 4.9855，全部为 `synthetic=true / human_review=false`。
 - **缺口与边界**：`junior_core` 缺口队列 1,354 词（三层完整 446 词 / 24.78%；缺义项 1,084 / 缺短语 1,033 / 缺用法 0）；仍无真实学生数据、真人双评与法务登记。
+
+- **v1.79**：新增 `build_launch_pack_v179`、`pack_stats_v179`、`build_depth_a_rows_v179`、`update_mastery`、`select_extra_review`、`build_camp_plan`、`build_camp_summary`、`supplement_stats` 等导出；顶层 v1.78 API 保持原语义。

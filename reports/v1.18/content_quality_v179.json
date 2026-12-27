@@ -1,0 +1,176 @@
+{
+  "version": "1.79.0",
+  "kind": "launch_300_content_quality_lint_v179",
+  "synthetic": true,
+  "human_review": false,
+  "passed": true,
+  "blockers_count": 0,
+  "blockers": [],
+  "warnings_count": 1,
+  "warnings": [
+    "same_word_cross_layer_example_reuse: 8 组（同一词的核心/义项/短语/用法层复用同一例句，不阻断，属同词强化）"
+  ],
+  "cards": 300,
+  "examples_checked": 1670,
+  "translations_checked": 1670,
+  "layer_counts": {
+    "core": 300,
+    "senses": 481,
+    "phrases": 507,
+    "usage": 382,
+    "quiz_m": 300,
+    "quiz_c": 300,
+    "quiz_spell": 300,
+    "quiz_zh": 300
+  },
+  "stats": {
+    "card_count": 300,
+    "diagnostic_count": 12,
+    "passage_count": 6,
+    "by_band": {
+      "G1": 115,
+      "G2": 80,
+      "G3": 101,
+      "G4": 4
+    },
+    "by_pos": {
+      "adj": 70,
+      "noun": 140,
+      "verb": 90
+    },
+    "with_sense": 300,
+    "with_phrase": 300,
+    "with_usage": 300,
+    "with_cloze_quiz": 300,
+    "depth_basic_complete": 300,
+    "depth_basic_complete_pct": 100.0,
+    "depth_both_complete": 300,
+    "depth_both_complete_pct": 100.0,
+    "synthetic": true,
+    "human_review": false,
+    "schema": "cijie-depth-a-v179",
+    "version": "1.79.0",
+    "with_production_spell": 300,
+    "with_production_zh": 300,
+    "with_both_depths_complete": 300,
+    "supplemented_cards": 58,
+    "supplement": {
+      "total": 58,
+      "sense_entries": 28,
+      "phrase_entries": 30,
+      "sense_words": 28,
+      "phrase_words": 30,
+      "overlap_words": 0,
+      "origin": "cijie_original_ai_assisted_v1.79",
+      "synthetic": true,
+      "human_review": false
+    }
+  },
+  "reuse_same_word_groups": [
+    {
+      "example": "we are looking for a quiet place to read.",
+      "items": [
+        [
+          "look",
+          "phrase:look for"
+        ],
+        [
+          "look",
+          "usage:look for"
+        ]
+      ]
+    },
+    {
+      "example": "i hope to hear from you soon.",
+      "items": [
+        [
+          "hear",
+          "phrase:hear from"
+        ],
+        [
+          "hear",
+          "usage:hear from"
+        ]
+      ]
+    },
+    {
+      "example": "you can pay for the tickets at the gate.",
+      "items": [
+        [
+          "pay",
+          "sense"
+        ],
+        [
+          "pay",
+          "usage:pay for"
+        ]
+      ]
+    },
+    {
+      "example": "turn on the radio if you like.",
+      "items": [
+        [
+          "turn",
+          "phrase:turn on"
+        ],
+        [
+          "turn",
+          "usage:turn on"
+        ]
+      ]
+    },
+    {
+      "example": "the room is bright in the morning.",
+      "items": [
+        [
+          "bright",
+          "core"
+        ],
+        [
+          "bright",
+          "usage:bright + noun"
+        ]
+      ]
+    },
+    {
+      "example": "a tall tree stands in front of the house.",
+      "items": [
+        [
+          "front",
+          "phrase:in front of"
+        ],
+        [
+          "front",
+          "usage:in front of"
+        ]
+      ]
+    },
+    {
+      "example": "we take a walk in the evening.",
+      "items": [
+        [
+          "evening",
+          "core"
+        ],
+        [
+          "evening",
+          "usage:in the evening"
+        ]
+      ]
+    },
+    {
+      "example": "the garden looks beautiful in spring.",
+      "items": [
+        [
+          "beautiful",
+          "core"
+        ],
+        [
+          "beautiful",
+          "usage:beautiful + noun"
+        ]
+      ]
+    }
+  ],
+  "note": "规则 lint 通过不等于语言质量已被真人教师认可；全部内容仍为 AI 辅助原创、待真人复核。"
+}

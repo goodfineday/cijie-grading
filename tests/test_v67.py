@@ -31,13 +31,13 @@ def _rows(p: Path) -> list[dict]:
 
 class TestV167Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.78.0")
-        self.assertIn('version = "1.78.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.79.0")
+        self.assertIn('version = "1.79.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
         cit = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertIn("version: 1.78.0", cit)
+        self.assertIn("version: 1.79.0", cit)
         self.assertIn("cff-version: 1.2.0", cit)
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.78.0")
+        self.assertEqual(zen["version"], "1.79.0")
         self.assertEqual(zen["publication_date"], "2026-12-27")
 
     def test_usage_expansion(self):
@@ -339,10 +339,10 @@ class TestV167Reports(unittest.TestCase):
         ):
             self.assertTrue((ROOT / rel).exists(), rel)
         for rel, tokens in {
-            "README.md": ["v1.78 当前版本", "3,145", "4,535", "91 篇", "4.9916", "18.185", "23,524", "没有真实学生数据", "不是官方课标"],
+            "README.md": ["v1.79 当前版本", "3,145", "4,535", "91 篇", "4.9916", "18.185", "23,524", "没有真实学生数据", "不是官方课标"],
             "docs/UPGRADE_NOTES_v1.67.md": ["1.67.0", "2,535", "3,295", "77 篇", "80 条", "2PL", "不是真人"],
             "CHANGELOG.md": ["## [1.67.0]", "2,535", "3,295", "4.994", "21,660", "synthetic_demo"],
-            "NOTICE": ["1.78.0", "3,145", "2,852", "4,535", "9,314", "91 篇"],
+            "NOTICE": ["1.79.0", "3,145", "2,852", "4,535", "9,314", "91 篇"],
         }.items():
             text = (ROOT / rel).read_text(encoding="utf-8")
             for tok in tokens:
@@ -363,9 +363,9 @@ class TestV167Reports(unittest.TestCase):
         self.assertTrue(out["ok"], out["issues"])
 
     def test_dist_contract(self):
-        dist = ROOT / "dist_data" / "cijie-1.78.0"
-        manifest = _json("dist_data/cijie-1.78.0/manifest.json")
-        self.assertEqual(manifest["lexicon_version"], "1.78.0")
+        dist = ROOT / "dist_data" / "cijie-1.79.0"
+        manifest = _json("dist_data/cijie-1.79.0/manifest.json")
+        self.assertEqual(manifest["lexicon_version"], "1.79.0")
         counts = manifest["counts"]
         self.assertEqual(counts["lexicon"], 15753)
         self.assertEqual(counts["core_content"], 15753)
@@ -379,8 +379,8 @@ class TestV167Reports(unittest.TestCase):
         np_ = (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, nd)
         self.assertEqual(nr, np_)
-        st = _json("dist_data/cijie-1.78.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.78.0")
+        st = _json("dist_data/cijie-1.79.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.79.0")
         self.assertEqual(st["totals"]["presets"], 11)
         self.assertEqual(st["totals"]["rows"], 31100)
         self.assertEqual(st["totals"]["with_core"], 31100)

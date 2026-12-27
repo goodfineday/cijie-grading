@@ -1,0 +1,212 @@
+{
+  "version": "1.79.0",
+  "ok": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "version_is_1_79_0",
+      "ok": true,
+      "detail": "package version=1.79.0"
+    },
+    {
+      "name": "version_in_pyproject.toml",
+      "ok": true,
+      "detail": "pyproject.toml"
+    },
+    {
+      "name": "version_in_CITATION.cff",
+      "ok": true,
+      "detail": "CITATION.cff"
+    },
+    {
+      "name": "version_in_.zenodo.json",
+      "ok": true,
+      "detail": ".zenodo.json"
+    },
+    {
+      "name": "pyproject_description_v179",
+      "ok": true,
+      "detail": "description has v1.79/6 周/300/300"
+    },
+    {
+      "name": "pyproject_package_data_templates",
+      "ok": true,
+      "detail": "templates + data package data"
+    },
+    {
+      "name": "readme_v179_current_block",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "readme_no_overclaims",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/UPGRADE_NOTES_v1.79.md",
+      "ok": true,
+      "detail": "ok (3218 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/LEARNING_LOOP_v1.79.md",
+      "ok": true,
+      "detail": "ok (2232 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/DEPTH_A_300_v1.79.md",
+      "ok": true,
+      "detail": "ok (1239 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/EVIDENCE_STATUS_v1.79.md",
+      "ok": true,
+      "detail": "ok (524 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/REAL_PILOT_KIT_v1.79.md",
+      "ok": true,
+      "detail": "ok (6799 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/AI_SIMULATED_WALKTHROUGH_v1.79.md",
+      "ok": true,
+      "detail": "ok (1856 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/PROJECT_HEALTH_v1.79.md",
+      "ok": true,
+      "detail": "ok (1769 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/CONTENT_QA_v1.79.md",
+      "ok": true,
+      "detail": "ok (958 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/SIX_WEEK_CAMP_v1.79.md",
+      "ok": true,
+      "detail": "ok (17670 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/MODEL_CARD.md",
+      "ok": true,
+      "detail": "ok (14375 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/DATA_CARD.md",
+      "ok": true,
+      "detail": "ok (16619 chars)"
+    },
+    {
+      "name": "doc_tokens_docs/ROADMAP.md",
+      "ok": true,
+      "detail": "ok (17076 chars)"
+    },
+    {
+      "name": "doc_tokens_CHANGELOG.md",
+      "ok": true,
+      "detail": "ok (148431 chars)"
+    },
+    {
+      "name": "doc_tokens_NOTICE",
+      "ok": true,
+      "detail": "ok (6354 chars)"
+    },
+    {
+      "name": "evidence_profile_guardrails",
+      "ok": true,
+      "detail": "level=synthetic_ai_assisted gate=False"
+    },
+    {
+      "name": "build_v179_stats",
+      "ok": true,
+      "detail": "{\"card_count\": 300, \"with_sense\": 300, \"with_phrase\": 300, \"depth_both_complete\": 300, \"supplemented_cards\": 58, \"with_production_spell\": 300}"
+    },
+    {
+      "name": "depth_tsv_300",
+      "ok": true,
+      "detail": "rows=300 supplemented=58"
+    },
+    {
+      "name": "launch_pack_300",
+      "ok": true,
+      "detail": "cards=300"
+    },
+    {
+      "name": "app_file_matches_build",
+      "ok": true,
+      "detail": "bytes=681825 sha=1fb550dddf37"
+    },
+    {
+      "name": "learning_loop_audit_v179",
+      "ok": true,
+      "detail": "passed=True checks=25 issues=[]"
+    },
+    {
+      "name": "smoke_app_logic_v179",
+      "ok": true,
+      "detail": "ok=True detail={'steps': [], 'ok': True, 'day1History': 37, 'wrongWord': 'man', 'extras': ['man'], 'plan': {'days': 42, 'weeks': 6}}"
+    },
+    {
+      "name": "content_quality_v179",
+      "ok": true,
+      "detail": "passed=True blockers=0 warnings=1"
+    },
+    {
+      "name": "camp_kit_v179",
+      "ok": true,
+      "detail": "weeks=6 days=42"
+    },
+    {
+      "name": "pilot_kit_blank",
+      "ok": true,
+      "detail": "status=awaiting_human_data A=20 B=20"
+    },
+    {
+      "name": "walkthrough_synthetic_only",
+      "ok": true,
+      "detail": "profiles=12 interactions=13328"
+    },
+    {
+      "name": "audio_script_only_zero_audio",
+      "ok": true,
+      "detail": "rows=300 audio_files=0"
+    },
+    {
+      "name": "project_health_v179",
+      "ok": true,
+      "detail": "version=1.79.0"
+    },
+    {
+      "name": "MODEL_CARD.md_v175_frozen",
+      "ok": true,
+      "detail": "v1.75 frozen block"
+    },
+    {
+      "name": "DATA_CARD.md_v175_frozen",
+      "ok": true,
+      "detail": "v1.75 frozen block"
+    },
+    {
+      "name": "notice_src_copy_synced",
+      "ok": true,
+      "detail": "bytes=10906"
+    },
+    {
+      "name": "dist_data_1_79_manifest",
+      "ok": true,
+      "detail": "lexicon_version=1.79.0"
+    },
+    {
+      "name": "dist_data_stage_packs",
+      "ok": true,
+      "detail": "version=1.79.0 rows=31100"
+    },
+    {
+      "name": "dist_data_notice_synced",
+      "ok": true,
+      "detail": "bytes=10906"
+    }
+  ]
+}

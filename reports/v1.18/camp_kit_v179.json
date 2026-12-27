@@ -1,0 +1,48 @@
+{
+  "version": "1.79.0",
+  "kind": "six_week_camp_printable_kit",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "weeks": 6,
+  "days": 42,
+  "study_days": 36,
+  "checkpoint_days": [
+    7,
+    14,
+    21,
+    28,
+    35,
+    42
+  ],
+  "weekly_new_words": [
+    54,
+    54,
+    48,
+    48,
+    48,
+    48
+  ],
+  "week_themes": [
+    "起步与日常",
+    "家人与朋友",
+    "校园与学习",
+    "城市与出行",
+    "自然与观察",
+    "综合复习与展示"
+  ],
+  "week_word_counts": {
+    "W1": 54,
+    "W2": 54,
+    "W3": 48,
+    "W4": 48,
+    "W5": 48,
+    "W6": 48
+  },
+  "markdown": "docs/SIX_WEEK_CAMP_v1.79.md",
+  "markdown_bytes": 28919,
+  "html": "dist/cijie-v1.79-six-week-camp.html",
+  "html_bytes": 45355,
+  "html_sha256": "7a3cfc0743d47e21f49c146d04bdc132992b62f1a7cfa8567f8b4e65e70964c9",
+  "note": "空白打印工具包；不含真实师生数据；不是官方课标，不承诺提分。"
+}

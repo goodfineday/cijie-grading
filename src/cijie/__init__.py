@@ -19,9 +19,10 @@ v1.75 面向高中学段深度与双学段教师闭环继续扩层：从 senior_
 v1.76 从“数量覆盖”转向“学段真实性 + 外证优先 + 证据分级”：面向真实初/高中学段（G4/G5）40 个高频教学实词新增 49 条原创义项与 68 条原创短语（义项/短语层达 4,535 条：1,921 义项 + 2,614 短语），新增 30 条 G4/G5 原创用法（用法层达 3,145 条 / 2,852 词）；新增教学有效目标口径（功能词/屈折词形不强制义项短语）、G1–G7 原始学段带深度画像、G4/G5 学段缺口队列、证据分级 evidence_level 与生成溯源清单、学习者画像与测评蓝图；全量模拟审校扩展至 800 条（20% 双评），仍全部标记 synthetic=true / human_review=false，无真实学生数据，不宣称绝对零法律风险。
 v1.77 面向“科学分级 + 真实学段 + 可审计外证”收口：新增三层教学目标（depth/usage/recognition）与期望深度/充分度、6 词可审计词性覆盖层、11 档与 G1–G7 深度画像、优先缺口队列（depth 33,938 / usage 1,180）、多维内容 lint（blockers=0）、91 篇短文可解码性审计、23,524 行逐条复核状态与真人教师证据工具包（240 主评 + 24 锚题 + 40 对难度比较，0 条真人数据）；内容总量保持 15,753 / 3,145 / 4,535 / 91；全部 AI 辅助内容仍 synthetic=true / human_review=false，无真实学生数据，不宣称绝对零法律风险。
 v1.78 从“内容基础设施”迈出学习闭环第一步：新增小升初英语衔接 300 词学习包（名词 140 / 动词 90 / 形容词 70；全部具备核心释义、原创例句与中文译文、用法提示与双题型检索；242 词同时具备义项与短语，58 词具备其中一层）、12 题 3 分钟启发式定级、28 天透明间隔计划、单文件离线学习应用（dist/cijie-learning-loop-v1.78.html，无外链/无第三方脚本/无内嵌音频）、6 篇 G3/G4 可解码性 ≥95% 分级阅读、本地匿名周报与 JSON 导出、300 行原创录音脚本（0 个随包音频）、真人空白试点工具包（A/B 各 20 题、前后测无词重叠）与诚实标注的 12 人合成流程走查；学习闭环仍为 AI 辅助原创、待真人复核与真实试点，未宣称学习效果；v1.78 不修改词库总量（15,753 / 3,145 / 4,535 / 91）与分层数据。
+v1.79 面向“质量收口 + 学习机制 2.0 + 6 周衔接营”：新增 58 条学习端双层深度补充条目（28 条义项 + 30 条短语，独立补充 TSV，不修改冻结主内容库），使小升初 300 词样板义项与短语双层完整达到 300/300；为每词新增拼写与中译英输出练习；新增透明掌握度状态（未接触/见过/能辨认/能拼写/已掌握）与错词加练选择；新增 6 周 42 天衔接营计划（36 个学习日覆盖全部 300 词，每第 7 天复盘且无新词，1/3/7/14 天间隔复习，本周前 8 词并入复盘）；新增 6 周衔接营打印包、内容质量 lint、v1.79 离线学习应用与审计冒烟；全部新增内容仍为 AI 辅助原创、synthetic=true / human_review=false，无真实学生数据，不宣称学习效果；仍无项目原创音频、律师意见、软著/商标/DOI。
 """
 
-__version__ = "1.78.0"
+__version__ = "1.79.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -51,6 +52,30 @@ from .learning_loop_v178 import (  # noqa: E402
     score_diagnostic,
     select_launch_words,
     select_reading_passages,
+)
+from .learning_loop_v179 import (  # noqa: E402
+    APP_STATE_SCHEMA,
+    CAMP_DAILY_NEW,
+    CAMP_DAYS,
+    CAMP_PLAN_SCHEMA,
+    CAMP_SUMMARY_SCHEMA,
+    CAMP_WEEKS,
+    DEPTH_A_SCHEMA,
+    MASTERY_LABELS,
+    MASTERY_SCHEMA,
+    PRODUCTION_SCHEMA,
+    build_camp_plan,
+    build_camp_summary,
+    build_depth_a_rows_v179,
+    build_launch_cards_v179,
+    build_launch_pack_v179,
+    load_launch_supplement,
+    mastery_level,
+    new_mastery_record,
+    pack_stats_v179,
+    select_extra_review,
+    supplement_stats,
+    update_mastery,
 )
 from .review import (
     DIAGNOSIS_SCHEMA,
@@ -178,6 +203,28 @@ __all__ = [
     "render_pilot_form_items",
     "markdown_pilot_form",
     "build_learner_summary",
+    "MASTERY_LABELS",
+    "MASTERY_SCHEMA",
+    "CAMP_PLAN_SCHEMA",
+    "CAMP_SUMMARY_SCHEMA",
+    "PRODUCTION_SCHEMA",
+    "APP_STATE_SCHEMA",
+    "DEPTH_A_SCHEMA",
+    "CAMP_WEEKS",
+    "CAMP_DAYS",
+    "CAMP_DAILY_NEW",
+    "load_launch_supplement",
+    "supplement_stats",
+    "build_launch_cards_v179",
+    "build_launch_pack_v179",
+    "pack_stats_v179",
+    "build_depth_a_rows_v179",
+    "new_mastery_record",
+    "mastery_level",
+    "update_mastery",
+    "select_extra_review",
+    "build_camp_plan",
+    "build_camp_summary",
 ]
 
 

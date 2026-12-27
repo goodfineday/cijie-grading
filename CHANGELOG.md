@@ -1,5 +1,14 @@
 # 更新日志
 
+## [1.79.0] — 2026-12-27
+
+- 新增 `learning_loop_v179.py`：300 词拼写与中译英输出题、5 级掌握度、错词加练、6 周 42 天衔接营、6 周汇总与 58 条学习端补充层合并。
+- 新增 `src/cijie/data/launch_depth_supplement_v179.tsv`：28 条原创义项 + 30 条原创短语，使 300 词义项与短语双层完整达到 300/300；不修改冻结主内容库。
+- 新增离线学习应用 `dist/cijie-learning-loop-v1.79.html`（6 周计划、拼写输出、可选中译英、错词加练、周复盘、5 级掌握分布）。
+- 新增 6 周营打印包 `dist/cijie-v1.79-six-week-camp.html`、空白真人试点工具包 `dist/cijie-v1.79-real-pilot-kit.html`、内容质量 lint 与 12 个合成画像走查（非学习效果证据）。
+- 离线产物审计 25 项通过；Node 桩 DOM 冒烟通过；全部 AI 辅助内容仍为 `synthetic=true / human_review=false`，无真实学生数据，不宣称绝对零法律风险。
+
+
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
 ## [1.78.0] — 2026-12-27
