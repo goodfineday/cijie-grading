@@ -1,0 +1,42 @@
+{
+  "version": "1.77.0",
+  "kind": "human_teacher_evidence_kit_stage1",
+  "synthetic": false,
+  "human_review": false,
+  "real_human_data": false,
+  "status": "awaiting_human_data",
+  "teacher_review_assignments": 264,
+  "primary_items": 240,
+  "overlap_anchors": 24,
+  "teacher_slots": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "type_distribution": {
+    "core": 93,
+    "usage": 66,
+    "sense": 35,
+    "phrase": 35,
+    "passage": 35
+  },
+  "grade_distribution": {
+    "G1": 40,
+    "G2": 40,
+    "G3": 26,
+    "G4": 44,
+    "G5": 33,
+    "G6": 53,
+    "G7": 28
+  },
+  "pairwise_judgments": 40,
+  "pairwise_strata": {
+    "G2_vs_G3": 30,
+    "G1_vs_G2": 10
+  },
+  "teacher_review_tsv": "reports/v1.18/teacher_review_worksheet_v177.tsv",
+  "pairwise_tsv": "reports/v1.18/teacher_pairwise_difficulty_v177.tsv",
+  "analysis_script": "scripts/analyze_teacher_review_v177.py",
+  "protocol": "每位教师约 80–88 条主评（3 位）；10% 重叠锚题用于评分者一致性；先做教师判断（不涉及学生个人数据），完成后再决定是否进入学校匿名学生试点。",
+  "note": "当前为空白工具包，0 条真人评分；不得把 AI 模拟评分或本文件当作真人证据。"
+}

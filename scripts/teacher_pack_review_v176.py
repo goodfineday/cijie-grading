@@ -79,9 +79,10 @@ def review_one(preset: str, dirname: str) -> dict:
     add("zip_contains_all", set(zip_names) >= expected | {"manifest.json"} and zip_path.exists(),
         f"entries={len(zip_names)}")
 
+    from cijie import __version__, export_teacher_pack
     add("manifest_disclosure",
         manifest.get("synthetic") is True and manifest.get("human_review") is False
-        and manifest.get("package_version") == "1.76.0",
+        and manifest.get("package_version") == __version__,
         f"synthetic={manifest.get('synthetic')} human_review={manifest.get('human_review')}")
 
     passed = all(c["ok"] for c in checks)

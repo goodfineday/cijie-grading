@@ -1,0 +1,12 @@
+{
+  "version": "1.77.0",
+  "kind": "human_teacher_review_analysis",
+  "synthetic": false,
+  "human_review": false,
+  "status": "awaiting_human_data",
+  "teacher_review_assignments": 264,
+  "teacher_review_completed": 0,
+  "pairwise_assignments": 40,
+  "pairwise_completed": 0,
+  "note": "未填写时所有统计为空；不得把空白表或 AI 模拟数据冒充真人证据。"
+}

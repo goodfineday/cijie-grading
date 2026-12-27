@@ -1,0 +1,195 @@
+{
+  "version": "1.77.0",
+  "package_version": "1.77.0",
+  "counts": {
+    "lexicon": 15753,
+    "core": 15753,
+    "usage": 3145,
+    "usage_words": 2852,
+    "senses": 1921,
+    "phrases": 2614,
+    "passages": 91,
+    "topics_rows": 9314,
+    "topics_words": 8848
+  },
+  "quality_audit": {
+    "passed": true,
+    "version": "1.77.0"
+  },
+  "teaching_tiers": {
+    "junior_core": {
+      "preset": "junior_core",
+      "n_words": 1800,
+      "depth_targets": 1454,
+      "usage_targets": 314,
+      "recognition_targets": 32,
+      "depth_sense_coverage_pct": 62.86,
+      "depth_phrase_coverage_pct": 64.86,
+      "depth_both_coverage_pct": 49.66,
+      "depth_fully_adequate_pct": 40.37,
+      "avg_depth_adequacy": 0.6087,
+      "usage_target_coverage_pct": 100.0
+    }
+  },
+  "grade_bands": {
+    "G1": {
+      "depth_targets": 256,
+      "usage_targets": 128,
+      "recognition_targets": 16,
+      "depth_sense_coverage_pct": 65.62,
+      "depth_phrase_coverage_pct": 76.95,
+      "depth_fully_adequate_pct": 42.58,
+      "avg_depth_adequacy": 0.6673
+    },
+    "G2": {
+      "depth_targets": 352,
+      "usage_targets": 33,
+      "recognition_targets": 15,
+      "depth_sense_coverage_pct": 59.66,
+      "depth_phrase_coverage_pct": 64.2,
+      "depth_fully_adequate_pct": 36.65,
+      "avg_depth_adequacy": 0.5874
+    },
+    "G3": {
+      "depth_targets": 1448,
+      "usage_targets": 87,
+      "recognition_targets": 44,
+      "depth_sense_coverage_pct": 36.12,
+      "depth_phrase_coverage_pct": 33.43,
+      "depth_fully_adequate_pct": 18.85,
+      "avg_depth_adequacy": 0.3344
+    },
+    "G4": {
+      "depth_targets": 1514,
+      "usage_targets": 81,
+      "recognition_targets": 13,
+      "depth_sense_coverage_pct": 7.93,
+      "depth_phrase_coverage_pct": 8.52,
+      "depth_fully_adequate_pct": 4.16,
+      "avg_depth_adequacy": 0.0811
+    },
+    "G5": {
+      "depth_targets": 2378,
+      "usage_targets": 94,
+      "recognition_targets": 19,
+      "depth_sense_coverage_pct": 4.79,
+      "depth_phrase_coverage_pct": 8.07,
+      "depth_fully_adequate_pct": 3.32,
+      "avg_depth_adequacy": 0.0643
+    },
+    "G6": {
+      "depth_targets": 3536,
+      "usage_targets": 236,
+      "recognition_targets": 16,
+      "depth_sense_coverage_pct": 2.8,
+      "depth_phrase_coverage_pct": 4.02,
+      "depth_fully_adequate_pct": 2.26,
+      "avg_depth_adequacy": 0.0341
+    },
+    "G7": {
+      "depth_targets": 4932,
+      "usage_targets": 519,
+      "recognition_targets": 36,
+      "depth_sense_coverage_pct": 0.45,
+      "depth_phrase_coverage_pct": 1.14,
+      "depth_fully_adequate_pct": 0.39,
+      "avg_depth_adequacy": 0.0079
+    }
+  },
+  "content_lint": {
+    "passed": true,
+    "blockers": [],
+    "advisories": [
+      {
+        "layer": "core",
+        "zh_length_or_latin_suspect": 0,
+        "zh_latin_heavy": 2
+      },
+      {
+        "layer": "phrase",
+        "legacy_non_verbatim_or_inflected": 522,
+        "policy": "historical_advisory_only"
+      },
+      {
+        "layer": "cross_layer",
+        "cross_headword_unrelated": 11,
+        "policy": "advisory_not_blocker"
+      }
+    ]
+  },
+  "decodability": {
+    "total_passages": 91,
+    "remediation_rows": 31,
+    "by_grade": {
+      "G1": {
+        "mean_own_coverage_pct": 81.81,
+        "decodable_95_pct": 7.69
+      },
+      "G2": {
+        "mean_own_coverage_pct": 88.17,
+        "decodable_95_pct": 7.69
+      },
+      "G3": {
+        "mean_own_coverage_pct": 96.44,
+        "decodable_95_pct": 69.23
+      },
+      "G4": {
+        "mean_own_coverage_pct": 96.12,
+        "decodable_95_pct": 76.92
+      },
+      "G5": {
+        "mean_own_coverage_pct": 98.63,
+        "decodable_95_pct": 100.0
+      },
+      "G6": {
+        "mean_own_coverage_pct": 99.07,
+        "decodable_95_pct": 100.0
+      },
+      "G7": {
+        "mean_own_coverage_pct": 100.0,
+        "decodable_95_pct": 100.0
+      }
+    }
+  },
+  "priority_queues": {
+    "depth_rows": 33938,
+    "usage_rows": 1180
+  },
+  "teacher_evidence": {
+    "status": "awaiting_human_data",
+    "real_human_data": false,
+    "assignments": 264,
+    "pairwise": 40
+  },
+  "review_status": {
+    "rows": 23524,
+    "human_reviewed_rows": 0
+  },
+  "evidence_profile": {
+    "evidence_level": "synthetic_ai_assisted",
+    "evidence_label_zh": "AI 辅助原创 + 规则校验 + AI 模拟审校",
+    "human_reviewed": false,
+    "real_student_data": false,
+    "calibrated": false,
+    "calibration_gate_eligible": false,
+    "allowed_claims": [
+      "内容结构与规则审计可复现",
+      "覆盖度与缺口队列可用于内部内容建设",
+      "可作为教学材料的候选稿与打印讲义"
+    ],
+    "forbidden_claims": [
+      "官方课标或教材配套",
+      "真人教师审校通过",
+      "真实学生验证有效",
+      "精准测评或提分保证",
+      "绝对零法律风险"
+    ],
+    "next_required_evidence": [
+      "真人教师分层抽检与双评（100% 可追溯记录）",
+      "伦理/学校审批、监护人同意、学生 assent 与 DPIA",
+      "合规匿名真实试点与 ≥300 人校准（2PL 正式样本建议 500+）",
+      "真人律师对 AI 辅助作者身份与第三方 IPA 字段的书面意见"
+    ],
+    "note": "synthetic=true / human_review=false；本画像不构成法律意见或真实效度证据。"
+  }
+}

@@ -4,25 +4,25 @@
   "submitted": false,
   "note": "仅用于登记草稿引用；所有登记/申请均未提交。源程序页数按每页50行估算，正式提交以中国版权保护中心要求与代理机构核对为准。",
   "source_code": {
-    "files": 247,
-    "total_lines": 49874,
-    "non_blank_lines": 46975,
-    "estimated_pages_at_50_lines": 998,
+    "files": 250,
+    "total_lines": 50108,
+    "non_blank_lines": 47172,
+    "estimated_pages_at_50_lines": 1003,
     "submission_note": "一般提交前、后各连续30页（不足60页提交全部），页眉标注软件名称与版本号。"
   },
   "scripts": {
-    "files": 412,
-    "total_lines": 63921,
-    "non_blank_lines": 56929
+    "files": 424,
+    "total_lines": 65142,
+    "non_blank_lines": 58023
   },
   "tests": {
-    "files": 75,
-    "total_lines": 10660,
-    "non_blank_lines": 9245
+    "files": 76,
+    "total_lines": 10860,
+    "non_blank_lines": 9425
   },
   "docs": {
-    "markdown_files": 370,
-    "total_lines": 21853
+    "markdown_files": 378,
+    "total_lines": 22154
   },
   "data_assets": {
     "lexicon_rows": 15753,

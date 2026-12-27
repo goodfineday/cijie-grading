@@ -1,0 +1,15 @@
+{
+  "version": "1.77.0",
+  "rows": 23524,
+  "layers": {
+    "core": 15753,
+    "usage": 3145,
+    "senses_phrases": 4535,
+    "passage": 91
+  },
+  "human_reviewed_rows": 0,
+  "review_status_counts": {
+    "ai_simulated_pass_pending_human": 23524
+  },
+  "note": "逐条状态由 AI 规则审校台账下钻而来；human_reviewed=false，不代表真人认可。"
+}

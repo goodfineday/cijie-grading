@@ -1,0 +1,391 @@
+assignment_id	teacher_slot	is_overlap	item_id	item_type	source_id	grade_band	text_en	text_zh	meta	teacher_id	accuracy_1_5	naturalness_1_5	age_fit_1_5	translation_1_5	error_tags	comment	review_date
+T177-001	T1	false	rv176-085	core	infant	G3	The infant slept in a small bed.	这个婴儿睡在一张小床上。	婴儿								
+T177-002	T2	false	rv176-212	core	rebound	G6	The ball hit the wall and began to rebound.	球撞到墙上开始弹回。	反弹；回升								
+T177-003	T3	false	rv176-255	core	abrasion	G7	The rough rope left a slight abrasion on his hand.	粗糙的绳子在他手上留下了一处轻微的擦伤。	磨损；擦伤								
+T177-004	T1	false	rv176-084	core	license	G3	The driver showed his license.	司机出示了驾驶证。	许可证；执照								
+T177-005	T2	false	rv176-199	core	quality	G5	The quality of the paper is very good.	这种纸的质量非常好。	质量								
+T177-006	T3	false	rv176-116	core	stout	G3	The stout box held the tools.	那个结实的箱子装着工具。	结实的；矮胖的								
+T177-007	T1	false	rv176-105	core	future	G3	She wants to be a doctor in the future.	她将来想当一名医生。	未来								
+T177-008	T2	false	rv176-093	core	ward	G3	The nurse checked the ward at night.	护士夜里巡查了病房。	病房；保卫								
+T177-009	T3	false	rv176-123	core	grudge	G4	She held no grudge.	她并没有怀恨在心。	怨恨								
+T177-010	T1	false	rv176-155	core	warbler	G4	A warbler sang from the thick hedge.	一只莺在茂密的树篱里歌唱。	莺								
+T177-011	T2	false	rv176-157	core	flare	G4	A flare lit the dark road.	信号弹照亮了黑暗的道路。	火焰；突然发光								
+T177-012	T3	false	rv176-117	core	afford	G3	We cannot afford a new car.	我们买不起新车。	买得起；负担得起								
+T177-013	T1	false	rv176-185	core	sorter	G5	The mail sorter stacked the letters by street.	邮件分拣员按街道把信件叠好。	分类者；分拣机								
+T177-014	T2	false	rv176-033	core	from	G1	The train from the city arrives at noon.	从城里开来的火车中午到站。	从；来自								
+T177-015	T3	false	rv176-142	core	studio	G4	The artist works in a small studio.	那位画家在一间小画室里工作。	工作室；演播室								
+T177-016	T1	false	rv176-262	core	uncritically	G7	Do not accept every online claim uncritically.	不要不加辨别地接受网上的每一条说法。	不加批判地；盲目地								
+T177-017	T2	false	rv176-254	core	disrupt	G7	Heavy snow can disrupt rail service for days.	大雪能让铁路运输中断好几天。	扰乱；打断								
+T177-018	T3	false	rv176-008	core	none	G1	None of the cookies are left.	饼干一块也不剩了。	没有一个；毫无								
+T177-019	T1	false	rv176-044	core	supermarket	G2	My mother buys fruit at the supermarket.	妈妈在超市买水果。	超市								
+T177-020	T2	false	rv176-210	core	schedule	G6	The schedule is on the board.	日程表在公告板上。	日程表；安排								
+T177-021	T3	false	rv176-246	core	deplorable	G7	The condition of the old library was deplorable.	那座旧图书馆的状况糟得令人痛心。	可悲的；令人震惊的								
+T177-022	T1	false	rv176-088	core	college	G3	My cousin studies at a college in Beijing.	我表姐在北京的一所学院学习。	大学；学院								
+T177-023	T2	false	rv176-211	core	coconut	G6	We drank fresh coconut water.	我们喝了新鲜的椰子水。	椰子								
+T177-024	T3	false	rv176-235	core	expectant	G6	An expectant hush fell over the hall before the music began.	音乐响起前，大厅里一片期待的寂静。	期待的；预期的								
+T177-025	T1	false	rv176-221	core	dissolve	G6	Stir the sugar until it begins to dissolve in the warm water.	搅拌糖，直到它开始在温水中溶解。	溶解；解散								
+T177-026	T2	false	rv176-218	core	mumble	G6	He tends to mumble when he is nervous.	他紧张时说话常常含糊不清。	咕哝								
+T177-027	T3	false	rv176-258	core	instrumental	G7	Music proved instrumental in building community.	音乐在建设社区方面发挥了重要作用。	起重要作用的								
+T177-028	T1	false	rv176-019	core	ask	G1	Ask your teacher for a clean sheet.	向老师要一张干净的纸。	问；请求								
+T177-029	T2	false	rv176-187	core	relate	G5	We relate the story to our life.	我们把这个故事和自己的生活联系起来。	联系；讲述								
+T177-030	T3	false	rv176-010	core	sing	G1	We sing a short song at the end of the party.	聚会结束时我们唱了一首短歌。	唱歌								
+T177-031	T1	false	rv176-268	core	dreariness	G7	Bright posters brought color to the dreariness of the hallway.	鲜艳的海报给沉闷的走廊带来了色彩。	沉闷；凄凉								
+T177-032	T2	false	rv176-092	core	smith	G3	The village smith repaired the broken plow.	村里的铁匠修好了坏掉的犁。	铁匠								
+T177-033	T3	false	rv176-236	core	inhibit	G6	Cold weather can inhibit the growth of young plants.	寒冷的天气会抑制幼苗的生长。	抑制；阻止								
+T177-034	T1	false	rv176-214	core	cavil	G6	It is easy to cavil at small flaws while missing larger problems.	人们很容易在小瑕疵上吹毛求疵，却忽略了更大的问题。	挑剔；吹毛求疵								
+T177-035	T2	false	rv176-080	core	cute	G2	The little duck looks very cute.	那只小鸭子看起来非常可爱。	可爱的								
+T177-036	T3	false	rv176-066	core	mile	G2	The race begins one mile from the park.	比赛从距公园一英里的地方开始。	英里								
+T177-037	T1	false	rv176-082	core	ah	G3	Ah, I left my umbrella on the bus.	啊，我把伞落在公交车上了。	啊（表示惊讶或想起）								
+T177-038	T2	false	rv176-249	core	dictionary	G7	She checked the new word in a dictionary.	她在词典里查了这个新词。	词典；字典								
+T177-039	T3	false	rv176-132	core	pike	G4	A pike hid under the bridge.	一条狗鱼藏在桥下。	梭子鱼；长矛								
+T177-040	T1	false	rv176-205	core	longitude	G6	Sailors once used clocks to find their longitude at sea.	水手们曾用钟表在海上测定经度。	经度								
+T177-041	T2	false	rv176-083	core	cellar	G3	The apples are stored in the cellar.	苹果储存在地窖里。	地窖								
+T177-042	T3	false	rv176-180	core	artisan	G5	An artisan shaped the bowl by hand.	一位工匠手工塑造了这个碗。	工匠								
+T177-043	T1	false	rv176-277	core	conservatory	G7	The old conservatory is full of orchids and palms.	那座老温室里摆满了兰花和棕榈。	温室；音乐学院								
+T177-044	T2	false	rv176-219	core	durian	G6	Durian has a strong smell.	榴莲的气味很浓。	榴莲								
+T177-045	T3	false	rv176-017	core	them	G1	The guide led them through the quiet garden.	导游带着他们穿过安静的花园。	他们；她们；它们（宾格）								
+T177-046	T1	false	rv176-242	core	abstention	G7	Her abstention from the vote surprised nobody.	她在投票时弃权，没人感到意外。	弃权；节制								
+T177-047	T2	false	rv176-240	core	latrine	G6	The camp built a simple latrine far from the well.	营地在水井远处建了一间简易厕所。	简易厕所								
+T177-048	T3	false	rv176-099	core	venture	G3	They plan a risky venture.	他们计划进行一次有风险的冒险。	冒险；企业								
+T177-049	T1	false	rv176-023	core	around	G1	The children sat around the table.	孩子们围坐在桌子旁。	周围；大约								
+T177-050	T2	false	rv176-098	core	taste	G3	Please taste the soup and tell me if it is good.	请尝一尝汤，告诉我好不好喝。	品尝；味道								
+T177-051	T3	false	rv176-269	core	chivalrous	G7	It was chivalrous of him to give up his seat to the older traveler.	他把座位让给那位年长的旅客，很有骑士风度。	有骑士精神的；彬彬有礼的								
+T177-052	T1	false	rv176-202	core	vibrato	G6	The singer's warm vibrato filled the hall.	歌手温暖的颤音充满了大厅。	颤音								
+T177-053	T2	false	rv176-150	core	slipper	G4	One slipper hid under the bed.	一只拖鞋藏在床下。	拖鞋								
+T177-054	T3	false	rv176-013	core	bee	G1	A bee lands on the yellow flower.	一只蜜蜂落在黄花上。	蜜蜂								
+T177-055	T1	false	rv176-204	core	seagull	G6	A seagull stole a piece of bread.	一只海鸥叼走了一块面包。	海鸥								
+T177-056	T2	false	rv176-228	core	earlobe	G6	She wears a tiny silver earring on her left earlobe.	她的左耳垂上戴着一只小小的银耳环。	耳垂								
+T177-057	T3	false	rv176-121	core	pleasant	G4	We had a pleasant afternoon.	我们度过了一个愉快的下午。	令人愉快的								
+T177-058	T1	false	rv176-154	core	bouquet	G4	He brought a bouquet of white flowers.	他带来了一束白色的花。	花束								
+T177-059	T2	false	rv176-067	core	choose	G2	Choose one topic for your short talk.	为你的简短发言选一个话题。	选择								
+T177-060	T3	false	rv176-133	core	abyss	G4	The boat floated over the dark abyss.	小船漂浮在黑暗的深渊上方。	深渊								
+T177-061	T1	false	rv176-058	core	noon	G2	The sun is high at noon.	正午时太阳高挂。	中午								
+T177-062	T2	false	rv176-063	core	field	G2	Cows grazed in the green field beyond the fence.	奶牛在篱笆外的绿地上吃草。	田野；场地；领域								
+T177-063	T3	false	rv176-177	core	dynamo	G5	The old dynamo powered a single lamp.	那台旧发电机为一盏灯供电。	发电机								
+T177-064	T1	false	rv176-175	core	illness	G5	A long illness kept him home.	一场久病让他一直待在家里。	疾病								
+T177-065	T2	false	rv176-101	core	refund	G3	The shop gave me a refund.	商店给我退了款。	退款								
+T177-066	T3	false	rv176-176	core	ledger	G5	The shop keeps a paper ledger.	这家店用纸质账簿记账。	账簿								
+T177-067	T1	false	rv176-035	core	fish	G1	Five fish swim near the quiet rocks.	五条鱼在安静的岩石旁游来游去。	鱼；钓鱼								
+T177-068	T2	false	rv176-265	core	bureaucratic	G7	A bureaucratic mistake delayed all the travel permits.	一个官僚式的失误耽误了所有的通行证。	官僚的；官僚主义的								
+T177-069	T3	false	rv176-213	core	salvation	G6	Clean water is the village's salvation.	干净的水是这个村庄的救星。	拯救；救助								
+T177-070	T1	false	rv176-231	core	earthy	G6	The soup had an earthy taste from fresh mushrooms.	这汤因加了新鲜蘑菇而有一种泥土般的醇香。	泥土的；朴实的								
+T177-071	T2	false	rv176-062	core	climb	G2	The monkey can climb the tall tree.	猴子能爬上那棵高树。	爬；攀登								
+T177-072	T3	false	rv176-030	core	shirt	G1	His white shirt has a blue pocket.	他的白衬衫上有一个蓝色口袋。	衬衫								
+T177-073	T1	false	rv176-190	core	immature	G5	The fruit is still immature and quite sour.	这个水果还没成熟，相当酸。	不成熟的								
+T177-074	T2	false	rv176-032	core	frog	G1	A green frog sits on the leaf.	一只绿青蛙坐在叶子上。	青蛙								
+T177-075	T3	false	rv176-203	core	overly	G6	Do not be overly worried about one small mistake.	不要因为一个小错误就过分担心。	过于；过度地								
+T177-076	T1	false	rv176-100	core	bin	G3	Throw the paper in the bin.	把纸扔进垃圾桶。	垃圾箱								
+T177-077	T2	false	rv176-161	core	rusty	G5	He oiled the rusty hinge on the gate.	他给门上生锈的合页上了油。	生锈的								
+T177-078	T3	false	rv176-045	core	wood	G2	The table is made of smooth wood.	这张桌子是用光滑的木头做的。	木头；树林								
+T177-079	T1	false	rv176-137	core	beech	G4	A beech tree shaded the path.	一棵山毛榉为小路遮阴。	山毛榉								
+T177-080	T2	false	rv176-181	core	click	G5	Click the button to start the game.	点击按钮开始游戏。	点击；咔嗒声								
+T177-081	T3	false	rv176-024	core	us	G1	The guide showed us the secret garden.	导游带我们参观了秘密花园。	我们（宾格）								
+T177-082	T1	false	rv176-223	core	squalid	G6	The squalid room improved greatly after a weekend of cleaning.	打扫了一个周末后，那间脏乱的房间大为改观。	肮脏的；破败的								
+T177-083	T2	false	rv176-229	core	unequal	G6	The race was unequal because the runners had different ages.	比赛不公平，因为选手年龄不同。	不平等的；不均衡的								
+T177-084	T3	false	rv176-001	core	tea	G1	Grandma poured hot tea into two cups.	奶奶把热茶倒进两个杯子里。	茶								
+T177-085	T1	false	rv176-316	usage	try	G2	Why not have a try at the new game?	为什么不试试这个新游戏呢？	have a try | 试一试 | have a try 表示尝试一次，try 前加 a								
+T177-086	T2	false	rv176-420	usage	railway	G4	The old railway station now holds a small museum.	那座老火车站现在设有一座小博物馆。	a railway station | 火车站 | railway 是英式英语“铁路”，美式常用 railroad；表示“火车站”用 railway station。								
+T177-087	T3	false	rv176-418	usage	beat	G4	Our class beat theirs in the relay race.	我们班在接力赛中赢了他们班。	beat someone | 打败某人 | 对手作宾语用 beat，不说 win the other team								
+T177-088	T1	false	rv176-357	usage	fun	G3	We had fun at the beach.	我们在海滩上玩得很开心。	have fun | 玩得开心 | fun 不可数，不说 have a fun								
+T177-089	T2	false	rv176-411	usage	giant	G4	The story is about a friendly giant who loves flowers.	故事讲的是一位喜爱花朵的友好巨人。	a friendly giant | 一位友好的巨人 | giant 作名词表巨人，作形容词表巨大的；a giant panda 表大熊猫								
+T177-090	T3	false	rv176-484	usage	unwilling	G6	Some residents were unwilling to move the old notice board.	一些居民不愿意挪动那块旧告示牌。	be unwilling to | 不愿意做 | 表示“不愿意做某事”用 be unwilling to do；反义是 be willing to do								
+T177-091	T1	false	rv176-307	usage	say	G1	Remember to say hello to your new neighbour.	记得向你的新邻居问好。	say hello to | 向……问好 | 问候对象前用 to，不说 say hello for my neighbour								
+T177-092	T2	false	rv176-502	usage	participate	G7	More than half of the students chose to participate in the survey.	超过一半的学生选择参与调查。	participate in the survey | 参与调查 | participate 是不及物动词，必须加 in；不能说 participate the survey。								
+T177-093	T3	false	rv176-306	usage	october	G1	The school garden looks bright in October.	学校菜园在十月色彩明亮。	in October | 在十月 | 月份名称前用介词 in，且 October 首字母必须大写								
+T177-094	T1	false	rv176-460	usage	fortunately	G6	Fortunately, no one was hurt when the shelf fell.	幸运的是，架子倒下时没人受伤。	fortunately, no one was hurt | 幸运的是没人受伤 | fortunately 是句子副词，通常置于句首并用逗号隔开；不要与 fortunate（形容词）混用。								
+T177-095	T2	false	rv176-503	usage	inspiration	G7	The old painter's sketchbook became a source of inspiration for the class.	这位老画家的速写本成了全班同学的灵感来源。	a source of inspiration | 灵感来源 | inspiration 表示“灵感”时不可数；表示“鼓舞人心的人或事”时可数。								
+T177-096	T3	false	rv176-319	usage	soil	G2	The valley has rich soil for growing vegetables.	这个山谷的土壤肥沃，适合种菜。	rich soil | 肥沃的土壤 | soil 不可数，指土壤；也可指国土，较正式								
+T177-097	T1	false	rv176-334	usage	september	G2	The new library card arrives in September.	新的图书馆借书证在九月发放。	in September | 在九月 | 月份名称前用介词 in，且 September 首字母必须大写								
+T177-098	T2	false	rv176-430	usage	safely	G5	The children arrived home safely before the storm.	孩子们在暴风雨前安全到家。	arrive safely | 安全到达 | safely 是副词，表安全地；形容词是 safe，名词是 safety								
+T177-099	T3	false	rv176-395	usage	teaching	G4	The book describes modern teaching methods.	这本书介绍了现代教学方法。	teaching methods | 教学方法 | teaching 不可数，指教学；teach 是动词；a teacher 是老师								
+T177-100	T1	false	rv176-339	usage	november	G2	The first frost often comes in November.	初霜常常在十一月出现。	in November | 在十一月 | 月份名称前用介词 in，且 November 首字母必须大写								
+T177-101	T2	false	rv176-436	usage	artist	G5	A local artist painted a mural on the library wall.	一位当地艺术家在图书馆墙上画了一幅壁画。	a local artist | 当地艺术家 | artist 指艺术家或画家；表示“美术课”用 art class，不用 artist class。								
+T177-102	T3	false	rv176-377	usage	until	G3	He did not go to bed until eleven.	他直到十一点才去睡觉。	not...until... | 直到……才…… | not...until... 表示直到……才，肯定句 until 表示动作持续到某时								
+T177-103	T1	false	rv176-440	usage	everything	G5	Everything is ready for the trip.	旅行的一切都准备好了。	everything + singular verb | 一切 | everything 作主语时谓语用单数，不说 everything are ready								
+T177-104	T2	false	rv176-518	usage	international	G7	The port handles international trade between several countries.	这个港口处理着多个国家之间的国际贸易。	international trade | 国际贸易 | international 表示“国际的”，注意拼写 inter- + national；名词 interaction 无关。								
+T177-105	T3	false	rv176-487	usage	emotional	G6	Friends and teachers can offer emotional support during a hard week.	困难的一周里，朋友和老师可以提供情感支持。	emotional support | 情感支持 | emotional 表示“情感的、情绪激动的”；修饰人时可能指“情绪化的”，注意语境。								
+T177-106	T1	false	rv176-299	usage	shoe	G1	One running shoe was drying beside the back door.	一只跑鞋正在后门旁晾干。	a running shoe | 一只跑鞋 | shoe 通常成双出现；单只说 a shoe，一双说 a pair of shoes								
+T177-107	T2	false	rv176-304	usage	from	G1	The shop is open from eight to six.	这家店从八点营业到六点。	from...to... | 从……到…… | from...to... 表示起止，不用 from...until 替换 to								
+T177-108	T3	false	rv176-496	usage	inspection	G7	A careful inspection found a small crack in the bridge.	仔细检查发现桥上有一道小裂缝。	a careful inspection | 仔细检查 | inspection 可数或不可数；表示“对……的检查”用 inspection of ...，不用 inspection on ...。								
+T177-109	T1	false	rv176-348	usage	holiday	G2	Our family went on holiday to a small island.	我们全家去一座小岛度假。	go on holiday | 去度假 | holiday 是可数名词；表示“去度假”用 go on holiday，表示“在度假”用 be on holiday。美式英语常用 vacation。								
+T177-110	T2	false	rv176-287	usage	so	G1	Speak clearly so that everyone can follow.	说清楚些，好让每个人都能跟上。	so that | 以便；结果 | 表目的时常与 can/may 连用，注意 that 不可省去表目的								
+T177-111	T3	false	rv176-515	usage	transform	G7	The city plans to transform the old factory into a public library.	这座城市计划把旧工厂改造成公共图书馆。	transform the old factory | 改造旧工厂 | transform 表示“使彻底改变”直接接宾语；表示“把 A 变成 B”用 transform A into B，不用 transform A to B。								
+T177-112	T1	false	rv176-416	usage	neglect	G4	The guard was punished for neglecting his duty that night.	那名保安因当晚玩忽职守而受到处罚。	neglect one's duty | 玩忽职守 | neglect 表示“忽视、疏忽”，后可接名词或动名词；neglect to do sth 表示“忘记做某事”。								
+T177-113	T2	false	rv176-454	usage	witness	G5	The old gardener was a witness to the fire at the barn.	老园丁是谷仓火灾的目击者。	a witness to | ……的目击者 | witness 是可数名词“目击者、证人”，常用 a witness to；作动词表示“目击”。								
+T177-114	T3	false	rv176-389	usage	lately	G4	Have you noticed any new birds in the park lately?	你最近注意到公园里有什么新鸟了吗？	lately noticed | 最近注意到 | lately 常与完成时或一般现在时连用，表示“最近”；不能用于一般过去时的具体时间点，如 yesterday。								
+T177-115	T1	false	rv176-327	usage	hold	G2	Hold on! I need to find my keys.	等一下！我得找我的钥匙。	hold on | 等一下；抓紧 | hold on 表示等一下或抓紧，电话用语常用								
+T177-116	T2	false	rv176-308	usage	yes	G1	Yes, please. I would like some tea.	好的，请来点茶。	yes, please | 好的，请 | 肯定回答用 yes，否定用 no，回答事实与问句形式无关								
+T177-117	T3	false	rv176-369	usage	meeting	G3	He spoke at the meeting.	他在会上发言。	at the meeting | 在会上 | meeting 可数，at the meeting 指会议现场								
+T177-118	T1	false	rv176-432	usage	arrive	G5	They arrived in Beijing on Monday.	他们于周一抵达北京。	arrive in | 到达（城市、国家） | 到达城市或国家用 arrive in，不说 arrive at Beijing								
+T177-119	T2	false	rv176-442	usage	obvious	G5	The answer seemed obvious once the teacher drew the diagram.	老师画出图之后，答案似乎就显而易见了。	an obvious answer | 显而易见的答案 | obvious 表示“明显的、显而易见的”；it is obvious that 是常用句型。								
+T177-120	T3	false	rv176-474	usage	tremendous	G6	With tremendous effort, the team finished the model on time.	经过巨大的努力，团队按时完成了模型。	tremendous effort | 巨大的努力 | tremendous 表示“巨大的、极好的”，可修饰 effort、progress 等；不要与 enormous 混用为“极好”的义项。								
+T177-121	T1	false	rv176-386	usage	we	G4	We clean the classroom every Friday.	我们每周五打扫教室。	we + verb | 我们 | 作主语用 we，不说 Us are ready								
+T177-122	T2	false	rv176-431	usage	electronic	G5	The electronic clock needs a new battery.	那台电子钟需要换新电池。	electronic + noun | 电子的 | electronic 是形容词，electricity 是名词								
+T177-123	T3	false	rv176-412	usage	average	G4	On average, the students read four books each term.	平均而言，学生每学期读四本书。	on average | 平均而言 | average 作名词指平均数，常用 on average；作形容词表示“平均的、普通的”。								
+T177-124	T1	false	rv176-479	usage	other	G6	Some students are reading; other students are writing.	一些学生在读书，另一些学生在写字。	other + plural noun | other 后接复数名词 | other 后接复数名词表示“其他的”，another 后接单数								
+T177-125	T2	false	rv176-433	usage	foundation	G5	Reading is the foundation of learning.	阅读是学习的基础。	the foundation of | ……的基础 | foundation 指基础可数，指基金会可数								
+T177-126	T3	false	rv176-302	usage	house	G1	They live in a small house near the park.	他们住在公园附近的一所小房子里。	house + 介词 | 房屋的位置搭配 | house 指建筑，home 指家；地址前常用 in/at the house								
+T177-127	T1	false	rv176-323	usage	hear	G2	We were sorry to hear about the fire.	听到那场火灾的消息，我们很难过。	hear about | 听说 | 听说某事用 hear about，不说 hear from the fire								
+T177-128	T2	false	rv176-326	usage	get	G2	Please get in touch with the office.	请与办公室取得联系。	get in touch with | 与……联系 | 联系对象前用 with，不说 get in touch to the office								
+T177-129	T3	false	rv176-303	usage	face	G1	They had a long talk face to face.	他们面对面地长谈了一次。	face to face | 面对面 | face to face 作状语，不用 faces to faces								
+T177-130	T1	false	rv176-384	usage	ice	G3	A piece of ice floated in the glass.	一块冰浮在玻璃杯里。	a piece of ice | 一块冰 | ice 不可数，计量用 a piece of								
+T177-131	T2	false	rv176-393	usage	victory	G4	The team won a narrow victory in the final match.	球队在决赛中险胜。	win a narrow victory | 险胜 | victory 是名词“胜利”，常用 win a victory；动词是 defeat，形容词是 victorious；注意不要用 win a victory over sb 以外的错误介词。								
+T177-132	T3	false	rv176-458	usage	tremendous	G6	The students made tremendous progress in their first term.	学生们在第一学期取得了巨大进步。	tremendous progress | 巨大的进步 | tremendous 表示“巨大的、极好的”，语气较强，多用于书面或正式表达								
+T177-133	T1	false	rv176-285	usage	well	G1	Well done, everyone! You won the game.	大家干得好！你们赢了这场比赛。	well done | 做得好 | well done 表示称赞，不写成 well doing								
+T177-134	T2	false	rv176-309	usage	here	G1	Here is the money you asked for.	这是你要的钱。	here is/are | 引出某人或某物 | here is/are 后接名词，谓语与最近名词一致								
+T177-135	T3	false	rv176-409	usage	run	G4	His uncle runs a small business in town.	他的叔叔在镇上经营一家小生意。	run a business | 经营企业 | run a business 表示经营，不用 make a business								
+T177-136	T1	false	rv176-483	usage	conscience	G6	He returned the lost wallet and slept with a clear conscience.	他归还了丢失的钱包，心安理得地睡了一觉。	a clear conscience | 问心无愧 | conscience 可数，通常说 a clear/guilty conscience；不说 have a clean conscious。								
+T177-137	T2	false	rv176-400	usage	develop	G4	It is important to develop a good reading habit.	养成良好的阅读习惯很重要。	develop a habit | 养成习惯 | develop a habit 表示养成习惯，不用 develop a habit of doing 时漏 of								
+T177-138	T3	false	rv176-289	usage	love	G1	I would love to visit your hometown.	我很想参观你的家乡。	would love to | 很愿意 | would love to 后接动词原形，表示很愿意								
+T177-139	T1	false	rv176-317	usage	lunch	G2	We have lunch in the school dining hall at noon.	我们中午在学校食堂吃午饭。	have lunch | 吃午饭 | lunch 表示午饭，通常不可数，一般不加 a；表示“吃午饭”用 have lunch，不用 eat a lunch（除非有修饰语）。								
+T177-140	T2	false	rv176-444	usage	neighbor	G5	A kind neighbor watered our plants while we were away.	我们外出时，一位好心的邻居帮我们给植物浇水。	a kind neighbor | 一位好心的邻居 | neighbor 是美式拼写，英式拼写为 neighbour；可数名词，表示“邻居”。								
+T177-141	T3	false	rv176-311	usage	yesterday	G1	We visited the science museum yesterday afternoon.	我们昨天下午参观了科学博物馆。	yesterday afternoon | 昨天下午 | yesterday 作副词不加介词，不说 on yesterday；作名词常用 yesterday's								
+T177-142	T1	false	rv176-462	usage	partially	G6	The moon was partially hidden by clouds.	月亮被云部分遮住了。	partially hidden by clouds | 被云部分遮住 | partially 表示“部分地”，强调不完全；不要与 partly（部分上）完全混用，但很多语境可互换。								
+T177-143	T2	false	rv176-396	usage	saving	G4	The new bus route brought a saving of time for commuters.	新公交线路为通勤者节省了时间。	a saving of time | 节省时间 | saving 作名词表示“节省、储蓄”；a saving of time 表示节省时间，常与 of 连用。								
+T177-144	T3	false	rv176-516	usage	conference	G7	Two teachers presented their classroom ideas at an international conference.	两位老师在国际会议上介绍了他们的课堂创意。	an international conference | 国际会议 | conference 可数；at a conference 表示“在会议上”，不用 in a conference。								
+T177-145	T1	false	rv176-581	sense	park.2	G2	You can park your bike behind the shop.	你可以把自行车停在商店后面。	park | 停放（车辆）								
+T177-146	T2	false	rv176-601	sense	organize.v147.259	G5	The students organize a book sale every spring.	学生们每年春天组织一次图书义卖。	organize | 组织；整理								
+T177-147	T3	false	rv176-527	sense	grant.v143	G4	The school granted the club permission to use the hall.	学校批准社团使用礼堂。	grant | 授予；同意								
+T177-148	T1	false	rv176-608	sense	ground.v143	G2	The ground stayed dry under the old pine tree.	老松树下的地面一直很干燥。	ground | 地面；理由								
+T177-149	T2	false	rv176-593	sense	decrease.2	G6	There was a clear decrease in wasted water.	浪费的水明显减少了。	decrease | 减少；下降								
+T177-150	T3	false	rv176-612	sense	direct.v154.2	G3	There is a direct train to the coast.	有一趟直达海边的火车。	direct | 直达的；直航的								
+T177-151	T1	false	rv176-562	sense	draft.v167.1	G5	The students drafted a short plan for the garden project.	学生们为菜园项目起草了一份简短计划。	draft | 起草；拟订								
+T177-152	T2	false	rv176-544	sense	president.v176.2	G4	Our reading club elected a new president this term.	我们读书俱乐部本学期选出了一位新主席。	president | （机构、俱乐部等的）主席；负责人								
+T177-153	T3	false	rv176-614	sense	human.v154.1	G3	Food and shelter are basic human needs.	食物和住所是人类的基本需求。	human | 人的；人类的								
+T177-154	T1	false	rv176-568	sense	coat.v143	G4	Thin ice began to coat the surface of the pond.	薄冰开始覆盖池塘表面。	coat | 涂上；覆盖								
+T177-155	T2	false	rv176-559	sense	cut.v143	G2	The cut on his finger healed quickly.	他手指上的伤口很快就愈合了。	cut | 伤口；削减								
+T177-156	T3	false	rv176-585	sense	mile.v147.232	G4	The village is about one mile from the main road.	村庄离大路大约一英里。	mile | 英里								
+T177-157	T1	false	rv176-551	sense	grasp.v147.160	G6	It took him a moment to grasp the whole idea.	他花了一会儿才完全理解这个想法。	grasp | 抓住；理解								
+T177-158	T2	false	rv176-538	sense	sort.v147.453	G5	Please sort the books by size and subject.	请按大小和科目把书分类。	sort | 分类；整理								
+T177-159	T3	false	rv176-579	sense	journey.v147.193	G4	The train journey through the mountains was beautiful.	穿越群山的火车旅程很美。	journey | 旅程；行程								
+T177-160	T1	false	rv176-603	sense	difference.v175.1	G6	The main difference between the two plans is their cost.	这两个计划的主要差别在于成本。	difference | 差别；差异								
+T177-161	T2	false	rv176-553	sense	intellectual.v175.2	G6	The salon became a meeting place for intellectual young writers.	这个沙龙成了有学识的年轻作家聚会的场所。	intellectual | 有学识的；知识分子的								
+T177-162	T3	false	rv176-582	sense	appearance.v173.2	G5	The actor made his first appearance in the second scene.	那位演员在第二场首次登场。	appearance | 出现；出场								
+T177-163	T1	false	rv176-533	sense	property.v173.2	G5	The teacher explained a special property of magnets.	老师讲解了磁铁的一种特殊性质。	property | 性质；特性								
+T177-164	T2	false	rv176-555	sense	traffic.v147.552	G4	Traffic slows down near the school gate.	学校大门附近交通会变慢。	traffic | 交通；车流								
+T177-165	T3	false	rv176-577	sense	clock.v173.1	G1	The clock on the wall shows half past seven.	墙上的钟显示七点半。	clock | 时钟；钟								
+T177-166	T1	false	rv176-615	sense	result.v147.370	G4	The result of the experiment surprised us all.	实验结果让我们都很惊讶。	result | 结果；成果								
+T177-167	T2	false	rv176-552	sense	mother.v152.1	G1	My mother teaches music at a primary school.	我妈妈在一所小学教音乐。	mother | 母亲；妈妈								
+T177-168	T3	false	rv176-605	sense	can.v143	G2	He opened a can of beans for lunch.	他午餐时打开了一罐豆子。	can | 罐头；金属罐								
+T177-169	T1	false	rv176-583	sense	divide.v147.97	G4	Please divide the cake into eight equal pieces.	请把蛋糕分成八等份。	divide | 分开；划分								
+T177-170	T2	false	rv176-589	sense	thick.v147.524	G4	A thick fog covered the valley in the morning.	早晨浓雾笼罩着山谷。	thick | 厚的；浓密的								
+T177-171	T3	false	rv176-611	sense	pump.v147.324	G5	The old pump still brings water to the garden.	那台旧水泵仍在给花园供水。	pump | 泵；抽水机								
+T177-172	T1	false	rv176-597	sense	sudden.v147.503	G4	A sudden change in the weather ended our picnic.	天气突然变化，打断了我们的野餐。	sudden | 突然的；意外的								
+T177-173	T2	false	rv176-558	sense	write.2	G1	She plans to write about the old market.	她打算写一写那个老市场。	write | 写作；报道								
+T177-174	T3	false	rv176-561	sense	valid.1	G6	Your ticket is valid for two days.	你的票两天内有效。	valid | 有效的；合法有效的								
+T177-175	T1	false	rv176-549	sense	worse.2	G3	He felt worse than he had the day before.	他感觉比前一天更不舒服。	worse | 更差地；更糟地								
+T177-176	T2	false	rv176-540	sense	delicate.v176.2	G4	Reaching an agreement was a delicate task for both sides.	达成协议对双方来说都是一项需要谨慎处理的任务。	delicate | 微妙的；需要谨慎处理的								
+T177-177	T3	false	rv176-645	phrase	phrase.1851	G3	A traffic jam kept the school bus on the bridge for ten minutes.	交通堵塞让校车在桥上停了十分钟。	traffic jam | 交通堵塞								
+T177-178	T1	false	rv176-640	phrase	phrase.1674	G6	The road in question is closed for repair.	所说的那条路因维修封闭了。	in question | 讨论中的；有疑问的								
+T177-179	T2	false	rv176-667	phrase	phrase.1611	G4	The boy opened the box out of curiosity.	男孩出于好奇打开了盒子。	out of curiosity | 出于好奇								
+T177-180	T3	false	rv176-707	phrase	phrase.0980	G5	The children never tire of watching the busy harbor.	孩子们百看不厌那个繁忙的港口。	tire of | 厌倦								
+T177-181	T1	false	rv176-624	phrase	phrase.0895	G6	The wind began to ease off after midnight.	午夜后风渐渐小了。	ease off | 缓和；减轻								
+T177-182	T2	false	rv176-662	phrase	phrase.1061	G6	The school had to write off the damaged chairs.	学校只得把损坏的椅子作报废处理。	write off | 注销；认为无用								
+T177-183	T3	false	rv176-708	phrase	phrase.2005	G1	During the summer holiday, I learned to swim.	暑假里我学会了游泳。	summer holiday | 暑假								
+T177-184	T1	false	rv176-696	phrase	phrase.1090	G6	Many students opt for the early bus to avoid traffic.	许多学生选择乘早班车以避开拥堵。	opt for | 选择								
+T177-185	T2	false	rv176-687	phrase	phrase.0683	G5	The small fire was out of control before the rain came.	雨来之前，那场小火失去了控制。	out of control | 失控								
+T177-186	T3	false	rv176-651	phrase	phrase.0692	G4	She left in a hurry and forgot her umbrella.	她匆匆离开，忘了带伞。	in a hurry | 匆忙地								
+T177-187	T1	false	rv176-661	phrase	phrase.0969	G6	The two classes met to talk through the shared project.	两个班开会详细商讨了这个合作项目。	talk through | 详细讨论；把……说通								
+T177-188	T2	false	rv176-659	phrase	phrase.2399	G6	The apparently simple puzzle took the class half an hour to solve.	这个看似简单的谜题让全班花了半小时才解开。	apparently simple | 看似简单								
+T177-189	T3	false	rv176-658	phrase	phrase.2087	G3	Please write your name at the bottom of the page.	请在页面底部写上你的名字。	at the bottom | 在底部；在末尾								
+T177-190	T1	false	rv176-647	phrase	phrase.1975	G1	He likes to finish homework before dinner.	他喜欢在晚饭前完成作业。	finish homework | 完成作业								
+T177-191	T2	false	rv176-655	phrase	phrase.1746	G6	Despite the fact that it was raining, the match continued.	尽管下着雨，比赛还是继续了。	despite the fact that | 尽管……这一事实								
+T177-192	T3	false	rv176-626	phrase	phrase.1301	G1	I usually get home before six o'clock.	我通常六点前到家。	get home | 到家								
+T177-193	T1	false	rv176-685	phrase	phrase.2272	G2	The waiter brought a plate of rice and vegetables.	服务员端来了一盘米饭和蔬菜。	a plate of rice | 一盘米饭								
+T177-194	T2	false	rv176-621	phrase	phrase.0607	G6	The old diary brought to light a forgotten village story.	那本旧日记揭示了一个被遗忘的村庄故事。	bring to light | 揭示；使公开								
+T177-195	T3	false	rv176-676	phrase	phrase.0894	G6	Try not to dwell on one small mistake for days.	尽量不要为一个小错误纠结好几天。	dwell on | 细想；反复考虑								
+T177-196	T1	false	rv176-639	phrase	phrase.0907	G6	When the weather turns bad, we fall back on indoor games.	天气变坏时，我们就转而玩室内游戏。	fall back on | 依靠；求助于								
+T177-197	T2	false	rv176-664	phrase	phrase.1339	G2	I usually do homework before dinner.	我通常在晚饭前做作业。	do homework | 做作业								
+T177-198	T3	false	rv176-670	phrase	phrase.0507	G6	She corresponded with a pen friend in another country for years.	多年来她和一个外国的笔友保持通信。	correspond with | 与……通讯；与……相符								
+T177-199	T1	false	rv176-619	phrase	phrase.1191	G6	I need to brush up my French before the trip.	出发前我需要温习一下法语。	brush up | 复习；温习								
+T177-200	T2	false	rv176-646	phrase	phrase.0520	G6	The nurse attended to the small cut right away.	护士马上处理了那个小伤口。	attend to | 处理；照料；注意								
+T177-201	T3	false	rv176-681	phrase	phrase.0151	G2	We care about the plants in our garden.	我们关心花园里的植物。	care about | 关心；在意								
+T177-202	T1	false	rv176-637	phrase	phrase.0066	G2	Put away your books after class.	下课后把书收好。	put away | 收好；放回原处								
+T177-203	T2	false	rv176-628	phrase	phrase.2524	G7	Heavy rain may consequently result in the cancellation of outdoor events.	大雨因此可能导致户外活动取消。	consequently result in | 因此导致								
+T177-204	T3	false	rv176-622	phrase	phrase.1760	G6	Neither the map nor the sign showed the small path.	地图和路标都没有标出那条小路。	neither ... nor | 既不……也不……								
+T177-205	T1	false	rv176-620	phrase	phrase.1102	G7	Drivers should pay heed to the new speed signs.	司机应当留意新的限速标志。	pay heed to | 注意；留心								
+T177-206	T2	false	rv176-684	phrase	phrase.1809	G4	Do not blame the young player for one missed pass.	不要因为一次传球失误就责备这位年轻球员。	blame for | 因……责备								
+T177-207	T3	false	rv176-674	phrase	phrase.0173	G2	We pay for the tickets at the gate.	我们在门口买票付款。	pay for | 为……付款								
+T177-208	T1	false	rv176-703	phrase	phrase.2496	G6	The rescue team is highly experienced in mountain safety.	这支救援队在山区安全方面非常有经验。	highly experienced | 非常有经验的								
+T177-209	T2	false	rv176-800	passage	g7_weekly_gazette	G7	What Goes on the Front Page? | The student newspaper meets every Tuesday to plan its Friday edition. This week, the editors had three stories: a new bike lane, a prize-winning science project, and the closing of a small bookshop. The science editor wanted the project on the front page, arguing that it would inspire readers. The news editor preferred the bike lane because it would affect every family crossing the bridge. A third writer reminded the group that the bookshop story had the clearest human voice: an old owner saying goodbye to his customers. After a long discussion, they chose the bike lane for the front page and placed the other two stories on page two. The editor explained the decision in a short note to readers, adding that the paper would follow all three stories in the coming weeks.	学生报社每周二开会，策划星期五的报纸。本周，编辑们有三条新闻：一条新自行车道、一个获奖的科学项目，以及一家小书店关门。科学版编辑希望把科学项目放上头版，认为它能启发读者。新闻版编辑更倾向自行车道，因为它会影响每个过桥的家庭。第三位作者提醒大家，书店新闻具有最清晰的人情味：一位老店主正在向顾客道别。经过长时间讨论，他们把自行车道放上头版，其余两篇放在第二版。主编在给读者的简短说明中解释了这一决定，并补充说，本报将在接下来几周持续关注这三条新闻。	media | questions=4								
+T177-210	T3	false	rv176-725	passage	g2_class_pet_rota	G2	"The Class Pet Rota | Class 2B has a small grey hamster called Pip. Every Friday, the teacher writes a new rota on the board. Two children feed Pip and clean the water bottle. One child checks the cage door. This week, it is Lena's turn to check the door. She looks twice before she goes home. On Monday, the class finds a note from the teacher: ""Pip had a quiet weekend. Thank you, Lena."""	二班有一只灰色的小仓鼠，名叫皮普。每周五，老师都会在板上写一张新的值日表。两个孩子给皮普喂食并清洗水壶。一个孩子检查笼门。这周轮到莉娜检查笼门。回家前她检查了两遍。周一，全班看到老师留的一张纸条：“皮普周末很安静。谢谢你，莉娜。”	school | questions=3								
+T177-211	T1	false	rv176-757	passage	g4_repair_cafe_radio	G4	"The Old Radio | Sofia: My grandfather's old radio makes a buzzing sound.
+Ethan: Does it still play any stations?
+Sofia: Only one, and it is very quiet.
+Ethan: Let's look at the back. Is the wire loose?
+Sofia: Yes! This thin wire is not touching the metal part.
+Ethan: We can clean the contact first. Then we can fix the wire carefully.
+Sofia: Should we plug it in while we work?
+Ethan: No. Safety first. Unplug it and wait a minute.
+Sofia: Now let's try. Oh, the music is clear again!"	"索菲亚：我爷爷的旧收音机有嗡嗡声。
+伊桑：它还能收到电台吗？
+索菲亚：只能收到一个，而且声音很小。
+伊桑：我们看看后面。电线松了吗？
+索菲亚：是的！这根细线没有碰到金属部分。
+伊桑：我们可以先清洁触点，再小心接好电线。
+索菲亚：我们修的时候要插电吗？
+伊桑：不。安全第一。拔掉插头，等一分钟。
+索菲亚：现在试试。哦，音乐又清晰了！"	community | questions=3								
+T177-212	T2	false	rv176-715	passage	g1_puddle_frog	G1	"The Frog by the Gate | Lily has new yellow boots. She wants to walk in the rain. Then the rain stops and the sun comes out. Lily sees water by the gate. She jumps into the water. A small green frog jumps out! Lily laughs and says, ""Hello, frog!"" The frog jumps into the grass and is gone."	莉莉有一双新的黄雨靴。她想在雨中走路。后来雨停了，太阳出来了。莉莉看见门边有一片水。她跳进水坑，一只绿色的小青蛙跳了出来！莉莉笑着说：“你好，青蛙！”青蛙跳进草丛，不见了。	weather | questions=2								
+T177-213	T3	false	rv176-760	passage	g4_seed_swap	G4	The Seed Swap | Every spring our town holds a seed swap in the park. People bring seeds from their gardens and trade them with neighbors. This year I brought sunflower seeds and received three small packets of tomato and bean seeds. An older gardener showed me how to write the planting date on each packet. By the end of the morning, the long table was almost empty. I cannot wait to see what grows from my new seeds.	每年春天，我们镇都会在公园举办种子交换活动。人们带来自家花园的种子，和邻居交换。今年我带了向日葵种子，换到了三小包西红柿和豆子种子。一位年长的园丁教我如何在每个包上写播种日期。到上午结束时，长桌几乎空了。我迫不及待想看看新种子会长出什么。	community | questions=2								
+T177-214	T1	false	rv176-717	passage	g1_red_kite	G1	"The Red Kite | It is a windy day. Ben has a red kite. He runs to the park with his dad. The kite goes up, up, up. A bird looks at it. Then the wind stops. The kite comes down on the grass. Ben says, ""Let's run again!"" The wind blows, and the red kite goes up again."	今天刮风。本有一只红风筝。他和爸爸一起跑到公园。风筝飞呀飞，越飞越高。一只小鸟看着它。后来风停了。风筝落在草地上。本说：“我们再跑一次吧！”风又吹起来，红风筝再次飞上天空。	weather | questions=2								
+T177-215	T2	false	rv176-766	passage	g5_choosing_project	G5	"Choosing a Project | Maya: We need one project for the science show. I like the solar car idea.
+Leo: It is exciting, but we have only two weeks and a small budget.
+Maya: What about a simple water filter? We can test it with sand and cloth.
+Leo: That sounds practical. We can measure how clear the water becomes.
+Maya: And we can explain why clean water matters to every family.
+Leo: Let's choose the filter. I will bring the bottles, and you make the checklist.
+Maya: Deal. A clear plan beats a fancy idea without time to finish."	"玛雅：科技展我们得选一个项目。我喜欢太阳能小车这个主意。
+利奥：很激动人心，但我们只有两周时间，预算也很少。
+玛雅：做一个简易净水器怎么样？我们可以用沙子和布来测试。
+利奥：听起来很实用。我们可以测量水变清了多少。
+玛雅：我们还可以解释为什么干净的水对每个家庭都很重要。
+利奥：那就选净水器吧。我带瓶子，你来做检查清单。
+玛雅：一言为定。清晰的计划胜过没有时间完成的花哨点子。"	science | questions=2								
+T177-216	T3	false	rv176-724	passage	g2_bus_stop_sign	G2	"The Bus Stop Sign | Ella: Look, the sign says Bus 12. Is that our bus?
+Grandpa: Yes. It goes to the park.
+Ella: How many stops?
+Grandpa: Only four. We get off at the last stop.
+Ella: My feet are tired.
+Grandpa: Then the bus is a good friend today.
+Ella: Here it comes! It is green and white."	"艾拉：看，站牌上写着12路。那是我们的车吗？
+爷爷：是的。它开往公园。
+艾拉：有几站？
+爷爷：只有四站。我们在终点站下车。
+艾拉：我的脚累了。
+爷爷：那今天公交车就是好朋友了。
+艾拉：车来了！它是绿白相间的。"	travel | questions=2								
+T177-217	T1	false	rv176-753	passage	g4_garden_plan	G4	A Plan Before Planting | The school gave our class a small piece of land behind the dining hall. We drew a plan before doing any work. First, we marked the sunny side for tomatoes and beans. Next, we put the herbs near the path so their smell would reach the door. We also left a narrow corner for wild flowers. Our teacher asked us to count the cost of seeds and tools. The budget was tight, so we decided to borrow tools from the science room and start seeds in old cups instead of buying new pots.	学校在食堂后面给了我们班一小块地。动工前，我们先画了一张规划图。首先，我们标出向阳的一侧种西红柿和豆角。接着，我们把香草种在小路旁，让香气能飘到门口。我们还留出一个窄角种野花。老师让我们计算种子和工具的费用。预算很紧，所以我们决定向科学教室借工具，并用旧杯子育苗，而不是买新花盆。	environment | questions=3								
+T177-218	T2	false	rv176-731	passage	g2_lunch_note	G2	"A Note in the Lunch Box | Anna: Look, there is a note in my lunch box.
+Liam: What does it say?
+Anna: It says, ""Have a good day. Share the grapes.""
+Liam: That is sweet. I have some grapes too.
+Anna: Then we can share with everyone at the table.
+Liam: Good idea! Let's put them in one bowl.
+Anna: Mom will be happy when I tell her."	"安娜：看，我的午餐盒里有张纸条。
+利亚姆：上面写了什么？
+安娜：上面写着：“祝你今天愉快。把葡萄分给大家。”
+利亚姆：真贴心。我也有一些葡萄。
+安娜：那我们可以和桌边的每个人分享。
+利亚姆：好主意！我们把葡萄放进一个碗里吧。
+安娜：我告诉妈妈时，她会很高兴的。"	family | questions=2								
+T177-219	T3	false	rv176-735	passage	g2_weekend_market	G2	Weekend Market | Listen to Mia talk about her Saturday morning. Mia and her father walk to the market at eight o'clock. First they buy a basket of sweet peaches. Then they choose a warm loaf of bread. At the last stall, Mia buys a small jar of honey for her grandmother. They walk home by the river and share one peach under a tree.	听米娅讲她的周六早晨。米娅和爸爸八点钟步行去市场。他们先买了一篮甜甜的桃子，然后挑了一条热乎乎的面包。在最后一个摊位，米娅给奶奶买了一小罐蜂蜜。他们沿着河边走回家，在树下分吃了一个桃子。	food | questions=3								
+T177-220	T1	false	rv176-788	passage	g7_ai_tutor_debate	G7	Should a Machine Mark My Essay? | Last month, our school tested an AI writing tutor that marks grammar and suggests clearer sentences. At Friday's debate, one side argued that the tool gives students quick feedback and lets teachers focus on deeper ideas. A student pointed out that a machine can spot repeated mistakes that a busy teacher might miss. The other side raised two serious concerns. First, an AI tutor may reward long sentences and rare words even when the meaning is weak. Second, it cannot truly understand a writer's experience or purpose. One speaker suggested a practical middle path: use the tool for grammar practice, but let a teacher decide the final grade. The debate ended without a clear winner. Still, almost everyone agreed that students should know how the tool works and be allowed to challenge a mark they think is unfair.	上个月，我们学校试用了一款人工智能写作辅导工具，它能批改语法并建议更清晰的句子。在星期五的辩论中，一方认为这个工具能给学生快速反馈，让老师专注于更深层的思想。一名学生指出，机器能发现忙碌的老师可能漏掉的重复错误。另一方提出两点严肃担忧。第一，人工智能辅导工具可能奖励长句和生僻词，即使意思很薄弱。第二，它无法真正理解作者的体验或写作目的。一位发言者提出了一条切实可行的中间路线：用工具练习语法，但由老师决定最终成绩。辩论没有明确的赢家。不过，几乎所有人都同意，学生应当了解这个工具如何工作，并且有权对自己认为不公平的分数提出异议。	technology | questions=3								
+T177-221	T2	false	rv176-723	passage	g2_bean_pot	G2	The Class Bean Pot | Our class has a bean pot by the window. Each child gets one bean. I put my bean in the soil and give it a little water. Days pass. My bean sends up a green stem with two small leaves. The pot is on the sunlit side, so the plants lean toward the glass. We draw them every Friday. It is fun to watch them grow.	我们班在窗边放了一个豆苗盆。每个孩子分到一颗豆子。我把豆子放进土里，给它浇了一点水。几天过去了。我的豆子长出了一根绿茎，上面有两片小叶子。花盆放在向阳的一侧，所以小苗都朝着玻璃长。我们每周五画一次豆苗。看着它们长大真有趣。	school | questions=2								
+T177-222	T3	false	rv176-767	passage	g5_creek_marker	G5	The Creek Marker | Our science group wants to know how the water level in the town creek changes. We fix a white ruler to a strong post beside the bridge. Every school day, one student reads the ruler and writes the number in a shared notebook. After a heavy rain, the level rises quickly; during a dry week, it falls slowly. We also draw the creek in our notebook and mark where the water meets the post. The data helps the town plan a small garden that can hold extra rainwater.	我们的科学小组想知道镇上的小溪水位如何变化。我们在桥边一根结实的木桩上固定了一把白色尺子。每个上学日，都会有一名学生读取尺子上的数字，写进共享笔记本。大雨过后，水位上升得很快；干燥的一周里，水位则慢慢下降。我们还在笔记本上画小溪，标出水与木桩相接的位置。这些数据帮助镇上规划一个小花园，用来容纳多余的雨水。	science | questions=2								
+T177-223	T1	false	rv176-719	passage	g1_sock_hat	G1	"A Hat for Pip | Mina: Look! Snow is falling.
+Sam: I have my red hat. Do you have a hat?
+Mina: Yes, I do. But Pip has no hat.
+Sam: Pip is a dog! Dogs do not wear hats.
+Mina: It is cold. Here is an old sock.
+Sam: Ha! Now Pip has a warm hat too."	"米娜：看！下雪了。
+萨姆：我戴着红帽子。你有帽子吗？
+米娜：有的。可皮普没有帽子。
+萨姆：皮普是只狗呀！狗不戴帽子。
+米娜：天很冷。这里有一只旧袜子。
+萨姆：哈！现在皮普也有暖和的帽子了。"	weather | questions=2								
+T177-224	T2	false	rv176-775	passage	g6_chatbot_wrong	G6	When the Chatbot Was Wrong | Last week, Leo used a chatbot to check a fact for his history poster. The chatbot gave a clear answer with a date, so Leo almost copied it. Then he remembered his teacher's rule: check the source. The school library had a book about the same event, and the date in the book was different. Leo searched two more reliable websites and found that the chatbot had mixed up two events. He corrected his poster and added a short note explaining how he checked the fact. The class agreed that a helpful tool still needs a careful user.	上周，利奥用聊天机器人核对历史海报上的一个事实。聊天机器人给出了一个清楚的答案和日期，利奥差点直接照抄。随后他想起老师的规定：核对来源。学校图书馆有一本讲同一事件的书，书中的日期却不一样。利奥又查了两个更可靠的网站，发现聊天机器人把两件事混在了一起。他改正了海报，还加了一条简短说明，解释自己是如何核对事实的。全班一致认为，再有用的工具也需要细心的使用者。	technology | questions=2								
+T177-225	T3	false	rv176-727	passage	g2_librarian_note	G2	"The Lost Card | Ben: Excuse me, I lost my library card.
+Ms. Chen: When did you last use it?
+Ben: I read a book here on Monday.
+Ms. Chen: I see a card behind the computer.
+Ben: Oh! That is mine. Thank you!
+Ms. Chen: Please keep it in your bag.
+Ben: I will. May I borrow this book now?
+Ms. Chen: Yes. Bring it back in two weeks."	"本：打扰一下，我的借书卡丢了。
+陈老师：你上次用它是什么时候？
+本：我星期一来这里读过书。
+陈老师：我看到电脑后面有一张卡。
+本：哦！那是我的。谢谢您！
+陈老师：请把它放在书包里。
+本：我会的。现在我可以借这本书吗？
+陈老师：可以。两周后还回来。"	school | questions=2								
+T177-226	T1	false	rv176-792	passage	g7_headline_question	G7	"Who Wrote This Headline? | Two newspapers reported the same town meeting. One headline said, ""New Park Approved After Long Debate."" The other said, ""Residents Divided Over Cost of Park."" Both headlines were based on facts, yet they gave readers different first impressions. Our English class compared the opening paragraphs and underlined the words that carried judgment. We then wrote a neutral headline of our own: ""Town Council Votes to Build Park; Cost Debate Continues."" The exercise taught us to ask who chose the words, which details were left out, and what evidence supported each claim. A headline is not a summary of the whole truth; it is a door that someone has chosen to open."	两家报纸报道了同一场镇民会议。一家标题写着“经长时间辩论，新公园获批”，另一家写着“居民因公园成本产生分歧”。两条标题都基于事实，却给读者不同的第一印象。我们的英语课比较了两篇报道的开头段落，并在带有判断色彩的词下画线。随后我们写了一条自己的中性标题：“镇议会投票决定建公园，成本争论继续。”这次练习教会我们追问：是谁选择了这些词，哪些细节被省略，每条说法有什么证据支持。标题不是全部真相的总结，而是一扇有人选择打开的窗。	media | questions=2								
+T177-227	T2	false	rv176-765	passage	g5_bridge_model	G5	The Paper Bridge Challenge | Our team had thirty minutes to build a bridge from newspaper and tape. The bridge had to hold a pile of books above a gap of forty centimetres. Our first design bent in the middle after only two books. Instead of giving up, we studied the problem. The flat sheet had no strength, so we rolled the paper into tight tubes. The tubes acted like pillars and carried the weight down to the tables. Our second bridge held seven books. It was not the strongest bridge in the class, but we could explain every change we made.	我们小组有三十分钟，用报纸和胶带搭一座桥。桥必须在四十厘米的缺口上托住一摞书。我们的第一个设计只放了两本书，中间就弯了。我们没有放弃，而是研究问题。平整的纸没有支撑力，于是我们把纸卷成紧实的纸筒。纸筒像柱子一样，把重量传到桌面上。我们的第二座桥托住了七本书。它不是班里最强的桥，但我们能解释自己做的每一次改动。	science | questions=3								
+T177-228	T3	false	rv176-732	passage	g2_new_bus_stop	G2	The New Bus Stop | Listen to the school announcement. The number seven bus has a new stop this week. It stops in front of the post office, not behind the bank. Students who go to the sports hall should get off at the third stop. The walk from there is only two minutes. Please wait on the pavement and do not cross the road behind the bus.	请听学校通知。七路公交车本周有了新站点。它停在邮局前面，而不是银行后面。去体育馆的学生应该在第三站下车。从那里步行只需两分钟。请在人行道上等候，不要在公交车后面横穿马路。	travel | questions=3								
+T177-229	T1	false	rv176-794	passage	g7_letter_to_editor	G7	"A Letter to the Editor | Editor: Your letter contains a strong claim. You say the town should turn the empty station into a young people's space. What is your evidence?
+Writer: I spent three Saturdays counting visitors at the station. Fewer than ten people passed each hour, while the youth center nearby turned away children every afternoon.
+Editor: That is useful, but a single station does not prove the whole town needs a new center.
+Writer: True. That is why I also interviewed six families and two shop owners. All six families said they needed a quiet place for homework after school.
+Editor: Will you include the families who disagreed?
+Writer: Yes. One shop owner feared noise and litter. I will report his concern honestly and suggest a trial period with clear rules.
+Editor: Good. A fair letter does not hide the other side; it explains why the writer still reached a different conclusion."	"编辑：你的来信提出了一个很有力度的主张。你说镇里应该把空置的车站改造成青少年活动空间。你的依据是什么？
+作者：我花了三个星期六在车站数人流。每小时经过的人不到十个，而附近的青少年中心每天下午都因为人满而把孩子拒之门外。
+编辑：这很有用，但仅凭一个车站并不能证明全镇都需要一个新中心。
+作者：确实。所以我还访谈了六个家庭和两位店主。六个家庭都说，他们需要放学后能安静写作业的地方。
+编辑：你会把不同意的家庭也写进去吗？
+作者：会。有一位店主担心噪音和垃圾。我会如实写出他的顾虑，并建议设一个规则明确的试用期。
+编辑：很好。一封公正的信不会隐藏另一方，而是解释作者为何仍然得出了不同的结论。"	media | questions=3								
+T177-230	T2	false	rv176-733	passage	g2_shopping_list	G2	"The Shopping List | Dad: We need soup for dinner. Can you read the list?
+Lily: Yes. We have carrots, but we need two potatoes.
+Dad: And what else?
+Lily: We need a small bag of rice. Oh, the list says one tomato too.
+Dad: Good. Let's find a basket and pick them together.
+Lily: I will put the tomato on top so it does not get hurt."	"爸爸：我们晚饭需要做汤。你能读一下清单吗？
+莉莉：好的。我们有胡萝卜，但还需要两个土豆。
+爸爸：还有别的吗？
+莉莉：我们需要一小袋米。哦，清单上还写着一个西红柿。
+爸爸：好。我们找个篮子，一起挑吧。
+莉莉：我把西红柿放在最上面，这样它就不会被压坏。"	food | questions=2								
+T177-231	T3	false	rv176-720	passage	g1_sunflower_measure	G1	How Tall Is It? | Ivy has a sunflower by the wall. She wants to know its height. She lines up five blocks beside the stem. The flower is taller than the blocks. Ivy adds one more block. Now the blocks reach the top leaf. Tom draws a blue line on the wall. Two weeks later, Ivy checks the line. The sunflower is taller again!	艾薇在墙边种了一棵向日葵。她想知道它有多高。她在茎旁排了五块积木。花比积木高。艾薇又加了一块积木。现在积木够到了最上面的叶子。汤姆在墙上画了一条蓝线。两周后，艾薇看了看那条线。向日葵又长高了！	nature | questions=2								
+T177-232	T1	false	rv176-748	passage	g3_solar_kettle	G3	"The Sun Warms the Water | Owen wanted to see how sunlight warms water. He filled two small bottles with the same amount of water. He put one bottle in the sun and the other in the shade. Every ten minutes, he wrote down the temperature of each bottle. After an hour, the water in the sun was warmer by six degrees. Owen drew a simple line graph and showed it to his class. ""The shade kept the water cool,"" he said. ""That is why the garden bench has a roof."""	欧文想看看阳光如何把水晒热。他把两个小瓶子装上了同样多的水。他把一个瓶子放在阳光下，另一个放在阴凉处。每隔十分钟，他记下每个瓶子的温度。一小时后，阳光下的水高了六度。欧文画了一张简单的折线图，拿给全班看。“阴凉处让水保持凉爽，”他说，“这就是花园长椅有顶棚的原因。”	science | questions=3								
+T177-233	T2	false	rv176-754	passage	g4_old_radio	G4	The Old Radio | In the corner of our kitchen sits an old radio. My grandfather says it is older than my father. Last Saturday it suddenly went silent. Everyone thought it was broken for good. Grandpa opened the back and found a little dust inside. He cleaned it gently with a soft brush and changed one wire. Then music filled the kitchen again. Now we turn it on every breakfast, and Grandpa tells us what songs he heard as a boy.	我家厨房的角落里放着一台旧收音机。爷爷说它比我爸爸年纪还大。上周六，它突然不响了。大家都以为它彻底坏了。爷爷打开后盖，发现里面有些灰尘。他用软刷轻轻清理，还换了一根线。接着，音乐又充满了厨房。现在我们每天早饭时都打开它，爷爷会讲他小时候听过的歌。	family | questions=2								
+T177-234	T3	false	rv176-728	passage	g2_library_map	G2	"The Library Map | Toby opens a book from the library shelf. A folded paper falls out. It is a small map with a dotted path. The path starts at the window and turns left at the story books. Toby follows the dots to the reading corner. Under a soft cushion, he finds a card. It says, ""Keep exploring."" Toby smiles and puts the map back in the book for another reader."	托比从图书馆书架上取下一本书。一张折起来的纸掉了出来。那是一张画着虚线小路的小地图。小路从窗户开始，在故事书那儿向左拐。托比沿着虚线走到阅读角。在一块软垫子下面，他找到一张卡片。上面写着：“继续探索。”托比笑了，把地图放回书里，留给下一位读者。	school | questions=2								
+T177-235	T1	false	rv176-711	passage	g1_cup_bean	G1	"The Bean in the Cup | Ben has a paper cup. He puts wet paper in the cup. He puts one bean on the paper. The cup sits by the sunny window. Ben gives it water each day. One week later, Ben sees a small green leaf. He shows the cup to his class. ""It is a little plant!"" says Ben."	本有一个纸杯。他把湿纸放进杯里，又在纸上放了一颗豆子。杯子放在阳光照着的窗边。本每天给它浇水。一周后，本看见了一片小小的绿叶。他把杯子拿给全班看。“它是一棵小植物！”本说。	nature | questions=2								
+T177-236	T2	false	rv176-791	passage	g7_greeting_map	G7	"A Map of Greetings | Welcome to our radio report from the town library. This month, a student team has been building a map of greetings. They interviewed shopkeepers, bus drivers and older residents, asking one simple question: ""How did people greet a neighbor when you were a child?"" The answers revealed more than twenty expressions, some still common and others known only to a few families. The team marked each expression on a map of the town and recorded short notes about when it is used. They were surprised to discover that two neighboring villages once used different words for a morning greeting. The project will become a small exhibition next month, and the recordings will be stored in the local archive. The students hope that the map will encourage more people to share the words they remember."	欢迎收听来自镇图书馆的广播报道。这个月，一个学生小组一直在制作一张问候语地图。他们采访了店主、公交车司机和年长居民，只问一个简单的问题：“您小时候，人们怎样向邻居问好？”答案中出现了二十多种表达，有些仍然常见，有些只有少数家庭知道。小组把每种表达标在镇地图上，并记录简短的说明，写明使用场合。他们惊讶地发现，两个相邻的村庄过去竟用不同的词表示早晨的问候。这个项目下个月将变成一个小型展览，录音会存入当地档案馆。学生们希望这张地图能鼓励更多人分享他们记得的词语。	culture | questions=3								
+T177-237	T3	false	rv176-710	passage	g1_breakfast_eggs	G1	"Breakfast for Two | Bo: Dad, I can help with breakfast.
+Dad: Thank you, Bo. Please bring two eggs.
+Bo: Here they are. Are they for us?
+Dad: Yes. One for you and one for me.
+Bo: I like my egg with bread.
+Dad: Good. The bread is on the table.
+Bo: Yum! Breakfast is ready!"	"博：爸爸，我可以帮忙做早餐。
+爸爸：谢谢你，博。请拿两个鸡蛋来。
+博：给你。是给我们的吗？
+爸爸：是的。一个给你，一个给我。
+博：我喜欢鸡蛋配面包。
+爸爸：好。面包在桌子上。
+博：真香！早餐做好啦！"	food | questions=2								
+T177-238	T1	false	rv176-726	passage	g2_fresh_garden	G2	"The Garden After Rain | After the rain, the school garden looks fresh. We pick up wet leaves from the path. A small bird sits on the fence. It shakes water from its wings. Our teacher gives us a box of seeds. We plant them in two long rows. Then we put a sign by the gate: ""Please walk here slowly."" Before lunch, everyone has dirty hands and a happy smile."	雨后，学校菜园看起来清新极了。我们捡起小路上的湿叶子。一只小鸟停在篱笆上，抖落翅膀上的水。老师给我们一盒种子。我们把种子种成两长排。然后我们在门边立了一块牌子：“请在这里慢慢走。”午饭前，每个人都弄脏了手，却带着开心的笑容。	nature | questions=2								
+T177-239	T2	false	rv176-784	passage	g6_robot_arm	G6	The Robot That Sorted Bottles | In the school technology room, a small robot arm stands beside a box of empty bottles. The team built it to separate clear bottles from colored ones. At first, the arm sent every bottle into the same bin. The students found the problem: a thin clear bottle let the light pass through, so the sensor treated it like glass. They added a second light and wrote a new rule for the controller. After many tests, the arm sorted forty bottles with only two mistakes. Their teacher asked a harder question: what should the robot do when it cannot decide? The team decided that it should stop and call a person, not guess.	在学校科技室里，一只小机械臂立在一箱空瓶子旁边。团队造它是为了把透明瓶和有色瓶分开。起初，机械臂把所有的瓶子都送进了同一个箱子。学生们找到了问题：薄薄的透明瓶会让光线透过去，传感器便把它当成了玻璃。他们加了第二盏灯，并为控制器写了一条新规则。经过多次测试，机械臂分拣了四十个瓶子，只出了两次错。老师又提出了一个更难的问题：当机器人无法判断时，它该怎么做？团队决定，它应该停下来请人来处理，而不是去猜。	technology | questions=3								
+T177-240	T3	false	rv176-787	passage	g6_seed_library	G6	The Seed Library | In a corner of the public library, a wooden cabinet holds rows of small paper packets. Each packet contains seeds for a local flower or vegetable. Readers may borrow a few packets in spring, plant them at home, and return fresh seeds in autumn. The cabinet is organized by volunteers who believe that a neighborhood becomes stronger when people share what grows well. This year, the library added a notebook for growers to describe the soil, weather, and harvest. Those simple notes now form a living guide for next season's gardeners.	在公共图书馆的一角，一只木柜里排着一行行小纸包。每个纸包里都装着一种当地花卉或蔬菜的种子。读者可以在春天借走几包，回家种下，到了秋天再送回新收的种子。这只木柜由志愿者管理，他们相信，当人们分享长得好的作物时，邻里会变得更紧密。今年，图书馆新增了一个本子，让种植者记录土壤、天气和收成。这些简单的笔记如今成了下一季园丁的活指南。	community | questions=3								
+T177-241	T2	true	rv176-085	core	infant	G3	The infant slept in a small bed.	这个婴儿睡在一张小床上。	婴儿								
+T177-242	T1	true	rv176-157	core	flare	G4	A flare lit the dark road.	信号弹照亮了黑暗的道路。	火焰；突然发光								
+T177-243	T1	true	rv176-246	core	deplorable	G7	The condition of the old library was deplorable.	那座旧图书馆的状况糟得令人痛心。	可悲的；令人震惊的								
+T177-244	T2	true	rv176-268	core	dreariness	G7	Bright posters brought color to the dreariness of the hallway.	鲜艳的海报给沉闷的走廊带来了色彩。	沉闷；凄凉								
+T177-245	T1	true	rv176-083	core	cellar	G3	The apples are stored in the cellar.	苹果储存在地窖里。	地窖								
+T177-246	T1	true	rv176-269	core	chivalrous	G7	It was chivalrous of him to give up his seat to the older traveler.	他把座位让给那位年长的旅客，很有骑士风度。	有骑士精神的；彬彬有礼的								
+T177-247	T2	true	rv176-058	core	noon	G2	The sun is high at noon.	正午时太阳高挂。	中午								
+T177-248	T1	true	rv176-062	core	climb	G2	The monkey can climb the tall tree.	猴子能爬上那棵高树。	爬；攀登								
+T177-249	T1	true	rv176-024	core	us	G1	The guide showed us the secret garden.	导游带我们参观了秘密花园。	我们（宾格）								
+T177-250	T2	true	rv176-307	usage	say	G1	Remember to say hello to your new neighbour.	记得向你的新邻居问好。	say hello to | 向……问好 | 问候对象前用 to，不说 say hello for my neighbour								
+T177-251	T1	true	rv176-436	usage	artist	G5	A local artist painted a mural on the library wall.	一位当地艺术家在图书馆墙上画了一幅壁画。	a local artist | 当地艺术家 | artist 指艺术家或画家；表示“美术课”用 art class，不用 artist class。								
+T177-252	T1	true	rv176-515	usage	transform	G7	The city plans to transform the old factory into a public library.	这座城市计划把旧工厂改造成公共图书馆。	transform the old factory | 改造旧工厂 | transform 表示“使彻底改变”直接接宾语；表示“把 A 变成 B”用 transform A into B，不用 transform A to B。								
+T177-253	T2	true	rv176-386	usage	we	G4	We clean the classroom every Friday.	我们每周五打扫教室。	we + verb | 我们 | 作主语用 we，不说 Us are ready								
+T177-254	T1	true	rv176-393	usage	victory	G4	The team won a narrow victory in the final match.	球队在决赛中险胜。	win a narrow victory | 险胜 | victory 是名词“胜利”，常用 win a victory；动词是 defeat，形容词是 victorious；注意不要用 win a victory over sb 以外的错误介词。								
+T177-255	T1	true	rv176-311	usage	yesterday	G1	We visited the science museum yesterday afternoon.	我们昨天下午参观了科学博物馆。	yesterday afternoon | 昨天下午 | yesterday 作副词不加介词，不说 on yesterday；作名词常用 yesterday's								
+T177-256	T2	true	rv176-562	sense	draft.v167.1	G5	The students drafted a short plan for the garden project.	学生们为菜园项目起草了一份简短计划。	draft | 起草；拟订								
+T177-257	T1	true	rv176-553	sense	intellectual.v175.2	G6	The salon became a meeting place for intellectual young writers.	这个沙龙成了有学识的年轻作家聚会的场所。	intellectual | 有学识的；知识分子的								
+T177-258	T1	true	rv176-611	sense	pump.v147.324	G5	The old pump still brings water to the garden.	那台旧水泵仍在给花园供水。	pump | 泵；抽水机								
+T177-259	T2	true	rv176-624	phrase	phrase.0895	G6	The wind began to ease off after midnight.	午夜后风渐渐小了。	ease off | 缓和；减轻								
+T177-260	T1	true	rv176-655	phrase	phrase.1746	G6	Despite the fact that it was raining, the match continued.	尽管下着雨，比赛还是继续了。	despite the fact that | 尽管……这一事实								
+T177-261	T1	true	rv176-681	phrase	phrase.0151	G2	We care about the plants in our garden.	我们关心花园里的植物。	care about | 关心；在意								
+T177-262	T2	true	rv176-757	passage	g4_repair_cafe_radio	G4	"The Old Radio | Sofia: My grandfather's old radio makes a buzzing sound.
+Ethan: Does it still play any stations?
+Sofia: Only one, and it is very quiet.
+Ethan: Let's look at the back. Is the wire loose?
+Sofia: Yes! This thin wire is not touching the metal part.
+Ethan: We can clean the contact first. Then we can fix the wire carefully.
+Sofia: Should we plug it in while we work?
+Ethan: No. Safety first. Unplug it and wait a minute.
+Sofia: Now let's try. Oh, the music is clear again!"	"索菲亚：我爷爷的旧收音机有嗡嗡声。
+伊桑：它还能收到电台吗？
+索菲亚：只能收到一个，而且声音很小。
+伊桑：我们看看后面。电线松了吗？
+索菲亚：是的！这根细线没有碰到金属部分。
+伊桑：我们可以先清洁触点，再小心接好电线。
+索菲亚：我们修的时候要插电吗？
+伊桑：不。安全第一。拔掉插头，等一分钟。
+索菲亚：现在试试。哦，音乐又清晰了！"	community | questions=3								
+T177-263	T1	true	rv176-723	passage	g2_bean_pot	G2	The Class Bean Pot | Our class has a bean pot by the window. Each child gets one bean. I put my bean in the soil and give it a little water. Days pass. My bean sends up a green stem with two small leaves. The pot is on the sunlit side, so the plants lean toward the glass. We draw them every Friday. It is fun to watch them grow.	我们班在窗边放了一个豆苗盆。每个孩子分到一颗豆子。我把豆子放进土里，给它浇了一点水。几天过去了。我的豆子长出了一根绿茎，上面有两片小叶子。花盆放在向阳的一侧，所以小苗都朝着玻璃长。我们每周五画一次豆苗。看着它们长大真有趣。	school | questions=2								
+T177-264	T1	true	rv176-720	passage	g1_sunflower_measure	G1	How Tall Is It? | Ivy has a sunflower by the wall. She wants to know its height. She lines up five blocks beside the stem. The flower is taller than the blocks. Ivy adds one more block. Now the blocks reach the top leaf. Tom draws a blue line on the wall. Two weeks later, Ivy checks the line. The sunflower is taller again!	艾薇在墙边种了一棵向日葵。她想知道它有多高。她在茎旁排了五块积木。花比积木高。艾薇又加了一块积木。现在积木够到了最上面的叶子。汤姆在墙上画了一条蓝线。两周后，艾薇看了看那条线。向日葵又长高了！	nature | questions=2								

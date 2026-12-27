@@ -1,5 +1,5 @@
 {
-  "version": "1.76.0",
+  "version": "1.77.0",
   "audit_scope": "full v1.76 core + usage + senses/phrases example Chinese translations (all rows)",
   "core_layer": {
     "entries": 15753,
@@ -59,7 +59,7 @@
     "license": "CiJie Original Content License 1.0"
   },
   "ai_simulated_review": {
-    "version": "1.76.0",
+    "version": "1.77.0",
     "kind": "ai_simulated_teacher_review",
     "reviewer": "AI self-review with deterministic rubric (simulated teacher; not a human)",
     "synthetic": true,

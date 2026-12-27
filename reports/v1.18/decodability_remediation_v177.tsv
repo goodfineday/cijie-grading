@@ -1,0 +1,32 @@
+grade_band	passage_id	title	own_band_coverage_pct	avg_sentence_words	max_sentence_words	unknown_token_count	unknown_tokens	priority_note
+G1	g1_sunflower_measure	How Tall Is It?	62.07	6.67	8	1	stem	below_95pct_own_band_review_or_pretag
+G1	g1_rain_boots	The Rain Boots	68.89	4.36	8	1	mat	below_95pct_own_band_review_or_pretag
+G1	g1_cup_bean	The Bean in the Cup	70.59	6.11	9	0		below_95pct_own_band_review_or_pretag
+G1	g1_morning_sounds	Morning Sounds	72.22	6.0	8	0		below_95pct_own_band_review_or_pretag
+G1	g1_shared_apple	One Apple, Two Halves	79.25	5.0	7	0		below_95pct_own_band_review_or_pretag
+G1	g1_garden_window	The Garden Window	83.02	6.22	8	0		below_95pct_own_band_review_or_pretag
+G1	g1_new_pencil	A New Pencil	84.21	5.91	9	0		below_95pct_own_band_review_or_pretag
+G1	g1_puddle_frog	The Frog by the Gate	86.79	6.62	9	0		below_95pct_own_band_review_or_pretag
+G1	g1_two_tea_cups	Two Cups of Tea	89.58	4.0	6	0		below_95pct_own_band_review_or_pretag
+G1	g1_two_cakes	A Good Lunch	89.74	4.7	7	0		below_95pct_own_band_review_or_pretag
+G1	g1_red_kite	The Red Kite	90.57	6.11	10	0		below_95pct_own_band_review_or_pretag
+G1	g1_breakfast_eggs	Breakfast for Two	91.3	4.33	7	0		below_95pct_own_band_review_or_pretag
+G2	g2_librarian_note	The Lost Card	81.03	4.12	8	0		below_95pct_own_band_review_or_pretag
+G2	g2_class_pet_rota	The Class Pet Rota	82.54	7.78	15	1	rota	below_95pct_own_band_review_or_pretag
+G2	g2_shopping_list	The Shopping List	82.81	6.4	14	0		below_95pct_own_band_review_or_pretag
+G2	g2_weekend_market	Weekend Market	84.21	10.33	14	2	loaf,o'clock	below_95pct_own_band_review_or_pretag
+G2	g2_library_map	The Library Map	84.62	8.5	13	0		below_95pct_own_band_review_or_pretag
+G2	g2_lost_mitten	The Lost Mitten	85.96	8.71	12	0		below_95pct_own_band_review_or_pretag
+G2	g2_weather_chart	Our Weather Chart	88.89	7.0	14	0		below_95pct_own_band_review_or_pretag
+G2	g2_lunch_note	A Note in the Lunch Box	89.09	6.2	10	0		below_95pct_own_band_review_or_pretag
+G2	g2_bean_pot	The Class Bean Pot	90.62	8.25	14	2	stem,sunlit	below_95pct_own_band_review_or_pretag
+G2	g2_fresh_garden	The Garden After Rain	92.42	8.25	12	0		below_95pct_own_band_review_or_pretag
+G2	g2_lost_umbrella	The Lost Umbrella	92.42	5.69	10	0		below_95pct_own_band_review_or_pretag
+G2	g2_new_bus_stop	The New Bus Stop	93.65	10.5	14	0		below_95pct_own_band_review_or_pretag
+G3	g3_honey_jar	The Honey Jar	91.89	10.57	17	0		below_95pct_own_band_review_or_pretag
+G3	g3_school_concert	The School Concert	93.1	9.83	15	1	o'clock	below_95pct_own_band_review_or_pretag
+G3	g3_saturday_stall	The Saturday Book Stall	93.85	11.33	15	1	yuan	below_95pct_own_band_review_or_pretag
+G3	g3_science_fair_boat	The Science Fair Boat	94.59	9.75	17	1	hull	below_95pct_own_band_review_or_pretag
+G4	g4_battery_box	The Battery Box	92.11	9.5	13	0		below_95pct_own_band_review_or_pretag
+G4	g4_bike_clinic	The Wednesday Bike Clinic	92.86	12.0	16	0		below_95pct_own_band_review_or_pretag
+G4	g4_repair_cafe	The Repair Café	93.83	6.54	12	0		below_95pct_own_band_review_or_pretag

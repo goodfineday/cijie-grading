@@ -1,5 +1,8 @@
 # 词阶 CiJie SDK 与本地 API（v1.75）
 
+> **v1.77 更新（2026-12-27）**：版本 `1.77.0`；`lookup_word` 新增 `content_review_status` 与 `content_human_reviewed` 字段；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.77.md`。
+
+
 > **v1.76 更新（2026-12-27）**：`lookup_word` 新增 `evidence_level / human_reviewed / calibrated` 字段；当前内容层用法 3,145 条、义项短语 4,535 条，全部 `example_zh` 为原创译文；数据契约 manifest 含 `evidence_profile`；兼容策略保持 `policy="v1.59"`；详细说明见 `docs/UPGRADE_NOTES_v1.76.md`。
 
 > **v1.75 历史版本**：义项/短语 **4,535 条（1,921 义项 + 2,614 短语）**，面向 `senior_core` 缺口新增 **40 个 G6/G7 高中核心实词的 61 条义项 + 74 条短语**，并为 30 个高中 G6/G7 词新增用法提示，用法层 **3,145 条 / 2,852 词**；`junior_core` 覆盖用法 100.0% / 义项 **53.94%** / 短语 **62.06%** / 话题 54.56%，缺口降至 **812 词**（三层完整 756 词 / 48.21%）；`senior_basic` 用法/义项/短语 85.83% / 38.90% / 43.53%，`senior_core` 78.23% / 34.40% / 38.60%；升级初中/高中双学段 40 词教师包与 AI 模拟端到端走查；全内容层来源台账 **23,524 行**；仍为 AI 辅助原创与模拟审校（`synthetic=true / human_review=false`），没有真实学生数据，不宣称绝对零法律风险。

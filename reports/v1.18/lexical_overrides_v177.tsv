@@ -1,0 +1,17 @@
+word	pos_before	entry_type_before	pos_after	entry_type_after	tier_before	tier_after	override	reason	grade_band	zipf
+very	adv	base	adv	base	usage	usage	False	no_override	G1	6.27
+too	adv	base	adv	base	usage	usage	False	no_override	G1	6.01
+always	adv	base	adv	base	usage	usage	False	no_override	G1	5.79
+yes	adv	base	interj	base	usage	usage	True	discourse_marker	G1	5.75
+perhaps	adv	base	adv	base	usage	usage	False	no_override	G3	5.59
+however	adv	base	adv	base	usage	usage	False	no_override	G3	5.57
+sir	noun	base	noun	base	depth	depth	False	no_override	G3	5.56
+dear	adj	base	adj	base	depth	depth	True	kept_adjective	G2	5.54
+really	adv	derived	adv	derived	usage	usage	False	no_override	G3	5.48
+indeed	verb	base	adv	base	depth	usage	True	adverb_usage	G3	5.46
+spoke	noun	base	verb	inflected	depth	recognition	True	inflected_form_of_speak	G3	5.30
+beside	noun	base	prep	base	depth	usage	True	preposition_usage	G3	5.17
+frank	noun	base	adj	base	depth	depth	True	adjective_not_noun	G3	5.31
+learned	adj	base	adj	base	depth	depth	False	no_override	G3	5.12
+decided	adj	base	adj	base	depth	depth	False	no_override	G3	5.08
+born	adj	base	adj	base	depth	depth	False	no_override	G3	5.09

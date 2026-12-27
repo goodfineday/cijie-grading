@@ -16,6 +16,7 @@ from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
 from . import __algorithm_version__, __version__
 from .core_content import CORE_BY_WORD, core_for_word
 from .evidence import evidence_profile
+from .review_status import item_review_status
 from .grade_alignment import SCHOOL_PRESETS, gai_level_posterior, select_school_preset
 from .lemmatize import candidate_lemmas
 from .lexicon import default_data_dir
@@ -265,6 +266,9 @@ def lookup_word(word: str, *, include_content: bool = True) -> Optional[Dict[str
     rec["evidence_level"] = ev["evidence_level"]
     rec["human_reviewed"] = ev["human_reviewed"]
     rec["calibrated"] = ev["calibrated"]
+    rs = item_review_status("core", lemma)
+    rec["content_review_status"] = rs["review_status"]
+    rec["content_human_reviewed"] = rs["human_reviewed"] == "true"
     return rec
 
 

@@ -1,0 +1,854 @@
+{
+  "version": "1.77.0",
+  "kind": "three_tier_priority_gap_queue_ai_assisted",
+  "synthetic": true,
+  "human_review": false,
+  "depth_queue_rows": 33938,
+  "usage_queue_rows": 1180,
+  "note": "优先队列为内部教学工程排序（期望深度缺口 × 学段权重 × 词频），不是官方课标或考试范围；不使用 holdout 探针。",
+  "presets": {
+    "primary_basic": {
+      "depth_gap_words": 216,
+      "usage_gap_words": 0,
+      "excluded": {
+        "recognition": 18,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "do",
+        "dear",
+        "father",
+        "old",
+        "pretty",
+        "wood",
+        "blue",
+        "evening",
+        "afraid",
+        "arm",
+        "mother",
+        "child",
+        "house",
+        "night",
+        "new",
+        "want",
+        "street",
+        "morning",
+        "different",
+        "fine"
+      ],
+      "top20_usage": []
+    },
+    "primary_core": {
+      "depth_gap_words": 370,
+      "usage_gap_words": 0,
+      "excluded": {
+        "recognition": 31,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "do",
+        "dear",
+        "saw",
+        "father",
+        "old",
+        "pretty",
+        "understand",
+        "wood",
+        "blue",
+        "evening",
+        "afraid",
+        "arm",
+        "mother",
+        "child",
+        "house",
+        "night",
+        "new",
+        "want",
+        "street",
+        "morning"
+      ],
+      "top20_usage": []
+    },
+    "junior_basic": {
+      "depth_gap_words": 714,
+      "usage_gap_words": 0,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "do",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "great",
+        "money",
+        "old",
+        "able",
+        "captain",
+        "master",
+        "suppose",
+        "strange"
+      ],
+      "top20_usage": []
+    },
+    "junior_core": {
+      "depth_gap_words": 867,
+      "usage_gap_words": 0,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "do",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "great",
+        "money",
+        "old",
+        "able",
+        "captain",
+        "master",
+        "suppose",
+        "strange"
+      ],
+      "top20_usage": []
+    },
+    "senior_compulsory": {
+      "depth_gap_words": 1103,
+      "usage_gap_words": 4,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "god",
+        "dead",
+        "death",
+        "do",
+        "war",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "fear",
+        "great",
+        "money",
+        "old"
+      ],
+      "top20_usage": [
+        "hers",
+        "everyone",
+        "ours",
+        "wherever"
+      ]
+    },
+    "senior_basic": {
+      "depth_gap_words": 1877,
+      "usage_gap_words": 22,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "god",
+        "dead",
+        "death",
+        "do",
+        "war",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "fear",
+        "great",
+        "money",
+        "old"
+      ],
+      "top20_usage": [
+        "hers",
+        "everyone",
+        "ours",
+        "upstairs",
+        "wherever",
+        "earnestly",
+        "gravely",
+        "awfully",
+        "speedily",
+        "onto",
+        "downward",
+        "manly",
+        "million",
+        "wildly",
+        "underneath",
+        "hitherto",
+        "tenderly",
+        "overhead",
+        "heavenly",
+        "fiercely"
+      ]
+    },
+    "senior_selective": {
+      "depth_gap_words": 1966,
+      "usage_gap_words": 25,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "god",
+        "dead",
+        "death",
+        "do",
+        "war",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "fear",
+        "great",
+        "money",
+        "old"
+      ],
+      "top20_usage": [
+        "hers",
+        "everyone",
+        "ours",
+        "upstairs",
+        "wherever",
+        "earnestly",
+        "gravely",
+        "awfully",
+        "speedily",
+        "onto",
+        "downward",
+        "manly",
+        "million",
+        "wildly",
+        "underneath",
+        "hitherto",
+        "tenderly",
+        "formerly",
+        "overhead",
+        "violently"
+      ]
+    },
+    "senior_core": {
+      "depth_gap_words": 2324,
+      "usage_gap_words": 41,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "god",
+        "dead",
+        "death",
+        "do",
+        "war",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "fear",
+        "great",
+        "money",
+        "old"
+      ],
+      "top20_usage": [
+        "hers",
+        "everyone",
+        "ours",
+        "upstairs",
+        "wherever",
+        "earnestly",
+        "gravely",
+        "awfully",
+        "speedily",
+        "onto",
+        "downward",
+        "manly",
+        "million",
+        "wildly",
+        "underneath",
+        "hitherto",
+        "tenderly",
+        "formerly",
+        "overhead",
+        "violently"
+      ]
+    },
+    "senior_elective": {
+      "depth_gap_words": 2973,
+      "usage_gap_words": 67,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "god",
+        "dead",
+        "death",
+        "do",
+        "war",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "fear",
+        "great",
+        "money",
+        "old"
+      ],
+      "top20_usage": [
+        "hers",
+        "everyone",
+        "ours",
+        "upstairs",
+        "wherever",
+        "earnestly",
+        "gravely",
+        "awfully",
+        "speedily",
+        "onto",
+        "downward",
+        "manly",
+        "million",
+        "wildly",
+        "underneath",
+        "hitherto",
+        "tenderly",
+        "formerly",
+        "overhead",
+        "violently"
+      ]
+    },
+    "cet4_core": {
+      "depth_gap_words": 3251,
+      "usage_gap_words": 89,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "god",
+        "dead",
+        "death",
+        "do",
+        "war",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "fear",
+        "great",
+        "money",
+        "old"
+      ],
+      "top20_usage": [
+        "hers",
+        "everyone",
+        "ours",
+        "upstairs",
+        "wherever",
+        "earnestly",
+        "gravely",
+        "awfully",
+        "speedily",
+        "onto",
+        "downward",
+        "manly",
+        "million",
+        "wildly",
+        "underneath",
+        "hitherto",
+        "tenderly",
+        "formerly",
+        "overhead",
+        "violently"
+      ]
+    },
+    "cet6_core": {
+      "depth_gap_words": 4647,
+      "usage_gap_words": 191,
+      "excluded": {
+        "recognition": 32,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "god",
+        "dead",
+        "death",
+        "do",
+        "war",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "dear",
+        "saw",
+        "further",
+        "father",
+        "fear",
+        "great",
+        "money",
+        "old"
+      ],
+      "top20_usage": [
+        "hers",
+        "everyone",
+        "ours",
+        "upstairs",
+        "wherever",
+        "earnestly",
+        "gravely",
+        "awfully",
+        "speedily",
+        "onto",
+        "downward",
+        "manly",
+        "million",
+        "wildly",
+        "underneath",
+        "hitherto",
+        "tenderly",
+        "formerly",
+        "overhead",
+        "violently"
+      ]
+    }
+  },
+  "grade_bands": {
+    "G1": {
+      "depth_gap_words": 147,
+      "usage_gap_words": 0,
+      "excluded": {
+        "recognition": 16,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "do",
+        "father",
+        "old",
+        "blue",
+        "evening",
+        "afraid",
+        "arm",
+        "mother",
+        "child",
+        "house",
+        "night",
+        "new",
+        "want",
+        "morning",
+        "big",
+        "near",
+        "bed",
+        "friend",
+        "year",
+        "sea"
+      ],
+      "top20_usage": []
+    },
+    "G2": {
+      "depth_gap_words": 223,
+      "usage_gap_words": 0,
+      "excluded": {
+        "recognition": 15,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "dear",
+        "saw",
+        "pretty",
+        "understand",
+        "wood",
+        "street",
+        "different",
+        "remember",
+        "fine",
+        "road",
+        "earth",
+        "bit",
+        "camp",
+        "dinner",
+        "minute",
+        "stone",
+        "ship",
+        "danger",
+        "soft",
+        "spring"
+      ],
+      "top20_usage": []
+    },
+    "G3": {
+      "depth_gap_words": 1189,
+      "usage_gap_words": 4,
+      "excluded": {
+        "recognition": 44,
+        "sensitive_deprioritized": 0
+      },
+      "top20_depth": [
+        "man",
+        "thought",
+        "sir",
+        "found",
+        "fellow",
+        "lord",
+        "frank",
+        "further",
+        "great",
+        "money",
+        "able",
+        "captain",
+        "master",
+        "suppose",
+        "strange",
+        "doctor",
+        "person",
+        "guess",
+        "self",
+        "thing"
+      ],
+      "top20_usage": [
+        "hers",
+        "ours",
+        "onto",
+        "million"
+      ]
+    },
+    "G4": {
+      "depth_gap_words": 1429,
+      "usage_gap_words": 9,
+      "excluded": {
+        "recognition": 13,
+        "sensitive_deprioritized": 26
+      },
+      "top20_depth": [
+        "gentleman",
+        "possible",
+        "present",
+        "distance",
+        "necessary",
+        "sergeant",
+        "chimney",
+        "railroad",
+        "remarked",
+        "naughty",
+        "twilight",
+        "juvenile",
+        "majesty",
+        "congress",
+        "granny",
+        "turkey",
+        "manhood",
+        "literary",
+        "folly",
+        "mortal"
+      ],
+      "top20_usage": [
+        "gravely",
+        "awfully",
+        "manly",
+        "wildly",
+        "faintly",
+        "grimly",
+        "frankly",
+        "wow",
+        "via"
+      ]
+    },
+    "G5": {
+      "depth_gap_words": 2270,
+      "usage_gap_words": 57,
+      "excluded": {
+        "recognition": 19,
+        "sensitive_deprioritized": 44
+      },
+      "top20_depth": [
+        "professor",
+        "position",
+        "doubtless",
+        "appointed",
+        "remaining",
+        "compelled",
+        "developed",
+        "disturbed",
+        "dressing",
+        "mistaken",
+        "darkness",
+        "likewise",
+        "sentiment",
+        "telegraph",
+        "element",
+        "sickness",
+        "altogether",
+        "corporal",
+        "policeman",
+        "blessing"
+      ],
+      "top20_usage": [
+        "everyone",
+        "upstairs",
+        "wherever",
+        "speedily",
+        "downward",
+        "hitherto",
+        "tenderly",
+        "formerly",
+        "overhead",
+        "heavenly",
+        "fiercely",
+        "bodily",
+        "newly",
+        "outward",
+        "warmly",
+        "briskly",
+        "thereby",
+        "rightly",
+        "thence",
+        "wisely"
+      ]
+    },
+    "G6": {
+      "depth_gap_words": 3460,
+      "usage_gap_words": 175,
+      "excluded": {
+        "recognition": 16,
+        "sensitive_deprioritized": 9
+      },
+      "top20_depth": [
+        "countenance",
+        "encampment",
+        "missionary",
+        "procession",
+        "indignation",
+        "exclamation",
+        "temptation",
+        "tenderness",
+        "compliance",
+        "eagerness",
+        "reverence",
+        "breathless",
+        "notwithstanding",
+        "providence",
+        "fortnight",
+        "artillery",
+        "submarine",
+        "partridge",
+        "stillness",
+        "commanding"
+      ],
+      "top20_usage": [
+        "earnestly",
+        "underneath",
+        "violently",
+        "furiously",
+        "nervously",
+        "earthly",
+        "grizzly",
+        "cowardly",
+        "overboard",
+        "thickly",
+        "timidly",
+        "luckily",
+        "uneasily",
+        "wearily",
+        "smoothly",
+        "sweetly",
+        "ghastly",
+        "sometime",
+        "worldly",
+        "leisurely"
+      ]
+    },
+    "G7": {
+      "depth_gap_words": 4912,
+      "usage_gap_words": 496,
+      "excluded": {
+        "recognition": 36,
+        "sensitive_deprioritized": 14
+      },
+      "top20_depth": [
+        "ammunition",
+        "superintendent",
+        "bitterness",
+        "inclination",
+        "brightness",
+        "derivative",
+        "plantation",
+        "apprenticeship",
+        "arithmetic",
+        "compliment",
+        "formidable",
+        "marvellous",
+        "prosperous",
+        "resentment",
+        "undertaking",
+        "continuous",
+        "innumerable",
+        "substantial",
+        "annoyance",
+        "parliament"
+      ],
+      "top20_usage": [
+        "reluctantly",
+        "generously",
+        "correctly",
+        "differently",
+        "physically",
+        "remarkably",
+        "respectfully",
+        "simultaneously",
+        "confidently",
+        "henceforth",
+        "infinitely",
+        "passionately",
+        "gracefully",
+        "prominently",
+        "definitely",
+        "indirectly",
+        "involuntarily",
+        "affectionately",
+        "mechanically",
+        "ordinarily"
+      ]
+    }
+  },
+  "excluded": {
+    "primary_basic": {
+      "recognition": 18,
+      "sensitive_deprioritized": 0
+    },
+    "primary_core": {
+      "recognition": 31,
+      "sensitive_deprioritized": 0
+    },
+    "junior_basic": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "junior_core": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "senior_compulsory": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "senior_basic": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "senior_selective": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "senior_core": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "senior_elective": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "cet4_core": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "cet6_core": {
+      "recognition": 32,
+      "sensitive_deprioritized": 0
+    },
+    "band:G1": {
+      "recognition": 16,
+      "sensitive_deprioritized": 0
+    },
+    "band:G2": {
+      "recognition": 15,
+      "sensitive_deprioritized": 0
+    },
+    "band:G3": {
+      "recognition": 44,
+      "sensitive_deprioritized": 0
+    },
+    "band:G4": {
+      "recognition": 13,
+      "sensitive_deprioritized": 26
+    },
+    "band:G5": {
+      "recognition": 19,
+      "sensitive_deprioritized": 44
+    },
+    "band:G6": {
+      "recognition": 16,
+      "sensitive_deprioritized": 9
+    },
+    "band:G7": {
+      "recognition": 36,
+      "sensitive_deprioritized": 14
+    }
+  }
+}

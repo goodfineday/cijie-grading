@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.77.0] — 2026-12-27
+
+### 科学分级深化 · 三层教学目标 · 词性覆盖层 · 缺口队列 · 内容 lint · 短文可解码性 · 真人证据工具包 · 逐条复核状态
+
+- **三层教学目标**：新增 `src/cijie/teaching_tiers_v177.py`，把词分为 depth（名词/动词/形容词，需义项+搭配）、usage（副词/介词/代词等功能词，需用法提示）与 recognition（屈折/专名/缩写，仅识别）；新增期望深度、充分度与优先级评分启发式。`junior_core` depth 目标 1,454，义项覆盖 62.86% / 短语 64.86% / 两层都覆盖 49.66% / 充分度≥1 占 40.37%，usage 目标覆盖 100%。
+- **词性覆盖层**：新增 `lexical_overrides.py`（beside→prep、indeed→adv、spoke→verb/inflected、frank→adj、yes→interj、dear→adj），不写回冻结主词库，附 reason/audit_note；`lexical_metadata_audit_v177.py` 审计 16 个可疑词头，6 条覆盖、5 词实际改变、3 词移出 depth。
+- **深度画像与优先队列**：`grade_depth_profile_v177.py` 输出 11 档 + G1–G7 深度画像；`priority_gap_queue_v177.py` 输出 depth 33,938 行、usage 1,180 行队列（仅候选优先级；头部仍混有语料噪声，未据此自动扩内容）。
+- **内容质量**：`content_lint_v177.py` 检查核心/用法/义项/短语四层，blockers=0、advisories=3；`decodability_audit_v177.py` 审计 91 篇分级短文 own-band 可解码率（G1 81.81% → G7 100%，G1/G2 是多数学篇低于 95% 的短板）。
+- **真人证据工具包**：`human_evidence_kit_v177.py` 确定性抽样 240 条主评 + 24 条重叠锚题分派 T1/T2/T3，并对 40 对词目做成对比较；`analyze_teacher_review_v177.py` 在未填写时诚实返回 `awaiting_human_data`（0 条真人评分）。
+- **逐条复核状态与 SDK**：`build_review_status_v177.py` 输出 23,524 行索引（全部 `ai_simulated_pass_pending_human / human_reviewed=false`）；`sdk.lookup_word` 新增 `content_review_status` 与 `content_human_reviewed`；`__init__` 导出三层分类与状态查询。
+- **文档与工程收敛**：新增 v1.77 五份专项文档、升级说明、工程收敛说明与 `tests/test_v77.py`；修复 MODEL_CARD/DATA_CARD 中 v1.75 历史段落被 v1.76 数字覆盖的问题，并新增历史数字守卫 `scripts/history_guard_v177.py`。
+
 ## [1.76.0] — 2026-12-27
 
 ### 真实学段优先 · G4/G5 40 个实词 + 49 义项/68 短语/30 用法 · 教学有效目标口径 · 证据分级 · 800 条模拟审校 · 23,524 条全层台账

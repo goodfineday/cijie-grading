@@ -17,9 +17,10 @@ v1.73 围绕“内容深度 + 可执行产品原型 + 文档真实性”继续�
 v1.74 面向高中学段深度与学生证据链继续扩层：围绕 senior_core 缺口队列新增 40 个 G6 高中核心学术与多义实词的 51 条原创义项与 80 条原创搭配短语（义项/短语层达 4,284 条：1,812 义项 + 2,472 短语，全部含唯一中文译文且例句/译文跨层不重复）；junior_core 义项覆盖 52.00%、短语覆盖 59.44%、缺口词降至 1,084（三层完整 716 词，39.78%），senior_basic/senior_core 义项覆盖提升至 37.87%/33.31%、短语覆盖提升至 42.13%/37.17%；全内容层来源/审校台账扩至 23,213 条（15,753 核心 + 3,085 用法 + 4,284 义项短语 + 91 短文）；新增跨预设多学段缺口队列（覆盖初高中与 CET 共 7 档重点预设）、教师包校验通过（7 文件含 A4 可打印讲义与 manifest）、CAT 原型与 AI 模拟审校/模拟效度报告同步重建；全部新增内容为原创/AI 辅助并经规则校验，仍标 synthetic=true / human_review=false；真实学生数据、真人教师双评、伦理审批、软著/商标/律师意见/DOI 仍未完成，不宣称绝对零法律风险。
 v1.75 面向高中学段深度与双学段教师闭环继续扩层：从 senior_core 跨预设缺口队列精选 40 个 G6/G7 核心学术与多义实词（28 个 G6 + 12 个 G7），新增 61 条原创义项与 74 条原创搭配短语（义项/短语层达 4,419 条：1,873 义项 + 2,546 短语，全部含唯一中文译文且例句/译文跨层不重复）；新增 30 条 G6/G7 原创用法易错提示（用法层达 3,115 条 / 2,852 词）；junior_core 义项覆盖 52.44%、短语覆盖 60.28%、缺口词降至 1,070（三层完整 730 词，40.56%），senior_basic/senior_core 义项覆盖提升至 38.90%/34.40%、短语覆盖提升至 43.53%/38.60%、用法覆盖提升至 85.83%/78.23%；全内容层来源/审校台账扩至 23,378 条（15,753 核心 + 3,115 用法 + 4,419 义项短语 + 91 短文）；教师产品包升级为初中 junior_core 与高中 senior_core 双学段 40 词演示评审（各 7 文件 + manifest + ZIP，含 A4 自包含可打印讲义），并新增 AI 模拟教师/学生端到端走查；全部新增内容为原创/AI 辅助并经规则校验，仍标 synthetic=true / human_review=false；真实学生数据、真人教师双评、伦理审批、软著/商标/律师意见/DOI 仍未完成，不宣称绝对零法律风险。
 v1.76 从“数量覆盖”转向“学段真实性 + 外证优先 + 证据分级”：面向真实初/高中学段（G4/G5）40 个高频教学实词新增 49 条原创义项与 68 条原创短语（义项/短语层达 4,535 条：1,921 义项 + 2,614 短语），新增 30 条 G4/G5 原创用法（用法层达 3,145 条 / 2,852 词）；新增教学有效目标口径（功能词/屈折词形不强制义项短语）、G1–G7 原始学段带深度画像、G4/G5 学段缺口队列、证据分级 evidence_level 与生成溯源清单、学习者画像与测评蓝图；全量模拟审校扩展至 800 条（20% 双评），仍全部标记 synthetic=true / human_review=false，无真实学生数据，不宣称绝对零法律风险。
+v1.77 面向“科学分级 + 真实学段 + 可审计外证”收口：新增三层教学目标（depth/usage/recognition）与期望深度/充分度、6 词可审计词性覆盖层、11 档与 G1–G7 深度画像、优先缺口队列（depth 33,938 / usage 1,180）、多维内容 lint（blockers=0）、91 篇短文可解码性审计、23,524 行逐条复核状态与真人教师证据工具包（240 主评 + 24 锚题 + 40 对难度比较，0 条真人数据）；内容总量保持 15,753 / 3,145 / 4,535 / 91；全部 AI 辅助内容仍 synthetic=true / human_review=false，无真实学生数据，不宣称绝对零法律风险。
 """
 
-__version__ = "1.76.0"
+__version__ = "1.77.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -29,6 +30,8 @@ from .feedback import analyze_feedback, write_feedback_report
 from .exporters import EXPORT_SCHEMA, export_learning_pack, preset_word_list
 from .teacher_pack import TEACHER_PACK_SCHEMA, export_teacher_pack
 from .evidence import CURRENT_EVIDENCE_LEVEL, evidence_profile
+from .review_status import item_review_status, review_status_summary
+from .teaching_tiers_v177 import classify_teaching_tier, depth_adequacy, depth_demand  # noqa: E402
 from .review import (
     DIAGNOSIS_SCHEMA,
     PLAN_SCHEMA,

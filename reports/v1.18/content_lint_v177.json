@@ -1,0 +1,284 @@
+{
+  "version": "1.77.0",
+  "kind": "multidimensional_content_lint_heuristic",
+  "synthetic": true,
+  "human_review": false,
+  "passed": true,
+  "layers": {
+    "core": {
+      "rows": 15753,
+      "empty_zh": 0,
+      "duplicate_example": 0,
+      "duplicate_zh_strict": 0,
+      "zh_no_cjk": 0,
+      "zh_length_suspect": 0,
+      "zh_latin_heavy": 2
+    },
+    "usage": {
+      "rows": 3145,
+      "empty_zh": 0,
+      "duplicate_example": 0,
+      "duplicate_zh_strict": 0,
+      "zh_no_cjk": 0,
+      "zh_length_suspect": 0,
+      "zh_latin_heavy": 0
+    },
+    "sense": {
+      "rows": 1921,
+      "empty_zh": 0,
+      "duplicate_example": 0,
+      "duplicate_zh_strict": 0,
+      "zh_no_cjk": 0,
+      "zh_length_suspect": 0,
+      "zh_latin_heavy": 0
+    },
+    "phrase": {
+      "rows": 2614,
+      "empty_zh": 0,
+      "duplicate_example": 0,
+      "duplicate_zh_strict": 0,
+      "zh_no_cjk": 0,
+      "zh_length_suspect": 0,
+      "zh_latin_heavy": 0
+    }
+  },
+  "phrase_verbatim_missing": 522,
+  "sentence_length_by_band": {
+    "G1": {
+      "max": 13,
+      "over30": 0,
+      "n": 1037
+    },
+    "G2": {
+      "max": 13,
+      "over30": 0,
+      "n": 1437
+    },
+    "G3": {
+      "max": 14,
+      "over30": 0,
+      "n": 3426
+    },
+    "G4": {
+      "max": 14,
+      "over30": 0,
+      "n": 2902
+    },
+    "G5": {
+      "max": 15,
+      "over30": 0,
+      "n": 3771
+    },
+    "G6": {
+      "max": 17,
+      "over30": 0,
+      "n": 5039
+    },
+    "G7": {
+      "max": 15,
+      "over30": 0,
+      "n": 5821
+    }
+  },
+  "template_top_openings": [
+    [
+      "the old",
+      487
+    ],
+    [
+      "the school",
+      215
+    ],
+    [
+      "the new",
+      201
+    ],
+    [
+      "the teacher",
+      180
+    ],
+    [
+      "the story",
+      167
+    ],
+    [
+      "the team",
+      158
+    ],
+    [
+      "do not",
+      155
+    ],
+    [
+      "the children",
+      154
+    ],
+    [
+      "a small",
+      152
+    ],
+    [
+      "the two",
+      147
+    ]
+  ],
+  "template_top10_share": 0.086,
+  "cross_layer_policy": {
+    "shared_examples": 88,
+    "same_headword_reinforcement": 44,
+    "related_form_reinforcement": 33,
+    "cross_headword_unrelated": 11,
+    "cross_headword_examples": [
+      {
+        "example": "My grandmother enjoys the quiet country life.",
+        "layers": [
+          "usage",
+          "sense"
+        ],
+        "words": [
+          "country",
+          "grandmother"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "She was born in a small town.",
+        "layers": [
+          "core",
+          "usage"
+        ],
+        "words": [
+          "born",
+          "was"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "Take an umbrella in case it rains.",
+        "layers": [
+          "core",
+          "usage"
+        ],
+        "words": [
+          "case",
+          "umbrella"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "The desert can stretch for miles beyond the town.",
+        "layers": [
+          "usage",
+          "sense"
+        ],
+        "words": [
+          "desert",
+          "stretch"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "The sun rises in the east.",
+        "layers": [
+          "core",
+          "usage"
+        ],
+        "words": [
+          "east",
+          "the"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "The teacher read a story about a clever fox.",
+        "layers": [
+          "usage",
+          "sense"
+        ],
+        "words": [
+          "fox",
+          "story"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "The valley has rich soil for growing vegetables.",
+        "layers": [
+          "usage",
+          "sense"
+        ],
+        "words": [
+          "rich",
+          "soil"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "Too much sugar can be bad for your teeth.",
+        "layers": [
+          "usage",
+          "phrase"
+        ],
+        "words": [
+          "be bad for",
+          "sugar"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "We clean the classroom every Friday.",
+        "layers": [
+          "usage",
+          "sense"
+        ],
+        "words": [
+          "clean",
+          "we"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      },
+      {
+        "example": "We had a picnic by the lake.",
+        "layers": [
+          "core",
+          "usage"
+        ],
+        "words": [
+          "lake",
+          "picnic"
+        ],
+        "same_headword": false,
+        "related_headword": false
+      }
+    ]
+  },
+  "overrides_count": 6,
+  "blockers": [],
+  "advisories": [
+    {
+      "layer": "core",
+      "zh_length_or_latin_suspect": 0,
+      "zh_latin_heavy": 2
+    },
+    {
+      "layer": "phrase",
+      "legacy_non_verbatim_or_inflected": 522,
+      "policy": "historical_advisory_only"
+    },
+    {
+      "layer": "cross_layer",
+      "cross_headword_unrelated": 11,
+      "policy": "advisory_not_blocker"
+    }
+  ],
+  "note": "启发式 lint 仅用于定位工程风险；零阻断不等于内容已获真人认可，也不构成效度证据。"
+}
