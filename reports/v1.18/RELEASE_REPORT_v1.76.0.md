@@ -9,7 +9,7 @@
 
 ## 1. 版本内容
 
-- **真实学段优先的原创扩层**：新增 `src/cijie/senses_phrases_v176_a.py`（G4 20 词）、`senses_phrases_v176_b.py`（G5 20 词）与聚合模块 `senses_phrases_v176.py`，共 40 个高频教学实词、**49 条义项 + 68 条短语 = 117 条**；义项/短语总量 **4,535 条（1,921 义项 + 2,614 短语；1,921 + 2,614）**，全部含唯一原创中文译文（`duplicate_zh=0`）；新增短语全部逐字出现在例句中，新增 117 条例句与既有非 v1.76 内容零重复。
+- **真实学段优先的原创扩层**：新增 `src/cijie/senses_phrases_v176_a.py`（G4 20 词）、`senses_phrases_v176_b.py`（G5 20 词）与聚合模块 `senses_phrases_v176.py`，共 40 个高频教学实词、**49 条义项 + 68 条短语 = 117 条**；义项/短语总量 **4,535 条（1,921 义项 + 2,614 短语）**，全部含唯一原创中文译文（`duplicate_zh=0`）；新增短语全部逐字出现在例句中，新增 117 条例句与既有非 v1.76 内容零重复。
 - **G4/G5 用法补强**：新增 `sources/v1.76/usage_new_a.txt` **30 条**原创用法；用法层总量 **3,145 条 / 2,852 词**，分学段 G1 251 / G2 414 / G3 1,057 / G4 415 / G5 481 / G6 390 / G7 137；高频前 2,000 / 3,000 / 5,000 覆盖 **95.95% / 83.47% / 55.08%**，例句与中文译文全覆盖。
 - **代表新词**：together、thinking、silence、knowledge、character、probably、anxious、somewhat、somehow、gently、president、anyway、closely、consider、explain、material、struggle、delicate；therefore、attention、direction、beginning、terrible、difficult、surprised、determined、difficulty、directly、interested、otherwise、possibly、patience、advantage、section、instance、anywhere、presence、satisfied 等。
 - **教学有效目标口径**：新增 `src/cijie/teaching_targets.py`，排除功能词（prep/pron/det/conj/aux/modal/art）、数词/感叹词、屈折词形/专名/缩写；不再把 he/was/two 等功能词列为“缺义项/缺短语”。`junior_core` 1,800 词中教学有效目标 **1,568 个**（排除 232），教学用法 **100.0%** / 教学义项 **60.52%** / 教学短语 **64.22%**；全词口径义项 53.94% / 短语 62.06% 对照保留。
@@ -59,6 +59,6 @@
 4. 软件著作权、作品登记、商标、时间戳/公证、真人律师意见、Zenodo DOI。
 5. 第三方 IPA 来源披露保持现状（CMUdict 14,609 / spelling variant 37 / Misaki 1,055 / manual 52），按用户决定暂不作为完全自有版权阻塞项。
 6. 下一轮内容建设按教学有效目标缺口队列推进：优先 `junior_core` 的 619 个缺义项/561 个缺短语词与 G4/G5 真实学段带（教学义项 8.11% / 4.93%），不以覆盖数字替代真实效度证据；G2/G3 均值倒挂、学习者起点画像与 CAT 参数均需真实数据检验。
-7. 历史跨层例句共享 89 句（各层内部唯一、非 v1.76 新增）未在 v1.76 全量改写；后续可在专项清理中按需处理，不影响本版新增 117 条零重复结论。
+7. 跨层共享例句 88 句（core∩usage 21、usage∩sense 33、usage∩phrase 34，无三重重叠；各层内部均唯一），历史共享句未在 v1.76 全量改写；后续可在专项清理中按需处理，不影响本版新增 117 条零重复结论。
 
 详见 `docs/UPGRADE_NOTES_v1.76.md`、`docs/GRADE_DEPTH_PROFILE_v1.76.md`、`docs/GRADE_GAP_QUEUES_v1.76.md`、`docs/PROJECT_HEALTH_v1.76.md`、`docs/LEARNER_PERSONAS_v1.76.md`、`docs/G2_G3_ORDER_AUDIT_v1.76.md`、`docs/MEASUREMENT_BLUEPRINT_v1.76.md`、`docs/PREREGISTRATION_PLAN_v1.76.md`、`docs/HUMAN_SPOT_CHECK_PLAN_v1.76.md`、`docs/GENERATION_PROVENANCE_v1.76.md`。
