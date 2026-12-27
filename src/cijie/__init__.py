@@ -22,7 +22,7 @@ v1.78 从“内容基础设施”迈出学习闭环第一步：新增小升初�
 v1.79 面向“质量收口 + 学习机制 2.0 + 6 周衔接营”：新增 58 条学习端双层深度补充条目（28 条义项 + 30 条短语，独立补充 TSV，不修改冻结主内容库），使小升初 300 词样板义项与短语双层完整达到 300/300；为每词新增拼写与中译英输出练习；新增透明掌握度状态（未接触/见过/能辨认/能拼写/已掌握）与错词加练选择；新增 6 周 42 天衔接营计划（36 个学习日覆盖全部 300 词，每第 7 天复盘且无新词，1/3/7/14 天间隔复习，本周前 8 词并入复盘）；新增 6 周衔接营打印包、内容质量 lint、v1.79 离线学习应用与审计冒烟；全部新增内容仍为 AI 辅助原创、synthetic=true / human_review=false，无真实学生数据，不宣称学习效果；仍无项目原创音频、律师意见、软著/商标/DOI。
 """
 
-__version__ = "1.79.0"
+__version__ = "1.80.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -76,6 +76,27 @@ from .learning_loop_v179 import (  # noqa: E402
     select_extra_review,
     supplement_stats,
     update_mastery,
+)
+from .learning_loop_v180 import (  # noqa: E402
+    APP_STATE_SCHEMA as APP_STATE_SCHEMA_V180,
+    ERROR_ADVICE,
+    ERROR_TYPE_LABELS,
+    FEEDBACK_SCHEMA,
+    MISTAKE_BOOK_SCHEMA,
+    SPELLING_DIAGNOSIS_SCHEMA,
+    USABILITY_ITEMS,
+    USABILITY_SCALE,
+    USABILITY_SURVEY_SCHEMA,
+    build_launch_pack_v180,
+    build_mistake_book,
+    check_translation_answer,
+    diagnose_spelling,
+    normalize_answer,
+    pack_stats_v180,
+    render_mistake_book_markdown,
+    spelling_error_stats,
+    summarize_usability,
+    target_word_forms,
 )
 from .review import (
     DIAGNOSIS_SCHEMA,
@@ -225,6 +246,25 @@ __all__ = [
     "select_extra_review",
     "build_camp_plan",
     "build_camp_summary",
+    "APP_STATE_SCHEMA_V180",
+    "FEEDBACK_SCHEMA",
+    "SPELLING_DIAGNOSIS_SCHEMA",
+    "MISTAKE_BOOK_SCHEMA",
+    "USABILITY_SURVEY_SCHEMA",
+    "ERROR_TYPE_LABELS",
+    "ERROR_ADVICE",
+    "USABILITY_ITEMS",
+    "USABILITY_SCALE",
+    "target_word_forms",
+    "normalize_answer",
+    "check_translation_answer",
+    "diagnose_spelling",
+    "spelling_error_stats",
+    "build_launch_pack_v180",
+    "pack_stats_v180",
+    "build_mistake_book",
+    "render_mistake_book_markdown",
+    "summarize_usability",
 ]
 
 

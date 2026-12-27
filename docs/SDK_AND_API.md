@@ -1,6 +1,8 @@
 # 词阶 CiJie SDK 与本地 API（v1.75）
 
-> **v1.79 更新（2026-12-27）**：版本 `1.79.0`；顶层新增 v1.79 命名 API（`build_launch_pack_v179` / `pack_stats_v179` / `build_depth_a_rows_v179` / `update_mastery` / `select_extra_review` / `build_camp_plan` / `build_camp_summary` / `supplement_stats` 等），顶层 v1.78 API 保持原语义；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.79.md`。
+> **v1.80 更新（2026-12-27）**：版本 `1.80.0`；顶层新增输出反馈与错词本 API（`build_launch_pack_v180` / `pack_stats_v180` / `diagnose_spelling` / `check_translation_answer` / `spelling_error_stats` / `build_mistake_book` / `render_mistake_book_markdown` / `summarize_usability` 等），学习应用状态 schema 升至 `cijie-learning-app-state-1.2`（兼容 1.1 / 1.0）；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.80.md`。
+
+> **v1.79 历史版本**：版本 `1.79.0`；顶层新增 v1.79 命名 API（`build_launch_pack_v179` / `pack_stats_v179` / `build_depth_a_rows_v179` / `update_mastery` / `select_extra_review` / `build_camp_plan` / `build_camp_summary` / `supplement_stats` 等），顶层 v1.78 API 保持原语义；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.79.md`。
 
 
 > **v1.78 更新（2026-12-27）**：版本 `1.78.0`；顶层 API 新增学习闭环模块 `learning_loop_v178`（`select_launch_words` / `build_launch_cards` / `build_diagnostic_items` / `score_diagnostic` / `build_launch_plan` / `build_launch_pack` / `build_learner_summary` 等）；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.78.md`。

@@ -1,4 +1,4 @@
-﻿word	pos	collocation	collocation_zh	l1_pitfall_zh	register	grade_band	example_original	example_zh
+word	pos	collocation	collocation_zh	l1_pitfall_zh	register	grade_band	example_original	example_zh
 make	verb	make a decision	做决定	不要说 do a decision，英语固定搭配是 make a decision	neutral	G5	We need to make a decision before noon.	我们得在中午之前作出决定。
 make	verb	make progress	取得进步	progress 不可数，不说 make a progress，也不与 do 搭配	neutral	G3	Daily practice helps you make progress.	每天练习有助于你取得进步。
 make	verb	make an effort	作出努力	表示“作出努力”用 make an effort，不说 take an effort	neutral	G3	Please make an effort to speak clearly.	请努力把话说清楚。
@@ -59,7 +59,7 @@ talk	verb	talk over	仔细讨论	代词作宾语必须放在 talk 和 over 之�
 talk	verb	talk into	说服某人做	结构为 talk sb into doing，不说 talk sb to do	formal	G2	He talked me into joining the debate.	他说服我参加了辩论。
 talk	verb	talk back to	顶嘴	“对某人顶嘴”用 talk back to sb，不说 talk back sb	formal	G2	Children should not talk back to their parents.	孩子们不应该和父母顶嘴。
 talk	verb	talk to oneself	自言自语	“自言自语”用 talk to oneself，不说 talk oneself	neutral	G2	He tends to talk to himself while thinking.	他思考时往往会自言自语。
-look	verb	look for	寻找	“寻找”用 look for，不说 look at for my cat	neutral	G1	We are looking for a quiet place to read.	我们正在找一个安静的地方读书。
+look	verb	look for	寻找	“寻找”用 look for，不说 look at for my cat	neutral	G1	I am looking for my blue pencil case.	我正在找我的蓝色铅笔盒。
 look	verb	look after	照顾	区分 look after“照顾”与 look for“寻找”	neutral	G1	Could you look after my cat?	你能帮我照看一下我的猫吗？
 look	verb	look forward to	期待	to 是介词，后接名词或 doing，不说 look forward to do	formal	G3	We look forward to hearing from you.	我们期待收到你的回信。
 look	verb	look up	查阅	代词作宾语放中间，不说 look up it	neutral	G1	You can look it up in a dictionary.	你可以在词典里查一查。
@@ -79,7 +79,7 @@ watch	verb	watch out	小心	单独使用表示“小心”；接宾语用 watch 
 watch	verb	watch over	照看；看守	照看某人用 watch over，不说 watch out the child	formal	G1	A nurse will watch over the sick child.	一名护士将照看那个生病的孩子。
 watch	verb	watch the time	注意时间	“注意时间”用 watch the time，不说 watch time	neutral	G3	We need to watch the time during the test.	考试时我们需要留意时间。
 watch	verb	watch one's step	小心脚下	“小心脚下”用 watch one's step，不说 watch step	formal	G3	Watch your step on the wet floor.	地板湿滑，请小心脚下。
-hear	verb	hear from	收到……来信	hear from 后接人，hear about 后接事情	neutral	G2	I hope to hear from you soon.	我希望能尽快收到你的消息。
+hear	verb	hear from	收到……来信	hear from 后接人，hear about 后接事情	neutral	G2	I often hear from my cousin in Beijing.	我经常收到北京表哥的消息。
 hear	verb	hear about	听说	听说某事用 hear about，不说 hear from the fire	neutral	G2	We were sorry to hear about the fire.	听到那场火灾的消息，我们很难过。
 hear	verb	hear of	听说……的存在	表示“听说过”多用 hear of，常见于否定和疑问	formal	G2	I have never heard of that small town.	我从未听说过那个小镇。
 hear	verb	hear someone do	听见某人做（全过程）	听见全过程用 hear sb do，正在发生用 hear sb doing	formal	G4	We heard the bell ring at noon.	我们听见中午时分钟响了。
@@ -111,7 +111,7 @@ spend	verb	spend time on	花时间在……上	接名词用 on，不说 spend ti
 spend	verb	spend money on	花钱买……	接名词用 on，不说 spend money in books	formal	G3	He spent all his pocket money on books.	他把零花钱都花在了书上。
 spend	verb	spend time with	与……共度时光	和某人一起用 with，不说 spend time to family	formal	G3	Weekends are for spending time with family.	周末是用来陪家人的。
 cost	verb	cost too much	太贵	cost 的主语是物；人作主语用 pay	formal	G3	That old bike may cost too much.	那辆旧自行车可能太贵了。
-pay	verb	pay for	为……付款	pay 后接商品时必须加 for，不说 pay the book	neutral	G2	You can pay for the tickets at the gate.	你可以在门口为这些票付款。
+pay	verb	pay for	为……付款	pay 后接商品时必须加 for，不说 pay the book	neutral	G2	Please pay for your books at the desk.	请在服务台为你的书付款。
 pay	verb	pay attention to	注意	attention 后介词用 to，不说 pay attention on	formal	G5	Please pay attention to the spelling.	请注意拼写。
 pay	verb	pay a visit to	拜访	visit 前要有 a，不说 pay visit to	formal	G2	We will pay a visit to the museum.	我们将去参观博物馆。
 win	verb	win a prize	获奖	win 后接奖项或比赛，不说 win a prize from game	neutral	G3	She won a prize in the writing contest.	她在写作比赛中获了奖。
@@ -139,7 +139,7 @@ arrive	verb	arrive in	到达（城市、国家）	到达城市或国家用 arriv
 open	verb	open the door	开门	“开灯”用 turn on the light，不说 open the light	neutral	G1	Please open the door for the visitors.	请为来客开门。
 open	verb	open a shop	开店	“开业”用 open a shop，不说 open a shop door	formal	G2	They plan to open a shop near the school.	他们计划在学校附近开一家店。
 close	verb	close the door	关门	“关灯”用 turn off the light，不说 close the light	neutral	G1	Remember to close the door softly.	记得轻轻把门关上。
-turn	verb	turn on	打开（电器）	电器“打开”用 turn on，不说 open the TV	neutral	G2	Turn on the radio if you like.	你愿意的话可以打开收音机。
+turn	verb	turn on	打开（电器）	电器“打开”用 turn on，不说 open the TV	neutral	G2	Please turn on the light before you go in.	进去之前请先把灯打开。
 turn	verb	turn off	关掉（电器）	电器“关掉”用 turn off，不说 close the light	neutral	G2	Please turn off the lights after class.	下课后请关灯。
 turn	verb	turn down	调低；拒绝	代词作宾语放中间，不说 turn down it	formal	G2	Please turn it down after ten.	十点以后请把声音关小。
 turn	verb	turn in	上交	代词作宾语放中间，不说 turn in it	formal	G2	You must turn in the form by Friday.	你必须在周五前交上表格。
@@ -563,7 +563,7 @@ city	noun	in the city	在城市里	city 前常加 the，表示所在城市	neutr
 understand	verb	understand + 宾语	理解某人/某事	understand 是及物动词，直接接宾语，不说 understand about	neutral	G2	I understand your worry about the exam.	我理解你对考试的担忧。
 become	verb	become + 形容词/名词	变得；成为	become 是系动词，后接形容词，不用 become + 副词	neutral	G3	The sky became dark before the rain.	下雨前天空变得阴沉起来。
 fine	adj	That's fine.	没关系；很好	fine 可表示“可以、没问题”，不表示“罚款”作此用法	neutral	G2	That's fine, we can meet at four.	没关系，我们可以四点见面。
-front	noun	in front of	在……前面	in front of 指在外部前面，in the front of 指内部前部	neutral	G3	A tall tree stands in front of the house.	房子前面立着一棵高树。
+front	noun	in front of	在……前面	in front of 指在外部前面，in the front of 指内部前部	neutral	G3	There is a small shop in front of our school.	我们学校前面有一家小商店。
 idea	noun	have no idea	不知道	have no idea 表示不知道，后接从句时用 that/where 等	neutral	G3	I have no idea where he went.	我不知道他去了哪里。
 number	noun	a number of	许多	a number of 后接可数名词复数，谓语用复数	neutral	G2	A number of students joined the club.	不少学生加入了那个社团。
 ought	modal	ought to do	应该做某事	ought 后接 to do，不用 ought do	neutral	G3	You ought to apologize to your friend.	你应当向你的朋友道歉。
@@ -827,7 +827,7 @@ cannot	modal	cannot + base verb	不能	cannot 合写，后接动词原形；can 
 dead	adj	be dead	死了	dead 是形容词表示状态，die 是动词，不说 He is died	neutral	G5	The old tree is dead.	那棵老树死了。
 fellow	noun	a fellow student	同学；同伴	fellow 作定语意为同伴的，作名词意为同伴或家伙	neutral	G3	He shared notes with a fellow student.	他和一位同学分享笔记。
 several	det	several + plural noun	几个	several 后接复数可数名词，谓语用复数	neutral	G6	Several books are missing from the shelf.	书架上有几本书不见了。
-beautiful	adj	beautiful + noun	美丽的	beautiful 修饰人或事物，比较级用 more beautiful	neutral	G5	The garden looks beautiful in spring.	春天里花园看上去很美。
+beautiful	adj	beautiful + noun	美丽的	beautiful 修饰人或事物，比较级用 more beautiful	neutral	G5	We saw a beautiful rainbow after the rain.	雨后我们看到了一道美丽的彩虹。
 blue	adj	blue + noun	蓝色的	blue 作形容词或名词，作名词指蓝色	neutral	G5	The sky is clear and blue.	天空晴朗湛蓝。
 death	noun	the death of	……的死	death 是名词，die 是动词，dead 是形容词	neutral	G5	The death of the old tree saddened the village.	那棵老树的枯死让村民们很伤心。
 everything	pron	everything + singular verb	一切	everything 作主语时谓语用单数，不说 everything are ready	neutral	G5	Everything is ready for the trip.	旅行的一切都准备好了。
@@ -836,7 +836,7 @@ strong	adj	strong + noun	强壮的	strong 的比较级是 stronger，不说 more
 brother	noun	my brother	我的兄弟	brother 可指哥哥或弟弟，英语不区分长幼	neutral	G1	My brother is taller than me.	我哥哥比我高。
 cut	verb	cut down	砍倒；削减	cut 的过去式仍是 cut，不写 cutted	neutral	G2	They cut down the old tree.	他们砍倒了那棵老树。
 else	adv	something else	别的；其他	else 放在不定代词或疑问词之后，不说 else something	neutral	G4	Do you need anything else?	你还需要别的什么吗？
-evening	noun	in the evening	在晚上	in the evening 泛指晚上，具体某天晚上用 on	neutral	G1	We take a walk in the evening.	我们在傍晚散步。
+evening	noun	in the evening	在晚上	in the evening 泛指晚上，具体某天晚上用 on	neutral	G1	My family watches the news in the evening.	我们全家人晚上一起看新闻。
 sun	noun	the sun	太阳	世界上独一无二的事物前加 the，不说 Sun rises	neutral	G1	The sun warms the garden in spring.	春天，太阳温暖着花园。
 whether	conj	whether or not	是否	whether 可接从句或 to do，介词后只能用 whether	neutral	G3	I wonder whether he will join us.	我想知道他是否会加入我们。
 wife	noun	his wife	他的妻子	wife 的复数是 wives，注意 f 变 v 加 es	neutral	G3	His wife teaches at a primary school.	他的妻子在一所小学教书。
@@ -874,7 +874,7 @@ past	prep	walk past	走过	past 作介词直接接宾语，不说 walk pass the 
 quickly	adv	quickly + verb	快速地	quickly 修饰动词，quick 是形容词	neutral	G4	She quickly found the right page.	她很快就找到了正确的那一页。
 guess	verb	guess what	猜猜看	guess 后接宾语从句或 what，口语中可单独使用	neutral	G3	Guess what happened at school today?	猜猜今天在学校发生了什么？
 arm	noun	arm in arm	臂挽臂	arm 可数，in one's arms 表示在某人怀里	neutral	G1	The two friends walked arm in arm.	两个朋友臂挽着臂走着。
-bright	adj	bright + noun	明亮的；聪明的	bright 可指光线亮，也可指人聪明	neutral	G5	The room is bright in the morning.	早晨房间里很明亮。
+bright	adj	bright + noun	明亮的；聪明的	bright 可指光线亮，也可指人聪明	neutral	G5	She drew a bright yellow sun on the card.	她在卡片上画了一个明亮的黄色太阳。
 certainly	adv	certainly + clause	当然；确实	certainly 多用于肯定回答，不用于否定猜测	neutral	G5	Certainly, I can help you with that.	当然，我可以帮你处理那件事。
 outside	prep	outside the door	在门外	outside 作介词直接接名词，美式可加 of	neutral	G3	Someone is waiting outside the door.	有人正在门外等候。
 slowly	adv	slowly + verb	缓慢地	slowly 修饰动词，slow 作形容词	neutral	G4	The old man walked slowly along the path.	那位老人沿着小路慢慢走着。

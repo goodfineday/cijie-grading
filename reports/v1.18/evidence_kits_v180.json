@@ -1,0 +1,39 @@
+{
+  "version": "1.80.0",
+  "kind": "pilot_evidence_kits_v180",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": 0,
+  "real_teacher_reviews": 0,
+  "usability_status": "awaiting_human_data",
+  "teacher_review_sample_size": 60,
+  "teacher_review_sheet": "reports/v1.18/teacher_review_sheet_v180.csv",
+  "pilot_template": "reports/v1.18/pilot_data_template_v180.csv",
+  "ai_simulated_review": {
+    "sample_size": 60,
+    "dimension_means": {
+      "meaning_accuracy": 5.0,
+      "example_naturalness": 4.82,
+      "translation_naturalness": 4.82,
+      "age_appropriateness": 5.0,
+      "level_fit": 5.0
+    },
+    "flagged_count": 11
+  },
+  "files": {
+    "PILOT_PROTOCOL": "docs/PILOT_PROTOCOL_v1.80.md",
+    "TEACHER_REVIEW_KIT": "docs/TEACHER_REVIEW_KIT_v1.80.md",
+    "ETHICS_CONSENT": "docs/ETHICS_CONSENT_v1.80.md",
+    "USABILITY_SURVEY": "docs/USABILITY_SURVEY_v1.80.md",
+    "AI_SIMULATED_REVIEW": "docs/AI_SIMULATED_REVIEW_v1.80.md"
+  },
+  "sha256": {
+    "docs/PILOT_PROTOCOL_v1.80.md": "e632f44aa793cb71e74ec9a28fd839d8b9914e81c8a9214987f4ab538d207be5",
+    "docs/TEACHER_REVIEW_KIT_v1.80.md": "1afdfcb19f4991dbbd7cd7d3b3a11f7d665af0e4eb6548eefdf582d54a467cfe",
+    "docs/ETHICS_CONSENT_v1.80.md": "c84c71207da1fe14b09feb7ef3f14e19a7509b7fcdfb9b49aee6a0a0146ef8b3",
+    "docs/USABILITY_SURVEY_v1.80.md": "098225de41ae36a0e4a8bb0f871314bd6408a5e2729cd8dc3fc5d987258e8f69",
+    "docs/AI_SIMULATED_REVIEW_v1.80.md": "98c2f24cc5d09608481484d8a0c79f81e8b42cb7319210178aad14689cb2a7f7",
+    "reports/v1.18/usability_survey_v180.json": "a3b497b24aa571c1500442776602a24475c78e92bb42bed90351e90fd00795ec"
+  },
+  "note": "工具包只提供模板、规则预审与空白记录；真实数据仍未采集，AI 预审不冒充真人教师。"
+}

@@ -35,12 +35,12 @@ def _rows(path: Path):
 
 class TestV168Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.79.0")
-        self.assertIn('version = "1.79.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.80.0")
+        self.assertIn('version = "1.80.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
         cit = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertIn("version: 1.79.0", cit)
+        self.assertIn("version: 1.80.0", cit)
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.79.0")
+        self.assertEqual(zen["version"], "1.80.0")
         self.assertEqual(zen["publication_date"], "2026-12-27")
 
     def test_usage_expansion(self):
@@ -243,9 +243,9 @@ class TestV168Reports(unittest.TestCase):
 
 class TestV168Contracts(unittest.TestCase):
     def test_dist_contract(self):
-        dist = ROOT / "dist_data" / "cijie-1.79.0"
-        manifest = _json("dist_data/cijie-1.79.0/manifest.json")
-        self.assertEqual(manifest["lexicon_version"], "1.79.0")
+        dist = ROOT / "dist_data" / "cijie-1.80.0"
+        manifest = _json("dist_data/cijie-1.80.0/manifest.json")
+        self.assertEqual(manifest["lexicon_version"], "1.80.0")
         counts = manifest["counts"]
         self.assertEqual(counts["lexicon"], 15753)
         self.assertEqual(counts["core_content"], 15753)
@@ -258,8 +258,8 @@ class TestV168Contracts(unittest.TestCase):
         np_ = (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, nd)
         self.assertEqual(nr, np_)
-        st = _json("dist_data/cijie-1.79.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.79.0")
+        st = _json("dist_data/cijie-1.80.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.80.0")
         self.assertEqual(st["totals"]["presets"], 11)
         self.assertEqual(st["totals"]["rows"], 31100)
         self.assertEqual(st["totals"]["with_core"], 31100)
@@ -296,10 +296,10 @@ class TestV168Contracts(unittest.TestCase):
         ):
             self.assertTrue((ROOT / rel).exists(), rel)
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        for tok in ("v1.79 当前版本", "3,145", "2,852", "91 篇", "4.9916", "18.185", "23,524", "没有真实学生数据"):
+        for tok in ("v1.80 当前版本", "3,145", "2,852", "91 篇", "4.9916", "18.185", "23,524", "没有真实学生数据"):
             self.assertIn(tok, readme)
         notice = (ROOT / "NOTICE").read_text(encoding="utf-8")
-        for tok in ("1.79.0", "3,145", "2,852", "4,535", "9,314", "91 篇"):
+        for tok in ("1.80.0", "3,145", "2,852", "4,535", "9,314", "91 篇"):
             self.assertIn(tok, notice)
         for rel in ("README.md", "NOTICE", "docs/UPGRADE_NOTES_v1.68.md"):
             text = (ROOT / rel).read_text(encoding="utf-8")

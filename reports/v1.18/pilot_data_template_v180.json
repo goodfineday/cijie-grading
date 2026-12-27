@@ -1,0 +1,19 @@
+{
+  "schema": "cijie-pilot-record-template-1.0",
+  "synthetic": true,
+  "real_human_data": false,
+  "note": "字段说明；不是真实记录。真实试点按此结构本地匿名采集，upload=false。",
+  "columns": {
+    "anonymous_id": "班级内匿名编号（如 C1-S07），不得包含姓名、学号、手机号、身份证号",
+    "grade_band": "实际年级（G1–G7）",
+    "day_index": "第几天（1–42）",
+    "date": "YYYY-MM-DD",
+    "word": "当日学习的英文词",
+    "item_type": "recognition / spell / translate",
+    "correct_0_1": "0 或 1；translate 以学生对照参考自评为准",
+    "error_type": "仅拼写：missing_letter / extra_letter / transposition / vowel_confusion / letter_substitution / multiple_errors；其余留空",
+    "translation_precheck": "仅中译英：exact / likely_ok / too_short / missing_target / partial / empty",
+    "duration_sec": "该题作答秒数（整数，可空）",
+    "notes_no_pii": "仅写教学观察，不写任何可识别个人的信息"
+  }
+}

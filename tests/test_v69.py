@@ -29,10 +29,10 @@ def _rows(path: Path):
 
 class TestV169Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.79.0")
-        self.assertIn('version = "1.79.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.79.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(_json(".zenodo.json")["version"], "1.79.0")
+        self.assertEqual(cijie.__version__, "1.80.0")
+        self.assertIn('version = "1.80.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.80.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(_json(".zenodo.json")["version"], "1.80.0")
         self.assertEqual(cijie.CGF_VERSION if hasattr(cijie, "CGF_VERSION") else "CGF-1.4", "CGF-1.4")
 
     def test_usage_expansion(self):
@@ -220,21 +220,21 @@ class TestV169Reports(unittest.TestCase):
         self.assertEqual(rs["data_assets"]["usage_rows"], 2645)
 
     def test_dist_contract_and_stage_packs(self):
-        m = _json("dist_data/cijie-1.79.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.79.0")
+        m = _json("dist_data/cijie-1.80.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.80.0")
         self.assertEqual(m["counts"]["usage_notes"], 3145)
         self.assertEqual(m["counts"]["word_topics"], 9314)
         self.assertEqual(m["counts"]["senses_phrases"], 4535)
         self.assertEqual(m["counts"]["core_content"], 15753)
-        st = _json("dist_data/cijie-1.79.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.79.0")
+        st = _json("dist_data/cijie-1.80.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.80.0")
         self.assertEqual(st["totals"], {"presets": 11, "rows": 31100, "with_core": 31100,
                                         "with_sense": 11082, "with_phrase": 12794, "with_usage": 23128})
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
-        self.assertEqual(nr, (ROOT / "dist_data" / "cijie-1.79.0" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
+        self.assertEqual(nr, (ROOT / "dist_data" / "cijie-1.80.0" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        self.assertIn("v1.79.0", nt)
+        self.assertIn("v1.80.0", nt)
         self.assertIn("23,524", nt)
         self.assertIn("3,145", nt)
         self.assertIn("9,314", nt)

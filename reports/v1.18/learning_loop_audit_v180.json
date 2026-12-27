@@ -1,0 +1,222 @@
+{
+  "version": "1.80.0",
+  "kind": "learning_loop_offline_audit_v180",
+  "synthetic": true,
+  "human_review": false,
+  "passed": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "pack_counts",
+      "ok": true,
+      "detail": "cards=300 diag=12 passages=6"
+    },
+    {
+      "name": "unique_words",
+      "ok": true,
+      "detail": "unique card words"
+    },
+    {
+      "name": "pos_balance",
+      "ok": true,
+      "detail": "{'adj': 70, 'noun': 140, 'verb': 90}"
+    },
+    {
+      "name": "core_fields_100pct",
+      "ok": true,
+      "detail": "every card has zh/ex/ex_zh/ipa/usage"
+    },
+    {
+      "name": "depth_basic_100pct",
+      "ok": true,
+      "detail": "every card has >=1 sense/phrase and both quizzes"
+    },
+    {
+      "name": "depth_both_300_of_300",
+      "ok": true,
+      "detail": "both=300 pct=100.0"
+    },
+    {
+      "name": "supplement_58_layers",
+      "ok": true,
+      "detail": "supplemented=58 supp={'total': 58, 'sense_entries': 28, 'phrase_entries': 30, 'sense_words': 28, 'phrase_words': 30, 'overlap_words': 0, 'origin': 'cijie_original_ai_assisted_v1.79', 'synthetic': True, 'human_review': False}"
+    },
+    {
+      "name": "supplement_origin_labeled",
+      "ok": true,
+      "detail": "labeled_supplement_items=58 origin=cijie_original_ai_assisted_v1.79"
+    },
+    {
+      "name": "production_300_spell_and_zh",
+      "ok": true,
+      "detail": "spell=300 zh=300"
+    },
+    {
+      "name": "same_word_cross_layer_example_reuse_zero",
+      "ok": true,
+      "detail": "groups=0 sample=[]"
+    },
+    {
+      "name": "quiz_options_valid",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "diagnostic_valid",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "diagnostic_balanced",
+      "ok": true,
+      "detail": "['G2', 'G3', 'G4']"
+    },
+    {
+      "name": "passages_decodable",
+      "ok": true,
+      "detail": "n=6 bands=['G3', 'G4']"
+    },
+    {
+      "name": "camp_plan_6weeks_42days",
+      "ok": true,
+      "detail": "weeks=6 days=42 introduced=300"
+    },
+    {
+      "name": "camp_checkpoints_no_new_words",
+      "ok": true,
+      "detail": "checkpoint days 7/14/21/28/35/42, 0 new words, 36 study days"
+    },
+    {
+      "name": "camp_balanced_8_or_9_new",
+      "ok": true,
+      "detail": "9-new=12 8-new=24"
+    },
+    {
+      "name": "spelling_diagnosis_engine_rules",
+      "ok": true,
+      "detail": "cases=8"
+    },
+    {
+      "name": "translation_precheck_engine_rules",
+      "ok": true,
+      "detail": "{'exact': 'exact', 'likely_ok': 'likely_ok', 'too_short': 'too_short', 'missing_target': 'missing_target', 'partial': 'partial', 'empty': 'empty'}"
+    },
+    {
+      "name": "pack_v180_contract",
+      "ok": true,
+      "detail": "version=1.80.0 schema=cijie-learning-app-state-1.2 fb=cijie-output-feedback-1.0"
+    },
+    {
+      "name": "html_exists_and_size",
+      "ok": true,
+      "detail": "bytes=702902"
+    },
+    {
+      "name": "html_offline_no_external_urls",
+      "ok": true,
+      "detail": "urls=[] placeholder=False"
+    },
+    {
+      "name": "html_no_external_resources",
+      "ok": true,
+      "detail": "refs=[]"
+    },
+    {
+      "name": "html_template_version_filled",
+      "ok": true,
+      "detail": "version token filled"
+    },
+    {
+      "name": "html_has_honesty_markers",
+      "ok": true,
+      "detail": "honesty markers present"
+    },
+    {
+      "name": "html_has_v180_features",
+      "ok": true,
+      "detail": "v1.80 feature markers present"
+    },
+    {
+      "name": "html_print_entry_kept",
+      "ok": true,
+      "detail": "print entry kept"
+    },
+    {
+      "name": "embedded_json_matches",
+      "ok": true,
+      "detail": "HTML embedded JSON matches v1.80 build pack"
+    },
+    {
+      "name": "javascript_syntax_node_check",
+      "ok": true,
+      "detail": "node --check ok"
+    },
+    {
+      "name": "audio_script_only_no_bundled_audio",
+      "ok": true,
+      "detail": "audio_script_rows=300 bundled_mp3=0"
+    }
+  ],
+  "html_bytes": 702902,
+  "html_sha256": "c13ebdc4e0787563ed4480c0479cd79e0a047c1acc1653937ab518efdf21dbd5",
+  "same_word_cross_layer_example_reuse_groups": 0,
+  "spelling_diagnosis_cases": 8,
+  "translation_precheck_verdicts": {
+    "exact": "exact",
+    "likely_ok": "likely_ok",
+    "too_short": "too_short",
+    "missing_target": "missing_target",
+    "partial": "partial",
+    "empty": "empty"
+  },
+  "stats": {
+    "card_count": 300,
+    "diagnostic_count": 12,
+    "passage_count": 6,
+    "by_band": {
+      "G1": 115,
+      "G2": 80,
+      "G3": 101,
+      "G4": 4
+    },
+    "by_pos": {
+      "adj": 70,
+      "noun": 140,
+      "verb": 90
+    },
+    "with_sense": 300,
+    "with_phrase": 300,
+    "with_usage": 300,
+    "with_cloze_quiz": 300,
+    "depth_basic_complete": 300,
+    "depth_basic_complete_pct": 100.0,
+    "depth_both_complete": 300,
+    "depth_both_complete_pct": 100.0,
+    "synthetic": true,
+    "human_review": false,
+    "schema": "cijie-depth-a-v179",
+    "version": "1.80.0",
+    "with_production_spell": 300,
+    "with_production_zh": 300,
+    "with_both_depths_complete": 300,
+    "supplemented_cards": 58,
+    "supplement": {
+      "total": 58,
+      "sense_entries": 28,
+      "phrase_entries": 30,
+      "sense_words": 28,
+      "phrase_words": 30,
+      "overlap_words": 0,
+      "origin": "cijie_original_ai_assisted_v1.79",
+      "synthetic": true,
+      "human_review": false
+    }
+  },
+  "camp": {
+    "weeks": 6,
+    "days": 42,
+    "introduced_total": 300,
+    "review_events_total": 1088
+  },
+  "note": "审计覆盖数据契约、双层深度 300/300、输出题答案一致、6 周 42 天计划、拼写诊断/中译英预检规则、8 组同词跨层例句复用清零、离线无外链与 JS 语法；不代表真人教学效度验证。"
+}

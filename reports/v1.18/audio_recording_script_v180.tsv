@@ -1,0 +1,301 @@
+seq	word	ipa	pos	grade_band	example_original	example_zh	suggested_audio_filename	rights_status
+1	man	mæn	noun	G3	An old man fed the pigeons in the square.	一位老人在广场上喂鸽子。	001_man.mp3	pending_original_recording_or_buyout_tts_license
+2	home	hoʊm	noun	G1	After the trip, home felt warm and safe.	旅行回来后，家让人觉得温暖又安心。	002_home.mp3	pending_original_recording_or_buyout_tts_license
+3	head	hɛd	noun	G1	She nodded her head and smiled.	她点了点头，笑了。	003_head.mp3	pending_original_recording_or_buyout_tts_license
+4	face	feɪs	noun	G1	A wide smile spread across her face.	她脸上绽开了灿烂的笑容。	004_face.mp3	pending_original_recording_or_buyout_tts_license
+5	set	sɛt	noun	G2	He bought a set of colored pencils for art class.	他为美术课买了一套彩色铅笔。	005_set.mp3	pending_original_recording_or_buyout_tts_license
+6	hand	hænd	noun	G1	Raise your hand if you know the answer.	如果你知道答案，请举手。	006_hand.mp3	pending_original_recording_or_buyout_tts_license
+7	room	rum	noun	G1	There is enough room for one more chair.	还有足够的空间再放一把椅子。	007_room.mp3	pending_original_recording_or_buyout_tts_license
+8	child	ʧaɪld	noun	G1	Every child in the group chose a song to sing.	小组里的每个孩子都选了一首歌来唱。	008_child.mp3	pending_original_recording_or_buyout_tts_license
+9	side	saɪd	noun	G2	The shop is on the other side of the street.	商店在街道的另一边。	009_side.mp3	pending_original_recording_or_buyout_tts_license
+10	house	haʊs	noun	G1	A white house stands beside the river.	河边有一座白色的房子。	010_house.mp3	pending_original_recording_or_buyout_tts_license
+11	air	ɛr	noun	G2	Fresh air filled the room when we opened the window.	我们打开窗户后，新鲜空气充满了房间。	011_air.mp3	pending_original_recording_or_buyout_tts_license
+12	place	pleɪs	noun	G2	This is a good place for a picnic.	这是个野餐的好地方。	012_place.mp3	pending_original_recording_or_buyout_tts_license
+13	night	naɪt	noun	G1	The moon looked bright last night.	昨晚月亮看起来很明亮。	013_night.mp3	pending_original_recording_or_buyout_tts_license
+14	bed	bɛd	noun	G1	The cat curled up at the foot of the bed.	猫蜷缩在床脚。	014_bed.mp3	pending_original_recording_or_buyout_tts_license
+15	sea	si	noun	G1	We watched the sea from the hill.	我们从山上望着大海。	015_sea.mp3	pending_original_recording_or_buyout_tts_license
+16	son	sʌn	noun	G1	Their son plays the trumpet in the school band.	他们的儿子在学校乐队里吹小号。	016_son.mp3	pending_original_recording_or_buyout_tts_license
+17	name	neɪm	noun	G2	Write your name at the top of the page.	把名字写在页面顶端。	017_name.mp3	pending_original_recording_or_buyout_tts_license
+18	girl	gɜrl	noun	G1	A girl in a yellow hat waved at the bus.	一个戴黄帽子的小女孩向公交车挥手。	018_girl.mp3	pending_original_recording_or_buyout_tts_license
+19	sun	sʌn	noun	G1	The sun came out after the rain.	雨停后太阳出来了。	019_sun.mp3	pending_original_recording_or_buyout_tts_license
+20	water	ˈwɔtər	noun	G1	Please bring a bottle of water to the park.	请带一瓶水去公园。	020_water.mp3	pending_original_recording_or_buyout_tts_license
+21	fire	ˈfaɪər	noun	G2	We sat around the fire and sang songs.	我们围坐在火堆旁唱歌。	021_fire.mp3	pending_original_recording_or_buyout_tts_license
+22	dog	dɔg	noun	G1	Our dog waits by the garden gate.	我们的狗在花园门口等着。	022_dog.mp3	pending_original_recording_or_buyout_tts_license
+23	year	jɪr	noun	G1	This year we planted three young trees.	今年我们种了三棵小树。	023_year.mp3	pending_original_recording_or_buyout_tts_license
+24	top	tɑp	noun	G2	A flag flies at the top of the hill.	山顶上飘扬着一面旗帜。	024_top.mp3	pending_original_recording_or_buyout_tts_license
+25	heart	hɑrt	noun	G1	Her heart beat fast before the race.	比赛前，她的心跳得很快。	025_heart.mp3	pending_original_recording_or_buyout_tts_license
+26	book	bʊk	noun	G1	This book has a map of the stars.	这本书里有一张星空图。	026_book.mp3	pending_original_recording_or_buyout_tts_license
+27	town	taʊn	noun	G2	The town has a library, a market, and a small cinema.	这个小镇有图书馆、集市和一家小电影院。	027_town.mp3	pending_original_recording_or_buyout_tts_license
+28	eye	aɪ	noun	G1	Keep an eye on the soup for a minute.	帮我照看一会儿汤。	028_eye.mp3	pending_original_recording_or_buyout_tts_license
+29	hour	ˈaʊər	noun	G2	The train leaves in half an hour.	火车半小时后出发。	029_hour.mp3	pending_original_recording_or_buyout_tts_license
+30	light	laɪt	noun	G1	Please turn off the light when you leave.	离开时请关灯。	030_light.mp3	pending_original_recording_or_buyout_tts_license
+31	world	wɜrld	noun	G2	Children around the world love to fly kites.	全世界的孩子都喜欢放风筝。	031_world.mp3	pending_original_recording_or_buyout_tts_license
+32	tree	tri	noun	G1	A tall tree shades the bench.	一棵高树立在长椅旁，投下阴凉。	032_tree.mp3	pending_original_recording_or_buyout_tts_license
+33	mother	ˈmʌðər	noun	G1	My mother grows herbs by the kitchen door.	妈妈在厨房门旁种香草。	033_mother.mp3	pending_original_recording_or_buyout_tts_license
+34	do	du	verb	G1	Please do your homework before dinner.	请晚饭前做完作业。	034_do.mp3	pending_original_recording_or_buyout_tts_license
+35	sort	sɔrt	noun	G2	What sort of music do you like?	你喜欢哪种音乐？	035_sort.mp3	pending_original_recording_or_buyout_tts_license
+36	boat	boʊt	noun	G1	A wooden boat rested on the lake.	一条木船停在湖面上。	036_boat.mp3	pending_original_recording_or_buyout_tts_license
+37	old	oʊld	adj	G1	An old clock hangs in the hall.	大厅里挂着一只旧钟。	037_old.mp3	pending_original_recording_or_buyout_tts_license
+38	hair	hɛr	noun	G1	His hair was still wet from the rain.	他的头发还被雨淋得湿漉漉的。	038_hair.mp3	pending_original_recording_or_buyout_tts_license
+39	road	roʊd	noun	G2	The road leads to a small farm.	这条路通向一个小农场。	039_road.mp3	pending_original_recording_or_buyout_tts_license
+40	arm	ɑrm	noun	G1	He carried the box under his right arm.	他把盒子夹在右胳膊下面。	040_arm.mp3	pending_original_recording_or_buyout_tts_license
+41	woman	ˈwʊmən	noun	G2	A woman in a green coat opened the door.	一位穿绿色外套的女士开了门。	041_woman.mp3	pending_original_recording_or_buyout_tts_license
+42	line	laɪn	noun	G2	Draw a straight line under the date.	在日期下面画一条直线。	042_line.mp3	pending_original_recording_or_buyout_tts_license
+43	food	fud	noun	G2	We packed enough food for the whole afternoon.	我们带了足够的食物，够吃一整个下午。	043_food.mp3	pending_original_recording_or_buyout_tts_license
+44	father	ˈfɑðər	noun	G1	My father fixes my bike on Sundays.	爸爸每周日帮我修自行车。	044_father.mp3	pending_original_recording_or_buyout_tts_license
+45	bear	bɛr	noun	G1	A brown bear walked along the far riverbank.	一只棕熊沿着远处的河岸走去。	045_bear.mp3	pending_original_recording_or_buyout_tts_license
+46	wind	waɪnd	noun	G1	A warm wind came through the open window.	一阵暖风从敞开的窗户吹了进来。	046_wind.mp3	pending_original_recording_or_buyout_tts_license
+47	game	geɪm	noun	G1	We made a word game for the whole class.	我们为全班设计了一个单词游戏。	047_game.mp3	pending_original_recording_or_buyout_tts_license
+48	camp	kæmp	noun	G2	Our camp sits beside a quiet stream.	我们的营地在小溪边，很安静。	048_camp.mp3	pending_original_recording_or_buyout_tts_license
+49	foot	fʊt	noun	G1	He hurt his foot while playing football.	他踢足球时伤了脚。	049_foot.mp3	pending_original_recording_or_buyout_tts_license
+50	good	gʊd	adj	G1	That is a good idea for the class project.	对班级项目来说，这是个好主意。	050_good.mp3	pending_original_recording_or_buyout_tts_license
+51	own	oʊn	adj	G3	She drew the picture on her own.	她独自一人画了这幅画。	051_own.mp3	pending_original_recording_or_buyout_tts_license
+52	school	skul	noun	G1	Our school has a small garden behind it.	我们学校后面有一个小花园。	052_school.mp3	pending_original_recording_or_buyout_tts_license
+53	sight	saɪt	noun	G3	The sight of the sea made us smile.	看到大海让我们露出了笑容。	053_sight.mp3	pending_original_recording_or_buyout_tts_license
+54	wood	wʊd	noun	G2	The table is made of smooth wood.	这张桌子是用光滑的木头做的。	054_wood.mp3	pending_original_recording_or_buyout_tts_license
+55	river	ˈrɪvər	noun	G1	A small boat moved down the river.	一条小船顺流而下。	055_river.mp3	pending_original_recording_or_buyout_tts_license
+56	long	lɔŋ	adj	G1	The bridge is long and narrow.	这座桥又长又窄。	056_long.mp3	pending_original_recording_or_buyout_tts_license
+57	new	nu	adj	G1	My new shoes are comfortable.	我的新鞋很舒服。	057_new.mp3	pending_original_recording_or_buyout_tts_license
+58	table	ˈteɪbəl	noun	G1	The map is spread out on the table.	地图摊开在桌子上。	058_table.mp3	pending_original_recording_or_buyout_tts_license
+59	sound	saʊnd	noun	G3	A soft sound came from the box.	盒子里传出一个轻轻的声音。	059_sound.mp3	pending_original_recording_or_buyout_tts_license
+60	week	wik	noun	G1	We have art class twice a week.	我们每周上两次美术课。	060_week.mp3	pending_original_recording_or_buyout_tts_license
+61	ship	ʃɪp	noun	G2	The ship carried tea and spices across the sea.	这艘船载着茶叶和香料漂洋过海。	061_ship.mp3	pending_original_recording_or_buyout_tts_license
+62	go	goʊ	verb	G1	We go to the park after school on Fridays.	我们每周五放学后去公园。	062_go.mp3	pending_original_recording_or_buyout_tts_license
+63	horse	hɔrs	noun	G1	A brown horse trotted along the fence.	一匹棕马沿着篱笆小跑。	063_horse.mp3	pending_original_recording_or_buyout_tts_license
+64	gold	goʊld	noun	G2	The ring is made of gold, not brass.	这枚戒指是金子做的，不是黄铜。	064_gold.mp3	pending_original_recording_or_buyout_tts_license
+65	moment	ˈmoʊmənt	noun	G3	Please wait a moment.	请稍等一会儿。	065_moment.mp3	pending_original_recording_or_buyout_tts_license
+66	ground	graʊnd	noun	G2	The ground was wet after the night rain.	夜雨过后，地面湿漉漉的。	066_ground.mp3	pending_original_recording_or_buyout_tts_license
+67	bird	bɜrd	noun	G1	A small bird sings on the windowsill.	一只小鸟在窗台上唱歌。	067_bird.mp3	pending_original_recording_or_buyout_tts_license
+68	aunt	ænt	noun	G1	My aunt brings us fresh bread.	姑姑给我们带来了新鲜的面包。	068_aunt.mp3	pending_original_recording_or_buyout_tts_license
+69	friend	frɛnd	noun	G1	A good friend listens before giving advice.	好朋友会先倾听，再给出建议。	069_friend.mp3	pending_original_recording_or_buyout_tts_license
+70	earth	ɜrθ	noun	G2	The earth is home to millions of living things.	地球是数百万生物的家园。	070_earth.mp3	pending_original_recording_or_buyout_tts_license
+71	far	fɑr	adj	G2	The station is not far from our house.	车站离我们家不远。	071_far.mp3	pending_original_recording_or_buyout_tts_license
+72	see	si	verb	G1	We can see the lighthouse from our window.	从我们的窗户能看到灯塔。	072_see.mp3	pending_original_recording_or_buyout_tts_license
+73	uncle	ˈʌŋkəl	noun	G1	My uncle fixes bikes on Sundays.	我叔叔每周日修自行车。	073_uncle.mp3	pending_original_recording_or_buyout_tts_license
+74	mouth	maʊθ	noun	G1	He opened his mouth to speak.	他张开嘴说话。	074_mouth.mp3	pending_original_recording_or_buyout_tts_license
+75	great	greɪt	adj	G3	We had a great view from the top of the hill.	我们从山顶看到了美丽的景色。	075_great.mp3	pending_original_recording_or_buyout_tts_license
+76	nature	ˈneɪʧər	noun	G3	We learned to observe nature without disturbing it.	我们学会了观察大自然而不打扰它。	076_nature.mp3	pending_original_recording_or_buyout_tts_license
+77	human	ˈhjumən	noun	G3	Every human needs clean water and safe shelter.	每个人都需要干净的水和安全的住处。	077_human.mp3	pending_original_recording_or_buyout_tts_license
+78	like	laɪk	verb	G1	I like to draw boats, but my brother draws trains.	我喜欢画船，但我弟弟喜欢画火车。	078_like.mp3	pending_original_recording_or_buyout_tts_license
+79	same	seɪm	adj	G3	We chose the same color for our kites.	我们为风筝选了同样的颜色。	079_same.mp3	pending_original_recording_or_buyout_tts_license
+80	stone	stoʊn	noun	G2	A flat stone made a good stepping spot.	一块扁平的石头正好可以落脚。	080_stone.mp3	pending_original_recording_or_buyout_tts_license
+81	last	læst	adj	G3	We saved the last piece of cake for Grandpa.	我们把最后一块蛋糕留给了爷爷。	081_last.mp3	pending_original_recording_or_buyout_tts_license
+82	big	bɪg	adj	G1	A big cloud moved over the hill.	一大片云飘过了小山。	082_big.mp3	pending_original_recording_or_buyout_tts_license
+83	paper	ˈpeɪpər	noun	G2	Use a sheet of paper to fold a paper boat.	用一张纸折一只纸船。	083_paper.mp3	pending_original_recording_or_buyout_tts_license
+84	young	jʌŋ	adj	G1	A young calf slept beside its mother.	一头小牛犊睡在妈妈身旁。	084_young.mp3	pending_original_recording_or_buyout_tts_license
+85	get	gɛt	verb	G1	I need to get my coat from the car.	我需要去车里拿外套。	085_get.mp3	pending_original_recording_or_buyout_tts_license
+86	say	seɪ	verb	G1	Please say your name clearly for the recording.	请对着录音清楚地说出你的名字。	086_say.mp3	pending_original_recording_or_buyout_tts_license
+87	red	rɛd	adj	G1	She wore a red scarf in winter.	冬天她围了一条红围巾。	087_red.mp3	pending_original_recording_or_buyout_tts_license
+88	come	kʌm	verb	G1	Come to the garden gate after the bell rings.	铃声响后到花园门口来。	088_come.mp3	pending_original_recording_or_buyout_tts_license
+89	right	raɪt	adj	G2	Raise your right hand if you know the answer.	如果你知道答案，请举右手。	089_right.mp3	pending_original_recording_or_buyout_tts_license
+90	window	ˈwɪndoʊ	noun	G1	Open the window for fresh air.	打开窗户透透新鲜空气。	090_window.mp3	pending_original_recording_or_buyout_tts_license
+91	street	strit	noun	G2	Our street is full of birds in the early morning.	清晨，我们这条街上到处都是鸟。	091_street.mp3	pending_original_recording_or_buyout_tts_license
+92	person	ˈpɜrsən	noun	G3	A kind person helped us carry the groceries.	一位好心人帮我们提了杂货。	092_person.mp3	pending_original_recording_or_buyout_tts_license
+93	know	noʊ	verb	G1	Do you know the way to the station?	你知道去车站的路吗？	093_know.mp3	pending_original_recording_or_buyout_tts_license
+94	way	weɪ	noun	G3	Can you show me the way to the station?	你能告诉我去车站的路吗？	094_way.mp3	pending_original_recording_or_buyout_tts_license
+95	day	deɪ	noun	G1	It was a clear day with a light breeze.	那天天气晴朗，微风轻拂。	095_day.mp3	pending_original_recording_or_buyout_tts_license
+96	minute	ˈmɪnət	noun	G2	Please wait one minute while I find the key.	请等一分钟，我找一下钥匙。	096_minute.mp3	pending_original_recording_or_buyout_tts_license
+97	sure	ʃʊr	adj	G3	Are you sure this is the right road?	你确定这条路对吗？	097_sure.mp3	pending_original_recording_or_buyout_tts_license
+98	let	lɛt	verb	G3	Let the paint dry before you add another color.	等颜料干了再涂另一种颜色。	098_let.mp3	pending_original_recording_or_buyout_tts_license
+99	boy	bɔɪ	noun	G1	The boy carries a blue bag.	那个男孩背着一个蓝色的包。	099_boy.mp3	pending_original_recording_or_buyout_tts_license
+100	make	meɪk	verb	G1	We make fresh juice every Sunday.	我们每周日都榨新鲜果汁。	100_make.mp3	pending_original_recording_or_buyout_tts_license
+101	full	fʊl	adj	G3	The jar is full of colorful buttons.	罐子里装满了五颜六色的纽扣。	101_full.mp3	pending_original_recording_or_buyout_tts_license
+102	put	pʊt	verb	G1	Put the clean cups back on the shelf.	把干净的杯子放回架子上。	102_put.mp3	pending_original_recording_or_buyout_tts_license
+103	white	waɪt	adj	G1	The white board is clean now.	白板现在擦干净了。	103_white.mp3	pending_original_recording_or_buyout_tts_license
+104	bad	bæd	adj	G1	The weather turned bad before noon.	中午前天气变坏了。	104_bad.mp3	pending_original_recording_or_buyout_tts_license
+105	garden	ˈgɑrdən	noun	G2	We plant flowers in the garden.	我们在花园里种花。	105_garden.mp3	pending_original_recording_or_buyout_tts_license
+106	sister	ˈsɪstər	noun	G1	My sister paints bright flowers on old boxes.	姐姐在旧纸箱上画鲜艳的花朵。	106_sister.mp3	pending_original_recording_or_buyout_tts_license
+107	kind	kaɪnd	adj	G1	It was kind of you to share your umbrella.	你把伞借给我，真是太好了。	107_kind.mp3	pending_original_recording_or_buyout_tts_license
+108	letter	ˈlɛtər	noun	G2	She wrote a letter to her grandmother.	她给奶奶写了一封信。	108_letter.mp3	pending_original_recording_or_buyout_tts_license
+109	take	teɪk	verb	G1	Please take this box to the reading room.	请把这个盒子送到阅览室。	109_take.mp3	pending_original_recording_or_buyout_tts_license
+110	low	loʊ	adj	G2	The bench is too low for the tall table.	这张长椅对于高桌子来说太矮了。	110_low.mp3	pending_original_recording_or_buyout_tts_license
+111	winter	ˈwɪntər	noun	G1	Winter mornings are dark and quiet.	冬天的早晨又黑又安静。	111_winter.mp3	pending_original_recording_or_buyout_tts_license
+112	next	nɛkst	adj	G3	The next train arrives at ten past four.	下一班火车四点十分到。	112_next.mp3	pending_original_recording_or_buyout_tts_license
+113	hard	hɑrd	adj	G1	The wooden bench felt hard after a long walk.	走了很久之后，木长椅坐着觉得很硬。	113_hard.mp3	pending_original_recording_or_buyout_tts_license
+114	high	haɪ	adj	G3	A high fence keeps the rabbits out of the garden.	高高的篱笆把兔子挡在花园外。	114_high.mp3	pending_original_recording_or_buyout_tts_license
+115	dinner	ˈdɪnər	noun	G2	We had fish and rice for dinner.	我们晚饭吃了鱼和米饭。	115_dinner.mp3	pending_original_recording_or_buyout_tts_license
+116	summer	ˈsʌmər	noun	G1	We swim every summer afternoon.	每年夏天的下午我都去游泳。	116_summer.mp3	pending_original_recording_or_buyout_tts_license
+117	tell	tɛl	verb	G1	Tell me what you saw.	告诉我你看到了什么。	117_tell.mp3	pending_original_recording_or_buyout_tts_license
+118	small	smɔl	adj	G1	She keeps a small notebook in her pocket.	她在口袋里装着一个小笔记本。	118_small.mp3	pending_original_recording_or_buyout_tts_license
+119	whole	hoʊl	adj	G3	We read the whole story before lunch.	午饭前我们读完了整个故事。	119_whole.mp3	pending_original_recording_or_buyout_tts_license
+120	dark	dɑrk	adj	G2	The room is dark at night.	夜里房间很暗。	120_dark.mp3	pending_original_recording_or_buyout_tts_license
+121	true	tru	adj	G2	This story is based on a true event.	这个故事是根据真实事件写的。	121_true.mp3	pending_original_recording_or_buyout_tts_license
+122	project	ˈprɑʤɛkt	noun	G3	Our class project is about saving water.	我们的班级项目是关于节约用水的。	122_project.mp3	pending_original_recording_or_buyout_tts_license
+123	look	lʊk	verb	G1	Look at the clouds before we leave.	我们出发前看看云吧。	123_look.mp3	pending_original_recording_or_buyout_tts_license
+124	give	gɪv	verb	G1	Give me a minute to find the key.	给我一分钟找钥匙。	124_give.mp3	pending_original_recording_or_buyout_tts_license
+125	life	laɪf	noun	G3	Sea turtles begin life on a sandy beach.	海龟的生命始于沙质海滩。	125_life.mp3	pending_original_recording_or_buyout_tts_license
+126	blue	blu	adj	G1	The sky is deep blue today.	今天的天空湛蓝湛蓝的。	126_blue.mp3	pending_original_recording_or_buyout_tts_license
+127	hot	hɑt	adj	G1	The soup is too hot to drink now.	汤太烫了，现在还不能喝。	127_hot.mp3	pending_original_recording_or_buyout_tts_license
+128	black	blæk	adj	G1	He carried a black umbrella.	他撑着一把黑伞。	128_black.mp3	pending_original_recording_or_buyout_tts_license
+129	use	jus	verb	G2	May I use your eraser for a moment?	我可以用一下你的橡皮吗？	129_use.mp3	pending_original_recording_or_buyout_tts_license
+130	large	lɑrʤ	adj	G2	A large map hangs beside the classroom door.	一幅大地图挂在教室门旁。	130_large.mp3	pending_original_recording_or_buyout_tts_license
+131	brother	ˈbrʌðər	noun	G1	Her brother builds small boats from paper.	她的哥哥用纸做小船。	131_brother.mp3	pending_original_recording_or_buyout_tts_license
+132	cold	koʊld	adj	G1	The cold wind pushed the door shut.	冷风把门吹得关上了。	132_cold.mp3	pending_original_recording_or_buyout_tts_license
+133	glad	glæd	adj	G3	I am glad to see you again.	我很高兴再次见到你。	133_glad.mp3	pending_original_recording_or_buyout_tts_license
+134	trouble	ˈtrʌbəl	noun	G3	He had trouble finding the key.	他找钥匙遇到了麻烦。	134_trouble.mp3	pending_original_recording_or_buyout_tts_license
+135	deep	dip	adj	G2	The lake is deep and blue.	湖水又深又蓝。	135_deep.mp3	pending_original_recording_or_buyout_tts_license
+136	ill	ɪl	adj	G3	He stayed home because he felt ill.	他因为不舒服待在家里。	136_ill.mp3	pending_original_recording_or_buyout_tts_license
+137	time	taɪm	noun	G3	Do we have time to visit the museum?	我们有时间参观博物馆吗？	137_time.mp3	pending_original_recording_or_buyout_tts_license
+138	think	θɪŋk	verb	G1	I think the blue one looks better.	我觉得蓝色的那个更好看。	138_think.mp3	pending_original_recording_or_buyout_tts_license
+139	find	faɪnd	verb	G1	I hope we find the missing glove.	希望我们能找到丢失的手套。	139_find.mp3	pending_original_recording_or_buyout_tts_license
+140	want	wɑnt	verb	G1	I want a glass of cold water.	我想要一杯冷水。	140_want.mp3	pending_original_recording_or_buyout_tts_license
+141	wild	waɪld	adj	G3	Wild flowers covered the hillside in May.	五月，野花覆盖了山坡。	141_wild.mp3	pending_original_recording_or_buyout_tts_license
+142	late	leɪt	adj	G2	The late bus arrived after the rain stopped.	雨停之后，晚点的公交车才到。	142_late.mp3	pending_original_recording_or_buyout_tts_license
+143	free	fri	adj	G3	The museum is free on the first Sunday of the month.	每月第一个星期日，博物馆免费开放。	143_free.mp3	pending_original_recording_or_buyout_tts_license
+144	love	lʌv	verb	G1	I love the smell of rain on dry earth.	我喜欢雨落在干燥泥土上的气味。	144_love.mp3	pending_original_recording_or_buyout_tts_license
+145	short	ʃɔrt	adj	G1	We took a short break after lunch.	午饭后我们休息了一小会儿。	145_short.mp3	pending_original_recording_or_buyout_tts_license
+146	fair	fɛr	adj	G3	The game rules must be fair to all.	游戏规则必须对所有人公平。	146_fair.mp3	pending_original_recording_or_buyout_tts_license
+147	keep	kip	verb	G2	Keep your desk clean and tidy.	保持你的书桌干净整洁。	147_keep.mp3	pending_original_recording_or_buyout_tts_license
+148	run	rʌn	verb	G1	The children run across the playground.	孩子们跑过操场。	148_run.mp3	pending_original_recording_or_buyout_tts_license
+149	wide	waɪd	adj	G2	The river is wide here.	这里的河面很宽。	149_wide.mp3	pending_original_recording_or_buyout_tts_license
+150	end	ɛnd	noun	G3	We waited for the end of the long movie.	我们一直等到那部长电影结束。	150_end.mp3	pending_original_recording_or_buyout_tts_license
+151	ready	ˈrɛdi	adj	G3	Are you ready for the trip?	你为旅行做好准备了吗？	151_ready.mp3	pending_original_recording_or_buyout_tts_license
+152	fast	fæst	adj	G1	The little car is very fast.	这辆小汽车跑得非常快。	152_fast.mp3	pending_original_recording_or_buyout_tts_license
+153	half	hæf	noun	G3	Half the class chose to walk to the museum.	班里有一半的人选择步行去博物馆。	153_half.mp3	pending_original_recording_or_buyout_tts_license
+154	near	nɪr	verb	G1	Our school is near the park.	我们学校在公园附近。	154_near.mp3	pending_original_recording_or_buyout_tts_license
+155	alone	əˈloʊn	adj	G3	She likes to draw alone by the window.	她喜欢独自在窗边画画。	155_alone.mp3	pending_original_recording_or_buyout_tts_license
+156	hear	hir	verb	G2	Can you hear the birds outside?	你能听到外面的鸟叫吗？	156_hear.mp3	pending_original_recording_or_buyout_tts_license
+157	happy	ˈhæpi	adj	G1	I feel happy when my friends arrive.	朋友们到来时，我感到很开心。	157_happy.mp3	pending_original_recording_or_buyout_tts_license
+158	cut	kʌt	verb	G2	Cut the paper along the dotted line.	沿着虚线剪开纸。	158_cut.mp3	pending_original_recording_or_buyout_tts_license
+159	warm	wɔrm	adj	G1	The fire keeps the room warm.	炉火让房间保持温暖。	159_warm.mp3	pending_original_recording_or_buyout_tts_license
+160	help	hɛlp	verb	G1	Can you help me carry these chairs?	你能帮我搬这些椅子吗？	160_help.mp3	pending_original_recording_or_buyout_tts_license
+161	soft	sɑft	adj	G2	This pillow is soft and warm.	这个枕头又软又暖。	161_soft.mp3	pending_original_recording_or_buyout_tts_license
+162	work	wɜrk	verb	G2	My aunt will work from home today.	我姑姑今天会在家办公。	162_work.mp3	pending_original_recording_or_buyout_tts_license
+163	ask	æsk	verb	G1	Ask your teacher for a clean sheet.	向老师要一张干净的纸。	163_ask.mp3	pending_original_recording_or_buyout_tts_license
+164	read	rɛd	verb	G1	I read one short story before bed.	我睡前读了一个短故事。	164_read.mp3	pending_original_recording_or_buyout_tts_license
+165	try	traɪ	verb	G2	Try again after a short rest.	休息一会儿再试一次。	165_try.mp3	pending_original_recording_or_buyout_tts_license
+166	green	grin	adj	G1	The hills are green after the rain.	雨后山丘一片翠绿。	166_green.mp3	pending_original_recording_or_buyout_tts_license
+167	easy	ˈizi	adj	G1	This puzzle is easy for my sister.	这道拼图对我妹妹来说很简单。	167_easy.mp3	pending_original_recording_or_buyout_tts_license
+168	door	dɔr	noun	G1	Please close the door softly.	请轻轻关上门。	168_door.mp3	pending_original_recording_or_buyout_tts_license
+169	clear	klɪr	adj	G2	The instructions are clear enough for everyone to follow.	说明很清楚，大家都能照着做。	169_clear.mp3	pending_original_recording_or_buyout_tts_license
+170	open	ˈoʊpən	verb	G1	Please open the window for some fresh air.	请打开窗户，透点新鲜空气。	170_open.mp3	pending_original_recording_or_buyout_tts_license
+171	watch	wɑʧ	verb	G1	My grandfather gave me his old watch.	爷爷把他的旧手表给了我。	171_watch.mp3	pending_original_recording_or_buyout_tts_license
+172	part	pɑrt	noun	G3	The best part of the trip was the boat ride.	这次旅行最棒的部分是乘船。	172_part.mp3	pending_original_recording_or_buyout_tts_license
+173	mean	min	verb	G3	What does this word mean?	这个单词是什么意思？	173_mean.mp3	pending_original_recording_or_buyout_tts_license
+174	call	kɔl	verb	G3	Please call me when you arrive.	你到了请给我打电话。	174_call.mp3	pending_original_recording_or_buyout_tts_license
+175	early	ˈɜrli	adj	G2	We left early for the train.	我们早早出发去赶火车。	175_early.mp3	pending_original_recording_or_buyout_tts_license
+176	feel	fil	verb	G2	I feel happy when I hear music.	听到音乐时我感到很开心。	176_feel.mp3	pending_original_recording_or_buyout_tts_license
+177	show	ʃoʊ	verb	G1	Show me your new drawing.	给我看看你的新画。	177_show.mp3	pending_original_recording_or_buyout_tts_license
+178	talk	tɔk	verb	G2	We had a long talk about our favorite books.	我们围绕最喜欢的书聊了很久。	178_talk.mp3	pending_original_recording_or_buyout_tts_license
+179	live	laɪv	verb	G2	They live near the park.	他们住在公园附近。	179_live.mp3	pending_original_recording_or_buyout_tts_license
+180	eat	it	verb	G1	Eat some fruit before you go outside.	出门前吃点水果吧。	180_eat.mp3	pending_original_recording_or_buyout_tts_license
+181	sweet	swit	adj	G2	The ripe peach tasted sweet and juicy.	熟透的桃子尝起来又甜又多汁。	181_sweet.mp3	pending_original_recording_or_buyout_tts_license
+182	brown	braʊn	adj	G1	The bear has brown fur.	那只熊长着棕色的毛。	182_brown.mp3	pending_original_recording_or_buyout_tts_license
+183	thing	θɪŋ	noun	G3	A book is a useful thing.	书是有用的东西。	183_thing.mp3	pending_original_recording_or_buyout_tts_license
+184	pay	peɪ	verb	G2	I pay for the apple with a coin.	我用一枚硬币付了苹果的钱。	184_pay.mp3	pending_original_recording_or_buyout_tts_license
+185	wrong	rɔŋ	adj	G3	There is a wrong answer on the page.	这一页上有一个错误答案。	185_wrong.mp3	pending_original_recording_or_buyout_tts_license
+186	strong	strɔŋ	adj	G1	The strong horse pulls the cart.	那匹强壮的马拉着车。	186_strong.mp3	pending_original_recording_or_buyout_tts_license
+187	land	lænd	verb	G3	The bird stood on the soft land beside the lake.	那只鸟站在湖边松软的陆地上。	187_land.mp3	pending_original_recording_or_buyout_tts_license
+188	need	nid	verb	G1	The plants need water every morning.	这些植物每天早晨都需要浇水。	188_need.mp3	pending_original_recording_or_buyout_tts_license
+189	age	eɪʤ	noun	G3	At the age of six, she started school.	她六岁开始上学。	189_age.mp3	pending_original_recording_or_buyout_tts_license
+190	heavy	ˈhɛvi	adj	G3	The bag is too heavy for the child.	这个包对孩子来说太重了。	190_heavy.mp3	pending_original_recording_or_buyout_tts_license
+191	hold	hoʊld	verb	G2	Please hold the door for the person behind you.	请为身后的人扶着门。	191_hold.mp3	pending_original_recording_or_buyout_tts_license
+192	turn	tɜrn	verb	G2	Please turn to page ten.	请翻到第十页。	192_turn.mp3	pending_original_recording_or_buyout_tts_license
+193	quick	kwɪk	adj	G2	We took a quick walk to the corner shop.	我们快步走到街角的小店。	193_quick.mp3	pending_original_recording_or_buyout_tts_license
+194	play	pleɪ	verb	G1	They play chess after dinner on Fridays.	他们每周五晚饭后下棋。	194_play.mp3	pending_original_recording_or_buyout_tts_license
+195	word	wɜrd	noun	G3	Write each new word in your notebook.	把每个新单词写在笔记本上。	195_word.mp3	pending_original_recording_or_buyout_tts_license
+196	leave	liv	verb	G2	We leave school at four o'clock.	我们四点放学。	196_leave.mp3	pending_original_recording_or_buyout_tts_license
+197	pretty	ˈprɪti	adj	G2	She wore a pretty blue dress.	她穿着一条漂亮的蓝裙子。	197_pretty.mp3	pending_original_recording_or_buyout_tts_license
+198	cry	kraɪ	verb	G3	The baby began to cry.	宝宝开始哭了。	198_cry.mp3	pending_original_recording_or_buyout_tts_license
+199	quiet	ˈkwaɪət	adj	G1	The library is quiet in the morning.	早晨的图书馆很安静。	199_quiet.mp3	pending_original_recording_or_buyout_tts_license
+200	sit	sɪt	verb	G2	Please sit on the chair.	请坐在椅子上。	200_sit.mp3	pending_original_recording_or_buyout_tts_license
+201	case	keɪs	noun	G3	In that case, we should leave a little earlier.	既然那样，我们应该早点出发。	201_case.mp3	pending_original_recording_or_buyout_tts_license
+202	seem	sim	verb	G3	The children seem happy today.	孩子们今天看起来很开心。	202_seem.mp3	pending_original_recording_or_buyout_tts_license
+203	wait	weɪt	verb	G2	Please wait for me at the gate.	请在大门口等我。	203_wait.mp3	pending_original_recording_or_buyout_tts_license
+204	rest	rɛst	noun	G3	Take a short rest before the next game.	下一场比赛前先休息一会儿。	204_rest.mp3	pending_original_recording_or_buyout_tts_license
+205	bright	braɪt	adj	G3	The room is bright in the morning.	早晨房间很明亮。	205_bright.mp3	pending_original_recording_or_buyout_tts_license
+206	close	kloʊs	verb	G1	Close the book and look at the board.	合上书，看黑板。	206_close.mp3	pending_original_recording_or_buyout_tts_license
+207	certain	ˈsɜrtən	adj	G3	I am certain that I closed the door.	我确定我关了门。	207_certain.mp3	pending_original_recording_or_buyout_tts_license
+208	law	lɔ	noun	G3	The new law protects old forests.	这项新法律保护古老的森林。	208_law.mp3	pending_original_recording_or_buyout_tts_license
+209	walk	wɔk	verb	G1	We walk to the library every Wednesday.	我们每周三步行去图书馆。	209_walk.mp3	pending_original_recording_or_buyout_tts_license
+210	voice	vɔɪs	noun	G3	Her voice is clear and gentle.	她的声音清晰又温柔。	210_voice.mp3	pending_original_recording_or_buyout_tts_license
+211	meet	mit	verb	G2	Let us meet at the school gate.	我们在学校门口见吧。	211_meet.mp3	pending_original_recording_or_buyout_tts_license
+212	afraid	əˈfreɪd	adj	G1	My little cousin is afraid of loud thunder.	我的小表弟害怕响亮的雷声。	212_afraid.mp3	pending_original_recording_or_buyout_tts_license
+213	common	ˈkɑmən	adj	G3	Bluebirds are common in this area.	蓝鸟在这个地区很常见。	213_common.mp3	pending_original_recording_or_buyout_tts_license
+214	lot	lɑt	noun	G3	There is a lot of snow on the roof.	屋顶上积了很多雪。	214_lot.mp3	pending_original_recording_or_buyout_tts_license
+215	save	seɪv	verb	G3	We should save water every day.	我们应该每天节约用水。	215_save.mp3	pending_original_recording_or_buyout_tts_license
+216	bring	brɪŋ	verb	G2	Please bring your notebook to class.	请把笔记本带到课堂上来。	216_bring.mp3	pending_original_recording_or_buyout_tts_license
+217	strange	streɪnʤ	adj	G3	A strange sound came from the attic.	阁楼里传来了奇怪的声音。	217_strange.mp3	pending_original_recording_or_buyout_tts_license
+218	stay	steɪ	verb	G2	We will stay at my aunt's house.	我们要住在姑姑家。	218_stay.mp3	pending_original_recording_or_buyout_tts_license
+219	speak	spik	verb	G1	She can speak clearly in front of the class.	她能在全班面前清楚地发言。	219_speak.mp3	pending_original_recording_or_buyout_tts_license
+220	send	sɛnd	verb	G2	Please send this card to your friend.	请把这张卡片寄给你的朋友。	220_send.mp3	pending_original_recording_or_buyout_tts_license
+221	mind	maɪnd	noun	G3	A quiet walk can clear your mind.	安静地散散步可以让头脑清醒。	221_mind.mp3	pending_original_recording_or_buyout_tts_license
+222	stop	stɑp	verb	G2	The bus will stop outside the hospital.	公交车将在医院外面停靠。	222_stop.mp3	pending_original_recording_or_buyout_tts_license
+223	pass	pæs	verb	G2	Please pass the bread to your aunt.	请把面包递给你姑姑。	223_pass.mp3	pending_original_recording_or_buyout_tts_license
+224	body	ˈbɑdi	noun	G1	Good food helps your body grow.	好的食物有助于身体成长。	224_body.mp3	pending_original_recording_or_buyout_tts_license
+225	course	kɔrs	noun	G3	She is taking a painting course this term.	这学期她正在上绘画课。	225_course.mp3	pending_original_recording_or_buyout_tts_license
+226	money	ˈmʌni	noun	G3	She saved money for a new dictionary.	她攒钱想买一本新词典。	226_money.mp3	pending_original_recording_or_buyout_tts_license
+227	stand	stænd	verb	G2	Please stand in a line.	请站成一排。	227_stand.mp3	pending_original_recording_or_buyout_tts_license
+228	form	fɔrm	noun	G3	Please fill out this form with your name and address.	请填写这张表格，写上你的姓名和地址。	228_form.mp3	pending_original_recording_or_buyout_tts_license
+229	deal	dil	noun	G3	They made a deal to share the book.	他们约定一起分享这本书。	229_deal.mp3	pending_original_recording_or_buyout_tts_license
+230	move	muv	verb	G2	We move to a new house next month.	下个月我们要搬进新房子。	230_move.mp3	pending_original_recording_or_buyout_tts_license
+231	sleep	slip	verb	G1	The baby will sleep after the story.	讲完故事，宝宝就会睡觉。	231_sleep.mp3	pending_original_recording_or_buyout_tts_license
+232	guess	gɛs	verb	G3	Can you guess which box holds the gift?	你能猜出哪个盒子里装着礼物吗？	232_guess.mp3	pending_original_recording_or_buyout_tts_license
+233	city	ˈsɪti	noun	G3	The city is busy in the evening.	傍晚的城市很热闹。	233_city.mp3	pending_original_recording_or_buyout_tts_license
+234	able	ˈeɪbəl	adj	G3	She is able to swim across the pool.	她能游过整个泳池。	234_able.mp3	pending_original_recording_or_buyout_tts_license
+235	doubt	daʊt	verb	G3	I doubt that the shop is open today.	我怀疑这家店今天不开门。	235_doubt.mp3	pending_original_recording_or_buyout_tts_license
+236	story	ˈstɔri	noun	G3	Grandpa told a story about a clever fox.	爷爷讲了一个关于聪明狐狸的故事。	236_story.mp3	pending_original_recording_or_buyout_tts_license
+237	real	ril	adj	G3	The story is about a real place.	这个故事讲的是一个真实的地方。	237_real.mp3	pending_original_recording_or_buyout_tts_license
+238	baby	ˈbeɪbi	noun	G1	The baby laughs at the soft toy.	宝宝对着柔软的玩具笑了。	238_baby.mp3	pending_original_recording_or_buyout_tts_license
+239	grow	groʊ	verb	G2	These flowers grow quickly in spring.	这些花在春天长得很快。	239_grow.mp3	pending_original_recording_or_buyout_tts_license
+240	learn	lɜrn	verb	G2	We learn new words through short stories.	我们通过短故事学习新单词。	240_learn.mp3	pending_original_recording_or_buyout_tts_license
+241	care	kɛr	noun	G3	Handle the glass bowl with care.	拿玻璃碗时要小心。	241_care.mp3	pending_original_recording_or_buyout_tts_license
+242	point	pɔɪnt	noun	G3	The teacher used a red pin to mark the point on the map.	老师用一枚红色图钉标出地图上的那个地点。	242_point.mp3	pending_original_recording_or_buyout_tts_license
+243	front	frʌnt	noun	G3	A small garden is in front of the house.	房子前面有一个小花园。	243_front.mp3	pending_original_recording_or_buyout_tts_license
+244	reach	riʧ	verb	G3	We will reach the station at noon.	我们将在中午到达车站。	244_reach.mp3	pending_original_recording_or_buyout_tts_license
+245	smile	smaɪl	verb	G2	She gave me a warm smile.	她向我露出温暖的微笑。	245_smile.mp3	pending_original_recording_or_buyout_tts_license
+246	start	stɑrt	verb	G2	The race will start when the bell rings.	铃声一响，比赛就开始。	246_start.mp3	pending_original_recording_or_buyout_tts_license
+247	state	steɪt	noun	G3	The lake is in a beautiful state this spring.	今年春天，这个湖景色美极了。	247_state.mp3	pending_original_recording_or_buyout_tts_license
+248	wish	wɪʃ	noun	G3	She made a wish before blowing out the candles.	她吹灭蜡烛前许了一个愿。	248_wish.mp3	pending_original_recording_or_buyout_tts_license
+249	power	ˈpaʊər	noun	G3	The storm cut the power to our street.	暴风雨把我们这条街的电断了。	249_power.mp3	pending_original_recording_or_buyout_tts_license
+250	cause	kɑz	noun	G3	Heavy rain was the cause of the canceled game.	大雨是比赛取消的原因。	250_cause.mp3	pending_original_recording_or_buyout_tts_license
+251	matter	ˈmætər	noun	G3	This small matter can wait until tomorrow.	这件小事可以等到明天再处理。	251_matter.mp3	pending_original_recording_or_buyout_tts_license
+252	fact	fækt	noun	G3	It is a fact that ice melts in warm water.	冰在温水中会融化，这是事实。	252_fact.mp3	pending_original_recording_or_buyout_tts_license
+253	become	bɪˈkʌm	verb	G3	The sky will become orange at sunset.	日落时天空会变成橙色。	253_become.mp3	pending_original_recording_or_buyout_tts_license
+254	carry	ˈkæri	verb	G2	Can you carry this box for me?	你能帮我搬这个箱子吗？	254_carry.mp3	pending_original_recording_or_buyout_tts_license
+255	visit	ˈvɪzɪt	verb	G2	We plan to visit our cousins next weekend.	我们计划下周末去看望表兄弟姐妹。	255_visit.mp3	pending_original_recording_or_buyout_tts_license
+256	laugh	læf	verb	G2	The funny story makes us laugh.	这个有趣的故事逗得我们笑了。	256_laugh.mp3	pending_original_recording_or_buyout_tts_license
+257	order	ˈɔrdər	noun	G3	Put the cards in alphabetical order.	把卡片按字母顺序排好。	257_order.mp3	pending_original_recording_or_buyout_tts_license
+258	bound	baʊnd	verb	G3	The train is bound for the city.	这趟列车开往那座城市。	258_bound.mp3	pending_original_recording_or_buyout_tts_license
+259	believe	bɪˈliv	verb	G3	I believe you can do it.	我相信你能做到。	259_believe.mp3	pending_original_recording_or_buyout_tts_license
+260	thank	θæŋk	verb	G1	I want to thank you for helping me.	谢谢你帮助我。	260_thank.mp3	pending_original_recording_or_buyout_tts_license
+261	family	ˈfæməli	noun	G1	My family plays cards on rainy evenings.	下雨的晚上，我们一家人会打牌。	261_family.mp3	pending_original_recording_or_buyout_tts_license
+262	fall	fɔl	verb	G2	Yellow leaves fall from the trees in autumn.	秋天，黄叶从树上落下来。	262_fall.mp3	pending_original_recording_or_buyout_tts_license
+263	morning	ˈmɔrnɪŋ	noun	G1	I drink tea every morning.	我每天早晨喝茶。	263_morning.mp3	pending_original_recording_or_buyout_tts_license
+264	party	ˈpɑrti	noun	G3	We had a birthday party at home.	我们在家举办了一场生日聚会。	264_party.mp3	pending_original_recording_or_buyout_tts_license
+265	follow	ˈfɑloʊ	verb	G3	Please follow me to the reading room.	请跟我去阅览室。	265_follow.mp3	pending_original_recording_or_buyout_tts_license
+266	study	ˈstʌdi	verb	G2	I study best in the quiet library.	我在安静的图书馆里学习效果最好。	266_study.mp3	pending_original_recording_or_buyout_tts_license
+267	hope	hoʊp	verb	G3	I hope the rain stops before the picnic.	我希望野餐前雨能停。	267_hope.mp3	pending_original_recording_or_buyout_tts_license
+268	wonder	ˈwʌndər	verb	G3	I wonder where the cat is.	我想知道猫在哪里。	268_wonder.mp3	pending_original_recording_or_buyout_tts_license
+269	answer	ˈænsər	noun	G3	Write your answer in a full sentence.	请用完整的句子写出你的答案。	269_answer.mp3	pending_original_recording_or_buyout_tts_license
+270	return	rɪˈtɜrn	verb	G3	Please return the borrowed book by Friday.	请在周五前归还借的书。	270_return.mp3	pending_original_recording_or_buyout_tts_license
+271	charge	ʧɑrʤ	verb	G3	Please charge the lamp before we leave.	出发前请给台灯充电。	271_charge.mp3	pending_original_recording_or_buyout_tts_license
+272	suppose	səˈpoʊz	verb	G3	I suppose the shop is open.	我想这家店开门了。	272_suppose.mp3	pending_original_recording_or_buyout_tts_license
+273	floor	flɔr	noun	G3	The library is on the second floor.	图书馆在二楼。	273_floor.mp3	pending_original_recording_or_buyout_tts_license
+274	doctor	ˈdɑktər	noun	G3	The doctor told him to rest for two days.	医生让他休息两天。	274_doctor.mp3	pending_original_recording_or_buyout_tts_license
+275	change	ʧeɪnʤ	noun	G3	I need some change for the bus fare.	我坐公交车需要一些零钱。	275_change.mp3	pending_original_recording_or_buyout_tts_license
+276	number	ˈnʌmbər	noun	G2	Write the number of books you read this week.	写下你这周读过的书的数量。	276_number.mp3	pending_original_recording_or_buyout_tts_license
+277	idea	aɪˈdiə	noun	G3	Your idea for a class garden sounds wonderful.	你提出的班级花园想法听起来很棒。	277_idea.mp3	pending_original_recording_or_buyout_tts_license
+278	living	ˈlɪvɪŋ	noun	G3	The living room is bright and warm.	客厅明亮又温暖。	278_living.mp3	pending_original_recording_or_buyout_tts_license
+279	country	ˈkʌntri	noun	G3	China is a large country.	中国是一个很大的国家。	279_country.mp3	pending_original_recording_or_buyout_tts_license
+280	evening	ˈivnɪŋ	noun	G1	We take a walk in the evening.	我们傍晚去散步。	280_evening.mp3	pending_original_recording_or_buyout_tts_license
+281	forget	fərˈgɛt	verb	G2	Don't forget your key.	别忘了带钥匙。	281_forget.mp3	pending_original_recording_or_buyout_tts_license
+282	sense	sɛns	noun	G3	She had a strong sense that someone was following her.	她强烈地感觉到有人在跟着她。	282_sense.mp3	pending_original_recording_or_buyout_tts_license
+283	desire	dɪˈzaɪər	verb	G3	She has a strong desire to learn.	她有强烈的求知欲。	283_desire.mp3	pending_original_recording_or_buyout_tts_license
+284	interest	ˈɪntəˌrɛst	noun	G3	He has a strong interest in stars.	他对星星有浓厚的兴趣。	284_interest.mp3	pending_original_recording_or_buyout_tts_license
+285	feeling	ˈfilɪŋ	noun	G3	A warm feeling filled the room.	一种温暖的感觉充满了房间。	285_feeling.mp3	pending_original_recording_or_buyout_tts_license
+286	public	ˈpʌblɪk	adj	G3	The library is a public place.	图书馆是公共场所。	286_public.mp3	pending_original_recording_or_buyout_tts_license
+287	chance	ʧæns	noun	G3	Take a chance and try the new recipe.	抓住机会，试试这个新食谱吧。	287_chance.mp3	pending_original_recording_or_buyout_tts_license
+288	truth	truθ	noun	G3	He finally told the truth about the broken vase.	他终于说出了打破花瓶的真相。	288_truth.mp3	pending_original_recording_or_buyout_tts_license
+289	general	ˈʤɛnərəl	adj	G3	This is a general rule for the game.	这是这个游戏的一般规则。	289_general.mp3	pending_original_recording_or_buyout_tts_license
+290	reason	ˈrizən	noun	G3	Give one reason why you like this story.	说说你喜欢这个故事的一个理由。	290_reason.mp3	pending_original_recording_or_buyout_tts_license
+291	company	ˈkʌmpəˌni	noun	G3	My aunt works at a small company.	我姑姑在一家小公司工作。	291_company.mp3	pending_original_recording_or_buyout_tts_license
+292	afternoon	ˌæftərˈnun	noun	G1	We read a short story in the afternoon.	下午我们读了一个短故事。	292_afternoon.mp3	pending_original_recording_or_buyout_tts_license
+293	present	ˈprɛzənt	verb	G4	She gave me a present on my birthday.	我生日那天她送了我一份礼物。	293_present.mp3	pending_original_recording_or_buyout_tts_license
+294	remember	rɪˈmɛmbər	verb	G2	Remember to bring your notebook tomorrow.	记得明天带笔记本。	294_remember.mp3	pending_original_recording_or_buyout_tts_license
+295	question	ˈkwɛsʧən	noun	G4	That question is harder than it looks.	那个问题比看起来更难。	295_question.mp3	pending_original_recording_or_buyout_tts_license
+296	business	ˈbɪznəs	noun	G4	My aunt runs a small business.	我姑姑经营着一家小公司。	296_business.mp3	pending_original_recording_or_buyout_tts_license
+297	different	ˈdɪfərənt	adj	G2	This box has a different shape.	这个盒子形状不一样。	297_different.mp3	pending_original_recording_or_buyout_tts_license
+298	possible	ˈpɑsəbəl	adj	G4	It is possible to finish the work today.	今天有可能完成这项工作。	298_possible.mp3	pending_original_recording_or_buyout_tts_license
+299	beautiful	ˈbjutəfəl	adj	G1	The garden looks beautiful in spring.	春天花园看起来很美。	299_beautiful.mp3	pending_original_recording_or_buyout_tts_license
+300	understand	ˌʌndərˈstænd	verb	G2	I understand the rule now.	我现在明白这条规则了。	300_understand.mp3	pending_original_recording_or_buyout_tts_license

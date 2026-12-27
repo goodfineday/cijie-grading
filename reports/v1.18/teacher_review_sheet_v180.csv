@@ -1,0 +1,61 @@
+﻿review_id,word,band,pos,core_zh,core_ex,core_ex_zh,example_word_count,sense_n,phrase_n,usage_n,meaning_accuracy,example_naturalness,translation_naturalness,age_appropriateness,level_fit,has_issue,issue_codes,severity_1_3,comment,reviewer_type,human_review
+R001,man,G3,noun,男人；人,An old man fed the pigeons in the square.,一位老人在广场上喂鸽子。,9,2,1,1,,,,,,,,,,human_required,false
+R002,hand,G1,noun,手,Raise your hand if you know the answer.,如果你知道答案，请举手。,8,2,2,2,,,,,,,,,,human_required,false
+R003,air,G2,noun,空气；空中,Fresh air filled the room when we opened the window.,我们打开窗户后，新鲜空气充满了房间。,10,2,1,2,,,,,,,,,,human_required,false
+R004,son,G1,noun,儿子,Their son plays the trumpet in the school band.,他们的儿子在学校乐队里吹小号。,9,1,2,1,,,,,,,,,,human_required,false
+R005,fire,G2,noun,火；火灾；解雇,We sat around the fire and sang songs.,我们围坐在火堆旁唱歌。,8,2,2,2,,,,,,,,,,human_required,false
+R006,book,G1,noun,书；书本,This book has a map of the stars.,这本书里有一张星空图。,8,2,2,1,,,,,,,,,,human_required,false
+R007,world,G2,noun,世界,Children around the world love to fly kites.,全世界的孩子都喜欢放风筝。,8,2,1,1,,,,,,,,,,human_required,false
+R008,boat,G1,noun,小船,A wooden boat rested on the lake.,一条木船停在湖面上。,7,2,2,1,,,,,,,,,,human_required,false
+R009,woman,G2,noun,女人,A woman in a green coat opened the door.,一位穿绿色外套的女士开了门。,9,1,2,1,,,,,,,,,,human_required,false
+R010,wind,G1,noun,风,A warm wind came through the open window.,一阵暖风从敞开的窗户吹了进来。,8,1,2,1,,,,,,,,,,human_required,false
+R011,own,G3,adj,自己的；拥有,She drew the picture on her own.,她独自一人画了这幅画。,7,2,2,1,,,,,,,,,,human_required,false
+R012,long,G1,adj,长的；长时间,The bridge is long and narrow.,这座桥又长又窄。,6,2,2,1,,,,,,,,,,human_required,false
+R013,ship,G2,noun,船；运送,The ship carried tea and spices across the sea.,这艘船载着茶叶和香料漂洋过海。,9,1,1,1,,,,,,,,,,human_required,false
+R014,ground,G2,noun,地面；场地,The ground was wet after the night rain.,夜雨过后，地面湿漉漉的。,8,2,1,1,,,,,,,,,,human_required,false
+R015,far,G2,adj,远的；远,The station is not far from our house.,车站离我们家不远。,8,2,2,2,,,,,,,,,,human_required,false
+R016,nature,G3,noun,自然；本性,We learned to observe nature without disturbing it.,我们学会了观察大自然而不打扰它。,8,2,1,1,,,,,,,,,,human_required,false
+R017,last,G3,adj,最后的；上一个,We saved the last piece of cake for Grandpa.,我们把最后一块蛋糕留给了爷爷。,9,2,2,1,,,,,,,,,,human_required,false
+R018,say,G1,verb,说；表达,Please say your name clearly for the recording.,请对着录音清楚地说出你的名字。,8,2,2,2,,,,,,,,,,human_required,false
+R019,street,G2,noun,街道,Our street is full of birds in the early morning.,清晨，我们这条街上到处都是鸟。,10,1,1,1,,,,,,,,,,human_required,false
+R020,minute,G2,noun,分钟,Please wait one minute while I find the key.,请等一分钟，我找一下钥匙。,9,1,1,1,,,,,,,,,,human_required,false
+R021,full,G3,adj,满的；完整的,The jar is full of colorful buttons.,罐子里装满了五颜六色的纽扣。,7,2,2,1,,,,,,,,,,human_required,false
+R022,sister,G1,noun,姐妹,My sister paints bright flowers on old boxes.,姐姐在旧纸箱上画鲜艳的花朵。,8,1,2,1,,,,,,,,,,human_required,false
+R023,winter,G1,noun,冬天,Winter mornings are dark and quiet.,冬天的早晨又黑又安静。,6,1,1,1,,,,,,,,,,human_required,false
+R024,summer,G1,noun,夏天,We swim every summer afternoon.,每年夏天的下午我都去游泳。,5,1,2,1,,,,,,,,,,human_required,false
+R025,true,G2,adj,真的；真实的,This story is based on a true event.,这个故事是根据真实事件写的。,8,1,2,1,,,,,,,,,,human_required,false
+R026,blue,G1,adj,蓝色的；蓝色,The sky is deep blue today.,今天的天空湛蓝湛蓝的。,6,1,1,1,,,,,,,,,,human_required,false
+R027,brother,G1,noun,兄弟,Her brother builds small boats from paper.,她的哥哥用纸做小船。,7,1,2,1,,,,,,,,,,human_required,false
+R028,ill,G3,adj,生病的；坏的,He stayed home because he felt ill.,他因为不舒服待在家里。,7,1,2,1,,,,,,,,,,human_required,false
+R029,wild,G3,adj,野生的；狂野的,Wild flowers covered the hillside in May.,五月，野花覆盖了山坡。,7,1,2,1,,,,,,,,,,human_required,false
+R030,fair,G3,adj,公平的；集市,The game rules must be fair to all.,游戏规则必须对所有人公平。,8,2,2,1,,,,,,,,,,human_required,false
+R031,ready,G3,adj,准备好的,Are you ready for the trip?,你为旅行做好准备了吗？,6,1,2,2,,,,,,,,,,human_required,false
+R032,hear,G2,verb,听见,Can you hear the birds outside?,你能听到外面的鸟叫吗？,6,2,2,2,,,,,,,,,,human_required,false
+R033,soft,G2,adj,柔软的,This pillow is soft and warm.,这个枕头又软又暖。,6,2,1,1,,,,,,,,,,human_required,false
+R034,green,G1,adj,绿色的；绿色,The hills are green after the rain.,雨后山丘一片翠绿。,7,2,1,1,,,,,,,,,,human_required,false
+R035,watch,G1,verb,手表；观看,My grandfather gave me his old watch.,爷爷把他的旧手表给了我。,7,2,2,2,,,,,,,,,,human_required,false
+R036,feel,G2,verb,感觉,I feel happy when I hear music.,听到音乐时我感到很开心。,7,2,2,1,,,,,,,,,,human_required,false
+R037,sweet,G2,adj,甜的,The ripe peach tasted sweet and juicy.,熟透的桃子尝起来又甜又多汁。,7,1,1,1,,,,,,,,,,human_required,false
+R038,strong,G1,adj,强壮的,The strong horse pulls the cart.,那匹强壮的马拉着车。,6,1,2,1,,,,,,,,,,human_required,false
+R039,hold,G2,verb,握住；容纳；举行,Please hold the door for the person behind you.,请为身后的人扶着门。,9,2,2,2,,,,,,,,,,human_required,false
+R040,leave,G2,verb,离开；留下,We leave school at four o'clock.,我们四点放学。,6,2,2,2,,,,,,,,,,human_required,false
+R041,case,G3,noun,情况；箱子；案件,"In that case, we should leave a little earlier.",既然那样，我们应该早点出发。,9,2,2,2,,,,,,,,,,human_required,false
+R042,close,G1,verb,关闭；接近的,Close the book and look at the board.,合上书，看黑板。,8,2,2,1,,,,,,,,,,human_required,false
+R043,meet,G2,verb,遇见；见面,Let us meet at the school gate.,我们在学校门口见吧。,7,1,2,2,,,,,,,,,,human_required,false
+R044,bring,G2,verb,带来,Please bring your notebook to class.,请把笔记本带到课堂上来。,6,2,2,2,,,,,,,,,,human_required,false
+R045,mind,G3,noun,头脑；介意,A quiet walk can clear your mind.,安静地散散步可以让头脑清醒。,7,2,2,2,,,,,,,,,,human_required,false
+R046,money,G3,noun,钱；货币,She saved money for a new dictionary.,她攒钱想买一本新词典。,7,1,1,1,,,,,,,,,,human_required,false
+R047,sleep,G1,verb,睡觉；睡眠,The baby will sleep after the story.,讲完故事，宝宝就会睡觉。,7,2,1,1,,,,,,,,,,human_required,false
+R048,story,G3,noun,故事,Grandpa told a story about a clever fox.,爷爷讲了一个关于聪明狐狸的故事。,8,2,1,1,,,,,,,,,,human_required,false
+R049,care,G3,noun,关心；照料；小心,Handle the glass bowl with care.,拿玻璃碗时要小心。,6,2,2,2,,,,,,,,,,human_required,false
+R050,start,G2,verb,开始；起点,The race will start when the bell rings.,铃声一响，比赛就开始。,8,1,2,1,,,,,,,,,,human_required,false
+R051,matter,G3,noun,事情；物质；要紧,This small matter can wait until tomorrow.,这件小事可以等到明天再处理。,7,2,2,2,,,,,,,,,,human_required,false
+R052,laugh,G2,verb,笑；大笑,The funny story makes us laugh.,这个有趣的故事逗得我们笑了。,6,1,1,1,,,,,,,,,,human_required,false
+R053,family,G1,noun,家庭；家人,My family plays cards on rainy evenings.,下雨的晚上，我们一家人会打牌。,7,2,1,1,,,,,,,,,,human_required,false
+R054,study,G2,verb,学习；研究,I study best in the quiet library.,我在安静的图书馆里学习效果最好。,7,2,1,2,,,,,,,,,,human_required,false
+R055,charge,G3,verb,充电；收费,Please charge the lamp before we leave.,出发前请给台灯充电。,7,2,2,1,,,,,,,,,,human_required,false
+R056,number,G2,noun,数字；号码；数量,Write the number of books you read this week.,写下你这周读过的书的数量。,9,2,2,2,,,,,,,,,,human_required,false
+R057,forget,G2,verb,忘记,Don't forget your key.,别忘了带钥匙。,4,2,1,2,,,,,,,,,,human_required,false
+R058,public,G3,adj,公共的；公众,The library is a public place.,图书馆是公共场所。,6,1,1,1,,,,,,,,,,human_required,false
+R059,company,G3,noun,公司；陪伴,My aunt works at a small company.,我姑姑在一家小公司工作。,7,2,1,1,,,,,,,,,,human_required,false
+R060,business,G4,noun,生意；商业,My aunt runs a small business.,我姑姑经营着一家小公司。,6,2,2,1,,,,,,,,,,human_required,false

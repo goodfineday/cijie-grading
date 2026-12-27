@@ -1,0 +1,24 @@
+{
+  "version": "1.80.0",
+  "kind": "offline_app_js_logic_smoke_v180",
+  "synthetic": true,
+  "human_review": false,
+  "ok": true,
+  "detail": {
+    "steps": [],
+    "ok": true,
+    "day1History": 37,
+    "wrongWord": "man",
+    "transWord": "home",
+    "extras": [
+      "man"
+    ],
+    "mistakeWords": [
+      "man"
+    ],
+    "plan": {
+      "days": 42,
+      "weeks": 6
+    }
+  }
+}

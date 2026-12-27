@@ -1,0 +1,316 @@
+{
+  "version": "1.80.0",
+  "package_version": "1.80.0",
+  "algorithm": {
+    "cgf": "CGF-1.4",
+    "framework": "CiJie-2.2"
+  },
+  "frozen_counts": {
+    "lexicon": 15753,
+    "core": 15753,
+    "usage": 3145,
+    "usage_words": 2852,
+    "senses": 1921,
+    "phrases": 2614,
+    "passages": 91,
+    "topics_rows": 9314,
+    "topics_words": 8848
+  },
+  "frozen_quality_audit": {
+    "passed": true,
+    "version": "1.77.0"
+  },
+  "learning_loop": {
+    "schemas": {
+      "app_state": "cijie-learning-app-state-1.2",
+      "legacy_app_schemas": [
+        "cijie-learning-app-state-1.1",
+        "cijie-learning-app-state-1.0"
+      ],
+      "feedback": "cijie-output-feedback-1.0",
+      "spelling_diagnosis": "cijie-spelling-diagnosis-1.0",
+      "mistake_book": "cijie-mistake-book-1.0",
+      "usability_survey": "cijie-usability-survey-1.0"
+    },
+    "feedback_policy": {
+      "schema": "cijie-output-feedback-1.0",
+      "spelling_diagnosis": "cijie-spelling-diagnosis-1.0",
+      "translation_precheck": "目标词命中（含常见变形）+ 长度比例预检；只做提示，不判语法对错，最终由学生对照参考自评。",
+      "error_types": {
+        "correct": "正确",
+        "empty": "未作答",
+        "missing_letter": "少写字母",
+        "extra_letter": "多写字母",
+        "transposition": "相邻字母写反",
+        "vowel_confusion": "元音混淆",
+        "letter_substitution": "字母替换",
+        "multiple_errors": "多处差异"
+      },
+      "note": "项目原创透明启发式，不是自动评分或教师评分。"
+    },
+    "stats": {
+      "card_count": 300,
+      "diagnostic_count": 12,
+      "passage_count": 6,
+      "by_band": {
+        "G1": 115,
+        "G2": 80,
+        "G3": 101,
+        "G4": 4
+      },
+      "by_pos": {
+        "adj": 70,
+        "noun": 140,
+        "verb": 90
+      },
+      "with_sense": 300,
+      "with_phrase": 300,
+      "with_usage": 300,
+      "with_cloze_quiz": 300,
+      "depth_basic_complete": 300,
+      "depth_basic_complete_pct": 100.0,
+      "depth_both_complete": 300,
+      "depth_both_complete_pct": 100.0,
+      "synthetic": true,
+      "human_review": false,
+      "schema": "cijie-depth-a-v179",
+      "version": "1.80.0",
+      "with_production_spell": 300,
+      "with_production_zh": 300,
+      "with_both_depths_complete": 300,
+      "supplemented_cards": 58,
+      "supplement": {
+        "total": 58,
+        "sense_entries": 28,
+        "phrase_entries": 30,
+        "sense_words": 28,
+        "phrase_words": 30,
+        "overlap_words": 0,
+        "origin": "cijie_original_ai_assisted_v1.79",
+        "synthetic": true,
+        "human_review": false
+      }
+    },
+    "camp": {
+      "weeks": 6,
+      "days": 42,
+      "pool_total": 300,
+      "introduced_total": 300,
+      "review_events_total": 1088,
+      "checkpoint_days": [
+        7,
+        14,
+        21,
+        28,
+        35,
+        42
+      ],
+      "checkpoint_new_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weekly_new_words": [
+        54,
+        54,
+        48,
+        48,
+        48,
+        48
+      ],
+      "week_themes": [
+        "起步与日常",
+        "家人与朋友",
+        "校园与学习",
+        "城市与出行",
+        "自然与观察",
+        "综合复习与展示"
+      ]
+    },
+    "depth_rows": 300,
+    "depth_a_rows_true": 300,
+    "depth_a_rows_with_production": 300,
+    "app_path": "dist/cijie-learning-loop-v1.80.html",
+    "app_bytes": 702902,
+    "app_sha256": "c13ebdc4e0787563ed4480c0479cd79e0a047c1acc1653937ab518efdf21dbd5",
+    "app_audit": {
+      "passed": true,
+      "checks": 30,
+      "issues": [],
+      "js": true,
+      "same_word_cross_layer_example_reuse_groups": 0,
+      "spelling_diagnosis_cases": 8,
+      "translation_precheck_verdicts": {
+        "exact": "exact",
+        "likely_ok": "likely_ok",
+        "too_short": "too_short",
+        "missing_target": "missing_target",
+        "partial": "partial",
+        "empty": "empty"
+      }
+    },
+    "app_smoke": {
+      "ok": true,
+      "detail": {
+        "steps": [],
+        "ok": true,
+        "day1History": 37,
+        "wrongWord": "man",
+        "transWord": "home",
+        "extras": [
+          "man"
+        ],
+        "mistakeWords": [
+          "man"
+        ],
+        "plan": {
+          "days": 42,
+          "weeks": 6
+        }
+      }
+    }
+  },
+  "content_lint": {
+    "passed": true,
+    "blockers": 0,
+    "warnings": 1,
+    "warnings_list": [
+      "cross_word_same_chinese_translation: 24 条中文译文对应多个词的不同英文例句（需教师复核是否自然）"
+    ],
+    "examples_checked": 1670,
+    "same_word_cross_layer_reuse_groups": 0,
+    "cross_word_shared_phrase_groups": 23,
+    "cross_word_unexpected_duplicates": 0,
+    "cross_word_same_chinese_translation": 24,
+    "sensitive_hits": [],
+    "english_word_count": {
+      "avg": 8.09,
+      "max": 13,
+      "min": 4,
+      "hist": {
+        "7-10": 1313,
+        "11-14": 120,
+        "1-6": 237
+      }
+    },
+    "chinese_naturalness": {
+      "no_cjk": 0,
+      "placeholder": 0,
+      "repeated_chars": 0,
+      "cjk_spaces": 0,
+      "double_punct": 0,
+      "missing_terminal_punct": 0,
+      "latin_letters": 0,
+      "length_outlier": 0
+    },
+    "v179_legacy_same_word_reuse_after_fix": 0
+  },
+  "mistake_book_kit": {
+    "items": 4,
+    "words": [
+      "man",
+      "evening",
+      "look",
+      "beautiful"
+    ],
+    "by_error_type": {
+      "missing_letter": {
+        "count": 1,
+        "label": "少写字母"
+      },
+      "extra_letter": {
+        "count": 1,
+        "label": "多写字母"
+      },
+      "transposition": {
+        "count": 1,
+        "label": "相邻字母写反"
+      },
+      "vowel_confusion": {
+        "count": 1,
+        "label": "元音混淆"
+      }
+    },
+    "synthetic": true,
+    "real_human_data": false,
+    "html_path": "dist/cijie-v1.80-mistake-book.html",
+    "html_bytes": 5664,
+    "md_path": "docs/MISTAKE_BOOK_v1.80.md"
+  },
+  "pilot_evidence_kits": {
+    "teacher_review_sample_size": 60,
+    "teacher_review_sheet": "reports/v1.18/teacher_review_sheet_v180.csv",
+    "pilot_template": "reports/v1.18/pilot_data_template_v180.csv",
+    "usability_status": "awaiting_human_data",
+    "real_student_data": 0,
+    "real_teacher_reviews": 0,
+    "ai_simulated_review": {
+      "sample_size": 60,
+      "dimension_means": {
+        "meaning_accuracy": 5.0,
+        "example_naturalness": 4.82,
+        "translation_naturalness": 4.82,
+        "age_appropriateness": 5.0,
+        "level_fit": 5.0
+      },
+      "flagged_count": 11
+    },
+    "files": {
+      "PILOT_PROTOCOL": "docs/PILOT_PROTOCOL_v1.80.md",
+      "TEACHER_REVIEW_KIT": "docs/TEACHER_REVIEW_KIT_v1.80.md",
+      "ETHICS_CONSENT": "docs/ETHICS_CONSENT_v1.80.md",
+      "USABILITY_SURVEY": "docs/USABILITY_SURVEY_v1.80.md",
+      "AI_SIMULATED_REVIEW": "docs/AI_SIMULATED_REVIEW_v1.80.md"
+    }
+  },
+  "audio": {
+    "script_rows": 300,
+    "bundled_audio_files": 0,
+    "rights_status": [
+      "pending_original_recording_or_buyout_tts_license"
+    ]
+  },
+  "known_gaps": {
+    "decodability_remediation_rows": 31,
+    "same_word_cross_layer_example_reuse_groups": 0,
+    "cross_word_shared_phrase_groups": 23,
+    "cross_word_same_chinese_translation": 24,
+    "teacher_review_items_pending": 60,
+    "real_student_data": 0,
+    "real_teacher_ratings": 0,
+    "real_usability_responses": 0,
+    "original_audio_files": 0,
+    "legal_registration_done": false,
+    "g4_g7_and_top2000_depth_remaining": true
+  },
+  "evidence_profile": {
+    "evidence_level": "synthetic_ai_assisted",
+    "evidence_label_zh": "AI 辅助原创 + 规则校验 + AI 模拟审校",
+    "human_reviewed": false,
+    "real_student_data": false,
+    "calibrated": false,
+    "calibration_gate_eligible": false,
+    "allowed_claims": [
+      "内容结构与规则审计可复现",
+      "覆盖度与缺口队列可用于内部内容建设",
+      "可作为教学材料的候选稿与打印讲义"
+    ],
+    "forbidden_claims": [
+      "官方课标或教材配套",
+      "真人教师审校通过",
+      "真实学生验证有效",
+      "精准测评或提分保证",
+      "绝对零法律风险"
+    ],
+    "next_required_evidence": [
+      "真人教师分层抽检与双评（100% 可追溯记录）",
+      "伦理/学校审批、监护人同意、学生 assent 与 DPIA",
+      "合规匿名真实试点与 ≥300 人校准（2PL 正式样本建议 500+）",
+      "真人律师对 AI 辅助作者身份与第三方 IPA 字段的书面意见"
+    ],
+    "note": "synthetic=true / human_review=false；本画像不构成法律意见或真实效度证据。"
+  }
+}

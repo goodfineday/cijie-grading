@@ -1,0 +1,143 @@
+{
+  "version": "1.80.0",
+  "kind": "content_quality_lint_v180",
+  "synthetic": true,
+  "human_review": false,
+  "passed": true,
+  "blockers_count": 0,
+  "blockers": [],
+  "warnings_count": 1,
+  "warnings": [
+    "cross_word_same_chinese_translation: 24 条中文译文对应多个词的不同英文例句（需教师复核是否自然）"
+  ],
+  "cards": 300,
+  "examples_checked": 1670,
+  "translations_checked": 1670,
+  "layer_stats": {
+    "core": {
+      "n": 300,
+      "avg_en_words": 7.4,
+      "max_en_words": 13,
+      "avg_zh_chars": 11.61,
+      "max_zh_chars": 20
+    },
+    "sense": {
+      "n": 481,
+      "avg_en_words": 8.19,
+      "max_en_words": 13,
+      "avg_zh_chars": 12.83,
+      "max_zh_chars": 24
+    },
+    "phrase": {
+      "n": 507,
+      "avg_en_words": 9.0,
+      "max_en_words": 13,
+      "avg_zh_chars": 13.35,
+      "max_zh_chars": 23
+    },
+    "usage": {
+      "n": 382,
+      "avg_en_words": 7.31,
+      "max_en_words": 13,
+      "avg_zh_chars": 11.42,
+      "max_zh_chars": 19
+    }
+  },
+  "english_word_count": {
+    "avg": 8.09,
+    "max": 13,
+    "min": 4,
+    "hist": {
+      "7-10": 1313,
+      "11-14": 120,
+      "1-6": 237
+    }
+  },
+  "chinese_char_count": {
+    "avg": 12.45,
+    "max": 24,
+    "min": 5
+  },
+  "same_word_cross_layer_reuse_groups": 0,
+  "same_word_reuse_detail": [],
+  "cross_word_shared_phrase_groups": 23,
+  "cross_word_shared_phrase_note": "同一短语条目同时挂在两个中心词卡片下（如 a handsome young man 同属 man/young），属短语共享，非违规复用。",
+  "cross_word_unexpected_duplicates": 0,
+  "cross_word_unexpected_detail": [],
+  "cross_word_same_chinese_translation": 24,
+  "sensitive_scan": {
+    "categories": [
+      "violence",
+      "adult_substances",
+      "profanity"
+    ],
+    "safe_contexts": [
+      "smoking is banned in public places by law."
+    ],
+    "hits": []
+  },
+  "chinese_naturalness": {
+    "no_cjk": 0,
+    "placeholder": 0,
+    "repeated_chars": 0,
+    "cjk_spaces": 0,
+    "double_punct": 0,
+    "missing_terminal_punct": 0,
+    "latin_letters": 0,
+    "length_outlier": 0,
+    "latin_samples": [],
+    "missing_terminal_samples": []
+  },
+  "english_style": {
+    "cjk": 0,
+    "overlong": 0,
+    "style_issues": 0,
+    "style_samples": []
+  },
+  "missing_target": 0,
+  "v179_legacy_same_word_reuse_after_fix": 0,
+  "stats": {
+    "card_count": 300,
+    "diagnostic_count": 12,
+    "passage_count": 6,
+    "by_band": {
+      "G1": 115,
+      "G2": 80,
+      "G3": 101,
+      "G4": 4
+    },
+    "by_pos": {
+      "adj": 70,
+      "noun": 140,
+      "verb": 90
+    },
+    "with_sense": 300,
+    "with_phrase": 300,
+    "with_usage": 300,
+    "with_cloze_quiz": 300,
+    "depth_basic_complete": 300,
+    "depth_basic_complete_pct": 100.0,
+    "depth_both_complete": 300,
+    "depth_both_complete_pct": 100.0,
+    "synthetic": true,
+    "human_review": false,
+    "schema": "cijie-depth-a-v179",
+    "version": "1.80.0",
+    "with_production_spell": 300,
+    "with_production_zh": 300,
+    "with_both_depths_complete": 300,
+    "supplemented_cards": 58,
+    "supplement": {
+      "total": 58,
+      "sense_entries": 28,
+      "phrase_entries": 30,
+      "sense_words": 28,
+      "phrase_words": 30,
+      "overlap_words": 0,
+      "origin": "cijie_original_ai_assisted_v1.79",
+      "synthetic": true,
+      "human_review": false
+    }
+  },
+  "note": "规则 lint 通过不等于语言质量已被真人教师认可；全部内容仍为 AI 辅助原创（synthetic=true / human_review=false），待教师抽检与真实学生试点。"
+}

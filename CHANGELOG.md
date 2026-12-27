@@ -1,5 +1,13 @@
 # 更新日志
 
+## [1.80.0] — 2026-12-27
+
+- 新增 `learning_loop_v180.py`：拼写 8 类错因诊断、中译英自动预检（6 种判定）、错因统计、错词本（Markdown/打印）与空可用性问卷汇总；`build_launch_pack_v180()` 升级包契约到状态 1.2 并兼容 1.1/1.0。
+- 离线学习应用升级 `dist/cijie-learning-loop-v1.80.html`：拼写错因反馈、中译英预检、周报拼写错因分布、可打印错词本与 Markdown 导出、历史状态迁移；保留 6 周 42 天计划、300 词与 58 条补充层。
+- 改写 8 条用法层例句（look/hear/pay/turn/front/beautiful/evening/bright），同词跨层例句复用 0 组；新增适龄敏感词与中文自然度 lint，1,670 条例句/译文 0 blockers、1 类警告。
+- 新增试点工具包：`docs/PILOT_PROTOCOL_v1.80.md`、`docs/TEACHER_REVIEW_KIT_v1.80.md`、`docs/ETHICS_CONSENT_v1.80.md`、`docs/USABILITY_SURVEY_v1.80.md`、`docs/AI_SIMULATED_REVIEW_v1.80.md`、`docs/MISTAKE_BOOK_v1.80.md`、`dist/cijie-v1.80-mistake-book.html` 与空白记录模板。
+- 全部 AI 辅助内容仍为 `synthetic=true / human_review=false`，真人教师评分 0、真实学生数据 0；不宣称绝对零法律风险。
+
 ## [1.79.0] — 2026-12-27
 
 - 新增 `learning_loop_v179.py`：300 词拼写与中译英输出题、5 级掌握度、错词加练、6 周 42 天衔接营、6 周汇总与 58 条学习端补充层合并。

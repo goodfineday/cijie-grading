@@ -1,0 +1,36 @@
+{
+  "version": "1.80.0",
+  "kind": "mistake_book_print_kit_v180",
+  "synthetic": true,
+  "real_human_data": false,
+  "human_review": false,
+  "items": 4,
+  "words": [
+    "man",
+    "evening",
+    "look",
+    "beautiful"
+  ],
+  "by_error_type": {
+    "missing_letter": {
+      "count": 1,
+      "label": "少写字母"
+    },
+    "extra_letter": {
+      "count": 1,
+      "label": "多写字母"
+    },
+    "transposition": {
+      "count": 1,
+      "label": "相邻字母写反"
+    },
+    "vowel_confusion": {
+      "count": 1,
+      "label": "元音混淆"
+    }
+  },
+  "md_path": "docs/MISTAKE_BOOK_v1.80.md",
+  "html_path": "dist/cijie-v1.80-mistake-book.html",
+  "html_bytes": 5664,
+  "note": "示例记录为 AI 构造，用于演示错词本格式；真实使用时由离线应用从本机匿名记录导出。"
+}
