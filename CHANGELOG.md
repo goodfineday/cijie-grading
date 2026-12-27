@@ -1,5 +1,16 @@
 # 更新日志
 
+## [1.82.0] — 2026-12-28
+
+### 全学段成长路径 · 听说训练闭环 · 内容复核队列 · 对抗校准 · 真实试点台账
+- 新增 `src/cijie/learning_loop_v182.py` 并导出顶层 API：六条原创学段路径（小学低/中/高、小初衔接、初中、高中，不重叠覆盖 G1–G7 15,753 词）、每条 12 周主题计划、300 组离线听力实验室数据（听音选词/听句选义/听写）、7 类拼读支持、4 级写作阶梯与本机进度汇总；全部为原创能力梯度，不是官方课标。
+- 新增单文件离线应用 `dist/cijie-stage-paths-v1.82.html`（314,321 字节；无网络/无第三方资源/0 个随包音频；仅调用设备本地 speechSynthesis；localStorage 保存并可导出 JSON）与可打印指南 `dist/cijie-stage-path-guide-v1.82.md`；`scripts/build_stage_app_v182.py` 与 `scripts/audit_stage_app_v182.py`（16 项通过）。
+- 新增 `scripts/content_lint_v182.py`：300 词 1,670 条例句/译文 0 blockers；全库 23,433 条例句/译文 + 91 篇短文 0 blockers；短语词元屈折 + 宾语插入匹配使未命中由 522 降到 59 条；80 组重复例句、89 组重复译文、126 条敏感词、59 条短语未命中、21 条中文含拉丁字母列入复核。
+- 新增 `scripts/build_review_queue_v182.py`：375 行 `content_review_queue_v182.csv`，全部 `pending_human_review`、已复核 0 行。
+- 新增 `scripts/review_calibration_v182.py`：60 卡 × 7 条件 = 420 探针；可检出缺陷召回 99.3%、干净误报 0.0%、语义错配漏检 100%；明确规则预审盲区，全部为合成数据。
+- 新增 `scripts/pilot_status_v182.py`：空白台账 `pilot_data_template_v182.csv`（0 行），状态 `awaiting_human_data`；新增 `docs/REAL_PILOT_PROTOCOL_v1.82.md`、`docs/AUTHORSHIP_AND_AI_PROVENANCE_v1.82.md`、`docs/PILOT_STATUS_v1.82.md`。
+- 新增 `docs/STAGE_PATHS_v1.82.md`、`docs/LISTENING_LAB_v1.82.md`、`docs/CONTENT_QA_v1.82.md`、`docs/CONTENT_REVIEW_QUEUE_v1.82.md`、`docs/AI_REVIEW_CALIBRATION_v1.82.md`、`docs/UPGRADE_NOTES_v1.82.md` 及 v1.82 健康/一致性/历史守卫/重建/测试脚本；全部 AI 辅助与模拟数据 `synthetic=true / human_review=false`，真实学生数据 0、真人教师评分 0，不宣称提分或绝对零法律风险。
+
 ## [1.81.0] — 2026-12-27
 
 ### 6 周旗舰课程 · 多档案与听写 · 周输出任务与报告 · 全库 lint 基线

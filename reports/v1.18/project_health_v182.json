@@ -1,0 +1,393 @@
+{
+  "version": "1.82.0",
+  "package_version": "1.82.0",
+  "algorithm": {
+    "cgf": "CGF-1.4",
+    "framework": "CiJie-2.2"
+  },
+  "frozen_counts": {
+    "lexicon": 15753,
+    "core": 15753,
+    "usage": 3145,
+    "usage_words": 2852,
+    "senses": 1921,
+    "phrases": 2614,
+    "passages": 91,
+    "topics_rows": 9314,
+    "topics_words": 8848
+  },
+  "stage_paths": {
+    "schemas": {
+      "pack": "cijie-stage-pack-1.0",
+      "app": "cijie-stage-paths-1.0",
+      "progress": "cijie-stage-progress-1.0"
+    },
+    "stage_count": 6,
+    "stages": [
+      {
+        "code": "primary_low",
+        "name_zh": "小学低年级",
+        "grade_bands": [
+          "G1"
+        ],
+        "lexicon_words": 400,
+        "weeks": 12
+      },
+      {
+        "code": "primary_mid",
+        "name_zh": "小学中年级",
+        "grade_bands": [
+          "G2"
+        ],
+        "lexicon_words": 400,
+        "weeks": 12
+      },
+      {
+        "code": "primary_high",
+        "name_zh": "小学高年级",
+        "grade_bands": [
+          "G3"
+        ],
+        "lexicon_words": 1579,
+        "weeks": 12
+      },
+      {
+        "code": "bridge",
+        "name_zh": "小初衔接",
+        "grade_bands": [
+          "G4"
+        ],
+        "lexicon_words": 1608,
+        "weeks": 12
+      },
+      {
+        "code": "junior",
+        "name_zh": "初中",
+        "grade_bands": [
+          "G5",
+          "G6"
+        ],
+        "lexicon_words": 6279,
+        "weeks": 12
+      },
+      {
+        "code": "senior",
+        "name_zh": "高中",
+        "grade_bands": [
+          "G7"
+        ],
+        "lexicon_words": 5487,
+        "weeks": 12
+      }
+    ],
+    "lexicon_words_total": 15753,
+    "phonics_support": 7,
+    "writing_levels": 4,
+    "listening_items": 300,
+    "listening_modes": [
+      "listen_word",
+      "listen_sentence",
+      "dictation"
+    ],
+    "bundled_audio_files": 0,
+    "app_path": "dist/cijie-stage-paths-v1.82.html",
+    "app_bytes": 314321,
+    "app_sha256": "2c02ebc51cf61dec54ef110707b2f263f3f2c4bcdbf7ffc3bd1f1d3d09e349c9",
+    "app_exists": true,
+    "app_audit": {
+      "passed": true,
+      "checks": 16,
+      "issues": []
+    }
+  },
+  "content_lint": {
+    "passed": true,
+    "blockers": 0,
+    "warnings": 5,
+    "warnings_list": [
+      "library_cross_entry_same_example: 80 组（全库不同词条/层共用同一英文例句，已生成 v1.82 复核队列）",
+      "library_cross_entry_same_zh: 89 组（全库不同词条/层共用同一中文译文，已生成 v1.82 复核队列）",
+      "library_phrase_inflection_unverified: 59 条短语仍未用规则匹配（v1.81 为 522 条；已升级词元屈折与宾语插入规则，剩余转人工抽检）",
+      "library_sensitive_context_review: 共 126 条命中适龄敏感词表，其中 65 条为目标词本身或屈折形式，61 条为隐喻/医疗/公共安全等非目标词语境；逐条列入教师抽检队列",
+      "library_zh_ascii: 21 条（不录入阻断）"
+    ],
+    "launch_pack": {
+      "cards": 300,
+      "examples_checked": 1670,
+      "cross_word_unexpected_duplicates": 0,
+      "cross_word_same_chinese_translation": 0,
+      "sensitive_hits": 0
+    },
+    "full_library": {
+      "examples_checked": 23524,
+      "example_rows": 23433,
+      "passage_count": 91,
+      "duplicate_example_groups": 80,
+      "duplicate_zh_groups": 89,
+      "phrases_inflection_unverified": 59,
+      "phrases_inflection_unverified_v181_baseline": 522,
+      "sensitive_scan": {
+        "total": 126,
+        "target_term_or_inflection": 65,
+        "contextual_review": 61,
+        "contextual_samples": [
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "gallant",
+            "matches": [
+              "smoke"
+            ],
+            "ex": "The gallant firefighter went back into the smoke to help the child."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "lack",
+            "matches": [
+              "died"
+            ],
+            "ex": "The plants died from a lack of water."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "sharp",
+            "matches": [
+              "knife"
+            ],
+            "ex": "The knife is sharp."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "blade",
+            "matches": [
+              "knife"
+            ],
+            "ex": "The blade of the knife is sharp."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "dull",
+            "matches": [
+              "knife"
+            ],
+            "ex": "The knife is dull."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "bacteria",
+            "matches": [
+              "kills"
+            ],
+            "ex": "Good soap kills bacteria."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "detect",
+            "matches": [
+              "smoke"
+            ],
+            "ex": "The sensor can detect smoke in the hall."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "puff",
+            "matches": [
+              "smoke"
+            ],
+            "ex": "A puff of smoke rose from the pot."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "plume",
+            "matches": [
+              "smoke"
+            ],
+            "ex": "A plume of smoke rose."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "sensor",
+            "matches": [
+              "smoke"
+            ],
+            "ex": "The sensor detects smoke."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "chimney",
+            "matches": [
+              "smoke"
+            ],
+            "ex": "Thin smoke rose from the old chimney."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "herring",
+            "matches": [
+              "Smoked"
+            ],
+            "ex": "Smoked herring is a winter dish here."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "fireman",
+            "matches": [
+              "smoky"
+            ],
+            "ex": "A fireman checked the smoky hallway."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "sheath",
+            "matches": [
+              "knife"
+            ],
+            "ex": "The knife rests inside a leather sheath."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "conversion",
+            "matches": [
+              "smoke"
+            ],
+            "ex": "The conversion from coal to gas reduced smoke."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "brisket",
+            "matches": [
+              "smoked"
+            ],
+            "ex": "The cook smoked brisket for the party."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "cleave",
+            "matches": [
+              "knife"
+            ],
+            "ex": "The knife can cleave the hard shell."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "pare",
+            "matches": [
+              "knife"
+            ],
+            "ex": "She used a knife to pare the apple."
+          },
+          {
+            "category": "adult_substances",
+            "layer": "core",
+            "word": "flue",
+            "matches": [
+              "Smoke"
+            ],
+            "ex": "Smoke rose slowly through the flue."
+          },
+          {
+            "category": "violence",
+            "layer": "core",
+            "word": "weakly",
+            "matches": [
+              "died"
+            ],
+            "ex": "The lamp glowed weakly before the battery died."
+          }
+        ]
+      },
+      "passages_issues": []
+    }
+  },
+  "content_review_queue": {
+    "status": "awaiting_human_review",
+    "queue_rows": 375,
+    "by_category": {
+      "duplicate_example": 80,
+      "duplicate_translation": 89,
+      "sensitive_context": 126,
+      "phrase_inflection_unverified": 59,
+      "zh_ascii": 21
+    },
+    "reviewed": 0,
+    "csv_path": "reports/v1.18/content_review_queue_v182.csv"
+  },
+  "ai_review_calibration": {
+    "synthetic": true,
+    "human_review": false,
+    "sample_size": 60,
+    "total_probes": 420,
+    "rule_detectable_recall": 0.9933,
+    "clean_false_positive_rate": 0.0,
+    "semantic_swap_miss_rate": 1.0
+  },
+  "real_pilot": {
+    "status": "awaiting_human_data",
+    "rows": 0,
+    "real_student_data": false,
+    "template_path": "reports/v1.18/pilot_data_template_v182.csv",
+    "invalid_rows": 0
+  },
+  "audio": {
+    "bundled_audio_files": 0,
+    "engine": "device_speechSynthesis_only",
+    "recording_script_reference": 300
+  },
+  "known_gaps": {
+    "full_library_duplicate_example_groups": 80,
+    "full_library_duplicate_zh_groups": 89,
+    "full_library_sensitive_hits": 126,
+    "phrases_inflection_unverified": 59,
+    "review_queue_rows_pending": 375,
+    "review_queue_reviewed": 0,
+    "real_student_data": 0,
+    "real_teacher_ratings": 0,
+    "original_audio_files": 0,
+    "legal_registration_done": false,
+    "calibrated": false
+  },
+  "evidence_profile": {
+    "evidence_level": "synthetic_ai_assisted",
+    "evidence_label_zh": "AI 辅助原创 + 规则校验 + AI 模拟审校",
+    "human_reviewed": false,
+    "real_student_data": false,
+    "calibrated": false,
+    "calibration_gate_eligible": false,
+    "allowed_claims": [
+      "内容结构与规则审计可复现",
+      "覆盖度与缺口队列可用于内部内容建设",
+      "可作为教学材料的候选稿与打印讲义"
+    ],
+    "forbidden_claims": [
+      "官方课标或教材配套",
+      "真人教师审校通过",
+      "真实学生验证有效",
+      "精准测评或提分保证",
+      "绝对零法律风险"
+    ],
+    "next_required_evidence": [
+      "真人教师分层抽检与双评（100% 可追溯记录）",
+      "伦理/学校审批、监护人同意、学生 assent 与 DPIA",
+      "合规匿名真实试点与 ≥300 人校准（2PL 正式样本建议 500+）",
+      "真人律师对 AI 辅助作者身份与第三方 IPA 字段的书面意见"
+    ],
+    "note": "synthetic=true / human_review=false；本画像不构成法律意见或真实效度证据。"
+  }
+}

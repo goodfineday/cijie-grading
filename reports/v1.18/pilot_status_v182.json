@@ -1,0 +1,13 @@
+{
+  "version": "1.82.0",
+  "kind": "pilot_status_v182",
+  "status": "awaiting_human_data",
+  "real_student_data": false,
+  "rows": 0,
+  "invalid_rows": 0,
+  "invalid_samples": [],
+  "template_path": "reports/v1.18/pilot_data_template_v182.csv",
+  "data_path": "reports/v1.18/pilot_data_v182.csv",
+  "template_rows": 0,
+  "boundary": "真实学生/教师数据只能由具备知情同意与伦理审查的真人采集；本项目当前为 0 行，任何报告不得把模拟数据写成真实试点。"
+}

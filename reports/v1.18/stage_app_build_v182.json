@@ -1,0 +1,53 @@
+{
+  "version": "1.82.0",
+  "kind": "stage_app_build_v182",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "html_path": "dist/cijie-stage-paths-v1.82.html",
+  "html_bytes": 314321,
+  "html_sha256": "2c02ebc51cf61dec54ef110707b2f263f3f2c4bcdbf7ffc3bd1f1d3d09e349c9",
+  "stage_count": 6,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior"
+  ],
+  "stage_plan_weeks": {
+    "primary_low": 12,
+    "primary_mid": 12,
+    "primary_high": 12,
+    "bridge": 12,
+    "junior": 12,
+    "senior": 12
+  },
+  "lexicon_words_by_stage": {
+    "primary_low": 400,
+    "primary_mid": 400,
+    "primary_high": 1579,
+    "bridge": 1608,
+    "junior": 6279,
+    "senior": 5487
+  },
+  "lexicon_words_total": 15753,
+  "listening_item_count": 300,
+  "listening_modes": [
+    "listen_word",
+    "listen_sentence",
+    "dictation"
+  ],
+  "phonics_support_count": 7,
+  "writing_levels": 4,
+  "bundled_audio_files": 0,
+  "audio_policy": {
+    "engine": "device_speechSynthesis_only",
+    "bundled_audio_files": 0,
+    "rights_status": "no_bundled_audio; device TTS voice availability and quality vary by browser/OS",
+    "not_pronunciation_assessment": true
+  },
+  "source_pack_version": "1.82.0",
+  "boundary": "学段路径为项目原创的能力梯度设计，不是官方课标或教材目录，不声称官方覆盖率；听力训练只调用设备本地语音，不随包分发音频；全部内容为项目原创或 AI 辅助原创（synthetic=true / human_review=false），仍待真人教师复核与真实试点；不宣称学习效果或提分。"
+}

@@ -1,0 +1,17 @@
+{
+  "version": "1.82.0",
+  "kind": "content_review_queue_v182",
+  "synthetic": true,
+  "human_review": false,
+  "queue_rows": 375,
+  "by_category": {
+    "duplicate_example": 80,
+    "duplicate_translation": 89,
+    "sensitive_context": 126,
+    "phrase_inflection_unverified": 59,
+    "zh_ascii": 21
+  },
+  "reviewed": 0,
+  "status": "awaiting_human_review",
+  "csv_path": "reports/v1.18/content_review_queue_v182.csv"
+}

@@ -28,10 +28,10 @@ def _rows(path: Path):
 
 class TestV174Data(unittest.TestCase):
     def test_version_metadata_and_module(self):
-        self.assertEqual(cijie.__version__, "1.81.0")
-        self.assertIn('version = "1.81.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.81.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(_json(".zenodo.json")["version"], "1.81.0")
+        self.assertEqual(cijie.__version__, "1.82.0")
+        self.assertIn('version = "1.82.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.82.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(_json(".zenodo.json")["version"], "1.82.0")
         self.assertEqual(len(SENSE_V174_ENTRIES), 51)
         self.assertEqual(len(PHRASE_V174_ENTRIES), 80)
 
@@ -156,12 +156,12 @@ class TestV174Reports(unittest.TestCase):
         self.assertEqual(len(tp["packs"]), 2)
         for pack in tp["packs"]:
             self.assertEqual(len(pack["files"]), 7)
-        m = _json("dist_data/cijie-1.81.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.81.0")
+        m = _json("dist_data/cijie-1.82.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.82.0")
         self.assertEqual(m["counts"]["senses_phrases"], 4535)
         self.assertEqual(m["counts"]["usage_notes"], 3145)
-        st = _json("dist_data/cijie-1.81.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.81.0")
+        st = _json("dist_data/cijie-1.82.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.82.0")
         self.assertEqual(st["totals"], {"presets": 11, "rows": 31100, "with_core": 31100,
                                         "with_sense": 11082, "with_phrase": 12794, "with_usage": 23128})
 

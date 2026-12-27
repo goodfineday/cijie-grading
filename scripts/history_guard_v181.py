@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -9,6 +10,14 @@ OUT = ROOT / "reports" / "v1.18" / "history_guard_v181.json"
 
 
 def main() -> int:
+    m = re.search(r'__version__\s*=\s*"([^"]+)"', (ROOT / "src" / "cijie" / "__init__.py").read_text(encoding="utf-8"))
+    if (m.group(1) if m else "unknown") != "1.81.0":
+        import importlib
+        import sys
+        sp = str(Path(__file__).resolve().parent)
+        if sp not in sys.path:
+            sys.path.insert(0, sp)
+        return importlib.import_module("history_guard_v182").main()
     checks = []
 
     def add(name: str, ok: bool, detail: str) -> None:

@@ -1,0 +1,767 @@
+{
+  "version": "1.82.0",
+  "kind": "content_lint_v182",
+  "synthetic": true,
+  "human_review": false,
+  "passed": true,
+  "blockers_count": 0,
+  "blockers": [],
+  "warnings_count": 5,
+  "warnings": [
+    "library_cross_entry_same_example: 80 组（全库不同词条/层共用同一英文例句，已生成 v1.82 复核队列）",
+    "library_cross_entry_same_zh: 89 组（全库不同词条/层共用同一中文译文，已生成 v1.82 复核队列）",
+    "library_phrase_inflection_unverified: 59 条短语仍未用规则匹配（v1.81 为 522 条；已升级词元屈折与宾语插入规则，剩余转人工抽检）",
+    "library_sensitive_context_review: 共 126 条命中适龄敏感词表，其中 65 条为目标词本身或屈折形式，61 条为隐喻/医疗/公共安全等非目标词语境；逐条列入教师抽检队列",
+    "library_zh_ascii: 21 条（不录入阻断）"
+  ],
+  "launch_pack": {
+    "cards": 300,
+    "examples_checked": 1670,
+    "translations_checked": 1670,
+    "layer_stats": {
+      "core": {
+        "n": 300,
+        "avg_en_words": 7.4,
+        "max_en_words": 13,
+        "avg_zh_chars": 11.61,
+        "max_zh_chars": 20
+      },
+      "sense": {
+        "n": 481,
+        "avg_en_words": 8.19,
+        "max_en_words": 13,
+        "avg_zh_chars": 12.83,
+        "max_zh_chars": 24
+      },
+      "phrase": {
+        "n": 507,
+        "avg_en_words": 9.02,
+        "max_en_words": 13,
+        "avg_zh_chars": 13.45,
+        "max_zh_chars": 23
+      },
+      "usage": {
+        "n": 382,
+        "avg_en_words": 7.31,
+        "max_en_words": 13,
+        "avg_zh_chars": 11.42,
+        "max_zh_chars": 19
+      }
+    },
+    "english_word_count": {
+      "avg": 8.1,
+      "max": 13,
+      "min": 4
+    },
+    "chinese_char_count": {
+      "avg": 12.48,
+      "max": 24,
+      "min": 5
+    },
+    "same_word_cross_layer_reuse_groups": 0,
+    "cross_word_unexpected_duplicates": 0,
+    "cross_word_same_chinese_translation": 0,
+    "sensitive_hits": 0,
+    "zh_missing_terminal_punct": 0,
+    "zh_latin": 0,
+    "zh_length_outlier": 0,
+    "en_style_issues": 0,
+    "en_overlong": 0,
+    "missing_target": 0
+  },
+  "full_library": {
+    "examples_checked": 23524,
+    "layer_counts": {
+      "core": 15753,
+      "usage": 3145,
+      "sense": 1921,
+      "phrase": 2614,
+      "passages": 91
+    },
+    "example_rows": 23433,
+    "passage_count": 91,
+    "english_word_count": {
+      "avg": 8.06,
+      "max": 17
+    },
+    "chinese_char_count": {
+      "avg": 14.06,
+      "max": 30
+    },
+    "issue_counts": {
+      "missing": 0,
+      "en_style": 0,
+      "en_long": 0,
+      "en_cjk": 0,
+      "placeholder": 0,
+      "zh_no_cjk": 0,
+      "zh_repeat": 0,
+      "zh_space": 0,
+      "zh_punct": 0,
+      "zh_end": 0,
+      "zh_long": 0
+    },
+    "nonphrase_missing_target": 0,
+    "phrases_inflection_unverified": 59,
+    "phrases_inflection_unverified_v181_baseline": 522,
+    "phrases_inflection_unverified_samples": [
+      {
+        "phrase": "put into practice",
+        "example": "The students put their map skills into practice on the hike.",
+        "zh": "学生们在徒步中把地图技能付诸实践。"
+      },
+      {
+        "phrase": "put to use",
+        "example": "She put her sewing skills to use by mending the flags.",
+        "zh": "她用缝纫手艺补好了那些旗子。"
+      },
+      {
+        "phrase": "bring to an end",
+        "example": "The referee brought the match to an end at sunset.",
+        "zh": "日落时裁判结束了比赛。"
+      },
+      {
+        "phrase": "deduce from",
+        "example": "From the footprints we can deduce which way the animal went.",
+        "zh": "从脚印我们可以推断出动物往哪个方向去了。"
+      },
+      {
+        "phrase": "put in order",
+        "example": "Please put the files in order before you leave.",
+        "zh": "离开前请把文件整理好。"
+      },
+      {
+        "phrase": "put right",
+        "example": "A little paint will put the old bench right.",
+        "zh": "刷一点漆就能修好那张旧长椅。"
+      },
+      {
+        "phrase": "put through",
+        "example": "The operator put the call through to the front desk.",
+        "zh": "接线员把电话转接到了前台。"
+      },
+      {
+        "phrase": "put to rest",
+        "example": "The clear results put the rumor to rest.",
+        "zh": "明确的结果让谣言平息了。"
+      },
+      {
+        "phrase": "regard as",
+        "example": "Many visitors regard the old bridge as the town's symbol.",
+        "zh": "许多游客把这座老桥视为小镇的象征。"
+      },
+      {
+        "phrase": "have in mind",
+        "example": "Do you have any particular book in mind?",
+        "zh": "你心里有特别想看的书吗？"
+      },
+      {
+        "phrase": "leave alone",
+        "example": "Please leave the sleeping baby alone.",
+        "zh": "请不要打扰熟睡的婴儿。"
+      },
+      {
+        "phrase": "have a lesson",
+        "example": "We have a music lesson on Wednesday afternoon.",
+        "zh": "我们星期三下午有一节音乐课。"
+      },
+      {
+        "phrase": "bring into effect",
+        "example": "The city brought the new law into effect.",
+        "zh": "该市使新法律生效了。"
+      },
+      {
+        "phrase": "take into consideration",
+        "example": "The planners took the safety of younger children into consideration.",
+        "zh": "规划者把年幼儿童的安全纳入了考虑。"
+      },
+      {
+        "phrase": "not only ... but also",
+        "example": "The project not only saved water but also made the garden greener.",
+        "zh": "这个项目不仅节约了水，还让花园更绿了。"
+      },
+      {
+        "phrase": "either ... or",
+        "example": "You can either walk or take the bus to the museum.",
+        "zh": "你可以步行或乘公交车去博物馆。"
+      },
+      {
+        "phrase": "neither ... nor",
+        "example": "Neither the map nor the sign showed the small path.",
+        "zh": "地图和路标都没有标出那条小路。"
+      },
+      {
+        "phrase": "both ... and",
+        "example": "Both the teacher and the students enjoyed the visit.",
+        "zh": "老师和学生都很喜欢这次参观。"
+      },
+      {
+        "phrase": "allocate something to",
+        "example": "The club allocated half its budget to books.",
+        "zh": "俱乐部把一半预算拨给了图书。"
+      },
+      {
+        "phrase": "attribute A to B",
+        "example": "Historians attribute the town's growth to the new railway.",
+        "zh": "历史学家把小镇的发展归因于新铁路。"
+      },
+      {
+        "phrase": "convert A into B",
+        "example": "The town converted the old station into a community hall.",
+        "zh": "镇上把旧车站改造成了社区礼堂。"
+      },
+      {
+        "phrase": "deviate from the plan",
+        "example": "Bad weather forced us to deviate from the original plan.",
+        "zh": "恶劣天气迫使我们偏离了原计划。"
+      },
+      {
+        "phrase": "exceed expectations",
+        "example": "The small play exceeded all our expectations.",
+        "zh": "这部小剧超出了我们所有人的预期。"
+      },
+      {
+        "phrase": "forgive for",
+        "example": "She forgave her brother for losing her favourite book.",
+        "zh": "她原谅了弟弟弄丢她最喜欢的书。"
+      },
+      {
+        "phrase": "insure against",
+        "example": "The school insured the instruments against damage during the trip.",
+        "zh": "学校为乐器在旅途中的损坏投保。"
+      },
+      {
+        "phrase": "a football game",
+        "example": "The whole town came to watch the football game.",
+        "zh": "全镇的人都来看这场足球赛。"
+      },
+      {
+        "phrase": "a book club",
+        "example": "The book club meets in the school library every month.",
+        "zh": "读书会每月在学校图书馆活动。"
+      },
+      {
+        "phrase": "an oil painting by a painter",
+        "example": "The hall displayed an oil painting by a local painter.",
+        "zh": "大厅里展出了一位本地画家的油画。"
+      },
+      {
+        "phrase": "a bus driver",
+        "example": "The bus driver helped an older passenger carry her bag.",
+        "zh": "公交车司机帮一位年长乘客提包。"
+      },
+      {
+        "phrase": "a pet dog",
+        "example": "Their pet dog waits by the door every afternoon.",
+        "zh": "他们的宠物狗每天下午都在门边等候。"
+      }
+    ],
+    "duplicate_example_groups": 80,
+    "duplicate_zh_groups": 89,
+    "duplicate_example_samples": [
+      {
+        "example": "the sun rises in the east.",
+        "items": [
+          [
+            "core",
+            "east"
+          ],
+          [
+            "usage",
+            "the"
+          ]
+        ]
+      },
+      {
+        "example": "please post the letter before noon.",
+        "items": [
+          [
+            "core",
+            "post"
+          ],
+          [
+            "usage",
+            "post"
+          ]
+        ]
+      },
+      {
+        "example": "press the green button to start the machine.",
+        "items": [
+          [
+            "core",
+            "press"
+          ],
+          [
+            "usage",
+            "press"
+          ]
+        ]
+      },
+      {
+        "example": "take an umbrella in case it rains.",
+        "items": [
+          [
+            "core",
+            "umbrella"
+          ],
+          [
+            "usage",
+            "case"
+          ]
+        ]
+      },
+      {
+        "example": "we often play football after school.",
+        "items": [
+          [
+            "core",
+            "often"
+          ],
+          [
+            "usage",
+            "often"
+          ]
+        ]
+      },
+      {
+        "example": "the weather is perfect for a picnic.",
+        "items": [
+          [
+            "core",
+            "perfect"
+          ],
+          [
+            "usage",
+            "perfect"
+          ]
+        ]
+      },
+      {
+        "example": "the lower shelf holds the heavy books.",
+        "items": [
+          [
+            "core",
+            "lower"
+          ],
+          [
+            "usage",
+            "lower"
+          ]
+        ]
+      },
+      {
+        "example": "she was born in a small town.",
+        "items": [
+          [
+            "core",
+            "born"
+          ],
+          [
+            "usage",
+            "was"
+          ]
+        ]
+      },
+      {
+        "example": "look both ways before you cross the road.",
+        "items": [
+          [
+            "core",
+            "cross"
+          ],
+          [
+            "usage",
+            "cross"
+          ]
+        ]
+      },
+      {
+        "example": "we visit our grandparents on sunday.",
+        "items": [
+          [
+            "core",
+            "sunday"
+          ],
+          [
+            "usage",
+            "sunday"
+          ]
+        ]
+      },
+      {
+        "example": "we will visit the museum tomorrow.",
+        "items": [
+          [
+            "core",
+            "tomorrow"
+          ],
+          [
+            "usage",
+            "will"
+          ]
+        ]
+      },
+      {
+        "example": "the key is at the bottom of the bag.",
+        "items": [
+          [
+            "core",
+            "bottom"
+          ],
+          [
+            "usage",
+            "bottom"
+          ]
+        ]
+      }
+    ],
+    "duplicate_zh_samples": [
+      {
+        "zh": "交卷前请检查答案。",
+        "items": [
+          [
+            "core",
+            "check"
+          ],
+          [
+            "usage",
+            "check"
+          ]
+        ]
+      },
+      {
+        "zh": "太阳从东方升起。",
+        "items": [
+          [
+            "core",
+            "east"
+          ],
+          [
+            "usage",
+            "the"
+          ]
+        ]
+      },
+      {
+        "zh": "房子前面有一个小花园。",
+        "items": [
+          [
+            "core",
+            "front"
+          ],
+          [
+            "sense",
+            "front"
+          ]
+        ]
+      },
+      {
+        "zh": "我们在海滩上玩得很开心。",
+        "items": [
+          [
+            "core",
+            "fun"
+          ],
+          [
+            "usage",
+            "fun"
+          ]
+        ]
+      },
+      {
+        "zh": "冰箱里没有牛奶了。",
+        "items": [
+          [
+            "core",
+            "no"
+          ],
+          [
+            "usage",
+            "no"
+          ]
+        ]
+      },
+      {
+        "zh": "请在中午前把信寄出去。",
+        "items": [
+          [
+            "core",
+            "post"
+          ],
+          [
+            "usage",
+            "post"
+          ]
+        ]
+      },
+      {
+        "zh": "他用锯子锯木头。",
+        "items": [
+          [
+            "core",
+            "saw"
+          ],
+          [
+            "usage",
+            "saw"
+          ]
+        ]
+      },
+      {
+        "zh": "你喜欢哪种音乐？",
+        "items": [
+          [
+            "core",
+            "sort"
+          ],
+          [
+            "sense",
+            "kind"
+          ]
+        ]
+      },
+      {
+        "zh": "湖中央有一座小岛。",
+        "items": [
+          [
+            "core",
+            "island"
+          ],
+          [
+            "sense",
+            "middle"
+          ]
+        ]
+      },
+      {
+        "zh": "出门前穿上外套。",
+        "items": [
+          [
+            "core",
+            "coat"
+          ],
+          [
+            "usage",
+            "put"
+          ]
+        ]
+      },
+      {
+        "zh": "她用一根手指指着地图。",
+        "items": [
+          [
+            "core",
+            "finger"
+          ],
+          [
+            "usage",
+            "finger"
+          ]
+        ]
+      },
+      {
+        "zh": "带把伞，以防下雨。",
+        "items": [
+          [
+            "core",
+            "umbrella"
+          ],
+          [
+            "usage",
+            "case"
+          ]
+        ]
+      }
+    ],
+    "sensitive_scan": {
+      "total": 126,
+      "target_term_or_inflection": 65,
+      "contextual_review": 61,
+      "contextual_samples": [
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "gallant",
+          "matches": [
+            "smoke"
+          ],
+          "ex": "The gallant firefighter went back into the smoke to help the child."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "lack",
+          "matches": [
+            "died"
+          ],
+          "ex": "The plants died from a lack of water."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "sharp",
+          "matches": [
+            "knife"
+          ],
+          "ex": "The knife is sharp."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "blade",
+          "matches": [
+            "knife"
+          ],
+          "ex": "The blade of the knife is sharp."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "dull",
+          "matches": [
+            "knife"
+          ],
+          "ex": "The knife is dull."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "bacteria",
+          "matches": [
+            "kills"
+          ],
+          "ex": "Good soap kills bacteria."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "detect",
+          "matches": [
+            "smoke"
+          ],
+          "ex": "The sensor can detect smoke in the hall."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "puff",
+          "matches": [
+            "smoke"
+          ],
+          "ex": "A puff of smoke rose from the pot."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "plume",
+          "matches": [
+            "smoke"
+          ],
+          "ex": "A plume of smoke rose."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "sensor",
+          "matches": [
+            "smoke"
+          ],
+          "ex": "The sensor detects smoke."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "chimney",
+          "matches": [
+            "smoke"
+          ],
+          "ex": "Thin smoke rose from the old chimney."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "herring",
+          "matches": [
+            "Smoked"
+          ],
+          "ex": "Smoked herring is a winter dish here."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "fireman",
+          "matches": [
+            "smoky"
+          ],
+          "ex": "A fireman checked the smoky hallway."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "sheath",
+          "matches": [
+            "knife"
+          ],
+          "ex": "The knife rests inside a leather sheath."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "conversion",
+          "matches": [
+            "smoke"
+          ],
+          "ex": "The conversion from coal to gas reduced smoke."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "brisket",
+          "matches": [
+            "smoked"
+          ],
+          "ex": "The cook smoked brisket for the party."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "cleave",
+          "matches": [
+            "knife"
+          ],
+          "ex": "The knife can cleave the hard shell."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "pare",
+          "matches": [
+            "knife"
+          ],
+          "ex": "She used a knife to pare the apple."
+        },
+        {
+          "category": "adult_substances",
+          "layer": "core",
+          "word": "flue",
+          "matches": [
+            "Smoke"
+          ],
+          "ex": "Smoke rose slowly through the flue."
+        },
+        {
+          "category": "violence",
+          "layer": "core",
+          "word": "weakly",
+          "matches": [
+            "died"
+          ],
+          "ex": "The lamp glowed weakly before the battery died."
+        }
+      ]
+    },
+    "passages_issues": []
+  },
+  "note": "规则 lint 通过不等于语言质量已被真人教师认可；全部内容仍为项目原创或 AI 辅助原创（synthetic=true / human_review=false），真实教师评审与真实学生试点数据仍为 0。"
+}

@@ -23,9 +23,10 @@ v1.79 面向“质量收口 + 学习机制 2.0 + 6 周衔接营”：新增 58 �
 
 v1.80 新增输出反馈闭环（拼写 8 类错因诊断、中译英 6 判定预检、错词本打印与 Markdown 导出、状态格式 1.2 兼容 1.1/1.0），清零 8 组同词跨层例句复用，内容 lint 2.0 仅剩 24 条跨词相同中文译文警告，并补齐试点流程、伦理同意、教师 60 词抽检表、可用性问卷与 AI 规则预审（synthetic=true / human_review=false）。
 v1.81 把 300 词 6 周衔接营推进为旗舰课程：新增多学生独立档案与全档案备份（状态格式 1.3，兼容 1.2/1.1/1.0）、10 词听写专项（调用设备本地语音，不夹带音频）、6 个周输出任务、家长一页纸/教师观察摘要/6 周结营报告与 Markdown 导出；新增全库内容 lint 基线、AI 模拟教师评审团与模拟班级试点（全部 synthetic=true / human_review=false）；真实学生与真人教师数据仍为 0，不宣称学习效果或绝对零法律风险。
+v1.82 从“6 周旗舰课程”升级为“全学段成长路径 + 听说读写闭环”：新增六条原创学段路径（小学低/中/高、小初衔接、初中、高中，不重叠覆盖 G1–G7 主词库 15,753 词）与每条 12 周主题计划，新增 300 组离线听力实验室数据（听音选词/听句选义/听写三种模式，零随包音频、仅调用设备本地 speechSynthesis）、7 类拼读支持、4 级写作阶梯与本地进度汇总；新增单文件离线应用 dist/cijie-stage-paths-v1.82.html、学段打印指南与阶段包；内容侧升级短语词元屈折与宾语插入匹配、生成全库人工复核队列、AI 规则预审对抗校准与真实试点空白台账；全部 AI 模拟数据仍 synthetic=true / human_review=false，真实教师与真实学生数据仍为 0。
 """
 
-__version__ = "1.81.0"
+__version__ = "1.82.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -130,6 +131,21 @@ from .learning_loop_v181 import (  # noqa: E402
     validate_backup_envelope,
     week_output_task,
     weekly_output_tasks,
+)
+from .learning_loop_v182 import (  # noqa: E402
+    PHONICS_SUPPORT,
+    STAGE_APP_SCHEMA,
+    STAGE_PACK_SCHEMA,
+    STAGE_PATHS,
+    STAGE_PROGRESS_SCHEMA,
+    WRITING_PROGRESSION,
+    build_listening_lab,
+    build_stage_pack_v182,
+    build_stage_plan,
+    placement_to_stage,
+    stage_path,
+    stage_paths,
+    summarize_stage_progress,
 )
 from .review import (
     DIAGNOSIS_SCHEMA,
@@ -326,6 +342,19 @@ __all__ = [
     "validate_backup_envelope",
     "week_output_task",
     "weekly_output_tasks",
+    "STAGE_PACK_SCHEMA",
+    "STAGE_APP_SCHEMA",
+    "STAGE_PROGRESS_SCHEMA",
+    "STAGE_PATHS",
+    "PHONICS_SUPPORT",
+    "WRITING_PROGRESSION",
+    "stage_path",
+    "stage_paths",
+    "placement_to_stage",
+    "build_stage_plan",
+    "build_listening_lab",
+    "summarize_stage_progress",
+    "build_stage_pack_v182",
 ]
 
 

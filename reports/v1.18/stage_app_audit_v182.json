@@ -1,0 +1,92 @@
+{
+  "version": "1.82.0",
+  "kind": "stage_app_audit_v182",
+  "synthetic": true,
+  "human_review": false,
+  "passed": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "pack_version",
+      "ok": true,
+      "detail": "version=1.82.0 schema=cijie-stage-pack-1.0"
+    },
+    {
+      "name": "stage_count_6",
+      "ok": true,
+      "detail": "n=6"
+    },
+    {
+      "name": "stage_lexicon_sum_15753",
+      "ok": true,
+      "detail": "15753"
+    },
+    {
+      "name": "stage_bands_non_overlapping",
+      "ok": true,
+      "detail": "bands cover G1-G7 once"
+    },
+    {
+      "name": "stage_plans_12_weeks",
+      "ok": true,
+      "detail": "6 plans x 12 weeks"
+    },
+    {
+      "name": "listening_items_300",
+      "ok": true,
+      "detail": "items=300"
+    },
+    {
+      "name": "listening_items_self_consistent",
+      "ok": true,
+      "detail": "ok=300/300"
+    },
+    {
+      "name": "listening_policy",
+      "ok": true,
+      "detail": "device TTS only"
+    },
+    {
+      "name": "phonics_and_writing",
+      "ok": true,
+      "detail": "phonics=7 writing=4"
+    },
+    {
+      "name": "boundary_flags",
+      "ok": true,
+      "detail": "synthetic / not official"
+    },
+    {
+      "name": "html_hash_matches_build",
+      "ok": true,
+      "detail": "bytes=314321"
+    },
+    {
+      "name": "offline_clean",
+      "ok": true,
+      "detail": "no external script/style/resource URLs"
+    },
+    {
+      "name": "no_forbidden_claims",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "app_feature_markers",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "inline_script_found",
+      "ok": true,
+      "detail": "chars=15237"
+    },
+    {
+      "name": "javascript_syntax_node_check",
+      "ok": true,
+      "detail": "ok"
+    }
+  ],
+  "html_bytes": 314321,
+  "html_sha256": "2c02ebc51cf61dec54ef110707b2f263f3f2c4bcdbf7ffc3bd1f1d3d09e349c9"
+}

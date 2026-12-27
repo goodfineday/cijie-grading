@@ -31,6 +31,12 @@ def _json(rel: str) -> dict:
 
 
 def check() -> dict:
+    if _version() != "1.81.0":
+        import importlib
+        sp = str(Path(__file__).resolve().parent)
+        if sp not in sys.path:
+            sys.path.insert(0, sp)
+        return importlib.import_module("doc_consistency_v182").check()
     issues: list[dict[str, str]] = []
     checks: list[dict] = []
 

@@ -20,10 +20,10 @@ def _tsv(rel: str) -> list[dict]:
 
 class TestV180FeedbackEngine(unittest.TestCase):
     def test_version_metadata_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.81.0")
+        self.assertEqual(cijie.__version__, "1.82.0")
         self.assertEqual((cijie.__algorithm_version__, cijie.__framework_version__), ("CGF-1.4", "CiJie-2.2"))
-        for rel, needle in (("pyproject.toml", 'version = "1.81.0"'), ("CITATION.cff", "version: 1.81.0"),
-                            (".zenodo.json", '"version": "1.81.0"')):
+        for rel, needle in (("pyproject.toml", 'version = "1.82.0"'), ("CITATION.cff", "version: 1.82.0"),
+                            (".zenodo.json", '"version": "1.82.0"')):
             self.assertIn(needle, (ROOT / rel).read_text(encoding="utf-8"), rel)
         self.assertTrue((ROOT / "src" / "cijie" / "templates" / "learning_loop_v180.html").exists())
         for name in ("APP_STATE_SCHEMA_V180", "FEEDBACK_SCHEMA", "SPELLING_DIAGNOSIS_SCHEMA", "MISTAKE_BOOK_SCHEMA",
@@ -44,7 +44,7 @@ class TestV180FeedbackEngine(unittest.TestCase):
 
     def test_pack_180_contract_preserves_300_and_58(self):
         p = cijie.build_launch_pack_v180()
-        self.assertEqual(p["version"], "1.81.0")
+        self.assertEqual(p["version"], "1.82.0")
         self.assertEqual(p["schema"], "cijie-launch-pack-1.0")
         self.assertEqual(p["app_schema"], "cijie-learning-app-state-1.2")
         self.assertEqual(p["legacy_app_schemas"], ["cijie-learning-app-state-1.1", "cijie-learning-app-state-1.0"])
@@ -52,7 +52,7 @@ class TestV180FeedbackEngine(unittest.TestCase):
         self.assertEqual(len(p["cards"]), 300)
         self.assertEqual(len({c["w"] for c in p["cards"]}), 300)
         st = cijie.pack_stats_v180(p)
-        self.assertEqual(st["version"], "1.81.0")
+        self.assertEqual(st["version"], "1.82.0")
         self.assertEqual(st["by_pos"], {"noun": 140, "verb": 90, "adj": 70})
         self.assertEqual(st["by_band"], {"G1": 115, "G2": 80, "G3": 101, "G4": 4})
         self.assertEqual((st["depth_both_complete"], st["with_production_spell"], st["with_production_zh"]), (300, 300, 300))
@@ -147,7 +147,7 @@ class TestV180FeedbackEngine(unittest.TestCase):
         self.assertEqual(es["distribution"]["transposition"]["count"], 1)
         book = cijie.build_mistake_book(cards, records, history, limit=1)
         self.assertEqual(book["schema"], "cijie-mistake-book-1.0")
-        self.assertEqual(book["version"], "1.81.0")
+        self.assertEqual(book["version"], "1.82.0")
         self.assertEqual(book["total_words_with_mistakes"], 2)
         self.assertEqual(book["truncated_count"], 1)
         self.assertEqual(len(book["items"]), 1)
@@ -352,16 +352,16 @@ class TestV180Artifacts(unittest.TestCase):
         self.assertTrue((ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8").find("v180_offline_learning_loop") >= 0)
 
     def test_dist_data_and_notice_sync(self):
-        dist = ROOT / "dist_data" / "cijie-1.81.0"
-        m = _json("dist_data/cijie-1.81.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.81.0")
+        dist = ROOT / "dist_data" / "cijie-1.82.0"
+        m = _json("dist_data/cijie-1.82.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.82.0")
         self.assertEqual(m["algorithm_version"], "CGF-1.4")
         self.assertEqual((m["counts"]["lexicon"], m["counts"]["core_content"], m["counts"]["usage_notes"], m["counts"]["senses_phrases"]),
                          (15753, 15753, 3145, 4535))
         self.assertEqual(m["evidence_profile"]["evidence_level"], "synthetic_ai_assisted")
         self.assertFalse(m["evidence_profile"]["calibrated"])
-        st = _json("dist_data/cijie-1.81.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.81.0")
+        st = _json("dist_data/cijie-1.82.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.82.0")
         self.assertEqual((st["totals"]["presets"], st["totals"]["rows"]), (11, 31100))
         self.assertEqual((st["totals"]["with_sense"], st["totals"]["with_phrase"], st["totals"]["with_usage"]), (11082, 12794, 23128))
         self.assertFalse(st["evidence_profile"]["calibrated"])
@@ -369,8 +369,8 @@ class TestV180Artifacts(unittest.TestCase):
         self.assertEqual(nr, (ROOT / "src/cijie/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         self.assertEqual(nr, (dist / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        for tok in ("当前发行版：v1.81.0", "dist_data/cijie-1.81.0", "学习端 v1.81 产物", "0 个随包音频",
-                    "synthetic=true / human_review=false", "学习端 v1.81 产物新增旗舰"):
+        for tok in ("当前发行版：v1.82.0", "dist_data/cijie-1.82.0", "学习端 v1.82 产物", "0 个随包音频",
+                    "synthetic=true / human_review=false", "学习端 v1.82 产物新增全学段"):
             self.assertIn(tok, nt)
         self.assertTrue((dist / "manifest.json").exists())
         self.assertTrue((dist / "stage_packs" / "manifest.json").exists())
