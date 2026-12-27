@@ -28,10 +28,10 @@ def _rows(p: Path):
 
 class TestV166Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.71.0")
-        self.assertIn('version = "1.71.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.71.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertIn('"version": "1.71.0"', (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.72.0")
+        self.assertIn('version = "1.72.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.72.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertIn('"version": "1.72.0"', (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
@@ -56,15 +56,15 @@ class TestV166Data(unittest.TestCase):
 
     def test_senses_phrases_expansion(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 3498)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1518, "phrase": 1980})
-        self.assertEqual(len(SENSE_ENTRIES), 1518)
-        self.assertEqual(len(PHRASE_ENTRIES), 1980)
+        self.assertEqual(len(sp), 3884)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1662, "phrase": 2222})
+        self.assertEqual(len(SENSE_ENTRIES), 1662)
+        self.assertEqual(len(PHRASE_ENTRIES), 2222)
         self.assertEqual(len(SENSE_V166_ENTRIES), 41)
         self.assertEqual(len(PHRASE_V166_ENTRIES), 40)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 3498)
-        self.assertEqual(len({r["example_original"] for r in sp}), 3498)
+        self.assertEqual(len({r["example_zh"] for r in sp}), 3884)
+        self.assertEqual(len({r["example_original"] for r in sp}), 3884)
 
     def test_core_overrides_and_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -234,7 +234,7 @@ class TestV166Reports(unittest.TestCase):
         ):
             self.assertTrue((ROOT / rel).exists(), rel)
         for rel, tokens in {
-            "README.md": ["v1.71 当前版本", "3,085", "3,498", "91 篇", "4.9855", "没有真实学生数据"],
+            "README.md": ["v1.72 当前版本", "3,085", "3,884", "91 篇", "4.983", "22,813", "没有真实学生数据"],
             "docs/UPGRADE_NOTES_v1.66.md": ["1.66.0", "2,335", "3,216", "63", "AI 模拟", "不是真人"],
             "CHANGELOG.md": ["## [1.67.0]", "## [1.66.0]", "2,535", "3,295", "4.994"],
             "dist_data/cijie-1.66.0/NOTICE": ["1.66.0", "8,830"],
@@ -253,7 +253,7 @@ class TestV166Reports(unittest.TestCase):
         self.assertNotIn("human_review\": true", (ROOT / "reports" / "v1.18" / "content_review_summary_v166.json").read_text(encoding="utf-8"))
 
     def test_doc_consistency(self):
-        script = ROOT / "scripts" / "doc_consistency_v171.py"
+        script = ROOT / "scripts" / "doc_consistency_v172.py"
         self.assertTrue(script.exists())
         # 直接运行检查（快）
         import subprocess, sys

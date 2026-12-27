@@ -1,0 +1,264 @@
+﻿passage_id	grade_band	title	word	lex_grade	ipa	pos	meaning_zh	count_in_passage	has_original_core
+g1_garden_window	G1	The Garden Window	bean	G2	bin	noun	豆；豆子	2	true
+g1_garden_window	G1	The Garden Window	garden	G2	ˈgɑrdən	noun	花园	2	true
+g1_garden_window	G1	The Garden Window	climb	G2	klaɪm	verb	爬；攀登	1	true
+g1_garden_window	G1	The Garden Window	fill	G3	fɪl	verb	装满；填写	1	true
+g1_garden_window	G1	The Garden Window	little	G2	ˈlɪtəl	det	小的	1	true
+g1_garden_window	G1	The Garden Window	smile	G2	smaɪl	verb	微笑	1	true
+g1_garden_window	G1	The Garden Window	stick	G2	stɪk	noun	棍；枝	1	true
+g1_new_pencil	G1	A New Pencil	picture	G2	ˈpɪkʧər	noun	图画；照片	2	true
+g1_new_pencil	G1	A New Pencil	above	G3	əˈbʌv	prep	在……上方	1	true
+g1_new_pencil	G1	A New Pencil	beside	G3	bɪˈsaɪd	noun	在……旁边	1	true
+g1_new_pencil	G1	A New Pencil	full	G3	fʊl	adj	满的；完整的	1	true
+g1_new_pencil	G1	A New Pencil	hill	G2	hɪl	noun	小山；山丘	1	true
+g1_new_pencil	G1	A New Pencil	idea	G3	aɪˈdiə	noun	想法；主意	1	true
+g1_new_pencil	G1	A New Pencil	let	G3	lɛt	verb	让；允许	1	true
+g1_new_pencil	G1	A New Pencil	together	G4	təˈgɛðər	adv	一起	1	true
+g1_morning_sounds	G1	Morning Sounds	hear	G2	hir	verb	听见	2	true
+g1_morning_sounds	G1	Morning Sounds	sound	G3	saʊnd	noun	声音；听起来	2	true
+g1_morning_sounds	G1	Morning Sounds	bell	G2	bɛl	noun	铃；钟	1	true
+g1_morning_sounds	G1	Morning Sounds	children	G3	ˈʧɪldrən	noun	孩子们	1	true
+g1_morning_sounds	G1	Morning Sounds	first	G2	fɜrst	num	第一；首先	1	true
+g1_morning_sounds	G1	Morning Sounds	gate	G2	geɪt	noun	大门	1	true
+g1_morning_sounds	G1	Morning Sounds	last	G3	læst	adj	最后的；上一个	1	true
+g1_morning_sounds	G1	Morning Sounds	next	G3	nɛkst	adj	下一个；紧接着	1	true
+g1_morning_sounds	G1	Morning Sounds	picture	G2	ˈpɪkʧər	noun	图画；照片	1	true
+g1_morning_sounds	G1	Morning Sounds	ring	G2	rɪŋ	verb	戒指；铃声	1	true
+g1_morning_sounds	G1	Morning Sounds	roof	G2	ruf	noun	屋顶	1	true
+g1_morning_sounds	G1	Morning Sounds	sit	G2	sɪt	verb	坐	1	true
+g1_morning_sounds	G1	Morning Sounds	street	G2	strit	noun	街道	1	true
+g2_library_map	G2	The Library Map	dot	G3	dɑt	noun	点	2	true
+g2_library_map	G2	The Library Map	cushion	G4	ˈkʊʃən	noun	垫子	1	true
+g2_library_map	G2	The Library Map	explore	G5	ɪkˈsplɔr	verb	探索	1	true
+g2_library_map	G2	The Library Map	fold	G3	foʊld	noun	折叠	1	true
+g2_library_map	G2	The Library Map	follow	G3	ˈfɑloʊ	verb	跟随；遵循	1	true
+g2_library_map	G2	The Library Map	left	G3	lɛft	adj	左边的；剩下；离开	1	true
+g2_library_map	G2	The Library Map	reader	G3	ˈridər	noun	读者	1	true
+g2_library_map	G2	The Library Map	reading	G3	ˈridɪŋ	noun	阅读；读物	1	true
+g2_library_map	G2	The Library Map	story	G3	ˈstɔri	noun	故事	1	true
+g2_lost_umbrella	G2	The Lost Umbrella	across	G3	əˈkrɔs	prep	穿过；在……对面	1	true
+g2_lost_umbrella	G2	The Lost Umbrella	bakery	G6	ˈbeɪkəri	noun	面包店	1	true
+g2_lost_umbrella	G2	The Lost Umbrella	cannot	G3	ˈkænɑt	modal	不能；不会	1	true
+g2_lost_umbrella	G2	The Lost Umbrella	let	G3	lɛt	verb	让；允许	1	true
+g2_lost_umbrella	G2	The Lost Umbrella	together	G4	təˈgɛðər	adv	一起	1	true
+g2_weekend_market	G2	Weekend Market	buy	G3	baɪ	verb	购买	2	true
+g2_weekend_market	G2	Weekend Market	basket	G3	ˈbæskət	noun	篮子	1	true
+g2_weekend_market	G2	Weekend Market	honey	G3	ˈhʌni	noun	蜂蜜	1	true
+g2_weekend_market	G2	Weekend Market	jar	G3	ʤɑr	noun	罐子	1	true
+g2_weekend_market	G2	Weekend Market	last	G3	læst	adj	最后的；上一个	1	true
+g2_weekend_market	G2	Weekend Market	market	G3	ˈmɑrkət	noun	市场；集市	1	true
+g2_weekend_market	G2	Weekend Market	share	G3	ʃɛr	verb	分享；份额	1	true
+g2_weekend_market	G2	Weekend Market	stall	G5	stɔl	verb	摊位；停顿	1	true
+g3_science_fair_boat	G3	The Science Fair Boat	closely	G4	ˈkloʊsli	adv	仔细地；紧密地	1	true
+g3_science_fair_boat	G3	The Science Fair Boat	difference	G6	ˈdɪfərəns	noun	差异；区别	1	true
+g3_science_fair_boat	G3	The Science Fair Boat	plastic	G6	ˈplæstɪk	adj	塑料	1	true
+g3_science_fair_boat	G3	The Science Fair Boat	science	G5	ˈsaɪəns	noun	科学	1	true
+g3_balcony_bird	G3	A Bird on the Balcony	balcony	G5	ˈbælkəni	noun	阳台	1	true
+g3_school_concert	G3	The School Concert	announcement	G7	əˈnaʊnsmɛnt	noun	公告	1	true
+g3_school_concert	G3	The School Concert	arrive	G5	ərˈaɪv	verb	到达	1	true
+g3_school_concert	G3	The School Concert	choir	G4	ˈkwaɪər	noun	合唱团	1	true
+g3_school_concert	G3	The School Concert	courtyard	G6	ˈkɔrtˌjɑrd	noun	庭院；院子	1	true
+g4_bridge_repair	G4	The Bridge Repair	footbridge	G7	fˈʊtbrˌɪʤ	noun	人行桥；步行桥	1	true
+g4_bridge_repair	G4	The Bridge Repair	handrail	G6	ˈhænˌdreɪl	noun	栏杆；扶手	1	true
+g4_bridge_repair	G4	The Bridge Repair	neighbor	G5	ˈneɪbər	noun	邻居	1	true
+g4_bridge_repair	G4	The Bridge Repair	repair	G5	rɪˈpɛr	verb	修理	1	true
+g4_repair_cafe	G4	The Repair Café	volunteer	G6	ˌvɑlənˈtɪr	verb	志愿者	3	true
+g4_repair_cafe	G4	The Repair Café	tighten	G6	ˈtaɪtən	verb	收紧；拧紧	1	true
+g4_repair_cafe	G4	The Repair Café	unplug	G6	ənˈplʌg	noun	拔掉插头	1	true
+g4_weather_warning	G4	A Weather Warning	arrive	G5	ərˈaɪv	verb	到达	1	true
+g5_tide_pool_survey	G5	The Tide Pool Survey	coastal	G6	ˈkoʊstəl	adj	沿海的	1	true
+g5_tide_pool_survey	G5	The Tide Pool Survey	plastic	G6	ˈplæstɪk	adj	塑料	1	true
+g5_tide_pool_survey	G5	The Tide Pool Survey	volunteer	G6	ˌvɑlənˈtɪr	verb	志愿者	1	true
+g5_choosing_project	G5	Choosing a Project	filter	G6	ˈfɪltər	verb	过滤；过滤器	2	true
+g5_museum_night	G5	The Museum Night	pottery	G6	ˈpɑtəri	noun	陶器	1	true
+g6_council_meeting	G6	The Council Meeting	supporter	G7	səˈpɔrtər	noun	支持者	1	true
+g1_rain_boots	G1	The Rain Boots	splash	G4	splæʃ	noun	泼溅	3	true
+g1_rain_boots	G1	The Rain Boots	boot	G3	but	noun	靴子	2	true
+g1_rain_boots	G1	The Rain Boots	call	G3	kɔl	verb	打电话；叫	1	true
+g1_rain_boots	G1	The Rain Boots	hold	G2	hoʊld	verb	握住；容纳；举行	1	true
+g1_rain_boots	G1	The Rain Boots	laugh	G2	læf	verb	笑；大笑	1	true
+g1_rain_boots	G1	The Rain Boots	little	G2	ˈlɪtəl	det	小的	1	true
+g1_rain_boots	G1	The Rain Boots	pair	G2	pɛr	noun	一双；一对	1	true
+g1_rain_boots	G1	The Rain Boots	puddle	G5	ˈpʌdəl	noun	水坑	1	true
+g1_rain_boots	G1	The Rain Boots	together	G4	təˈgɛðər	adv	一起	1	true
+g1_rain_boots	G1	The Rain Boots	turn	G2	tɜrn	verb	转动；轮到	1	true
+g1_rain_boots	G1	The Rain Boots	wait	G2	weɪt	verb	等待	1	true
+g1_breakfast_eggs	G1	Breakfast for Two	breakfast	G2	ˈbrɛkfəst	noun	早餐	2	true
+g1_breakfast_eggs	G1	Breakfast for Two	bring	G2	brɪŋ	verb	带来	1	true
+g1_breakfast_eggs	G1	Breakfast for Two	ready	G3	ˈrɛdi	adj	准备好的	1	true
+g2_bean_pot	G2	The Class Bean Pot	pot	G3	pɑt	noun	锅；罐	2	true
+g2_bean_pot	G2	The Class Bean Pot	class	G3	klæs	noun	班级；课	1	true
+g2_bean_pot	G2	The Class Bean Pot	fun	G3	fʌn	noun	乐趣；有趣的	1	true
+g2_bean_pot	G2	The Class Bean Pot	lean	G3	lin	noun	倾斜；瘦的	1	true
+g2_bean_pot	G2	The Class Bean Pot	toward	G3	təˈwɔrd	prep	朝；向	1	true
+g2_bus_stop_sign	G2	The Bus Stop Sign	last	G3	læst	adj	最后的；上一个	1	true
+g3_library_card	G3	The Lost Library Card	librarian	G5	laɪˈbrɛˌriən	noun	图书管理员	2	true
+g3_library_card	G3	The Lost Library Card	neighbor	G5	ˈneɪbər	noun	邻居	1	true
+g4_river_cleanup	G4	The River Cleanup	rubbish	G5	ˈrʌbɪʃ	adj	垃圾	2	true
+g4_river_cleanup	G4	The River Cleanup	plastic	G6	ˈplæstɪk	adj	塑料	1	true
+g5_lantern_calendar	G5	The Lantern Calendar	celebrate	G6	ˈsɛləˌbreɪt	verb	庆祝	1	true
+g5_lantern_calendar	G5	The Lantern Calendar	community	G6	kəˈmjunəti	noun	社区	1	true
+g5_lantern_calendar	G5	The Lantern Calendar	dumpling	G6	ˈdʌmplɪŋ	noun	饺子；团子	1	true
+g5_lantern_calendar	G5	The Lantern Calendar	tradition	G6	trəˈdɪʃən	noun	传统	1	true
+g6_robot_arm	G6	The Robot That Sorted Bottles	controller	G7	kənˈtroʊlər	noun	控制器；主管	1	true
+g6_robot_arm	G6	The Robot That Sorted Bottles	sensor	G7	ˈsɛnsər	noun	传感器	1	true
+g6_robot_arm	G6	The Robot That Sorted Bottles	technology	G7	tɛkˈnɑləʤi	noun	技术	1	true
+g1_sunflower_measure	G1	How Tall Is It?	block	G3	blɑk	noun	积木；街区	4	true
+g1_sunflower_measure	G1	How Tall Is It?	ivy	G4	ˈaɪvi	noun	常春藤	3	true
+g1_sunflower_measure	G1	How Tall Is It?	line	G2	laɪn	noun	线；队伍；台词	3	true
+g1_sunflower_measure	G1	How Tall Is It?	sunflower	G7	ˈsʌnˌflaʊər	noun	向日葵	2	true
+g1_sunflower_measure	G1	How Tall Is It?	wall	G2	wɔl	noun	墙	2	true
+g1_sunflower_measure	G1	How Tall Is It?	add	G3	æd	verb	添加；加	1	true
+g1_sunflower_measure	G1	How Tall Is It?	beside	G3	bɪˈsaɪd	noun	在……旁边	1	true
+g1_sunflower_measure	G1	How Tall Is It?	check	G3	ʧɛk	verb	检查；核对；支票	1	true
+g1_sunflower_measure	G1	How Tall Is It?	height	G3	haɪt	noun	高度	1	true
+g1_sunflower_measure	G1	How Tall Is It?	later	G3	ˈleɪtər	adj	后来；稍后	1	true
+g1_sunflower_measure	G1	How Tall Is It?	leaf	G2	lif	noun	叶子	1	true
+g1_sunflower_measure	G1	How Tall Is It?	reach	G3	riʧ	verb	到达；伸手	1	true
+g1_sunflower_measure	G1	How Tall Is It?	top	G2	tɑp	noun	顶部；最高的	1	true
+g1_shared_apple	G1	One Apple, Two Halves	half	G3	hæf	noun	一半	2	true
+g1_shared_apple	G1	One Apple, Two Halves	share	G3	ʃɛr	verb	分享；份额	2	true
+g1_shared_apple	G1	One Apple, Two Halves	better	G3	ˈbɛtər	adj	更好的	1	true
+g1_shared_apple	G1	One Apple, Two Halves	cut	G2	kʌt	verb	切；剪；削减	1	true
+g1_shared_apple	G1	One Apple, Two Halves	idea	G3	aɪˈdiə	noun	想法；主意	1	true
+g1_shared_apple	G1	One Apple, Two Halves	let	G3	lɛt	verb	让；允许	1	true
+g1_shared_apple	G1	One Apple, Two Halves	plate	G2	pleɪt	noun	盘子；碟子	1	true
+g1_shared_apple	G1	One Apple, Two Halves	sweet	G2	swit	adj	甜的	1	true
+g1_shared_apple	G1	One Apple, Two Halves	taste	G3	teɪst	noun	品尝；味道	1	true
+g2_class_pet_rota	G2	The Class Pet Rota	check	G3	ʧɛk	verb	检查；核对；支票	2	true
+g2_class_pet_rota	G2	The Class Pet Rota	class	G3	klæs	noun	班级；课	2	true
+g2_class_pet_rota	G2	The Class Pet Rota	bottle	G3	ˈbɑtəl	noun	瓶子	1	true
+g2_class_pet_rota	G2	The Class Pet Rota	cage	G3	keɪʤ	noun	笼子	1	true
+g2_class_pet_rota	G2	The Class Pet Rota	call	G3	kɔl	verb	打电话；叫	1	true
+g2_class_pet_rota	G2	The Class Pet Rota	children	G3	ˈʧɪldrən	noun	孩子们	1	true
+g2_class_pet_rota	G2	The Class Pet Rota	feed	G3	fid	verb	喂养；供给	1	true
+g2_class_pet_rota	G2	The Class Pet Rota	hamster	G6	ˈhæmstər	noun	仓鼠	1	true
+g2_class_pet_rota	G2	The Class Pet Rota	twice	G3	twaɪs	noun	两次；两倍	1	true
+g2_new_bus_stop	G2	The New Bus Stop	announcement	G7	əˈnaʊnsmɛnt	noun	公告	1	true
+g2_new_bus_stop	G2	The New Bus Stop	cross	G3	krɔs	verb	穿过；十字	1	true
+g2_new_bus_stop	G2	The New Bus Stop	front	G3	frʌnt	noun	前面；正面	1	true
+g2_new_bus_stop	G2	The New Bus Stop	pavement	G5	ˈpeɪvmənt	noun	人行道；路面	1	true
+g3_solar_kettle	G3	The Sun Warms the Water	graph	G6	græf	noun	图表	1	true
+g3_solar_kettle	G3	The Sun Warms the Water	sunlight	G4	ˈsʌnˌlaɪt	noun	阳光	1	true
+g3_solar_kettle	G3	The Sun Warms the Water	temperature	G6	ˈtɛmprəʧər	noun	温度	1	true
+g3_lost_library_card	G3	The Library Card	borrow	G5	ˈbɑˌroʊ	verb	借入	1	true
+g3_lost_library_card	G3	The Library Card	volcano	G5	vɑlˈkeɪnoʊ	noun	火山	1	true
+g4_seed_paper	G4	Paper That Grows	newspaper	G5	ˈnuzˌpeɪpər	noun	报纸	1	true
+g4_seed_paper	G4	Paper That Grows	science	G5	ˈsaɪəns	noun	科学	1	true
+g4_seed_paper	G4	Paper That Grows	shoot	G5	ʃut	verb	射击；拍摄	1	true
+g4_seed_paper	G4	Paper That Grows	soak	G5	soʊk	verb	浸泡	1	true
+g4_repair_cafe_radio	G4	The Old Radio	buzz	G5	bʌz	verb	嗡嗡声	1	true
+g4_repair_cafe_radio	G4	The Old Radio	carefully	G5	ˈkɛrfəli	adv	仔细地	1	true
+g4_repair_cafe_radio	G4	The Old Radio	unplug	G6	ənˈplʌg	noun	拔掉插头	1	true
+g5_water_audit	G5	The Water Audit	litre	G6	ˈlitər	noun	升	1	true
+g6_debate_school_lights	G6	Should the Lights Stay On?	sensor	G7	ˈsɛnsər	noun	传感器	2	true
+g1_cup_bean	G1	The Bean in the Cup	cup	G2	kʌp	noun	杯子；奖杯	4	true
+g1_cup_bean	G1	The Bean in the Cup	paper	G2	ˈpeɪpər	noun	纸；报纸；论文	3	true
+g1_cup_bean	G1	The Bean in the Cup	bean	G2	bin	noun	豆；豆子	1	true
+g1_cup_bean	G1	The Bean in the Cup	class	G3	klæs	noun	班级；课	1	true
+g1_cup_bean	G1	The Bean in the Cup	later	G3	ˈleɪtər	adj	后来；稍后	1	true
+g1_cup_bean	G1	The Bean in the Cup	leaf	G2	lif	noun	叶子	1	true
+g1_cup_bean	G1	The Bean in the Cup	little	G2	ˈlɪtəl	det	小的	1	true
+g1_cup_bean	G1	The Bean in the Cup	sit	G2	sɪt	verb	坐	1	true
+g1_cup_bean	G1	The Bean in the Cup	sunny	G2	ˈsʌni	adj	晴朗的	1	true
+g1_cup_bean	G1	The Bean in the Cup	wet	G2	wɛt	adj	湿的	1	true
+g1_sock_hat	G1	A Hat for Pip	fall	G2	fɔl	verb	落下；秋天	1	true
+g1_sock_hat	G1	A Hat for Pip	wear	G2	wɛr	verb	穿；戴	1	true
+g2_lost_mitten	G2	The Lost Mitten	found	G3	faʊnd	verb	建立；创办；find 的过去式	2	true
+g2_lost_mitten	G2	The Lost Mitten	lost	G3	lɔst	adj	丢失的；迷路的	2	true
+g2_lost_mitten	G2	The Lost Mitten	mitten	G5	ˈmɪtən	noun	连指手套	2	true
+g2_lost_mitten	G2	The Lost Mitten	art	G3	ɑrt	noun	艺术；美术；技艺	1	true
+g2_lost_mitten	G2	The Lost Mitten	something	G4	ˈsʌmθɪŋ	pron	某物；某事	1	true
+g2_shopping_list	G2	The Shopping List	lily	G3	ˈlɪli	noun	百合花	3	true
+g2_shopping_list	G2	The Shopping List	list	G3	lɪst	noun	名单；清单	2	true
+g2_shopping_list	G2	The Shopping List	basket	G3	ˈbæskət	noun	篮子	1	true
+g2_shopping_list	G2	The Shopping List	else	G3	ɛls	adv	别的；其他	1	true
+g2_shopping_list	G2	The Shopping List	hurt	G3	hɜrt	verb	伤害；疼	1	true
+g2_shopping_list	G2	The Shopping List	let	G3	lɛt	verb	让；允许	1	true
+g2_shopping_list	G2	The Shopping List	oh	G3	oʊ	interj	哦；啊（表示惊讶或明白）	1	true
+g2_shopping_list	G2	The Shopping List	together	G4	təˈgɛðər	adv	一起	1	true
+g3_honey_jar	G3	The Honey Jar	badger	G4	ˈbæʤər	noun	獾	1	true
+g3_honey_jar	G3	The Honey Jar	beehive	G6	ˈbiˌhaɪv	adj	蜂箱；蜂窝	1	true
+g3_honey_jar	G3	The Honey Jar	everyone	G5	ˈɛvriˌwʌn	pron	每个人	1	true
+g3_honey_jar	G3	The Honey Jar	footprint	G6	ˈfʊtˌprɪnt	noun	脚印；足迹	1	true
+g3_honey_jar	G3	The Honey Jar	muddy	G4	ˈmʌdi	adj	泥泞的	1	true
+g3_honey_jar	G3	The Honey Jar	thief	G4	θif	noun	小偷	1	true
+g3_paper_bridge	G3	The Paper Bridge	science	G5	ˈsaɪəns	noun	科学	1	true
+g4_old_radio	G4	The Old Radio	everyone	G5	ˈɛvriˌwʌn	pron	每个人	1	true
+g4_old_radio	G4	The Old Radio	suddenly	G5	ˈsʌdənli	adv	突然	1	true
+g4_seed_swap	G4	The Seed Swap	neighbor	G5	ˈneɪbər	noun	邻居	1	true
+g4_seed_swap	G4	The Seed Swap	sunflower	G7	ˈsʌnˌflaʊər	noun	向日葵	1	true
+g4_seed_swap	G4	The Seed Swap	swap	G5	swɑp	noun	交换	1	true
+g5_solar_cooker	G5	The Solar Cooker Test	conclusion	G6	kənˈkluʒən	noun	结论	1	true
+g6_river_cleanup_data	G6	What the River Cleanup Showed	footbridge	G7	fˈʊtbrˌɪʤ	noun	人行桥；步行桥	1	true
+g1_puddle_frog	G1	The Frog by the Gate	lily	G3	ˈlɪli	noun	百合花	3	true
+g1_puddle_frog	G1	The Frog by the Gate	boot	G3	but	noun	靴子	1	true
+g1_puddle_frog	G1	The Frog by the Gate	gate	G2	geɪt	noun	大门	1	true
+g1_puddle_frog	G1	The Frog by the Gate	laugh	G2	læf	verb	笑；大笑	1	true
+g1_puddle_frog	G1	The Frog by the Gate	stop	G2	stɑp	verb	停止；车站	1	true
+g1_two_cakes	G1	A Good Lunch	half	G3	hæf	noun	一半	1	true
+g1_two_cakes	G1	A Good Lunch	let	G3	lɛt	verb	让；允许	1	true
+g1_two_cakes	G1	A Good Lunch	lunch	G2	lʌnʧ	noun	午餐	1	true
+g1_two_cakes	G1	A Good Lunch	share	G3	ʃɛr	verb	分享；份额	1	true
+g2_fresh_garden	G2	The Garden After Rain	everyone	G5	ˈɛvriˌwʌn	pron	每个人	1	true
+g2_fresh_garden	G2	The Garden After Rain	fence	G3	fɛns	verb	篱笆	1	true
+g2_fresh_garden	G2	The Garden After Rain	fresh	G3	frɛʃ	adj	新鲜的；清新的	1	true
+g2_fresh_garden	G2	The Garden After Rain	seed	G3	sid	noun	种子	1	true
+g2_fresh_garden	G2	The Garden After Rain	slowly	G3	ˈsloʊli	adv	缓慢地	1	true
+g2_librarian_note	G2	The Lost Card	ms	G4	mɪz	noun	女士（称谓）	4	true
+g2_librarian_note	G2	The Lost Card	borrow	G5	ˈbɑˌroʊ	verb	借入	1	true
+g2_librarian_note	G2	The Lost Card	computer	G4	kəmˈpjutər	noun	计算机；电脑	1	true
+g2_librarian_note	G2	The Lost Card	excuse	G3	ɪkˈskjus	verb	借口；原谅	1	true
+g2_librarian_note	G2	The Lost Card	last	G3	læst	adj	最后的；上一个	1	true
+g2_librarian_note	G2	The Lost Card	lost	G3	lɔst	adj	丢失的；迷路的	1	true
+g2_librarian_note	G2	The Lost Card	mine	G3	maɪn	pron	我的；矿井	1	true
+g2_librarian_note	G2	The Lost Card	oh	G3	oʊ	interj	哦；啊（表示惊讶或明白）	1	true
+g3_paper_arch	G3	The Paper Arch	tape	G4	teɪp	noun	胶带；磁带	2	true
+g3_saturday_stall	G3	The Saturday Book Stall	exciting	G5	ɪkˈsaɪtɪŋ	adj	令人兴奋的	1	true
+g3_saturday_stall	G3	The Saturday Book Stall	science	G5	ˈsaɪəns	noun	科学	1	true
+g3_saturday_stall	G3	The Saturday Book Stall	stall	G5	stɔl	verb	摊位；停顿	1	true
+g3_saturday_stall	G3	The Saturday Book Stall	together	G4	təˈgɛðər	adv	一起	1	true
+g4_garden_plan	G4	A Plan Before Planting	borrow	G5	ˈbɑˌroʊ	verb	借入	1	true
+g4_garden_plan	G4	A Plan Before Planting	budget	G5	ˈbʌʤɪt	noun	预算	1	true
+g4_garden_plan	G4	A Plan Before Planting	science	G5	ˈsaɪəns	noun	科学	1	true
+g4_bike_clinic	G4	The Wednesday Bike Clinic	clinic	G6	ˈklɪnɪk	adj	诊所	2	true
+g4_bike_clinic	G4	The Wednesday Bike Clinic	volunteer	G6	ˌvɑlənˈtɪr	verb	志愿者	2	true
+g4_bike_clinic	G4	The Wednesday Bike Clinic	brake	G5	breɪk	verb	刹车	1	true
+g4_bike_clinic	G4	The Wednesday Bike Clinic	repair	G5	rɪˈpɛr	verb	修理	1	true
+g5_solar_oven	G5	Cooking With Sunlight	graph	G6	græf	noun	图表	1	true
+g5_solar_oven	G5	Cooking With Sunlight	limitation	G7	ˌlɪmɪˈteɪʃən	noun	限制；局限	1	true
+g5_solar_oven	G5	Cooking With Sunlight	temperature	G6	ˈtɛmprəʧər	noun	温度	1	true
+g5_museum_guides	G5	Young Guides at the Museum	explanation	G6	ˌɛkspləˈneɪʃən	noun	解释	1	true
+g6_route_survey	G6	Who Rides the Morning Bus?	timetable	G7	ˈtaɪmˌteɪbəl	adj	时间表；课程表	1	true
+g6_pool_test	G6	A Year of Water Tests	clearness	G7	ˈklɪrnəs	noun	清晰；清澈	1	true
+g6_pool_test	G6	A Year of Water Tests	environmental	G7	ɪnˌvaɪrənˈmɛntəl	adj	环境的	1	true
+g6_pool_test	G6	A Year of Water Tests	inspection	G7	ˌɪnˈspɛkʃən	noun	检查	1	true
+g1_red_kite	G1	The Red Kite	blow	G3	bloʊ	verb	吹；打击	1	true
+g1_red_kite	G1	The Red Kite	let	G3	lɛt	verb	让；允许	1	true
+g1_red_kite	G1	The Red Kite	park	G2	pɑrk	noun	公园；停车	1	true
+g1_red_kite	G1	The Red Kite	stop	G2	stɑp	verb	停止；车站	1	true
+g1_red_kite	G1	The Red Kite	windy	G2	ˈwɪndi	adj	有风的；多风的	1	true
+g1_two_tea_cups	G1	Two Cups of Tea	cup	G2	kʌp	noun	杯子；奖杯	2	true
+g1_two_tea_cups	G1	Two Cups of Tea	careful	G2	ˈkɛrfəl	adj	小心的；仔细的	1	true
+g1_two_tea_cups	G1	Two Cups of Tea	let	G3	lɛt	verb	让；允许	1	true
+g1_two_tea_cups	G1	Two Cups of Tea	sit	G2	sɪt	verb	坐	1	true
+g2_weather_chart	G2	Our Weather Chart	chart	G4	ʧɑrt	noun	图表	2	true
+g2_weather_chart	G2	Our Weather Chart	means	G3	minz	noun	方法；手段	2	true
+g2_weather_chart	G2	Our Weather Chart	busy	G3	ˈbɪzi	adj	忙碌的	1	true
+g2_weather_chart	G2	Our Weather Chart	class	G3	klæs	noun	班级；课	1	true
+g2_weather_chart	G2	Our Weather Chart	mean	G3	min	verb	意思是	1	true
+g2_lunch_note	G2	A Note in the Lunch Box	share	G3	ʃɛr	verb	分享；份额	2	true
+g2_lunch_note	G2	A Note in the Lunch Box	bowl	G3	boʊl	noun	碗	1	true
+g2_lunch_note	G2	A Note in the Lunch Box	everyone	G5	ˈɛvriˌwʌn	pron	每个人	1	true
+g2_lunch_note	G2	A Note in the Lunch Box	idea	G3	aɪˈdiə	noun	想法；主意	1	true
+g2_lunch_note	G2	A Note in the Lunch Box	let	G3	lɛt	verb	让；允许	1	true
+g3_shelf_map	G3	The Shelf Map	librarian	G5	laɪˈbrɛˌriən	noun	图书管理员	1	true
+g3_shelf_map	G3	The Shelf Map	maze	G4	meɪz	noun	迷宫	1	true
+g3_bean_tent	G3	The Bean Tent	together	G4	təˈgɛðər	adv	一起	1	true
+g4_battery_box	G4	The Battery Box	battery	G5	ˈbætəri	noun	电池	3	true
+g4_battery_box	G4	The Battery Box	collection	G6	kəˈlɛkʃən	noun	收藏；收集	1	true
+g4_battery_box	G4	The Battery Box	rubbish	G5	ˈrʌbɪʃ	adj	垃圾	1	true
+g4_battery_box	G4	The Battery Box	volunteer	G6	ˌvɑlənˈtɪr	verb	志愿者	1	true
+g4_quiet_hour	G4	A Quiet Hour	screen	G5	skrin	verb	屏幕；屏风	1	true
+g6_early_bus	G6	The Bus That Left Early	complaining	G7	kəmˈpleɪnɪŋ	verb	抱怨	1	true
+g6_early_bus	G6	The Bus That Left Early	timetable	G7	ˈtaɪmˌteɪbəl	adj	时间表；课程表	1	true

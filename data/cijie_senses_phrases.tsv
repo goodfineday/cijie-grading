@@ -1517,6 +1517,150 @@ sense	tidy.v171.1	tidy	adj	整洁的	His desk is always tidy, with pencils in a 
 sense	tidy.v171.2	tidy	verb	整理	We tidy the reading corner every Friday afternoon.	G2	我们每周五下午整理阅读角。
 sense	organize.v171.1	organize	verb	组织	The students organized a charity book sale for the village.	G6	学生们为村里组织了一场慈善书展。
 sense	organize.v171.2	organize	verb	整理；安排	She organized her notes by topic before the exam.	G6	考试前她按主题整理了笔记。
+sense	boy.v172.1	boy	noun	男孩	The boy in the blue jacket carried the class hamster home safely.	G1	穿蓝夹克的男孩安全地把班级仓鼠带回了家。
+sense	boy.v172.2	boy	noun	儿子（非正式）	Their boy is learning to ride a bike without training wheels.	G2	他们的儿子正在学骑不带辅助轮的白行车。
+sense	girl.v172.1	girl	noun	女孩	A girl from the art club painted a bright mural on the wall.	G1	美术社团的一个女孩在墙上画了一幅明快的壁画。
+sense	girl.v172.2	girl	noun	女儿	Their youngest girl helps look after the garden.	G2	他们最小的女儿帮忙照看菜园。
+sense	tree.v172.1	tree	noun	树	A tall tree outside the window dropped yellow leaves all morning.	G1	窗外那棵高高的树整个上午都在落黄叶。
+sense	river.v172.1	river	noun	河；河流	The river ran slowly past the stone bridge and the wheat fields.	G1	河水缓缓流过石桥和麦田。
+sense	boat.v172.1	boat	noun	小船	A wooden boat tied to the dock rocked gently in the wind.	G1	拴在码头的一条木船在风中轻轻摇晃。
+sense	boat.v172.2	boat	verb	乘船；划船	We usually boat to the island on clear summer days.	G4	晴朗的夏日我们通常乘船去那个岛。
+sense	horse.v172.1	horse	noun	马	A brown horse trotted around the ring while the children watched.	G1	孩子们观看时，一匹棕马绕着围场小跑。
+sense	food.v172.1	food	noun	食物	The warm food on the table smelled better than anything else.	G1	桌上的热饭比其他任何东西都香。
+sense	hair.v172.1	hair	noun	头发	Her hair blew across her face as she opened the gate.	G1	她开大门时，头发被风吹到了脸上。
+sense	baby.v172.1	baby	noun	婴儿	The baby laughed when her sister made a funny face.	G1	姐姐做鬼脸时，婴儿笑了起来。
+sense	baby.v172.2	baby	adj	幼小的；小型的	A baby rabbit hid under the lettuce leaves.	G2	一只幼兔躲在生菜叶下面。
+sense	uncle.v172.1	uncle	noun	叔叔；舅舅	My uncle taught me how to fix a loose button.	G1	我叔叔教我怎么缝好松掉的纽扣。
+sense	mouth.v172.1	mouth	noun	嘴；口	He covered his mouth when he coughed on the bus.	G1	他在公交车上咳嗽时捂住了嘴。
+sense	week.v172.1	week	noun	星期；周	We practised the song three times during the week before the show.	G1	演出前那一周，我们把这首歌练了三遍。
+sense	summer.v172.1	summer	noun	夏天	Summer brought long evenings and the smell of cut grass.	G1	夏天带来了漫长的傍晚和青草的气味。
+sense	bird.v172.1	bird	noun	鸟	A small bird built its nest under the roof of the shed.	G1	一只小鸟在棚屋屋檐下筑了巢。
+sense	aunt.v172.1	aunt	noun	姑妈；阿姨	My aunt brought a box of peaches from her garden.	G1	我姑妈从她的园子里带来一箱桃子。
+sense	sister.v172.1	sister	noun	姐妹	My sister shared her umbrella with me on the way home.	G1	回家的路上，姐姐和我共撑一把伞。
+sense	box.v172.1	box	noun	盒子；箱子	A wooden box under the bed held old letters and photos.	G2	床下的木箱里装着旧信件和照片。
+sense	box.v172.2	box	verb	把……装箱	Please box the books carefully before we move them.	G4	搬书之前请把它们仔细装箱。
+sense	library.v172.1	library	noun	图书馆	The library stays open late during the exam week.	G2	考试周期间图书馆开放到很晚。
+sense	shore.v172.1	shore	noun	岸；海岸	The fishermen pulled their boat onto the quiet shore.	G2	渔民们把船拉上了静静的岸边。
+sense	chair.v172.1	chair	noun	椅子	A folding chair stood beside the piano for the visitor.	G1	钢琴旁为客人放着一把折叠椅。
+sense	chair.v172.2	chair	verb	主持（会议）	The monitor will chair the class meeting tomorrow.	G6	班长明天将主持班会。
+sense	daughter.v172.1	daughter	noun	女儿	Their daughter won a prize for her model bridge.	G1	他们的女儿凭一座桥梁模型获了奖。
+sense	forest.v172.1	forest	noun	森林	The forest was cool and quiet after the morning rain.	G2	晨雨过后，森林凉爽而安静。
+sense	island.v172.1	island	noun	岛	A small island lay beyond the harbour, covered with pine trees.	G2	港口外有一座小岛，长满了松树。
+sense	office.v172.1	office	noun	办公室	The office door was open, so she knocked softly.	G2	办公室的门开着，她还是轻轻敲了敲。
+sense	hill.v172.1	hill	noun	小山；山丘	We walked up the hill to watch the sunrise.	G2	我们爬上小山去看日出。
+sense	hall.v172.1	hall	noun	大厅；礼堂	The whole school gathered in the hall for the science show.	G2	全校师生聚集在礼堂观看科学展示。
+sense	history.v172.1	history	noun	历史	Local history became exciting when the class visited the old mill.	G3	全班参观老磨坊后，地方历史变得生动起来。
+sense	plain.v172.1	plain	noun	平原	Cattle grazed across the wide plain beneath a pale sky.	G3	苍白的天幕下，牛群在辽阔的平原上吃草。
+sense	plain.v172.2	plain	adj	朴素的；清楚的	The rules were written in plain words so everyone could follow them.	G3	规则写得简单明了，每个人都能照做。
+sense	south.v172.1	south	noun	南方；南部	Many birds fly south before the first frost.	G3	初霜到来前，许多鸟飞往南方。
+sense	south.v172.2	south	adj	南方的；南部的	The south window gets warm sunlight all afternoon.	G3	朝南的窗户整个下午都能照到温暖的阳光。
+sense	milk.v172.1	milk	noun	牛奶	A warm glass of milk helped him fall asleep.	G1	一杯热牛奶帮他睡着了。
+sense	milk.v172.2	milk	verb	挤奶	They milk the cows early every morning.	G4	他们每天清晨早早去挤牛奶。
+sense	lake.v172.1	lake	noun	湖	We rowed to the middle of the lake and stopped to listen.	G2	我们把船划到湖中央，停下来倾听。
+sense	tall.v172.1	tall	adj	高的	A tall pine shaded the corner of the playground.	G1	一棵高大的松树为操场一角遮阴。
+sense	car.v172.1	car	noun	汽车	Their car was parked under the tree near the station.	G1	他们的汽车停在车站附近的树下。
+sense	hat.v172.1	hat	noun	帽子	He wore a straw hat while working in the field.	G1	他在田里干活时戴着一顶草帽。
+sense	officer.v172.1	officer	noun	官员；警官	A police officer helped the children cross the busy road.	G3	一位警察帮助孩子们穿过繁忙的道路。
+sense	page.v172.1	page	noun	页	She turned the page and found a map of the island.	G2	她翻过一页，发现了一张岛屿地图。
+sense	nurse.v172.1	nurse	noun	护士	The nurse checked his temperature before the doctor came in.	G2	医生进来前，护士给他量了体温。
+sense	sand.v172.1	sand	noun	沙子	The children built a castle out of wet sand at the water's edge.	G2	孩子们在水边用湿沙堆了一座城堡。
+sense	animal.v172.1	animal	noun	动物	Every animal in the shelter needs food, water and gentle care.	G2	收容所里的每只动物都需要食物、水和细心照料。
+sense	cloth.v172.1	cloth	noun	布；布料	The tailor cut the soft cloth into a neat little curtain.	G2	裁缝把这块柔软的布裁成了一条小巧整齐的窗帘。
+sense	sick.v172.1	sick	adj	生病的；不适的	He felt sick after the long ride, so he rested by the window.	G3	长途乘车后他觉得不舒服，便在窗边休息。
+sense	sick.v172.2	sick	adj	厌倦的	She was sick of waiting and decided to walk home.	G4	她等烦了，决定步行回家。
+sense	cabin.v172.1	cabin	noun	小屋；船舱	They stayed in a small log cabin near the lake.	G3	他们住在湖边的一间小木屋里。
+sense	teacher.v172.1	teacher	noun	教师；老师	The teacher showed the class how to measure the rain.	G1	老师教全班怎样测量降雨量。
+sense	beauty.v172.1	beauty	noun	美；美景	The beauty of the snow-covered hills made everyone stop talking.	G3	白雪覆盖的山丘之美让大家都不说话了。
+sense	golden.v172.1	golden	adj	金色的	Golden sunlight filled the classroom before the bell rang.	G3	铃响前，金色的阳光洒满了教室。
+sense	mountain.v172.1	mountain	noun	山；山脉	A narrow path led up the mountain to a small temple.	G1	一条窄路沿着山通向一座小庙。
+sense	race.v172.1	race	noun	比赛；赛跑	The relay race ended with cheers from both sides.	G2	接力赛在双方啦啦队的欢呼声中结束。
+sense	race.v172.2	race	noun	种族	Our class discussed how to treat people of every race with respect.	G6	全班讨论了如何尊重每一个种族的人。
+sense	race.v172.3	race	verb	疾行；参赛	He raced to the gate when he heard the ice-cream van.	G3	听到冰淇淋车的声音，他飞快地跑向大门。
+sense	tail.v172.1	tail	noun	尾巴	The puppy wagged its tail whenever the children came home.	G3	孩子们一回家，小狗就摇尾巴。
+sense	silver.v172.1	silver	noun	银	The old spoon was made of silver and polished by hand.	G3	那把旧勺子是用银做的，由手工打磨。
+sense	silver.v172.2	silver	adj	银色的	A silver moon hung over the quiet harbour.	G3	一轮银月悬在安静的港湾上空。
+sense	supper.v172.1	supper	noun	晚饭	We had soup and bread for supper after the football match.	G2	足球赛结束后，我们晚饭喝了汤、吃了面包。
+sense	brave.v172.1	brave	adj	勇敢的	The brave girl told the truth even though she was nervous.	G2	那个勇敢的女孩虽然紧张，还是说了实话。
+sense	opportunity.v172.1	opportunity	noun	机会	The science fair gave every student an opportunity to explain an idea.	G6	科技节给了每个学生解释自己想法的机会。
+sense	society.v172.1	society	noun	社会	Every small act of kindness helps make society warmer.	G5	每一个小小的善举都能让社会更温暖。
+sense	bottom.v172.1	bottom	noun	底部；最下面	The key was found at the bottom of the old toy box.	G3	钥匙在旧玩具箱底下找到了。
+sense	building.v172.1	building	noun	建筑物；大楼	The new library building uses large windows to save electricity.	G4	新图书馆大楼用大窗户来节省电力。
+sense	government.v172.1	government	noun	政府	The local government built a footbridge to make the road safer.	G5	当地政府修建了一座人行天桥，让道路更安全。
+sense	interesting.v172.1	interesting	adj	有趣的	The guide told an interesting story about the bridge's builder.	G3	导游讲了一个关于建桥人的有趣故事。
+sense	attempt.v172.1	attempt	noun	尝试	Her first attempt at making dumplings looked funny but tasted good.	G4	她第一次包饺子样子滑稽，味道却不错。
+sense	attempt.v172.2	attempt	verb	尝试；企图	He attempted to fix the clock with a small screwdriver.	G5	他试着用小螺丝刀修那座钟。
+sense	special.v172.1	special	adj	特别的	The school prepared a special lunch for the visiting students.	G2	学校为来访的学生准备了特别午餐。
+sense	drawing.v172.1	drawing	noun	绘画；图画	A drawing of the old bridge won a prize in the art show.	G3	一幅老桥的画在美术展上获了奖。
+sense	dozen.v172.1	dozen	noun	一打；十二个	A dozen eggs were packed carefully in the basket.	G3	一打鸡蛋被小心地装进了篮子里。
+sense	excitement.v172.1	excitement	noun	兴奋；激动	The whole class waited with excitement for the bus to the museum.	G5	全班兴奋地等着去博物馆的校车。
+sense	frightened.v172.1	frightened	adj	害怕的；受惊的	The frightened kitten hid behind the washing machine.	G4	受惊的小猫躲在洗衣机后面。
+sense	appear.v172.1	appear	verb	出现	A rainbow appeared above the hills after the rain.	G3	雨停后，山丘上方出现了一道彩虹。
+sense	appear.v172.2	appear	verb	似乎；看来	The problem appeared easy, but it needed careful thought.	G5	这道题看似简单，却需要仔细思考。
+sense	ear.v172.1	ear	noun	耳朵	She listened closely with one ear against the wooden door.	G1	她把一只耳朵贴在木门上仔细听。
+sense	fairy.v172.1	fairy	noun	仙女；童话中的精灵	In the story, a kind fairy turned a pumpkin into a coach.	G3	故事里，一位善良的仙女把南瓜变成了一辆马车。
+sense	gate.v172.1	gate	noun	大门	The school gate opened at seven in the morning.	G2	学校大门早上七点打开。
+sense	nose.v172.1	nose	noun	鼻子	The cold wind made his nose red before he reached home.	G1	到家前，冷风把他的鼻子吹红了。
+sense	opinion.v172.1	opinion	noun	意见；看法	In my opinion, the park needs more shaded benches.	G4	在我看来，公园需要更多带遮阴的长椅。
+sense	childhood.v172.1	childhood	noun	童年	He spent his childhood in a village surrounded by rice fields.	G5	他的童年是在一个被稻田环绕的村庄里度过的。
+sense	sad.v172.1	sad	adj	难过的；悲伤的	She felt sad when her best friend moved to another city.	G1	最好的朋友搬到另一座城市时，她很难过。
+sense	stream.v172.1	stream	noun	小溪	A clear stream ran beside the path, full of tiny fish.	G3	一条清澈的小溪沿着小路流淌，里面有许多小鱼。
+sense	stream.v172.2	stream	verb	流动；照射	Sunlight streamed through the window and warmed the floor.	G5	阳光透过窗户照进来，暖了地板。
+sense	fancy.v172.1	fancy	adj	精致的；花哨的	The bakery had fancy cakes in the window.	G3	面包店的橱窗里摆着精致的蛋糕。
+sense	fancy.v172.2	fancy	verb	想要；喜欢	Do you fancy a cup of hot tea after the walk?	G5	散步后你想喝杯热茶吗？
+sense	cat.v172.1	cat	noun	猫	A grey cat slept on the warm hood of the old car.	G1	一只灰猫睡在旧汽车温暖的引擎盖上。
+sense	creature.v172.1	creature	noun	生物；动物	A tiny creature moved across the wet leaf in the garden.	G3	一只小生物爬过花园里湿润的叶子。
+sense	kitchen.v172.1	kitchen	noun	厨房	The smell of fresh bread filled the kitchen.	G1	新鲜面包的香味弥漫了厨房。
+sense	east.v172.1	east	noun	东方；东部	The sun rises in the east and lights up the river.	G3	太阳从东方升起，照亮了河面。
+sense	east.v172.2	east	adj	东部的；东方的	The east gate of the park stays open until nine.	G3	公园东门一直开到九点。
+sense	month.v172.1	month	noun	月；月份	They saved a little money each month for the school trip.	G1	他们每月存一点钱，为学校旅行做准备。
+sense	opening.v172.1	opening	noun	开幕；开口	The opening of the new sports hall drew a large crowd.	G4	新体育馆的落成开放吸引了大批人群。
+sense	opening.v172.2	opening	noun	空缺；机会	There is an opening for a student helper at the library.	G6	图书馆有一个学生助理的空缺。
+sense	companion.v172.1	companion	noun	同伴；伴侣	A quiet dog was his faithful companion on long walks.	G4	一只安静的狗是他长途散步时忠实的伙伴。
+sense	courage.v172.1	courage	noun	勇气	It took courage to speak in front of the whole school.	G3	在全校师生面前发言需要勇气。
+sense	cousin.v172.1	cousin	noun	堂（表）兄弟姐妹	My cousin and I built a model boat during the holiday.	G1	假期里我和表兄一起做了一艘模型船。
+sense	nest.v172.1	nest	noun	鸟巢；巢	Two young birds waited in their nest for their mother.	G2	两只雏鸟在巢里等妈妈回来。
+sense	task.v172.1	task	noun	任务	Our group finished the cleaning task before the bell rang.	G3	铃响前我们小组完成了清洁任务。
+sense	occasion.v172.1	occasion	noun	场合；时刻	She wore the blue dress only on special occasions.	G5	她只在特殊场合穿那条蓝裙子。
+sense	lovely.v172.1	lovely	adj	可爱的；美好的	We had a lovely afternoon picking apples by the river.	G2	我们在河边摘苹果，度过了一个美好的下午。
+sense	prince.v172.1	prince	noun	王子	The prince in the play gave his crown to a poor farmer.	G3	剧中的王子把王冠送给了一位贫苦农夫。
+sense	stranger.v172.1	stranger	noun	陌生人	A stranger helped her pick up the books she had dropped.	G3	一位陌生人帮她捡起了掉落的书。
+sense	fortune.v172.1	fortune	noun	运气	We had the good fortune to see a rainbow from the hill.	G4	我们很幸运，从山上看到了彩虹。
+sense	fortune.v172.2	fortune	noun	财富	The merchant lost his fortune in a storm at sea.	G6	那位商人在海上风暴中失去了财富。
+sense	queen.v172.1	queen	noun	女王；王后	The queen visited the village school and read a story to the children.	G3	女王参观了村里的学校，还给孩子们读了一个故事。
+sense	cap.v172.1	cap	noun	帽子；盖子	He pulled his cap down as the wind grew stronger.	G2	风越来越大，他把帽子往下拉了拉。
+sense	cap.v172.2	cap	noun	盖子；帽状物	She screwed the cap back onto the bottle.	G3	她把瓶盖重新拧回瓶子上。
+sense	hungry.v172.1	hungry	adj	饥饿的	The hungry children hurried home for dinner.	G1	饥饿的孩子们赶回家吃晚饭。
+sense	stairs.v172.1	stairs	noun	楼梯	She carried the box carefully up the stairs.	G2	她小心地抱着箱子走上楼梯。
+sense	alive.v172.1	alive	adj	活着的	The old tree is still alive after a hundred winters.	G3	这棵老树经历百年寒冬依然活着。
+sense	brain.v172.1	brain	noun	大脑	Sleep helps your brain remember what you learned today.	G3	睡眠帮助大脑记住今天学的内容。
+sense	cottage.v172.1	cottage	noun	小屋；村舍	A white cottage stood at the end of the lane.	G3	小巷尽头有一间白色小屋。
+sense	deck.v172.1	deck	noun	甲板；（纸牌的）一副	Passengers stood on the deck and watched the dolphins.	G4	乘客们站在甲板上看海豚。
+sense	deck.v172.2	deck	noun	一副（纸牌）	We played cards with a new deck by the fire.	G4	我们在炉火旁用一副新牌玩牌。
+sense	soldier.v172.1	soldier	noun	士兵	A young soldier wrote a letter to his mother from the camp.	G3	一位年轻士兵从营地给母亲写了封信。
+sense	valley.v172.1	valley	noun	山谷	A river wound through the green valley below the village.	G3	一条河蜿蜒穿过村庄下方的绿色山谷。
+sense	march.v172.1	march	verb	行进；齐步走	The students marched into the hall in two neat lines.	G3	学生们排成两列整齐地走进礼堂。
+sense	march.v172.2	march	noun	三月（March）	Our school sports day is usually held in March.	G3	学校运动会通常在三月举行。
+sense	bell.v172.1	bell	noun	铃；钟	The morning bell rang just as the rain stopped.	G2	雨刚停，晨铃就响了。
+sense	shadow.v172.1	shadow	noun	影子；阴影	The old tree cast a long shadow across the playground.	G3	老树在操场上投下长长的影子。
+sense	net.v172.1	net	noun	网	The fisherman mended his net on the beach.	G3	渔夫在海滩上补渔网。
+sense	daily.v172.1	daily	adj	每日的；日常的	Reading for twenty minutes is a useful daily habit.	G3	每天阅读二十分钟是个有益的日常习惯。
+sense	meaning.v172.1	meaning	noun	意思；含义	Can you guess the meaning of the new word from the picture?	G3	你能根据图片猜出新词的意思吗？
+sense	handsome.v172.1	handsome	adj	英俊的	The handsome young actor thanked the audience with a bow.	G4	那位英俊的年轻演员鞠躬感谢观众。
+sense	marriage.v172.1	marriage	noun	婚姻	Their parents celebrated twenty years of marriage with a family dinner.	G4	父母用一顿家宴庆祝结婚二十年。
+sense	movement.v172.1	movement	noun	运动；移动	The gentle movement of the boat made her sleepy.	G5	小船轻轻的晃动让她犯困。
+sense	distant.v172.1	distant	adj	遥远的	A distant bell rang from across the valley.	G4	山谷对面传来遥远的钟声。
+sense	splendid.v172.1	splendid	adj	壮丽的；极好的	The view from the top of the hill was splendid in the evening light.	G4	暮色中从山顶望去的景色壮丽极了。
+sense	sufficient.v172.1	sufficient	adj	足够的	Sufficient water and rest will help the plants grow well.	G5	充足的水和休息有助于植物长好。
+sense	pleasant.v172.1	pleasant	adj	令人愉快的；宜人的	We had a pleasant walk along the tree-lined road.	G4	我们沿着绿树成荫的路愉快地散步。
+sense	information.v172.1	information	noun	信息；资料	The noticeboard gives useful information about the weekend trip.	G6	公告栏提供了周末旅行的有用信息。
+sense	training.v172.1	training	noun	训练；培训	The new members receive basic first-aid training.	G4	新成员接受基础急救培训。
+sense	electronic.v172.1	electronic	adj	电子的	Electronic tickets can be stored on your phone.	G5	电子票可以保存在手机里。
+sense	usually.v172.1	usually	adv	通常	I usually walk to school when the weather is fine.	G1	天气好时我通常步行上学。
+sense	immediately.v172.1	immediately	adv	立即；马上	He called the teacher immediately when he saw the smoke.	G6	他一看到烟就立即给老师打了电话。
+sense	carefully.v172.1	carefully	adv	仔细地；小心地	Read the labels carefully before you use the cleaning liquid.	G5	使用清洁液前请仔细阅读标签。
+sense	exactly.v172.1	exactly	adv	确切地；正是	The train left exactly at eight o'clock.	G4	火车八点整出发。
+sense	quietly.v172.1	quietly	adv	安静地；轻声地	The children walked quietly past the sleeping baby.	G4	孩子们轻轻地走过睡着的婴儿。
+sense	somewhere.v172.1	somewhere	adv	在某处；到某处	I left my keys somewhere near the front door.	G5	我把钥匙落在了前门附近的什么地方。
 phrase	phrase.0001	get up		起床	I get up at six on school days.	G1	上学日我六点起床。
 phrase	phrase.0002	go to bed		上床睡觉	The children go to bed before nine.	G1	孩子们九点前上床睡觉。
 phrase	phrase.0003	look after		照看；照顾	Could you look after my cat this weekend?	G2	这个周末你能帮我照看猫吗？
@@ -3497,3 +3641,245 @@ phrase	phrase.1977	solve a puzzle		解出一道谜题	It took the group ten minu
 phrase	phrase.1978	tidy a desk		整理书桌	She likes to tidy a desk before starting a new project.	G2	她喜欢在开始新项目前整理书桌。
 phrase	phrase.1979	reduce waste		减少浪费	The canteen started a campaign to reduce waste.	G5	食堂发起了一项减少浪费的活动。
 phrase	phrase.1980	connect to		连接到	Connect the tablet to the speaker before the lesson.	G4	上课前把平板电脑连接到音箱。
+phrase	phrase.1981	a school boy		一名男学生	A school boy offered his seat to an elderly passenger.	G1	一名男学生把座位让给了一位年长的乘客。
+phrase	phrase.1982	a brave boy		勇敢的男孩	The brave boy spoke kindly to the lost puppy.	G2	勇敢的男孩温和地对走失的小狗说话。
+phrase	phrase.1983	a little girl		一个小女孩	A little girl waved at the train from the platform.	G1	一个小女孩在站台上朝火车挥手。
+phrase	phrase.1984	a school girl		一名女学生	The school girl tied the loose ribbon on her bag.	G2	那名女学生系好了书包上松开的丝带。
+phrase	phrase.1985	a tree house		树屋	The children read comic books in their tree house after lunch.	G2	午饭后孩子们在树屋里看漫画。
+phrase	phrase.1986	a family tree		家谱	We drew a family tree for our grandparents' anniversary.	G3	我们为祖父母的纪念日画了一张家谱。
+phrase	phrase.1987	cross a river		过河	The hikers crossed a river on a narrow wooden bridge.	G2	徒步者通过一座窄木桥过了河。
+phrase	phrase.1988	a river bank		河岸	Wild flowers grew along the river bank in May.	G2	五月里河岸上开满了野花。
+phrase	phrase.1989	by boat		乘船	We went to the island by boat before noon.	G2	中午前我们乘船去了岛上。
+phrase	phrase.1990	row a boat		划船	He learned to row a boat on the calm lake.	G2	他在平静的湖面上学会了划船。
+phrase	phrase.1991	ride a horse		骑马	She rode a horse along the path for the first time.	G2	她第一次沿着小路骑马。
+phrase	phrase.1992	a horse race		赛马	The village held a horse race during the spring festival.	G3	村里在春节时举行了一场赛马。
+phrase	phrase.1993	healthy food		健康的食物	The canteen serves healthy food at reasonable prices.	G2	食堂以合理的价格供应健康食物。
+phrase	phrase.1994	fast food		快餐	We try not to eat fast food too often.	G2	我们尽量不经常吃快餐。
+phrase	phrase.1995	long hair		长发	The girl with long hair joined the swimming team.	G1	那位长发女孩加入了游泳队。
+phrase	phrase.1996	brush one's hair		梳头	She brushed her hair before the school photo.	G1	拍校照前她梳了梳头。
+phrase	phrase.1997	a baby boy		一个男婴	The neighbour brought a gift for the new baby boy.	G1	邻居给刚出生的男婴送来一份礼物。
+phrase	phrase.1998	baby steps		小步；初步进展	Learning a new skill begins with baby steps.	G4	学习新技能要从一小步一小步开始。
+phrase	phrase.1999	a kind uncle		和蔼的叔叔	A kind uncle showed us the way to the bus stop.	G1	一位和蔼的叔叔给我们指了去公交站的路。
+phrase	phrase.2000	my uncle's farm		我叔叔的农场	We picked strawberries at my uncle's farm last weekend.	G2	上周末我们在我叔叔的农场摘了草莓。
+phrase	phrase.2001	open one's mouth		张开嘴	The dentist asked him to open his mouth wide.	G2	牙医让他把嘴张大。
+phrase	phrase.2002	the mouth of a river		河口	A small village sits at the mouth of a river.	G4	一个小村庄坐落在河口。
+phrase	phrase.2003	last week		上周	Last week we planted sunflowers behind the classroom.	G1	上周我们在教室后面种了向日葵。
+phrase	phrase.2004	this week		本周	This week the class is reading a book about space.	G1	本周班级在读一本关于太空的书。
+phrase	phrase.2005	summer holiday		暑假	During the summer holiday, I learned to swim.	G1	暑假里我学会了游泳。
+phrase	phrase.2006	early summer		初夏	The lotus leaves turn green in early summer.	G2	初夏时荷叶变绿了。
+phrase	phrase.2007	a wild bird		一只野鸟	A wild bird landed on the fence and sang loudly.	G2	一只野鸟落在篱笆上大声歌唱。
+phrase	phrase.2008	bird song		鸟鸣	The garden was full of bird song at dawn.	G3	黎明时花园里到处是鸟鸣。
+phrase	phrase.2009	my aunt		我的姑妈	My aunt taught me how to make dumplings.	G1	我姑妈教我包饺子。
+phrase	phrase.2010	aunt and niece		姑妈和侄女	Aunt and niece walked to the market together.	G3	姑妈和侄女一起走去市场。
+phrase	phrase.2011	big sister		姐姐	My big sister helped me check my spelling homework.	G1	我姐姐帮我检查了拼写作业。
+phrase	phrase.2012	little sister		妹妹	His little sister drew a smiling sun on the card.	G1	他妹妹在卡片上画了一个微笑的太阳。
+phrase	phrase.2013	a box of		一盒……	He bought a box of coloured pencils for the new term.	G1	新学期他买了一盒彩色铅笔。
+phrase	phrase.2014	a cardboard box		一个纸箱	They packed the books into a cardboard box.	G2	他们把书装进了一个纸箱。
+phrase	phrase.2015	school library		学校图书馆	The school library added fifty new storybooks this month.	G2	学校图书馆这个月新增了五十本故事书。
+phrase	phrase.2016	library card		借书证	Please bring your library card when you borrow books.	G2	借书时请带上你的借书证。
+phrase	phrase.2017	on the shore		在岸上	The children left their shoes on the shore and ran into the water.	G2	孩子们把鞋留在岸上，跑进了水里。
+phrase	phrase.2018	along the shore		沿着岸边	We collected shells along the shore at low tide.	G3	退潮时我们沿着岸边捡贝壳。
+phrase	phrase.2019	a comfortable chair		一把舒服的椅子	A comfortable chair makes reading much more pleasant.	G2	一把舒服的椅子让阅读愉快得多。
+phrase	phrase.2020	chair a meeting		主持会议	The head teacher will chair the meeting this afternoon.	G6	校长今天下午将主持会议。
+phrase	phrase.2021	mother and daughter		母女	Mother and daughter cooked noodles together on Sunday.	G2	星期天母女俩一起煮了面条。
+phrase	phrase.2022	a proud daughter		自豪的女儿	She was a proud daughter when her mother won the award.	G4	妈妈获奖时，她是个自豪的女儿。
+phrase	phrase.2023	a deep forest		一片密林	The path disappeared into a deep forest.	G3	小路消失在密林深处。
+phrase	phrase.2024	forest fire		森林火灾	A single spark can start a forest fire.	G4	一颗火星就可能引发森林火灾。
+phrase	phrase.2025	on the island		在岛上	We spent two quiet days on the island.	G2	我们在岛上度过了安静的两天。
+phrase	phrase.2026	a desert island		荒岛	The story is about a sailor stranded on a desert island.	G4	这个故事讲一名水手被困在荒岛上。
+phrase	phrase.2027	post office		邮局	The post office is beside the bank on Green Street.	G2	邮局在格林街的银行旁边。
+phrase	phrase.2028	office hours		办公时间	You can call the school office during office hours.	G3	你可以在办公时间给学校办公室打电话。
+phrase	phrase.2029	on the hill		在山丘上	A small pavilion stands on the hill.	G2	山丘上有一座小亭子。
+phrase	phrase.2030	climb a hill		爬小山	It took us half an hour to climb a hill.	G2	我们花了半小时爬上一座小山。
+phrase	phrase.2031	school hall		学校礼堂	The concert will be held in the school hall.	G2	音乐会将在学校礼堂举行。
+phrase	phrase.2032	dining hall		餐厅；食堂	Students line up quietly in the dining hall.	G2	学生们在餐厅里安静地排队。
+phrase	phrase.2033	Chinese history		中国历史	She is reading a lively book about Chinese history.	G3	她正在读一本生动的中国历史书。
+phrase	phrase.2034	a long history		悠久的历史	The town has a long history of salt making.	G4	这座小镇有着悠久的制盐历史。
+phrase	phrase.2035	a wide plain		广阔的平原	The railway crosses a wide plain and reaches the mountains.	G3	铁路穿过广阔的平原，延伸到山区。
+phrase	phrase.2036	in plain words		用简单的话说	Explain the rule in plain words so the younger children understand.	G4	用简单的话解释规则，让低年级孩子也能听懂。
+phrase	phrase.2037	in the south		在南方	Rice grows well in the south.	G3	南方水稻长势好。
+phrase	phrase.2038	south wind		南风	A soft south wind carried the scent of flowers.	G3	柔和的南风送来花香。
+phrase	phrase.2039	a glass of milk		一杯牛奶	She drinks a glass of milk before bed.	G1	她睡前喝一杯牛奶。
+phrase	phrase.2040	fresh milk		鲜牛奶	The farm sells fresh milk every morning.	G2	农场每天早上出售鲜牛奶。
+phrase	phrase.2041	by the lake		在湖边	They had a picnic by the lake.	G2	他们在湖边野餐。
+phrase	phrase.2042	a quiet lake		平静的湖	The moon reflected clearly in the quiet lake.	G2	月亮清晰地倒映在平静的湖面上。
+phrase	phrase.2043	how tall		多高	Do you know how tall the new library is?	G2	你知道新图书馆有多高吗？
+phrase	phrase.2044	a tall building		一幢高楼	A tall building rose beside the station.	G2	车站旁矗立着一幢高楼。
+phrase	phrase.2045	by car		乘汽车	We went to the nature park by car.	G1	我们乘汽车去了自然公园。
+phrase	phrase.2046	car park		停车场	The car park was full before the match.	G2	比赛开始前停车场已经满了。
+phrase	phrase.2047	put on a hat		戴上帽子	Put on a hat before you go out in the sun.	G2	出门晒太阳前戴上帽子。
+phrase	phrase.2048	a red hat		一顶红帽子	She knitted a red hat for her grandpa.	G1	她给爷爷织了一顶红帽子。
+phrase	phrase.2049	police officer		警察	A police officer directed the traffic at the crossing.	G2	一位警察在路口指挥交通。
+phrase	phrase.2050	a local officer		地方官员	A local officer opened the new reading room.	G4	一位地方官员为新阅览室揭牌。
+phrase	phrase.2051	on page 20		在第20页	The answer is in the table on page 20.	G2	答案在第20页的表格里。
+phrase	phrase.2052	home page		主页	The school home page lists the summer reading tasks.	G4	学校主页列出了暑假阅读任务。
+phrase	phrase.2053	a kind nurse		和蔼的护士	A kind nurse gave the boy a sticker after his shot.	G2	打针后一位和蔼的护士给了男孩一张贴纸。
+phrase	phrase.2054	school nurse		校医	The school nurse checked the children's eyesight.	G3	校医检查了孩子们的视力。
+phrase	phrase.2055	a grain of sand		一粒沙	A grain of sand got into his shoe during the walk.	G3	走路时一粒沙进了他的鞋里。
+phrase	phrase.2056	sand castle		沙堡	The tide washed away their sand castle at dusk.	G2	黄昏时潮水冲走了他们的沙堡。
+phrase	phrase.2057	wild animal		野生动物	We must never feed a wild animal in the park.	G2	在公园里绝不能喂野生动物。
+phrase	phrase.2058	farm animal		农场动物	The pupils learned how each farm animal helps people.	G2	学生们了解了每种农场动物如何帮助人们。
+phrase	phrase.2059	a piece of cloth		一块布	She cut a piece of cloth into a small flag.	G2	她把一块布剪成了一面小旗。
+phrase	phrase.2060	tablecloth		桌布	Mother spread a clean tablecloth over the picnic table.	G3	妈妈在野餐桌铺上了一块干净的桌布。
+phrase	phrase.2061	feel sick		感到不适；想吐	He began to feel sick as the boat rocked.	G2	船一摇晃，他就开始觉得难受。
+phrase	phrase.2062	sick leave		病假	The teacher was on sick leave for two days.	G5	老师请了两天病假。
+phrase	phrase.2063	a log cabin		一间小木屋	They cooked dinner in a log cabin by the stream.	G3	他们在溪边的小木屋里做晚饭。
+phrase	phrase.2064	cabin door		船舱门	The captain closed the cabin door before the storm.	G4	暴风雨前船长关上了船舱门。
+phrase	phrase.2065	head teacher		校长；班主任	The head teacher welcomed the new pupils at the gate.	G2	校长在校门口欢迎新同学。
+phrase	phrase.2066	art teacher		美术老师	Our art teacher displays student works along the corridor.	G2	美术老师把学生作品展示在走廊上。
+phrase	phrase.2067	natural beauty		自然之美	The lake is famous for its natural beauty.	G4	这个湖以自然之美闻名。
+phrase	phrase.2068	beauty spot		风景胜地	The valley has become a popular beauty spot.	G4	这个山谷成了很受欢迎的风景胜地。
+phrase	phrase.2069	golden rule		黄金法则	The golden rule of the library is to keep quiet.	G4	图书馆的黄金法则是保持安静。
+phrase	phrase.2070	golden autumn		金秋	Golden autumn is the best time to visit the hills.	G3	金秋是游览山丘的最佳时节。
+phrase	phrase.2071	mountain road		山路	The mountain road was wet after the rain.	G3	雨后山路湿滑。
+phrase	phrase.2072	climb a mountain		登山	They plan to climb a mountain during the holiday.	G2	他们打算假期去登山。
+phrase	phrase.2073	a running race		跑步比赛	A running race started the sports day.	G2	运动会以跑步比赛开场。
+phrase	phrase.2074	race against time		与时间赛跑	The rescue team raced against time to reach the village.	G6	救援队与时间赛跑，赶往那个村庄。
+phrase	phrase.2075	the tail of a kite		风筝的尾巴	The tail of a kite danced in the breeze.	G2	风筝的尾巴在微风中舞动。
+phrase	phrase.2076	from head to tail		从头到尾	The dog was wet from head to tail after the bath.	G3	洗完澡后，狗从头到脚都湿了。
+phrase	phrase.2077	silver ring		银戒指	She keeps her grandmother's silver ring in a small pouch.	G3	她把奶奶的银戒指放在一个小袋子里。
+phrase	phrase.2078	silver medal		银牌	He won a silver medal in the long jump.	G3	他在跳远比赛中获得了银牌。
+phrase	phrase.2079	have supper		吃晚饭	The family usually has supper at half past six.	G2	这家人通常六点半吃晚饭。
+phrase	phrase.2080	after supper		晚饭后	We took a short walk after supper.	G2	晚饭后我们散了一会儿步。
+phrase	phrase.2081	a brave choice		勇敢的选择	Telling the truth was a brave choice.	G3	说出真相是一个勇敢的选择。
+phrase	phrase.2082	be brave enough		足够勇敢	You must be brave enough to ask for help.	G3	你要足够勇敢，敢于求助。
+phrase	phrase.2083	a good opportunity		好机会	The exchange programme is a good opportunity to make friends.	G5	交流项目是结交朋友的好机会。
+phrase	phrase.2084	take the opportunity		抓住机会	She took the opportunity to practise her spoken English.	G5	她抓住机会练习英语口语。
+phrase	phrase.2085	a modern society		现代社会	Libraries still play an important role in a modern society.	G5	图书馆在现代社会仍发挥重要作用。
+phrase	phrase.2086	in society		在社会中	Everyone can help in society in small ways.	G4	每个人都能以小事在社会中出一份力。
+phrase	phrase.2087	at the bottom		在底部；在末尾	Please write your name at the bottom of the page.	G3	请在页面底部写上你的名字。
+phrase	phrase.2088	from top to bottom		从上到下	They cleaned the classroom from top to bottom.	G3	他们把教室从上到下打扫了一遍。
+phrase	phrase.2089	school building		教学楼	The school building was painted white last summer.	G3	去年夏天教学楼被粉刷成了白色。
+phrase	phrase.2090	a modern building		一幢现代建筑	A modern building stands beside the river.	G3	一幢现代建筑立在河边。
+phrase	phrase.2091	central government		中央政府	The central government funded the new railway.	G6	中央政府出资修建了这条新铁路。
+phrase	phrase.2092	local government		地方政府	The local government opened a free reading room.	G5	地方政府开设了一间免费阅览室。
+phrase	phrase.2093	an interesting book		一本有趣的书	She borrowed an interesting book about sea animals.	G2	她借了一本关于海洋动物的有趣的书。
+phrase	phrase.2094	find it interesting		觉得它有趣	Many students find it interesting to build small robots.	G4	许多学生觉得制作小机器人很有趣。
+phrase	phrase.2095	make an attempt		尝试	He made an attempt to answer the difficult question.	G4	他尝试回答那道难题。
+phrase	phrase.2096	first attempt		第一次尝试	My first attempt at a paper boat sank at once.	G3	我第一次折的纸船一下就沉了。
+phrase	phrase.2097	special offer		特别优惠	The bookshop has a special offer on dictionaries this week.	G4	书店这周词典有特价。
+phrase	phrase.2098	a special day		特别的日子	Graduation is a special day for every pupil.	G3	毕业对每个学生来说都是特别的日子。
+phrase	phrase.2099	a pencil drawing		一幅铅笔画	A pencil drawing of the school gate hangs in the hall.	G3	礼堂里挂着一幅校门的铅笔画。
+phrase	phrase.2100	learn drawing		学画画	She learns drawing from her neighbour on Sundays.	G3	她星期天跟邻居学画画。
+phrase	phrase.2101	a dozen eggs		一打鸡蛋	The recipe calls for a dozen eggs and some flour.	G4	这个食谱需要一打鸡蛋和一些面粉。
+phrase	phrase.2102	dozens of		几十个；许多	Dozens of swallows flew over the lake at dusk.	G4	黄昏时许多燕子飞过湖面。
+phrase	phrase.2103	in excitement		兴奋地	The children jumped up in excitement when the snow began.	G4	开始下雪时，孩子们兴奋地跳了起来。
+phrase	phrase.2104	great excitement		极大的兴奋	The news caused great excitement in the village.	G5	这个消息在村里引起了极大的兴奋。
+phrase	phrase.2105	feel frightened		感到害怕	Small children may feel frightened in the dark.	G3	小孩子在黑暗中可能会害怕。
+phrase	phrase.2106	a frightened child		受惊的孩子	The teacher spoke gently to the frightened child.	G4	老师温和地对受惊的孩子说话。
+phrase	phrase.2107	appear on		出现在……上	Her photo will appear on the school website.	G4	她的照片将出现在学校网站上。
+phrase	phrase.2108	suddenly appear		突然出现	A fox may suddenly appear near the hen house.	G4	狐狸可能突然出现在鸡舍附近。
+phrase	phrase.2109	left ear		左耳	He heard a faint sound in his left ear.	G2	他的左耳听到一点细微的声音。
+phrase	phrase.2110	a good ear for music		良好的音乐听觉	The little girl has a good ear for music.	G5	这个小女孩很有音乐听觉。
+phrase	phrase.2111	fairy tale		童话	Grandma read us a fairy tale about a clever fox.	G2	奶奶给我们讲了一个聪明狐狸的童话。
+phrase	phrase.2112	fairy lights		小彩灯	Fairy lights shone along the balcony at night.	G3	夜里阳台上亮着一串串小彩灯。
+phrase	phrase.2113	school gate		校门	Parents waited outside the school gate at noon.	G2	中午家长们在校门外等候。
+phrase	phrase.2114	at the gate		在门口	A guide met the visitors at the gate.	G2	一位导游在门口迎接参观者。
+phrase	phrase.2115	blow one's nose		擤鼻涕	He blew his nose with a soft tissue.	G2	他用软纸巾擤了鼻涕。
+phrase	phrase.2116	a runny nose		流鼻涕	She caught a cold and had a runny nose.	G2	她感冒了，流鼻涕。
+phrase	phrase.2117	in my opinion		在我看来	In my opinion, the story has a happy ending.	G4	在我看来，这个故事有个幸福的结局。
+phrase	phrase.2118	share an opinion		分享看法	We take turns to share an opinion in class.	G4	课堂上我们轮流分享看法。
+phrase	phrase.2119	happy childhood		幸福童年	The old photos show her happy childhood in the countryside.	G4	老照片展现了她幸福的乡村童年。
+phrase	phrase.2120	during childhood		在童年时期	Many people learn to swim during childhood.	G5	许多人在童年时期学会游泳。
+phrase	phrase.2121	sad news		悲伤的消息	The class was quiet after hearing the sad news.	G3	听到悲伤的消息后，教室里很安静。
+phrase	phrase.2122	feel sad		感到难过	It is normal to feel sad when you say goodbye.	G2	告别时感到难过是很正常的。
+phrase	phrase.2123	a mountain stream		山间小溪	A mountain stream flowed under the stone bridge.	G3	山间小溪从石桥下流过。
+phrase	phrase.2124	stream down		流下；倾泻而下	Rainwater streamed down the roof after the storm.	G4	暴风雨后雨水从屋顶倾泻而下。
+phrase	phrase.2125	fancy dress		化装服；奇装异服	The children wore fancy dress for the book day.	G3	读书日孩子们穿了化装服。
+phrase	phrase.2126	fancy cakes		精致的蛋糕	The shop window was full of fancy cakes.	G4	橱窗里摆满了精致的蛋糕。
+phrase	phrase.2127	pet cat		宠物猫	Her pet cat likes to sleep in the sunniest corner.	G2	她的宠物猫喜欢睡在最向阳的角落。
+phrase	phrase.2128	cat nap		小睡；打盹	Grandpa takes a cat nap after lunch.	G4	爷爷午饭后小睡一会儿。
+phrase	phrase.2129	a living creature		一个活物	A forest is home to every kind of living creature.	G4	森林是各种生物的家园。
+phrase	phrase.2130	sea creature		海洋生物	The whale is the largest sea creature.	G3	鲸是最大的海洋生物。
+phrase	phrase.2131	in the kitchen		在厨房里	Mother is making soup in the kitchen.	G1	妈妈正在厨房里做汤。
+phrase	phrase.2132	kitchen table		餐桌	The whole family sat around the kitchen table.	G2	一家人围坐在餐桌旁。
+phrase	phrase.2133	in the east		在东方；在东部	The sun comes up in the east every morning.	G2	每天早晨太阳从东方升起。
+phrase	phrase.2134	east coast		东海岸	The east coast is famous for its long beaches.	G4	东海岸以绵长的海滩闻名。
+phrase	phrase.2135	last month		上个月	We visited the science museum last month.	G1	上个月我们参观了科技馆。
+phrase	phrase.2136	once a month		每月一次	The reading club meets once a month.	G2	读书会每月活动一次。
+phrase	phrase.2137	opening ceremony		开幕式	The opening ceremony began with the school song.	G3	开幕式在校歌声中开始。
+phrase	phrase.2138	an opening in the wall		墙上的一个缺口	A cool wind came through an opening in the wall.	G5	一阵凉风从墙上的缺口吹进来。
+phrase	phrase.2139	a loyal companion		忠诚的同伴	The old dog remained a loyal companion to the boy.	G4	那只老狗一直是男孩忠诚的同伴。
+phrase	phrase.2140	travel companion		旅伴	She found a friendly travel companion on the train.	G5	她在火车上遇到了一位友好的旅伴。
+phrase	phrase.2141	have the courage to		有勇气做……	She had the courage to admit her mistake.	G4	她勇敢地承认了自己的错误。
+phrase	phrase.2142	show courage		表现出勇气	The firefighter showed courage during the rescue.	G4	消防员在救援中表现出勇气。
+phrase	phrase.2143	my cousin		我的表（堂）兄弟姐妹	My cousin sent me a postcard from Beijing.	G1	我的表姐从北京给我寄来一张明信片。
+phrase	phrase.2144	a younger cousin		年幼的表（堂）弟妹	He taught his younger cousin to fly a kite.	G2	他教年幼的表弟放风筝。
+phrase	phrase.2145	build a nest		筑巢	Swallows build a nest under the eaves every spring.	G3	燕子每年春天在屋檐下筑巢。
+phrase	phrase.2146	a bird's nest		一个鸟巢	We found a bird's nest in the hedge.	G2	我们在树篱里发现了一个鸟巢。
+phrase	phrase.2147	a difficult task		一项困难的任务	Cleaning the whole hall was a difficult task for ten pupils.	G3	对十个学生来说，打扫整个礼堂是项困难的任务。
+phrase	phrase.2148	finish a task		完成任务	Please finish the task before Friday.	G3	请在星期五前完成任务。
+phrase	phrase.2149	on this occasion		在这次场合；这一次	On this occasion, the whole class sang together.	G5	这一次，全班一起唱了歌。
+phrase	phrase.2150	a special occasion		特殊场合	A birthday is a special occasion for a family.	G4	生日对家庭来说是个特殊场合。
+phrase	phrase.2151	a lovely view		美丽的景色	The tower offers a lovely view of the lake.	G3	从塔上能看到湖的美丽景色。
+phrase	phrase.2152	lovely weather		好天气	It was lovely weather for a picnic.	G2	那天的天气很适合野餐。
+phrase	phrase.2153	a young prince		一位年轻的王子	The story follows a young prince on a long journey.	G3	故事讲述一位年轻王子的漫长旅程。
+phrase	phrase.2154	prince and princess		王子和公主	Prince and princess greeted the guests at the palace door.	G3	王子和公主在宫殿门口迎接客人。
+phrase	phrase.2155	a complete stranger		完全陌生的人	A complete stranger returned her lost wallet.	G4	一个完全陌生的人把她丢失的钱包还了回来。
+phrase	phrase.2156	talk to a stranger		和陌生人说话	Children should be careful when they talk to a stranger online.	G4	孩子在网络上和陌生人说话时要小心。
+phrase	phrase.2157	good fortune		好运	Good fortune brought them to the same university.	G5	好运让他们进了同一所大学。
+phrase	phrase.2158	make a fortune		发财；赚大钱	The young inventor did not expect to make a fortune.	G6	这位年轻发明家并没指望发大财。
+phrase	phrase.2159	the queen's palace		女王的宫殿	Tourists gathered in front of the queen's palace.	G4	游客们聚集在女王的宫殿前。
+phrase	phrase.2160	a wise queen		一位睿智的女王	The story tells of a wise queen who kept her promise.	G4	故事讲一位信守承诺的睿智女王。
+phrase	phrase.2161	wear a cap		戴帽子	You should wear a cap in the strong sun.	G2	太阳很大时你应该戴顶帽子。
+phrase	phrase.2162	the cap of a bottle		瓶盖	The cap of a bottle rolled under the table.	G3	瓶盖滚到了桌子底下。
+phrase	phrase.2163	feel hungry		感到饿	The runners began to feel hungry after the race.	G2	比赛结束后，跑步选手们开始觉得饿。
+phrase	phrase.2164	hungry for knowledge		渴望知识	The little readers are hungry for knowledge.	G5	这些小读者渴望知识。
+phrase	phrase.2165	climb the stairs		爬楼梯	Grandma climbs the stairs slowly but steadily.	G2	奶奶爬楼梯慢而稳。
+phrase	phrase.2166	at the bottom of the stairs		在楼梯底部	He left his schoolbag at the bottom of the stairs.	G2	他把书包放在楼梯底下。
+phrase	phrase.2167	keep alive		使延续；使活着	The villagers still keep alive an old paper-cutting skill.	G5	村民们仍让一门古老的剪纸技艺延续着。
+phrase	phrase.2168	come alive		变得活跃；栩栩如生	The market comes alive early on Sunday mornings.	G4	星期天清早集市就热闹起来。
+phrase	phrase.2169	use your brain		动脑筋	You can solve the riddle if you use your brain.	G3	只要动动脑筋，你就能解开谜语。
+phrase	phrase.2170	brain power		脑力	Quiet reading rooms help pupils save brain power.	G5	安静的阅览室有助于学生保存脑力。
+phrase	phrase.2171	a country cottage		乡间小屋	They spent a quiet weekend in a country cottage.	G4	他们在一间乡间小屋度过了安静的周末。
+phrase	phrase.2172	cottage garden		村舍花园	Roses and herbs grew together in the cottage garden.	G4	玫瑰和香草一起长在村舍花园里。
+phrase	phrase.2173	on deck		在甲板上	The sailors stood on deck as the ship left port.	G4	船离港时，水手们站在甲板上。
+phrase	phrase.2174	a deck of cards		一副纸牌	They brought a deck of cards for the long journey.	G4	他们带了一副纸牌供长途旅行消遣。
+phrase	phrase.2175	a brave soldier		一位勇敢的士兵	A brave soldier carried the injured child to safety.	G4	一位勇敢的士兵把受伤的孩子背到安全处。
+phrase	phrase.2176	soldiers on duty		执勤的士兵	Two soldiers on duty guarded the bridge.	G5	两名执勤士兵守卫着大桥。
+phrase	phrase.2177	a deep valley		一道深谷	A narrow stream cuts through a deep valley.	G4	一条窄窄的溪流穿过深谷。
+phrase	phrase.2178	in the valley		在山谷里	Mist hung low in the valley at sunrise.	G3	日出时山谷里低低地笼着薄雾。
+phrase	phrase.2179	march on		继续前进	The hikers marched on despite the cold wind.	G5	尽管寒风凛冽，徒步者仍继续前进。
+phrase	phrase.2180	in March		在三月	The swallows usually return in March.	G3	燕子通常在三月归来。
+phrase	phrase.2181	school bell		上课铃；校铃	The school bell sent everyone back to class.	G2	上课铃把大家都叫回了教室。
+phrase	phrase.2182	ring the bell		按铃；摇铃	Please ring the bell before you enter the office.	G2	进办公室前请按门铃。
+phrase	phrase.2183	in the shadow		在阴影里；在幕后	We rested in the shadow of a large tree.	G4	我们在一棵大树的树荫下休息。
+phrase	phrase.2184	cast a shadow		投下影子	The low sun cast a shadow across the whole yard.	G4	夕阳把影子投满整个院子。
+phrase	phrase.2185	fishing net		渔网	The old fishing net hung on the wall of the shed.	G3	旧渔网挂在棚屋的墙上。
+phrase	phrase.2186	safety net		安全网	A safety net protects performers at the circus.	G5	安全网保护马戏团的演员。
+phrase	phrase.2187	daily life		日常生活	The museum shows how tools changed daily life.	G4	博物馆展示了工具如何改变日常生活。
+phrase	phrase.2188	daily exercise		日常锻炼	Daily exercise keeps her both strong and cheerful.	G4	日常锻炼让她既强壮又开朗。
+phrase	phrase.2189	the meaning of		……的意思	Look up the meaning of the phrase in a dictionary.	G3	在词典里查一查这个短语的意思。
+phrase	phrase.2190	hidden meaning		隐藏的含义	The poem has a hidden meaning about friendship.	G5	这首诗藏着关于友谊的深意。
+phrase	phrase.2191	a handsome face		英俊的面容	The portrait shows a young man with a handsome face.	G4	这幅肖像画着一位面容英俊的年轻人。
+phrase	phrase.2192	a handsome young man		一位英俊的年轻人	A handsome young man opened the door for us.	G4	一位英俊的年轻人为我们开了门。
+phrase	phrase.2193	a happy marriage		幸福的婚姻	Their happy marriage lasted more than fifty years.	G5	他们幸福的婚姻持续了五十多年。
+phrase	phrase.2194	marriage certificate		结婚证	The couple kept their marriage certificate in a wooden box.	G5	这对夫妇把结婚证放在一个木盒里。
+phrase	phrase.2195	a sudden movement		突然的动作	A sudden movement woke the sleeping cat.	G4	一个突然的动作惊醒了睡着的猫。
+phrase	phrase.2196	eye movement		眼球运动	Following the moving light is an eye movement exercise.	G6	追随移动的光点是一种眼球运动练习。
+phrase	phrase.2197	a distant village		偏远的村庄	A bus now connects the distant village to the town.	G4	如今有班车把这个偏远村庄和镇上连起来。
+phrase	phrase.2198	in the distant future		在遥远的将来	Maybe people will live on the moon in the distant future.	G5	在遥远的将来，人们也许会住在月球上。
+phrase	phrase.2199	a splendid idea		绝妙的主意	Having a book swap was a splendid idea.	G4	举办图书交换是个绝妙的主意。
+phrase	phrase.2200	splendid scenery		壮丽的景色	We stopped at the pass to admire the splendid scenery.	G5	我们在山口停下来欣赏壮丽的景色。
+phrase	phrase.2201	sufficient time		足够的时间	We had sufficient time to check every answer.	G5	我们有足够的时间检查每道题。
+phrase	phrase.2202	be sufficient for		对……足够	Two bottles of water are sufficient for the short walk.	G5	两瓶水对这次短途步行来说足够了。
+phrase	phrase.2203	a pleasant surprise		一个惊喜	Their visit was a pleasant surprise for Grandpa.	G4	他们的到访对爷爷来说是个惊喜。
+phrase	phrase.2204	pleasant weather		宜人的天气	We hope for pleasant weather on sports day.	G4	我们希望运动会那天天气宜人。
+phrase	phrase.2205	useful information		有用的信息	The travel guide gave us useful information about the trains.	G5	旅行指南给了我们关于火车的实用信息。
+phrase	phrase.2206	a piece of information		一条信息	He shared a piece of information about the lost dog.	G5	他提供了一条关于那只走失小狗的信息。
+phrase	phrase.2207	receive training		接受培训	The volunteers receive training before the school open day.	G5	志愿者在学校开放日前接受培训。
+phrase	phrase.2208	training course		培训课程	She joined a weekend first-aid training course.	G5	她参加了一个周末急救培训课程。
+phrase	phrase.2209	electronic device		电子设备	Please turn off each electronic device during the performance.	G4	演出期间请关闭所有电子设备。
+phrase	phrase.2210	electronic music		电子音乐	The students created electronic music with simple software.	G5	学生们用简单的软件创作了电子音乐。
+phrase	phrase.2211	usually at home		通常在家	On rainy evenings she is usually at home.	G2	下雨的晚上她通常在家。
+phrase	phrase.2212	usually on time		通常准时	The morning bus is usually on time.	G2	早班公交车通常很准时。
+phrase	phrase.2213	respond immediately		立即回应	The school nurse will respond immediately to an emergency.	G5	遇到紧急情况，校医会立即回应。
+phrase	phrase.2214	stop immediately		立即停止	Please stop immediately if you feel dizzy.	G5	如果你感到头晕，请立即停下。
+phrase	phrase.2215	listen carefully		仔细听	Listen carefully to the pronunciation of each word.	G3	仔细听每个单词的发音。
+phrase	phrase.2216	drive carefully		小心驾驶	Drivers must drive carefully near the school gate.	G3	司机在校门附近必须小心驾驶。
+phrase	phrase.2217	exactly right		完全正确	Your calculation is exactly right.	G4	你的计算完全正确。
+phrase	phrase.2218	not exactly		不完全是；未必	The answer is not exactly what the question asks for.	G5	这个答案不完全是题目所问的。
+phrase	phrase.2219	speak quietly		轻声说话	Please speak quietly in the reading room.	G3	在阅览室请轻声说话。
+phrase	phrase.2220	sit quietly		安静地坐着	The pupils sat quietly while the teacher read.	G3	老师朗读时，学生们安静地坐着。
+phrase	phrase.2221	somewhere else		别处	Let's look for the missing ball somewhere else.	G4	我们到别处找找丢失的球吧。
+phrase	phrase.2222	somewhere in		在……某处	The letter is somewhere in this drawer.	G4	信就在这个抽屉的什么地方。

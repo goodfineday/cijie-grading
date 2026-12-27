@@ -1,0 +1,59 @@
+{
+  "version": "1.72.0",
+  "total_rows": 22813,
+  "by_layer": {
+    "core": {
+      "n": 15753,
+      "human_review_true": 0,
+      "origin": {
+        "cijie_original_authorship": 15753
+      },
+      "license": {
+        "CiJie-Original-Content-1.0": 15753
+      }
+    },
+    "usage": {
+      "n": 3085,
+      "human_review_true": 0,
+      "origin": {
+        "cijie_original_authorship": 3085
+      },
+      "license": {
+        "CiJie-Original-Content-1.0": 3085
+      }
+    },
+    "senses_phrases": {
+      "n": 3884,
+      "human_review_true": 0,
+      "origin": {
+        "cijie_original_authorship": 3884
+      },
+      "license": {
+        "CiJie-Original-Content-1.0": 3884
+      }
+    },
+    "passages": {
+      "n": 91,
+      "human_review_true": 0,
+      "origin": {
+        "cijie_original_authorship": 91
+      },
+      "license": {
+        "CiJie-Original-Content-1.0": 91
+      }
+    }
+  },
+  "license_policy": {
+    "content": "CiJie-Original-Content-1.0",
+    "note": "全部内容层为 CiJie 原创内容许可；未引入第三方词典释义、例句或教材文本。"
+  },
+  "authorship_policy": {
+    "aitool": "AI 辅助撰写并经规则校验",
+    "synthetic": true,
+    "human_review": false,
+    "note": "synthetic=true / human_review=false 如实标注，不冒充真人审校。"
+  },
+  "tsv": "reports/v1.18/full_content_provenance_v172.tsv",
+  "unattributed_core": 0,
+  "unattributed_usage": 0
+}

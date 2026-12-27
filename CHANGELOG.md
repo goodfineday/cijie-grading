@@ -2,6 +2,17 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.72.0] — 2026-12-27
+
+### junior_core 义项与短语双扩容 · 义项/短语 3,884 条 · 22,813 条全层台账 · 缺口队列再平衡
+
+- **义项与短语扩容**：新增 `src/cijie/senses_phrases_v172.py` 与 `senses_phrases_v172_a/b/c.py`，围绕 `junior_core` 缺口队列的 121 个高频实词新增 **144 条义项 + 242 条短语**；合计由 3,498 条（1,518 + 1,980）增至 **3,884 条（1,662 + 2,222）**，全部含唯一原创中文译文（`duplicate_zh=0`）；来源 origin 标注 `cijie_original_ai_assisted_v1.72`。
+- **学段深度提升**：`grade_depth_profile_v172.json` 11 档画像刷新；`junior_core` 1,800 词覆盖为用法 **100.0%** / 义项 **46.50%** / 短语 **51.83%** / 话题 54.56%（v1.71 为 100.0% / 39.78% / 42.61%）；`junior_gap_queue_v172.tsv/.json` 中缺口词由 1,354 降至 **1,207**，三层完整由 446 升至 **593 词（32.94%）**，缺用法 0 / 缺义项 963 / 缺短语 867；不使用 holdout 选词。
+- **全层来源与审计**：`full_content_provenance_v172.tsv/.json` **22,813 行**（核心 15,753 + 用法 3,085 + 义项短语 3,884 + 短文 91），未归因 0；`quality_audit_v172.json` 通过（译文 100%、缺译文 0、重复英文例句 0、重复译文 0、义项短语 3,884 校验失败 0）；逐条 AI 模拟审校台账 **22,813 条**全部 `pass_rubric`；500 条分层 AI 模拟双评均分 **4.983**、below4=0、精确一致率 0.988；均 `synthetic=true / human_review=false`。
+- **复核与评审**：复核优先队列沿用 high 0 / medium 403 / low 733（导出 300）；5 位 AI 模拟专家评审综合 **4.0/5**；教师包演示 7 文件 + ZIP，自动检查 11/11 通过、AI 模拟教师可用性 4.5/5（非真人课堂试用）。
+- **效度边界**：独立留出 `junior_core` **65.0%（52/80）** 短板未变、`senior_core` 98.06%、`primary_core`/`cet4_core`/`cet6_core` 100%；CAT 模拟（600×120，平均 18.185 题，RMSE 0.3457）与学习增益模拟（240 人，增益差 4.2978、d=0.8104、保持差 2.7716）沿用并保持 `calibration_gate.eligible=false`；仍无真实学生数据、真人教师双评、伦理批准/律师意见/软著/商标/DOI；11 档预设不是官方课标；IPA 按用户决定暂不作完全自有版权阻塞项；不宣称绝对零法律风险。
+- **工程、文档与构建**：版本号、`pyproject.toml`、`CITATION.cff`、`.zenodo.json`、`NOTICE`（三处字节一致）统一 **1.72.0**；新增/更新 `UPGRADE_NOTES_v1.72.md`、`CONTENT_QUALITY_v1.72.md`、`PROVENANCE_v1.72.md`、`COMPLIANCE_AND_CONTENT_v1.72.md`、`CONTENT_REVIEW_TRAIL_v1.72.md`、`HUMAN_REVIEW_KIT_v1.72.md`、`PILOT_PROTOCOL_v1.72.md`、`CALIBRATION_POLICY_v1.72.md`、`PROJECT_HEALTH_v1.72.md`、`AI_EXPERT_PANEL_REVIEW_v1.72.md`、`GRADE_DEPTH_PROFILE_v1.72.md`、`TEACHER_PACK_REVIEW_v1.72.md`、`RELEASE_REPORT_v1.72.0.md` 与 v1.72 法务准备材料；`tests/test_v72.py`、`scripts/rebuild_v172.py`；数据契约与阶段包重建至 `dist_data/cijie-1.72.0/`。
+
 ## [1.71.0] — 2026-12-27
 
 ### junior_core 用法缺口清零 · G6/G7 用法 3,085 条 · 义项短语 3,498 条 · A4 打印教师讲义 · 22,427 条全层来源/审校台账
