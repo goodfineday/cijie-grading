@@ -1,10 +1,10 @@
 {
-  "version": "1.73.0",
-  "rows": 4153,
-  "senses": 1761,
-  "phrases": 2392,
-  "translated": 4153,
-  "unique_zh": 4153,
+  "version": "1.74.0",
+  "rows": 4284,
+  "senses": 1812,
+  "phrases": 2472,
+  "translated": 4284,
+  "unique_zh": 4284,
   "duplicate_zh": 0,
   "by_grade": {
     "G1": 386,
@@ -12,13 +12,13 @@
     "G3": 790,
     "G4": 818,
     "G5": 744,
-    "G6": 638,
+    "G6": 769,
     "G7": 154
   },
   "errors": [],
   "error_count": 0,
   "provenance": {
-    "origin": "cijie_original_ai_assisted_v1.73",
+    "origin": "cijie_original_ai_assisted_v1.74",
     "synthetic": true,
     "human_review": false,
     "note": "义项/短语英文例句与中文译文均为本项目原创并由 AI 辅助撰写、经规则校验；非真人逐条审校。"

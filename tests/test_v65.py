@@ -33,10 +33,10 @@ def _json(rel: str) -> dict:
 
 class TestV165Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.73.0")
-        self.assertIn('version = "1.73.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("1.73.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertIn("1.73.0", (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.74.0")
+        self.assertIn('version = "1.74.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("1.74.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertIn("1.74.0", (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
 
     def test_core_and_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -61,18 +61,18 @@ class TestV165Data(unittest.TestCase):
 
     def test_senses_phrases_expansion(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 4153)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1761, "phrase": 2392})
+        self.assertEqual(len(sp), 4284)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1812, "phrase": 2472})
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 4153)
-        self.assertEqual(len(SENSE_ENTRIES), 1761)
-        self.assertEqual(len(PHRASE_ENTRIES), 2392)
+        self.assertEqual(len({r["example_zh"] for r in sp}), 4284)
+        self.assertEqual(len(SENSE_ENTRIES), 1812)
+        self.assertEqual(len(PHRASE_ENTRIES), 2472)
         self.assertEqual(len(SENSE_V165_ENTRIES), 41)
         self.assertEqual(len(PHRASE_V165_ENTRIES), 60)
         self.assertTrue(all(e.get("example_zh") and e.get("synthetic") is True and e.get("human_review") is False
                             for e in SENSE_V165_ENTRIES + PHRASE_V165_ENTRIES))
         self.assertEqual(Counter(r["grade_band"] for r in sp),
-                         {"G1": 386, "G2": 623, "G3": 790, "G4": 818, "G5": 744, "G6": 638, "G7": 154})
+                         {"G1": 386, "G2": 623, "G3": 790, "G4": 818, "G5": 744, "G6": 769, "G7": 154})
         by_id = {r["id"]: r for r in sp}
         self.assertIn("自行车", by_id["phrase.0203"]["example_zh"])
         self.assertNotIn("新车", by_id["phrase.0203"]["example_zh"])
@@ -254,7 +254,7 @@ class TestV165Reports(unittest.TestCase):
             text = p.read_text(encoding="utf-8")
             for tok in tokens:
                 self.assertIn(tok, text, (rel, tok))
-        spec = importlib.util.spec_from_file_location("doc_consistency_v173", ROOT / "scripts" / "doc_consistency_v173.py")
+        spec = importlib.util.spec_from_file_location("doc_consistency_v174", ROOT / "scripts" / "doc_consistency_v174.py")
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         out = mod.check()

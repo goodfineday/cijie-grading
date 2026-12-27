@@ -2,6 +2,18 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.74.0] — 2026-12-27
+
+### 高中学段深度补齐 · 4,284 条义项/短语 · 跨预设多学段缺口队列 · 23,213 条全层台账 · 教师包与模拟证据同步
+
+- **高中学段原创扩层**：新增 `src/cijie/senses_phrases_v174.py`、`senses_phrases_v174_a.py`、`senses_phrases_v174_b.py`，围绕 `senior_core` 缺口队列的 40 个 G6 高中核心学术与多义实词（especially / particularly / development / frequently / nevertheless / collection / explanation / impression / successful / understanding / remarkable / intelligence / instruction / friendship / assistance / examination / employment / expedition / description / protection / possibility / observation / individual / mysterious / punishment / unexpected 等）新增 **51 条义项 + 80 条短语**；义项/短语合计由 4,153 条（1,761 + 2,392）增至 **4,284 条（1,812 + 2,472）**，全部配唯一原创中文译文（`duplicate_zh=0`）；origin 标注 `cijie_original_ai_assisted_v1.74`，新增例句与译文精确唯一、跨层不重复，全部 `synthetic=true / human_review=false`。
+- **学段深度提升**：`grade_depth_profile_v174.json` 11 档画像刷新；`junior_core` 义项覆盖 **52.00%** / 短语 **59.44%** / 用法 100.0% / 话题 54.56%，缺口队列降至 1,084 词、三层完整 716 词（39.78%；缺用法 0 / 缺义项 864 / 缺短语 730）；`senior_basic` 义项 37.87% / 短语 42.13%，`senior_core` 义项 33.31% / 短语 37.17%、用法 77.37%；`senior_selective` 义项 36.81% / 短语 41.00%；不使用 holdout 选词。
+- **跨预设多学段缺口队列**：新增 `scripts/preset_gap_queue_v174.py`，输出 `preset_gap_queues_v174.tsv/json`，覆盖全部 11 档预设（`junior_core` 1,084 缺口、`senior_basic` 2,210、`senior_core` 2,705、`cet6_core` 5,197），每档给出按“缺失层数→词频”排序的 40 词优先批次，并生成 `docs/GRADE_GAP_QUEUES_v1.74.md`。
+- **全层来源与审计**：`full_content_provenance_v174.tsv/.json` **23,213 行**（核心 15,753 + 用法 3,085 + 义项短语 4,284 + 短文 91），未归因 0；`quality_audit_v174.json` 通过（核心 15,753 / 用法 3,085 / 义项短语 4,284 全部缺译文 0、重复英文例句 0、重复译文 0、校验失败 0）；逐条 AI 模拟审校台账 **23,213 条**全部 `pass_rubric`；500 条分层 AI 模拟双评均分 **4.984**、below4=0、精确一致率 0.9885、PABAK 1.0（`synthetic=true / human_review=false`，不是真人）。
+- **产品与评估同步**：教师包 7 文件（含自包含 A4 `print_pack.html`）+ ZIP，自动检查 11/11 通过、AI 模拟教师可用性 4.5/5；CAT 模拟（600×120，平均 18.185 题，RMSE 0.3457）与学习增益模拟（240 人，增益差 4.2978、d=0.8104、保持差 2.7716）保持 `calibration_gate.eligible=false`；独立留出 `junior_core` 65.0%（52/80）短板未变；学段学习包 31,100 行同步更新（含义项 10,599 行、含短语 12,128 行、含用法 22,973 行）。
+- **诚实边界**：仍无真实学生数据、真人教师双评、伦理批准/监护人同意、律师意见、软著/商标/时间戳/DOI；11 档预设不是官方课标；IPA 按用户决定暂不作完全自有版权阻塞项；不宣称绝对零法律风险。
+- **工程、文档与构建**：更新 `scripts/*_v174.py`（23 个脚本，含新增跨预设缺口队列）、`docs/*_v1.74.md` 与法务材料、README、NOTICE、CITATION.cff、.zenodo.json、pyproject.toml；新增 `tests/test_v74.py`；数据契约与阶段包重建至 `dist_data/cijie-1.74.0/`。
+
 ## [1.73.0] — 2026-12-27
 
 ### junior_core 义项与短语再扩容 · 4,153 条义项/短语 · 可交互 CAT 原型 · 23,082 条全层台账 · 元数据修复

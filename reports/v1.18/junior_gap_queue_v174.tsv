@@ -1,0 +1,1085 @@
+﻿rank	word	grade_band	zipf	cji	gai	content_flag	missing_layers	missing_count	usage_n	sense_n	phrase_n	topic_n	topics
+1	a	G1	7.35	26.4	22.8	none	sense;phrase	2	1	0	0	0	
+2	he	G1	7.13	27.3	23.4	none	sense;phrase	2	1	0	0	0	
+3	was	G1	7.08	28.5	24.6	none	sense;phrase	2	1	0	0	0	
+4	his	G1	6.98	28.9	24.9	none	sense;phrase	2	1	0	0	0	
+5	had	G1	6.86	29.4	25.6	none	sense;phrase	2	1	0	0	0	
+6	is	G1	6.85	28.5	24.6	none	sense;phrase	2	1	0	0	0	
+7	they	G1	6.74	32.0	28.1	none	sense;phrase	2	1	0	0	0	
+8	him	G1	6.68	30.1	26.7	none	sense;phrase	2	1	0	0	0	
+9	she	G1	6.67	30.2	26.8	none	sense;phrase	2	1	0	0	0	
+10	were	G1	6.58	31.5	28.4	none	sense;phrase	2	1	0	0	0	
+11	we	G1	6.55	29.7	26.4	none	sense;phrase	2	1	0	0	0	
+12	or	G1	6.53	29.8	26.6	none	sense;phrase	2	1	0	0	0	
+13	which	G1	6.52	32.6	29.7	none	sense;phrase	2	1	0	0	0	
+14	are	G1	6.51	30.8	27.7	none	sense;phrase	2	1	0	0	0	
+15	when	G1	6.49	31.8	28.9	none	sense;phrase	2	1	0	0	0	
+16	me	G1	6.48	30.0	26.9	none	sense;phrase	2	1	0	0	0	
+17	their	G1	6.48	33.4	30.4	none	sense;phrase	2	1	0	0	0	
+18	them	G1	6.48	32.5	29.3	none	sense;phrase	2	1	0	0	0	
+19	an	G1	6.45	30.1	27.0	none	sense;phrase	2	1	0	0	0	
+20	who	G1	6.4	31.3	28.4	none	sense;phrase	2	1	0	0	0	
+21	been	G1	6.37	32.7	29.8	none	sense;phrase	2	1	0	0	0	
+22	could	G1	6.31	33.5	31.0	none	sense;phrase	2	1	0	0	0	
+23	very	G1	6.27	34.1	32.2	none	sense;phrase	2	1	0	0	0	
+24	did	G1	6.2	32.1	29.6	none	sense;phrase	2	1	0	0	0	
+25	has	G1	6.15	32.3	29.9	none	sense;phrase	2	1	0	0	0	
+26	two	G1	6.14	18.5	19.3	none	sense;phrase	2	1	0	0	0	
+27	our	G1	6.11	33.0	30.5	none	sense;phrase	2	1	0	0	0	
+28	much	G1	6.09	33.5	31.3	none	sense;phrase	2	2	0	0	0	
+29	where	G1	6.09	34.4	32.4	none	sense;phrase	2	1	0	0	0	
+30	must	G1	6.07	34.2	31.8	none	sense;phrase	2	2	0	0	0	
+31	should	G1	6.07	35.4	33.5	none	sense;phrase	2	1	0	0	0	
+32	its	G1	6.05	33.3	30.9	none	sense;phrase	2	1	0	0	0	
+33	may	G1	6.04	32.7	30.6	none	sense;phrase	2	1	0	0	0	
+34	these	G1	6.04	35.2	33.0	none	sense;phrase	2	1	0	0	0	
+35	too	G1	6.01	33.1	32.1	none	sense;phrase	2	1	0	0	0	
+36	himself	G3	5.96	39.1	36.6	none	sense;phrase	2	1	0	0	0	
+37	many	G1	5.93	35.6	33.2	none	sense;phrase	2	1	0	0	0	
+38	those	G1	5.89	35.9	34.0	none	sense;phrase	2	2	0	0	0	
+39	am	G1	5.84	32.6	30.7	none	sense;phrase	2	1	0	0	0	
+40	shall	G1	5.83	35.9	34.2	none	sense;phrase	2	1	0	0	0	
+41	three	G1	5.82	24.8	25.2	none	sense;phrase	2	1	0	0	0	
+42	always	G1	5.79	39.2	38.0	none	sense;phrase	2	1	0	0	0	
+43	yes	G1	5.75	33.7	33.4	none	sense;phrase	2	1	0	0	0	
+44	oh	G3	5.74	32.7	31.6	none	sense;phrase	2	1	0	0	1	language_media
+45	until	G3	5.67	38.4	36.3	none	sense;phrase	2	1	0	0	0	
+46	almost	G3	5.66	38.5	38.0	none	sense;phrase	2	1	0	0	0	
+47	perhaps	G3	5.59	41.1	40.3	none	sense;phrase	2	1	0	0	0	
+48	among	G3	5.57	38.1	36.4	none	sense;phrase	2	1	0	0	0	
+49	does	G1	5.57	36.2	34.8	none	sense;phrase	2	1	0	0	0	
+50	however	G3	5.57	41.4	40.6	none	sense;phrase	2	1	0	0	0	
+51	sir	G3	5.56	24.0	23.3	none	sense;phrase	2	1	0	0	0	
+52	till	G3	5.56	36.0	34.7	none	sense;phrase	2	1	0	0	0	
+53	often	G1	5.55	38.0	37.7	none	sense;phrase	2	1	0	0	0	
+54	dear	G2	5.54	30.4	30.1	none	sense;phrase	2	1	0	0	1	clothing_shopping
+55	four	G1	5.51	23.7	25.1	none	sense;phrase	2	1	0	0	0	
+56	whom	G3	5.51	35.8	34.8	none	sense;phrase	2	1	0	0	0	
+57	themselves	G4	5.5	51.7	49.9	none	sense;phrase	2	1	0	0	0	
+58	really	G3	5.48	39.6	39.4	none	sense;phrase	2	1	0	0	1	society_business
+59	five	G1	5.46	24.1	25.6	none	sense;phrase	2	1	0	0	0	
+60	indeed	G3	5.46	38.5	37.4	none	sense;phrase	2	1	0	0	0	
+61	myself	G3	5.45	40.2	38.6	none	sense;phrase	2	1	0	0	0	
+62	sometimes	G1	5.45	53.7	52.0	none	sense;phrase	2	1	0	0	0	
+63	herself	G3	5.44	41.2	39.7	none	sense;phrase	2	1	0	0	0	
+64	thus	G3	5.44	36.6	36.7	none	sense;phrase	2	1	0	0	0	
+65	within	G3	5.42	40.3	38.8	none	sense;phrase	2	1	0	0	0	
+66	fellow	G3	5.41	30.1	28.9	none	sense;phrase	2	1	0	0	1	self_family
+67	cannot	G3	5.41	39.4	38.3	none	sense;phrase	2	1	0	0	0	
+68	whose	G3	5.41	37.2	36.5	none	sense;phrase	2	1	0	0	0	
+69	already	G3	5.4	42.7	42.0	none	sense;phrase	2	1	0	0	1	time_calendar
+70	toward	G3	5.4	40.4	38.9	none	sense;phrase	2	1	0	0	1	food_health
+71	hundred	G2	5.39	34.1	33.3	none	sense;phrase	2	1	0	0	0	
+72	everything	G5	5.38	51.7	50.3	none	sense;phrase	2	1	0	0	0	
+73	ten	G1	5.35	24.0	25.4	none	sense;phrase	2	1	0	0	0	
+74	lord	G3	5.32	26.6	26.2	none	sense;phrase	2	1	0	0	0	
+75	ought	G3	5.32	38.7	37.7	none	sense;phrase	2	1	0	0	0	
+76	frank	G3	5.31	27.6	27.3	none	sense;phrase	2	1	0	0	0	
+77	twenty	G2	5.31	30.5	30.9	none	sense;phrase	2	1	0	0	0	
+78	nearly	G3	5.3	40.6	40.6	none	sense;phrase	2	1	0	0	0	
+79	six	G1	5.3	25.6	26.6	none	sense;phrase	2	1	0	0	0	
+80	spoke	G3	5.3	27.6	27.3	none	sense;phrase	2	1	0	0	0	
+81	although	G4	5.29	50.8	47.8	none	sense;phrase	2	1	0	0	0	
+82	itself	G3	5.28	40.9	39.7	none	sense;phrase	2	1	0	0	0	
+83	except	G3	5.26	42.1	40.4	none	sense;phrase	2	1	0	0	0	
+84	quickly	G3	5.25	42.2	42.2	none	sense;phrase	2	1	0	0	0	
+85	therefore	G5	5.24	53.7	52.7	none	sense;phrase	2	1	0	0	0	
+86	thinking	G4	5.23	46.9	45.9	none	sense;phrase	2	1	0	0	1	culture_history
+87	certainly	G5	5.23	54.6	53.3	none	sense;phrase	2	1	0	0	0	
+88	outside	G3	5.23	42.0	41.0	none	sense;phrase	2	1	0	0	0	
+89	ago	G3	5.22	37.5	37.6	none	sense;phrase	2	1	0	0	0	
+90	none	G1	5.22	37.0	36.6	none	sense;phrase	2	1	0	0	0	
+91	further	G3	5.2	40.0	39.7	none	sense;phrase	2	1	0	0	0	
+92	towards	G3	5.2	43.5	42.0	none	sense;phrase	2	1	0	0	0	
+93	hardly	G3	5.19	41.7	41.7	none	sense;phrase	2	1	0	0	0	
+94	beside	G3	5.17	30.5	30.0	none	sense;phrase	2	1	0	0	0	
+95	please	G1	5.16	39.5	39.6	none	sense;phrase	2	1	0	0	1	home_living
+96	thousand	G2	5.16	43.4	41.4	none	sense;phrase	2	1	0	0	1	nature_weather
+97	self	G3	5.16	36.2	36.5	none	sense;phrase	2	1	0	0	0	
+98	yourself	G4	5.15	48.4	46.9	none	sense;phrase	2	1	0	0	0	
+99	probably	G4	5.14	49.0	48.5	none	sense;phrase	2	1	0	0	0	
+100	finally	G4	5.12	43.8	43.6	none	sense;phrase	2	1	0	0	1	society_business
+101	presently	G5	5.12	56.6	54.9	none	sense;phrase	2	1	0	0	1	time_calendar
+102	learned	G3	5.12	36.9	36.9	none	sense;phrase	2	1	0	0	1	school_learning
+103	likely	G3	5.11	36.2	36.0	none	sense;phrase	2	1	0	0	0	
+104	professor	G5	5.09	52.2	51.4	none	sense;phrase	2	1	0	0	1	school_learning
+105	born	G3	5.09	32.9	33.2	none	sense;phrase	2	1	0	0	0	
+106	easily	G3	5.09	41.7	42.0	none	sense;phrase	2	1	0	0	0	
+107	whatever	G3	5.09	44.2	40.8	none	sense;phrase	2	1	0	0	0	
+108	decided	G3	5.08	38.3	37.9	none	sense;phrase	2	1	0	0	0	
+109	besides	G3	5.07	43.4	42.4	none	sense;phrase	2	1	0	0	0	
+110	gentleman	G4	5.06	46.3	43.9	none	sense;phrase	2	1	0	0	0	
+111	ah	G3	5.06	35.5	35.7	none	sense;phrase	2	1	0	0	1	language_media
+112	seven	G1	5.06	29.4	30.7	none	sense;phrase	2	1	0	0	0	
+113	colonel	G3	5.05	34.9	33.6	none	sense;phrase	2	1	0	0	1	society_business
+114	eight	G1	5.05	29.7	30.9	none	sense;phrase	2	1	0	0	0	
+115	third	G2	5.05	29.9	31.0	none	sense;phrase	2	1	0	0	0	
+116	sunday	G2	5.02	40.2	40.4	none	sense;phrase	2	1	0	0	1	time_calendar
+117	heaven	G3	5.01	31.0	30.9	none	sense;phrase	2	1	0	0	1	culture_history
+118	latter	G3	5.0	36.4	36.6	none	sense;phrase	2	1	0	0	0	
+119	darkness	G5	4.99	49.8	50.8	none	sense;phrase	2	1	0	0	1	nature_weather
+120	pleased	G3	4.99	36.8	37.3	none	sense;phrase	2	1	0	0	1	emotion_character
+121	working	G3	4.99	41.3	41.6	none	sense;phrase	2	1	0	0	1	society_business
+122	scarcely	G4	4.98	49.5	49.4	none	sense;phrase	2	1	0	0	0	
+123	nobody	G3	4.98	42.2	41.5	none	sense;phrase	2	1	0	0	1	body_sports
+124	generally	G5	4.97	58.2	56.4	none	sense;phrase	2	1	0	0	1	society_business
+125	fifty	G2	4.97	31.5	32.2	none	sense;phrase	2	1	0	0	0	
+126	entirely	G5	4.96	52.1	51.0	none	sense;phrase	2	1	0	0	0	
+127	beneath	G3	4.96	43.2	42.7	none	sense;phrase	2	1	0	0	0	
+128	thirty	G2	4.96	33.3	33.8	none	sense;phrase	2	1	0	0	0	
+129	surprised	G5	4.95	52.6	50.5	none	sense;phrase	2	1	0	0	1	emotion_character
+130	remarked	G4	4.95	49.5	48.1	none	sense;phrase	2	1	0	0	0	
+131	everybody	G5	4.94	50.3	50.6	none	sense;phrase	2	1	0	0	1	body_sports
+132	somewhat	G4	4.94	48.3	48.8	none	sense;phrase	2	1	0	0	0	
+133	twelve	G2	4.94	31.1	32.6	none	sense;phrase	2	1	0	0	0	
+134	merely	G3	4.93	42.1	42.8	none	sense;phrase	2	1	0	0	0	
+135	determined	G5	4.92	57.1	53.8	none	sense;phrase	2	1	0	0	0	
+136	bent	G3	4.92	29.6	29.4	none	sense;phrase	2	1	0	0	0	
+137	evidently	G5	4.91	58.3	56.7	none	sense;phrase	2	1	0	0	0	
+138	ourselves	G5	4.91	50.7	50.9	none	sense;phrase	2	1	0	0	0	
+139	perfectly	G5	4.91	56.6	55.6	none	sense;phrase	2	1	0	0	0	
+140	afterwards	G6	4.91	61.6	59.1	none	sense;phrase	2	1	0	0	1	time_calendar
+141	evil	G3	4.91	29.9	29.6	none	sense;phrase	2	1	0	0	1	emotion_character
+142	directly	G5	4.89	51.4	50.8	none	sense;phrase	2	1	0	0	0	
+143	lower	G3	4.89	38.1	38.7	none	sense;phrase	2	1	0	0	0	
+144	maybe	G3	4.88	40.0	41.3	none	sense;phrase	2	1	0	0	0	
+145	nine	G1	4.88	28.9	30.5	none	sense;phrase	2	1	0	0	0	
+146	opposite	G4	4.87	49.4	48.5	none	sense;phrase	2	1	0	0	0	
+147	anyone	G3	4.87	42.0	41.8	none	sense;phrase	2	1	0	0	0	
+148	grave	G3	4.87	30.9	30.8	none	sense;phrase	2	1	0	0	0	
+149	forty	G2	4.85	32.5	33.3	none	sense;phrase	2	1	0	0	0	
+150	anybody	G4	4.84	44.6	43.9	none	sense;phrase	2	1	0	0	1	body_sports
+151	altogether	G5	4.84	55.1	52.5	none	sense;phrase	2	1	0	0	0	
+152	faith	G3	4.84	31.1	31.1	none	sense;phrase	2	1	0	0	1	culture_history
+153	yours	G3	4.84	40.8	40.7	none	sense;phrase	2	1	0	0	0	
+154	literary	G4	4.83	48.8	46.9	none	sense;phrase	2	1	0	0	1	language_media
+155	fifteen	G2	4.83	37.4	37.3	none	sense;phrase	2	1	0	0	0	
+156	fully	G3	4.83	41.3	42.2	none	sense;phrase	2	1	0	0	0	
+157	grace	G3	4.83	37.5	38.6	none	sense;phrase	2	1	0	0	0	
+158	mere	G3	4.83	29.6	29.7	none	sense;phrase	2	1	0	0	0	
+159	pat	G3	4.83	28.7	28.7	none	sense;phrase	2	1	0	0	0	
+160	eagerly	G4	4.82	45.3	45.6	none	sense;phrase	2	1	0	0	1	emotion_character
+161	softly	G4	4.82	43.2	43.9	none	sense;phrase	2	1	0	0	0	
+162	marked	G3	4.82	37.2	37.7	none	sense;phrase	2	1	0	0	1	school_learning
+163	papa	G3	4.82	30.6	30.4	none	sense;phrase	2	1	0	0	0	
+164	happiness	G5	4.81	52.8	53.7	none	sense;phrase	2	1	0	0	1	emotion_character
+165	kindly	G4	4.81	43.2	43.9	none	sense;phrase	2	1	0	0	1	emotion_character
+166	somebody	G4	4.81	50.5	49.4	none	sense;phrase	2	1	0	0	1	body_sports
+167	instantly	G5	4.81	57.9	56.8	none	sense;phrase	2	1	0	0	0	
+168	somehow	G4	4.81	42.9	44.2	none	sense;phrase	2	1	0	0	0	
+169	aid	G3	4.8	37.3	38.6	none	sense;phrase	2	1	0	0	0	
+170	greatly	G4	4.79	43.6	44.7	none	sense;phrase	2	1	0	0	0	
+171	whenever	G4	4.79	50.8	49.6	none	sense;phrase	2	1	0	0	0	
+172	dangerous	G2	4.79	55.3	54.7	none	sense;phrase	2	1	0	0	1	emotion_character
+173	hearing	G3	4.79	41.5	42.5	none	sense;phrase	2	1	0	0	1	language_media
+174	fate	G3	4.79	29.9	30.1	none	sense;phrase	2	1	0	0	0	
+175	actually	G5	4.78	53.3	52.4	none	sense;phrase	2	1	0	0	1	society_business
+176	including	G5	4.78	52.1	52.2	none	sense;phrase	2	1	0	0	0	
+177	awful	G3	4.78	39.8	40.9	none	sense;phrase	2	1	0	0	1	emotion_character
+178	former	G3	4.78	37.6	38.1	none	sense;phrase	2	1	0	0	1	art_music
+179	mental	G3	4.78	42.1	42.8	none	sense;phrase	2	1	0	0	1	culture_history
+180	servant	G3	4.78	36.0	35.2	none	sense;phrase	2	1	0	0	2	self_family;society_business
+181	tender	G3	4.78	34.0	33.5	none	sense;phrase	2	1	0	0	1	emotion_character
+182	grand	G3	4.78	35.1	36.1	none	sense;phrase	2	1	0	0	0	
+183	gently	G4	4.77	43.4	44.2	none	sense;phrase	2	1	0	0	0	
+184	possibly	G5	4.77	51.5	51.3	none	sense;phrase	2	1	0	0	0	
+185	pray	G3	4.77	37.4	38.2	none	sense;phrase	2	1	0	0	1	culture_history
+186	fool	G3	4.77	30.4	30.4	none	sense;phrase	2	1	0	0	0	
+187	martin	G3	4.77	33.5	33.2	none	sense;phrase	2	1	0	0	0	
+188	upper	G3	4.77	32.9	32.4	none	sense;phrase	2	1	0	0	0	
+189	canoe	G3	4.76	32.7	32.3	none	sense;phrase	2	1	0	0	1	travel_transport
+190	noble	G3	4.76	35.4	36.3	none	sense;phrase	2	1	0	0	1	culture_history
+191	pity	G3	4.76	38.7	39.4	none	sense;phrase	2	1	0	0	1	emotion_character
+192	carriage	G4	4.75	48.0	48.3	none	sense;phrase	2	1	0	0	1	travel_transport
+193	president	G4	4.75	50.7	49.7	none	sense;phrase	2	1	0	0	1	society_business
+194	anyway	G4	4.75	43.0	44.0	none	sense;phrase	2	1	0	0	0	
+195	violet	G3	4.75	33.6	33.4	none	sense;phrase	2	1	0	0	1	animals_plants
+196	wagon	G3	4.75	32.0	31.9	none	sense;phrase	2	1	0	0	1	travel_transport
+197	faint	G3	4.75	37.8	39.0	none	sense;phrase	2	1	0	0	0	
+198	kiss	G3	4.75	30.6	30.6	none	sense;phrase	2	1	0	0	0	
+199	archive	G5	4.74	49.7	50.6	none	sense;phrase	2	1	0	0	2	culture_history;academic_inquiry
+200	lieutenant	G5	4.74	54.0	52.2	none	sense;phrase	2	1	0	0	1	home_living
+201	treatment	G5	4.74	51.5	53.2	none	sense;phrase	2	1	0	0	1	food_health
+202	closely	G4	4.74	43.8	45.0	none	sense;phrase	2	1	0	0	0	
+203	bare	G3	4.74	33.7	34.9	none	sense;phrase	2	1	0	0	0	
+204	dull	G3	4.74	30.7	30.7	none	sense;phrase	2	1	0	0	0	
+205	unable	G4	4.73	43.3	43.7	none	sense;phrase	2	1	0	0	0	
+206	ancient	G3	4.73	38.7	39.4	none	sense;phrase	2	1	0	0	1	culture_history
+207	leader	G3	4.73	33.8	33.6	none	sense;phrase	2	1	0	0	1	society_business
+208	merry	G3	4.73	36.6	37.2	none	sense;phrase	2	1	0	0	1	emotion_character
+209	yesterday	G1	4.73	56.7	56.4	none	sense;phrase	2	1	0	0	1	time_calendar
+210	everywhere	G6	4.73	59.5	58.5	none	sense;phrase	2	1	0	0	0	
+211	clearly	G4	4.72	43.9	45.1	none	sense;phrase	2	1	0	0	0	
+212	powerful	G5	4.72	50.8	50.5	none	sense;phrase	2	1	0	0	0	
+213	rear	G3	4.72	36.3	37.7	none	sense;phrase	2	1	0	0	1	self_family
+214	vessel	G3	4.72	33.6	33.5	none	sense;phrase	2	1	0	0	1	home_living
+215	bore	G3	4.72	36.3	37.7	none	sense;phrase	2	1	0	0	0	
+216	fort	G3	4.72	31.1	31.0	none	sense;phrase	2	1	0	0	0	
+217	inch	G3	4.72	31.1	31.0	none	sense;phrase	2	1	0	0	0	
+218	authority	G5	4.71	54.9	55.3	none	sense;phrase	2	1	0	0	1	society_business
+219	anywhere	G5	4.71	49.5	50.3	none	sense;phrase	2	1	0	0	0	
+220	bay	G3	4.71	36.5	37.8	none	sense;phrase	2	1	0	0	1	geography_places
+221	cattle	G3	4.71	33.7	33.6	none	sense;phrase	2	1	0	0	1	animals_plants
+222	pipe	G2	4.71	30.5	30.7	none	sense;phrase	2	1	0	0	1	science_math_tech
+223	cruel	G2	4.71	36.2	37.0	none	sense;phrase	2	1	0	0	0	
+224	entire	G3	4.71	39.2	39.3	none	sense;phrase	2	1	0	0	0	
+225	sword	G3	4.71	32.1	32.1	none	sense;phrase	2	1	0	0	0	
+226	thoroughly	G6	4.71	64.3	61.5	none	sense;phrase	2	2	0	0	0	
+227	nursery	G4	4.7	44.2	44.4	none	sense;phrase	2	1	0	0	1	society_business
+228	delicate	G4	4.7	48.5	47.2	none	sense;phrase	2	1	0	0	0	
+229	odd	G3	4.7	30.0	30.0	none	sense;phrase	2	1	0	0	1	science_math_tech
+230	terror	G3	4.7	41.2	42.1	none	sense;phrase	2	1	0	0	1	emotion_character
+231	foolish	G3	4.7	39.6	40.0	none	sense;phrase	2	1	0	0	0	
+232	liberty	G4	4.69	44.3	44.5	none	sense;phrase	2	1	0	0	1	culture_history
+233	religious	G5	4.69	54.9	54.8	none	sense;phrase	2	1	0	0	1	culture_history
+234	advanced	G4	4.69	48.8	47.4	none	sense;phrase	2	1	0	0	0	
+235	entrance	G5	4.69	50.7	52.4	none	sense;phrase	2	1	0	0	0	
+236	excellent	G5	4.69	57.1	54.1	none	sense;phrase	2	1	0	0	0	
+237	justice	G3	4.69	42.3	43.3	none	sense;phrase	2	1	0	0	2	society_business;culture_history
+238	royal	G3	4.69	41.5	42.3	none	sense;phrase	2	1	0	0	2	society_business;culture_history
+239	shame	G3	4.69	31.6	31.9	none	sense;phrase	2	1	0	0	1	emotion_character
+240	signal	G3	4.69	34.7	34.3	none	sense;phrase	2	2	0	0	1	science_math_tech
+241	awake	G3	4.69	39.0	40.0	none	sense;phrase	2	1	0	0	0	
+242	adventure	G4	4.68	50.2	49.6	none	sense;phrase	2	1	0	0	1	society_business
+243	existence	G5	4.68	55.0	55.5	none	sense;phrase	2	1	0	0	1	culture_history
+244	precious	G5	4.68	50.9	52.0	none	sense;phrase	2	1	0	0	0	
+245	affair	G3	4.68	34.7	34.3	none	sense;phrase	2	1	0	0	1	society_business
+246	basket	G3	4.68	34.2	34.0	none	sense;phrase	2	1	0	0	2	home_living;clothing_shopping
+247	craft	G3	4.68	32.3	32.4	none	sense;phrase	2	1	0	0	1	art_music
+248	engine	G3	4.68	34.8	34.4	none	sense;phrase	2	1	0	0	1	science_math_tech
+249	farmer	G2	4.68	34.8	34.4	none	sense;phrase	2	1	0	0	2	animals_plants;society_business
+250	footnote	G3	4.68	45.6	43.1	none	sense;phrase	2	1	0	0	1	body_sports
+251	ocean	G3	4.68	32.5	32.5	none	sense;phrase	2	1	0	0	1	geography_places
+252	accept	G3	4.68	41.0	41.7	none	sense;phrase	2	1	0	0	0	
+253	hero	G3	4.68	31.6	31.5	none	sense;phrase	2	1	0	0	0	
+254	savage	G3	4.68	40.3	41.7	none	sense;phrase	2	1	0	0	0	
+255	truly	G3	4.68	42.1	43.3	none	sense;phrase	2	1	0	0	0	
+256	passion	G5	4.67	48.9	50.9	none	sense;phrase	2	1	0	0	1	emotion_character
+257	mission	G5	4.67	48.9	50.9	none	sense;phrase	2	1	0	0	0	
+258	beach	G2	4.67	31.8	32.1	none	sense;phrase	2	1	0	0	1	nature_weather
+259	cart	G2	4.67	31.5	31.4	none	sense;phrase	2	1	0	0	1	travel_transport
+260	glory	G3	4.67	40.7	41.4	none	sense;phrase	2	1	0	0	2	emotion_character;culture_history
+261	salt	G3	4.67	31.5	31.4	none	sense;phrase	2	1	0	0	1	food_health
+262	sorrow	G3	4.67	34.0	33.9	none	sense;phrase	2	1	0	0	1	emotion_character
+263	sunshine	G2	4.67	44.3	42.3	none	sense;phrase	2	1	0	0	1	nature_weather
+264	weary	G3	4.67	36.4	37.3	none	sense;phrase	2	1	0	0	2	body_sports;emotion_character
+265	sailor	G3	4.67	41.0	42.1	none	sense;phrase	2	1	0	0	0	
+266	stern	G3	4.67	32.4	32.5	none	sense;phrase	2	1	0	0	0	
+267	delighted	G5	4.66	56.1	53.6	none	sense;phrase	2	1	0	0	1	emotion_character
+268	native	G4	4.66	48.4	49.6	none	sense;phrase	2	1	0	0	0	
+269	partly	G4	4.66	43.8	44.8	none	sense;phrase	2	1	0	0	0	
+270	setting	G4	4.66	42.4	43.5	none	sense;phrase	2	1	0	0	0	
+271	attitude	G3	4.66	45.9	43.3	none	sense;phrase	2	1	0	0	1	culture_history
+272	beast	G3	4.66	32.5	32.6	none	sense;phrase	2	1	0	0	1	animals_plants
+273	crew	G3	4.66	31.5	31.5	none	sense;phrase	2	1	0	0	1	society_business
+274	fence	G3	4.66	38.2	39.6	none	sense;phrase	2	1	0	0	1	home_living
+275	grief	G3	4.66	32.5	32.6	none	sense;phrase	2	1	0	0	1	emotion_character
+276	infant	G3	4.66	35.0	34.5	none	sense;phrase	2	1	0	0	1	self_family
+277	religion	G3	4.66	46.0	43.4	none	sense;phrase	2	1	0	0	1	culture_history
+278	crown	G3	4.66	32.5	32.6	none	sense;phrase	2	1	0	0	0	
+279	eleven	G2	4.66	35.4	36.2	none	sense;phrase	2	1	0	0	0	
+280	scout	G3	4.66	38.2	39.6	none	sense;phrase	2	1	0	0	0	
+281	century	G4	4.65	43.5	44.2	none	sense;phrase	2	1	0	0	1	culture_history
+282	constant	G4	4.65	48.2	47.2	none	sense;phrase	2	1	0	0	1	science_math_tech
+283	paragraph	G4	4.65	49.6	49.4	none	sense;phrase	2	1	0	0	1	language_media
+284	barn	G3	4.65	31.6	31.6	none	sense;phrase	2	1	0	0	1	animals_plants
+285	holy	G3	4.65	35.6	36.4	none	sense;phrase	2	1	0	0	1	culture_history
+286	hut	G3	4.65	30.0	30.1	none	sense;phrase	2	1	0	0	1	home_living
+287	mouse	G1	4.65	32.0	32.3	none	sense;phrase	2	1	0	0	2	animals_plants;science_math_tech
+288	rabbit	G1	4.65	34.2	34.1	none	sense;phrase	2	1	0	0	1	animals_plants
+289	temper	G3	4.65	35.0	34.6	none	sense;phrase	2	1	0	0	1	emotion_character
+290	aloud	G3	4.65	33.6	33.3	none	sense;phrase	2	1	0	0	0	
+291	pink	G1	4.65	34.7	35.8	none	sense;phrase	2	1	0	0	0	
+292	swift	G3	4.65	32.6	32.7	none	sense;phrase	2	1	0	0	0	
+293	unknown	G3	4.65	39.8	40.3	none	sense;phrase	2	1	0	0	0	
+294	badly	G4	4.64	42.3	43.5	none	sense;phrase	2	1	0	0	1	emotion_character
+295	teaching	G4	4.64	48.1	48.7	none	sense;phrase	2	1	0	0	1	school_learning
+296	hastily	G4	4.64	45.0	46.1	none	sense;phrase	2	1	0	0	0	
+297	moreover	G5	4.64	51.2	51.6	none	sense;phrase	2	1	0	0	0	
+298	seldom	G4	4.64	44.0	45.0	none	sense;phrase	2	1	0	0	0	
+299	slightly	G5	4.64	51.9	52.0	none	sense;phrase	2	1	0	0	0	
+300	afterward	G6	4.64	58.0	57.5	none	sense;phrase	2	1	0	0	1	food_health
+301	ashamed	G3	4.64	39.9	40.4	none	sense;phrase	2	1	0	0	1	emotion_character
+302	maid	G3	4.64	31.1	31.3	none	sense;phrase	2	1	0	0	2	self_family;society_business
+303	robin	G3	4.64	32.8	32.8	none	sense;phrase	2	1	0	0	1	animals_plants
+304	shell	G3	4.64	32.4	32.6	none	sense;phrase	2	1	0	0	1	animals_plants
+305	sugar	G3	4.64	32.9	32.9	none	sense;phrase	2	1	0	0	1	food_health
+306	web	G2	4.64	30.1	30.2	none	sense;phrase	2	1	0	0	1	science_math_tech
+307	trademark	G4	4.63	48.8	49.0	none	sense;phrase	2	1	0	0	1	school_learning
+308	numerous	G5	4.63	52.2	52.9	none	sense;phrase	2	1	0	0	0	
+309	plainly	G4	4.63	44.3	45.7	none	sense;phrase	2	1	0	0	0	
+310	previous	G5	4.63	52.0	52.8	none	sense;phrase	2	1	0	0	0	
+311	valuable	G5	4.63	52.0	52.8	none	sense;phrase	2	1	0	0	0	
+312	warning	G4	4.63	42.7	43.8	none	sense;phrase	2	1	0	0	0	
+313	lion	G1	4.63	31.7	31.7	none	sense;phrase	2	1	0	0	1	animals_plants
+314	trunk	G3	4.63	32.7	32.8	none	sense;phrase	2	1	0	0	1	animals_plants
+315	bet	G3	4.63	38.0	39.6	none	sense;phrase	2	1	0	0	0	
+316	flash	G3	4.63	32.7	32.8	none	sense;phrase	2	1	0	0	0	
+317	fourth	G2	4.63	34.3	35.6	none	sense;phrase	2	1	0	0	0	
+318	limited	G3	4.63	39.3	40.1	none	sense;phrase	2	1	0	0	0	
+319	madame	G3	4.63	33.9	34.0	none	sense;phrase	2	1	0	0	0	
+320	affection	G5	4.62	54.9	55.7	none	sense;phrase	2	1	0	0	1	emotion_character
+321	firmly	G4	4.62	44.0	45.1	none	sense;phrase	2	1	0	0	1	society_business
+322	accustomed	G5	4.62	59.0	56.0	none	sense;phrase	2	1	0	0	0	
+323	immediate	G5	4.62	56.7	54.1	none	sense;phrase	2	1	0	0	0	
+324	belief	G3	4.62	34.8	34.6	none	sense;phrase	2	1	0	0	1	culture_history
+325	grandmother	G1	4.62	58.5	55.8	none	sense;phrase	2	1	0	0	1	self_family
+326	motor	G3	4.62	40.3	41.4	none	sense;phrase	2	1	0	0	1	science_math_tech
+327	plane	G1	4.62	32.8	32.9	none	sense;phrase	2	1	0	0	1	travel_transport
+328	union	G3	4.62	40.2	41.3	none	sense;phrase	2	1	0	0	1	society_business
+329	bitter	G3	4.62	38.0	38.9	none	sense;phrase	2	1	0	0	0	
+330	fierce	G3	4.62	33.7	33.9	none	sense;phrase	2	1	0	0	0	
+331	smith	G3	4.62	33.4	33.2	none	sense;phrase	2	1	0	0	0	
+332	thrust	G3	4.62	39.9	41.2	none	sense;phrase	2	1	0	0	0	
+333	trap	G3	4.62	31.8	31.8	none	sense;phrase	2	1	0	0	0	
+334	bearing	G4	4.61	42.2	43.5	none	sense;phrase	2	1	0	0	1	animals_plants
+335	meanwhile	G5	4.61	55.7	56.2	none	sense;phrase	2	1	0	0	1	time_calendar
+336	military	G4	4.61	48.8	47.7	none	sense;phrase	2	1	0	0	1	society_business
+337	wisdom	G4	4.61	44.2	45.2	none	sense;phrase	2	1	0	0	1	culture_history
+338	miserable	G5	4.61	56.2	55.9	none	sense;phrase	2	1	0	0	0	
+339	swiftly	G4	4.61	44.9	46.1	none	sense;phrase	2	1	0	0	0	
+340	arrival	G3	4.61	39.0	37.6	none	sense;phrase	2	1	0	0	1	travel_transport
+341	forehead	G3	4.61	45.2	43.1	none	sense;phrase	2	1	0	0	1	body_sports
+342	growth	G3	4.61	34.4	34.4	none	sense;phrase	2	1	0	0	2	animals_plants;society_business
+343	lamb	G2	4.61	31.9	31.9	none	sense;phrase	2	1	0	0	1	animals_plants
+344	lamp	G1	4.61	31.9	31.9	none	sense;phrase	2	1	0	0	1	home_living
+345	wicked	G3	4.61	37.6	38.7	none	sense;phrase	2	1	0	0	1	emotion_character
+346	admit	G3	4.61	40.0	40.8	none	sense;phrase	2	1	0	0	0	
+347	false	G3	4.61	35.8	37.1	none	sense;phrase	2	1	0	0	0	
+348	pause	G3	4.61	32.3	32.6	none	sense;phrase	2	1	0	0	0	
+349	worthy	G3	4.61	38.9	39.5	none	sense;phrase	2	1	0	0	0	
+350	anxiety	G4	4.6	45.6	45.6	none	sense;phrase	2	1	0	0	1	emotion_character
+351	discovery	G5	4.6	54.6	54.6	none	sense;phrase	2	1	0	0	1	culture_history
+352	household	G4	4.6	48.9	49.1	none	sense;phrase	2	1	0	0	1	home_living
+353	necessity	G5	4.6	55.2	55.9	none	sense;phrase	2	1	0	0	1	academic_inquiry
+354	council	G3	4.6	36.7	36.3	none	sense;phrase	2	1	0	0	1	society_business
+355	pine	G3	4.6	31.3	31.6	none	sense;phrase	2	1	0	0	1	animals_plants
+356	seed	G3	4.6	31.8	31.9	none	sense;phrase	2	1	0	0	2	animals_plants;nature_weather
+357	wolf	G2	4.6	32.0	32.0	none	sense;phrase	2	1	0	0	1	animals_plants
+358	dirty	G1	4.6	37.4	38.1	none	sense;phrase	2	1	0	0	0	
+359	haste	G3	4.6	33.0	33.1	none	sense;phrase	2	1	0	0	0	
+360	mud	G2	4.6	30.4	30.6	none	sense;phrase	2	1	0	0	0	
+361	science	G5	4.59	48.6	51.0	none	sense;phrase	2	1	0	0	1	science_math_tech
+362	bath	G3	4.59	32.1	32.1	none	sense;phrase	2	1	0	0	1	home_living
+363	custom	G3	4.59	34.8	34.7	none	sense;phrase	2	1	0	0	2	society_business;culture_history
+364	deer	G1	4.59	31.8	31.9	none	sense;phrase	2	1	0	0	1	animals_plants
+365	mate	G3	4.59	31.5	31.7	none	sense;phrase	2	1	0	0	1	self_family
+366	avoid	G3	4.59	40.0	40.9	none	sense;phrase	2	1	0	0	0	
+367	cheek	G2	4.58	32.9	33.1	none	sense;phrase	2	1	0	0	1	body_sports
+368	cheerful	G2	4.57	51.8	51.6	none	sense;phrase	2	1	0	0	1	emotion_character
+369	foreign	G3	4.57	40.8	41.2	none	sense;phrase	2	1	0	0	0	
+370	bee	G1	4.56	31.1	31.1	none	sense;phrase	2	1	0	0	1	animals_plants
+371	knee	G2	4.56	32.6	32.5	none	sense;phrase	2	1	0	0	1	body_sports
+372	leaf	G2	4.56	31.7	32.0	none	sense;phrase	2	1	0	0	2	animals_plants;nature_weather
+373	shirt	G1	4.55	33.3	33.4	none	sense;phrase	2	1	0	0	1	clothing_shopping
+374	energy	G4	4.54	43.9	44.3	none	sense;phrase	2	1	0	0	2	nature_weather;science_math_tech
+375	apple	G1	4.54	34.0	33.9	none	sense;phrase	2	1	0	0	1	food_health
+376	hospital	G2	4.54	45.7	43.7	none	sense;phrase	2	1	0	0	1	food_health
+377	lucky	G2	4.53	37.0	38.1	none	sense;phrase	2	1	0	0	1	emotion_character
+378	butter	G1	4.52	35.7	35.5	none	sense;phrase	2	1	0	0	1	food_health
+379	coffee	G1	4.52	35.1	35.1	none	sense;phrase	2	1	0	0	1	food_health
+380	pen	G1	4.52	31.0	31.2	none	sense;phrase	2	1	0	0	1	school_learning
+381	purple	G1	4.52	38.0	39.2	none	sense;phrase	2	1	0	0	0	
+382	breeze	G2	4.51	35.5	35.4	none	sense;phrase	2	1	0	0	1	nature_weather
+383	snake	G1	4.51	33.7	33.8	none	sense;phrase	2	1	0	0	1	animals_plants
+384	doll	G1	4.51	32.5	32.6	none	sense;phrase	2	1	0	0	0	
+385	sixty	G2	4.51	36.4	36.8	none	sense;phrase	2	1	0	0	0	
+386	thunder	G2	4.5	37.7	37.2	none	sense;phrase	2	1	0	0	1	nature_weather
+387	kid	G2	4.5	31.1	31.3	none	sense;phrase	2	1	0	0	0	
+388	eighteen	G2	4.49	51.6	48.8	none	sense;phrase	2	1	0	0	0	
+389	sixteen	G2	4.48	41.4	40.9	none	sense;phrase	2	1	0	0	0	
+390	dad	G1	4.46	31.5	31.7	none	sense;phrase	2	1	0	0	0	
+391	pig	G1	4.45	31.6	31.8	none	sense;phrase	2	1	0	0	1	animals_plants
+392	bedroom	G1	4.44	38.1	37.7	none	sense;phrase	2	1	0	0	1	home_living
+393	activity	G5	4.43	53.5	55.0	none	sense;phrase	2	1	0	0	1	art_music
+394	community	G6	4.43	56.5	57.3	none	sense;phrase	2	1	0	0	1	society_business
+395	chin	G2	4.42	32.7	33.1	none	sense;phrase	2	1	0	0	1	body_sports
+396	birthday	G2	4.41	50.9	51.2	none	sense;phrase	2	1	0	0	1	time_calendar
+397	sunny	G2	4.41	38.2	39.3	none	sense;phrase	2	1	0	0	1	nature_weather
+398	whale	G1	4.41	33.7	34.2	none	sense;phrase	2	1	0	0	1	animals_plants
+399	egg	G1	4.39	32.4	32.5	none	sense;phrase	2	1	0	0	1	food_health
+400	fifth	G2	4.39	35.2	36.6	none	sense;phrase	2	1	0	0	0	
+401	hello	G1	4.39	43.0	44.0	none	sense;phrase	2	1	0	0	0	
+402	perform	G4	4.38	42.8	44.3	none	sense;phrase	2	1	0	0	1	art_music
+403	flood	G2	4.38	35.0	35.1	none	sense;phrase	2	1	0	0	1	nature_weather
+404	lazy	G2	4.38	37.6	38.6	none	sense;phrase	2	1	0	0	1	emotion_character
+405	trousers	G1	4.38	46.8	44.9	none	sense;phrase	2	1	0	0	1	clothing_shopping
+406	suggest	G4	4.37	43.3	44.6	none	sense;phrase	2	1	0	0	0	
+407	eagle	G2	4.37	34.9	35.0	none	sense;phrase	2	1	0	0	1	animals_plants
+408	frog	G1	4.37	33.7	33.8	none	sense;phrase	2	1	0	0	1	animals_plants
+409	owl	G1	4.36	32.2	32.5	none	sense;phrase	2	1	0	0	1	animals_plants
+410	september	G2	4.36	52.2	52.0	none	sense;phrase	2	1	0	0	1	time_calendar
+411	seventy	G2	4.35	39.5	40.2	none	sense;phrase	2	1	0	0	0	
+412	thirteen	G2	4.35	48.5	47.4	none	sense;phrase	2	1	0	0	0	
+413	monday	G2	4.34	43.0	44.5	none	sense;phrase	2	1	0	0	1	time_calendar
+414	breathe	G4	4.33	42.0	44.0	none	sense;phrase	2	1	0	0	1	body_sports
+415	frost	G2	4.33	35.1	35.3	none	sense;phrase	2	1	0	0	1	nature_weather
+416	fog	G2	4.32	32.5	32.8	none	sense;phrase	2	1	0	0	1	nature_weather
+417	hi	G1	4.27	38.7	40.4	none	sense;phrase	2	1	0	0	0	
+418	seventeen	G2	4.27	51.1	51.0	none	sense;phrase	2	1	0	0	0	
+419	neighbor	G5	4.25	53.4	53.3	none	sense;phrase	2	1	0	0	1	self_family
+420	environment	G6	4.25	63.7	63.2	none	sense;phrase	2	1	0	0	1	nature_weather
+421	eighty	G2	4.22	39.1	40.0	none	sense;phrase	2	1	0	0	0	
+422	discuss	G5	4.2	51.8	53.0	none	sense;phrase	2	1	0	0	1	language_media
+423	sixth	G2	4.17	42.1	44.1	none	sense;phrase	2	1	0	0	0	
+424	toe	G2	4.15	38.2	39.5	none	sense;phrase	2	1	0	0	1	body_sports
+425	ninety	G2	4.13	43.2	45.4	none	sense;phrase	2	1	0	0	0	
+426	seventh	G2	4.13	44.2	46.5	none	sense;phrase	2	1	0	0	0	
+427	attract	G5	4.12	51.5	53.1	none	sense;phrase	2	1	0	0	0	
+428	eighth	G2	4.08	43.9	46.0	none	sense;phrase	2	1	0	0	0	
+429	crab	G2	4.07	40.4	41.5	none	sense;phrase	2	1	0	0	1	animals_plants
+430	nineteen	G2	4.05	47.5	49.2	none	sense;phrase	2	1	0	0	0	
+431	relationship	G7	4.02	78.3	75.1	none	sense;phrase	2	1	0	0	1	travel_transport
+432	scissors	G2	4.02	48.9	48.7	none	sense;phrase	2	1	0	0	1	science_math_tech
+433	borrow	G5	3.99	50.1	52.2	none	sense;phrase	2	2	0	0	0	
+434	umbrella	G2	3.96	50.0	49.6	none	sense;phrase	2	1	0	0	0	
+435	tenth	G2	3.94	42.7	45.3	none	sense;phrase	2	1	0	0	0	
+436	spider	G1	3.9	45.1	45.9	none	sense;phrase	2	1	0	0	1	animals_plants
+437	grandpa	G1	3.88	46.2	47.2	none	sense;phrase	2	1	0	0	1	self_family
+438	vegetable	G1	3.86	63.7	62.5	none	sense;phrase	2	1	0	0	1	food_health
+439	waiter	G2	3.84	44.9	46.0	none	sense;phrase	2	1	0	0	1	food_health
+440	pork	G2	3.83	42.2	43.5	none	sense;phrase	2	1	0	0	1	food_health
+441	turtle	G1	3.83	45.0	46.1	none	sense;phrase	2	1	0	0	1	animals_plants
+442	glue	G2	3.82	42.3	43.6	none	sense;phrase	2	1	0	0	1	science_math_tech
+443	theater	G2	3.82	47.4	48.1	none	sense;phrase	2	1	0	0	1	art_music
+444	biscuit	G1	3.81	46.7	47.7	none	sense;phrase	2	1	0	0	1	food_health
+445	toilet	G2	3.81	45.1	46.3	none	sense;phrase	2	1	0	0	1	home_living
+446	twentieth	G2	3.8	64.3	62.5	none	sense;phrase	2	1	0	0	0	
+447	bean	G2	3.79	41.9	43.5	none	sense;phrase	2	1	0	0	1	food_health
+448	chocolate	G1	3.79	63.1	62.4	none	sense;phrase	2	1	0	0	1	food_health
+449	glove	G2	3.79	43.5	44.9	none	sense;phrase	2	1	0	0	1	clothing_shopping
+450	pants	G2	3.79	44.7	45.6	none	sense;phrase	2	1	0	0	1	clothing_shopping
+451	ninth	G2	3.79	43.9	46.5	none	sense;phrase	2	1	0	0	0	
+452	grandma	G1	3.78	46.9	47.9	none	sense;phrase	2	1	0	0	1	self_family
+453	peach	G2	3.78	42.9	44.6	none	sense;phrase	2	1	0	0	1	food_health
+454	cloudy	G2	3.75	50.9	52.4	none	sense;phrase	2	1	0	0	1	nature_weather
+455	grape	G2	3.75	43.7	45.2	none	sense;phrase	2	1	0	0	1	food_health
+456	traditional	G7	3.75	76.0	73.6	none	sense;phrase	2	1	0	0	2	society_business;culture_history
+457	flute	G2	3.74	43.9	45.3	none	sense;phrase	2	1	0	0	1	art_music
+458	pear	G2	3.74	42.3	43.9	none	sense;phrase	2	1	0	0	1	food_health
+459	celebrate	G6	3.7	67.4	66.9	none	sense;phrase	2	1	0	0	0	
+460	golf	G2	3.68	43.3	44.7	none	sense;phrase	2	1	0	0	1	body_sports
+461	scarf	G2	3.68	44.3	45.8	none	sense;phrase	2	1	0	0	1	clothing_shopping
+462	canteen	G2	3.67	48.3	49.2	none	sense;phrase	2	1	0	0	1	food_health
+463	mum	G1	3.67	41.8	43.3	none	sense;phrase	2	1	0	0	0	
+464	shark	G2	3.66	44.5	46.0	none	sense;phrase	2	1	0	0	1	animals_plants
+465	athlete	G2	3.64	48.0	49.1	none	sense;phrase	2	1	0	0	1	body_sports
+466	bathroom	G2	3.63	49.8	50.7	none	sense;phrase	2	1	0	0	1	home_living
+467	lemon	G2	3.63	44.9	46.3	none	sense;phrase	2	1	0	0	1	animals_plants
+468	windy	G2	3.63	50.9	52.3	none	sense;phrase	2	1	0	0	1	nature_weather
+469	giraffe	G2	3.62	48.0	49.2	none	sense;phrase	2	1	0	0	1	animals_plants
+470	technology	G7	3.62	72.1	71.9	none	sense;phrase	2	1	0	0	1	science_math_tech
+471	kangaroo	G2	3.61	50.9	51.4	none	sense;phrase	2	1	0	0	1	animals_plants
+472	dessert	G2	3.57	49.0	49.9	none	sense;phrase	2	1	0	0	1	food_health
+473	salad	G2	3.56	45.4	46.9	none	sense;phrase	2	1	0	0	1	food_health
+474	sweater	G2	3.55	48.7	49.8	none	sense;phrase	2	1	0	0	1	clothing_shopping
+475	okay	G1	3.51	51.0	52.3	none	sense;phrase	2	1	0	0	0	
+476	mom	G1	3.48	43.3	44.9	none	sense;phrase	2	1	0	0	0	
+477	hobby	G5	3.46	50.5	54.3	none	sense;phrase	2	1	0	0	0	
+478	onion	G2	3.45	46.9	48.2	none	sense;phrase	2	1	0	0	1	food_health
+479	digital	G6	3.44	56.1	59.1	none	sense;phrase	2	1	0	0	1	science_math_tech
+480	goodbye	G1	3.44	51.6	56.2	none	sense;phrase	2	1	0	0	0	
+481	zoo	G2	3.36	45.1	46.4	none	sense;phrase	2	1	0	0	1	animals_plants
+482	notebook	G2	3.32	51.1	52.6	none	sense;phrase	2	1	0	0	1	school_learning
+483	sock	G1	3.28	45.8	47.6	none	sense;phrase	2	1	0	0	1	clothing_shopping
+484	cute	G2	3.27	51.2	53.3	none	sense;phrase	2	1	0	0	0	
+485	carrot	G2	3.2	49.5	51.1	none	sense;phrase	2	1	0	0	1	food_health
+486	gym	G2	3.2	45.4	47.2	none	sense;phrase	2	1	0	0	1	body_sports
+487	banana	G1	3.18	50.9	52.0	none	sense;phrase	2	1	0	0	1	food_health
+488	classroom	G1	3.15	66.3	66.6	none	sense;phrase	2	1	0	0	1	school_learning
+489	watermelon	G2	3.05	70.5	70.0	none	sense;phrase	2	1	0	0	1	food_health
+490	tomato	G2	3.01	52.2	53.4	none	sense;phrase	2	1	0	0	1	food_health
+491	thirtieth	G2	2.99	68.3	67.8	none	sense;phrase	2	1	0	0	0	
+492	dolphin	G2	2.95	52.7	54.4	none	sense;phrase	2	1	0	0	1	animals_plants
+493	innovation	G7	2.92	76.6	77.1	none	sense;phrase	2	1	0	0	1	science_math_tech
+494	math	G2	2.91	49.2	51.0	none	sense;phrase	2	1	0	0	1	science_math_tech
+495	jeans	G2	2.9	51.4	52.8	none	sense;phrase	2	1	0	0	1	clothing_shopping
+496	octopus	G2	2.88	54.1	55.5	none	sense;phrase	2	1	0	0	1	animals_plants
+497	mango	G2	2.85	51.5	53.1	none	sense;phrase	2	1	0	0	1	animals_plants
+498	robot	G2	2.85	50.9	52.7	none	sense;phrase	2	1	0	0	1	science_math_tech
+499	cookie	G2	2.82	53.0	54.6	none	sense;phrase	2	1	0	0	1	food_health
+500	shorts	G2	2.82	53.1	54.6	none	sense;phrase	2	1	0	0	1	clothing_shopping
+501	assessment	G7	2.53	77.1	78.8	none	sense;phrase	2	1	0	0	1	school_learning
+502	crayon	G2	2.53	54.9	56.8	none	sense;phrase	2	1	0	0	0	
+503	pollution	G7	2.42	74.8	77.3	none	sense;phrase	2	1	0	0	1	nature_weather
+504	penguin	G2	2.39	57.6	59.4	none	sense;phrase	2	1	0	0	1	animals_plants
+505	airport	G2	2.34	57.3	59.4	none	sense;phrase	2	1	0	0	1	travel_transport
+506	eraser	G1	2.19	59.1	60.5	none	sense;phrase	2	1	0	0	1	school_learning
+507	algorithm	G7	1.91	76.6	76.9	none	sense;phrase	2	1	0	0	1	science_math_tech
+508	burger	G2	1.7	61.9	62.9	none	sense;phrase	2	1	0	0	1	food_health
+509	supermarket	G2	1.37	82.7	81.6	none	sense;phrase	2	1	0	0	1	society_business
+510	pizza	G2	0.89	66.5	65.1	none	sense;phrase	2	1	0	0	1	food_health
+511	the	G1	7.78	26.2	23.2	none	sense	1	2	0	2	0	
+512	and	G1	7.52	27.3	23.9	none	sense	1	1	0	2	0	
+513	of	G1	7.45	26.0	22.6	none	sense	1	1	0	5	0	
+514	to	G1	7.43	26.1	22.7	none	sense	1	1	0	12	0	
+515	in	G1	7.21	27.0	23.2	none	sense	1	2	0	5	0	
+516	that	G1	7.08	30.0	26.0	none	sense	1	2	0	13	0	
+517	i	G1	7.07	27.5	23.5	none	sense	1	1	0	1	0	
+518	it	G1	7.05	27.6	23.6	none	sense	1	1	0	5	0	
+519	you	G1	6.92	29.1	25.2	none	sense	1	1	0	1	0	
+520	for	G1	6.91	29.2	25.3	none	sense	1	1	0	3	0	
+521	as	G1	6.89	28.3	24.4	none	sense	1	2	0	4	0	
+522	with	G1	6.88	30.8	26.9	none	sense	1	1	0	3	0	
+523	but	G1	6.78	29.7	26.1	none	sense	1	1	0	7	0	
+524	on	G1	6.77	28.8	25.1	none	sense	1	2	0	1	0	
+525	at	G1	6.76	28.8	25.1	none	sense	1	2	0	3	0	
+526	be	G1	6.76	28.8	25.1	none	sense	1	2	0	25	0	
+527	not	G1	6.76	29.6	27.3	none	sense	1	1	0	6	0	
+528	her	G1	6.71	30.0	26.5	none	sense	1	1	0	1	0	
+529	all	G1	6.63	30.7	27.2	none	sense	1	1	0	15	0	
+530	by	G1	6.63	29.3	25.9	none	sense	1	2	0	4	0	
+531	have	G1	6.63	31.2	28.0	none	sense	1	6	0	35	0	
+532	this	G1	6.62	31.9	28.5	none	sense	1	1	0	3	0	
+533	from	G1	6.59	32.1	28.7	none	sense	1	1	0	1	0	
+534	so	G1	6.57	29.6	26.3	none	sense	1	1	0	5	0	
+535	one	G1	6.55	16.7	16.7	none	sense	1	1	0	5	0	
+536	my	G1	6.51	29.9	26.7	none	sense	1	1	0	6	0	
+537	there	G1	6.51	33.2	31.3	none	sense	1	1	0	1	0	
+538	if	G1	6.49	29.9	26.8	none	sense	1	1	0	6	0	
+539	no	G1	6.45	30.1	27.0	none	sense	1	2	0	16	0	
+540	would	G1	6.44	33.0	30.3	none	sense	1	1	0	1	0	
+541	what	G1	6.42	32.1	29.3	none	sense	1	1	0	2	0	
+542	then	G1	6.38	32.7	31.0	none	sense	1	1	0	2	0	
+543	will	G1	6.38	32.6	29.8	none	sense	1	1	0	1	0	
+544	do	G1	6.37	27.7	25.7	none	sense	1	6	0	8	0	
+545	about	G1	6.3	35.2	32.1	none	sense	1	1	0	22	0	
+546	now	G1	6.29	31.6	30.2	none	sense	1	1	0	6	1	time_calendar
+547	into	G1	6.29	34.2	31.0	none	sense	1	1	0	34	0	
+548	more	G1	6.29	32.6	30.1	none	sense	1	1	0	4	0	
+549	some	G1	6.27	32.7	30.2	none	sense	1	1	0	2	0	
+550	your	G1	6.22	32.9	30.5	none	sense	1	1	0	3	0	
+551	any	G1	6.19	32.9	30.1	none	sense	1	1	0	3	0	
+552	than	G1	6.18	33.7	31.1	none	sense	1	1	0	6	0	
+553	can	G1	6.17	32.2	29.8	none	phrase	1	1	1	0	0	
+554	only	G1	6.16	39.7	38.0	none	sense	1	1	0	3	0	
+555	other	G1	6.16	36.2	33.2	none	sense	1	1	0	4	0	
+556	after	G1	6.13	36.4	33.4	none	sense	1	1	0	13	0	
+557	before	G1	6.13	36.8	34.1	none	sense	1	1	0	1	0	
+558	how	G1	6.12	32.2	31.2	none	sense	1	1	0	2	0	
+559	upon	G3	6.1	35.0	32.2	none	sense	1	1	0	1	0	
+560	us	G1	6.09	31.6	29.2	none	sense	1	1	0	1	0	
+561	here	G1	6.05	33.5	32.7	none	sense	1	1	0	1	0	
+562	just	G1	6.04	34.6	33.4	none	sense	1	1	0	2	1	time_calendar
+563	first	G2	6.04	22.5	23.0	none	sense	1	1	0	9	0	
+564	never	G1	6.04	35.9	34.6	none	sense	1	1	0	1	0	
+565	such	G3	6.04	33.7	31.6	none	sense	1	2	0	2	0	
+566	away	G3	6.0	35.9	34.3	none	sense	1	1	0	28	0	
+567	again	G1	5.99	36.3	35.1	none	sense	1	1	0	3	0	
+568	might	G1	5.93	35.6	33.7	none	phrase	1	1	1	0	0	
+569	every	G1	5.91	37.5	34.9	none	sense	1	1	0	1	0	
+570	most	G1	5.88	34.9	32.9	none	sense	1	1	0	4	0	
+571	still	G3	5.87	36.2	35.4	none	phrase	1	1	1	0	0	
+572	being	G1	5.86	36.2	34.3	none	sense	1	1	0	2	1	animals_plants
+573	without	G1	5.86	39.5	37.2	none	sense	1	1	0	3	0	
+574	father	G1	5.85	28.4	26.3	none	phrase	1	1	2	0	1	self_family
+575	found	G3	5.85	33.3	32.4	none	phrase	1	1	2	0	1	time_calendar
+576	once	G3	5.85	35.1	33.2	none	sense	1	2	0	8	0	
+577	saw	G2	5.84	22.8	21.5	none	phrase	1	1	2	0	1	science_math_tech
+578	another	G1	5.84	41.1	38.2	none	sense	1	1	0	2	0	
+579	people	G2	5.83	27.0	25.5	none	phrase	1	1	2	0	0	
+580	though	G3	5.81	38.2	36.1	none	sense	1	1	0	2	0	
+581	why	G1	5.81	33.5	33.1	none	sense	1	1	0	1	0	
+582	because	G1	5.8	39.1	37.2	none	sense	1	1	0	1	0	
+583	something	G4	5.79	45.7	44.7	none	sense	1	1	0	1	0	
+584	ever	G3	5.79	35.4	34.8	none	sense	1	1	0	2	1	time_calendar
+585	nothing	G3	5.79	39.7	37.6	none	sense	1	1	0	4	0	
+586	yet	G3	5.79	33.7	32.1	none	phrase	1	1	1	0	0	
+587	soon	G3	5.75	35.1	34.7	none	sense	1	1	0	1	1	time_calendar
+588	enough	G3	5.74	40.2	37.6	none	sense	1	1	0	2	0	
+589	quite	G3	5.72	36.9	36.4	none	sense	1	1	0	1	0	
+590	want	G1	5.71	32.9	32.1	none	phrase	1	1	3	0	0	
+591	also	G1	5.68	36.5	35.8	none	sense	1	1	0	1	0	
+592	against	G3	5.67	40.9	38.7	none	sense	1	1	0	12	0	
+593	anything	G4	5.65	44.9	44.3	none	sense	1	1	0	2	0	
+594	both	G1	5.65	35.8	34.3	none	sense	1	1	0	1	0	
+595	morning	G1	5.64	38.6	37.7	none	sense	1	1	0	2	1	time_calendar
+596	felt	G3	5.64	33.2	32.6	none	phrase	1	1	2	0	0	
+597	along	G3	5.62	37.9	36.1	none	sense	1	1	0	7	0	
+598	between	G1	5.62	40.9	38.9	none	sense	1	1	0	3	0	
+599	big	G1	5.61	29.2	28.6	none	sense	1	1	0	2	0	
+600	voice	G3	5.59	35.4	35.0	none	phrase	1	2	3	0	1	art_music
+601	around	G1	5.58	39.7	37.9	none	sense	1	1	0	12	0	
+602	rather	G3	5.57	39.4	38.9	none	sense	1	2	0	1	0	
+603	near	G1	5.56	32.9	32.7	none	sense	1	1	0	2	0	
+604	together	G4	5.55	50.4	49.1	none	sense	1	2	0	7	0	
+605	whole	G3	5.55	31.3	31.0	none	sense	1	2	0	2	0	
+606	money	G3	5.54	36.5	35.8	none	sense	1	1	0	1	2	clothing_shopping;society_business
+607	project	G3	5.54	33.9	31.2	none	phrase	1	1	3	0	1	society_business
+608	behind	G1	5.52	39.9	38.2	none	sense	1	1	0	4	0	
+609	high	G3	5.51	31.1	30.6	none	phrase	1	1	3	0	0	
+610	since	G3	5.5	37.4	36.3	none	sense	1	1	0	1	0	
+611	nor	G3	5.48	35.0	34.0	none	sense	1	1	0	1	0	
+612	suddenly	G5	5.46	51.6	50.2	none	sense	1	1	0	1	0	
+613	believe	G3	5.46	37.8	37.4	none	sense	1	1	0	2	1	culture_history
+614	fact	G3	5.46	37.3	37.1	none	sense	1	1	0	3	0	
+615	bed	G1	5.45	24.4	23.9	none	sense	1	2	0	4	1	home_living
+616	friend	G1	5.45	28.3	27.7	none	sense	1	1	0	2	1	self_family
+617	year	G1	5.45	25.4	25.0	none	sense	1	1	0	2	1	time_calendar
+618	alone	G3	5.45	33.4	32.7	none	sense	1	1	0	2	0	
+619	sea	G1	5.44	24.5	24.0	none	sense	1	2	0	2	2	nature_weather;geography_places
+620	above	G3	5.44	38.7	37.3	none	sense	1	1	0	1	0	
+621	across	G3	5.43	40.7	39.0	none	sense	1	1	0	7	0	
+622	during	G1	5.42	39.6	38.4	none	sense	1	1	0	2	0	
+623	less	G3	5.42	36.6	35.6	none	sense	1	1	0	3	0	
+624	mean	G3	5.42	33.5	33.5	none	phrase	1	2	2	0	0	
+625	pretty	G2	5.42	35.3	34.4	none	phrase	1	1	1	0	0	
+626	able	G3	5.41	36.4	36.1	none	sense	1	1	0	1	0	
+627	several	G3	5.41	42.3	40.5	none	phrase	1	1	1	0	0	
+628	captain	G3	5.4	32.8	31.0	none	phrase	1	1	1	0	1	society_business
+629	land	G3	5.39	34.2	34.1	none	phrase	1	1	2	0	0	
+630	blue	G1	5.38	31.7	31.4	none	sense	1	1	0	1	0	
+631	body	G1	5.37	36.2	35.7	none	phrase	1	1	2	0	1	body_sports
+632	happy	G1	5.37	33.3	32.9	none	sense	1	1	0	3	1	emotion_character
+633	either	G3	5.37	40.4	39.0	none	sense	1	1	0	2	0	
+634	means	G3	5.37	37.0	36.7	none	sense	1	1	0	3	0	
+635	evening	G1	5.36	39.7	39.3	none	sense	1	1	0	1	1	time_calendar
+636	sun	G1	5.36	24.8	24.5	none	phrase	1	1	2	0	1	nature_weather
+637	else	G3	5.36	36.9	37.2	none	sense	1	1	0	1	0	
+638	whether	G3	5.36	41.4	40.1	none	sense	1	1	0	1	0	
+639	suppose	G3	5.35	38.6	38.3	none	phrase	1	1	1	0	2	science_math_tech;academic_inquiry
+640	master	G3	5.35	30.5	29.4	none	phrase	1	1	1	0	0	
+641	different	G2	5.34	51.2	48.3	none	sense	1	1	0	2	1	home_living
+642	remember	G2	5.34	49.0	47.7	none	phrase	1	2	2	0	0	
+643	understand	G2	5.33	57.2	53.6	none	phrase	1	1	1	0	0	
+644	fine	G2	5.32	31.3	31.4	none	phrase	1	1	2	0	1	nature_weather
+645	strange	G3	5.32	35.5	35.3	none	phrase	1	1	1	0	0	
+646	sleep	G1	5.3	35.9	35.9	none	phrase	1	1	2	0	1	food_health
+647	dog	G1	5.29	25.1	24.9	none	sense	1	1	0	3	1	animals_plants
+648	state	G3	5.28	36.7	36.9	none	phrase	1	1	3	0	1	society_business
+649	bit	G2	5.28	25.2	25.0	none	sense	1	1	0	3	0	
+650	camp	G2	5.27	26.9	26.5	none	phrase	1	1	3	0	0	
+651	afraid	G1	5.26	35.7	35.2	none	sense	1	1	0	1	1	emotion_character
+652	doctor	G3	5.26	38.6	38.5	none	sense	1	1	0	1	2	food_health;society_business
+653	person	G3	5.25	30.0	29.4	none	sense	1	1	0	1	0	
+654	guess	G3	5.24	35.6	35.9	none	phrase	1	1	1	0	0	
+655	arm	G1	5.23	26.3	25.8	none	phrase	1	1	1	0	1	body_sports
+656	company	G3	5.23	41.2	40.7	none	phrase	1	1	3	0	1	society_business
+657	wood	G2	5.23	26.9	26.7	none	phrase	1	1	1	0	1	science_math_tech
+658	human	G3	5.22	29.0	28.4	none	phrase	1	1	3	0	1	body_sports
+659	beyond	G3	5.22	41.2	40.0	none	sense	1	1	0	4	0	
+660	attention	G5	5.2	52.6	52.2	none	sense	1	1	0	4	1	culture_history
+661	cause	G3	5.2	36.4	37.0	none	phrase	1	1	2	0	0	
+662	instead	G3	5.2	43.3	43.1	none	sense	1	1	0	1	0	
+663	dinner	G2	5.19	31.6	30.6	none	sense	1	1	0	1	1	food_health
+664	law	G3	5.19	34.5	34.9	none	phrase	1	1	3	0	1	society_business
+665	below	G3	5.19	39.7	38.8	none	sense	1	1	0	1	0	
+666	living	G3	5.19	38.9	39.0	none	sense	1	1	0	2	0	
+667	afternoon	G1	5.18	47.9	44.5	none	sense	1	1	0	3	1	time_calendar
+668	minute	G2	5.18	29.7	29.5	none	phrase	1	1	1	0	1	time_calendar
+669	spirit	G3	5.18	30.3	29.9	none	phrase	1	1	3	0	1	culture_history
+670	chief	G3	5.18	27.9	27.9	none	phrase	1	1	1	0	0	
+671	straight	G4	5.17	46.6	44.3	none	phrase	1	1	1	0	0	
+672	cry	G3	5.17	34.2	34.4	none	sense	1	1	0	2	1	emotion_character
+673	position	G5	5.16	53.2	52.8	none	phrase	1	1	1	0	1	geography_places
+674	silence	G4	5.16	47.1	48.1	none	sense	1	1	0	1	0	
+675	soul	G3	5.16	37.9	38.5	none	phrase	1	1	1	0	1	culture_history
+676	stone	G2	5.16	28.7	28.5	none	phrase	1	1	1	0	2	nature_weather;science_math_tech
+677	mine	G3	5.16	37.2	36.9	none	phrase	1	1	1	0	0	
+678	neither	G3	5.16	42.2	41.3	none	sense	1	1	0	1	0	
+679	direction	G5	5.15	51.4	51.7	none	sense	1	1	0	1	1	travel_transport
+680	ship	G2	5.15	27.2	27.1	none	phrase	1	1	1	0	1	travel_transport
+681	garden	G2	5.14	30.6	30.2	none	sense	1	1	0	3	2	home_living;geography_places
+682	smile	G2	5.14	36.2	36.7	none	phrase	1	1	1	0	1	emotion_character
+683	unless	G3	5.13	42.6	41.2	none	sense	1	1	0	1	0	
+684	danger	G2	5.11	31.5	30.8	none	sense	1	1	0	1	1	emotion_character
+685	spring	G2	5.11	39.6	39.7	none	phrase	1	1	2	0	2	nature_weather;time_calendar
+686	soft	G2	5.11	32.8	33.0	none	phrase	1	1	2	0	0	
+687	character	G4	5.1	46.7	44.0	none	phrase	1	2	1	0	1	language_media
+688	knowledge	G4	5.1	46.7	44.0	none	sense	1	2	0	1	2	school_learning;culture_history
+689	beginning	G5	5.1	51.5	50.9	none	sense	1	1	0	1	0	
+690	clothes	G3	5.1	34.4	33.1	none	sense	1	1	0	1	1	clothing_shopping
+691	pleasure	G3	5.1	43.1	40.1	none	sense	1	1	0	1	1	emotion_character
+692	service	G3	5.1	40.2	40.6	none	phrase	1	2	1	0	1	society_business
+693	bill	G3	5.09	28.0	27.8	none	phrase	1	1	2	0	2	clothing_shopping;society_business
+694	reading	G3	5.09	40.2	40.6	none	sense	1	1	0	1	2	school_learning;language_media
+695	strength	G3	5.09	43.0	40.1	none	phrase	1	1	1	0	0	
+696	important	G2	5.08	53.2	50.4	none	sense	1	1	0	2	1	society_business
+697	inside	G3	5.08	42.4	41.3	none	phrase	1	1	1	0	0	
+698	sorry	G1	5.07	35.2	35.1	none	sense	1	1	0	2	1	emotion_character
+699	grass	G1	5.06	29.8	29.5	none	phrase	1	1	1	0	2	animals_plants;nature_weather
+700	news	G3	5.06	36.6	37.1	none	sense	1	1	0	2	1	language_media
+701	west	G3	5.06	36.6	37.1	none	phrase	1	1	1	0	1	geography_places
+702	sharp	G3	5.06	34.0	34.4	none	phrase	1	1	2	0	0	
+703	desire	G3	5.05	39.8	39.6	none	phrase	1	1	1	0	1	emotion_character
+704	joy	G3	5.05	36.2	36.4	none	sense	1	1	0	1	1	emotion_character
+705	worth	G3	5.05	41.4	41.9	none	phrase	1	1	1	0	0	
+706	music	G2	5.04	31.0	30.3	none	sense	1	1	0	5	1	art_music
+707	bound	G3	5.04	36.6	37.3	none	sense	1	1	0	1	0	
+708	forget	G2	5.04	39.2	39.3	none	phrase	1	2	2	0	0	
+709	experience	G6	5.03	63.6	60.5	none	phrase	1	2	3	0	1	society_business
+710	escape	G3	5.03	39.2	39.3	none	phrase	1	1	1	0	0	
+711	silent	G3	5.03	36.5	36.5	none	phrase	1	1	1	0	0	
+712	rock	G2	5.02	28.2	28.2	none	phrase	1	1	2	0	2	nature_weather;science_math_tech
+713	ahead	G3	5.02	40.3	40.9	none	sense	1	1	0	6	0	
+714	breath	G3	5.01	31.4	31.1	none	sense	1	1	0	2	1	body_sports
+715	fish	G1	5.01	28.2	28.2	none	phrase	1	1	2	0	2	food_health;animals_plants
+716	pocket	G1	5.01	31.0	30.9	none	phrase	1	1	1	0	1	clothing_shopping
+717	tea	G1	5.01	27.3	27.2	none	sense	1	1	0	1	1	food_health
+718	dry	G2	5.0	32.3	32.7	none	sense	1	1	0	1	1	nature_weather
+719	song	G2	5.0	28.3	28.3	none	sense	1	1	0	2	1	art_music
+720	busy	G3	5.0	34.1	34.2	none	sense	1	1	0	1	0	
+721	hole	G2	5.0	28.3	28.3	none	phrase	1	1	1	0	0	
+722	lie	G3	5.0	34.2	35.0	none	phrase	1	1	1	0	0	
+723	journey	G3	4.99	41.1	41.5	none	phrase	1	1	2	0	1	travel_transport
+724	peace	G3	4.99	39.5	40.6	none	phrase	1	1	1	0	1	society_business
+725	shoulder	G2	4.99	43.6	40.8	none	phrase	1	1	1	0	1	body_sports
+726	remain	G3	4.99	39.4	39.6	none	phrase	1	1	1	0	0	
+727	simply	G3	4.99	42.5	42.9	none	sense	1	1	0	1	0	
+728	various	G4	4.98	48.9	49.2	none	phrase	1	1	1	0	1	academic_inquiry
+729	ball	G1	4.98	28.9	28.8	none	sense	1	1	0	1	1	body_sports
+730	breakfast	G2	4.98	47.4	46.9	none	sense	1	1	0	1	1	food_health
+731	listen	G1	4.98	38.1	38.9	none	sense	1	5	0	4	2	language_media;art_music
+732	pain	G3	4.98	36.3	37.2	none	phrase	1	1	1	0	1	food_health
+733	path	G2	4.98	29.0	28.8	none	phrase	1	1	1	0	1	travel_transport
+734	crowd	G3	4.98	30.0	29.9	none	phrase	1	1	2	0	0	
+735	pale	G3	4.98	32.7	33.5	none	phrase	1	1	1	0	0	
+736	terrible	G5	4.97	50.9	50.9	none	phrase	1	1	1	0	1	emotion_character
+737	difficult	G5	4.97	52.7	50.5	none	sense	1	1	0	2	0	
+738	action	G3	4.97	39.7	40.2	none	sense	1	1	0	1	0	
+739	thick	G2	4.97	34.3	34.9	none	phrase	1	1	1	0	0	
+740	anxious	G4	4.96	49.9	49.9	none	sense	1	1	0	1	1	emotion_character
+741	coat	G1	4.96	28.6	28.7	none	phrase	1	1	2	0	1	clothing_shopping
+742	conversation	G6	4.96	63.4	61.0	none	sense	1	1	0	1	1	language_media
+743	court	G3	4.96	30.2	30.1	none	phrase	1	1	2	0	1	society_business
+744	presence	G5	4.95	49.0	50.5	none	phrase	1	1	1	0	0	
+745	bread	G1	4.95	30.3	30.2	none	sense	1	1	0	1	1	food_health
+746	speech	G3	4.95	31.7	31.5	none	phrase	1	1	1	0	1	language_media
+747	rough	G3	4.95	34.9	35.4	none	phrase	1	1	1	0	0	
+748	surely	G3	4.95	42.0	42.7	none	sense	1	1	0	1	0	
+749	asleep	G3	4.94	37.4	37.4	none	sense	1	1	0	1	1	food_health
+750	delight	G3	4.94	37.5	35.5	none	sense	1	1	0	1	1	emotion_character
+751	meeting	G3	4.94	41.2	41.7	none	sense	1	1	0	4	1	society_business
+752	group	G3	4.94	38.1	38.9	none	phrase	1	1	2	0	0	
+753	plenty	G3	4.94	40.5	40.8	none	phrase	1	1	1	0	0	
+754	proper	G3	4.94	36.9	37.1	none	phrase	1	1	1	0	0	
+755	sign	G2	4.94	29.3	29.2	none	phrase	1	1	2	0	0	
+756	tiny	G2	4.94	34.4	34.6	none	phrase	1	1	1	0	0	
+757	angry	G1	4.93	36.6	36.5	none	sense	1	1	0	2	1	emotion_character
+758	blow	G3	4.93	36.1	36.9	none	sense	1	1	0	5	0	
+759	noise	G2	4.93	30.4	30.3	none	sense	1	1	0	1	0	
+760	drink	G1	4.92	37.1	38.0	none	phrase	1	1	2	0	1	food_health
+761	moral	G3	4.92	39.9	40.5	none	phrase	1	1	1	0	2	society_business;culture_history
+762	system	G3	4.92	40.0	40.6	none	phrase	1	1	1	0	1	science_math_tech
+763	writing	G3	4.92	41.5	42.0	none	sense	1	1	0	1	2	school_learning;language_media
+764	command	G3	4.92	41.0	41.3	none	phrase	1	1	1	0	0	
+765	trail	G2	4.92	30.5	30.4	none	sense	1	1	0	1	0	
+766	mark	G3	4.91	36.2	37.0	none	phrase	1	1	2	0	1	school_learning
+767	skin	G2	4.91	29.6	29.4	none	phrase	1	1	1	0	1	body_sports
+768	scene	G3	4.91	30.0	30.2	none	phrase	1	1	1	0	0	
+769	difficulty	G5	4.9	56.5	55.1	none	sense	1	1	0	1	0	
+770	expect	G3	4.9	41.5	41.2	none	phrase	1	1	1	0	1	emotion_character
+771	machine	G3	4.9	35.0	34.2	none	sense	1	1	0	1	1	science_math_tech
+772	speed	G3	4.9	31.7	31.2	none	phrase	1	1	1	0	1	science_math_tech
+773	loud	G1	4.9	33.0	33.9	none	phrase	1	1	1	0	0	
+774	perfect	G3	4.9	38.1	38.4	none	phrase	1	1	1	0	0	
+775	agreement	G5	4.89	53.8	54.0	none	sense	1	1	0	1	1	society_business
+776	meal	G2	4.89	29.1	29.2	none	phrase	1	1	1	0	1	food_health
+777	rate	G3	4.89	36.7	37.8	none	sense	1	1	0	1	2	science_math_tech;academic_inquiry
+778	spread	G3	4.89	32.3	32.1	none	phrase	1	2	1	0	1	school_learning
+779	square	G3	4.89	32.9	32.5	none	phrase	1	1	1	0	2	science_math_tech;geography_places
+780	storm	G2	4.89	30.8	30.7	none	phrase	1	1	1	0	1	nature_weather
+781	careful	G2	4.89	42.6	43.2	none	sense	1	1	0	3	0	
+782	narrow	G3	4.89	36.2	36.8	none	phrase	1	1	1	0	0	
+783	rapidly	G4	4.88	44.1	44.7	none	sense	1	1	0	2	0	
+784	iron	G2	4.88	30.5	30.1	none	phrase	1	1	1	0	1	science_math_tech
+785	value	G3	4.88	41.4	42.1	none	phrase	1	1	3	0	1	society_business
+786	broad	G3	4.88	30.8	30.8	none	phrase	1	1	1	0	0	
+787	according	G5	4.87	51.9	51.8	none	sense	1	1	0	1	0	
+788	interested	G5	4.87	57.3	54.1	none	sense	1	1	0	2	0	
+789	shop	G2	4.87	29.3	29.4	none	sense	1	1	0	2	1	clothing_shopping
+790	station	G2	4.87	48.4	49.9	none	phrase	1	1	1	0	1	travel_transport
+791	yard	G2	4.87	29.9	29.8	none	phrase	1	1	1	0	1	home_living
+792	fond	G3	4.87	29.9	29.8	none	sense	1	1	0	1	0	
+793	mile	G2	4.86	29.4	29.5	none	phrase	1	1	1	0	0	
+794	spite	G3	4.86	30.9	30.9	none	sense	1	1	0	1	0	
+795	twice	G3	4.86	38.4	39.4	none	phrase	1	1	1	0	0	
+796	eager	G3	4.85	35.7	36.2	none	sense	1	1	0	1	1	emotion_character
+797	fashion	G3	4.85	39.5	40.6	none	phrase	1	1	1	0	1	clothing_shopping
+798	health	G3	4.85	42.3	43.2	none	sense	1	1	0	1	2	food_health;body_sports
+799	suit	G2	4.85	29.5	29.6	none	phrase	1	1	1	0	1	clothing_shopping
+800	agree	G3	4.85	39.4	39.6	none	sense	1	2	0	2	0	
+801	welcome	G3	4.85	40.2	41.1	none	phrase	1	1	1	0	0	
+802	influence	G6	4.84	57.5	57.0	none	phrase	1	2	1	0	1	academic_inquiry
+803	aside	G3	4.84	32.1	31.7	none	sense	1	1	0	7	0	
+804	copy	G3	4.84	38.4	39.0	none	phrase	1	1	2	0	0	
+805	hit	G3	4.84	34.9	36.0	none	phrase	1	1	1	0	0	
+806	hunt	G3	4.84	30.2	30.1	none	phrase	1	1	2	0	0	
+807	sake	G3	4.84	29.5	29.6	none	sense	1	1	0	1	0	
+808	wet	G2	4.84	32.3	33.2	none	phrase	1	1	1	0	0	
+809	comfort	G3	4.83	40.2	41.1	none	phrase	1	1	3	0	1	emotion_character
+810	flat	G3	4.83	34.0	34.8	none	phrase	1	1	2	0	1	home_living
+811	period	G3	4.83	40.5	41.2	none	phrase	1	1	1	0	1	culture_history
+812	teach	G2	4.83	36.8	38.1	none	phrase	1	1	1	0	1	school_learning
+813	allow	G3	4.83	38.8	39.3	none	sense	1	1	0	1	0	
+814	difference	G6	4.83	57.7	57.1	none	sense	1	1	0	2	0	
+815	luck	G3	4.83	39.2	40.5	none	phrase	1	1	1	0	0	
+816	willing	G3	4.83	39.1	39.3	none	sense	1	1	0	1	0	
+817	ordinary	G4	4.82	48.6	46.8	none	phrase	1	1	1	0	0	
+818	satisfied	G5	4.82	52.6	51.0	none	sense	1	1	0	2	0	
+819	bow	G3	4.82	35.0	36.1	none	phrase	1	1	2	0	1	animals_plants
+820	judge	G3	4.82	37.3	38.5	none	phrase	1	1	2	0	1	society_business
+821	method	G3	4.82	33.1	32.8	none	phrase	1	1	1	0	1	science_math_tech
+822	regular	G3	4.82	39.2	39.4	none	phrase	1	1	1	0	1	academic_inquiry
+823	surface	G3	4.82	40.3	41.2	none	phrase	1	1	1	0	1	body_sports
+824	hurry	G3	4.82	38.7	39.3	none	sense	1	1	0	2	0	
+825	pride	G3	4.81	31.3	31.3	none	sense	1	1	0	1	1	emotion_character
+826	roof	G2	4.81	30.1	30.1	none	sense	1	1	0	1	1	home_living
+827	slight	G3	4.81	33.0	32.8	none	phrase	1	1	1	0	1	nature_weather
+828	tongue	G2	4.81	31.6	32.0	none	phrase	1	1	1	0	1	body_sports
+829	couple	G3	4.81	33.1	32.9	none	sense	1	1	0	1	0	
+830	gentle	G3	4.81	36.8	37.5	none	phrase	1	1	1	0	0	
+831	throat	G3	4.8	33.0	32.8	none	phrase	1	1	1	0	1	body_sports
+832	huge	G3	4.8	34.1	34.9	none	phrase	1	1	1	0	0	
+833	fairly	G4	4.79	42.6	43.6	none	sense	1	1	0	1	1	society_business
+834	otherwise	G5	4.79	58.0	56.9	none	sense	1	1	0	1	1	culture_history
+835	loss	G3	4.79	37.5	38.6	none	sense	1	1	0	1	1	society_business
+836	harm	G3	4.79	30.6	30.5	none	phrase	1	1	1	0	0	
+837	possession	G5	4.78	57.1	56.9	none	sense	1	1	0	1	0	
+838	color	G2	4.78	39.6	40.4	none	phrase	1	1	1	0	1	art_music
+839	tale	G2	4.78	30.0	30.2	none	sense	1	1	0	1	1	language_media
+840	loose	G3	4.78	34.9	36.0	none	sense	1	1	0	1	0	
+841	consider	G4	4.77	49.8	48.9	none	phrase	1	1	1	0	0	
+842	amount	G3	4.77	34.3	33.7	none	sense	1	1	0	3	1	science_math_tech
+843	conduct	G3	4.77	40.5	41.5	none	phrase	1	1	1	0	1	academic_inquiry
+844	excited	G3	4.77	41.9	41.2	none	sense	1	1	0	1	1	emotion_character
+845	quarter	G3	4.77	37.7	36.2	none	phrase	1	1	1	0	1	time_calendar
+846	imagine	G3	4.77	42.1	42.5	none	phrase	1	1	1	0	0	
+847	per	G3	4.77	37.9	38.2	none	sense	1	1	0	2	0	
+848	explain	G4	4.76	43.7	43.5	none	phrase	1	1	1	0	1	academic_inquiry
+849	nervous	G5	4.76	49.6	50.4	none	sense	1	1	0	1	2	body_sports;emotion_character
+850	sail	G2	4.76	30.2	30.3	none	phrase	1	1	1	0	2	body_sports;travel_transport
+851	access	G3	4.76	33.9	33.5	none	sense	1	1	0	2	0	
+852	useful	G3	4.76	42.2	42.9	none	sense	1	1	0	4	0	
+853	patience	G5	4.75	49.8	51.7	none	phrase	1	1	1	0	1	emotion_character
+854	advantage	G5	4.75	51.5	52.2	none	sense	1	1	0	1	0	
+855	cup	G2	4.75	29.2	29.3	none	phrase	1	1	1	0	1	home_living
+856	flight	G3	4.75	33.3	33.2	none	phrase	1	1	1	0	1	travel_transport
+857	heat	G3	4.75	37.3	38.6	none	phrase	1	1	1	0	1	science_math_tech
+858	importance	G6	4.75	57.4	57.2	none	sense	1	1	0	1	1	society_business
+859	stuff	G3	4.75	32.2	32.1	none	phrase	1	1	1	0	0	
+860	vain	G3	4.75	30.2	30.4	none	sense	1	1	0	1	0	
+861	instance	G5	4.74	50.5	52.1	none	sense	1	1	0	1	0	
+862	section	G5	4.74	48.9	50.7	none	phrase	1	1	1	0	0	
+863	fruit	G1	4.74	31.9	31.9	none	phrase	1	1	1	0	1	food_health
+864	stage	G3	4.74	38.9	40.1	none	phrase	1	1	1	0	1	art_music
+865	taste	G3	4.74	31.9	31.9	none	phrase	1	1	1	0	1	food_health
+866	content	G3	4.74	36.2	35.5	none	phrase	1	1	1	0	0	
+867	serve	G3	4.74	37.9	39.1	none	phrase	1	1	3	0	0	
+868	comfortable	G6	4.73	62.4	60.1	none	sense	1	1	0	1	1	home_living
+869	permission	G6	4.73	57.9	57.6	none	sense	1	1	0	1	1	academic_inquiry
+870	pure	G3	4.73	34.4	35.4	none	phrase	1	1	1	0	0	
+871	material	G4	4.72	47.5	44.1	none	phrase	1	1	1	0	1	science_math_tech
+872	princess	G3	4.72	45.5	42.9	none	sense	1	1	0	1	1	culture_history
+873	aware	G3	4.72	36.4	37.1	none	sense	1	1	0	2	0	
+874	row	G2	4.72	29.5	29.6	none	sense	1	1	0	2	0	
+875	smooth	G3	4.72	34.0	33.7	none	phrase	1	1	1	0	0	
+876	original	G5	4.71	51.2	50.7	none	phrase	1	1	1	0	0	
+877	band	G3	4.71	31.2	31.1	none	phrase	1	1	1	0	1	art_music
+878	equal	G3	4.71	41.9	42.4	none	phrase	1	1	1	0	1	science_math_tech
+879	leg	G1	4.71	29.5	29.6	none	phrase	1	1	1	0	1	body_sports
+880	lonely	G3	4.71	37.8	38.4	none	sense	1	1	0	1	1	emotion_character
+881	mass	G3	4.71	37.8	39.1	none	phrase	1	1	2	0	1	science_math_tech
+882	star	G1	4.71	31.1	31.1	none	phrase	1	1	1	0	1	nature_weather
+883	apart	G3	4.71	33.8	33.2	none	sense	1	1	0	10	0	
+884	struggle	G4	4.7	49.9	49.2	none	phrase	1	1	1	0	0	
+885	bush	G2	4.7	30.6	30.8	none	sense	1	1	0	1	1	animals_plants
+886	castle	G3	4.7	33.4	33.4	none	sense	1	1	0	1	1	home_living
+887	modern	G2	4.7	37.2	38.1	none	sense	1	1	0	3	1	culture_history
+888	police	G3	4.7	41.0	42.0	none	sense	1	1	0	1	1	society_business
+889	blind	G3	4.7	38.0	39.3	none	sense	1	1	0	1	0	
+890	enjoy	G3	4.7	41.4	41.4	none	phrase	1	1	1	0	0	
+891	height	G3	4.7	34.8	34.3	none	phrase	1	1	1	0	0	
+892	safety	G3	4.7	41.5	42.3	none	sense	1	1	0	1	0	
+893	cook	G2	4.69	36.8	38.2	none	phrase	1	1	2	0	1	food_health
+894	dawn	G3	4.69	30.7	30.9	none	sense	1	1	0	1	1	time_calendar
+895	guide	G3	4.69	37.4	39.0	none	phrase	1	1	2	0	1	travel_transport
+896	thanks	G1	4.69	43.3	43.6	none	sense	1	1	0	2	1	language_media
+897	wooden	G3	4.69	37.0	38.0	none	sense	1	1	0	1	1	science_math_tech
+898	bye	G1	4.69	37.9	38.9	none	sense	1	1	0	1	0	
+899	keen	G3	4.69	34.3	35.5	none	sense	1	1	0	1	0	
+900	vast	G3	4.69	31.3	31.3	none	phrase	1	1	1	0	0	
+901	concerned	G5	4.68	53.7	52.1	none	sense	1	1	0	1	2	emotion_character;academic_inquiry
+902	curiosity	G5	4.68	55.0	55.5	none	sense	1	1	0	1	2	school_learning;emotion_character
+903	someone	G4	4.68	43.5	43.9	none	sense	1	1	0	1	0	
+904	clever	G2	4.68	38.0	38.7	none	sense	1	1	0	2	1	science_math_tech
+905	firm	G3	4.68	31.4	31.4	none	phrase	1	1	1	0	1	society_business
+906	labor	G3	4.68	40.0	41.0	none	phrase	1	1	1	0	3	school_learning;science_math_tech;society_business
+907	volume	G3	4.68	34.2	34.0	none	phrase	1	1	1	0	1	science_math_tech
+908	member	G3	4.68	34.8	34.4	none	phrase	1	1	1	0	0	
+909	bark	G3	4.67	31.5	31.4	none	phrase	1	1	2	0	1	animals_plants
+910	bottle	G3	4.67	34.0	33.9	none	sense	1	1	0	1	1	home_living
+911	measure	G3	4.67	35.8	35.5	none	phrase	1	2	1	0	1	science_math_tech
+912	palace	G3	4.67	33.6	33.7	none	sense	1	1	0	1	1	home_living
+913	birth	G3	4.67	33.0	32.8	none	sense	1	1	0	1	0	
+914	cent	G3	4.67	31.5	31.4	none	sense	1	1	0	1	0	
+915	direct	G3	4.67	40.7	41.5	none	phrase	1	1	3	0	0	
+916	famous	G2	4.67	48.4	49.5	none	sense	1	1	0	2	0	
+917	level	G3	4.67	39.4	40.7	none	phrase	1	1	2	0	0	
+918	reckon	G3	4.67	39.3	40.7	none	sense	1	1	0	1	0	
+919	conscious	G5	4.66	54.0	54.4	none	sense	1	1	0	1	1	culture_history
+920	discover	G5	4.66	53.3	52.7	none	phrase	1	1	1	0	1	culture_history
+921	practical	G5	4.66	54.9	54.9	none	sense	1	1	0	1	1	body_sports
+922	approach	G4	4.66	46.5	43.7	none	phrase	1	1	2	0	0	
+923	extent	G3	4.66	36.8	35.6	none	sense	1	1	0	2	0	
+924	giant	G3	4.66	33.1	32.9	none	sense	1	1	0	1	0	
+925	address	G3	4.65	37.2	36.4	none	phrase	1	1	2	0	1	clothing_shopping
+926	honour	G3	4.65	33.7	33.8	none	sense	1	1	0	1	2	emotion_character;society_business
+927	degree	G3	4.64	36.2	35.3	none	phrase	1	1	2	0	1	school_learning
+928	folk	G3	4.64	31.1	31.3	none	sense	1	1	0	1	1	culture_history
+929	oil	G2	4.64	30.7	30.6	none	sense	1	1	0	1	1	food_health
+930	stock	G3	4.64	32.7	32.8	none	sense	1	1	0	2	1	society_business
+931	travel	G3	4.64	40.1	41.3	none	sense	1	1	0	2	1	travel_transport
+932	alarm	G3	4.64	34.3	33.7	none	sense	1	1	0	1	0	
+933	contact	G3	4.64	35.9	35.6	none	sense	1	1	0	1	0	
+934	add	G3	4.63	36.1	37.5	none	sense	1	1	0	3	1	science_math_tech
+935	remark	G3	4.63	36.0	35.3	none	phrase	1	1	1	0	1	school_learning
+936	soil	G2	4.63	31.8	31.8	none	phrase	1	1	1	0	2	animals_plants;nature_weather
+937	secure	G3	4.63	40.9	41.8	none	phrase	1	1	1	0	0	
+938	accident	G4	4.62	47.4	44.4	none	sense	1	1	0	2	0	
+939	contrary	G4	4.62	49.2	47.9	none	sense	1	1	0	2	0	
+940	chest	G3	4.62	32.8	32.9	none	phrase	1	1	1	0	1	body_sports
+941	fail	G3	4.62	36.8	38.4	none	phrase	1	1	1	0	1	school_learning
+942	plant	G1	4.62	32.8	32.9	none	phrase	1	1	2	0	2	animals_plants;nature_weather
+943	log	G3	4.62	30.3	30.4	none	sense	1	1	0	1	0	
+944	shout	G2	4.62	37.7	39.4	none	phrase	1	1	1	0	0	
+945	sigh	G3	4.62	37.3	38.7	none	sense	1	1	0	1	0	
+946	steady	G3	4.62	38.2	39.0	none	phrase	1	1	1	0	0	
+947	tight	G3	4.62	35.7	37.0	none	phrase	1	1	1	0	0	
+948	current	G3	4.61	40.6	41.0	none	phrase	1	1	1	0	1	science_math_tech
+949	flesh	G3	4.61	32.9	33.0	none	sense	1	1	0	1	1	food_health
+950	obtain	G3	4.61	40.9	41.9	none	phrase	1	1	1	0	1	academic_inquiry
+951	team	G3	4.61	37.8	39.4	none	sense	1	1	0	2	2	body_sports;society_business
+952	slip	G3	4.61	37.4	38.8	none	phrase	1	1	1	0	0	
+953	absence	G5	4.6	49.4	51.5	none	sense	1	1	0	1	0	
+954	steel	G3	4.6	33.3	33.3	none	phrase	1	1	1	0	1	science_math_tech
+955	throughout	G6	4.6	58.3	57.1	none	phrase	1	1	1	0	1	academic_inquiry
+956	belong	G3	4.6	40.3	41.5	none	sense	1	1	0	1	0	
+957	blame	G3	4.6	38.4	39.9	none	sense	1	1	0	2	0	
+958	claim	G3	4.6	38.4	39.9	none	phrase	1	1	3	0	0	
+959	earnest	G3	4.6	38.6	39.8	none	sense	1	1	0	1	0	
+960	string	G3	4.6	41.7	42.8	none	phrase	1	1	1	0	0	
+961	wheel	G3	4.6	32.7	32.9	none	phrase	1	1	1	0	0	
+962	continue	G4	4.59	49.9	49.6	none	phrase	1	1	1	0	0	
+963	noon	G2	4.59	31.8	31.9	none	sense	1	1	0	1	1	time_calendar
+964	sum	G3	4.59	30.5	30.7	none	sense	1	1	0	2	1	science_math_tech
+965	trick	G3	4.59	33.0	33.1	none	sense	1	1	0	2	1	emotion_character
+966	shed	G3	4.59	36.9	38.6	none	sense	1	1	0	1	0	
+967	desk	G1	4.58	32.1	32.1	none	sense	1	1	0	2	2	school_learning;home_living
+968	manage	G3	4.58	39.7	41.3	none	phrase	1	1	2	0	1	society_business
+969	fourteen	G2	4.58	46.8	45.6	none	sense	1	1	0	1	0	
+970	gift	G2	4.58	32.2	32.2	none	phrase	1	1	1	0	0	
+971	saturday	G2	4.57	49.9	50.1	none	sense	1	1	0	1	1	time_calendar
+972	ugly	G2	4.57	36.5	37.2	none	phrase	1	1	1	0	0	
+973	forgive	G5	4.56	50.0	50.6	none	sense	1	2	0	1	0	
+974	attend	G3	4.56	41.5	42.4	none	sense	1	2	0	1	0	
+975	afford	G3	4.55	41.6	42.5	none	phrase	1	1	1	0	0	
+976	wing	G2	4.54	38.1	39.9	none	phrase	1	1	1	0	1	animals_plants
+977	june	G1	4.53	32.4	32.5	none	sense	1	1	0	1	1	time_calendar
+978	swim	G1	4.52	37.8	39.4	none	phrase	1	1	2	0	1	body_sports
+979	august	G2	4.52	35.3	35.2	none	sense	1	1	0	1	0	
+980	july	G2	4.51	41.0	41.7	none	sense	1	1	0	1	1	time_calendar
+981	lunch	G2	4.51	33.7	33.8	none	sense	1	1	0	1	1	food_health
+982	paint	G2	4.51	38.8	40.5	none	phrase	1	1	1	0	1	art_music
+983	stomach	G2	4.51	36.5	36.5	none	phrase	1	1	1	0	1	body_sports
+984	average	G4	4.5	42.9	44.3	none	sense	1	1	0	1	1	science_math_tech
+985	sport	G2	4.5	33.7	33.9	none	phrase	1	1	1	0	1	body_sports
+986	april	G1	4.49	34.7	34.5	none	sense	1	1	0	1	1	time_calendar
+987	autumn	G1	4.49	35.6	35.5	none	sense	1	1	0	2	2	nature_weather;time_calendar
+988	cake	G1	4.49	32.2	32.5	none	sense	1	1	0	2	1	food_health
+989	ability	G5	4.48	51.8	53.4	none	sense	1	1	0	1	0	
+990	decide	G3	4.48	41.5	42.7	none	sense	1	1	0	2	0	
+991	refuse	G3	4.48	42.1	43.1	none	phrase	1	1	1	0	0	
+992	driver	G2	4.46	36.5	36.2	none	sense	1	1	0	1	1	nature_weather
+993	standard	G4	4.45	45.2	43.7	none	phrase	1	1	1	0	0	
+994	responsible	G6	4.44	65.2	62.9	none	sense	1	1	0	2	1	academic_inquiry
+995	repeat	G3	4.43	41.7	43.0	none	phrase	1	1	1	0	0	
+996	toy	G1	4.41	38.3	40.0	none	sense	1	1	0	1	0	
+997	pet	G2	4.36	32.3	32.6	none	sense	1	1	0	3	1	animals_plants
+998	radio	G2	4.36	35.9	35.7	none	sense	1	1	0	1	2	language_media;art_music
+999	football	G2	4.35	47.0	45.1	none	sense	1	1	0	2	1	body_sports
+1000	goat	G1	4.35	33.3	33.7	none	sense	1	1	0	1	1	animals_plants
+1001	jacket	G1	4.35	36.5	36.6	none	sense	1	1	0	1	1	clothing_shopping
+1002	october	G1	4.34	40.0	39.2	none	sense	1	1	0	1	1	time_calendar
+1003	today	G1	4.34	43.6	45.4	none	sense	1	1	0	1	1	time_calendar
+1004	student	G1	4.33	38.4	38.3	none	sense	1	1	0	1	1	school_learning
+1005	pencil	G1	4.32	36.9	36.9	none	sense	1	1	0	2	1	school_learning
+1006	arrive	G5	4.31	49.8	50.9	none	sense	1	2	0	1	1	travel_transport
+1007	develop	G4	4.31	43.3	44.9	none	phrase	1	2	1	0	0	
+1008	independent	G6	4.3	64.2	60.8	none	sense	1	1	0	1	1	academic_inquiry
+1009	shoe	G1	4.3	33.6	34.0	none	sense	1	1	0	1	1	clothing_shopping
+1010	monkey	G1	4.28	42.6	44.5	none	sense	1	1	0	1	1	animals_plants
+1011	tomorrow	G1	4.28	53.0	54.0	none	sense	1	1	0	1	1	time_calendar
+1012	shine	G2	4.28	39.1	41.5	none	phrase	1	1	1	0	0	
+1013	november	G2	4.27	48.2	46.1	none	sense	1	1	0	1	1	time_calendar
+1014	piano	G2	4.27	37.3	36.8	none	sense	1	1	0	1	1	art_music
+1015	culture	G3	4.26	38.3	38.4	none	sense	1	1	0	1	2	society_business;culture_history
+1016	sofa	G1	4.26	34.8	34.9	none	sense	1	1	0	1	1	home_living
+1017	confident	G5	4.25	54.9	54.4	none	sense	1	1	0	2	1	emotion_character
+1018	elephant	G1	4.25	47.5	45.8	none	sense	1	1	0	1	1	animals_plants
+1019	curtain	G2	4.24	38.4	38.6	none	sense	1	1	0	1	1	home_living
+1020	december	G2	4.24	49.2	46.8	none	sense	1	1	0	1	1	time_calendar
+1021	button	G1	4.23	37.4	37.5	none	phrase	1	1	1	0	1	clothing_shopping
+1022	soup	G1	4.23	34.2	34.7	none	sense	1	1	0	3	1	food_health
+1023	duck	G1	4.22	34.3	34.7	none	phrase	1	1	2	0	1	animals_plants
+1024	arrange	G4	4.21	43.9	45.6	none	phrase	1	1	1	0	0	
+1025	rice	G1	4.21	39.5	41.9	none	sense	1	1	0	2	2	food_health;animals_plants
+1026	shelf	G2	4.21	35.9	36.2	none	sense	1	1	0	2	1	home_living
+1027	january	G2	4.2	51.0	52.9	none	sense	1	1	0	1	1	time_calendar
+1028	noisy	G2	4.2	46.5	47.6	none	sense	1	1	0	1	0	
+1029	polite	G2	4.2	40.5	41.9	none	sense	1	1	0	4	0	
+1030	baseball	G2	4.18	46.9	47.0	none	sense	1	1	0	2	1	body_sports
+1031	butterfly	G2	4.18	65.9	64.7	none	sense	1	1	0	1	1	animals_plants
+1032	friday	G2	4.18	47.9	50.6	none	sense	1	1	0	1	1	time_calendar
+1033	tiger	G1	4.18	41.3	42.2	none	sense	1	1	0	1	1	animals_plants
+1034	playground	G2	4.18	64.2	62.1	none	sense	1	1	0	1	0	
+1035	include	G5	4.16	52.2	53.3	none	phrase	1	2	1	0	0	
+1036	beef	G2	4.16	39.4	40.6	none	sense	1	1	0	1	1	food_health
+1037	candy	G1	4.16	47.1	49.7	none	sense	1	1	0	1	1	food_health
+1038	challenge	G6	4.16	62.2	60.5	none	phrase	1	1	1	0	0	
+1039	encourage	G6	4.15	67.2	65.2	none	phrase	1	1	1	0	1	emotion_character
+1040	fan	G2	4.15	38.2	39.5	none	phrase	1	1	2	0	0	
+1041	cheese	G1	4.14	41.5	42.9	none	sense	1	1	0	1	1	food_health
+1042	tooth	G1	4.14	41.2	42.3	none	sense	1	1	0	1	1	body_sports
+1043	cupboard	G2	4.12	45.8	46.5	none	sense	1	1	0	1	1	home_living
+1044	february	G2	4.12	51.8	54.1	none	sense	1	1	0	1	1	time_calendar
+1045	drawer	G2	4.11	42.6	43.7	none	sense	1	1	0	2	2	home_living;art_music
+1046	expensive	G2	4.11	69.1	67.2	none	sense	1	1	0	1	1	clothing_shopping
+1047	ant	G1	4.09	39.2	40.3	none	sense	1	1	0	1	1	animals_plants
+1048	kite	G1	4.09	39.6	41.0	none	sense	1	1	0	2	1	culture_history
+1049	insect	G2	4.08	43.7	44.5	none	sense	1	1	0	1	1	animals_plants
+1050	skirt	G1	4.08	41.2	42.5	none	sense	1	1	0	1	1	clothing_shopping
+1051	spoon	G2	4.08	41.6	42.7	none	sense	1	1	0	1	0	
+1052	snowy	G2	4.07	47.6	48.7	none	sense	1	1	0	1	1	nature_weather
+1053	climate	G4	4.06	44.8	45.7	none	sense	1	1	0	1	1	nature_weather
+1054	thirsty	G1	4.05	50.9	51.8	none	sense	1	1	0	1	1	food_health
+1055	museum	G2	4.04	45.0	45.4	none	sense	1	1	0	1	3	culture_history;art_music;travel_transport
+1056	potato	G1	4.04	44.4	45.0	none	sense	1	1	0	1	1	food_health
+1057	thursday	G2	4.04	51.7	54.4	none	sense	1	1	0	1	1	time_calendar
+1058	rainbow	G2	4.02	44.5	45.6	none	sense	1	1	0	1	1	nature_weather
+1059	tuesday	G2	4.02	49.5	52.6	none	sense	1	1	0	1	1	time_calendar
+1060	wednesday	G2	4.02	64.4	64.3	none	sense	1	1	0	1	1	time_calendar
+1061	juice	G1	4.01	46.0	49.6	none	sense	1	1	0	2	1	food_health
+1062	truck	G2	4.0	41.8	43.1	none	sense	1	1	0	1	1	travel_transport
+1063	violin	G2	4.0	44.4	45.2	none	sense	1	1	0	1	1	art_music
+1064	data	G4	3.99	45.5	48.9	none	sense	1	1	0	1	1	science_math_tech
+1065	argue	G5	3.98	50.1	51.8	none	sense	1	1	0	2	1	academic_inquiry
+1066	singer	G2	3.96	44.0	45.1	none	sense	1	1	0	1	1	art_music
+1067	tennis	G2	3.96	43.7	44.9	none	sense	1	1	0	1	1	body_sports
+1068	software	G4	3.95	47.1	47.9	none	sense	1	1	0	1	1	science_math_tech
+1069	rainy	G2	3.95	47.8	49.3	none	sense	1	1	0	1	1	nature_weather
+1070	cabinet	G2	3.94	45.3	46.4	none	sense	1	1	0	1	1	home_living
+1071	concert	G2	3.94	45.1	46.3	none	sense	1	1	0	2	1	art_music
+1072	restaurant	G2	3.9	66.2	64.3	none	sense	1	1	0	2	1	food_health
+1073	panda	G1	3.89	43.5	44.5	none	sense	1	1	0	1	1	animals_plants
+1074	bus	G1	3.86	40.4	41.8	none	sense	1	1	0	5	1	travel_transport
+1075	strawberry	G2	3.63	71.6	70.6	none	sense	1	1	0	1	1	food_health
+1076	sandwich	G2	3.52	49.9	51.1	none	sense	1	1	0	1	1	food_health
+1077	zero	G2	3.45	45.8	47.0	none	sense	1	1	0	2	0	
+1078	guitar	G2	3.39	48.5	49.8	none	sense	1	1	0	1	1	art_music
+1079	photo	G2	3.33	47.2	48.8	none	sense	1	1	0	1	1	art_music
+1080	bike	G1	3.09	47.2	49.2	none	sense	1	1	0	3	2	body_sports;travel_transport
+1081	noodle	G1	2.54	54.6	56.5	none	sense	1	1	0	1	1	food_health
+1082	weekend	G2	2.53	56.2	58.0	none	sense	1	1	0	1	1	time_calendar
+1083	homework	G2	2.44	57.5	59.6	none	sense	1	1	0	2	1	school_learning
+1084	noodles	G1	1.95	61.3	63.0	none	sense	1	1	0	1	1	food_health

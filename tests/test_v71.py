@@ -32,11 +32,11 @@ def _rows(path: Path):
 
 class TestV171Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.73.0")
-        self.assertIn('version = "1.73.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.73.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.74.0")
+        self.assertIn('version = "1.74.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.74.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.73.0")
+        self.assertEqual(zen["version"], "1.74.0")
         self.assertEqual(zen["publication_date"], "2026-12-27")
         self.assertTrue(hasattr(cijie, "TEACHER_PACK_SCHEMA"))
         self.assertTrue(callable(cijie.export_teacher_pack))
@@ -61,10 +61,10 @@ class TestV171Data(unittest.TestCase):
 
     def test_senses_phrases_v171_and_lookup(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 4153)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1761, "phrase": 2392})
+        self.assertEqual(len(sp), 4284)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1812, "phrase": 2472})
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 4153)
+        self.assertEqual(len({r["example_zh"] for r in sp}), 4284)
         # 大写短语查找修复：字典键统一小写，phrase_for_text 可命中
         self.assertTrue(all(k == k.lower() for k in PHRASE_BY_TEXT))
         hit = phrase_for_text("on Saturday morning")
@@ -247,9 +247,9 @@ class TestV171Reports(unittest.TestCase):
         self.assertEqual(len(ip["combined_sha256"]), 64)
 
     def test_doc_consistency(self):
-        script = ROOT / "scripts" / "doc_consistency_v173.py"
+        script = ROOT / "scripts" / "doc_consistency_v174.py"
         self.assertTrue(script.exists())
-        spec = importlib.util.spec_from_file_location("doc_consistency_v173_t", script)
+        spec = importlib.util.spec_from_file_location("doc_consistency_v174_t", script)
         mod = importlib.util.module_from_spec(spec)
         assert spec and spec.loader
         spec.loader.exec_module(mod)

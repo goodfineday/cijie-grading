@@ -24,8 +24,8 @@ def _rows(path: Path):
 
 class TestV164Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.73.0")
-        self.assertIn('version = "1.73.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.74.0")
+        self.assertIn('version = "1.74.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
 
     def test_core_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -38,10 +38,10 @@ class TestV164Data(unittest.TestCase):
 
     def test_senses_phrases_translations(self):
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 4153)
+        self.assertEqual(len(sp), 4284)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 4153)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1761, "phrase": 2392})
+        self.assertEqual(len({r["example_zh"] for r in sp}), 4284)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1812, "phrase": 2472})
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")

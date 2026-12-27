@@ -274,6 +274,24 @@ for _e in PHRASE_V173_ENTRIES:
     PHRASE_ENTRIES.append(_e)
     _phrase_keys.add(_pk)
 
+# v1.74：面向高中 senior_core 缺口队列新增 40 个 G6 学术/多义实词的原创义项与搭配短语。
+from .senses_phrases_v174 import PHRASE_V174_ENTRIES, SENSE_V174_ENTRIES
+
+for _e in SENSE_V174_ENTRIES:
+    _key = (_e["word"].lower(), _e["pos"], _e["meaning_zh"])
+    if _e["sense_id"] in _sense_ids or _key in _sense_keys:
+        continue
+    SENSE_ENTRIES.append(_e)
+    _sense_ids.add(_e["sense_id"])
+    _sense_keys.add(_key)
+
+for _e in PHRASE_V174_ENTRIES:
+    _pk = _e["phrase"].strip().lower()
+    if _pk in _phrase_keys:
+        continue
+    PHRASE_ENTRIES.append(_e)
+    _phrase_keys.add(_pk)
+
 def _load_sense_zh() -> Dict[str, str]:
     """v1.64：加载义项/短语示例中文译文（原创译文，AI 辅助，synthetic=true）。"""
     import csv

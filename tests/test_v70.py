@@ -30,11 +30,11 @@ def _rows(path: Path):
 
 class TestV170Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.73.0")
-        self.assertIn('version = "1.73.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.73.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.74.0")
+        self.assertIn('version = "1.74.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.74.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.73.0")
+        self.assertEqual(zen["version"], "1.74.0")
         self.assertEqual(zen["publication_date"], "2026-12-27")
         self.assertTrue(hasattr(cijie, "TEACHER_PACK_SCHEMA"))
         self.assertTrue(callable(cijie.export_teacher_pack))
@@ -170,27 +170,27 @@ class TestV170Reports(unittest.TestCase):
         self.assertEqual(ho["sets"]["academic_holdout"]["relevant_coverage"]["senior_core"]["covered"], 101)
 
     def test_health_registration_and_dist(self):
-        h = _json("reports/v1.18/project_health_v173.json")
-        self.assertEqual(h["version"], "1.73.0")
+        h = _json("reports/v1.18/project_health_v174.json")
+        self.assertEqual(h["version"], "1.74.0")
         self.assertEqual(h["usage"]["n_notes"], 3085)
         self.assertEqual(h["usage"]["words_covered"], 2822)
         self.assertEqual(h["stage_packs"]["with_usage"], 22973)
-        self.assertEqual(h["full_content_provenance_v173"]["total_rows"], 23082)
-        rs = _json("reports/v1.18/registration_stats_v173.json")
+        self.assertEqual(h["full_content_provenance_v174"]["total_rows"], 23213)
+        rs = _json("reports/v1.18/registration_stats_v174.json")
         self.assertIs(rs["submitted"], False)
         self.assertEqual(rs["data_assets"]["usage_rows"], 3085)
-        m = _json("dist_data/cijie-1.73.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.73.0")
+        m = _json("dist_data/cijie-1.74.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.74.0")
         self.assertEqual(m["counts"]["usage_notes"], 3085)
-        st = _json("dist_data/cijie-1.73.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.73.0")
+        st = _json("dist_data/cijie-1.74.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.74.0")
         self.assertEqual(st["totals"], {"presets": 11, "rows": 31100, "with_core": 31100,
-                                        "with_sense": 10307, "with_phrase": 11716, "with_usage": 22973})
+                                        "with_sense": 10599, "with_phrase": 12128, "with_usage": 22973})
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
-        self.assertEqual(nr, (ROOT / "dist_data" / "cijie-1.73.0" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
+        self.assertEqual(nr, (ROOT / "dist_data" / "cijie-1.74.0" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        for tok in ("v1.73.0", "3,085", "2,822", "23,082", "22,973"):
+        for tok in ("v1.74.0", "3,085", "2,822", "23,213", "22,973"):
             self.assertIn(tok, nt)
 
     def test_simulations_remain_honest(self):
@@ -227,9 +227,9 @@ class TestV170Reports(unittest.TestCase):
         self.assertEqual(len(ip["combined_sha256"]), 64)
 
     def test_doc_consistency(self):
-        script = ROOT / "scripts" / "doc_consistency_v173.py"
+        script = ROOT / "scripts" / "doc_consistency_v174.py"
         self.assertTrue(script.exists())
-        spec = importlib.util.spec_from_file_location("doc_consistency_v173_t", script)
+        spec = importlib.util.spec_from_file_location("doc_consistency_v174_t", script)
         mod = importlib.util.module_from_spec(spec)
         assert spec and spec.loader
         spec.loader.exec_module(mod)

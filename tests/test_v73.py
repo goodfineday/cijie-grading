@@ -1,4 +1,4 @@
-"""v1.73.0 回归测试：义项/短语再扩容、可交互 CAT 原型、全层质量与文档一致性。"""
+"""v1.74.0 回归测试：义项/短语再扩容、可交互 CAT 原型、全层质量与文档一致性。"""
 from __future__ import annotations
 
 import csv
@@ -32,10 +32,10 @@ def _rows(path: Path):
 
 class TestV173Data(unittest.TestCase):
     def test_version_metadata_and_module(self):
-        self.assertEqual(cijie.__version__, "1.73.0")
-        self.assertIn('version = "1.73.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.73.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(_json(".zenodo.json")["version"], "1.73.0")
+        self.assertEqual(cijie.__version__, "1.74.0")
+        self.assertIn('version = "1.74.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.74.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(_json(".zenodo.json")["version"], "1.74.0")
         self.assertEqual(len(SENSE_V173_ENTRIES), 99)
         self.assertEqual(len(PHRASE_V173_ENTRIES), 170)
 
@@ -56,23 +56,23 @@ class TestV173Data(unittest.TestCase):
 
     def test_total_senses_phrases_and_cross_layer_uniqueness(self):
         from cijie.core_content import CORE_ENTRIES
-        self.assertEqual(len(SENSE_ENTRIES), 1761)
-        self.assertEqual(len(PHRASE_ENTRIES), 2392)
-        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 4153)
+        self.assertEqual(len(SENSE_ENTRIES), 1812)
+        self.assertEqual(len(PHRASE_ENTRIES), 2472)
+        self.assertEqual(len(SENSE_ENTRIES) + len(PHRASE_ENTRIES), 4284)
         sp = _rows(ROOT / "data" / "cijie_senses_phrases.tsv")
-        self.assertEqual(len(sp), 4153)
-        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1761, "phrase": 2392})
+        self.assertEqual(len(sp), 4284)
+        self.assertEqual(Counter(r["type"] for r in sp), {"sense": 1812, "phrase": 2472})
         self.assertEqual(Counter(r["grade_band"] for r in sp),
-                         {"G1": 386, "G2": 623, "G3": 790, "G4": 818, "G5": 744, "G6": 638, "G7": 154})
+                         {"G1": 386, "G2": 623, "G3": 790, "G4": 818, "G5": 744, "G6": 769, "G7": 154})
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in sp))
-        self.assertEqual(len({r["example_zh"] for r in sp}), 4153)
-        self.assertEqual(len({r["example_original"] for r in sp}), 4153)
+        self.assertEqual(len({r["example_zh"] for r in sp}), 4284)
+        self.assertEqual(len({r["example_original"] for r in sp}), 4284)
         combined = ([e["example_original"] for e in CORE_ENTRIES]
                     + [e["example_original"] for e in SENSE_ENTRIES]
                     + [e["example_original"] for e in PHRASE_ENTRIES])
         self.assertEqual(len(set(combined)), len(combined))
         zh = _rows(ROOT / "src" / "cijie" / "data" / "cijie_senses_phrases_zh.tsv")
-        self.assertEqual(len(zh), 4153)
+        self.assertEqual(len(zh), 4284)
         self.assertEqual({r["id"]: r["example_zh"] for r in zh}, {r["id"]: r["example_zh"] for r in sp})
 
 
@@ -134,67 +134,67 @@ class TestV173Cat(unittest.TestCase):
 
 class TestV173Reports(unittest.TestCase):
     def test_quality_and_audit(self):
-        q = _json("reports/v1.18/quality_audit_v173.json")
+        q = _json("reports/v1.18/quality_audit_v174.json")
         self.assertIs(q["passed"], True)
-        self.assertEqual(q["senses_phrases_layer"]["entries"], 4153)
+        self.assertEqual(q["senses_phrases_layer"]["entries"], 4284)
         self.assertEqual(q["senses_phrases_layer"]["checks_failed"], 0)
-        cq = _json("reports/v1.18/content_quality_v173.json")
-        self.assertEqual((cq["counts"]["senses"], cq["counts"]["phrases"]), (1761, 2392))
+        cq = _json("reports/v1.18/content_quality_v174.json")
+        self.assertEqual((cq["counts"]["senses"], cq["counts"]["phrases"]), (1812, 2472))
         self.assertEqual(cq["counts"]["usage"], 3085)
         self.assertEqual(cq["counts"]["usage_words"], 2822)
 
     def test_depth_gap_and_provenance(self):
-        dp = _json("reports/v1.18/grade_depth_profile_v173.json")
+        dp = _json("reports/v1.18/grade_depth_profile_v174.json")
         jc = next(x for x in dp["presets"] if x["preset"] == "junior_core")
         self.assertEqual((jc["usage_coverage_pct"], jc["sense_coverage_pct"], jc["phrase_coverage_pct"], jc["topic_coverage_pct"]),
-                         (100.0, 51.22, 58.28, 54.56))
-        gap = _json("reports/v1.18/junior_gap_queue_v173.json")
-        self.assertEqual(gap["gap_words"], 1102)
-        self.assertEqual(gap["complete_words"], 698)
-        self.assertEqual(gap["complete_coverage_pct"], 38.78)
+                         (100.0, 52.0, 59.44, 54.56))
+        gap = _json("reports/v1.18/junior_gap_queue_v174.json")
+        self.assertEqual(gap["gap_words"], 1084)
+        self.assertEqual(gap["complete_words"], 716)
+        self.assertEqual(gap["complete_coverage_pct"], 39.78)
         self.assertEqual(gap["missing_usage_words"], 0)
-        self.assertEqual(gap["missing_sense_words"], 878)
-        self.assertEqual(gap["missing_phrase_words"], 751)
+        self.assertEqual(gap["missing_sense_words"], 864)
+        self.assertEqual(gap["missing_phrase_words"], 730)
         self.assertIn("not used", gap["selection_basis"])
-        prov = _json("reports/v1.18/full_content_provenance_v173.json")
-        self.assertEqual(prov["total_rows"], 23082)
+        prov = _json("reports/v1.18/full_content_provenance_v174.json")
+        self.assertEqual(prov["total_rows"], 23213)
         self.assertEqual({k: v["n"] for k, v in prov["by_layer"].items()},
-                         {"core": 15753, "usage": 3085, "senses_phrases": 4153, "passages": 91})
+                         {"core": 15753, "usage": 3085, "senses_phrases": 4284, "passages": 91})
 
     def test_review_and_honesty(self):
-        rv = _json("reports/v1.18/ai_human_sim_review_v173.json")
+        rv = _json("reports/v1.18/ai_human_sim_review_v174.json")
         self.assertEqual(rv["sample_size"], 500)
         self.assertIs(rv["synthetic"], True)
         self.assertIs(rv["human_review"], False)
-        self.assertAlmostEqual(rv["overall_mean"], 4.9835, places=6)
-        tr = _json("reports/v1.18/content_review_summary_v173.json")
-        self.assertEqual(tr["total_items"], 23082)
+        self.assertAlmostEqual(rv["overall_mean"], 4.984, places=6)
+        tr = _json("reports/v1.18/content_review_summary_v174.json")
+        self.assertEqual(tr["total_items"], 23213)
         self.assertIs(tr["human_review"], False)
-        ho = _json("reports/v1.18/holdout_eval_v173.json")
+        ho = _json("reports/v1.18/holdout_eval_v174.json")
         self.assertIs(ho["used_for_selection"], False)
         self.assertEqual(ho["sets"]["junior_holdout"]["relevant_coverage"]["junior_core"]["covered"], 52)
-        tp = _json("reports/v1.18/teacher_pack_review_v173.json")
+        tp = _json("reports/v1.18/teacher_pack_review_v174.json")
         self.assertIs(tp["checks_ok"], True)
         self.assertIs(tp["real_classroom_trial"], False)
-        panel = _json("reports/v1.18/ai_expert_panel_v173.json")
+        panel = _json("reports/v1.18/ai_expert_panel_v174.json")
         self.assertIs(panel["synthetic"], True)
         self.assertEqual(panel["overall"]["readiness_stage"], "research_prototype_pre_pilot")
 
     def test_dist_and_stage_packs(self):
-        m = _json("dist_data/cijie-1.73.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.73.0")
-        self.assertEqual(m["counts"]["senses_phrases"], 4153)
-        st = _json("dist_data/cijie-1.73.0/stage_packs/manifest.json")
+        m = _json("dist_data/cijie-1.74.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.74.0")
+        self.assertEqual(m["counts"]["senses_phrases"], 4284)
+        st = _json("dist_data/cijie-1.74.0/stage_packs/manifest.json")
         self.assertEqual(st["totals"], {"presets": 11, "rows": 31100, "with_core": 31100,
-                                        "with_sense": 10307, "with_phrase": 11716, "with_usage": 22973})
+                                        "with_sense": 10599, "with_phrase": 12128, "with_usage": 22973})
 
     def test_docs_and_doc_consistency(self):
-        for rel in ("docs/UPGRADE_NOTES_v1.73.md", "docs/GRADE_DEPTH_PROFILE_v1.73.md",
-                    "docs/PROJECT_HEALTH_v1.73.md", "docs/AI_EXPERT_PANEL_REVIEW_v1.73.md",
-                    "tests/test_v73.py", "scripts/rebuild_v173.py"):
+        for rel in ("docs/UPGRADE_NOTES_v1.74.md", "docs/GRADE_DEPTH_PROFILE_v1.74.md",
+                    "docs/PROJECT_HEALTH_v1.74.md", "docs/AI_EXPERT_PANEL_REVIEW_v1.74.md",
+                    "tests/test_v73.py", "scripts/rebuild_v174.py"):
             self.assertTrue((ROOT / rel).exists(), rel)
-        script = ROOT / "scripts" / "doc_consistency_v173.py"
-        spec = importlib.util.spec_from_file_location("doc_consistency_v173_t", script)
+        script = ROOT / "scripts" / "doc_consistency_v174.py"
+        spec = importlib.util.spec_from_file_location("doc_consistency_v174_t", script)
         mod = importlib.util.module_from_spec(spec)
         assert spec and spec.loader
         spec.loader.exec_module(mod)
