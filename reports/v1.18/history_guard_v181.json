@@ -1,0 +1,106 @@
+{
+  "version": "1.81.0",
+  "ok": true,
+  "checks": [
+    {
+      "name": "MODEL_CARD.md_v175_block_restored",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v175_block_not_overwritten",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v178_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v179_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v180_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v181_current",
+      "ok": true,
+      "detail": "v1.81 block present"
+    },
+    {
+      "name": "MODEL_CARD.md_single_current_marker",
+      "ok": true,
+      "detail": "single v1.81 current marker and no older current marker"
+    },
+    {
+      "name": "DATA_CARD.md_v175_block_restored",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v175_block_not_overwritten",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v178_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v179_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v180_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v181_current",
+      "ok": true,
+      "detail": "v1.81 block present"
+    },
+    {
+      "name": "DATA_CARD.md_single_current_marker",
+      "ok": true,
+      "detail": "single v1.81 current marker and no older current marker"
+    },
+    {
+      "name": "readme_single_current",
+      "ok": true,
+      "detail": "current_blocks=1"
+    },
+    {
+      "name": "readme_v178_marked_history",
+      "ok": true,
+      "detail": "v1.78 block marked as history"
+    },
+    {
+      "name": "readme_v179_marked_history",
+      "ok": true,
+      "detail": "v1.79 block marked as history"
+    },
+    {
+      "name": "readme_v180_marked_history",
+      "ok": true,
+      "detail": "v1.80 block marked as history"
+    },
+    {
+      "name": "changelog_keeps_old_entries",
+      "ok": true,
+      "detail": "1.78 + 1.79 + 1.80 + 1.81 entries present"
+    },
+    {
+      "name": "changelog_v181_first",
+      "ok": true,
+      "detail": "1.81 entry is newest"
+    }
+  ]
+}

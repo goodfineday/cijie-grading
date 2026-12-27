@@ -1,0 +1,15 @@
+{
+  "version": "1.81.0",
+  "kind": "course_kit_build_v181",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "weeks": 6,
+  "days": 42,
+  "weekly_output_tasks": 6,
+  "markdown_bytes": 8500,
+  "html_bytes": 12156,
+  "markdown": "dist/cijie-6week-course-kit-v1.81.md",
+  "html": "dist/cijie-6week-course-kit-v1.81.html",
+  "note": "课程包为项目原创模板与学习任务，不含真实学生数据，不宣称提分或学习效果。"
+}

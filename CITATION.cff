@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.80.0
+version: 1.81.0
 date-released: "2026-12-27"
 license: other-open
 authors:
@@ -15,7 +15,7 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  Version 1.79 adds the primary-to-junior six-week camp learning loop: a 300-word sample with 300/300 complete sense+phrase depth (58 original AI-assisted supplement entries in a separate TSV), spelling and Chinese-to-English production items, a transparent 5-level mastery model with extra review of lapses, a 6-week/42-day plan (36 study days + 6 weekly checkpoints, 1/3/7/14-day review), an offline single-file HTML app, a printable six-week camp kit, a blank human-pilot kit (awaiting_human_data), a rule-based content lint (0 blockers), and a 12-profile synthetic walkthrough that is only a software stress test, not evidence of learning effects.
+  Version 1.81 upgrades the six-week flagship course: the offline HTML app adds multiple independent student profiles, a 10-word dictation mode using device speechSynthesis with zero bundled audio, six original weekly output tasks, parent one-pager/teacher observation/six-week graduation reports with Markdown export, and a full-profile backup envelope (app state schema 1.3, compatible with 1.2/1.1/1.0). It rewrites 23 shared-phrase contexts and one kind-sense example, yielding 0 blockers and 0 cross-word duplicate examples/translations across 1,670 launch-pack examples/translations; a full-library lint covers 23,433 examples/translations plus 91 passages with 0 blockers, and lists 80 duplicate-example groups, 89 duplicate-Chinese-translation groups, 126 sensitive-word hits for teacher review, and 522 phrase-inflection heuristic misses as warnings. A 60-word AI-simulated review flags 0 words (mean 5.0 on five dimensions), and a 12-profile six-week simulated class walkthrough is only a software test; all AI/simulated data are synthetic=true / human_review=false, with 0 real student records and 0 human teacher ratings; no gain or absolute zero-legal-risk claim is made. Version 1.79 adds the primary-to-junior six-week camp learning loop: a 300-word sample with 300/300 complete sense+phrase depth (58 original AI-assisted supplement entries in a separate TSV), spelling and Chinese-to-English production items, a transparent 5-level mastery model with extra review of lapses, a 6-week/42-day plan (36 study days + 6 weekly checkpoints, 1/3/7/14-day review), an offline single-file HTML app, a printable six-week camp kit, a blank human-pilot kit (awaiting_human_data), a rule-based content lint (0 blockers), and a 12-profile synthetic walkthrough that is only a software stress test, not evidence of learning effects.
   CiJie Grading Framework (CGF) is an original, reproducible six-dimension,
   six-stage English vocabulary difficulty grading framework (CGF-1.4) with a
   Chinese learner grade-alignment layer (GAI-1.2): a 15,753-word graded lexicon

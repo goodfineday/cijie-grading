@@ -1,0 +1,31 @@
+{
+  "version": "1.81.0",
+  "kind": "offline_app_js_logic_smoke_v181",
+  "synthetic": true,
+  "human_review": false,
+  "ok": true,
+  "detail": {
+    "steps": [],
+    "ok": true,
+    "day1History": 47,
+    "wrongWord": "man",
+    "transWord": "home",
+    "extras": [
+      "man"
+    ],
+    "mistakeWords": [
+      "man"
+    ],
+    "plan": {
+      "days": 42,
+      "weeks": 6
+    },
+    "profiles": 2,
+    "reportWeek": 1,
+    "dictation": {
+      "total": 10,
+      "correct": 9,
+      "acc": 90
+    }
+  }
+}

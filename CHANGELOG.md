@@ -1,5 +1,16 @@
 # 更新日志
 
+## [1.81.0] — 2026-12-27
+
+### 6 周旗舰课程 · 多档案与听写 · 周输出任务与报告 · 全库 lint 基线
+- 新增 `src/cijie/learning_loop_v181.py` 并导出顶层 API：状态格式 `cijie-learning-app-state-1.3`（兼容 1.2/1.1/1.0），6 个周输出任务、家长一页纸/教师观察摘要/6 周结营报告与 Markdown、全档案备份信封与校验、课程包构建；新手写 `scripts/build_learning_app_v181.py` 生成 `dist/cijie-learning-loop-v1.81.html`。
+- 离线应用新增多学生独立档案、10 词听写专项（设备本地 speechSynthesis，不夹带音频）、首页周输出任务卡、家长/教师/结营报告与 Markdown 导出、全档案备份导出/导入；修复 `reportModel` 的 `nextSteps` 常量重赋值导致周报渲染失败。
+- 内容返修：23 组共享短语中的一方改写独立英文例句/译文，kind 义项换用独立问句；300 词 1,670 条例句/译文 0 blockers、0 跨词重复例句、0 跨词相同中文译文、0 敏感词；`sock` 译文多余空格修正（同步 data 与 src TSV）。
+- 新增 `scripts/content_lint_v181.py`：全库核心 15,753 + 用法 3,145 + 义项 1,921 + 短语 2,614 = 23,433 条例句/译文与 91 篇短文 0 blockers；警告：跨条目重复例句 80 组、重复中文译文 89 组、敏感词 126 条、短语屈折未命中 522 条，列入人工抽检/v1.82 分化清单。
+- 新增 `scripts/build_evidence_kits_v181.py`：AI 模拟教师预审 60 词 flagged 0（五维均分 5.0）；12 名模拟学生 6 周走查（10 人完成 42 天，全部 `synthetic=true / human_review=false / real_student_data=false`），仅验证软件链路，不是学习效果证据。
+- 新增 `scripts/build_course_kit_v181.py`：`dist/cijie-6week-course-kit-v1.81.md` 与可打印 `dist/cijie-6week-course-kit-v1.81.html`；新增 `docs/AUDIO_PLAN_v1.81.md`、`docs/COURSE_MAP_v1.81.md`、`docs/CONTENT_QA_v1.81.md`、`docs/AI_SIMULATED_REVIEW_v1.81.md`、`docs/SIMULATED_CLASS_TRIAL_v1.81.md`。
+- 新增 v1.81 审计/JS 冒烟/健康/一致性/历史守卫/重建脚本与 `tests/test_v81.py`；旧守卫按版本委派；真实学生数据 0、真人教师评分 0，不宣称绝对零法律风险。
+
 ## [1.80.0] — 2026-12-27
 
 - 新增 `learning_loop_v180.py`：拼写 8 类错因诊断、中译英自动预检（6 种判定）、错因统计、错词本（Markdown/打印）与空可用性问卷汇总；`build_launch_pack_v180()` 升级包契约到状态 1.2 并兼容 1.1/1.0。

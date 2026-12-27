@@ -1,0 +1,882 @@
+{
+  "version": "1.81.0",
+  "kind": "ai_simulated_teacher_review_v181",
+  "synthetic": true,
+  "human_review": false,
+  "real_teacher_data": false,
+  "sample_size": 60,
+  "rubric": [
+    {
+      "id": "meaning_accuracy",
+      "text": "释义准确性：中文释义是否准确、适龄、无歧义"
+    },
+    {
+      "id": "example_naturalness",
+      "text": "例句自然度：英文是否地道、完整、像真实语境"
+    },
+    {
+      "id": "translation_naturalness",
+      "text": "译文自然度：中文是否通顺、忠实、无翻译腔"
+    },
+    {
+      "id": "age_appropriateness",
+      "text": "适龄性：是否适合小学高年级—初中衔接学生"
+    },
+    {
+      "id": "level_fit",
+      "text": "难度适切：是否与该词 G 段和例句长度匹配"
+    }
+  ],
+  "dimension_means": {
+    "meaning_accuracy": 5.0,
+    "example_naturalness": 5.0,
+    "translation_naturalness": 5.0,
+    "age_appropriateness": 5.0,
+    "level_fit": 5.0
+  },
+  "flagged_count": 0,
+  "flagged": [],
+  "rows": [
+    {
+      "word": "man",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "hand",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "air",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "son",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "fire",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "book",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "world",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "boat",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "woman",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "wind",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "own",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "long",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "ship",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "ground",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "far",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "nature",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "last",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "say",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "street",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "minute",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "full",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "sister",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "winter",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "summer",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "true",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "blue",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "brother",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "ill",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "wild",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "fair",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "ready",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "hear",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "soft",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "green",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "watch",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "feel",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "sweet",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "strong",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "hold",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "leave",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "case",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "close",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "meet",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "bring",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "mind",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "money",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "sleep",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "story",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "care",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "start",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "matter",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "laugh",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "family",
+      "band": "G1",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "study",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "charge",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "number",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "forget",
+      "band": "G2",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "public",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "company",
+      "band": "G3",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    },
+    {
+      "word": "business",
+      "band": "G4",
+      "scores": {
+        "meaning_accuracy": 5,
+        "example_naturalness": 5,
+        "translation_naturalness": 5,
+        "age_appropriateness": 5,
+        "level_fit": 5
+      },
+      "codes": [],
+      "ai_simulated": true,
+      "human_review": false
+    }
+  ],
+  "note": "规则驱动的 AI 预审（synthetic=true），用于教师抽检前排序与自检，不是真人教师评分，也不代表语言质量已被真人认可。"
+}

@@ -1,6 +1,8 @@
 # 词阶 CiJie SDK 与本地 API（v1.75）
 
-> **v1.80 更新（2026-12-27）**：版本 `1.80.0`；顶层新增输出反馈与错词本 API（`build_launch_pack_v180` / `pack_stats_v180` / `diagnose_spelling` / `check_translation_answer` / `spelling_error_stats` / `build_mistake_book` / `render_mistake_book_markdown` / `summarize_usability` 等），学习应用状态 schema 升至 `cijie-learning-app-state-1.2`（兼容 1.1 / 1.0）；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.80.md`。
+> **v1.81 更新（2026-12-27）**：版本 `1.81.0`；顶层新增 v1.81 课程与报告 API（`build_launch_pack_v181` / `pack_stats_v181` / `weekly_output_tasks` / `week_output_task` / `summarize_state` / `summarize_week` / `build_parent_report` / `build_teacher_report` / `build_graduation_report` / `build_learning_report` / `render_*_markdown` / `build_backup_envelope` / `validate_backup_envelope`），状态 schema `cijie-learning-app-state-1.3` 兼容 1.2/1.1/1.0；详见 `docs/UPGRADE_NOTES_v1.81.md`。
+
+> **v1.80 历史版本**：版本 `1.80.0`；顶层新增输出反馈与错词本 API（`build_launch_pack_v180` / `pack_stats_v180` / `diagnose_spelling` / `check_translation_answer` / `spelling_error_stats` / `build_mistake_book` / `render_mistake_book_markdown` / `summarize_usability` 等），学习应用状态 schema 升至 `cijie-learning-app-state-1.2`（兼容 1.1 / 1.0）；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.80.md`。
 
 > **v1.79 历史版本**：版本 `1.79.0`；顶层新增 v1.79 命名 API（`build_launch_pack_v179` / `pack_stats_v179` / `build_depth_a_rows_v179` / `update_mastery` / `select_extra_review` / `build_camp_plan` / `build_camp_summary` / `supplement_stats` 等），顶层 v1.78 API 保持原语义；当前用法 3,145 条、义项短语 4,535 条，全部含 `example_zh` 原创译文；兼容策略保持 `policy="v1.59"`；完整说明见 `docs/UPGRADE_NOTES_v1.79.md`。
 
@@ -15,7 +17,7 @@
 > **v1.75 历史版本**：义项/短语 **4,535 条（1,921 义项 + 2,614 短语）**，面向 `senior_core` 缺口新增 **40 个 G6/G7 高中核心实词的 61 条义项 + 74 条短语**，并为 30 个高中 G6/G7 词新增用法提示，用法层 **3,145 条 / 2,852 词**；`junior_core` 覆盖用法 100.0% / 义项 **53.94%** / 短语 **62.06%** / 话题 54.56%，缺口降至 **812 词**（三层完整 756 词 / 48.21%）；`senior_basic` 用法/义项/短语 85.83% / 38.90% / 43.53%，`senior_core` 78.23% / 34.40% / 38.60%；升级初中/高中双学段 40 词教师包与 AI 模拟端到端走查；全内容层来源台账 **23,524 行**；仍为 AI 辅助原创与模拟审校（`synthetic=true / human_review=false`），没有真实学生数据，不宣称绝对零法律风险。
 
 
-> 版本：`1.76.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
+> 版本：`1.81.0`；算法：CGF-1.4 / GAI-1.2；词频：CiJie-Original-Frequency-1.4。
 > 这是面向老师、家长与开发者的**最小可用接入层**：把 15,753 词的原创分级词库、11 档学段预设、4,535 条义项/短语、3,145 条用法提示（含例句译文）、4,535 条义项/短语译文、91 篇分级短文、教师产品包与匿名作答采集，收敛成少量函数与端点。
 >
 > **边界先行**：CJI 是相对难度排序指标，不是精确测量；11 档预设是原创可配置累计预设，**不是官方课标词表或考试范围**；释义、例句、义项、短语与用法为 AI 辅助原创内容（`synthetic=true / human_review=false`）；v1.63 起 `lookup_word` / `batch_grade` 返回 `example_zh`，XLSX（“例句译文”列）、Anki 背面、Quizlet 释义、打印 HTML 与小程序离线包均附带译文。真实学生效度数据尚未采集。IPA 来自 CMUdict 14,609 词 + 拼写变体 37 词 + Misaki 1,055 词 + 本项目校订 52 词（共 15,753 词、100% 覆盖）；按项目当前决策暂不追求 IPA 完全自有版权，本项目不宣称绝对零法律风险。

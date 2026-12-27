@@ -20,9 +20,12 @@ v1.76 从“数量覆盖”转向“学段真实性 + 外证优先 + 证据分�
 v1.77 面向“科学分级 + 真实学段 + 可审计外证”收口：新增三层教学目标（depth/usage/recognition）与期望深度/充分度、6 词可审计词性覆盖层、11 档与 G1–G7 深度画像、优先缺口队列（depth 33,938 / usage 1,180）、多维内容 lint（blockers=0）、91 篇短文可解码性审计、23,524 行逐条复核状态与真人教师证据工具包（240 主评 + 24 锚题 + 40 对难度比较，0 条真人数据）；内容总量保持 15,753 / 3,145 / 4,535 / 91；全部 AI 辅助内容仍 synthetic=true / human_review=false，无真实学生数据，不宣称绝对零法律风险。
 v1.78 从“内容基础设施”迈出学习闭环第一步：新增小升初英语衔接 300 词学习包（名词 140 / 动词 90 / 形容词 70；全部具备核心释义、原创例句与中文译文、用法提示与双题型检索；242 词同时具备义项与短语，58 词具备其中一层）、12 题 3 分钟启发式定级、28 天透明间隔计划、单文件离线学习应用（dist/cijie-learning-loop-v1.78.html，无外链/无第三方脚本/无内嵌音频）、6 篇 G3/G4 可解码性 ≥95% 分级阅读、本地匿名周报与 JSON 导出、300 行原创录音脚本（0 个随包音频）、真人空白试点工具包（A/B 各 20 题、前后测无词重叠）与诚实标注的 12 人合成流程走查；学习闭环仍为 AI 辅助原创、待真人复核与真实试点，未宣称学习效果；v1.78 不修改词库总量（15,753 / 3,145 / 4,535 / 91）与分层数据。
 v1.79 面向“质量收口 + 学习机制 2.0 + 6 周衔接营”：新增 58 条学习端双层深度补充条目（28 条义项 + 30 条短语，独立补充 TSV，不修改冻结主内容库），使小升初 300 词样板义项与短语双层完整达到 300/300；为每词新增拼写与中译英输出练习；新增透明掌握度状态（未接触/见过/能辨认/能拼写/已掌握）与错词加练选择；新增 6 周 42 天衔接营计划（36 个学习日覆盖全部 300 词，每第 7 天复盘且无新词，1/3/7/14 天间隔复习，本周前 8 词并入复盘）；新增 6 周衔接营打印包、内容质量 lint、v1.79 离线学习应用与审计冒烟；全部新增内容仍为 AI 辅助原创、synthetic=true / human_review=false，无真实学生数据，不宣称学习效果；仍无项目原创音频、律师意见、软著/商标/DOI。
+
+v1.80 新增输出反馈闭环（拼写 8 类错因诊断、中译英 6 判定预检、错词本打印与 Markdown 导出、状态格式 1.2 兼容 1.1/1.0），清零 8 组同词跨层例句复用，内容 lint 2.0 仅剩 24 条跨词相同中文译文警告，并补齐试点流程、伦理同意、教师 60 词抽检表、可用性问卷与 AI 规则预审（synthetic=true / human_review=false）。
+v1.81 把 300 词 6 周衔接营推进为旗舰课程：新增多学生独立档案与全档案备份（状态格式 1.3，兼容 1.2/1.1/1.0）、10 词听写专项（调用设备本地语音，不夹带音频）、6 个周输出任务、家长一页纸/教师观察摘要/6 周结营报告与 Markdown 导出；新增全库内容 lint 基线、AI 模拟教师评审团与模拟班级试点（全部 synthetic=true / human_review=false）；真实学生与真人教师数据仍为 0，不宣称学习效果或绝对零法律风险。
 """
 
-__version__ = "1.80.0"
+__version__ = "1.81.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -97,6 +100,36 @@ from .learning_loop_v180 import (  # noqa: E402
     spelling_error_stats,
     summarize_usability,
     target_word_forms,
+)
+from .learning_loop_v181 import (  # noqa: E402
+    APP_STATE_SCHEMA as APP_STATE_SCHEMA_V181,
+    BACKUP_SCHEMA,
+    COURSE_KIT_SCHEMA,
+    GRADUATION_REPORT_SCHEMA,
+    LEGACY_APP_SCHEMAS,
+    PARENT_REPORT_SCHEMA,
+    REPORT_BOUNDARY,
+    REPORT_SCHEMA,
+    TEACHER_REPORT_SCHEMA,
+    WEEK_OUTPUT_TASKS,
+    build_backup_envelope,
+    build_graduation_report,
+    build_launch_pack_v181,
+    build_learning_report,
+    build_parent_report,
+    build_teacher_report,
+    current_week,
+    mastery_of_card,
+    pack_stats_v181,
+    render_graduation_report_markdown,
+    render_learning_report_markdown,
+    render_parent_report_markdown,
+    render_teacher_report_markdown,
+    summarize_state,
+    summarize_week,
+    validate_backup_envelope,
+    week_output_task,
+    weekly_output_tasks,
 )
 from .review import (
     DIAGNOSIS_SCHEMA,
@@ -265,6 +298,34 @@ __all__ = [
     "build_mistake_book",
     "render_mistake_book_markdown",
     "summarize_usability",
+    "APP_STATE_SCHEMA_V181",
+    "BACKUP_SCHEMA",
+    "COURSE_KIT_SCHEMA",
+    "GRADUATION_REPORT_SCHEMA",
+    "LEGACY_APP_SCHEMAS",
+    "PARENT_REPORT_SCHEMA",
+    "REPORT_BOUNDARY",
+    "REPORT_SCHEMA",
+    "TEACHER_REPORT_SCHEMA",
+    "WEEK_OUTPUT_TASKS",
+    "build_backup_envelope",
+    "build_graduation_report",
+    "build_launch_pack_v181",
+    "build_learning_report",
+    "build_parent_report",
+    "build_teacher_report",
+    "current_week",
+    "mastery_of_card",
+    "pack_stats_v181",
+    "render_graduation_report_markdown",
+    "render_learning_report_markdown",
+    "render_parent_report_markdown",
+    "render_teacher_report_markdown",
+    "summarize_state",
+    "summarize_week",
+    "validate_backup_envelope",
+    "week_output_task",
+    "weekly_output_tasks",
 ]
 
 

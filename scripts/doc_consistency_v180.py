@@ -36,6 +36,12 @@ def check() -> dict:
             issues.append({"check": name, "detail": detail})
 
     ver = _version()
+    if ver != "1.80.0":
+        scripts_dir = str(Path(__file__).resolve().parent)
+        if scripts_dir not in sys.path:
+            sys.path.insert(0, scripts_dir)
+        from doc_consistency_v181 import check as _check_v181
+        return _check_v181()
     add("version_is_1_80_0", ver == "1.80.0", f"package version={ver}")
     for rel, needle in (("pyproject.toml", 'version = "1.80.0"'), ("CITATION.cff", "version: 1.80.0"),
                         (".zenodo.json", '"version": "1.80.0"')):

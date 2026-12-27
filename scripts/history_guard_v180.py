@@ -9,6 +9,16 @@ OUT = ROOT / "reports" / "v1.18" / "history_guard_v180.json"
 
 
 def main() -> int:
+    import re
+    import sys
+    m = re.search(r'__version__\s*=\s*"([^"]+)"', (ROOT / "src" / "cijie" / "__init__.py").read_text(encoding="utf-8"))
+    ver = m.group(1) if m else "unknown"
+    if ver != "1.80.0":
+        scripts_dir = str(Path(__file__).resolve().parent)
+        if scripts_dir not in sys.path:
+            sys.path.insert(0, scripts_dir)
+        from history_guard_v181 import main as _main_v181
+        return _main_v181()
     checks = []
 
     def add(name: str, ok: bool, detail: str) -> None:
