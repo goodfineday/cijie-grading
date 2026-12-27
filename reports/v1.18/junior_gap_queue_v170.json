@@ -1,0 +1,256 @@
+{
+  "version": "1.70.0",
+  "preset": "junior_core",
+  "selection_basis": "preset membership + zipf + content counts; holdout probes not used",
+  "preset_words": 1800,
+  "gap_words": 1411,
+  "complete_words": 389,
+  "complete_coverage_pct": 21.61,
+  "missing_usage_words": 224,
+  "missing_sense_words": 1114,
+  "missing_phrase_words": 1171,
+  "top_priority": [
+    {
+      "rank": 1,
+      "word": "fifteen",
+      "zipf": 4.83,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 2,
+      "word": "per",
+      "zipf": 4.77,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 3,
+      "word": "bye",
+      "zipf": 4.69,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 4,
+      "word": "eleven",
+      "zipf": 4.66,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 5,
+      "word": "fourth",
+      "zipf": 4.63,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 6,
+      "word": "fourteen",
+      "zipf": 4.58,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 7,
+      "word": "saturday",
+      "zipf": 4.57,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 8,
+      "word": "june",
+      "zipf": 4.53,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 9,
+      "word": "august",
+      "zipf": 4.52,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 10,
+      "word": "july",
+      "zipf": 4.51,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 11,
+      "word": "sixty",
+      "zipf": 4.51,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 12,
+      "word": "april",
+      "zipf": 4.49,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 13,
+      "word": "autumn",
+      "zipf": 4.49,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 14,
+      "word": "eighteen",
+      "zipf": 4.49,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 15,
+      "word": "sixteen",
+      "zipf": 4.48,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 16,
+      "word": "driver",
+      "zipf": 4.46,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 17,
+      "word": "dad",
+      "zipf": 4.46,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 18,
+      "word": "pig",
+      "zipf": 4.45,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 19,
+      "word": "egg",
+      "zipf": 4.39,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 20,
+      "word": "hello",
+      "zipf": 4.39,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 21,
+      "word": "frog",
+      "zipf": 4.37,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 22,
+      "word": "owl",
+      "zipf": 4.36,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 23,
+      "word": "pet",
+      "zipf": 4.36,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 24,
+      "word": "radio",
+      "zipf": 4.36,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 25,
+      "word": "september",
+      "zipf": 4.36,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 26,
+      "word": "goat",
+      "zipf": 4.35,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 27,
+      "word": "jacket",
+      "zipf": 4.35,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 28,
+      "word": "seventy",
+      "zipf": 4.35,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 29,
+      "word": "thirteen",
+      "zipf": 4.35,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 30,
+      "word": "glasses",
+      "zipf": 4.34,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 31,
+      "word": "monday",
+      "zipf": 4.34,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 32,
+      "word": "october",
+      "zipf": 4.34,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 33,
+      "word": "today",
+      "zipf": 4.34,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 34,
+      "word": "frost",
+      "zipf": 4.33,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 35,
+      "word": "student",
+      "zipf": 4.33,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 36,
+      "word": "fog",
+      "zipf": 4.32,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 37,
+      "word": "pencil",
+      "zipf": 4.32,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 38,
+      "word": "chicken",
+      "zipf": 4.31,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 39,
+      "word": "bat",
+      "zipf": 4.3,
+      "missing_layers": "usage;sense;phrase"
+    },
+    {
+      "rank": 40,
+      "word": "orange",
+      "zipf": 4.3,
+      "missing_layers": "usage;sense;phrase"
+    }
+  ],
+  "tsv": "reports/v1.18/junior_gap_queue_v170.tsv",
+  "note": "队列用于下一轮内容建设与教师复核排序，不是官方教材词表或考试范围；内容层 synthetic=true / human_review=false。"
+}

@@ -38,6 +38,7 @@ from .corpus import build_frequency_table, write_frequency_tsv
 from .external_validation import write_external_validation_report
 from .feedback import write_feedback_report
 from .exporters import DEFAULT_FORMATS as EXPORT_FORMATS, export_learning_pack
+from .teacher_pack import DEFAULT_TEACHER_LIMIT, MAX_TEACHER_WORDS, export_teacher_pack
 from .pilot import analyze_pilot, write_pilot_kit
 from .review import (
     apply_responses,
@@ -1506,6 +1507,33 @@ def cmd_export(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_teacher_pack(args: argparse.Namespace) -> int:
+    try:
+        words = _read_words_for_analyze(args) if (args.words or args.input) else None
+        result = export_teacher_pack(
+            words=words,
+            preset=args.preset,
+            out_dir=args.out,
+            limit=args.limit,
+            bundle=not args.no_zip,
+            generated_at=args.date,
+        )
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(f"教师产品包已导出：{result['out_dir']}")
+        print(f"  词数 {result['count']}；未匹配 {len(result['unknown_words'])} 个；配套短文 {len(result['summary']['passages'])} 篇")
+        for name, meta in result["manifest"]["files"].items():
+            print(f"  - {name}（{meta['bytes']} 字节）")
+        if result.get("bundle"):
+            print(f"  ZIP：{result['bundle']}")
+        print("  边界：教学建议为 AI 模拟教研建议（synthetic=true / human_review=false），不是真人教师课堂实践记录。")
+    return 0
+
+
 def cmd_review_init(args: argparse.Namespace) -> int:
     try:
         state = init_learner_state(args.learner_id, preset=args.preset, created_at=args.date)
@@ -1914,6 +1942,17 @@ def build_parser() -> argparse.ArgumentParser:
     q.add_argument("--top-n", type=int, default=10)
     q.add_argument("--json", action="store_true")
     q.set_defaults(func=cmd_review_diagnose)
+
+    p = sub.add_parser("teacher-pack", help="导出教师产品包（预教词表/用法重点/复核清单/短文课卡/家长报告模板 + ZIP）")
+    p.add_argument("--preset", choices=list(SCHOOL_PRESETS), help="按 11 档学段预设导出（如 junior_core）")
+    p.add_argument("--words", help="自定义词表：逗号/换行/空格分隔（与 --preset 二选一）")
+    p.add_argument("--input", help="自定义词表文件（TXT 或含 word 列的 CSV/TSV）")
+    p.add_argument("--out", required=True, help="输出目录")
+    p.add_argument("--limit", type=int, default=DEFAULT_TEACHER_LIMIT, help=f"按键位均匀抽取的教师包词数（默认 {DEFAULT_TEACHER_LIMIT}，最多 {MAX_TEACHER_WORDS}）")
+    p.add_argument("--no-zip", action="store_true", help="不生成同名 ZIP 教师包")
+    p.add_argument("--date", help="可选：写入清单的生成日期 YYYY-MM-DD")
+    p.add_argument("--json", action="store_true", help="输出 JSON 结果")
+    p.set_defaults(func=cmd_teacher_pack)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)

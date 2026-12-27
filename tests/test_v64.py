@@ -24,8 +24,8 @@ def _rows(path: Path):
 
 class TestV164Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.69.0")
-        self.assertIn('version = "1.69.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.70.0")
+        self.assertIn('version = "1.70.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
 
     def test_core_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
@@ -45,13 +45,13 @@ class TestV164Data(unittest.TestCase):
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
-        self.assertEqual(len(usage), 2645)
+        self.assertEqual(len(usage), 2805)
         self.assertEqual(len(usage), len(USAGE_NOTES))
-        self.assertEqual(len({r["word"].lower() for r in usage}), 2401)
-        self.assertEqual(len(USAGE_BY_WORD), 2401)
+        self.assertEqual(len({r["word"].lower() for r in usage}), 2561)
+        self.assertEqual(len(USAGE_BY_WORD), 2561)
         self.assertTrue(all((r.get("example_zh") or "").strip() for r in usage))
-        self.assertEqual(len({r["example_zh"] for r in usage}), 2645)
-        self.assertEqual(len({r["example_original"] for r in usage}), 2645)
+        self.assertEqual(len({r["example_zh"] for r in usage}), 2805)
+        self.assertEqual(len({r["example_original"] for r in usage}), 2805)
         self.assertEqual((ROOT / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"),
                          (ROOT / "src" / "cijie" / "data" / "cijie_usage_notes.tsv").read_bytes().replace(b"\r\n", b"\n"))
         cq = json.loads((ROOT / "reports" / "v1.18" / "content_quality_v164.json").read_text(encoding="utf-8"))

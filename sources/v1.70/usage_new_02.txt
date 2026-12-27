@@ -1,0 +1,81 @@
+recently|adv|recently arrived|最近到达的|recently 表示“最近、近来”，常与完成时或一般过去时连用；不能与表示具体过去时间的词连用。|neutral|A recently arrived family moved into the corner house.|一户最近搬来的家庭住进了街角的房子。
+sensible|adj|a sensible choice|明智的选择|sensible 表示“明智的、合情理的”，不是“敏感的”；“敏感的”是 sensitive。|neutral|Wearing comfortable shoes was a sensible choice for the field trip.|穿舒适的鞋子是这次实地考察的明智选择。
+domestic|adj|domestic travel|国内旅行|domestic 可表示“国内的”或“家庭的”；domestic flight 指国内航班，不是“家庭航班”。|formal|Domestic travel grew quickly during the summer holiday.|暑假期间国内旅游迅速增长。
+indicate|verb|indicate that|表明……|indicate 表示“表明、指出”，后可接 that 从句；名词形式是 indication，不要与 specialize 混淆。|formal|Dark clouds indicate that a storm is coming soon.|乌云表明暴风雨很快就要来了。
+obvious|adj|an obvious answer|显而易见的答案|obvious 表示“明显的、显而易见的”；it is obvious that 是常用句型。|neutral|The answer seemed obvious once the teacher drew the diagram.|老师画出图之后，答案似乎就显而易见了。
+advise|verb|advise sb to do|建议某人做……|advise 是动词，名词是 advice（不可数）；advise sb to do sth 表示建议某人做某事，不能说 advise sb do。|formal|The doctor advised him to drink more water and rest.|医生建议他多喝水、多休息。
+positive|adj|a positive attitude|积极的态度|positive 可表示“积极的、肯定的”，也可表示“确信的”；在数学中表示“正的”。|neutral|A positive attitude helped the team stay calm during the race.|积极的态度帮助队伍在比赛中保持冷静。
+permanent|adj|a permanent job|一份固定的工作|permanent 表示“永久的、固定的”，与 temporary（临时的）相对；副词形式是 permanently。|formal|The library needs a permanent solution to its storage problem.|图书馆需要一个永久的存储问题解决方案。
+critical|adj|critical thinking|批判性思维|critical 可表示“批判性的、关键的、危急的”；critical thinking 指批判性思维，不是“批评的思维”。|academic|The course teaches students to use critical thinking when reading news.|这门课程教学生在读新闻时运用批判性思维。
+preserve|verb|preserve tradition|保护传统|preserve 表示“保护、保存、保持”，强调防止破坏或流失；注意与 reserve（预订、保留）区分。|formal|The village works hard to preserve its old songs and dances.|这个村庄努力保护自己的古老歌舞。
+vacation|noun|a summer vacation|暑假|vacation 在美式英语中指“假期”，可数名词；on vacation 表示“在度假”，不用 in vacation。|neutral|The family spent their summer vacation near a quiet lake.|一家人在宁静的湖边度过了暑假。
+confident|adj|confident of|对……有信心|confident 表示“自信的、确信的”；be confident of/about sth 表示对某事有信心，后接 that 从句也可以。|neutral|The speaker felt confident of her answers after careful practice.|经过认真练习，演讲者对她的回答很有信心。
+resist|verb|resist the urge|抵制冲动|resist 表示“抵抗、抵制”，后接名词或动名词；cannot resist doing sth 表示忍不住做某事。|formal|It was hard for the children to resist the urge to run outside.|孩子们很难抵制跑到外面的冲动。
+solution|noun|a solution to|……的解决办法|solution 表示“解决办法”时后接介词 to，不接 of；表示“溶液”时也可用 a solution of。|neutral|The class discussed a simple solution to the litter problem.|全班讨论了一个解决垃圾问题的简单办法。
+structure|noun|the structure of|……的结构|structure 表示“结构、构造”，可数或不可数；the structure of sth 表示某事物的结构。|academic|The report explains the structure of a honeycomb in clear language.|这份报告用清晰的语言解释了蜂巢的结构。
+contrast|noun|in contrast to|与……相比|contrast 表示“对比、反差”；in contrast to/with 表示“与……形成对比”，by contrast 表示“相比之下”。|formal|In contrast to last year, this winter has been quite mild.|与去年相比，今年冬天相当温和。
+substance|noun|a harmful substance|有害物质|substance 表示“物质、实质”，可数或不可数；注意与 substantial（大量的、实质的）区分。|formal|The factory was fined for releasing a harmful substance into the river.|这家工厂因向河里排放有害物质而被罚款。
+comment|verb|comment on|评论……|comment on sth 表示“对……发表评论”；作名词时常用 make a comment on/about sth。|neutral|Several readers commented on the clear photos in the article.|几位读者对文章中清晰的照片发表了评论。
+perceive|verb|perceive as|把……看作|perceive 表示“感知、认为”，perceive sth as 表示把某物看作；名词是 perception。|formal|Many students perceive the long essay as a difficult challenge.|许多学生把这篇长文看作一项艰难的挑战。
+relative|noun|a close relative|一位近亲|relative 作名词表示“亲戚”；作形容词表示“相对的”。注意不要与 relation（关系）混用。|neutral|A close relative came to help us move the furniture.|一位近亲来帮我们搬家具。
+musical|adj|musical talent|音乐天赋|musical 表示“音乐的、有音乐天赋的”；注意与 music（名词）区分，musical 也可作名词指音乐剧。|neutral|The girl showed musical talent from a very young age.|这个女孩很小就展现出音乐天赋。
+background|noun|family background|家庭背景|background 可表示“背景、经历”，常作可数名词；on the background of 不是“以……为背景”，应用 against the background of。|neutral|The story is set against the background of a small fishing town.|故事以一个小渔镇为背景。
+creation|noun|the creation of|……的创造|creation 表示“创造、作品”，动词是 create；the creation of sth 表示某事物的创造。|formal|The creation of the new park gave children more space to play.|新公园的建成给了孩子们更多玩耍的空间。
+purchase|verb|purchase online|网上购买|purchase 表示“购买”，比 buy 正式；可作动词或名词，作名词时可数。|formal|Visitors can purchase tickets online before the exhibition opens.|参观者可以在展览开幕前在网上购票。
+employ|verb|employ a method|采用一种方法|employ 表示“雇用”，也可表示“采用、使用”；be employed in 表示“受雇于、从事于”。|formal|The teacher employed a simple game to review new words.|老师采用了一个简单的游戏来复习新词。
+interview|noun|a job interview|求职面试|interview 可表示“面试、采访”，可数名词；have an interview with sb 表示与某人面谈。|neutral|She practiced answering questions before the job interview.|求职面试前，她练习了回答问题。
+dramatic|adj|a dramatic change|巨大的变化|dramatic 表示“戏剧性的、显著的”，也可表示“戏剧的”；a dramatic change 指巨大变化，不一定是坏事。|formal|The village has seen a dramatic change in the past ten years.|过去十年里，这个村庄发生了巨大的变化。
+defence|noun|in defence of|为……辩护|defence 是英式拼写，美式拼写为 defense；表示“防御、辩护”，常与 in defence of 连用。|formal|The lawyer spoke in defence of the young man.|律师为这个年轻人进行了辩护。
+thorough|adj|a thorough check|彻底的检查|thorough 表示“彻底的、细致的”，注意与 through（通过、穿过）区分拼写和发音。|formal|The engineer gave the bridge a thorough check before winter.|入冬前，工程师对这座桥进行了彻底检查。
+hopeless|adj|hopeless at|对……不在行|hopeless 表示“没有希望的、不擅长的”；be hopeless at doing sth 表示做某事很不在行。|neutral|I am hopeless at remembering long numbers.|我很不擅长记长串数字。
+pretend|verb|pretend to do|假装做……|pretend 后接 to do 或 that 从句，表示“假装”；不能直接接动词原形或动名词。|neutral|The children pretended to be astronauts exploring a new planet.|孩子们假装自己是探索新行星的宇航员。
+neighbor|noun|a kind neighbor|一位好心的邻居|neighbor 是美式拼写，英式拼写为 neighbour；可数名词，表示“邻居”。|neutral|A kind neighbor watered our plants while we were away.|我们外出时，一位好心的邻居帮我们给植物浇水。
+territory|noun|a large territory|一片广阔的领土|territory 表示“领土、领域”，可数或不可数；注意与 terrace（梯田、露台）区分。|formal|The mountain lion marked its territory near the river.|那头美洲狮在河边标记了自己的领地。
+caution|noun|with caution|谨慎地|caution 表示“谨慎、警告”，不可数名词；with caution 表示谨慎地，caution sb against doing sth 表示警告某人不要做某事。|formal|The hikers moved forward with caution on the wet stones.|徒步者在湿滑的石头上谨慎前行。
+librarian|noun|a school librarian|学校图书管理员|librarian 指“图书管理员”，由 library 去 y 加 -ian 构成；是可数名词。|neutral|The librarian helped us find old maps of the town.|图书管理员帮我们找到了小镇的旧地图。
+romantic|adj|a romantic story|一个浪漫的故事|romantic 表示“浪漫的、爱情的”，也可表示“不切实际的”；romantic 作名词可指浪漫的人。|neutral|My grandmother told us a romantic story about her first dance.|奶奶给我们讲了一个关于她第一次跳舞的浪漫故事。
+remainder|noun|the remainder of|……的剩余部分|remainder 表示“剩余部分、余数”，常与 the 连用；the remainder of sth 表示某物的剩余部分。|formal|The remainder of the afternoon was spent finishing the wall painting.|下午剩下的时间都用来完成壁画了。
+severely|adv|severely damaged|严重受损|severely 表示“严重地、严厉地”，常修饰 damaged、punished 等词；形容词是 severe。|formal|The old barn was severely damaged in the storm.|那座旧谷仓在暴风雨中严重受损。
+jealousy|noun|a feeling of jealousy|嫉妒之感|jealousy 是名词，表示“嫉妒”；形容词是 jealous，注意不要把名词写成 jealousness。|neutral|A feeling of jealousy crept in when he saw his friend's prize.|看到朋友的奖品时，他心里生出了一丝嫉妒。
+disgust|noun|in disgust|厌恶地|disgust 表示“厌恶、反感”，不可数名词；in disgust 表示厌恶地，动词是 disgust。|formal|She turned away in disgust at the dirty dishes.|看到那些脏盘子，她厌恶地转过身去。
+courtesy|noun|common courtesy|基本的礼貌|courtesy 表示“礼貌、谦恭”，不可数名词；common courtesy 指基本的礼貌，by courtesy of 表示承蒙……允许。|formal|Showing common courtesy to visitors is part of our school culture.|对来访者保持基本礼貌是我们学校文化的一部分。
+fortunate|adj|fortunate to do|有幸做……|fortunate 表示“幸运的”，be fortunate to do sth 表示有幸做某事；名词是 fortune。|neutral|We were fortunate to see a rainbow after the rain.|雨后我们有幸看到了彩虹。
+regarding|prep|regarding the plan|关于这个计划|regarding 是介词，表示“关于、至于”，后接名词或动名词；比 about 更正式。|formal|The principal will answer questions regarding the new schedule.|校长将回答关于新时间表的问题。
+spiritual|adj|spiritual growth|精神成长|spiritual 表示“精神的、心灵的”；注意与 spirit（精神）区分词性，spiritual 是形容词。|formal|Reading poetry can support a young person's spiritual growth.|读诗可以支持年轻人的心灵成长。
+amusement|noun|an amusement park|游乐园|amusement 表示“娱乐、乐趣”，不可数或可数；amusement park 指游乐园，to one's amusement 表示令某人觉得好笑的是。|neutral|The children spent the afternoon at a small amusement park.|孩子们在一个小游乐园度过了下午。
+favourite|adj|favourite book|最喜欢的书|favourite 是英式拼写，美式拼写为 favorite；表示“最喜欢的”，作形容词或名词。|neutral|My favourite book is a mystery set in a mountain village.|我最喜欢的书是一部以山村为背景的悬疑小说。
+collected|adj|collected essays|散文集|collected 作形容词表示“收集的、镇定的”；collected works/essays 指作品集、散文集。|formal|The library keeps a shelf of collected essays by local writers.|图书馆有一架本地作家的散文集。
+restless|adj|feel restless|感到坐立不安|restless 表示“焦躁不安的、不停动的”；名词是 restlessness，不是“没有休息的”。|neutral|The children grew restless during the long wait for the bus.|等公交车的漫长时间里，孩子们变得焦躁不安。
+thankful|adj|thankful for|感谢……|thankful 表示“感激的、庆幸的”，be thankful for sth 表示感谢某事；thankful to sb 表示感谢某人。|neutral|We are thankful for the warm help from our neighbors.|我们感谢邻居们热心的帮助。
+romance|noun|a holiday romance|假日里的浪漫恋情|romance 表示“浪漫恋情、浪漫色彩”，可数或不可数；注意与 romantic（形容词）区分。|neutral|The novel tells a gentle romance set on a quiet island.|这部小说讲述了一个发生在宁静小岛上的温柔恋情。
+doubtful|adj|doubtful about|对……感到怀疑|doubtful 表示“怀疑的、不确定的”；be doubtful about/of sth 表示对某事有疑问，名词是 doubt。|formal|The hikers were doubtful about crossing the bridge after the rain.|雨后，徒步者对过桥感到不太放心。
+graceful|adj|a graceful dance|优美的舞蹈|graceful 表示“优雅的、优美的”；注意与 grateful（感激的）发音和拼写相近，不要混淆。|neutral|The swan made a graceful landing on the calm water.|天鹅优雅地落在平静的水面上。
+jealous|adj|jealous of|嫉妒……|jealous 表示“嫉妒的、吃醋的”，be jealous of sb/sth 表示嫉妒某人或某物；名词是 jealousy。|neutral|He felt jealous of his classmate's new bicycle.|他嫉妒同学的新自行车。
+tendency|noun|a tendency to|……的倾向|tendency 表示“倾向、趋势”，常用 a tendency to do sth 或 a tendency towards sth。|formal|There is a tendency to eat too much during festivals.|节日期间人们往往容易吃得过多。
+uncertain|adj|uncertain about|对……不确定|uncertain 表示“不确定的、犹豫的”，be uncertain about/of sth 表示对某事没把握；反义词 certain。|formal|The team was uncertain about the weather on the day of the hike.|团队对徒步当天的天气没有把握。
+sensation|noun|a strange sensation|一种奇怪的感觉|sensation 可表示“感觉、轰动”，可数名词；注意与 sensitive（敏感的）区分。|formal|She felt a strange sensation in her fingers after the cold swim.|冷水游泳之后，她手指感到一种奇怪的感觉。
+illness|noun|a serious illness|一种严重的疾病|illness 表示“疾病、生病”，可数或不可数；注意与 disease（疾病，多指具体病症）区分。|formal|His illness kept him at home for two weeks.|他的病让他在家待了两周。
+display|verb|display on|展示在……上|display 表示“展示、陈列”，可作动词或名词；on display 表示“在展出中”。|neutral|Students displayed their science projects on the gym walls.|学生们把科学项目展示在体育馆的墙上。
+assist|verb|assist with|协助……|assist 表示“协助、帮助”，比 help 正式；assist sb with sth 表示在某事上协助某人。|formal|Older students assist with the reading program every Friday.|高年级学生每周五协助阅读项目。
+industry|noun|the tourism industry|旅游业|industry 可表示“工业、行业、勤奋”，可数或不可数；表示某一行业时常用 the ... industry。|formal|The tourism industry has brought new jobs to the island.|旅游业给这座岛带来了新的工作机会。
+solemnly|adv|solemnly promise|郑重承诺|solemnly 表示“庄重地、严肃地”，常修饰 promise、declare 等动词；形容词是 solemn。|formal|The students solemnly promised to protect the old trees.|学生们郑重承诺保护那些老树。
+youthful|adj|youthful energy|青春活力|youthful 表示“年轻的、富有青春活力的”，常作定语；注意与 young（年轻的）在语气上不同。|neutral|Her youthful energy inspired everyone at the volunteer center.|她青春洋溢的活力鼓舞了志愿中心的每个人。
+misfortune|noun|a piece of misfortune|一件不幸的事|misfortune 表示“不幸、厄运”，可数或不可数；a piece of misfortune 表示一件不幸的事。|formal|Out of pure misfortune, the boat lost its sail in the storm.|纯属不幸，小船在暴风雨中丢了帆。
+devotion|noun|devotion to|对……的奉献|devotion 表示“奉献、热爱、忠诚”，不可数名词；devotion to sth 表示对某事的投入。|formal|The nurse was praised for her devotion to the village clinic.|这位护士因对村诊所的奉献而受到称赞。
+furious|adj|furious with|对……大发雷霆|furious 表示“狂怒的、激烈的”，be furious with sb 表示对某人大发雷霆；不要与 curious 混淆。|neutral|The coach was furious with himself after the careless mistake.|因为那个粗心的错误，教练对自己大发雷霆。
+version|noun|the latest version|最新版本|version 表示“版本、说法”，可数名词；注意与 vision（视力、愿景）区分。|neutral|The latest version of the app includes a simple map.|这个应用的最新版本包含一张简图。
+peaceful|adj|a peaceful village|宁静的村庄|peaceful 表示“和平的、宁静的”，可修饰环境或人；注意与 peace（名词）区分拼写。|neutral|We spent a peaceful weekend in a village near the hills.|我们在山附近的一个村庄度过了宁静的周末。
+probable|adj|the probable cause|可能的原因|probable 表示“很可能的”，比 possible 可能性更大；名词是 probability，副词 probably。|formal|The probable cause of the leak was an old pipe.|漏水最可能的原因是一根旧管子。
+harmless|adj|harmless to|对……无害|harmless 表示“无害的”，be harmless to sb/sth 表示对……无害；反义词 harmful。|formal|The small beetle is harmless to people and useful to gardens.|这种小甲虫对人无害，对花园却有益。
+alongside|prep|work alongside|与……一起工作|alongside 是介词，表示“在……旁边、与……一起”，后直接接名词或代词，不加 with。|formal|Students worked alongside local farmers to plant trees.|学生们与当地农民一起植树。
+automobile|noun|an electric automobile|电动汽车|automobile 是“汽车”，比 car 正式，多见于美式英语或正式文体；可数名词。|formal|The museum shows how the automobile changed daily life.|这座博物馆展示了汽车如何改变了日常生活。
+cautious|adj|cautious about|对……谨慎|caution 的形容词是 cautious，表示“谨慎的”；be cautious about doing sth 表示对做某事很谨慎。|formal|The scientists were cautious about announcing the result too early.|科学家们对过早公布结果持谨慎态度。
+formal|adj|formal language|正式语言|formal 表示“正式的、正规的”，与 informal 相对；formal language 常用于公文、演讲等场合。|academic|The letter uses formal language to address the committee.|这封信使用正式语言向委员会致辞。
+gradual|adj|a gradual change|逐渐的变化|gradual 表示“逐渐的、渐进的”，常修饰变化或过程；副词是 gradually。|formal|The town saw a gradual change in its street design.|小镇的街道设计经历了逐渐的变化。
+loyal|adj|loyal to|忠于……|loyal 表示“忠诚的”，be loyal to sb/sth 表示忠于某人或某物；名词是 loyalty。|neutral|The dog stayed loyal to its owner through every move.|无论搬到哪里，这只狗都对主人忠心耿耿。
+sincere|adj|sincere thanks|诚挚的感谢|sincere 表示“真诚的、诚挚的”，常用于感谢、道歉；副词是 sincerely，注意不要与 since 混淆。|neutral|Please accept our sincere thanks for your kind help.|请接受我们对您热心帮助的诚挚感谢。
+stubborn|adj|a stubborn stain|顽固的污渍|stubborn 表示“固执的、顽固的”，可修饰人或物；a stubborn stain 指很难去掉的污渍。|neutral|A stubborn stain remained on the table after dinner.|晚饭后，桌上还留着一块顽固的污渍。
+urgent|adj|an urgent message|紧急消息|urgent 表示“紧急的、急迫的”，可修饰消息、任务；名词是 urgency，副词是 urgently。|formal|The office sent an urgent message to all staff members.|办公室给全体员工发了一条紧急消息。
+
+category|noun|a book category|一个图书类别|category 表示“类别、种类”，可数名词，复数为 categories；动词是 categorize。|neutral|Each book category has its own colored shelf label.|每个图书类别都有自己颜色的书架标签。
+ceremony|noun|an opening ceremony|开幕式|ceremony 表示“典礼、仪式”，可数名词；表示“在典礼上”常用 at a ceremony。|formal|The school held an opening ceremony for the new reading room.|学校为新阅览室举行了启用典礼。

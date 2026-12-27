@@ -2,6 +2,20 @@
 
 本项目遵循语义化版本；算法规范版本独立标注为 `CGF-x.y`。
 
+## [1.70.0] — 2026-12-27
+
+### 教师产品包 · G4/G5 用法 2,805 条 · 11 档学段深度画像 · junior_core 缺口队列 · 21,944 条全层来源台账 · 复核队列降噪
+
+- **G4/G5 用法扩容**：新增 `sources/v1.70/usage_new_01.txt`（G4 词头 80 条）与 `usage_new_02.txt`（G5 词头 80 条）；`scripts/export_usage_v170.py` 合并后 **2,805 条 / 2,561 词**（G1 215 / G2 289 / G3 1,033 / G4 393 / G5 447 / G6 321 / G7 107）；top2000/3000/5000 覆盖 **95.00% / 80.50% / 50.76%**（内容词 95.16% / 79.77% / 49.08%）；修复 sadly/endless/permanent/librarian/spiritual/gradual 相关 3 处 L1 提示表述，双份 TSV 字节一致。
+- **教师产品包**：新增 `src/cijie/teacher_pack.py`、`teacher-pack` CLI 与 SDK `export_teacher_pack`；一次输出 `teacher_guide.md`、`preteach_list.tsv`、`usage_focus.md`、`review_checklist.md`、`passage_lesson.md`、`parent_report_template.md`、`manifest.json` 与确定性 ZIP；支持 `words` 或 `preset`（默认稳定词序均匀抽 40 词，最多 200 词）；修复 preset `source.type` 被覆盖的 bug；生成 `out/v170/teacher_demo` 与 `teacher_demo.zip`（12 词演示）；教学建议均标注 `synthetic=true / human_review=false`。
+- **11 档学段深度画像**：新增 `scripts/grade_depth_profile_v170.py` → `grade_depth_profile_v170.json` 与 `docs/GRADE_DEPTH_PROFILE_v1.70.md`；修复短语覆盖误用字段（改用 `cijie.sdk._phrase_index()`）；`junior_core` 用法/义项/短语/话题覆盖 **87.56% / 38.11% / 34.94% / 54.56%**。
+- **junior_core 缺口队列**：新增 `scripts/junior_gap_queue_v170.py` → `junior_gap_queue_v170.tsv/.json`；1,800 词中 1,411 词有缺口，三层完整 389 词（21.61%），缺用法 224 / 缺义项 1,114 / 缺短语 1,171；只用预设成员+zipf，不使用 holdout 选词。
+- **全内容层来源台账**：新增 `scripts/build_full_provenance_v170.py` → `full_content_provenance_v170.tsv/.json` **21,944 行**（核心 15,753 + 用法 2,805 + 义项短语 3,295 + 短文 91），全部 `cijie_original_authorship` / `CiJie-Original-Content-1.0` / `synthetic=true / human_review=false`；兼容 `sharp + noun` 历史别名后未归因 0。
+- **复核队列降噪与审计**：`remediation_queue_v170.py` 将译文长度比阈值由 0.85–3.2 调整为 0.60–3.8，消除 5 条健康译文 high 误报；flagged 1,136 / exported 300（high 0 / medium 403 / low 733）；`quality_audit_v170.json` 通过（核心 15,753 + 用法 2,805 + 义项短语 3,295 译文全覆盖、0 重复）；逐条 AI 模拟台账 21,944 条 `pass_rubric`；500 条模拟审校均分 **4.9865**、below4=0、精确一致率 0.991；均 `synthetic=true / human_review=false`。
+- **留出、短文、阶段包**：`junior_core` 65.0%（52/80）短板未变、`senior_core` 98.06%（101/103）、`primary_core`/`cet4_core`/`cet6_core` 100%；91 篇短文审计通过（可识别率 99.58%，预教清单 263 行）；数据契约与阶段包重建至 `dist_data/cijie-1.70.0/`（31,100 行，with_usage **20,572**）；CAT（600×120，RMSE 0.3457）与学习增益（240 人，d=0.8104）沿用并保持 `calibration_gate.eligible=false`。
+- **工程、文档与构建**：版本号、`pyproject.toml`、`CITATION.cff`、`.zenodo.json`、`NOTICE` 统一 **1.70.0**；新增 `docs/UPGRADE_NOTES_v1.70.md`、`CONTENT_QUALITY_v1.70.md`、`PROVENANCE_v1.70.md`、`COMPLIANCE_AND_CONTENT_v1.70.md`、`CONTENT_REVIEW_TRAIL_v1.70.md`、`HUMAN_REVIEW_KIT_v1.70.md`、`PILOT_PROTOCOL_v1.70.md`、`CALIBRATION_POLICY_v1.70.md`、`PROJECT_HEALTH_v1.70.md`、`AI_EXPERT_PANEL_REVIEW_v1.70.md`、`RELEASE_REPORT_v1.70.0.md` 及 v1.70 法务准备材料；`scripts/rebuild_v170.py`、`tests/test_v70.py`；更新 DATA_CARD/MODEL_CARD/ROADMAP/SDK_AND_API。
+- **诚实边界**：仍无真实学生数据、无真人教师双评、无伦理批准/预注册/律师意见/软著/商标/DOI；AI 模拟审校/教研建议/专家评审与 CAT/增益模拟均不得冒充真人；11 档预设与画像不是官方课标；IPA 按用户决定暂不作完全自有版权阻塞项；不宣称绝对零法律风险。
+
 ## [1.69.0] — 2026-12-26
 
 ### 用法 2,645 条 · 话题 9,314 行 · CAT 自适应原型 · 学习增益模拟 · 预教清单/复核队列 · AI 模拟专家评审 · v1.69 法律治理材料

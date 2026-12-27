@@ -531,3 +531,20 @@ __all__ = [
     "analyze_text",
     "render_wordlist_markdown",
 ]
+
+
+def export_teacher_pack(
+    *,
+    words: Optional[Iterable[str]] = None,
+    preset: Optional[str] = None,
+    out_dir: str | Path,
+    limit: int = 40,
+    bundle: bool = True,
+    generated_at: Optional[str] = None,
+) -> Dict[str, Any]:
+    """导出教师产品包（延迟导入以避免与 exporters 循环依赖）。"""
+    from .teacher_pack import export_teacher_pack as _impl
+
+    return _impl(
+        words=words, preset=preset, out_dir=out_dir, limit=limit, bundle=bundle, generated_at=generated_at
+    )
