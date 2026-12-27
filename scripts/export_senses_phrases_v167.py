@@ -98,7 +98,7 @@ def main() -> int:
             w.writerow({
                 "id": z["id"],
                 "example_zh": z["example_zh"],
-                "origin": "cijie_original_ai_assisted_v1.72",
+                "origin": "cijie_original_ai_assisted_v1.73",
                 "synthetic": "true",
                 "human_review": "false",
             })
@@ -109,7 +109,7 @@ def main() -> int:
     for r in rows:
         by_grade[r["grade_band"]] = by_grade.get(r["grade_band"], 0) + 1
     report = {
-        "version": "1.72.0",
+        "version": "1.73.0",
         "rows": len(rows),
         "senses": senses,
         "phrases": phrases,
@@ -120,7 +120,7 @@ def main() -> int:
         "errors": errors[:60],
         "error_count": len(errors),
         "provenance": {
-            "origin": "cijie_original_ai_assisted_v1.72",
+            "origin": "cijie_original_ai_assisted_v1.73",
             "synthetic": True,
             "human_review": False,
             "note": "义项/短语英文例句与中文译文均为本项目原创并由 AI 辅助撰写、经规则校验；非真人逐条审校。",
@@ -135,3 +135,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

@@ -1,0 +1,256 @@
+{
+  "version": "1.73.0",
+  "preset": "junior_core",
+  "selection_basis": "preset membership + zipf + content counts; holdout probes not used",
+  "preset_words": 1800,
+  "gap_words": 1102,
+  "complete_words": 698,
+  "complete_coverage_pct": 38.78,
+  "missing_usage_words": 0,
+  "missing_sense_words": 878,
+  "missing_phrase_words": 751,
+  "top_priority": [
+    {
+      "rank": 1,
+      "word": "a",
+      "zipf": 7.35,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 2,
+      "word": "he",
+      "zipf": 7.13,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 3,
+      "word": "was",
+      "zipf": 7.08,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 4,
+      "word": "his",
+      "zipf": 6.98,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 5,
+      "word": "had",
+      "zipf": 6.86,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 6,
+      "word": "is",
+      "zipf": 6.85,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 7,
+      "word": "they",
+      "zipf": 6.74,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 8,
+      "word": "him",
+      "zipf": 6.68,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 9,
+      "word": "she",
+      "zipf": 6.67,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 10,
+      "word": "were",
+      "zipf": 6.58,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 11,
+      "word": "we",
+      "zipf": 6.55,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 12,
+      "word": "or",
+      "zipf": 6.53,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 13,
+      "word": "which",
+      "zipf": 6.52,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 14,
+      "word": "are",
+      "zipf": 6.51,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 15,
+      "word": "when",
+      "zipf": 6.49,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 16,
+      "word": "me",
+      "zipf": 6.48,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 17,
+      "word": "their",
+      "zipf": 6.48,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 18,
+      "word": "them",
+      "zipf": 6.48,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 19,
+      "word": "an",
+      "zipf": 6.45,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 20,
+      "word": "who",
+      "zipf": 6.4,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 21,
+      "word": "been",
+      "zipf": 6.37,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 22,
+      "word": "could",
+      "zipf": 6.31,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 23,
+      "word": "very",
+      "zipf": 6.27,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 24,
+      "word": "did",
+      "zipf": 6.2,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 25,
+      "word": "has",
+      "zipf": 6.15,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 26,
+      "word": "two",
+      "zipf": 6.14,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 27,
+      "word": "our",
+      "zipf": 6.11,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 28,
+      "word": "much",
+      "zipf": 6.09,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 29,
+      "word": "us",
+      "zipf": 6.09,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 30,
+      "word": "where",
+      "zipf": 6.09,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 31,
+      "word": "must",
+      "zipf": 6.07,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 32,
+      "word": "should",
+      "zipf": 6.07,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 33,
+      "word": "its",
+      "zipf": 6.05,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 34,
+      "word": "may",
+      "zipf": 6.04,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 35,
+      "word": "these",
+      "zipf": 6.04,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 36,
+      "word": "too",
+      "zipf": 6.01,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 37,
+      "word": "himself",
+      "zipf": 5.96,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 38,
+      "word": "many",
+      "zipf": 5.93,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 39,
+      "word": "those",
+      "zipf": 5.89,
+      "missing_layers": "sense;phrase"
+    },
+    {
+      "rank": 40,
+      "word": "am",
+      "zipf": 5.84,
+      "missing_layers": "sense;phrase"
+    }
+  ],
+  "tsv": "reports/v1.18/junior_gap_queue_v173.tsv",
+  "note": "队列用于下一轮内容建设与教师复核排序，不是官方教材词表或考试范围；内容层 synthetic=true / human_review=false。"
+}

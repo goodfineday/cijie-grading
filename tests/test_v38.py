@@ -68,9 +68,9 @@ class V135Test(unittest.TestCase):
         self.assertEqual(by_band['G7'], 5487)
         self.assertEqual(len({r['word'] for r in core}), 15753)
         sp = read_tsv(ROOT / 'data' / 'cijie_senses_phrases.tsv')
-        self.assertEqual(sum(1 for r in sp if r['type'] == 'sense'), 1662)
-        self.assertEqual(sum(1 for r in sp if r['type'] == 'phrase'), 2222)
-        self.assertEqual(len(sp), 3884)
+        self.assertEqual(sum(1 for r in sp if r['type'] == 'sense'), 1761)
+        self.assertEqual(sum(1 for r in sp if r['type'] == 'phrase'), 2392)
+        self.assertEqual(len(sp), 4153)
         audit = json.loads((ROOT / 'reports' / 'v1.18' / 'core_content_audit.json').read_text(encoding='utf-8'))
         self.assertTrue(audit['ok'])
 
@@ -79,7 +79,7 @@ class V135Test(unittest.TestCase):
         manifest = json.loads((out / 'manifest.json').read_text(encoding='utf-8'))
         self.assertEqual(manifest['lexicon_version'], cijie.__version__)
         counts = manifest['counts']
-        self.assertEqual((counts['lexicon'], counts['lexicon_clean'], counts['core_content'], counts['senses_phrases'], counts['content_provenance']), (15753, 15753, 15753, 3884, 15753))
+        self.assertEqual((counts['lexicon'], counts['lexicon_clean'], counts['core_content'], counts['senses_phrases'], counts['content_provenance']), (15753, 15753, 15753, 4153, 15753))
         self.assertGreaterEqual(counts['word_topics'], 6595)
         self.assertGreaterEqual(counts['words_tagged'], 6333)
         self.assertGreaterEqual(counts['usage_notes'], 1311)

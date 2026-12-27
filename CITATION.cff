@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.72.0
+version: 1.73.0
 date-released: "2026-12-27"
 license: other-open
 authors:
@@ -20,29 +20,29 @@ abstract: >-
   Chinese learner grade-alignment layer (GAI-1.2): a 15,753-word graded lexicon
   with 100% standard American IPA coverage, 15,753 original core gloss/example
   entries with original Chinese translations (G1-G7 core coverage 100%),
-  3,295 senses/phrases with unique Chinese translations (1,452 senses + 1,843
-  phrases), 2,805 usage notes covering 2,561 words (top-2000/3000/5000 coverage
-  95.00%/80.50%/50.76%), 91 graded passages (13 per band G1-G7) with Chinese
+  4,153 senses/phrases with unique Chinese translations (1,761 senses + 2,392
+  phrases), 3,085 usage notes covering 2,822 words (top-2000/3000/5000 coverage
+  95.90%/82.90%/54.56%), 91 graded passages (13 per band G1-G7) with Chinese
   translations and comprehension questions, 263 above-grade pre-teaching rows,
-  9,314 topic-index rows over 8,848 words (56.17%), 15,753 per-entry provenance
-  records, and 11 school-stage learning packs (31,100 rows, with_usage 19,656).
-  It uses an original frequency profile (CiJie-Original-Frequency-1.4) computed
-  from public-domain Project Gutenberg texts and 65 original CiJie corpus texts;
-  no wordfreq or third-party frequency table is used. Version 1.70 adds 160 original G4/G5 usage notes (total 2,805 notes over
-  2,561 words; grade bands G4 393 / G5 447), a teacher-pack exporter
-  (pre-teach list, usage focus, review checklist, original passage lesson,
-  parent report template, manifest and deterministic ZIP; CLI `teacher-pack`
-  and SDK), an 11-preset grade-depth profile, a junior_core gap-priority queue
-  (1,411 gap words; 389 complete, 21.61%), a 21,944-row full-layer content
-  provenance ledger (15,753 core + 2,805 usage + 3,295 senses/phrases + 91
-  passages), a refined remediation-queue translation-ratio threshold
-  (0.60-3.8; 0 high-priority false alarms), a 21,944-item AI-simulated review
-  ledger, a 500-item AI-simulated rating sample (mean 4.987), and refreshed
-  governance documents. The EAP/maximum-Fisher CAT prototype (600 simulated
-  examinees x 120 simulated items; synthetic, calibration_gate.eligible=false)
-  and learning-gain simulation (240 simulated students; synthetic, not real
-  evidence) remain simulation-only. No real student data has yet been collected; human teacher
+  9,314 topic-index rows over 8,848 words (56.17%), and 11 school-stage learning
+  packs (31,100 rows). It uses an original frequency profile
+  (CiJie-Original-Frequency-1.4) computed from public-domain Project Gutenberg
+  texts and 65 original CiJie corpus texts; no wordfreq or third-party frequency
+  table is used. Version 1.73 adds 99 original senses and 170 original phrases
+  covering 85 high-frequency junior_core words; junior_core coverage is usage
+  100.0% / senses 51.22% / phrases 58.28% / topics 54.56%, leaving 1,102 of
+  1,800 words with at least one gap (698 complete, 38.78%; 878 missing senses,
+  751 missing phrases). A 23,082-row full-layer provenance/review ledger records
+  every item as synthetic=true / human_review=false. Version 1.73 also exposes
+  an interactive CAT prototype through CLI (`cijie cat start/answer/status`) and
+  local HTTP API (`/v1/cat/session`, `/v1/cat/answer`); its parameters are
+  CJI-mapped simulation values (synthetic_parameters=true, real_evidence=false),
+  not calibrated IRT parameters, and are not for high-stakes decisions. The
+  EAP/maximum-Fisher CAT simulation (600 simulated examinees x 120 simulated
+  items; synthetic, calibration_gate.eligible=false) and learning-gain
+  simulation (240 simulated students; synthetic, not real evidence) remain
+  simulation-only. No real student data has yet been collected; human teacher
   double-rating, ethics approval, pre-registration, legal review, copyright
   registration, trademark, timestamp/notarization and DOI are not yet completed.
   The package includes a high-level Python SDK, local HTTP API, multi-format
-  exporters, spaced-review loop, model card, data card.
+  exporters, spaced-review loop, model card, and data card.

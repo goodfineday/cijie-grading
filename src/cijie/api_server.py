@@ -13,6 +13,9 @@
 - ``POST /v1/profile-text``
 - ``POST /v1/responses``
 - ``GET  /v1/responses/summary``
+- ``POST /v1/cat/session``（v1.73 自适应测评原型，模拟参数）
+- ``POST /v1/cat/answer``
+- ``GET  /v1/cat/session/<id>``
 """
 
 from __future__ import annotations
@@ -28,6 +31,9 @@ from typing import Any, Dict, List, Mapping, Optional, Tuple
 from urllib.parse import parse_qs, unquote, urlparse
 
 from . import __algorithm_version__, __version__
+from .cat_runtime_v173 import session_status as cat_session_status
+from .cat_runtime_v173 import start_session as cat_start_session
+from .cat_runtime_v173 import submit_answer as cat_submit_answer
 from .pilot import TEMPLATE_HEADER
 from .sdk import analyze_text, analyze_wordlist, batch_grade, list_presets, lookup_word
 
@@ -228,7 +234,7 @@ class CiJieAPIHandler(BaseHTTPRequestHandler):
                     "service": "cijie-api",
                     "version": __version__,
                     "algorithm_version": __algorithm_version__,
-                    "endpoints": ["/health", "/v1/presets", "/v1/word/<word>", "/v1/grade", "/v1/analyze", "/v1/profile-text", "/v1/responses", "/v1/responses/summary"],
+                    "endpoints": ["/health", "/v1/presets", "/v1/word/<word>", "/v1/grade", "/v1/analyze", "/v1/profile-text", "/v1/responses", "/v1/responses/summary", "/v1/cat/session", "/v1/cat/answer", "/v1/cat/session/<id>"],
                     "note": "Local-first API; do not expose to public internet without auth/rate limiting/reverse proxy.",
                 })
                 return
@@ -247,6 +253,15 @@ class CiJieAPIHandler(BaseHTTPRequestHandler):
             if path == "/v1/responses/summary":
                 summary = self.server.store.summary()  # type: ignore[attr-defined]
                 self._send_json(200, {"ok": True, "summary": summary})
+                return
+            if path.startswith("/v1/cat/session/"):
+                sid = unquote(path[len("/v1/cat/session/"):]).strip()
+                with self.server.cat_lock:  # type: ignore[attr-defined]
+                    state = self.server.cat_sessions.get(sid)  # type: ignore[attr-defined]
+                if state is None:
+                    self._error(404, f"cat session not found: {sid}")
+                else:
+                    self._send_json(200, {"ok": True, **cat_session_status(state)})
                 return
             self._error(404, f"unknown endpoint: {path}")
         except Exception as exc:  # pragma: no cover - defensive
@@ -300,6 +315,57 @@ class CiJieAPIHandler(BaseHTTPRequestHandler):
                 result = self.server.store.append(records)  # type: ignore[attr-defined]
                 self._send_json(200, {"ok": True, **result})
                 return
+            if path == "/v1/cat/session":
+                try:
+                    max_items = int(payload.get("max_items", 20))
+                    min_items = int(payload.get("min_items", 6))
+                    se_target = float(payload.get("se_target", 0.32))
+                    seed = int(payload.get("seed", 20261273))
+                    bank_size = int(payload.get("bank_size", 120))
+                except (TypeError, ValueError):
+                    raise ValueError("max_items/min_items/seed/bank_size must be integers; se_target must be a number")
+                if not (4 <= max_items <= 60) or not (2 <= min_items <= max_items):
+                    raise ValueError("require 4 <= max_items <= 60 and 2 <= min_items <= max_items")
+                if not (0.1 <= se_target <= 1.5):
+                    raise ValueError("se_target must be between 0.1 and 1.5")
+                with self.server.cat_lock:  # type: ignore[attr-defined]
+                    if len(self.server.cat_sessions) >= 500:  # type: ignore[attr-defined]
+                        raise ValueError("too many active CAT sessions; restart the local server")
+                    out = cat_start_session(max_items=max_items, min_items=min_items, se_target=se_target, seed=seed, bank_size=bank_size)
+                    self.server.cat_sessions[out["state"]["session_id"]] = out["state"]  # type: ignore[attr-defined]
+                self._send_json(200, {
+                    "ok": True,
+                    "session_id": out["state"]["session_id"],
+                    "question": out["question"],
+                    "summary": out["summary"],
+                })
+                return
+            if path == "/v1/cat/answer":
+                sid = str(payload.get("session_id", "")).strip()
+                if not sid:
+                    raise ValueError("session_id is required")
+                if "choice" not in payload:
+                    raise ValueError("choice (0-3) is required")
+                try:
+                    choice = int(payload["choice"])
+                except (TypeError, ValueError):
+                    raise ValueError("choice must be an integer 0-3")
+                with self.server.cat_lock:  # type: ignore[attr-defined]
+                    state = self.server.cat_sessions.get(sid)  # type: ignore[attr-defined]
+                    if state is None:
+                        raise ValueError(f"cat session not found: {sid}")
+                    item_id = payload.get("item_id") or state.get("current_item_id") or ""
+                    out = cat_submit_answer(state, str(item_id), choice)
+                    self.server.cat_sessions[sid] = out["state"]  # type: ignore[attr-defined]
+                self._send_json(200, {
+                    "ok": True,
+                    "session_id": sid,
+                    "feedback": out["feedback"],
+                    "question": out["question"],
+                    "summary": out["summary"],
+                    **({"result": out["result"]} if "result" in out else {}),
+                })
+                return
             self._error(404, f"unknown endpoint: {path}")
         except ValueError as exc:
             self._error(400, str(exc))
@@ -315,6 +381,8 @@ def create_server(host: str = "127.0.0.1", port: int = 8787, data_dir: Path | st
     """创建本地 API 服务（默认仅绑定 127.0.0.1）。返回的 server 可用于 ``serve_forever`` 或测试。"""
     server = ThreadingHTTPServer((host, int(port)), CiJieAPIHandler)
     server.store = ResponseStore(data_dir)  # type: ignore[attr-defined]
+    server.cat_sessions = {}  # type: ignore[attr-defined]
+    server.cat_lock = threading.Lock()  # type: ignore[attr-defined]
     server.cors_origin = cors_origin  # type: ignore[attr-defined]
     return server
 

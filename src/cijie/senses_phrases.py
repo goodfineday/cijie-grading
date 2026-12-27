@@ -238,7 +238,7 @@ for _e in PHRASE_V171_ENTRIES:
     PHRASE_ENTRIES.append(_e)
     _phrase_keys.add(_pk)
 
-# v1.72：新增 120 个高频实词的原创义项与搭配短语，沿用同一去重规则。
+# v1.72：新增 121 个高频实词的原创义项与搭配短语，沿用同一去重规则。
 from .senses_phrases_v172 import PHRASE_V172_ENTRIES, SENSE_V172_ENTRIES
 
 for _e in SENSE_V172_ENTRIES:
@@ -250,6 +250,24 @@ for _e in SENSE_V172_ENTRIES:
     _sense_keys.add(_key)
 
 for _e in PHRASE_V172_ENTRIES:
+    _pk = _e["phrase"].strip().lower()
+    if _pk in _phrase_keys:
+        continue
+    PHRASE_ENTRIES.append(_e)
+    _phrase_keys.add(_pk)
+
+# v1.73：新增 85 个高频实词的原创义项与搭配短语，沿用同一去重规则。
+from .senses_phrases_v173 import PHRASE_V173_ENTRIES, SENSE_V173_ENTRIES
+
+for _e in SENSE_V173_ENTRIES:
+    _key = (_e["word"].lower(), _e["pos"], _e["meaning_zh"])
+    if _e["sense_id"] in _sense_ids or _key in _sense_keys:
+        continue
+    SENSE_ENTRIES.append(_e)
+    _sense_ids.add(_e["sense_id"])
+    _sense_keys.add(_key)
+
+for _e in PHRASE_V173_ENTRIES:
     _pk = _e["phrase"].strip().lower()
     if _pk in _phrase_keys:
         continue

@@ -1,0 +1,94 @@
+{
+  "version": "1.73.0",
+  "kind": "teacher_pack_usability_rule_self_review",
+  "demo_dir": "out/v173/teacher_demo",
+  "synthetic": true,
+  "human_review": false,
+  "real_classroom_trial": false,
+  "note": "AI 模拟教师规则化可用性自评，仅作工程自检与真人试读前的材料检查；不是真人教师课堂实践或真实效度证据。",
+  "demo": {
+    "preset": "junior_core",
+    "count": 40,
+    "files": [
+      "parent_report_template.md",
+      "passage_lesson.md",
+      "preteach_list.tsv",
+      "print_pack.html",
+      "review_checklist.md",
+      "teacher_guide.md",
+      "usage_focus.md"
+    ],
+    "preteach_rows": 40,
+    "print_pack_bytes": 11968,
+    "zip": "out/v173/teacher_demo.zip"
+  },
+  "checks": [
+    {
+      "name": "seven_files_declared",
+      "ok": true,
+      "detail": "declared=['parent_report_template.md', 'passage_lesson.md', 'preteach_list.tsv', 'print_pack.html', 'review_checklist.md', 'teacher_guide.md', 'usage_focus.md']"
+    },
+    {
+      "name": "file_hashes_match_manifest",
+      "ok": true,
+      "detail": "files=7"
+    },
+    {
+      "name": "print_pack_self_contained",
+      "ok": true,
+      "detail": "bytes=11968"
+    },
+    {
+      "name": "print_pack_a4_print_css",
+      "ok": true,
+      "detail": "A4 + @page + @media print"
+    },
+    {
+      "name": "print_pack_sections",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "print_pack_synthetic_notice",
+      "ok": true,
+      "detail": "synthetic disclosure"
+    },
+    {
+      "name": "print_pack_escaped",
+      "ok": true,
+      "detail": "no script/handler injection"
+    },
+    {
+      "name": "preteach_rows_present",
+      "ok": true,
+      "detail": "rows=40"
+    },
+    {
+      "name": "count_matches_manifest",
+      "ok": true,
+      "detail": "count=40"
+    },
+    {
+      "name": "zip_contains_all",
+      "ok": true,
+      "detail": "entries=8"
+    },
+    {
+      "name": "manifest_disclosure",
+      "ok": true,
+      "detail": "synthetic=True human_review=False"
+    }
+  ],
+  "checks_ok": true,
+  "ai_simulated_teacher_scores_1_to_5": {
+    "structure_clarity": 5,
+    "age_fit_for_junior_core": 4,
+    "print_readiness": 5,
+    "time_saving": 4,
+    "answer_support": 4,
+    "copyright_clarity": 5
+  },
+  "overall_1_to_5": 4.5,
+  "stage": "demo_ready_for_human_teacher_trial",
+  "next_human_step": "请 2–3 位真人教师用本打印讲义完成一次试读并填写结构化反馈；当前没有真人填写数据。"
+}

@@ -1,4 +1,4 @@
-"""v1.72 原创义项与短语扩展：面向 junior_core 缺口队列的 120 个高频实词。
+"""v1.72 原创义项与短语扩展：面向 junior_core 缺口队列的 121 个高频实词。
 
 A/B/C 三组共新增义项与短语文库；英文例句与中文译文均由本项目原创、AI 辅助撰写，
 provenance 标注 synthetic=true / human_review=false，不冒充真人审校。

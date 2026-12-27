@@ -52,6 +52,9 @@ from .review import (
 )
 from .sdk import analyze_wordlist, batch_grade, lookup_word, render_wordlist_markdown
 from .api_server import create_server
+from .cat_runtime_v173 import session_status as cat_session_status
+from .cat_runtime_v173 import start_session as cat_start_session
+from .cat_runtime_v173 import submit_answer as cat_submit_answer
 from .diagnostics import (
     ablation_analysis,
     dimension_correlations,
@@ -1031,6 +1034,94 @@ def cmd_simulate(args: argparse.Namespace) -> int:
     return 0
 
 
+def _read_cat_state(path: str) -> Dict[str, Any]:
+    p = Path(path)
+    if not p.exists():
+        raise FileNotFoundError(f"找不到 CAT 会话文件：{p}")
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def _write_cat_state(path: str, state: Dict[str, Any]) -> None:
+    p = Path(path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps({"state": state}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def _print_cat_question(q: Optional[Dict[str, Any]]) -> None:
+    if not q:
+        print("本轮测评已结束。")
+        return
+    print(f"\n题目：{q['prompt']}（{q['grade_band']}）")
+    for i, opt in enumerate(q["options"], 1):
+        print(f"  {i}. {opt}")
+
+
+def cmd_cat_start(args: argparse.Namespace) -> int:
+    try:
+        out = cat_start_session(
+            max_items=args.max_items, min_items=args.min_items,
+            se_target=args.se_target, seed=args.seed, bank_size=args.bank_size,
+        )
+        _write_cat_state(args.state, out["state"])
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    payload = {"session_id": out["state"]["session_id"], "question": out["question"], "summary": out["summary"]}
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+    else:
+        print(f"CAT 原型会话已创建：{payload['session_id']}（状态文件 {args.state}）")
+        print("注意：题项参数为模拟值（synthetic=true / real_evidence=false），不作高利害决策。")
+        _print_cat_question(out["question"])
+        print(f"请用 `cijie cat answer --state \"{args.state}\" --choice <1-4>` 作答。")
+    return 0
+
+
+def cmd_cat_answer(args: argparse.Namespace) -> int:
+    try:
+        raw = _read_cat_state(args.state)
+        state = raw["state"] if "state" in raw else raw
+        cur = state.get("current_item_id")
+        if args.item and cur and args.item.strip().lower() != cur.lower():
+            raise ValueError(f"当前题目是 {cur}，不是 {args.item}")
+        out = cat_submit_answer(state, str(cur or ""), int(args.choice) - 1)
+        _write_cat_state(args.state, out["state"])
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        payload = {k: out[k] for k in ("feedback", "question", "summary", "result") if k in out}
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+    else:
+        fb = out["feedback"]
+        print(f"反馈：{'正确' if fb['correct'] else '未答对'}；正确答案是 {fb['correct_index'] + 1}. {fb['correct_meaning']}")
+        if out.get("result"):
+            r = out["result"]
+            print(f"\n本轮结束（{r['stop_reason']}）：完成 {r['n_items']} 题，theta={r['theta']}，se={r['se']}")
+            print("说明：theta 仅为模拟参数下的原型估计，不是真实常模分数；不作高利害决策。")
+        else:
+            _print_cat_question(out.get("question"))
+            print(f"当前 theta={out['summary']['theta']}，se={out['summary']['se']}；继续用 `cijie cat answer --state \"{args.state}\" --choice <1-4>` 作答。")
+    return 0
+
+
+def cmd_cat_status(args: argparse.Namespace) -> int:
+    try:
+        raw = _read_cat_state(args.state)
+        state = raw["state"] if "state" in raw else raw
+        out = cat_session_status(state)
+    except Exception as exc:
+        print(f"错误：{exc}", file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(out, ensure_ascii=False, indent=2))
+    else:
+        s = out["summary"]
+        print(f"会话 {s['session_id']}：已答 {s['answered']}/{s['max_items']}；theta={s['theta']}，se={s['se']}；状态={'已完成' if s['completed'] else '进行中'}")
+        _print_cat_question(out.get("question"))
+    return 0
+
+
 def cmd_demo(args: argparse.Namespace) -> int:
     words = ["cat", "rabbit", "library", "environment", "ambiguous", "ubiquitous"]
     print(f"词阶 CiJie v{__version__}（{__algorithm_version__}）零标注基线演示")
@@ -1418,7 +1509,7 @@ def cmd_serve(args: argparse.Namespace) -> int:
     srv = create_server(args.host, args.port, args.data_dir, args.cors_origin)
     host, port = srv.server_address[:2]
     print(f"CiJie API v{__version__} 已启动：http://{host}:{port}")
-    print("端点：/health  /v1/presets  /v1/word/<word>  /v1/grade  /v1/analyze  /v1/profile-text  /v1/responses  /v1/responses/summary")
+    print("端点：/health  /v1/presets  /v1/word/<word>  /v1/grade  /v1/analyze  /v1/profile-text  /v1/responses  /v1/responses/summary  /v1/cat/session  /v1/cat/answer")
     print(f"匿名作答日志目录：{Path(args.data_dir).resolve()}（仅本地；不复制原始日志到报告）")
     try:
         srv.serve_forever()
@@ -1953,6 +2044,28 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--date", help="可选：写入清单的生成日期 YYYY-MM-DD")
     p.add_argument("--json", action="store_true", help="输出 JSON 结果")
     p.set_defaults(func=cmd_teacher_pack)
+
+    p = sub.add_parser("cat", help="可交互自适应词汇测评原型（模拟参数，非真实标定；不作高利害决策）")
+    csub = p.add_subparsers(dest="cat_command", required=True)
+    q = csub.add_parser("start", help="创建本地 CAT 会话并写入状态文件")
+    q.add_argument("--state", required=True, help="会话状态 JSON 路径")
+    q.add_argument("--max-items", type=int, default=20, help="最多题数（默认 20，范围 4-60）")
+    q.add_argument("--min-items", type=int, default=6, help="达到标准误目标前至少作答题数")
+    q.add_argument("--se-target", type=float, default=0.32, help="后验标准误停止阈值（越小题越多）")
+    q.add_argument("--seed", type=int, default=20261273, help="确定性题库种子")
+    q.add_argument("--bank-size", type=int, default=120, help="题库题数（12-240）")
+    q.add_argument("--json", action="store_true")
+    q.set_defaults(func=cmd_cat_start)
+    q = csub.add_parser("answer", help="提交当前题目选项（1-4）并获取反馈/下一题")
+    q.add_argument("--state", required=True, help="会话状态 JSON 路径")
+    q.add_argument("--choice", type=int, required=True, choices=[1, 2, 3, 4], help="选项序号 1-4")
+    q.add_argument("--item", help="可选：当前题词条，用于防止误答其他题")
+    q.add_argument("--json", action="store_true")
+    q.set_defaults(func=cmd_cat_answer)
+    q = csub.add_parser("status", help="查看会话进度与当前题目")
+    q.add_argument("--state", required=True, help="会话状态 JSON 路径")
+    q.add_argument("--json", action="store_true")
+    q.set_defaults(func=cmd_cat_status)
 
     p = sub.add_parser("demo", help="运行一个最小演示")
     p.set_defaults(func=cmd_demo)
