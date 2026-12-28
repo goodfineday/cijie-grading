@@ -24,9 +24,10 @@ v1.79 面向“质量收口 + 学习机制 2.0 + 6 周衔接营”：新增 58 �
 v1.80 新增输出反馈闭环（拼写 8 类错因诊断、中译英 6 判定预检、错词本打印与 Markdown 导出、状态格式 1.2 兼容 1.1/1.0），清零 8 组同词跨层例句复用，内容 lint 2.0 仅剩 24 条跨词相同中文译文警告，并补齐试点流程、伦理同意、教师 60 词抽检表、可用性问卷与 AI 规则预审（synthetic=true / human_review=false）。
 v1.81 把 300 词 6 周衔接营推进为旗舰课程：新增多学生独立档案与全档案备份（状态格式 1.3，兼容 1.2/1.1/1.0）、10 词听写专项（调用设备本地语音，不夹带音频）、6 个周输出任务、家长一页纸/教师观察摘要/6 周结营报告与 Markdown 导出；新增全库内容 lint 基线、AI 模拟教师评审团与模拟班级试点（全部 synthetic=true / human_review=false）；真实学生与真人教师数据仍为 0，不宣称学习效果或绝对零法律风险。
 v1.82 从“6 周旗舰课程”升级为“全学段成长路径 + 听说读写闭环”：新增六条原创学段路径（小学低/中/高、小初衔接、初中、高中，不重叠覆盖 G1–G7 主词库 15,753 词）与每条 12 周主题计划，新增 300 组离线听力实验室数据（听音选词/听句选义/听写三种模式，零随包音频、仅调用设备本地 speechSynthesis）、7 类拼读支持、4 级写作阶梯与本地进度汇总；新增单文件离线应用 dist/cijie-stage-paths-v1.82.html、学段打印指南与阶段包；内容侧升级短语词元屈折与宾语插入匹配、生成全库人工复核队列、AI 规则预审对抗校准与真实试点空白台账；全部 AI 模拟数据仍 synthetic=true / human_review=false，真实教师与真实学生数据仍为 0。
+v1.83 面向“证据驱动的学习闭环”：新增六学段能力图谱与四条多入口路径（零起点/小学三年级/初中七年级/高中）；新增 28 题原创诊断定级、每日学习计划、1/3/7/14 天间隔复习、透明掌握度、家长摘要与教师离线班级报告；新增语义评分表、表面+跨卡语义预审、420 探针回归校准、375 行人工复核工作台与 600 行音频生产权属清单；交付单文件离线应用 dist/cijie-learning-loop-v1.83.html。全部仍为原创或 AI 辅助原创（synthetic=true / human_review=false），真实教师评分 0、真实学生数据 0、随包音频 0，不宣称提分或绝对零法律风险。
 """
 
-__version__ = "1.82.0"
+__version__ = "1.83.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -146,6 +147,42 @@ from .learning_loop_v182 import (  # noqa: E402
     stage_path,
     stage_paths,
     summarize_stage_progress,
+)
+from .learning_loop_v183 import (  # noqa: E402
+    APP_SCHEMA_V183,
+    AUDIO_MANIFEST_SCHEMA,
+    BOUNDARY_V183,
+    DAILY_PLAN_SCHEMA,
+    ENTRY_ROUTES,
+    LEARNER_SCHEMA,
+    PACK_SCHEMA_V183,
+    PARENT_SUMMARY_SCHEMA,
+    PLACEMENT_RESULT_SCHEMA,
+    PLACEMENT_SCHEMA,
+    REVIEW_INTERVALS,
+    REVIEW_WORKBENCH_SCHEMA,
+    SEMANTIC_CALIBRATION_SCHEMA,
+    SEMANTIC_PRECHECK_SCHEMA,
+    SEMANTIC_RUBRIC,
+    SEMANTIC_RUBRIC_SCHEMA,
+    STAGE_CAPABILITY_MAP,
+    TEACHER_CLASS_SCHEMA,
+    build_audio_manifest,
+    build_daily_plan as build_daily_plan_v183,
+    build_learning_pack_v183,
+    build_parent_summary,
+    build_placement_test,
+    build_review_workbench_rows,
+    build_semantic_regression_v183,
+    build_teacher_class_report,
+    due_cards,
+    new_learning_state,
+    precheck_card_semantic,
+    precheck_pack_semantic,
+    record_practice,
+    render_teacher_class_report_markdown,
+    score_placement,
+    summarize_learning_state,
 )
 from .review import (
     DIAGNOSIS_SCHEMA,
@@ -355,6 +392,40 @@ __all__ = [
     "build_listening_lab",
     "summarize_stage_progress",
     "build_stage_pack_v182",
+    "APP_SCHEMA_V183",
+    "AUDIO_MANIFEST_SCHEMA",
+    "BOUNDARY_V183",
+    "DAILY_PLAN_SCHEMA",
+    "ENTRY_ROUTES",
+    "LEARNER_SCHEMA",
+    "PACK_SCHEMA_V183",
+    "PARENT_SUMMARY_SCHEMA",
+    "PLACEMENT_RESULT_SCHEMA",
+    "PLACEMENT_SCHEMA",
+    "REVIEW_INTERVALS",
+    "REVIEW_WORKBENCH_SCHEMA",
+    "SEMANTIC_CALIBRATION_SCHEMA",
+    "SEMANTIC_PRECHECK_SCHEMA",
+    "SEMANTIC_RUBRIC",
+    "SEMANTIC_RUBRIC_SCHEMA",
+    "STAGE_CAPABILITY_MAP",
+    "TEACHER_CLASS_SCHEMA",
+    "build_audio_manifest",
+    "build_daily_plan_v183",
+    "build_learning_pack_v183",
+    "build_parent_summary",
+    "build_placement_test",
+    "build_review_workbench_rows",
+    "build_semantic_regression_v183",
+    "build_teacher_class_report",
+    "due_cards",
+    "new_learning_state",
+    "precheck_card_semantic",
+    "precheck_pack_semantic",
+    "record_practice",
+    "render_teacher_class_report_markdown",
+    "score_placement",
+    "summarize_learning_state",
 ]
 
 

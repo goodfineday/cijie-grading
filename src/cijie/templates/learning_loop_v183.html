@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>词阶 CiJie · 学习闭环 v__VERSION__</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fffdf8;--ink:#1f2a24;--muted:#5d6b63;--line:#d9d3c4;--accent:#1f6f5c;--accent2:#b4532a;--ok:#1f7a45;--bad:#a33a2c;--soft:#e8f1ec;}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(135deg,#1f4d43,#1f6f5c);color:#fff;padding:22px 16px}
+header .wrap{max-width:1040px;margin:0 auto}
+h1{margin:0 0 6px;font-size:clamp(22px,4vw,32px)}
+header p{margin:4px 0;opacity:.92;font-size:14px}
+main{max-width:1040px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+h2{font-size:20px;margin:4px 0 10px}
+h3{font-size:16px;margin:12px 0 6px}
+.muted{color:var(--muted);font-size:13px}
+.boundary{background:#fff7e8;border:1px solid #e8cfa0;border-radius:10px;padding:10px 12px;font-size:13px;color:#5a4420}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stage-btn{text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;color:var(--ink)}
+.stage-btn.active{border:2px solid var(--accent);background:var(--soft)}
+.stage-btn b{display:block;font-size:16px}
+.stage-btn span{font-size:12px;color:var(--muted)}
+.pill{display:inline-block;background:var(--soft);color:#174f42;border-radius:999px;padding:2px 9px;font-size:12px;margin:2px 4px 2px 0}
+ul{margin:6px 0 10px;padding-left:20px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;color:var(--ink)}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.mode-btn{display:inline-block;margin:4px 6px 4px 0;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.mode-btn.active{background:#1f4d43;color:#fff;border-color:#1f4d43}
+.quiz-box{border:1px dashed var(--line);border-radius:12px;padding:14px;margin-top:10px;background:#fff}
+.big-btn{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin:6px 6px 6px 0}
+.big-btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.opt{display:block;width:100%;text-align:left;margin:7px 0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-size:15px;color:var(--ink)}
+.opt:hover{border-color:var(--accent)}
+.opt.ok{background:#e5f5e9;border-color:var(--ok)}
+.opt.bad{background:#fbe9e5;border-color:var(--bad)}
+input[type=text],textarea,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+.feedback{font-weight:700;margin-top:8px}
+.feedback.ok{color:var(--ok)}
+.feedback.bad{color:var(--bad)}
+.week{border-left:3px solid var(--accent);padding:8px 10px;margin:8px 0;background:#fff;border-radius:0 10px 10px 0}
+.week h3{margin:0 0 4px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+.stat b{font-size:22px;display:block}
+.write-item{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:#fff}
+.write-item label{display:block;margin:4px 0;font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.qitem{border-bottom:1px solid #eee;padding:8px 0}
+.qitem:last-child{border-bottom:0}
+footer{max-width:1040px;margin:0 auto;padding:10px 16px 28px;color:var(--muted);font-size:12px}
+@media print{
+  body{background:#fff}
+  header{background:#fff;color:#000;border-bottom:2px solid #000}
+  .tabs,.actions,.big-btn,.mode-btn,.stage-btn{break-inside:avoid}
+  .no-print{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>词阶 CiJie · 学习闭环</h1>
+    <p>版本 v__VERSION__ · 离线单文件 · 28 题定级 · 每日计划 · 1/3/7/14 天复习 · 家长摘要 · 教师离线班级报告</p>
+    <p>synthetic=true / human_review=false · 0 个随包音频 · 不是官方课标 · 不是标准化测评</p>
+  </div>
+</header>
+<main>
+  <div class="boundary" id="boundary"></div>
+
+  <section class="card">
+    <h2>一、28 题诊断定级</h2>
+    <p class="muted">共 28 题（G1–G7 各 4 题，词义/选词/句内填空）。定级只用于选择起点，不是标准化考试，不排名、不预测成绩。答完后可重新定级。</p>
+    <div id="placementBox"></div>
+    <div class="actions" style="margin-top:8px">
+      <button class="big-btn" id="submitPlacement">提交定级</button>
+      <button class="big-btn secondary" id="resetPlacementAnswers">清空作答</button>
+    </div>
+    <div id="placementResult" class="feedback"></div>
+  </section>
+
+  <section class="card">
+    <h2>二、今日学习计划（10–20 分钟）</h2>
+    <p class="muted">先复习到期词，再回炉错词，随后热身、少量新词、拼写，最后完成一次口头或书面输出。计划在本机按日期生成。</p>
+    <div id="dailyPlan"></div>
+  </section>
+
+  <section class="card">
+    <h2>三、今天练什么</h2>
+    <p class="muted">从本学段对应词库抽取到期词、错词和新词组成练习队列；答对间隔 3/7/14 天复习，答错次日再测。语音只调用设备本地 speechSynthesis，不加载任何外部音频；无可用英文语音时显示文字降级。</p>
+    <div class="actions">
+      <button class="mode-btn active" data-mode="listen_word">听音选词</button>
+      <button class="mode-btn" data-mode="listen_sentence">听句选义</button>
+      <button class="mode-btn" data-mode="dictation">听写</button>
+      <button class="big-btn secondary" id="nextQuestion">换一题</button>
+    </div>
+    <div class="quiz-box" id="practiceBox"></div>
+  </section>
+
+  <section class="card">
+    <h2>四、掌握度与家长摘要</h2>
+    <div class="grid2" id="summaryBox"></div>
+    <div id="parentSummary" class="write-item"></div>
+    <div class="actions" style="margin-top:10px">
+      <button class="big-btn" id="exportState">导出本机学习记录 JSON</button>
+      <button class="big-btn secondary" id="resetState">清空本机学习记录</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>五、教师离线班级报告</h2>
+    <p class="muted">粘贴（或导入）多名学生导出的学习记录 JSON 数组，全部在本机浏览器内汇总，不上传服务器。报告只呈现练习次数、正确率、到期复习量和学段分布，不排名、不用于分班或预测考试成绩。</p>
+    <textarea id="classInput" rows="5" placeholder='例如：[{"student_id":"S01","state":{...}},{"student_id":"S02","state":{...}}]'></textarea>
+    <div class="actions" style="margin-top:6px">
+      <input type="file" id="classFile" accept="application/json,.json" style="max-width:260px">
+      <button class="big-btn" id="buildClassReport">生成离线班级摘要</button>
+      <button class="big-btn secondary" id="downloadClassCsv">导出班级摘要 CSV</button>
+    </div>
+    <div id="classReport" style="margin-top:10px"></div>
+  </section>
+
+  <section class="card">
+    <h2>六、学段路径与能力图谱</h2>
+    <div class="stages" id="stageCards"></div>
+    <div id="stageDetail" style="margin-top:12px"></div>
+  </section>
+
+  <section class="card">
+    <h2>七、多入口路径、语义评分表与音频权属</h2>
+    <div id="routesBox"></div>
+    <div id="rubricBox" style="margin-top:10px"></div>
+    <div id="audioBox" style="margin-top:10px"></div>
+  </section>
+</main>
+<footer>
+  <p>数据与内容：词阶 CiJie 项目原创或 AI 辅助原创（synthetic=true / human_review=false），真实学生数据 0、真人教师评分 0；待真人教师复核与真实试点。</p>
+  <p>学段路径不是官方课标或教材配套；本页不排名、不预测成绩、不宣称提分，也不宣称绝对零法律风险。</p>
+</footer>
+
+<script id="cijie-data" type="application/json">/*__CIJIE_DATA__*/null</script>
+<script>
+(function () {
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("cijie-data").textContent);
+  var STORE_KEY = "cijie_learning_loop_v183_state";
+  var MODE_LABELS = { listen_word: "听音选词", listen_sentence: "听句选义", dictation: "听写" };
+  var currentMode = "listen_word";
+  var practiceItem = null;
+  var practiceAnswered = false;
+  var classReportData = null;
+  var placementAnswers = {};
+
+  function today() {
+    var d = new Date();
+    var m = String(d.getMonth() + 1).padStart(2, "0");
+    var day = String(d.getDate()).padStart(2, "0");
+    return d.getFullYear() + "-" + m + "-" + day;
+  }
+  function addDays(iso, n) {
+    var p = iso.split("-").map(Number);
+    var d = new Date(p[0], p[1] - 1, p[2]);
+    d.setDate(d.getDate() + n);
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function el(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
+    });
+  }
+  function stageByCode(code) {
+    for (var i = 0; i < DATA.stage_paths.length; i++) if (DATA.stage_paths[i].code === code) return DATA.stage_paths[i];
+    return DATA.stage_paths[0];
+  }
+  function freshState() {
+    return {
+      schema: "cijie-learning-app-v183-1.0",
+      stage: "primary_high",
+      placement: { done: false, correct: 0, total: 0, pct: 0, stage: "", date: "" },
+      cards: {},
+      history: [],
+      writing: { checks_done: 0, draft: "" },
+      updated: ""
+    };
+  }
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORE_KEY);
+      if (!raw) return freshState();
+      var obj = JSON.parse(raw);
+      var st = freshState();
+      if (obj && typeof obj === "object") {
+        if (typeof obj.stage === "string" && stageByCode(obj.stage).code === obj.stage) st.stage = obj.stage;
+        if (obj.placement && typeof obj.placement === "object") st.placement = Object.assign(st.placement, obj.placement);
+        if (obj.cards && typeof obj.cards === "object") st.cards = obj.cards;
+        if (Array.isArray(obj.history)) st.history = obj.history.slice(-500);
+        if (obj.writing && typeof obj.writing === "object") st.writing = Object.assign(st.writing, obj.writing);
+        if (typeof obj.updated === "string") st.updated = obj.updated;
+      }
+      return st;
+    } catch (e) { return freshState(); }
+  }
+  function saveState() {
+    state.updated = today();
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+  var state = loadState();
+
+  function allWords() {
+    var items = DATA.listening_lab.items || [];
+    var bands = (stageByCode(state.stage).grade_bands || []);
+    var filtered = items.filter(function (it) { return bands.indexOf(it.band) >= 0; });
+    return filtered.length ? filtered : items;
+  }
+  function itemByWord(word) {
+    var items = DATA.listening_lab.items || [];
+    for (var i = 0; i < items.length; i++) if (items[i].word === word) return items[i];
+    return null;
+  }
+  function recordPractice(word, correct, mode) {
+    var day = today();
+    var c = state.cards[word] || { attempts: 0, correct: 0, streak: 0, best_streak: 0, stage: state.stage };
+    c.attempts = (parseInt(c.attempts || 0, 10) || 0) + 1;
+    if (correct) {
+      c.correct = (parseInt(c.correct || 0, 10) || 0) + 1;
+      c.streak = (parseInt(c.streak || 0, 10) || 0) + 1;
+      c.best_streak = Math.max(parseInt(c.best_streak || 0, 10) || 0, c.streak);
+    } else {
+      c.streak = 0;
+    }
+    var interval = correct ? (c.streak >= 3 ? 14 : (c.streak >= 2 ? 7 : 3)) : 1;
+    c.last = day;
+    c.due = addDays(day, interval);
+    c.last_mode = mode;
+    state.cards[word] = c;
+    state.history.push({ date: day, word: word, mode: mode, correct: correct, interval_days: interval });
+    state.history = state.history.slice(-500);
+    saveState();
+  }
+  function masteryOf(c) {
+    var a = parseInt(c.attempts || 0, 10) || 0;
+    var ok = parseInt(c.correct || 0, 10) || 0;
+    var streak = parseInt(c.streak || 0, 10) || 0;
+    if (a <= 0) return { level: 0, label: "未接触" };
+    var acc = ok / a;
+    if (streak >= 3 && acc >= 0.8) return { level: 4, label: "已掌握" };
+    if (a >= 2 && streak >= 1 && acc >= 0.6) return { level: 3, label: "能拼写" };
+    if (acc >= 0.5) return { level: 2, label: "能辨认" };
+    return { level: 1, label: "见过" };
+  }
+  function summarize() {
+    var day = today();
+    var cards = state.cards || {};
+    var dist = { "0": 0, "1": 0, "2": 0, "3": 0, "4": 0 };
+    var weak = [];
+    var due = [];
+    var totalA = 0, totalC = 0;
+    Object.keys(cards).forEach(function (w) {
+      var c = cards[w];
+      totalA += parseInt(c.attempts || 0, 10) || 0;
+      totalC += parseInt(c.correct || 0, 10) || 0;
+      var m = masteryOf(c);
+      dist[String(m.level)] += 1;
+      if (c.due && c.due <= day) due.push(w);
+      var a = parseInt(c.attempts || 0, 10) || 0;
+      var acc = a ? (parseInt(c.correct || 0, 10) || 0) / a * 100 : 0;
+      if (a >= 2 && acc < 70) weak.push({ word: w, attempts: a, correct: parseInt(c.correct || 0, 10) || 0, accuracy_pct: Math.round(acc * 10) / 10, level: m.level, label: m.label });
+    });
+    weak.sort(function (x, y) { return x.accuracy_pct - y.accuracy_pct || y.attempts - x.attempts || x.word.localeCompare(y.word); });
+    var dates = {};
+    state.history.forEach(function (h) { if (h.date) dates[h.date] = true; });
+    var streak = 0;
+    var cursor = dates[day] ? day : "";
+    if (!cursor && state.history.length) {
+      var last = state.history[state.history.length - 1].date;
+      if (last && addDays(last, 1) === day) cursor = last;
+    }
+    while (cursor && dates[cursor]) { streak += 1; cursor = addDays(cursor, -1); }
+    return {
+      stage: state.stage, stage_name: stageByCode(state.stage).name_zh,
+      touched: Object.keys(cards).length, mastered: dist["4"], distribution: dist,
+      total_attempts: totalA, accuracy_pct: totalA ? Math.round(totalC / totalA * 1000) / 10 : null,
+      due: due.sort(), weak: weak, active_days: Object.keys(dates).length, current_streak: streak,
+      writing_checks: parseInt(state.writing.checks_done || 0, 10) || 0
+    };
+  }
+  function weeklyOutput() {
+    var plan = DATA.stage_plans[state.stage];
+    var s = summarize();
+    var week = Math.min(12, Math.max(1, Math.floor(s.active_days / (plan.weekly_days || 5)) + 1));
+    return plan.weeks_detail[week - 1].output_task;
+  }
+  function dailyWords() {
+    var s = summarize();
+    var cards = state.cards || {};
+    var bank = allWords();
+    var due = s.due.slice(0, 10);
+    var weak = s.weak.map(function (w) { return w.word; }).filter(function (w) { return due.indexOf(w) < 0; }).slice(0, 5);
+    var limit = (state.stage === "primary_low" || state.stage === "primary_mid") ? 4 : 5;
+    var unseen = bank.map(function (it) { return it.word; }).filter(function (w) { return !cards[w] && due.indexOf(w) < 0; }).slice(0, limit);
+    var warmSeed = state.history.length;
+    var warm = [];
+    for (var i = 0; i < 2 && bank.length; i++) warm.push(bank[(warmSeed * 7 + i * 17) % bank.length].word);
+    return { due: due, weak: weak, warm: warm, unseen: unseen, dictation: unseen.concat(due).slice(0, 6) };
+  }
+  function speak(text) {
+    try {
+      if (!window.speechSynthesis) return false;
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = "en-US"; u.rate = 0.9;
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(u);
+      return true;
+    } catch (e) { return false; }
+  }
+
+  // ---------- 定级 ----------
+  function renderPlacement() {
+    var host = el("placementBox");
+    if (!host) return;
+    host.innerHTML = DATA.placement.items.map(function (it) {
+      var opts = it.options.map(function (o, idx) {
+        return '<label style="display:block;margin:3px 0"><input type="radio" name="pl_' + esc(it.id) + '" value="' + idx + '"' +
+          (placementAnswers[it.id] === idx ? " checked" : "") + '> ' + esc(o) + "</label>";
+      }).join("");
+      return '<div class="qitem"><b>' + esc(it.id) + ".</b> " + esc(it.prompt) + opts + "</div>";
+    }).join("");
+    host.querySelectorAll("input[type=radio]").forEach(function (r) {
+      r.addEventListener("change", function () {
+        placementAnswers[r.name.slice(3)] = parseInt(r.value, 10);
+      });
+    });
+    if (state.placement && state.placement.done) {
+      el("placementResult").className = "feedback ok";
+      el("placementResult").textContent = "上次定级：" + state.placement.correct + "/" + state.placement.total +
+        "（" + state.placement.pct + "%）→ 推荐 " + stageByCode(state.placement.stage).name_zh + "（" + state.placement.date + "）";
+    }
+  }
+  function recommendedStage(correct) {
+    if (correct >= 24) return "senior";
+    if (correct >= 20) return "junior";
+    if (correct >= 17) return "bridge";
+    if (correct >= 13) return "primary_high";
+    if (correct >= 8) return "primary_mid";
+    return "primary_low";
+  }
+  function submitPlacement() {
+    var items = DATA.placement.items;
+    var correct = 0;
+    items.forEach(function (it) { if (placementAnswers[it.id] === it.answer) correct += 1; });
+    var total = items.length;
+    var pct = total ? Math.round(correct / total * 1000) / 10 : 0;
+    var stage = recommendedStage(correct);
+    state.stage = stage;
+    state.placement = { done: true, correct: correct, total: total, pct: pct, stage: stage, date: today() };
+    saveState();
+    el("placementResult").className = "feedback ok";
+    el("placementResult").textContent = "定级结果：" + correct + "/" + total + "（" + pct + "%）→ 推荐 " + stageByCode(stage).name_zh +
+      "。已切换当前学段；定级只是起点建议，不是标准化成绩。";
+    renderAll();
+  }
+
+  // ---------- 每日计划 ----------
+  function renderDailyPlan() {
+    var host = el("dailyPlan");
+    if (!host) return;
+    var w = dailyWords();
+    var out = weeklyOutput();
+    var s = summarize();
+    var tasks = [
+      ["复习到期词（先回忆再看答案）", w.due],
+      ["错词回炉（隔天再测）", w.weak],
+      ["听音/听句热身", w.warm],
+      ["学习少量新词（听—读—拼）", w.unseen],
+      ["拼写/听写（新词 + 到期词）", w.dictation]
+    ];
+    var html = '<p class="muted">学段：<b>' + esc(s.stage_name) + "</b> · 建议每天 " + stageByCode(state.stage).daily_minutes +
+      " 分钟 · 已连续 " + s.current_streak + " 天 · 今日到期 " + s.due.length + " 词</p><ol>";
+    tasks.forEach(function (t) {
+      html += "<li><b>" + esc(t[0]) + "：</b>" + (t[1].length ? t[1].map(esc).join("、") : '<span class="muted">暂无</span>') + "</li>";
+    });
+    html += "<li><b>本周输出任务：</b>" + esc(out.type) + " · " + esc(out.title) + " — " + esc(out.prompt) + "</li></ol>";
+    host.innerHTML = html;
+  }
+
+  // ---------- 练习 ----------
+  function practiceQueue() {
+    var w = dailyWords();
+    var q = [];
+    w.due.forEach(function (x) { if (q.indexOf(x) < 0) q.push(x); });
+    w.weak.forEach(function (x) { if (q.indexOf(x) < 0) q.push(x); });
+    w.unseen.forEach(function (x) { if (q.indexOf(x) < 0) q.push(x); });
+    return q;
+  }
+  function pickPracticeItem() {
+    var due = summarize().due;
+    var pool = due.length ? due : practiceQueue();
+    if (!pool.length) pool = allWords().map(function (it) { return it.word; });
+    var word = pool[Math.floor(Math.random() * pool.length)];
+    var it = itemByWord(word) || allWords()[Math.floor(Math.random() * allWords().length)];
+    return it;
+  }
+  function renderPractice() {
+    var host = el("practiceBox");
+    if (!host) return;
+    if (!practiceItem) practiceItem = pickPracticeItem();
+    if (!practiceItem) { host.innerHTML = '<p class="muted">暂无练习数据。</p>'; return; }
+    var it = practiceItem;
+    var mode = currentMode;
+    var spec = it[mode];
+    var html = '<p><span class="pill">' + esc(it.band) + '</span><span class="pill">' + esc(it.word) + '</span><span class="pill">' + esc(MODE_LABELS[mode]) + "</span></p>";
+    html += "<h3>" + esc(spec.prompt) + "</h3>";
+    if (mode === "dictation") {
+      html += '<p class="muted">提示：' + esc(spec.hint) + "（" + spec.letter_count + " 个字母，释义：" + esc(spec.meaning_zh) + "）</p>";
+      html += '<input type="text" id="dictInput" placeholder="输入英文拼写" autocomplete="off" autocapitalize="off" spellcheck="false">';
+      html += '<div class="actions" style="margin-top:8px"><button class="big-btn" id="checkDict">检查拼写</button></div>';
+    } else {
+      html += spec.options.map(function (o, idx) {
+        return '<button type="button" class="opt" data-idx="' + idx + '">' + esc(o) + "</button>";
+      }).join("");
+    }
+    html += '<div class="actions" style="margin-top:8px"><button class="big-btn secondary" id="playAudio">播放读音</button>' +
+      '<button class="big-btn secondary" id="showText">显示文本（降级）</button></div>';
+    html += '<div class="feedback" id="practiceFeedback"></div>';
+    host.innerHTML = html;
+
+    el("playAudio").onclick = function () {
+      if (!speak(spec.speak_text)) el("practiceFeedback").textContent = "本设备暂不支持本地语音，请点击“显示文本（降级）”。";
+    };
+    el("showText").onclick = function () {
+      el("practiceFeedback").className = "feedback";
+      el("practiceFeedback").textContent = "文本降级：" + spec.speak_text;
+    };
+    function finish(ok, chosenEl) {
+      if (practiceAnswered) return;
+      practiceAnswered = true;
+      if (chosenEl) chosenEl.classList.add(ok ? "ok" : "bad");
+      if (mode !== "dictation") {
+        host.querySelectorAll(".opt").forEach(function (b) {
+          if (parseInt(b.getAttribute("data-idx"), 10) === spec.answer) b.classList.add("ok");
+        });
+      }
+      recordPractice(it.word, ok, mode);
+      el("practiceFeedback").className = "feedback " + (ok ? "ok" : "bad");
+      var interval = ok ? (state.cards[it.word].streak >= 3 ? 14 : (state.cards[it.word].streak >= 2 ? 7 : 3)) : 1;
+      el("practiceFeedback").textContent = (ok ? "答对了。" : "答错了，正确答案：" + spec.answer + "。") +
+        " 下次复习：" + addDays(today(), interval) + " 天后（" + interval + " 天间隔）。可点“换一题”继续。";
+      renderSummary(); renderDailyPlan();
+    }
+    if (mode === "dictation") {
+      el("checkDict").onclick = function () {
+        var v = (el("dictInput").value || "").trim().toLowerCase();
+        finish(v === String(spec.answer).toLowerCase(), null);
+      };
+      el("dictInput").addEventListener("keydown", function (ev) { if (ev.key === "Enter") el("checkDict").click(); });
+    } else {
+      host.querySelectorAll(".opt").forEach(function (b) {
+        b.onclick = function () { finish(parseInt(b.getAttribute("data-idx"), 10) === spec.answer, b); };
+      });
+    }
+  }
+
+  // ---------- 摘要与家长摘要 ----------
+  function renderSummary() {
+    var s = summarize();
+    if (el("summaryBox")) {
+      el("summaryBox").innerHTML =
+        '<div class="stat"><b>' + s.touched + '</b><span class="muted">已接触词</span></div>' +
+        '<div class="stat"><b>' + s.mastered + '</b><span class="muted">已掌握（等级 4）</span></div>' +
+        '<div class="stat"><b>' + (s.accuracy_pct == null ? "—" : s.accuracy_pct + "%") + '</b><span class="muted">总正确率（' + s.total_attempts + ' 次）</span></div>' +
+        '<div class="stat"><b>' + s.due.length + '</b><span class="muted">今日到期复习</span></div>' +
+        '<div class="stat"><b>' + s.current_streak + '</b><span class="muted">连续学习天数</span></div>' +
+        '<div class="stat"><b>' + s.weak.length + '</b><span class="muted">需回炉错词</span></div>';
+    }
+    var strengths = [];
+    if (s.total_attempts > 0) strengths.push("已完成 " + s.total_attempts + " 次练习，正确率 " + s.accuracy_pct + "%");
+    if (s.writing_checks > 0) strengths.push("完成 " + s.writing_checks + " 项写作自评检查");
+    if (s.current_streak >= 3) strengths.push("已连续 " + s.current_streak + " 天学习");
+    var focus = [];
+    if (s.weak.length) focus.push("优先回看错词：" + s.weak.slice(0, 5).map(function (w) { return w.word; }).join("、"));
+    if (s.due.length) focus.push("今天先复习 " + s.due.length + " 个到期词");
+    if (el("parentSummary")) {
+      el("parentSummary").innerHTML = '<h3>家长摘要</h3><p><b>' + esc(s.stage_name) + " · 已接触 " + s.touched + " 词 · 已掌握 " + s.mastered + " 词</b></p>" +
+        "<p>亮点：" + esc(strengths.length ? strengths.join("；") : "尚未开始：先做 28 题定级或完成第一次听音练习。") + "</p>" +
+        "<p>今日重点：" + esc(focus.length ? focus.join("；") : "保持每日短时学习，完成本周输出任务。") + "</p>" +
+        '<p class="muted">每天 10–20 分钟即可；先复习到期词，再学少量新词，最后完成一次口头或书面输出。不比较分数，不排名。本摘要仅汇总本机练习记录，不是标准化成绩。</p>';
+    }
+  }
+
+  // ---------- 教师离线班级报告 ----------
+  function computeClassReport(records) {
+    var rows = [];
+    records.forEach(function (r, i) {
+      var st = (r && r.state) ? r.state : r;
+      if (!st || typeof st !== "object" || !st.cards) return;
+      var sid = (r && r.student_id) ? String(r.student_id) : "S" + String(i + 1).padStart(2, "0");
+      var cards = st.cards || {};
+      var a = 0, c = 0, due = 0, mastered = 0;
+      var day = today();
+      Object.keys(cards).forEach(function (w) {
+        var card = cards[w] || {};
+        a += parseInt(card.attempts || 0, 10) || 0;
+        c += parseInt(card.correct || 0, 10) || 0;
+        if (card.due && card.due <= day) due += 1;
+        if (masteryOf(card).level === 4) mastered += 1;
+      });
+      rows.push({ student_id: sid, stage: st.stage || "", stage_name: stageByCode(st.stage || "").name_zh,
+        touched: Object.keys(cards).length, mastered: mastered, attempts: a, correct: c,
+        accuracy_pct: a ? Math.round(c / a * 1000) / 10 : null, due: due });
+    });
+    var active = rows.filter(function (x) { return x.attempts > 0; });
+    var avgAcc = active.length ? Math.round(active.reduce(function (s, x) { return s + x.accuracy_pct; }, 0) / active.length * 10) / 10 : null;
+    var stageDist = {};
+    rows.forEach(function (x) { stageDist[x.stage_name] = (stageDist[x.stage_name] || 0) + 1; });
+    return { schema: "cijie-teacher-class-v183-1.0", date: today(), student_count: rows.length,
+      active_students: active.length, avg_accuracy_pct: avgAcc,
+      total_due: rows.reduce(function (s, x) { return s + x.due; }, 0), stage_distribution: stageDist, rows: rows,
+      boundary: "离线汇总，仅基于导出记录；不是标准化测评，不排名、不用于分班或预测成绩。" };
+  }
+  function renderClassReport(rep) {
+    classReportData = rep;
+    var host = el("classReport");
+    if (!host) return;
+    if (!rep) { host.innerHTML = '<p class="muted">尚未生成班级摘要。</p>'; return; }
+    var html = '<p><b>学生数：</b>' + rep.student_count + " · <b>有练习记录：</b>" + rep.active_students +
+      " · <b>平均正确率：</b>" + (rep.avg_accuracy_pct == null ? "—" : rep.avg_accuracy_pct + "%") +
+      " · <b>到期复习总量：</b>" + rep.total_due + "</p><p class='muted'>" + esc(rep.boundary) + "</p>";
+    html += "<table style='width:100%;border-collapse:collapse;font-size:13px'><tr><th>学生</th><th>学段</th><th>接触</th><th>掌握</th><th>练习</th><th>正确率</th><th>到期</th></tr>";
+    rep.rows.forEach(function (r) {
+      html += "<tr><td>" + esc(r.student_id) + "</td><td>" + esc(r.stage_name) + "</td><td>" + r.touched + "</td><td>" + r.mastered +
+        "</td><td>" + r.attempts + "</td><td>" + (r.accuracy_pct == null ? "—" : r.accuracy_pct + "%") + "</td><td>" + r.due + "</td></tr>";
+    });
+    html += "</table>";
+    host.innerHTML = html;
+  }
+  function buildClassReport() {
+    var raw = (el("classInput").value || "").trim();
+    if (!raw) { alert("请先粘贴或导入学生记录 JSON。"); return; }
+    try {
+      var parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) { alert("最外层需要是 JSON 数组。"); return; }
+      renderClassReport(computeClassReport(parsed));
+    } catch (e) { alert("JSON 解析失败：" + e.message); }
+  }
+  function downloadClassCsv() {
+    if (!classReportData) { alert("请先生成班级摘要。"); return; }
+    var lines = ["student_id,stage_name,touched,mastered,attempts,correct,accuracy_pct,due"];
+    classReportData.rows.forEach(function (r) {
+      lines.push([r.student_id, r.stage_name, r.touched, r.mastered, r.attempts, r.correct, r.accuracy_pct == null ? "" : r.accuracy_pct, r.due].join(","));
+    });
+    var blob = new Blob(["\ufeff" + lines.join("\n")], { type: "text/csv;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "cijie-class-summary-" + today() + ".csv";
+    a.click();
+  }
+
+  // ---------- 学段、路径、评分表与音频 ----------
+  var selectedStage = null;
+  function renderStages() {
+    var host = el("stageCards");
+    if (!host) return;
+    host.innerHTML = "";
+    DATA.stage_paths.forEach(function (s) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "stage-btn" + (s.code === (selectedStage || state.stage) ? " active" : "");
+      btn.innerHTML = "<b>" + esc(s.name_zh) + "</b><span>" + esc(s.grade_bands.join(" / ")) + " · " + esc(s.lexicon_words.toLocaleString()) + " 词 · " + s.weeks + " 周</span>";
+      btn.onclick = function () { selectedStage = s.code; renderStages(); renderStageDetail(s.code); };
+      host.appendChild(btn);
+    });
+    renderStageDetail(selectedStage || state.stage);
+  }
+  function renderStageDetail(code) {
+    var host = el("stageDetail");
+    if (!host) return;
+    var s = stageByCode(code);
+    var cap = null;
+    DATA.capability_map.forEach(function (c) { if (c.stage === code) cap = c; });
+    var html = "<h3>" + esc(s.name_zh) + "（" + esc(s.grade_bands.join(" / ")) + "，" + s.lexicon_words.toLocaleString() + " 词）</h3>" +
+      "<p class='muted'>" + esc(s.placement_rule) + "</p><ul>" + s.can_do.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    if (cap) {
+      var labels = { listening: "听", speaking: "说", reading: "读", writing: "写", vocabulary: "词汇", grammar_pragmatics: "语法语用", learning_strategy: "学习策略" };
+      html += "<div class='grid2'>" + Object.keys(cap.dimensions).map(function (k) {
+        return "<div class='stat'><b style='font-size:14px'>" + esc(labels[k] || k) + "</b><span class='muted'>" + esc(cap.dimensions[k]) + "</span></div>";
+      }).join("") + "</div>";
+    }
+    host.innerHTML = html;
+  }
+  function renderRoutesAndRubric() {
+    if (el("routesBox")) {
+      el("routesBox").innerHTML = "<h3>四条多入口路径</h3>" + DATA.entry_routes.map(function (r) {
+        return "<div class='week'><h3>" + esc(r.name_zh) + " → " + esc(stageByCode(r.entry_stage).name_zh) + "</h3><p class='muted'>" + esc(r.grade_note) + "</p><p>" + esc(r.bridge_plan) + "</p></div>";
+      }).join("");
+    }
+    if (el("rubricBox")) {
+      el("rubricBox").innerHTML = "<h3>语义评分表（AI 预审维度）</h3><ul>" + DATA.semantic_rubric.map(function (r) {
+        return "<li><b>" + esc(r.name_zh) + "</b>（" + esc(r.severity) + "）：" + esc(r.question) + "</li>";
+      }).join("") + "</ul><p class='muted'>评分表用于规则预审与人工复核分工，不能替代真人教师评分。</p>";
+    }
+    if (el("audioBox")) {
+      var am = DATA.audio_manifest_summary;
+      el("audioBox").innerHTML = "<h3>音频生产权属清单</h3><p>规划行数：" + am.rows + "（单词 " + am.word_rows + " + 例句 " + am.sentence_rows +
+        "） · 随包音频文件：" + am.bundled_audio_files + " · 状态：pending_own_recording_or_buyout_license</p><p class='muted'>清单仅为生产与权属计划；稳定音质需按原创录音或合法买断 TTS 推进，并另行记录权利状态。</p>";
+    }
+  }
+
+  function renderAll() {
+    renderDailyPlan(); renderPractice(); renderSummary(); renderStages(); renderRoutesAndRubric();
+    renderPlacementResultOnly();
+  }
+  function renderPlacementResultOnly() {
+    if (state.placement && state.placement.done && el("placementResult") && !el("placementResult").textContent) {
+      el("placementResult").className = "feedback ok";
+      el("placementResult").textContent = "上次定级：" + state.placement.correct + "/" + state.placement.total + " → " + stageByCode(state.placement.stage).name_zh;
+    }
+  }
+
+  el("boundary").textContent = DATA.boundary;
+  renderPlacement();
+  renderAll();
+  renderClassReport(null);
+
+  el("submitPlacement").onclick = submitPlacement;
+  el("resetPlacementAnswers").onclick = function () { placementAnswers = {}; el("placementResult").textContent = ""; renderPlacement(); };
+  el("nextQuestion").onclick = function () { practiceItem = pickPracticeItem(); practiceAnswered = false; renderPractice(); };
+  document.querySelectorAll(".mode-btn").forEach(function (b) {
+    b.onclick = function () {
+      document.querySelectorAll(".mode-btn").forEach(function (x) { x.classList.remove("active"); });
+      b.classList.add("active"); currentMode = b.getAttribute("data-mode"); practiceAnswered = false; renderPractice();
+    };
+  });
+  el("exportState").onclick = function () {
+    var blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "cijie-learning-record-" + today() + ".json";
+    a.click();
+  };
+  el("resetState").onclick = function () {
+    if (!confirm("确定清空本机学习记录？此操作不可恢复。")) return;
+    state = freshState(); saveState(); practiceItem = null; practiceAnswered = false; placementAnswers = {}; renderPlacement(); renderAll();
+  };
+  el("buildClassReport").onclick = buildClassReport;
+  el("downloadClassCsv").onclick = downloadClassCsv;
+  el("classFile").addEventListener("change", function (ev) {
+    var f = ev.target.files && ev.target.files[0];
+    if (!f) return;
+    var reader = new FileReader();
+    reader.onload = function () { el("classInput").value = String(reader.result || ""); };
+    reader.readAsText(f, "utf-8");
+  });
+})();
+</script>
+</body>
+</html>

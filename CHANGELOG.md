@@ -1,5 +1,13 @@
 # 更新日志
 
+## [1.83.0] — 2026-12-28
+
+### 学习引擎 2.0 · 语义质检与人工工作台 · 教师离线班级报告 · 音频权属清单
+- 新增 `src/cijie/learning_loop_v183.py` 并导出顶层 API：六学段 × 7 维度能力图谱、四条多入口路径、28 题原创诊断定级、每日 10–20 分钟计划、1/3/7/14 天间隔复习、5 级透明掌握度、家长摘要与教师离线班级报告；`build_daily_plan` 以 `build_daily_plan_v183` 别名导出，避免覆盖既有复习模块同名函数。
+- 新增单文件离线应用 `dist/cijie-learning-loop-v1.83.html`（无网络、无第三方资源、0 个随包音频，仅调用设备本地 speechSynthesis）；`scripts/build_learning_loop_v183.py` 与 `scripts/audit_learning_loop_v183.py` 审计 20 项通过。
+- 新增 `scripts/semantic_qa_v183.py`：5 维语义评分表、300 卡表面+跨卡预审（标记 0 卡）、60 卡 × 7 条件 = 420 探针回归校准（规则可检出召回 100.0%、干净误报 0.0%、语义错配复制检测 100.0%，真实语义错配规则检出率 0.0% 如实披露）；375 行人工复核工作台全部 `pending_human_review`，AI 仅给处置提示；600 行音频生产权属清单（0 个随包音频）；合成教师班级报告样例（非真实学生数据）。
+- 新增 `docs/LEARNING_LOOP_v1.83.md`、`docs/SEMANTIC_QA_v1.83.md`、`docs/REVIEW_WORKBENCH_v1.83.md`、`docs/AUDIO_MANIFEST_v1.83.md`、`docs/TEACHER_CLASS_REPORT_v1.83.md`、`docs/UPGRADE_NOTES_v1.83.md` 与 `tests/test_v83.py`；全部 AI 辅助与模拟数据 `synthetic=true / human_review=false`，真实学生数据 0、真人教师评分 0，不宣称提分或绝对零法律风险。
+
 ## [1.82.0] — 2026-12-28
 
 ### 全学段成长路径 · 听说训练闭环 · 内容复核队列 · 对抗校准 · 真实试点台账

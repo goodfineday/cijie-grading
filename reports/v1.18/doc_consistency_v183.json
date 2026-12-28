@@ -1,0 +1,232 @@
+{
+  "version": "1.83.0",
+  "ok": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "version_is_1_83_0",
+      "ok": true,
+      "detail": "package version=1.83.0"
+    },
+    {
+      "name": "version_in_pyproject.toml",
+      "ok": true,
+      "detail": "pyproject.toml"
+    },
+    {
+      "name": "version_in_CITATION.cff",
+      "ok": true,
+      "detail": "CITATION.cff"
+    },
+    {
+      "name": "version_in_.zenodo.json",
+      "ok": true,
+      "detail": ".zenodo.json"
+    },
+    {
+      "name": "pyproject_description_v183",
+      "ok": true,
+      "detail": "description has v1.83 feature tokens"
+    },
+    {
+      "name": "pyproject_package_data_templates",
+      "ok": true,
+      "detail": "templates + data"
+    },
+    {
+      "name": "readme_v183_current_block",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "readme_no_overclaims",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/UPGRADE_NOTES_v1.83.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/LEARNING_LOOP_v1.83.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/SEMANTIC_QA_v1.83.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/REVIEW_WORKBENCH_v1.83.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/AUDIO_MANIFEST_v1.83.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/TEACHER_CLASS_REPORT_v1.83.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/PROJECT_HEALTH_v1.83.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/MODEL_CARD.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/DATA_CARD.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/ROADMAP.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/LEXICON.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/GRADE_ALIGNMENT.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/SDK_AND_API.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_CHANGELOG.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_NOTICE",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_CITATION.cff",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "evidence_profile_guardrails",
+      "ok": true,
+      "detail": "level=synthetic_ai_assisted gate=False"
+    },
+    {
+      "name": "top_level_exports_v183",
+      "ok": true,
+      "detail": "v1.83 exports present"
+    },
+    {
+      "name": "legacy_build_daily_plan_preserved",
+      "ok": true,
+      "detail": "review.build_daily_plan preserved"
+    },
+    {
+      "name": "learning_pack_v183",
+      "ok": true,
+      "detail": "stages=6 items=28"
+    },
+    {
+      "name": "learning_app_file_matches_build",
+      "ok": true,
+      "detail": "bytes=343858 sha=ef40640d7f5a"
+    },
+    {
+      "name": "learning_app_build_v183",
+      "ok": true,
+      "detail": "app_bytes=343858"
+    },
+    {
+      "name": "learning_app_audit_v183",
+      "ok": true,
+      "detail": "passed=True checks=20"
+    },
+    {
+      "name": "semantic_precheck_v183",
+      "ok": true,
+      "detail": "cards=300 flagged=0"
+    },
+    {
+      "name": "semantic_calibration_v183",
+      "ok": true,
+      "detail": "probes=420 recall=1.0"
+    },
+    {
+      "name": "review_workbench_v183",
+      "ok": true,
+      "detail": "rows=375"
+    },
+    {
+      "name": "review_workbench_csv",
+      "ok": true,
+      "detail": "rows=375"
+    },
+    {
+      "name": "audio_manifest_v183",
+      "ok": true,
+      "detail": "rows=600"
+    },
+    {
+      "name": "no_bundled_audio_files",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "teacher_class_report_sample_v183",
+      "ok": true,
+      "detail": "students=2"
+    },
+    {
+      "name": "project_health_v183",
+      "ok": true,
+      "detail": "version=1.83.0"
+    },
+    {
+      "name": "notice_src_copy_synced",
+      "ok": true,
+      "detail": "bytes=16117"
+    },
+    {
+      "name": "MODEL_CARD.md_v175_frozen",
+      "ok": true,
+      "detail": "v1.75 frozen block"
+    },
+    {
+      "name": "DATA_CARD.md_v175_frozen",
+      "ok": true,
+      "detail": "v1.75 frozen block"
+    },
+    {
+      "name": "dist_data_1_83_manifest",
+      "ok": true,
+      "detail": "lexicon_version=1.83.0"
+    },
+    {
+      "name": "dist_data_stage_packs_v183",
+      "ok": true,
+      "detail": "version=1.83.0 rows=31100"
+    },
+    {
+      "name": "dist_data_notice_synced",
+      "ok": true,
+      "detail": "bytes=16117"
+    }
+  ]
+}

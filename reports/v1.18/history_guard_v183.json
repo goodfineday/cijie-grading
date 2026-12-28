@@ -1,0 +1,151 @@
+{
+  "version": "1.83.0",
+  "ok": true,
+  "checks": [
+    {
+      "name": "MODEL_CARD.md_v175_block_restored",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v175_block_not_overwritten",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v178_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v179_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v180_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v181_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v182_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v183_current",
+      "ok": true,
+      "detail": "v1.83 block present"
+    },
+    {
+      "name": "MODEL_CARD.md_single_current_marker",
+      "ok": true,
+      "detail": "single v1.83 current marker and no older current marker"
+    },
+    {
+      "name": "DATA_CARD.md_v175_block_restored",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v175_block_not_overwritten",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v178_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v179_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v180_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v181_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v182_history_preserved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v183_current",
+      "ok": true,
+      "detail": "v1.83 block present"
+    },
+    {
+      "name": "DATA_CARD.md_single_current_marker",
+      "ok": true,
+      "detail": "single v1.83 current marker and no older current marker"
+    },
+    {
+      "name": "readme_single_current",
+      "ok": true,
+      "detail": "current_blocks=1"
+    },
+    {
+      "name": "readme_v178_marked_history",
+      "ok": true,
+      "detail": "v1.78 block marked as history"
+    },
+    {
+      "name": "readme_v179_marked_history",
+      "ok": true,
+      "detail": "v1.79 block marked as history"
+    },
+    {
+      "name": "readme_v180_marked_history",
+      "ok": true,
+      "detail": "v1.80 block marked as history"
+    },
+    {
+      "name": "readme_v181_marked_history",
+      "ok": true,
+      "detail": "v1.81 block marked as history"
+    },
+    {
+      "name": "readme_v182_marked_history",
+      "ok": true,
+      "detail": "v1.82 block marked as history"
+    },
+    {
+      "name": "changelog_keeps_old_entries",
+      "ok": true,
+      "detail": "1.78-1.83 entries present"
+    },
+    {
+      "name": "changelog_v183_first",
+      "ok": true,
+      "detail": "1.83 entry is newest"
+    },
+    {
+      "name": "changelog_v182_entry_kept",
+      "ok": true,
+      "detail": "v1.82 changes still recorded"
+    },
+    {
+      "name": "v181_reports_frozen",
+      "ok": true,
+      "detail": "v1.81 build/lint reports unchanged"
+    },
+    {
+      "name": "v182_reports_frozen",
+      "ok": true,
+      "detail": "v1.82 app build/audit reports unchanged"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "version": "1.83.0",
+  "package_version": "1.83.0",
+  "algorithm": {
+    "cgf": "CGF-1.4",
+    "framework": "CiJie-2.2"
+  },
+  "frozen_counts": {
+    "lexicon": 15753,
+    "core": 15753,
+    "usage": 3145,
+    "usage_words": 2852,
+    "senses": 1921,
+    "phrases": 2614,
+    "passages": 91,
+    "topics_rows": 9314,
+    "topics_words": 8848
+  },
+  "learning_loop_v183": {
+    "schemas": {
+      "pack": "cijie-learning-pack-1.0",
+      "app": "cijie-learning-app-v183-1.0",
+      "placement": "cijie-placement-v183-1.0",
+      "daily_plan": "cijie-daily-plan-v183-1.0",
+      "parent_summary": "cijie-parent-summary-v183-1.0",
+      "teacher_class": "cijie-teacher-class-report-v183-1.0"
+    },
+    "stage_count": 6,
+    "lexicon_words_total": 15753,
+    "capability_dimensions": 7,
+    "entry_routes": 4,
+    "placement_items": 28,
+    "review_intervals": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "app_path": "dist/cijie-learning-loop-v1.83.html",
+    "app_bytes": 343858,
+    "app_sha256": "ef40640d7f5acbc5059b11708d50047d6e5f8e69d7904a641d9f0c0910f68bf7",
+    "app_exists": true,
+    "app_audit": {
+      "passed": true,
+      "checks": 20,
+      "issues": []
+    }
+  },
+  "semantic_precheck": {
+    "cards": 300,
+    "flagged_cards": 0,
+    "code_counts": {}
+  },
+  "semantic_calibration": {
+    "synthetic": true,
+    "human_review": false,
+    "sample_size": 60,
+    "total_probes": 420,
+    "rule_detectable_recall": 1.0,
+    "clean_false_positive_rate": 0.0,
+    "semantic_swap_copy_detection_rate": 1.0,
+    "novel_semantic_mismatch_rule_detection": 0.0
+  },
+  "review_workbench": {
+    "rows": 375,
+    "reviewed": 0,
+    "status": "pending_human_review",
+    "ai_precheck_status": "suggested_only_not_human_review",
+    "csv_path": "reports/v1.18/review_workbench_v183.csv"
+  },
+  "audio_manifest": {
+    "rows": 600,
+    "word_rows": 300,
+    "sentence_rows": 300,
+    "bundled_audio_files": 0,
+    "status": "pending_own_recording_or_buyout_license",
+    "audio_files_in_dist": 0
+  },
+  "teacher_class_report_sample": {
+    "synthetic": true,
+    "human_review": false,
+    "real_student_data": false,
+    "student_count": 2
+  },
+  "content_lint": {
+    "passed": true,
+    "blockers": 0,
+    "warnings": 5
+  },
+  "content_review_queue_v182": {
+    "queue_rows": 375,
+    "reviewed": 0,
+    "status": "awaiting_human_review"
+  },
+  "real_pilot": {
+    "status": "awaiting_human_data",
+    "rows": 0,
+    "template_path": "reports/v1.18/pilot_data_template_v182.csv"
+  },
+  "known_gaps": {
+    "real_student_data": 0,
+    "real_teacher_ratings": 0,
+    "review_queue_rows_pending": 375,
+    "reviewed": 0,
+    "original_audio_files": 0,
+    "legal_registration_done": false,
+    "calibrated": false,
+    "novel_semantic_mismatch_rule_detection": 0.0
+  },
+  "evidence_profile": {
+    "evidence_level": "synthetic_ai_assisted",
+    "evidence_label_zh": "AI 辅助原创 + 规则校验 + AI 模拟审校",
+    "human_reviewed": false,
+    "real_student_data": false,
+    "calibrated": false,
+    "calibration_gate_eligible": false,
+    "allowed_claims": [
+      "内容结构与规则审计可复现",
+      "覆盖度与缺口队列可用于内部内容建设",
+      "可作为教学材料的候选稿与打印讲义"
+    ],
+    "forbidden_claims": [
+      "官方课标或教材配套",
+      "真人教师审校通过",
+      "真实学生验证有效",
+      "精准测评或提分保证",
+      "绝对零法律风险"
+    ],
+    "next_required_evidence": [
+      "真人教师分层抽检与双评（100% 可追溯记录）",
+      "伦理/学校审批、监护人同意、学生 assent 与 DPIA",
+      "合规匿名真实试点与 ≥300 人校准（2PL 正式样本建议 500+）",
+      "真人律师对 AI 辅助作者身份与第三方 IPA 字段的书面意见"
+    ],
+    "note": "synthetic=true / human_review=false；本画像不构成法律意见或真实效度证据。"
+  }
+}

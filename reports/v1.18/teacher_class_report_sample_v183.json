@@ -1,0 +1,62 @@
+{
+  "schema": "cijie-teacher-class-report-v183-1.0",
+  "version": "1.83.0",
+  "date": "2026-12-28",
+  "student_count": 2,
+  "active_count": 2,
+  "avg_attempts": 4.5,
+  "avg_accuracy_pct": 65.0,
+  "avg_mastered": 0.0,
+  "stage_distribution": {
+    "primary_mid": 2
+  },
+  "mastery_totals": {
+    "0": 0,
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 0
+  },
+  "top_weak_words": [
+    {
+      "word": "bread",
+      "students": 1
+    },
+    {
+      "word": "water",
+      "students": 1
+    }
+  ],
+  "students": [
+    {
+      "student_id": "SYN-S01",
+      "stage": "primary_mid",
+      "stage_name": "小学中年级",
+      "total_attempts": 5,
+      "accuracy_pct": 80.0,
+      "mastered": 0,
+      "touched": 3,
+      "active_days": 1
+    },
+    {
+      "student_id": "SYN-S02",
+      "stage": "primary_mid",
+      "stage_name": "小学中年级",
+      "total_attempts": 4,
+      "accuracy_pct": 50.0,
+      "mastered": 0,
+      "touched": 3,
+      "active_days": 1
+    }
+  ],
+  "teaching_suggestions": [
+    "班级平均正确率偏低：下周减少新词量，增加到期复习与听音热身。",
+    "班级高频错词：bread、water；建议课前 3 分钟听写热身。"
+  ],
+  "not_standardized_assessment": true,
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "本报告仅汇总匿名本机练习记录，不是标准化测评、不排名、不预测考试成绩；不替代教师现场观察。",
+  "sample_note": "样例仅用于验证教师离线班级报告汇总逻辑，不是真实学生数据，不得用于真实教学判断。"
+}

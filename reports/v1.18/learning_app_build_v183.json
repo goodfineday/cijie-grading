@@ -1,0 +1,36 @@
+{
+  "version": "1.83.0",
+  "kind": "learning_app_build_v183",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "calibrated": false,
+  "html_path": "dist/cijie-learning-loop-v1.83.html",
+  "html_bytes": 343858,
+  "html_sha256": "ef40640d7f5acbc5059b11708d50047d6e5f8e69d7904a641d9f0c0910f68bf7",
+  "schema": "cijie-learning-pack-1.0",
+  "app_schema": "cijie-learning-app-v183-1.0",
+  "stage_count": 6,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior"
+  ],
+  "lexicon_words_total": 15753,
+  "capability_dimensions": 7,
+  "entry_routes": 4,
+  "placement_items": 28,
+  "review_intervals": [
+    1,
+    3,
+    7,
+    14
+  ],
+  "audio_manifest_rows": 600,
+  "bundled_audio_files": 0,
+  "semantic_rubric_dimensions": 5,
+  "boundary": "本页为项目原创学习工具（synthetic=true / human_review=false）：定级与练习仅作学习建议，不是标准化测评、不排名、不预测考试成绩；真实学生数据 0、真人教师评分 0；不随包分发音频，朗读仅调用设备本地语音；学段能力图谱不是官方课标或教材目录；不宣称提分。"
+}

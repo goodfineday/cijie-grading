@@ -1,0 +1,112 @@
+{
+  "version": "1.83.0",
+  "kind": "learning_app_audit_v183",
+  "synthetic": true,
+  "human_review": false,
+  "passed": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "pack_version",
+      "ok": true,
+      "detail": "version=1.83.0 schema=cijie-learning-pack-1.0"
+    },
+    {
+      "name": "app_schema",
+      "ok": true,
+      "detail": "cijie-learning-app-v183-1.0"
+    },
+    {
+      "name": "stage_count_6",
+      "ok": true,
+      "detail": "n=6"
+    },
+    {
+      "name": "stage_lexicon_sum_15753",
+      "ok": true,
+      "detail": "15753"
+    },
+    {
+      "name": "capability_map_6x7",
+      "ok": true,
+      "detail": "stages=6 dims=[7, 7, 7, 7, 7, 7]"
+    },
+    {
+      "name": "entry_routes_4",
+      "ok": true,
+      "detail": "n=4"
+    },
+    {
+      "name": "placement_28",
+      "ok": true,
+      "detail": "items=28"
+    },
+    {
+      "name": "placement_items_self_consistent",
+      "ok": true,
+      "detail": "ok=28/28"
+    },
+    {
+      "name": "placement_bands_4_each",
+      "ok": true,
+      "detail": "G1-G7 x4"
+    },
+    {
+      "name": "review_policy",
+      "ok": true,
+      "detail": "1/3/7/14 and 5 mastery levels"
+    },
+    {
+      "name": "audio_manifest_600",
+      "ok": true,
+      "detail": "{'rows': 600, 'word_rows': 300, 'sentence_rows': 300, 'bundled_audio_files': 0}"
+    },
+    {
+      "name": "semantic_rubric_5",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "boundary_flags",
+      "ok": true,
+      "detail": "synthetic / not official"
+    },
+    {
+      "name": "html_hash_matches_build",
+      "ok": true,
+      "detail": "bytes=343858"
+    },
+    {
+      "name": "offline_clean",
+      "ok": true,
+      "detail": "no external script/style/resource URLs"
+    },
+    {
+      "name": "no_forbidden_claims",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "app_feature_markers",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "no_unreplaced_placeholders",
+      "ok": true,
+      "detail": "placeholders replaced"
+    },
+    {
+      "name": "inline_script_found",
+      "ok": true,
+      "detail": "chars=25146"
+    },
+    {
+      "name": "javascript_syntax_node_check",
+      "ok": true,
+      "detail": "ok"
+    }
+  ],
+  "html_bytes": 343858,
+  "html_sha256": "ef40640d7f5acbc5059b11708d50047d6e5f8e69d7904a641d9f0c0910f68bf7"
+}
