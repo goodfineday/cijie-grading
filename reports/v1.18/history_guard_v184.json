@@ -1,0 +1,186 @@
+{
+  "version": "1.84.0",
+  "ok": true,
+  "checks": [
+    {
+      "name": "MODEL_CARD.md_v175_block_restored",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v175_block_not_overwritten",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "MODEL_CARD.md_v1.78_marked_history",
+      "ok": true,
+      "detail": "v1.78 history marker"
+    },
+    {
+      "name": "MODEL_CARD.md_v1.79_marked_history",
+      "ok": true,
+      "detail": "v1.79 history marker"
+    },
+    {
+      "name": "MODEL_CARD.md_v1.80_marked_history",
+      "ok": true,
+      "detail": "v1.80 history marker"
+    },
+    {
+      "name": "MODEL_CARD.md_v1.81_marked_history",
+      "ok": true,
+      "detail": "v1.81 history marker"
+    },
+    {
+      "name": "MODEL_CARD.md_v1.82_marked_history",
+      "ok": true,
+      "detail": "v1.82 history marker"
+    },
+    {
+      "name": "MODEL_CARD.md_v1.83_marked_history",
+      "ok": true,
+      "detail": "v1.83 history marker"
+    },
+    {
+      "name": "MODEL_CARD.md_v183_history_preserved",
+      "ok": true,
+      "detail": "v1.83 history block missing anchors"
+    },
+    {
+      "name": "MODEL_CARD.md_v184_current",
+      "ok": true,
+      "detail": "v1.84 block present"
+    },
+    {
+      "name": "MODEL_CARD.md_single_current_marker",
+      "ok": true,
+      "detail": "single v1.84 current marker and no older current marker"
+    },
+    {
+      "name": "DATA_CARD.md_v175_block_restored",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v175_block_not_overwritten",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "DATA_CARD.md_v1.78_marked_history",
+      "ok": true,
+      "detail": "v1.78 history marker"
+    },
+    {
+      "name": "DATA_CARD.md_v1.79_marked_history",
+      "ok": true,
+      "detail": "v1.79 history marker"
+    },
+    {
+      "name": "DATA_CARD.md_v1.80_marked_history",
+      "ok": true,
+      "detail": "v1.80 history marker"
+    },
+    {
+      "name": "DATA_CARD.md_v1.81_marked_history",
+      "ok": true,
+      "detail": "v1.81 history marker"
+    },
+    {
+      "name": "DATA_CARD.md_v1.82_marked_history",
+      "ok": true,
+      "detail": "v1.82 history marker"
+    },
+    {
+      "name": "DATA_CARD.md_v1.83_marked_history",
+      "ok": true,
+      "detail": "v1.83 history marker"
+    },
+    {
+      "name": "DATA_CARD.md_v183_history_preserved",
+      "ok": true,
+      "detail": "v1.83 history block missing anchors"
+    },
+    {
+      "name": "DATA_CARD.md_v184_current",
+      "ok": true,
+      "detail": "v1.84 block present"
+    },
+    {
+      "name": "DATA_CARD.md_single_current_marker",
+      "ok": true,
+      "detail": "single v1.84 current marker and no older current marker"
+    },
+    {
+      "name": "readme_single_current",
+      "ok": true,
+      "detail": "current_blocks=1"
+    },
+    {
+      "name": "readme_v183_marked_history",
+      "ok": true,
+      "detail": "v1.83 block marked as history"
+    },
+    {
+      "name": "readme_v178_marked_history",
+      "ok": true,
+      "detail": "v1.78 block marked as history"
+    },
+    {
+      "name": "readme_v179_marked_history",
+      "ok": true,
+      "detail": "v1.79 block marked as history"
+    },
+    {
+      "name": "readme_v180_marked_history",
+      "ok": true,
+      "detail": "v1.80 block marked as history"
+    },
+    {
+      "name": "readme_v181_marked_history",
+      "ok": true,
+      "detail": "v1.81 block marked as history"
+    },
+    {
+      "name": "readme_v182_marked_history",
+      "ok": true,
+      "detail": "v1.82 block marked as history"
+    },
+    {
+      "name": "changelog_keeps_old_entries",
+      "ok": true,
+      "detail": "1.78-1.84 entries present"
+    },
+    {
+      "name": "changelog_v184_first",
+      "ok": true,
+      "detail": "1.84 entry is newest"
+    },
+    {
+      "name": "changelog_v183_entry_kept",
+      "ok": true,
+      "detail": "v1.83 changes still recorded"
+    },
+    {
+      "name": "v183_app_and_reports_frozen",
+      "ok": true,
+      "detail": "v1.83 app build/audit unchanged"
+    },
+    {
+      "name": "v181_reports_frozen",
+      "ok": true,
+      "detail": "v1.81 build/lint reports unchanged"
+    },
+    {
+      "name": "v182_reports_frozen",
+      "ok": true,
+      "detail": "v1.82 app build/audit reports unchanged"
+    },
+    {
+      "name": "v182_review_queue_frozen",
+      "ok": true,
+      "detail": "375 pending rows unchanged"
+    }
+  ]
+}

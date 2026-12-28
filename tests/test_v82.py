@@ -19,10 +19,10 @@ def _json(rel: str) -> dict:
 
 class TestV182Engine(unittest.TestCase):
     def test_version_metadata_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.83.0")
+        self.assertEqual(cijie.__version__, "1.84.0")
         self.assertEqual((cijie.__algorithm_version__, cijie.__framework_version__), ("CGF-1.4", "CiJie-2.2"))
-        for rel, needle in (("pyproject.toml", 'version = "1.83.0"'), ("CITATION.cff", "version: 1.83.0"),
-                            (".zenodo.json", '"version": "1.83.0"')):
+        for rel, needle in (("pyproject.toml", 'version = "1.84.0"'), ("CITATION.cff", "version: 1.84.0"),
+                            (".zenodo.json", '"version": "1.84.0"')):
             self.assertIn(needle, (ROOT / rel).read_text(encoding="utf-8"), rel)
         self.assertTrue((ROOT / "src" / "cijie" / "templates" / "stage_paths_v182.html").exists())
         for name in ("STAGE_PACK_SCHEMA", "STAGE_APP_SCHEMA", "STAGE_PROGRESS_SCHEMA", "STAGE_PATHS", "PHONICS_SUPPORT",
@@ -58,7 +58,7 @@ class TestV182Engine(unittest.TestCase):
                          ["primary_low", "primary_mid", "primary_high", "bridge", "junior", "junior", "senior"])
         plan = cijie.build_stage_plan("primary_low")
         self.assertEqual(plan["schema"], "cijie-stage-plan-1.0")
-        self.assertEqual(plan["version"], "1.83.0")
+        self.assertEqual(plan["version"], "1.84.0")
         self.assertEqual((plan["weeks"], plan["weekly_days"]), (12, 5))
         self.assertEqual(len(plan["weeks_detail"]), 12)
         self.assertEqual([w["week"] for w in plan["weeks_detail"]], list(range(1, 13)))
@@ -206,18 +206,18 @@ class TestV182Artifacts(unittest.TestCase):
         self.assertTrue(hg["ok"])
         self.assertEqual(len(hg["checks"]), 25)
         self.assertTrue((ROOT / "scripts" / "rebuild_v182.py").exists())
-        dist = ROOT / "dist_data" / "cijie-1.83.0"
-        m = _json("dist_data/cijie-1.83.0/manifest.json")
-        self.assertEqual((m["lexicon_version"], m["algorithm_version"]), ("1.83.0", "CGF-1.4"))
+        dist = ROOT / "dist_data" / "cijie-1.84.0"
+        m = _json("dist_data/cijie-1.84.0/manifest.json")
+        self.assertEqual((m["lexicon_version"], m["algorithm_version"]), ("1.84.0", "CGF-1.4"))
         self.assertEqual((m["counts"]["lexicon"], m["counts"]["core_content"], m["counts"]["usage_notes"], m["counts"]["senses_phrases"]), (15753, 15753, 3145, 4535))
-        spm = _json("dist_data/cijie-1.83.0/stage_packs/manifest.json")
+        spm = _json("dist_data/cijie-1.84.0/stage_packs/manifest.json")
         self.assertEqual((spm["version"], spm["totals"]["presets"], spm["totals"]["rows"], spm["totals"]["with_sense"], spm["totals"]["with_phrase"], spm["totals"]["with_usage"]),
-                         ("1.83.0", 11, 31100, 11082, 12794, 23128))
+                         ("1.84.0", 11, 31100, 11082, 12794, 23128))
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, (ROOT / "src/cijie/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         self.assertEqual(nr, (dist / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        for tok in ("当前发行版：v1.83.0", "dist_data/cijie-1.83.0", "学习端 v1.83 产物", "0 个随包音频",
+        for tok in ("当前发行版：v1.84.0", "dist_data/cijie-1.84.0", "学习端 v1.83 产物", "0 个随包音频",
                     "synthetic=true / human_review=false", "420 探针", "共 375 行", "314,321", "0 个随包音频"):
             self.assertIn(tok, nt)
 

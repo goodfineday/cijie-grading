@@ -1,6 +1,8 @@
 # 词阶 CiJie SDK 与本地 API（v1.75）
 
-> **v1.83 更新（2026-12-28）**：版本 `1.83.0`；顶层新增学习闭环 API：`build_placement_test` / `score_placement` / `new_learning_state` / `record_practice` / `due_cards` / `summarize_learning_state` / `build_daily_plan_v183` / `build_parent_summary` / `build_teacher_class_report` / `precheck_pack_semantic` / `build_semantic_regression_v183` / `build_review_workbench_rows` / `build_audio_manifest` / `build_learning_pack_v183`；离线应用 schema `cijie-learning-app-v183-1.0`；`build_daily_plan` 以 `build_daily_plan_v183` 别名导出以避免覆盖既有复习 API。
+> **v1.84 更新（2026-12-28）**：版本 `1.84.0`；顶层新增学段课程 API：`build_course_packs_v184` / `build_stage_course_pack_v184` / `build_learning_pack_v184` / `build_placement_test_v184` / `score_placement_v184` / `new_learning_state_v184` / `record_practice_v184` / `due_cards_v184` / `summarize_learning_state_v184` / `build_daily_plan_v184` / `build_parent_summary_v184` / `build_teacher_class_report_v184` / `precheck_course_semantics_v184` / `build_audio_manifest_v184`；离线应用 schema `cijie-learning-app-v184-1.0`，课程包 schema `cijie-stage-course-v184-1.0`，定级 schema `cijie-placement-v184-1.0`。
+
+> **v1.83 历史更新（2026-12-28）**：版本 `1.83.0`；顶层新增学习闭环 API：`build_placement_test` / `score_placement` / `new_learning_state` / `record_practice` / `due_cards` / `summarize_learning_state` / `build_daily_plan_v183` / `build_parent_summary` / `build_teacher_class_report` / `precheck_pack_semantic` / `build_semantic_regression_v183` / `build_review_workbench_rows` / `build_audio_manifest` / `build_learning_pack_v183`；离线应用 schema `cijie-learning-app-v183-1.0`；`build_daily_plan` 以 `build_daily_plan_v183` 别名导出以避免覆盖既有复习 API。
 
 > **v1.82 更新（2026-12-28）**：版本 `1.82.0`；顶层新增学段路径与听说训练 API：`STAGE_PATHS` / `PHONICS_SUPPORT` / `WRITING_PROGRESSION` / `stage_path` / `stage_paths` / `placement_to_stage` / `build_stage_plan` / `build_listening_lab` / `summarize_stage_progress` / `build_stage_pack_v182`；离线应用阶段进度 schema `cijie-stage-progress-1.0`。
 >

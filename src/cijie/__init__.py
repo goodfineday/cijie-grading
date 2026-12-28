@@ -27,7 +27,7 @@ v1.82 从“6 周旗舰课程”升级为“全学段成长路径 + 听说读写
 v1.83 面向“证据驱动的学习闭环”：新增六学段能力图谱与四条多入口路径（零起点/小学三年级/初中七年级/高中）；新增 28 题原创诊断定级、每日学习计划、1/3/7/14 天间隔复习、透明掌握度、家长摘要与教师离线班级报告；新增语义评分表、表面+跨卡语义预审、420 探针回归校准、375 行人工复核工作台与 600 行音频生产权属清单；交付单文件离线应用 dist/cijie-learning-loop-v1.83.html。全部仍为原创或 AI 辅助原创（synthetic=true / human_review=false），真实教师评分 0、真实学生数据 0、随包音频 0，不宣称提分或绝对零法律风险。
 """
 
-__version__ = "1.83.0"
+__version__ = "1.84.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -184,6 +184,46 @@ from .learning_loop_v183 import (  # noqa: E402
     score_placement,
     summarize_learning_state,
 )
+
+from .learning_loop_v184 import (  # noqa: E402
+    APP_SCHEMA_V184,
+    AUDIO_MANIFEST_SCHEMA_V184,
+    COURSE_PACK_SCHEMA_V184,
+    COURSE_SCHEMA_V184,
+    DAILY_PLAN_SCHEMA_V184,
+    LANGUAGE_FOCUS_V184,
+    LEARNER_SCHEMA_V184,
+    PACK_SCHEMA_V184,
+    PARENT_SUMMARY_SCHEMA_V184,
+    PLACEMENT_ITEMS_PER_BAND_V184,
+    PLACEMENT_RESULT_SCHEMA_V184,
+    PLACEMENT_SCHEMA_V184,
+    PLACEMENT_THRESHOLDS_V184,
+    REVIEW_INTERVALS_V184,
+    SEMANTIC_PRECHECK_SCHEMA_V184,
+    STAGE_BANDS_V184,
+    STAGE_ORDER_V184,
+    STAGE_WORDS_V184,
+    TEACHER_CLASS_SCHEMA_V184,
+    WEEK_WORDS_V184,
+    WEEKS_V184,
+    build_audio_manifest_v184,
+    build_course_packs_v184,
+    build_daily_plan_v184,
+    build_learning_pack_v184,
+    build_parent_summary_v184,
+    build_placement_test_v184,
+    build_stage_course_pack_v184,
+    build_teacher_class_report_v184,
+    due_cards_v184,
+    new_learning_state_v184,
+    precheck_course_semantics_v184,
+    record_practice_v184,
+    render_teacher_class_report_markdown_v184,
+    score_placement_v184,
+    summarize_learning_state_v184,
+)
+
 from .review import (
     DIAGNOSIS_SCHEMA,
     PLAN_SCHEMA,
@@ -426,6 +466,42 @@ __all__ = [
     "render_teacher_class_report_markdown",
     "score_placement",
     "summarize_learning_state",
+    "APP_SCHEMA_V184",
+    "AUDIO_MANIFEST_SCHEMA_V184",
+    "COURSE_PACK_SCHEMA_V184",
+    "COURSE_SCHEMA_V184",
+    "DAILY_PLAN_SCHEMA_V184",
+    "LANGUAGE_FOCUS_V184",
+    "LEARNER_SCHEMA_V184",
+    "PACK_SCHEMA_V184",
+    "PARENT_SUMMARY_SCHEMA_V184",
+    "PLACEMENT_ITEMS_PER_BAND_V184",
+    "PLACEMENT_RESULT_SCHEMA_V184",
+    "PLACEMENT_SCHEMA_V184",
+    "PLACEMENT_THRESHOLDS_V184",
+    "REVIEW_INTERVALS_V184",
+    "SEMANTIC_PRECHECK_SCHEMA_V184",
+    "STAGE_BANDS_V184",
+    "STAGE_ORDER_V184",
+    "STAGE_WORDS_V184",
+    "TEACHER_CLASS_SCHEMA_V184",
+    "WEEK_WORDS_V184",
+    "WEEKS_V184",
+    "build_audio_manifest_v184",
+    "build_course_packs_v184",
+    "build_daily_plan_v184",
+    "build_learning_pack_v184",
+    "build_parent_summary_v184",
+    "build_placement_test_v184",
+    "build_stage_course_pack_v184",
+    "build_teacher_class_report_v184",
+    "due_cards_v184",
+    "new_learning_state_v184",
+    "precheck_course_semantics_v184",
+    "record_practice_v184",
+    "render_teacher_class_report_markdown_v184",
+    "score_placement_v184",
+    "summarize_learning_state_v184",
 ]
 
 

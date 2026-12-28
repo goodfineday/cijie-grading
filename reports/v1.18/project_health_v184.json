@@ -1,0 +1,203 @@
+{
+  "version": "1.84.0",
+  "package_version": "1.84.0",
+  "algorithm": {
+    "cgf": "CGF-1.4",
+    "framework": "CiJie-2.2"
+  },
+  "frozen_counts": {
+    "lexicon": 15753,
+    "core": 15753,
+    "usage": 3145,
+    "usage_words": 2852,
+    "senses": 1921,
+    "phrases": 2614,
+    "passages": 91,
+    "topics_rows": 9314,
+    "topics_words": 8848
+  },
+  "learning_loop_v184": {
+    "schemas": {
+      "pack": "cijie-learning-pack-v184-1.0",
+      "app": "cijie-learning-app-v184-1.0",
+      "course": "cijie-stage-course-v184-1.0",
+      "course_pack": "cijie-stage-course-pack-v184-1.0",
+      "placement": "cijie-placement-v184-1.0",
+      "daily_plan": "cijie-daily-plan-v184-1.0",
+      "parent_summary": "cijie-parent-summary-v184-1.0",
+      "teacher_class": "cijie-teacher-class-report-v184-1.0"
+    },
+    "stage_count": 6,
+    "course_words_total": 1800,
+    "words_per_stage": 300,
+    "weeks_per_stage": 12,
+    "total_reading_weeks": 72,
+    "stage_word_counts": {
+      "primary_low": 300,
+      "primary_mid": 300,
+      "primary_high": 300,
+      "bridge": 300,
+      "junior": 300,
+      "senior": 300
+    },
+    "stage_depth_coverage": {
+      "primary_low": {
+        "with_senses": 174,
+        "with_phrases": 136,
+        "with_usage": 300,
+        "with_depth": 300,
+        "words": 300
+      },
+      "primary_mid": {
+        "with_senses": 214,
+        "with_phrases": 98,
+        "with_usage": 300,
+        "with_depth": 300,
+        "words": 300
+      },
+      "primary_high": {
+        "with_senses": 256,
+        "with_phrases": 121,
+        "with_usage": 300,
+        "with_depth": 300,
+        "words": 300
+      },
+      "bridge": {
+        "with_senses": 102,
+        "with_phrases": 47,
+        "with_usage": 300,
+        "with_depth": 300,
+        "words": 300
+      },
+      "junior": {
+        "with_senses": 160,
+        "with_phrases": 70,
+        "with_usage": 300,
+        "with_depth": 300,
+        "words": 300
+      },
+      "senior": {
+        "with_senses": 15,
+        "with_phrases": 19,
+        "with_usage": 90,
+        "with_depth": 94,
+        "words": 300
+      }
+    },
+    "lexicon_words_total": 15753,
+    "capability_dimensions": 7,
+    "entry_routes": 4,
+    "placement_items": 42,
+    "review_intervals": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "app_path": "dist/cijie-learning-loop-v1.84.html",
+    "app_bytes": 1475768,
+    "app_sha256": "145e4db3028aee63ff8ae19a7925181ca4d905dd143b8bd1f8af7145cd9cff97",
+    "app_exists": true,
+    "app_audit": {
+      "passed": true,
+      "checks": 31,
+      "issues": []
+    }
+  },
+  "semantic_precheck": {
+    "cards": 1800,
+    "flagged_cards": 0,
+    "code_counts": {}
+  },
+  "semantic_calibration": {
+    "synthetic": true,
+    "human_review": false,
+    "sample_size": 60,
+    "total_probes": 420,
+    "rule_detectable_recall": 1.0,
+    "clean_false_positive_rate": 0.0,
+    "semantic_swap_copy_detection_rate": 1.0,
+    "novel_semantic_mismatch_rule_detection": 0.0
+  },
+  "review_workbench": {
+    "rows": 375,
+    "reviewed": 0,
+    "status": "pending_human_review",
+    "ai_precheck_status": "suggested_only_not_human_review",
+    "csv_path": "reports/v1.18/review_workbench_v184.csv",
+    "course_cards_prechecked": 1800,
+    "course_cards_flagged": 0
+  },
+  "audio_manifest": {
+    "rows": 3600,
+    "word_rows": 1800,
+    "sentence_rows": 1800,
+    "bundled_audio_files": 0,
+    "status": "pending_own_recording_or_buyout_license",
+    "audio_files_in_dist": 0
+  },
+  "teacher_class_report_sample": {
+    "synthetic": true,
+    "human_review": false,
+    "real_student_data": false,
+    "student_count": 2
+  },
+  "content_lint": {
+    "passed": true,
+    "blockers": 0,
+    "warnings": 5
+  },
+  "content_review_queue_v182": {
+    "queue_rows": 375,
+    "reviewed": 0,
+    "status": "awaiting_human_review"
+  },
+  "real_pilot": {
+    "status": "awaiting_human_data",
+    "rows": 0,
+    "template_path": "reports/v1.18/pilot_data_template_v182.csv"
+  },
+  "known_gaps": {
+    "real_student_data": 0,
+    "real_teacher_ratings": 0,
+    "review_queue_rows_pending": 375,
+    "reviewed": 0,
+    "original_audio_files": 0,
+    "legal_registration_done": false,
+    "calibrated": false,
+    "novel_semantic_mismatch_rule_detection": 0.0,
+    "senior_course_depth_300": false,
+    "senior_with_depth": 94,
+    "senior_with_usage": 90,
+    "senior_with_senses": 15,
+    "senior_with_phrases": 19,
+    "senior_depth_gap_note": "G7（高中词库 5,487 词）全库仅 137 条用法、197 条义项/短语；v1.84 选词已优先深度词，但高中课程包仍有 206 词缺综合深度，需 v1.85 内容深度补齐。"
+  },
+  "evidence_profile": {
+    "evidence_level": "synthetic_ai_assisted",
+    "evidence_label_zh": "AI 辅助原创 + 规则校验 + AI 模拟审校",
+    "human_reviewed": false,
+    "real_student_data": false,
+    "calibrated": false,
+    "calibration_gate_eligible": false,
+    "allowed_claims": [
+      "内容结构与规则审计可复现",
+      "覆盖度与缺口队列可用于内部内容建设",
+      "可作为教学材料的候选稿与打印讲义"
+    ],
+    "forbidden_claims": [
+      "官方课标或教材配套",
+      "真人教师审校通过",
+      "真实学生验证有效",
+      "精准测评或提分保证",
+      "绝对零法律风险"
+    ],
+    "next_required_evidence": [
+      "真人教师分层抽检与双评（100% 可追溯记录）",
+      "伦理/学校审批、监护人同意、学生 assent 与 DPIA",
+      "合规匿名真实试点与 ≥300 人校准（2PL 正式样本建议 500+）",
+      "真人律师对 AI 辅助作者身份与第三方 IPA 字段的书面意见"
+    ],
+    "note": "synthetic=true / human_review=false；本画像不构成法律意见或真实效度证据。"
+  }
+}

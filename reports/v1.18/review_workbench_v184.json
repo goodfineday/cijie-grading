@@ -1,0 +1,22 @@
+{
+  "version": "1.84.0",
+  "kind": "review_workbench_v184",
+  "schema": "cijie-review-workbench-v184-1.0",
+  "synthetic": true,
+  "human_review": false,
+  "rows": 375,
+  "reviewed": 0,
+  "status": "pending_human_review",
+  "ai_precheck_status": "suggested_only_not_human_review",
+  "course_cards_prechecked": 1800,
+  "course_cards_flagged": 0,
+  "csv_path": "reports/v1.18/review_workbench_v184.csv",
+  "by_category": {
+    "duplicate_example": 80,
+    "duplicate_translation": 89,
+    "sensitive_context": 126,
+    "phrase_inflection_unverified": 59,
+    "zh_ascii": 21
+  },
+  "boundary": "AI 只给处置建议与提示，不替代真人教师/编辑裁决；全部行保持 pending_human_review，未伪造任何复核结果。课程卡规则预审 0 标记不等于通过人工语义复核。"
+}

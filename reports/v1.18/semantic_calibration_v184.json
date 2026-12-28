@@ -1,0 +1,73 @@
+{
+  "schema": "cijie-semantic-calibration-v184-1.0",
+  "version": "1.84.0",
+  "sample_size": 60,
+  "total_probes": 420,
+  "per_condition": {
+    "clean": {
+      "n": 60,
+      "flagged": 0,
+      "codes": {},
+      "detection_rate": 0.0,
+      "false_positive_rate": 0.0
+    },
+    "missing_target": {
+      "n": 60,
+      "flagged": 60,
+      "codes": {
+        "missing_target": 60,
+        "duplicate_example_cross_card": 60
+      },
+      "detection_rate": 1.0
+    },
+    "placeholder": {
+      "n": 60,
+      "flagged": 60,
+      "codes": {
+        "placeholder": 60
+      },
+      "detection_rate": 1.0
+    },
+    "en_cjk": {
+      "n": 60,
+      "flagged": 60,
+      "codes": {
+        "en_cjk": 60
+      },
+      "detection_rate": 1.0
+    },
+    "en_overlong": {
+      "n": 60,
+      "flagged": 60,
+      "codes": {
+        "en_overlong": 60
+      },
+      "detection_rate": 1.0
+    },
+    "zh_missing": {
+      "n": 60,
+      "flagged": 60,
+      "codes": {
+        "zh_missing": 60
+      },
+      "detection_rate": 1.0
+    },
+    "semantic_swap": {
+      "n": 60,
+      "flagged": 60,
+      "codes": {
+        "duplicate_translation_cross_card": 60
+      },
+      "detection_rate": 1.0
+    }
+  },
+  "rule_detectable_recall": 1.0,
+  "clean_false_positive_rate": 0.0,
+  "semantic_swap_copy_detection_rate": 1.0,
+  "novel_semantic_mismatch_rule_detection": 0.0,
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "420 探针全部为 AI 合成变体，不是真人评分；semantic_swap 只检测“整句复制另一张卡的译文”造成的跨卡重复，新造的近义错配/翻译腔规则仍无法可靠发现，必须由人工按 SEMANTIC_RUBRIC 评审。",
+  "source": "six_stage_course_cards_1800"
+}
