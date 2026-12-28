@@ -1,0 +1,345 @@
+{
+  "kind": "learning_app_audit_v185",
+  "version": "1.85.0",
+  "total": 66,
+  "passed": 66,
+  "failed": 0,
+  "all_passed": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "01 version",
+      "ok": true,
+      "detail": "1.85.0"
+    },
+    {
+      "name": "02 html exists",
+      "ok": true,
+      "detail": "2726763"
+    },
+    {
+      "name": "03 html sha matches",
+      "ok": true,
+      "detail": "00f10ae3e70629416dd448ef63d70a9995278d907807a335487a514f301e120f"
+    },
+    {
+      "name": "04 placeholder replaced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "05 schema",
+      "ok": true,
+      "detail": "('cijie-learning-pack-v185-1.0', 'cijie-learning-app-v185-1.0')"
+    },
+    {
+      "name": "06 six stages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "07 core 1800",
+      "ok": true,
+      "detail": "1800"
+    },
+    {
+      "name": "08 advanced 1400",
+      "ok": true,
+      "detail": "1400"
+    },
+    {
+      "name": "09 total 3200",
+      "ok": true,
+      "detail": "3200"
+    },
+    {
+      "name": "10 weeks 72+56",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "11 advanced word counts",
+      "ok": true,
+      "detail": "{'primary_low': 100, 'primary_mid': 100, 'primary_high': 300, 'bridge': 300, 'junior': 300, 'senior': 300}"
+    },
+    {
+      "name": "12 core week shape",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13 adv week shape",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "14 adv revisit mode",
+      "ok": true,
+      "detail": "56"
+    },
+    {
+      "name": "15 reading questions",
+      "ok": true,
+      "detail": "128"
+    },
+    {
+      "name": "16 placement 42",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "17 placement confidence",
+      "ok": true,
+      "detail": "borderline"
+    },
+    {
+      "name": "18 g7 depth",
+      "ok": true,
+      "detail": "{'words': 300, 'bands': ['G7'], 'with_senses': 15, 'with_phrases': 225, 'with_usage': 300, 'with_depth': 300, 'weeks': 12, 'weeks_with_passage': 12, 'weeks_with_phonics': 12, 'weeks_with_language_focus': 12, 'weeks_with_output_task': 12, 'target_words_total': 300}"
+    },
+    {
+      "name": "19 supplement 210",
+      "ok": true,
+      "detail": "210"
+    },
+    {
+      "name": "20 daily plan 11",
+      "ok": true,
+      "detail": "['review_due', 'weak_words', 'warmup', 'new_words', 'dictation', 'reading', 'language_focus', 'output', 'reading_questions', 'sentence_cloze', 'speaking_shadow']"
+    },
+    {
+      "name": "21 easy rating",
+      "ok": true,
+      "detail": "2027-01-04"
+    },
+    {
+      "name": "22 hard rating",
+      "ok": true,
+      "detail": "2026-12-31"
+    },
+    {
+      "name": "23 state fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "24 self assessment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 course map",
+      "ok": true,
+      "detail": "{'stage_count': 6, 'core_words': 1800, 'advanced_words': 1400, 'course_covered_words': 3200, 'stage_lexicon_words': 15753, 'core_weeks': 72, 'advanced_weeks': 56, 'total_weeks': 128}"
+    },
+    {
+      "name": "26 maps match totals",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "27 readability summary",
+      "ok": true,
+      "detail": "{'passages': 128, 'avg_target_word_coverage': 0.016, 'avg_in_lexicon_token_ratio': 0.834, 'low_target_coverage_rows': 126}"
+    },
+    {
+      "name": "28 readability disclosed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "29 audio 6400 zero files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "30 semantic precheck",
+      "ok": true,
+      "detail": "{'cards': 3200, 'flagged': 0}"
+    },
+    {
+      "name": "31 ai panel",
+      "ok": true,
+      "detail": "{'cards': 3200, 'action_counts': {'accept_ai_simulated': 3167, 'revise_hint': 33}, 'flagged_cards': 33, 'workbench_rows': 375, 'workbench_action_counts': {'hold_low_priority': 228, 'recommend_rewrite_before_human_review': 126, 'recommend_human_review': 21}, 'reviewer_type': 'ai_simulated_panel_rules_v185', 'synthetic': True, 'human_review': False}"
+    },
+    {
+      "name": "32 ai panel boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:核心课程包",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:进阶课程包",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:阅读问答",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:句内填空",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:写作工作台",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:跟读自评",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:错因诊断",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:导入学习记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:新建档案",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:打印学习单",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:学习档案",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:看中文写英文",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:synthetic=true / human_review=false",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:不是官方课标",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:不是标准化测评",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:回看核心阅读",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:cijie_learning_loop_v185_state_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:cijie_learning_loop_v184_state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:MediaRecorder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:speechSynthesis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:window.print",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:配套教材",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:同步教材",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:官方课标认证",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:确保提分",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:保证提分",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:零风险",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "33 no external script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "34 no external http in template",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "35 feature list",
+      "ok": true,
+      "detail": "['core_plus_advanced_tracks', 'course_map', 'reading_questions', 'sentence_cloze', 'translation_mode', 'writing_workspace', 'speaking_shadow_self_assessment', 'mistake_diagnosis', 'review_ratings', 'backup_import_restore', 'multi_profile', 'print_sheet', 'teacher_class_report']"
+    },
+    {
+      "name": "36 boundary in html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "37 html size sane",
+      "ok": true,
+      "detail": "2726763"
+    },
+    {
+      "name": "38 js extracted",
+      "ok": true,
+      "detail": "53704"
+    },
+    {
+      "name": "39 js syntax",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "html_sha256": "00f10ae3e70629416dd448ef63d70a9995278d907807a335487a514f301e120f",
+  "html_bytes": 2726763,
+  "synthetic": true,
+  "human_review": false
+}

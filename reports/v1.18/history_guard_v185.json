@@ -1,0 +1,128 @@
+{
+  "version": "1.85.0",
+  "ok": true,
+  "total": 24,
+  "passed": 24,
+  "checks": [
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.84.html",
+      "ok": true,
+      "detail": "1475768"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.84.html",
+      "ok": true,
+      "detail": "145e4db3028aee63ff8ae19a7925181ca4d905dd143b8bd1f8af7145cd9cff97"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.84.html",
+      "ok": true,
+      "detail": "1475768"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.83.html",
+      "ok": true,
+      "detail": "343858"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.83.html",
+      "ok": true,
+      "detail": "ef40640d7f5acbc5059b11708d50047d6e5f8e69d7904a641d9f0c0910f68bf7"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.83.html",
+      "ok": true,
+      "detail": "343858"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/learning_pack_v184.json",
+      "ok": true,
+      "detail": "1923654"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/learning_app_build_v184.json",
+      "ok": true,
+      "detail": "1730"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/learning_app_audit_v184.json",
+      "ok": true,
+      "detail": "4013"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/semantic_precheck_v184.json",
+      "ok": true,
+      "detail": "557"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/audio_manifest_v184.json",
+      "ok": true,
+      "detail": "1566986"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/project_health_v184.json",
+      "ok": true,
+      "detail": "5776"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/doc_consistency_v184.json",
+      "ok": true,
+      "detail": "7234"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/history_guard_v184.json",
+      "ok": true,
+      "detail": "4440"
+    },
+    {
+      "name": "v184_doc_present:docs/LEARNING_LOOP_v1.84.md",
+      "ok": true,
+      "detail": "13288"
+    },
+    {
+      "name": "v184_doc_present:docs/PROJECT_HEALTH_v1.84.md",
+      "ok": true,
+      "detail": "2754"
+    },
+    {
+      "name": "v184_doc_present:docs/UPGRADE_NOTES_v1.84.md",
+      "ok": true,
+      "detail": "3600"
+    },
+    {
+      "name": "v184_doc_present:reports/v1.18/RELEASE_REPORT_v1.84.0.md",
+      "ok": true,
+      "detail": "5533"
+    },
+    {
+      "name": "v184_doc_present:tests/test_v84.py",
+      "ok": true,
+      "detail": "22972"
+    },
+    {
+      "name": "v184_build_version_intact",
+      "ok": true,
+      "detail": "1.84.0"
+    },
+    {
+      "name": "v185_new_present:dist/cijie-learning-loop-v1.85.html",
+      "ok": true,
+      "detail": "2726763"
+    },
+    {
+      "name": "v185_new_present:reports/v1.18/learning_pack_v185.json",
+      "ok": true,
+      "detail": "3561536"
+    },
+    {
+      "name": "v185_new_present:docs/PROJECT_HEALTH_v1.85.md",
+      "ok": true,
+      "detail": "4117"
+    },
+    {
+      "name": "version_is_1_85_0",
+      "ok": true,
+      "detail": "1.85.0"
+    }
+  ]
+}

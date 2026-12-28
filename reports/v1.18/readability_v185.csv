@@ -1,0 +1,129 @@
+﻿stage,track,week,passage_id,title,grade_band,reading_mode,word_count,in_lexicon_token_ratio,target_word_hits,target_word_coverage,target_token_density
+primary_low,core,1,g1_breakfast_eggs,Breakfast for Two,G1,new_passage,52,0.865,0,0.0,0.0
+primary_low,core,2,g1_cup_bean,The Bean in the Cup,G1,new_passage,55,0.8,2,0.08,0.073
+primary_low,core,3,g1_garden_window,The Garden Window,G1,new_passage,56,0.786,5,0.2,0.125
+primary_low,core,4,g1_morning_sounds,Morning Sounds,G1,new_passage,54,0.87,1,0.04,0.019
+primary_low,core,5,g1_new_pencil,A New Pencil,G1,new_passage,65,0.862,0,0.0,0.0
+primary_low,core,6,g1_puddle_frog,The Frog by the Gate,G1,new_passage,53,0.792,2,0.08,0.057
+primary_low,core,7,g1_red_kite,The Red Kite,G1,new_passage,55,0.8,4,0.16,0.073
+primary_low,core,8,g1_shared_apple,"One Apple, Two Halves",G1,new_passage,60,0.817,6,0.24,0.15
+primary_low,core,9,g1_sock_hat,A Hat for Pip,G1,new_passage,53,0.755,1,0.04,0.019
+primary_low,core,10,g1_sunflower_measure,How Tall Is It?,G1,new_passage,60,0.783,3,0.12,0.05
+primary_low,core,11,g1_two_cakes,A Good Lunch,G1,new_passage,47,0.745,2,0.08,0.064
+primary_low,core,12,g1_two_tea_cups,Two Cups of Tea,G1,new_passage,52,0.904,2,0.08,0.058
+primary_mid,core,1,g2_bean_pot,The Class Bean Pot,G2,new_passage,66,0.894,1,0.04,0.015
+primary_mid,core,2,g2_bus_stop_sign,The Bus Stop Sign,G2,new_passage,54,0.833,0,0.0,0.0
+primary_mid,core,3,g2_class_pet_rota,The Class Pet Rota,G2,new_passage,70,0.814,0,0.0,0.0
+primary_mid,core,4,g2_fresh_garden,The Garden After Rain,G2,new_passage,66,0.864,1,0.04,0.015
+primary_mid,core,5,g2_librarian_note,The Lost Card,G2,new_passage,66,0.864,1,0.04,0.015
+primary_mid,core,6,g2_library_map,The Library Map,G2,new_passage,68,0.75,0,0.0,0.0
+primary_mid,core,7,g2_lost_umbrella,The Lost Umbrella,G2,new_passage,74,0.851,0,0.0,0.0
+primary_mid,core,8,g2_lunch_note,A Note in the Lunch Box,G2,new_passage,62,0.823,0,0.0,0.0
+primary_mid,core,9,g2_new_bus_stop,The New Bus Stop,G2,new_passage,63,0.937,3,0.12,0.079
+primary_mid,core,10,g2_shopping_list,The Shopping List,G2,new_passage,64,0.938,0,0.0,0.0
+primary_mid,core,11,g2_weather_chart,Our Weather Chart,G2,new_passage,63,0.937,1,0.04,0.016
+primary_mid,core,12,g2_weekend_market,Weekend Market,G2,new_passage,62,0.887,0,0.0,0.0
+primary_high,core,1,g3_balcony_bird,A Bird on the Balcony,G3,new_passage,78,0.859,0,0.0,0.0
+primary_high,core,2,g3_bean_tent,The Bean Tent,G3,new_passage,77,0.831,0,0.0,0.0
+primary_high,core,3,g3_honey_jar,The Honey Jar,G3,new_passage,74,0.878,1,0.04,0.014
+primary_high,core,4,g3_kite_afternoon,A Kite in the Afternoon,G3,new_passage,73,0.904,1,0.04,0.014
+primary_high,core,5,g3_library_card,The Lost Library Card,G3,new_passage,84,0.869,0,0.0,0.0
+primary_high,core,6,g3_lost_library_card,The Library Card,G3,new_passage,73,0.781,0,0.0,0.0
+primary_high,core,7,g3_paper_bridge,The Paper Bridge,G3,new_passage,64,0.828,1,0.04,0.016
+primary_high,core,8,g3_saturday_stall,The Saturday Book Stall,G3,new_passage,68,0.824,0,0.0,0.0
+primary_high,core,9,g3_school_concert,The School Concert,G3,new_passage,59,0.898,0,0.0,0.0
+primary_high,core,10,g3_science_fair_boat,The Science Fair Boat,G3,new_passage,78,0.821,0,0.0,0.0
+primary_high,core,11,g3_shelf_map,The Shelf Map,G3,new_passage,81,0.802,0,0.0,0.0
+primary_high,core,12,g3_solar_kettle,The Sun Warms the Water,G3,new_passage,85,0.835,1,0.04,0.012
+bridge,core,1,g4_battery_box,The Battery Box,G4,new_passage,76,0.868,0,0.0,0.0
+bridge,core,2,g4_bike_clinic,The Wednesday Bike Clinic,G4,new_passage,84,0.845,0,0.0,0.0
+bridge,core,3,g4_bridge_repair,The Bridge Repair,G4,new_passage,82,0.841,0,0.0,0.0
+bridge,core,4,g4_corner_mirror,The Corner Mirror,G4,new_passage,73,0.863,0,0.0,0.0
+bridge,core,5,g4_garden_plan,A Plan Before Planting,G4,new_passage,93,0.828,0,0.0,0.0
+bridge,core,6,g4_old_radio,The Old Radio,G4,new_passage,78,0.859,0,0.0,0.0
+bridge,core,7,g4_repair_cafe,The Repair Café,G4,new_passage,85,0.882,1,0.04,0.012
+bridge,core,8,g4_repair_cafe_radio,The Old Radio,G4,new_passage,88,0.818,0,0.0,0.0
+bridge,core,9,g4_river_cleanup,The River Cleanup,G4,new_passage,92,0.783,0,0.0,0.0
+bridge,core,10,g4_seed_paper,Paper That Grows,G4,new_passage,87,0.793,0,0.0,0.0
+bridge,core,11,g4_seed_swap,The Seed Swap,G4,new_passage,75,0.813,0,0.0,0.0
+bridge,core,12,g4_weather_warning,A Weather Warning,G4,new_passage,69,0.942,0,0.0,0.0
+junior,core,1,g5_bee_hotel,The Bee Hotel,G5,new_passage,92,0.815,0,0.0,0.0
+junior,core,2,g5_bread_not_wasted,The Bread That Was Not Wasted,G5,new_passage,83,0.807,0,0.0,0.0
+junior,core,3,g5_creek_marker,The Creek Marker,G5,new_passage,88,0.886,0,0.0,0.0
+junior,core,4,g5_museum_guides,Young Guides at the Museum,G5,new_passage,98,0.806,0,0.0,0.0
+junior,core,5,g5_solar_cooker,The Solar Cooker Test,G5,new_passage,93,0.882,0,0.0,0.0
+junior,core,6,g5_tide_pool_survey,The Tide Pool Survey,G5,new_passage,80,0.787,0,0.0,0.0
+junior,core,7,g6_council_meeting,The Council Meeting,G6,new_passage,89,0.831,0,0.0,0.0
+junior,core,8,g6_early_bus,The Bus That Left Early,G6,new_passage,103,0.825,0,0.0,0.0
+junior,core,9,g6_library_of_things,The Library of Things,G6,new_passage,100,0.79,0,0.0,0.0
+junior,core,10,g6_pool_test,A Year of Water Tests,G6,new_passage,109,0.853,0,0.0,0.0
+junior,core,11,g6_route_survey,Who Rides the Morning Bus?,G6,new_passage,113,0.752,1,0.04,0.009
+junior,core,12,g6_seed_library,The Seed Library,G6,new_passage,91,0.802,0,0.0,0.0
+senior,core,1,g7_ai_tutor_debate,Should a Machine Mark My Essay?,G7,new_passage,138,0.79,0,0.0,0.0
+senior,core,2,g7_clock_tower_debate,The Clock Tower Debate,G7,new_passage,115,0.817,0,0.0,0.0
+senior,core,3,g7_cool_roof,The Cooling Roof,G7,new_passage,122,0.877,0,0.0,0.0
+senior,core,4,g7_greeting_map,A Map of Greetings,G7,new_passage,134,0.836,0,0.0,0.0
+senior,core,5,g7_headline_question,Who Wrote This Headline?,G7,new_passage,111,0.757,0,0.0,0.0
+senior,core,6,g7_island_energy_plan,The Island Energy Plan,G7,new_passage,167,0.826,0,0.0,0.0
+senior,core,7,g7_market_ledger,The Old Market Ledger,G7,new_passage,137,0.803,0,0.0,0.0
+senior,core,8,g7_night_train_letter,The Night Train Letter,G7,new_passage,112,0.839,0,0.0,0.0
+senior,core,9,g7_quiet_volunteer,The Quiet Volunteer,G7,new_passage,127,0.803,0,0.0,0.0
+senior,core,10,g7_rain_gauge,Reading the Rain Gauge,G7,new_passage,134,0.821,0,0.0,0.0
+senior,core,11,g7_weather_diaries,The Old Weather Diaries,G7,new_passage,158,0.835,0,0.0,0.0
+senior,core,12,g7_weekly_gazette,What Goes on the Front Page?,G7,new_passage,135,0.83,0,0.0,0.0
+primary_low,advanced,1,g1_breakfast_eggs,Breakfast for Two,G1,revisit_core_passage,52,0.865,2,0.08,0.058
+primary_low,advanced,2,g1_cup_bean,The Bean in the Cup,G1,revisit_core_passage,55,0.8,0,0.0,0.0
+primary_low,advanced,3,g1_garden_window,The Garden Window,G1,revisit_core_passage,56,0.786,2,0.08,0.054
+primary_low,advanced,4,g1_morning_sounds,Morning Sounds,G1,revisit_core_passage,54,0.87,2,0.08,0.037
+primary_mid,advanced,1,g2_bean_pot,The Class Bean Pot,G2,revisit_core_passage,66,0.894,1,0.04,0.061
+primary_mid,advanced,2,g2_bus_stop_sign,The Bus Stop Sign,G2,revisit_core_passage,54,0.833,0,0.0,0.0
+primary_mid,advanced,3,g2_class_pet_rota,The Class Pet Rota,G2,revisit_core_passage,70,0.814,0,0.0,0.0
+primary_mid,advanced,4,g2_fresh_garden,The Garden After Rain,G2,revisit_core_passage,66,0.864,0,0.0,0.0
+primary_high,advanced,1,g3_balcony_bird,A Bird on the Balcony,G3,revisit_core_passage,78,0.859,0,0.0,0.0
+primary_high,advanced,2,g3_bean_tent,The Bean Tent,G3,revisit_core_passage,77,0.831,0,0.0,0.0
+primary_high,advanced,3,g3_honey_jar,The Honey Jar,G3,revisit_core_passage,74,0.878,1,0.04,0.041
+primary_high,advanced,4,g3_kite_afternoon,A Kite in the Afternoon,G3,revisit_core_passage,73,0.904,0,0.0,0.0
+primary_high,advanced,5,g3_library_card,The Lost Library Card,G3,revisit_core_passage,84,0.869,0,0.0,0.0
+primary_high,advanced,6,g3_lost_library_card,The Library Card,G3,revisit_core_passage,73,0.781,0,0.0,0.0
+primary_high,advanced,7,g3_paper_bridge,The Paper Bridge,G3,revisit_core_passage,64,0.828,0,0.0,0.0
+primary_high,advanced,8,g3_saturday_stall,The Saturday Book Stall,G3,revisit_core_passage,68,0.824,0,0.0,0.0
+primary_high,advanced,9,g3_school_concert,The School Concert,G3,revisit_core_passage,59,0.898,1,0.04,0.017
+primary_high,advanced,10,g3_science_fair_boat,The Science Fair Boat,G3,revisit_core_passage,78,0.821,0,0.0,0.0
+primary_high,advanced,11,g3_shelf_map,The Shelf Map,G3,revisit_core_passage,81,0.802,0,0.0,0.0
+primary_high,advanced,12,g3_solar_kettle,The Sun Warms the Water,G3,revisit_core_passage,85,0.835,2,0.08,0.024
+bridge,advanced,1,g4_battery_box,The Battery Box,G4,revisit_core_passage,76,0.868,0,0.0,0.0
+bridge,advanced,2,g4_bike_clinic,The Wednesday Bike Clinic,G4,revisit_core_passage,84,0.845,0,0.0,0.0
+bridge,advanced,3,g4_bridge_repair,The Bridge Repair,G4,revisit_core_passage,82,0.841,0,0.0,0.0
+bridge,advanced,4,g4_corner_mirror,The Corner Mirror,G4,revisit_core_passage,73,0.863,0,0.0,0.0
+bridge,advanced,5,g4_garden_plan,A Plan Before Planting,G4,revisit_core_passage,93,0.828,0,0.0,0.0
+bridge,advanced,6,g4_old_radio,The Old Radio,G4,revisit_core_passage,78,0.859,0,0.0,0.0
+bridge,advanced,7,g4_repair_cafe,The Repair Café,G4,revisit_core_passage,85,0.882,0,0.0,0.0
+bridge,advanced,8,g4_repair_cafe_radio,The Old Radio,G4,revisit_core_passage,88,0.818,0,0.0,0.0
+bridge,advanced,9,g4_river_cleanup,The River Cleanup,G4,revisit_core_passage,92,0.783,0,0.0,0.0
+bridge,advanced,10,g4_seed_paper,Paper That Grows,G4,revisit_core_passage,87,0.793,0,0.0,0.0
+bridge,advanced,11,g4_seed_swap,The Seed Swap,G4,revisit_core_passage,75,0.813,0,0.0,0.0
+bridge,advanced,12,g4_weather_warning,A Weather Warning,G4,revisit_core_passage,69,0.942,0,0.0,0.0
+junior,advanced,1,g5_bee_hotel,The Bee Hotel,G5,revisit_core_passage,92,0.815,0,0.0,0.0
+junior,advanced,2,g5_bread_not_wasted,The Bread That Was Not Wasted,G5,revisit_core_passage,83,0.807,0,0.0,0.0
+junior,advanced,3,g5_creek_marker,The Creek Marker,G5,revisit_core_passage,88,0.886,0,0.0,0.0
+junior,advanced,4,g5_museum_guides,Young Guides at the Museum,G5,revisit_core_passage,98,0.806,0,0.0,0.0
+junior,advanced,5,g5_solar_cooker,The Solar Cooker Test,G5,revisit_core_passage,93,0.882,0,0.0,0.0
+junior,advanced,6,g5_tide_pool_survey,The Tide Pool Survey,G5,revisit_core_passage,80,0.787,0,0.0,0.0
+junior,advanced,7,g6_council_meeting,The Council Meeting,G6,revisit_core_passage,89,0.831,0,0.0,0.0
+junior,advanced,8,g6_early_bus,The Bus That Left Early,G6,revisit_core_passage,103,0.825,0,0.0,0.0
+junior,advanced,9,g6_library_of_things,The Library of Things,G6,revisit_core_passage,100,0.79,0,0.0,0.0
+junior,advanced,10,g6_pool_test,A Year of Water Tests,G6,revisit_core_passage,109,0.853,0,0.0,0.0
+junior,advanced,11,g6_route_survey,Who Rides the Morning Bus?,G6,revisit_core_passage,113,0.752,0,0.0,0.0
+junior,advanced,12,g6_seed_library,The Seed Library,G6,revisit_core_passage,91,0.802,0,0.0,0.0
+senior,advanced,1,g7_ai_tutor_debate,Should a Machine Mark My Essay?,G7,revisit_core_passage,138,0.79,0,0.0,0.0
+senior,advanced,2,g7_clock_tower_debate,The Clock Tower Debate,G7,revisit_core_passage,115,0.817,0,0.0,0.0
+senior,advanced,3,g7_cool_roof,The Cooling Roof,G7,revisit_core_passage,122,0.877,0,0.0,0.0
+senior,advanced,4,g7_greeting_map,A Map of Greetings,G7,revisit_core_passage,134,0.836,0,0.0,0.0
+senior,advanced,5,g7_headline_question,Who Wrote This Headline?,G7,revisit_core_passage,111,0.757,0,0.0,0.0
+senior,advanced,6,g7_island_energy_plan,The Island Energy Plan,G7,revisit_core_passage,167,0.826,0,0.0,0.0
+senior,advanced,7,g7_market_ledger,The Old Market Ledger,G7,revisit_core_passage,137,0.803,0,0.0,0.0
+senior,advanced,8,g7_night_train_letter,The Night Train Letter,G7,revisit_core_passage,112,0.839,0,0.0,0.0
+senior,advanced,9,g7_quiet_volunteer,The Quiet Volunteer,G7,revisit_core_passage,127,0.803,0,0.0,0.0
+senior,advanced,10,g7_rain_gauge,Reading the Rain Gauge,G7,revisit_core_passage,134,0.821,0,0.0,0.0
+senior,advanced,11,g7_weather_diaries,The Old Weather Diaries,G7,revisit_core_passage,158,0.835,0,0.0,0.0
+senior,advanced,12,g7_weekly_gazette,What Goes on the Front Page?,G7,revisit_core_passage,135,0.83,0,0.0,0.0

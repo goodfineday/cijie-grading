@@ -1,0 +1,113 @@
+{
+  "version": "1.85.0",
+  "kind": "learning_app_build_v185",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "calibrated": false,
+  "html_path": "dist/cijie-learning-loop-v1.85.html",
+  "html_bytes": 2726763,
+  "html_sha256": "00f10ae3e70629416dd448ef63d70a9995278d907807a335487a514f301e120f",
+  "schema": "cijie-learning-pack-v185-1.0",
+  "app_schema": "cijie-learning-app-v185-1.0",
+  "stage_count": 6,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior"
+  ],
+  "core_words_total": 1800,
+  "advanced_words_total": 1400,
+  "total_course_words": 3200,
+  "core_weeks_total": 72,
+  "advanced_weeks_total": 56,
+  "total_weeks": 128,
+  "stage_core_word_counts": {
+    "primary_low": 300,
+    "primary_mid": 300,
+    "primary_high": 300,
+    "bridge": 300,
+    "junior": 300,
+    "senior": 300
+  },
+  "stage_advanced_word_counts": {
+    "primary_low": 100,
+    "primary_mid": 100,
+    "primary_high": 300,
+    "bridge": 300,
+    "junior": 300,
+    "senior": 300
+  },
+  "placement_items": 42,
+  "audio_manifest_rows": 6400,
+  "bundled_audio_files": 0,
+  "depth_supplement_rows": 210,
+  "senior_core_stats": {
+    "words": 300,
+    "bands": [
+      "G7"
+    ],
+    "with_senses": 15,
+    "with_phrases": 225,
+    "with_usage": 300,
+    "with_depth": 300,
+    "weeks": 12,
+    "weeks_with_passage": 12,
+    "weeks_with_phonics": 12,
+    "weeks_with_language_focus": 12,
+    "weeks_with_output_task": 12,
+    "target_words_total": 300
+  },
+  "readability_summary": {
+    "passages": 128,
+    "avg_target_word_coverage": 0.016,
+    "avg_in_lexicon_token_ratio": 0.834,
+    "low_target_coverage_rows": 126
+  },
+  "ai_panel_summary": {
+    "cards": 3200,
+    "action_counts": {
+      "accept_ai_simulated": 3167,
+      "revise_hint": 33
+    },
+    "flagged_cards": 33,
+    "workbench_rows": 375,
+    "workbench_action_counts": {
+      "hold_low_priority": 228,
+      "recommend_rewrite_before_human_review": 126,
+      "recommend_human_review": 21
+    },
+    "reviewer_type": "ai_simulated_panel_rules_v185",
+    "synthetic": true,
+    "human_review": false
+  },
+  "course_map_totals": {
+    "stage_count": 6,
+    "core_words": 1800,
+    "advanced_words": 1400,
+    "course_covered_words": 3200,
+    "stage_lexicon_words": 15753,
+    "core_weeks": 72,
+    "advanced_weeks": 56,
+    "total_weeks": 128
+  },
+  "product_features": [
+    "core_plus_advanced_tracks",
+    "course_map",
+    "reading_questions",
+    "sentence_cloze",
+    "translation_mode",
+    "writing_workspace",
+    "speaking_shadow_self_assessment",
+    "mistake_diagnosis",
+    "review_ratings",
+    "backup_import_restore",
+    "multi_profile",
+    "print_sheet",
+    "teacher_class_report"
+  ],
+  "boundary": "本页为项目原创学段课程工具（synthetic=true / human_review=false）：六学段核心包 1,800 词 + 进阶包 1,400 词，共 3,200 词来自本项目 15,753 词主词库；高阶词补充为课程补充层；定级、每日计划与自评仅作学习建议，不是标准化测评、不排名、不预测考试成绩；真实学生数据 0、真人教师评分 0；不随包分发音频，朗读仅调用设备本地语音；学段课程与能力目标是项目原创设计，不是官方课标或教材目录；不宣称提分。"
+}

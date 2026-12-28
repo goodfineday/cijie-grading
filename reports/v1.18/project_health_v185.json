@@ -1,0 +1,135 @@
+{
+  "kind": "project_health_v185",
+  "version": "1.85.0",
+  "ok": true,
+  "total": 22,
+  "passed": 22,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "version_1_85_0",
+      "ok": true,
+      "detail": "1.85.0"
+    },
+    {
+      "name": "app_audit_66",
+      "ok": true,
+      "detail": "66/66"
+    },
+    {
+      "name": "core_1800_adv_1400",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "weeks_128",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "course_map",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "senior_depth_300",
+      "ok": true,
+      "detail": "{'words': 300, 'bands': ['G7'], 'with_senses': 15, 'with_phrases': 225, 'with_usage': 300, 'with_depth': 300, 'weeks': 12, 'weeks_with_passage': 12, 'weeks_with_phonics': 12, 'weeks_with_language_focus': 12, 'weeks_with_output_task': 12, 'target_words_total': 300}"
+    },
+    {
+      "name": "depth_supplement_210",
+      "ok": true,
+      "detail": "210"
+    },
+    {
+      "name": "semantic_precheck_0",
+      "ok": true,
+      "detail": "(3200, 0)"
+    },
+    {
+      "name": "readability_disclosed",
+      "ok": true,
+      "detail": "0.016"
+    },
+    {
+      "name": "ai_panel_counts",
+      "ok": true,
+      "detail": "{'accept_ai_simulated': 3167, 'revise_hint': 33}"
+    },
+    {
+      "name": "workbench_375",
+      "ok": true,
+      "detail": "375"
+    },
+    {
+      "name": "audio_6400_zero",
+      "ok": true,
+      "detail": "6400"
+    },
+    {
+      "name": "no_real_data_claims",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc:LEARNING_LOOP_v1.85.md",
+      "ok": true,
+      "detail": "6203"
+    },
+    {
+      "name": "doc:SEMANTIC_QA_v1.85.md",
+      "ok": true,
+      "detail": "3057"
+    },
+    {
+      "name": "doc:REVIEW_WORKBENCH_v1.85.md",
+      "ok": true,
+      "detail": "42056"
+    },
+    {
+      "name": "doc:READABILITY_v1.85.md",
+      "ok": true,
+      "detail": "1227"
+    },
+    {
+      "name": "doc:AUDIO_MANIFEST_v1.85.md",
+      "ok": true,
+      "detail": "544"
+    },
+    {
+      "name": "doc:TEACHER_CLASS_REPORT_v1.85.md",
+      "ok": true,
+      "detail": "951"
+    },
+    {
+      "name": "doc:UPGRADE_NOTES_v1.85.md",
+      "ok": true,
+      "detail": "8703"
+    },
+    {
+      "name": "dist_app_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_guide_exists",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "core_words": 1800,
+    "advanced_words": 1400,
+    "total_words": 3200,
+    "weeks": 128,
+    "senior_depth": "300/300",
+    "senior_senses": "15/300",
+    "readability_avg_target_coverage": 0.016,
+    "ai_panel": {
+      "accept_ai_simulated": 3167,
+      "revise_hint": 33
+    },
+    "audio_manifest_rows": 6400,
+    "bundled_audio": 0
+  }
+}
