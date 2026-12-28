@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.89.0
+version: 1.90.0
 date-released: "2026-12-28"
 license: other-open
 authors:
@@ -15,4 +15,4 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  Version 1.89 adds learning-app 5.0 to the 15,753-word CiJie lexicon: six-stage course volume rebalance to 150/240/250/140/1,020/1,400 = 3,200 words over 181 weeks, cumulative 150→390→640→780→1,800→3,200 aligned in magnitude with Chinese curriculum benchmarks (primary 500–800, junior 1,600–2,000, senior selective 3,000–3,200); weekly new-word loads 10/12/10/10/20/25; unified selection with the 11 cumulative presets; function words, numerals, proper names, abbreviations, inflected forms and sensitive flags excluded from new-word quotas; 181 variable-length weekly word-scene readers, 12 original anchor stories, 6,593-row audio manifest with 0 bundled audio. Retains storage resilience 3.0, installable PWA, 14-day rule-based insights, four-dimensional spaced mastery and three load levels; all synthetic=true / human_review=false, with real student data 0. Not an official curriculum and not a standardized assessment.
+  The 15,753-word main lexicon and the CGF-1.4 / GAI-1.2 grading algorithm remain unchanged; no real student data were collected. Version 1.90 expands the learning loop to eight stages by adding College English Test Band 4 (CET-4: 900 words / 36 weeks, cumulative 4,100) and Band 6 (CET-6: 1,500 words / 50 weeks, cumulative 5,600). Total 5,600 words over 267 weeks (150/240/250/140/1,020/1,400/900/1,500), weekly loads 10/12/10/10/20/25/25/30, with 267 weekly word-scene readers, 16 original anchor stories, a 54-item placement diagnostic and an 11,483-row audio manifest with 0 bundled audio. CET-4/CET-6 volume ranges are common test-preparation references only, not official syllabus word lists. All content is synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.

@@ -1,5 +1,6 @@
 """词阶 CiJie · 六维六阶词汇难度分级算法。
 
+v1.90 学习应用 6.0：在六学段之后新增大学英语四级（CET-4）与大学英语六级（CET-6），八学段共 5,600 词 / 267 周；
 整体框架 CiJie-2.2 = 核心测量层 CGF-1.4 + 学段对齐层 GAI-1.2 +
 学习资料生成层 CGM-1.1 + AI 模拟预验证层。
 v1.18 为儿童适龄层、绝对难度层、全库词性/敏感词复核与学段预设版本；
@@ -30,7 +31,7 @@ v1.87 学习闭环 3.1：四维掌握度升级为分维度间隔复习与跨日�
 v1.89 学习应用 5.0：重排六学段课程词量为 150 / 240 / 250 / 140 / 1,020 / 1,400 = 3,200 词 / 181 周，累计 150→390→640→780→1,800→3,200 对齐小学 500–800、初中 1,600–2,000、高中选择性必修 3,000–3,200 的课标量级；每周新词 10 / 12 / 10 / 10 / 20 / 25；课程包与 11 档累计预设统一选词口径，过滤功能词/数词/专名/缩写/屈折形式/高敏感词；181 篇可变词数词境读本、12 篇锚定故事、6,593 行音频清单（0 随包音频）；不改主词库 15,753 词与 CGF-1.4 / GAI-1.2；全部 synthetic=true / human_review=false，真实学生数据 0。
 """
 
-__version__ = "1.89.0"
+__version__ = "1.90.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -412,6 +413,38 @@ from .learning_loop_v189 import (  # noqa: E402
     normalize_state_v189,
     record_practice_v189,
     build_learning_insights_v189,
+)
+
+from .learning_loop_v190 import (  # noqa: E402
+    COURSE_SCHEMA_V190,
+    COURSE_PACK_SCHEMA_V190,
+    PACK_SCHEMA_V190,
+    APP_SCHEMA_V190,
+    STATE_SCHEMA_V190,
+    INSIGHTS_SCHEMA_V190,
+    STORAGE_SCHEMA_V190,
+    PWA_SCHEMA_V190,
+    VOLUME_SCHEMA_V190,
+    STAGE_ORDER_V190,
+    STAGE_SPECS_V190,
+    CUMULATIVE_TARGETS_V190,
+    CURRICULUM_BENCHMARKS_V190,
+    STORAGE_POLICY_V190,
+    PWA_POLICY_V190,
+    build_learning_pack_v190,
+    learning_pack_v190_public,
+    build_course_packs_v190,
+    build_advanced_packs_v190,
+    build_course_map_v190,
+    preset_words_v190,
+    eligible_preset_words_v190,
+    new_learning_state_v190,
+    normalize_state_v190,
+    record_practice_v190,
+    build_learning_insights_v190,
+    load_anchor_stories_v190,
+    audit_anchor_stories_v190,
+    build_placement_test_v190,
 )
 
 from .review import (
@@ -864,6 +897,35 @@ __all__ = [
     "normalize_state_v189",
     "record_practice_v189",
     "build_learning_insights_v189",
+    "COURSE_SCHEMA_V190",
+    "COURSE_PACK_SCHEMA_V190",
+    "PACK_SCHEMA_V190",
+    "APP_SCHEMA_V190",
+    "STATE_SCHEMA_V190",
+    "INSIGHTS_SCHEMA_V190",
+    "STORAGE_SCHEMA_V190",
+    "PWA_SCHEMA_V190",
+    "VOLUME_SCHEMA_V190",
+    "STAGE_ORDER_V190",
+    "STAGE_SPECS_V190",
+    "CUMULATIVE_TARGETS_V190",
+    "CURRICULUM_BENCHMARKS_V190",
+    "STORAGE_POLICY_V190",
+    "PWA_POLICY_V190",
+    "build_learning_pack_v190",
+    "learning_pack_v190_public",
+    "build_course_packs_v190",
+    "build_advanced_packs_v190",
+    "build_course_map_v190",
+    "preset_words_v190",
+    "eligible_preset_words_v190",
+    "new_learning_state_v190",
+    "normalize_state_v190",
+    "record_practice_v190",
+    "build_learning_insights_v190",
+    "load_anchor_stories_v190",
+    "audit_anchor_stories_v190",
+    "build_placement_test_v190",
 ]
 
 

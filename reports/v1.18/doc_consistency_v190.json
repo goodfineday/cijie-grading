@@ -1,0 +1,386 @@
+{
+  "schema": "cijie-doc-consistency-v190-1.0",
+  "version": "1.90.0",
+  "total": 75,
+  "passed": 75,
+  "failed": 0,
+  "ok": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "version_1_90_0",
+      "ok": true,
+      "detail": "1.90.0"
+    },
+    {
+      "name": "pyproject_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_desc",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_package_data",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "citation_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "citation_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zenodo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_copy_sync",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "roadmap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "model_data_card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sdk",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lexicon_grade",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "learning_doc_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "learning_doc_no_stale",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "volume_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_hash_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "html_file_hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audit_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_data_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_data_version",
+      "ok": true,
+      "detail": "['1.90.0', '1.90.0']"
+    },
+    {
+      "name": "dist_data_notice_sync",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_stale_template",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stage_primary_low",
+      "ok": true,
+      "detail": "150"
+    },
+    {
+      "name": "stage_primary_mid",
+      "ok": true,
+      "detail": "240"
+    },
+    {
+      "name": "stage_primary_high",
+      "ok": true,
+      "detail": "250"
+    },
+    {
+      "name": "stage_bridge",
+      "ok": true,
+      "detail": "140"
+    },
+    {
+      "name": "stage_junior",
+      "ok": true,
+      "detail": "1020"
+    },
+    {
+      "name": "stage_senior",
+      "ok": true,
+      "detail": "1400"
+    },
+    {
+      "name": "stage_cet4",
+      "ok": true,
+      "detail": "900"
+    },
+    {
+      "name": "stage_cet6",
+      "ok": true,
+      "detail": "1500"
+    },
+    {
+      "name": "core_pack_primary_low",
+      "ok": true,
+      "detail": "primary_low"
+    },
+    {
+      "name": "core_pack_primary_mid",
+      "ok": true,
+      "detail": "primary_mid"
+    },
+    {
+      "name": "core_pack_primary_high",
+      "ok": true,
+      "detail": "primary_high"
+    },
+    {
+      "name": "core_pack_bridge",
+      "ok": true,
+      "detail": "bridge"
+    },
+    {
+      "name": "core_pack_junior",
+      "ok": true,
+      "detail": "junior"
+    },
+    {
+      "name": "core_pack_senior",
+      "ok": true,
+      "detail": "senior"
+    },
+    {
+      "name": "core_pack_cet4",
+      "ok": true,
+      "detail": "cet4"
+    },
+    {
+      "name": "core_pack_cet6",
+      "ok": true,
+      "detail": "cet6"
+    },
+    {
+      "name": "align_primary_overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_primary_cover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_junior_overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_junior_cover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_senior_overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_senior_cover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_elective_inside",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_selective",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_senior_cet4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_cet4_overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_cet4_cover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_cet6_cet4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_cet6_overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "align_cet6_cover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "filters_clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pos_low",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pos_high",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pos_cet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bands_low",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bands_mid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bands_senior_g3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bands_cet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readers_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readability_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "course_map_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audio_counts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_bundled_audio",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_src_sync",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_cache",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "placement_54",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

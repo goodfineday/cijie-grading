@@ -126,6 +126,37 @@ jobs:
           python scripts/passages_audit_v165.py
           python -m unittest tests.test_v65
 
+  v190_learning_app_eight_stage:
+    name: v1.90 learning-app 6.0 eight stages (CET-4/CET-6), PWA and guards
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install helper dependencies
+        run: python -m pip install "numpy>=1.24"
+      - name: Build v1.90 app, PWA package, audit and real-browser E2E
+        run: |
+          python scripts/build_learning_loop_v190.py
+          python scripts/e2e_pwa_v190.py
+          python scripts/audit_learning_loop_v190.py
+      - name: Full v1.90 rebuild and data contract
+        run: python scripts/rebuild_v190.py
+      - name: v1.90 guards
+        run: |
+          python scripts/history_guard_v190.py
+          python scripts/project_health_v190.py
+          python scripts/doc_consistency_v190.py
+      - name: v1.90 unit tests
+        run: python -m unittest tests.test_v90 -v
+
   v189_learning_app_rebalance:
     name: v1.89 learning-app 5.0 six-stage volume rebalance, preset alignment, PWA and guards
     runs-on: ubuntu-latest

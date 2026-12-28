@@ -1,0 +1,173 @@
+{
+  "schema": "cijie-project-health-v190-1.0",
+  "version": "1.90.0",
+  "kind": "project_health_v190",
+  "ok": true,
+  "total": 23,
+  "passed": 23,
+  "failed": 0,
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "summary": {
+    "stage_targets": {
+      "primary_low": 150,
+      "primary_mid": 240,
+      "primary_high": 250,
+      "bridge": 140,
+      "junior": 1020,
+      "senior": 1400,
+      "cet4": 900,
+      "cet6": 1500
+    },
+    "cumulative": {
+      "primary_low": 150,
+      "primary_mid": 390,
+      "primary_high": 640,
+      "bridge": 780,
+      "junior": 1800,
+      "senior": 3200,
+      "cet4": 4100,
+      "cet6": 5600
+    },
+    "weekly_load": {
+      "primary_low": 10,
+      "primary_mid": 12,
+      "primary_high": 10,
+      "bridge": 10,
+      "junior": 20,
+      "senior": 25,
+      "cet4": 25,
+      "cet6": 30
+    },
+    "total_weeks": 267,
+    "readers": 267,
+    "anchor_stories": 16,
+    "anchor_assignments": 32,
+    "audio_manifest_rows": 11483,
+    "bundled_audio": 0,
+    "html_bytes": 5643558,
+    "html_sha256": "b954c9c785ee58c90399048addd527efeee26c27f8cc0f664bcf8f79db468cd4",
+    "pwa_cache": "cijie-pwa-v1.90.0",
+    "audit": "81/81",
+    "e2e": "18/18",
+    "history_guard": "123/123"
+  },
+  "checks": [
+    {
+      "name": "version_1_90_0",
+      "ok": true,
+      "detail": "1.90.0"
+    },
+    {
+      "name": "app_audit_all",
+      "ok": true,
+      "detail": "81/81"
+    },
+    {
+      "name": "build_matches_html",
+      "ok": true,
+      "detail": "5643558"
+    },
+    {
+      "name": "eight_stage_targets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cumulative_targets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "core_adv_total",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "weeks_267",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "weekly_loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "alignment_primary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "alignment_junior",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "alignment_senior",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "alignment_cet4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "alignment_cet6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readers_267_flagged_0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_16_32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audio_11483_zero",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "placement_54",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_contract",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "storage_contract",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "insights_model",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_18",
+      "ok": true,
+      "detail": "18"
+    },
+    {
+      "name": "history_guard",
+      "ok": true,
+      "detail": "123/123"
+    },
+    {
+      "name": "synthetic_boundary",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
