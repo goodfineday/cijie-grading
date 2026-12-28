@@ -1,0 +1,288 @@
+{
+  "schema": "cijie-grammar-scope-v186-1.0",
+  "version": "1.87.0",
+  "stages": {
+    "primary_low": [
+      {
+        "function_zh": "问候与介绍",
+        "patterns": [
+          "Hello, I'm ...",
+          "This is ..."
+        ],
+        "grammar_zh": "be 动词 am/is/are 与物主代词 my/your",
+        "block": 1,
+        "pattern_task": "用本周句型 Hello, I'm ... / This is ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "家庭与物品",
+        "patterns": [
+          "This is my ...",
+          "I have ..."
+        ],
+        "grammar_zh": "名词单复数与 have/has",
+        "block": 2,
+        "pattern_task": "用本周句型 This is my ... / I have ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "颜色、动作与喜好",
+        "patterns": [
+          "It is ...",
+          "I like ...",
+          "I can ..."
+        ],
+        "grammar_zh": "一般现在时与情态动词 can",
+        "block": 3,
+        "pattern_task": "用本周句型 It is ... / I like ... / I can ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "日常与感受",
+        "patterns": [
+          "I often ...",
+          "I feel ..."
+        ],
+        "grammar_zh": "一般现在时与形容词",
+        "block": 4,
+        "pattern_task": "用本周句型 I often ... / I feel ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      }
+    ],
+    "primary_mid": [
+      {
+        "function_zh": "自我介绍与朋友",
+        "patterns": [
+          "He/She is ...",
+          "We are ..."
+        ],
+        "grammar_zh": "be 动词与人称代词",
+        "block": 1,
+        "pattern_task": "用本周句型 He/She is ... / We are ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "学校与日常活动",
+        "patterns": [
+          "There is/are ...",
+          "We ... every day"
+        ],
+        "grammar_zh": "there be 与一般现在时",
+        "block": 2,
+        "pattern_task": "用本周句型 There is/are ... / We ... every day 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "食物与喜好",
+        "patterns": [
+          "I would like ...",
+          "Do you like ...?"
+        ],
+        "grammar_zh": "一般疑问句与 like + doing",
+        "block": 3,
+        "pattern_task": "用本周句型 I would like ... / Do you like ...? 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "周末与计划",
+        "patterns": [
+          "We are going to ...",
+          "I want to ..."
+        ],
+        "grammar_zh": "一般将来时 be going to 与 want to",
+        "block": 4,
+        "pattern_task": "用本周句型 We are going to ... / I want to ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      }
+    ],
+    "primary_high": [
+      {
+        "function_zh": "校园生活",
+        "patterns": [
+          "We are going to ...",
+          "Our class ..."
+        ],
+        "grammar_zh": "一般将来时与现在进行时",
+        "block": 1,
+        "pattern_task": "用本周句型 We are going to ... / Our class ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "规则与习惯",
+        "patterns": [
+          "You must ...",
+          "We should ..."
+        ],
+        "grammar_zh": "情态动词 must/should 与频率副词",
+        "block": 2,
+        "pattern_task": "用本周句型 You must ... / We should ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "故事与经历",
+        "patterns": [
+          "Last week, we ...",
+          "While ..."
+        ],
+        "grammar_zh": "一般过去时与 when/while",
+        "block": 3,
+        "pattern_task": "用本周句型 Last week, we ... / While ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "比较与计划",
+        "patterns": [
+          "... is better than ...",
+          "If ..., we will ..."
+        ],
+        "grammar_zh": "比较级与 if 条件句",
+        "block": 4,
+        "pattern_task": "用本周句型 ... is better than ... / If ..., we will ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      }
+    ],
+    "bridge": [
+      {
+        "function_zh": "学习与方法",
+        "patterns": [
+          "It is important to ...",
+          "I find it ... to ..."
+        ],
+        "grammar_zh": "it 形式主语与动词不定式",
+        "block": 1,
+        "pattern_task": "用本周句型 It is important to ... / I find it ... to ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "旅行与经历",
+        "patterns": [
+          "Have you ever ...?",
+          "I have been to ..."
+        ],
+        "grammar_zh": "现在完成时",
+        "block": 2,
+        "pattern_task": "用本周句型 Have you ever ...? / I have been to ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "环境与责任",
+        "patterns": [
+          "We should ... so that ...",
+          "If we ..., ..."
+        ],
+        "grammar_zh": "状语从句与情态动词",
+        "block": 3,
+        "pattern_task": "用本周句型 We should ... so that ... / If we ..., ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "未来与职业",
+        "patterns": [
+          "I want to be ... because ...",
+          "By 2030, ..."
+        ],
+        "grammar_zh": "原因状语从句与将来表达",
+        "block": 4,
+        "pattern_task": "用本周句型 I want to be ... because ... / By 2030, ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      }
+    ],
+    "junior": [
+      {
+        "function_zh": "自我管理与情绪",
+        "patterns": [
+          "It is ... that ...",
+          "I was so ... that ..."
+        ],
+        "grammar_zh": "宾语从句与 so...that",
+        "block": 1,
+        "pattern_task": "用本周句型 It is ... that ... / I was so ... that ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "人际关系",
+        "patterns": [
+          "... is what ...",
+          "The more ..., the more ..."
+        ],
+        "grammar_zh": "名词性从句与比较结构",
+        "block": 2,
+        "pattern_task": "用本周句型 ... is what ... / The more ..., the more ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "社会与科技",
+        "patterns": [
+          "... has changed ...",
+          "Not only ..., but also ..."
+        ],
+        "grammar_zh": "现在完成时与并列结构",
+        "block": 3,
+        "pattern_task": "用本周句型 ... has changed ... / Not only ..., but also ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "观点与论证",
+        "patterns": [
+          "Some people believe that ...",
+          "Although ..., ..."
+        ],
+        "grammar_zh": "让步状语从句与被动语态",
+        "block": 4,
+        "pattern_task": "用本周句型 Some people believe that ... / Although ..., ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      }
+    ],
+    "senior": [
+      {
+        "function_zh": "学习与认知",
+        "patterns": [
+          "It is widely believed that ...",
+          "What matters is ..."
+        ],
+        "grammar_zh": "主语从句与表语从句",
+        "block": 1,
+        "pattern_task": "用本周句型 It is widely believed that ... / What matters is ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "社会与责任",
+        "patterns": [
+          "... plays a vital role in ...",
+          "Only by ... can we ..."
+        ],
+        "grammar_zh": "非谓语动词与倒装",
+        "block": 2,
+        "pattern_task": "用本周句型 ... plays a vital role in ... / Only by ... can we ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "科技与未来",
+        "patterns": [
+          "... is likely to ...",
+          "As ... develops, ..."
+        ],
+        "grammar_zh": "定语从句与非限制性定语从句",
+        "block": 3,
+        "pattern_task": "用本周句型 ... is likely to ... / As ... develops, ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      },
+      {
+        "function_zh": "文化与发展",
+        "patterns": [
+          "Not only does ..., but ...",
+          "It is ... that ..."
+        ],
+        "grammar_zh": "强调句与高级衔接",
+        "block": 4,
+        "pattern_task": "用本周句型 Not only does ..., but ... / It is ... that ... 说或写 3 句，至少使用 3 个本周目标词。",
+        "schema": "cijie-grammar-scope-v186-1.0"
+      }
+    ]
+  },
+  "blocks_per_stage": 4,
+  "total_blocks": 24,
+  "synthetic": true,
+  "human_review": false,
+  "boundary": "句型与语法板块为项目原创学段功能梯度，不是官方课标语法条目；每周句型任务为输出提示，不自动评分。"
+}

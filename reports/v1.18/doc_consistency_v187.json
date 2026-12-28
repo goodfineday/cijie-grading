@@ -1,0 +1,625 @@
+{
+  "version": "1.87.0",
+  "ok": true,
+  "issues": [],
+  "total": 123,
+  "passed": 123,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "version_1_87_0",
+      "ok": true,
+      "detail": "1.87.0"
+    },
+    {
+      "name": "pyproject_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_desc",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_package_data_json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "citation_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "citation_meta_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zenodo_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zenodo_desc_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_v187_bullet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_history",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_src_synced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog_1_87",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog_entry_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "roadmap_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "model_card_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "data_card_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sdk_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lexicon_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "grade_alignment_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc:docs/UPGRADE_NOTES_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/LEARNING_LOOP_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/SEMANTIC_QA_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/READABILITY_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/AUDIO_MANIFEST_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/AUDIO_PRODUCTION_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/ANCHOR_STORIES_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/GRAMMAR_SCOPE_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/MASTERY_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/LOAD_LEVEL_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/WRITING_FEEDBACK_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/CONTENT_QUALITY_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/TEACHER_CLASS_REPORT_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/PROJECT_HEALTH_v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:dist/cijie-learning-loop-guide-v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:dist/cijie-anchor-stories-v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:dist/cijie-teacher-class-sample-v1.87.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "export:load_anchor_stories_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:audit_anchor_stories_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_course_packs_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_advanced_packs_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_stage_course_pack_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_course_map_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:new_learning_state_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:set_load_level_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:record_practice_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_skill_review_queue_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_mastery_profile_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:summarize_learning_state_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_daily_plan_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_next_steps_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_parent_summary_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_teacher_class_report_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:render_teacher_class_report_markdown_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:evaluate_writing_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_weekly_check_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_audio_manifest_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_audio_production_plan_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_learning_pack_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:learning_pack_v187_public",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_daily_plan_untouched",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_course_summary",
+      "ok": true,
+      "detail": "{'stage_count': 6, 'core_words_per_stage': 300, 'core_words_total': 1800, 'advanced_words_total': 1400, 'total_course_words': 3200, 'core_weeks_total': 72, 'advanced_weeks_total': 56, 'total_weeks': 128, 'placement_items': 42, 'total_reading_weeks': 128, 'weekly_reader_rows': 128, 'unique_weekly_rea"
+    },
+    {
+      "name": "pack_anchor_audit_summary",
+      "ok": true,
+      "detail": "{'schema': 'cijie-anchor-audit-v187-1.0', 'stories': 12, 'unique_ids': 12, 'by_stage': {'primary_low': 2, 'primary_mid': 2, 'primary_high': 2, 'bridge': 2, 'junior': 2, 'senior': 2}, 'avg_word_count': 123.8, 'min_word_count': 81, 'max_word_count': 162, 'avg_known_word_coverage': 0.995, 'min_known_wo"
+    },
+    {
+      "name": "pack_audio_summary",
+      "ok": true,
+      "detail": "{'schema': 'cijie-audio-manifest-v187-1.0', 'rows': 6540, 'word_rows': 3200, 'sentence_rows': 3200, 'passage_rows': 128, 'anchor_story_rows': 12, 'bundled_audio_files': 0}"
+    },
+    {
+      "name": "pack_audio_plan",
+      "ok": true,
+      "detail": "{'tier1_reader_and_primary_words': {'name_zh': '第一优先级：读本/锚定故事 + 小学低中核心词', 'items': 940, 'estimated_seconds': 14420.0, 'estimated_minutes': 240.3}, 'tier2_words_and_primary_sentences': {'name_zh': '第二优先级：其余学段单词 + 小学低中例句', 'items': 3200, 'estimated_seconds': 9200.0, 'estimated_minutes': 153.3}, 'tier3"
+    },
+    {
+      "name": "pack_load_level_policy",
+      "ok": true,
+      "detail": "{'support': {'name_zh': '支持', 'minutes_delta': 0, 'optional_limit': 2, 'challenge_extension': False, 'note': '核心任务不变，选做任务最多 2 项；先保证每天完成核心任务。'}, 'standard': {'name_zh': '标准', 'minutes_delta': 0, 'optional_limit': 3, 'challenge_extension': False, 'note': '核心任务 + 最多 3 项选做任务，按学段建议时长进行。'}, 'challenge': {"
+    },
+    {
+      "name": "pack_boundary_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_not_official",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_mastery_model",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_file_exists",
+      "ok": true,
+      "detail": "3591254"
+    },
+    {
+      "name": "build_bytes_sha_match",
+      "ok": true,
+      "detail": "fddeabfbd3b39f2dc87f79d1cc484cf06696a7f84c7df3b766be4cfe4d3f4c94"
+    },
+    {
+      "name": "build_fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_course",
+      "ok": true,
+      "detail": "128"
+    },
+    {
+      "name": "build_anchor",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_readability",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_audio",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_grammar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_loop_v187_state_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_state_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:load_level",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:challenge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:extension_reading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:indexedDB",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:idbPut",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:hydrateStateFromIdb",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:beforeunload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:visibilitychange",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:锚定故事",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:修订清单",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:句末标点",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:小写 i",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:重复较多的实词",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:句首变化",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:6,540",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:synthetic=true / human_review=false",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:真实学生数据 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_bundled_audio",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audit_v187",
+      "ok": true,
+      "detail": "110/110"
+    },
+    {
+      "name": "semantic_precheck_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readability_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reader_audit_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_story_audit_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_story_by_stage",
+      "ok": true,
+      "detail": "{'primary_low': 2, 'primary_mid': 2, 'primary_high': 2, 'bridge': 2, 'junior': 2, 'senior': 2}"
+    },
+    {
+      "name": "audio_manifest_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audio_manifest_pending",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audio_plan_v187",
+      "ok": true,
+      "detail": "{'tier1_reader_and_primary_words': {'name_zh': '第一优先级：读本/锚定故事 + 小学低中核心词', 'items': 940, 'estimated_seconds': 14420.0, 'estimated_minutes': 240.3}, 'tier2_words_and_primary_sentences': {'name_zh': '第二优先级：其余学段单词 + 小学低中例句', 'items': 3200, 'estimated_seconds': 9200.0, 'estimated_minutes': 153.3}, 'tier3"
+    },
+    {
+      "name": "audio_plan_ops",
+      "ok": true,
+      "detail": "(16, 6, 8)"
+    },
+    {
+      "name": "content_quality_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "review_calibration_v187",
+      "ok": true,
+      "detail": "{'likely_false_positive': 26, 'needs_human_spotcheck': 7}"
+    },
+    {
+      "name": "teacher_sample_v187",
+      "ok": true,
+      "detail": "['schema', 'version', 'date', 'student_count', 'active_count', 'avg_attempts', 'avg_accuracy_pct', 'avg_mastered']"
+    },
+    {
+      "name": "health_v187",
+      "ok": true,
+      "detail": "39/39"
+    },
+    {
+      "name": "history_guard_v187",
+      "ok": true,
+      "detail": "67/67"
+    },
+    {
+      "name": "frozen_v186_intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_data_1_87_manifest",
+      "ok": true,
+      "detail": "{'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 15753, 'senses_phrases': 4535, 'word_topics': 9314, 'words_tagged': 8848, 'usage_notes': 3145, 'content_provenance': 15753}"
+    },
+    {
+      "name": "dist_data_stage_packs_v187",
+      "ok": true,
+      "detail": "('1.87.0', 31100, 22)"
+    },
+    {
+      "name": "dist_data_notice_synced_v187",
+      "ok": true,
+      "detail": "21058"
+    },
+    {
+      "name": "ci_v187_job",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ci_v186_frozen_only",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

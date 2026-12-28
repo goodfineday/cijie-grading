@@ -1,0 +1,333 @@
+{
+ "schema": "cijie-anchor-stories-v187-1.0",
+ "version": "1.87.0",
+ "stories": [
+  {
+   "id": "as187_primary_low_01",
+   "stage": "primary_low",
+   "title": "The Red Kite",
+   "genre": "narrative",
+   "theme": "family and play",
+   "text": "Today is a sunny day. A girl and her brother go to the field with a red kite. The wind is soft. The kite goes up, up, up. Then it comes down behind a big tree. Her brother runs to get it. A brown dog is near the kite. The dog is friendly. Her brother smiles and says, \"Thank you, little dog!\" They play with the kite again. At home, they tell their mother about the dog. She says, \"What a nice day!\"",
+   "zh": "今天是个晴天。一个女孩和她的弟弟带着一只红风筝去田野。风很轻。风筝越飞越高。后来它落在一棵大树后面。弟弟跑过去捡。一只棕色的狗在风筝旁边。这只狗很友好。弟弟笑着说：“谢谢你，小狗！”他们又一起玩风筝。回到家，他们把小狗的事告诉了妈妈。妈妈说：“多么美好的一天啊！”",
+   "questions": [
+    {
+     "q": "Where do the girl and her brother go?",
+     "answer": "They go to the field."
+    },
+    {
+     "q": "What colour is the kite?",
+     "answer": "It is red."
+    },
+    {
+     "q": "Why does the brother smile at the dog?",
+     "answer": "Because the dog is friendly and stays near the kite."
+    },
+    {
+     "q": "What do they tell their mother at home?",
+     "answer": "They tell her about the dog."
+    }
+   ]
+  },
+  {
+   "id": "as187_primary_low_02",
+   "stage": "primary_low",
+   "title": "Breakfast for Grandma",
+   "genre": "narrative",
+   "theme": "family and help",
+   "text": "On Saturday morning, a little girl gets up early. Grandma is still in bed. The girl goes to the kitchen. She puts bread and butter on a plate. She washes an apple and cuts it into small pieces. She pours a glass of milk. Then she carries the plate to Grandma's room. \"Good morning, Grandma! I made breakfast for you,\" she says. Grandma is very happy. \"Thank you. You are a kind girl,\" she says. They eat together by the window.",
+   "zh": "星期六早上，一个小女孩早早起床。奶奶还在床上。女孩走进厨房。她把面包和黄油放在盘子里。她洗了一个苹果，把它切成小块。她倒了一杯牛奶。然后她把盘子端到奶奶的房间。“早上好，奶奶！我给您做了早餐。”她说。奶奶非常开心。“谢谢你，你是个善良的女孩。”她说。她们一起在窗边吃早餐。",
+   "questions": [
+    {
+     "q": "When does the girl get up?",
+     "answer": "She gets up early on Saturday morning."
+    },
+    {
+     "q": "What food and drink does she bring?",
+     "answer": "Bread, butter, an apple and a glass of milk."
+    },
+    {
+     "q": "How does Grandma feel?",
+     "answer": "She is very happy."
+    },
+    {
+     "q": "Where do they eat together?",
+     "answer": "They eat by the window."
+    }
+   ]
+  },
+  {
+   "id": "as187_primary_mid_01",
+   "stage": "primary_mid",
+   "title": "The Rainy Camp",
+   "genre": "narrative",
+   "theme": "camping and weather",
+   "text": "The class goes to the forest for a camp on Friday. They put up the tent near a clear river. In the afternoon, dark clouds cover the sky. A strong wind begins to blow, and then the rain falls. Thunder makes a loud noise. Some children feel afraid. Their teacher smiles and says, \"Be careful, and stay in the tent. The storm will pass.\" They play a word game and sing a quiet song. After an hour, the rain stops. The sun comes out, and a rainbow appears over the trees. \"We were brave,\" says one boy. Everyone laughs and steps out to see the bright sky.",
+   "zh": "星期五，全班同学去森林露营。他们在一条清澈的河边搭起帐篷。下午，乌云遮住了天空。大风开始刮起来，接着下起了雨。雷声很大。有些孩子感到害怕。老师笑着说：“小心一点，待在帐篷里。暴风雨会过去的。”他们玩了一个单词游戏，还唱了一首安静的歌。一个小时后，雨停了。太阳出来了，一道彩虹出现在树林上方。“我们很勇敢。”一个男孩说。大家都笑了，走出帐篷去看明亮的天空。",
+   "questions": [
+    {
+     "q": "Where do the students put up the tent?",
+     "answer": "Near a clear river in the forest."
+    },
+    {
+     "q": "What do they do while it rains?",
+     "answer": "They play a word game and sing a quiet song."
+    },
+    {
+     "q": "What appears after the rain stops?",
+     "answer": "A rainbow appears over the trees."
+    },
+    {
+     "q": "Why does the teacher tell them to stay in the tent?",
+     "answer": "Because the storm is strong and they need to be careful."
+    }
+   ]
+  },
+  {
+   "id": "as187_primary_mid_02",
+   "stage": "primary_mid",
+   "title": "The Library Helper",
+   "genre": "narrative",
+   "theme": "reading and helping",
+   "text": "Every Wednesday afternoon, a boy named Ben helps at the school library. He is polite and quiet. First, he carries the books back to the shelf. He puts each book in the right place. Then he writes the date on a small card. One day, a little girl cannot find the book about dolphins. Ben remembers the photo on the cover. He walks to the corner and finds it behind a large box. The girl is very happy. She says, \"Thank you! I love this book.\" Ben smiles. He likes helping people find stories, and he also learns about new books every week.",
+   "zh": "每个星期三下午，一个叫本的男孩在学校图书馆帮忙。他有礼貌，也很安静。首先，他把书搬回书架。他把每本书放到正确的位置。然后他在一张小卡片上写日期。一天，一个小女孩找不到那本关于海豚的书。本记得封面上的照片。他走到角落，在一个大箱子后面找到了它。女孩非常开心。她说：“谢谢你！我很喜欢这本书。”本笑了。他喜欢帮人们找到故事，而且每周也能认识新书。",
+   "questions": [
+    {
+     "q": "What does Ben do first at the library?",
+     "answer": "He carries the books back to the shelf."
+    },
+    {
+     "q": "What book is the little girl looking for?",
+     "answer": "The book about dolphins."
+    },
+    {
+     "q": "How does Ben know where the book is?",
+     "answer": "He remembers the photo on the cover."
+    },
+    {
+     "q": "Why does Ben like helping at the library?",
+     "answer": "He likes helping people find stories and learning about new books."
+    }
+   ]
+  },
+  {
+   "id": "as187_primary_high_01",
+   "stage": "primary_high",
+   "title": "The Bridge Project",
+   "genre": "narrative",
+   "theme": "teamwork and community",
+   "text": "Our village has a small bridge across the river, but the old wood is broken in two places. One Monday, our teacher asks our class to think of a way to help. We form four teams and make a careful plan. My team measures the bridge and draws a new design. Another team writes a letter to the town council. We also visit nearby homes and ask families what they need. Many people say the bridge is important for children and older adults. After two weeks, we present our project at the community meeting. The local office agrees to repair it. We feel proud because our small effort brought people together and made our village safer.",
+   "zh": "我们村里有一座横跨小河的小桥，但旧木头有两处断了。星期一，老师让我们班想办法帮忙。我们分成四个小组，制定了仔细的计划。我所在的小组测量了桥，并画出了新设计。另一个小组给镇议会写了一封信。我们还走访了附近的家庭，询问他们需要什么。很多人都说，这座桥对孩子和老人很重要。两周后，我们在社区会议上展示了项目。当地办公室同意修桥。我们感到很自豪，因为我们小小的努力把人们聚在一起，也让我们的村庄更安全。",
+   "questions": [
+    {
+     "q": "What is wrong with the old bridge?",
+     "answer": "The old wood is broken in two places."
+    },
+    {
+     "q": "What does the writer's team do?",
+     "answer": "It measures the bridge and draws a new design."
+    },
+    {
+     "q": "Why do they visit nearby homes?",
+     "answer": "To ask families what they need."
+    },
+    {
+     "q": "Why do the students feel proud?",
+     "answer": "Their effort brought people together and made the village safer."
+    }
+   ]
+  },
+  {
+   "id": "as187_primary_high_02",
+   "stage": "primary_high",
+   "title": "The School Garden",
+   "genre": "narrative",
+   "theme": "nature and responsibility",
+   "text": "Last spring, our school had a corner full of stones and dry grass. Nobody wanted to go there. Then our science teacher suggested making a small garden. At first, some students thought it was too difficult. We had little money and no experience. However, we decided to try. Each class chose a small piece of land. We pulled out the stones, carried fresh soil and planted seeds. Every morning, two students watered the plants and wrote notes about the weather. After a month, green leaves appeared. By June, we had tomatoes, beans and sunflowers. We invited our parents to see the garden and taste the food. I learned that patience and daily care can turn an empty place into something beautiful.",
+   "zh": "去年春天，我们学校有一个角落，满是石头和干草。没人愿意去那里。后来，科学老师建议建一个小花园。起初，有些学生觉得太难了。我们钱不多，也没有经验。不过，我们决定试一试。每个班认领一小块地。我们拔掉石头，搬来新土，种下种子。每天早上，两名学生给植物浇水，并记录天气。一个月后，绿叶冒了出来。到了六月，我们有了西红柿、豆角和向日葵。我们邀请父母来参观花园、品尝食物。我明白了，耐心和每天的照料可以让一块空地变成美丽的地方。",
+   "questions": [
+    {
+     "q": "What was the corner of the school like at first?",
+     "answer": "It was full of stones and dry grass."
+    },
+    {
+     "q": "Why did some students think the project was difficult?",
+     "answer": "The school had little money and they had no experience."
+    },
+    {
+     "q": "What did the students do every morning?",
+     "answer": "Two students watered the plants and wrote notes about the weather."
+    },
+    {
+     "q": "What did the writer learn?",
+     "answer": "Patience and daily care can make an empty place beautiful."
+    }
+   ]
+  },
+  {
+   "id": "as187_bridge_01",
+   "stage": "bridge",
+   "title": "The Mountain Path",
+   "genre": "narrative",
+   "theme": "courage and teamwork",
+   "text": "Last summer, I joined a youth walking group for a two-day journey in the mountains. On the first morning, the path was wide and easy. We talked and laughed as we walked past small farms and a clear stream. By midday, the weather changed. Thick fog covered the top of the mountain, and the rocks became wet and slippery. Our guide told us to walk slowly and stay close. I felt anxious because I could not see the next sign. A girl in front of me noticed my worry. She shared her spare walking stick and said, \"We will get there together.\" We continued for another hour, checking each step. When we finally reached the shelter, I felt a deep sense of relief. The journey taught me that courage does not mean having no fear; it means accepting help and moving forward carefully.",
+   "zh": "去年夏天，我参加了一个青年徒步小组，在山里进行了为期两天的旅程。第一天早上，小路又宽又好走。我们一边走一边聊天大笑，经过小农场和清澈的小溪。到了中午，天气变了。浓雾遮住了山顶，岩石变得又湿又滑。向导让我们慢慢走，靠得近一些。我感到焦虑，因为看不见下一个路标。前面的一个女孩注意到了我的担忧。她把自己的备用登山杖借给我，说：“我们会一起到达的。”我们又走了一个小时，每一步都小心确认。当我们终于到达避风棚时，我感到深深的宽慰。这次旅程让我明白，勇敢不是没有恐惧，而是接受帮助并谨慎前行。",
+   "questions": [
+    {
+     "q": "How did the weather change by midday?",
+     "answer": "Thick fog covered the mountain and the rocks became wet and slippery."
+    },
+    {
+     "q": "Why did the writer feel anxious?",
+     "answer": "Because they could not see the next sign."
+    },
+    {
+     "q": "How did the girl help the writer?",
+     "answer": "She shared her spare walking stick and encouraged him or her."
+    },
+    {
+     "q": "What does courage mean according to the story?",
+     "answer": "Accepting help and moving forward carefully even when afraid."
+    }
+   ]
+  },
+  {
+   "id": "as187_bridge_02",
+   "stage": "bridge",
+   "title": "The Class Debate",
+   "genre": "narrative",
+   "theme": "debate and confidence",
+   "text": "Our class held a debate about whether students should do homework on the weekend. I was chosen to speak for the idea that weekends should include some free time for sports and reading, but that short review tasks can still help. At first, my hands shook and my voice was low. I was afraid that my argument was not strong enough. My partner helped me organize three clear reasons and find an example from our own experience. During the debate, I spoke more slowly and looked at the audience. When someone from the other side asked a difficult question, I paused, repeated the question, and gave a direct answer. We did not win every point, but many classmates said our ideas were clear. I learned that confidence grows through preparation and practice, not through pretending to know everything.",
+   "zh": "我们班举行了一场辩论，讨论学生周末是否应该做作业。我被选为一方发言：周末应留出运动、阅读的自由时间，但短小的复习任务仍有帮助。起初，我的手在发抖，声音也很低。我担心自己的论点不够有力。搭档帮我整理出三条清楚的理由，并从我们自己的经历中找一个例子。辩论时，我放慢语速，看着观众。当对方问了一个难题时，我停顿了一下，重复问题，然后直接回答。我们没有在每一点上获胜，但很多同学说我们的想法很清楚。我明白了，自信来自准备和练习，而不是假装什么都懂。",
+   "questions": [
+    {
+     "q": "What was the debate about?",
+     "answer": "Whether students should do homework on the weekend."
+    },
+    {
+     "q": "How did the writer feel at the beginning?",
+     "answer": "Nervous: hands shook and voice was low."
+    },
+    {
+     "q": "What did the writer do when facing a difficult question?",
+     "answer": "Paused, repeated the question, and gave a direct answer."
+    },
+    {
+     "q": "What did the writer learn about confidence?",
+     "answer": "It grows through preparation and practice."
+    }
+   ]
+  },
+  {
+   "id": "as187_junior_01",
+   "stage": "junior",
+   "title": "The Rooftop Garden",
+   "genre": "narrative",
+   "theme": "environment and community",
+   "text": "Every morning, commuters pass the old community center without looking up. The flat roof was empty and dusty for years. Last spring, a group of teenagers decided to change it. They applied for a small grant, collected used boxes, and carried soil up the stairs in bags. It was hard work, and some adults doubted that plants could survive above the noisy street. The students did not let the doubt stop them. They studied how sunlight moves across the roof, chose vegetables that need little water, and invited younger children to join. Within three months, green rows of lettuce and tomatoes covered the roof. The garden also became a small classroom. Volunteers now teach families how to grow food at home. The project shows how a simple solution can turn a forgotten space into a shared resource and a source of pride.",
+   "zh": "每天早上，通勤的人经过旧社区中心时都不会抬头看一眼。平坦的屋顶多年来空荡荡的，满是灰尘。去年春天，一群青少年决定改变它。他们申请了一笔小额资助，收集旧箱子，把土一袋袋搬上楼梯。这很辛苦，有些成年人怀疑植物能否在嘈杂的街道上方存活。学生们没有让怀疑阻止自己。他们研究阳光如何穿过屋顶，选择需水量少的蔬菜，还邀请更小的孩子加入。三个月内，一排排绿色生菜和西红柿覆盖了屋顶。花园还成了一个小课堂。志愿者教家庭如何在家种菜。这个项目表明，一个简单的解决办法可以把被遗忘的空间变成共享资源和自豪感的来源。",
+   "questions": [
+    {
+     "q": "What did the teenagers decide to change?",
+     "answer": "The empty, dusty rooftop of the old community center."
+    },
+    {
+     "q": "Why did some adults doubt the plan?",
+     "answer": "They doubted that plants could survive above the noisy street."
+    },
+    {
+     "q": "What did the students study before planting?",
+     "answer": "How sunlight moves across the roof and which vegetables need little water."
+    },
+    {
+     "q": "What shows that the project is a success?",
+     "answer": "Green vegetables cover the roof and volunteers teach families to grow food."
+    }
+   ]
+  },
+  {
+   "id": "as187_junior_02",
+   "stage": "junior",
+   "title": "The Robot Club",
+   "genre": "narrative",
+   "theme": "science and innovation",
+   "text": "When the school announced a robotics challenge, nobody expected our small club to finish the task. We had one old kit, a few tools, and very little time. Our goal was to build a machine that could sort waste into paper, plastic, and metal. At the beginning, our robot moved in the wrong direction and dropped every bottle. We felt disappointed, but our teacher encouraged us to look closely at each failure. We kept a record of every test, compared the results, and changed one part at a time. After several weeks, the robot could recognize a plastic bottle and place it in the right box. We did not win first prize, but our design received special praise for its practical purpose. More importantly, I learned that scientific progress depends on patience, careful observation, and the courage to try again.",
+   "zh": "学校宣布机器人挑战赛时，没人想到我们的小社团能完成任务。我们只有一套旧器材、几件工具，时间也很少。目标是造一台能把垃圾分成纸、塑料和金属的机器。起初，我们的机器人走错方向，还把每个瓶子都掉了。我们很失望，但老师鼓励我们仔细观察每一次失败。我们记录每次测试，比较结果，每次只改一个零件。几周后，机器人能认出塑料瓶并把它放进正确的箱子。我们没有得第一名，但我们的设计因实用目的获得了特别表扬。更重要的是，我明白了科学进步依赖耐心、仔细观察和重新尝试的勇气。",
+   "questions": [
+    {
+     "q": "What was the club's goal?",
+     "answer": "To build a machine that could sort waste into paper, plastic, and metal."
+    },
+    {
+     "q": "What went wrong at the beginning?",
+     "answer": "The robot moved in the wrong direction and dropped every bottle."
+    },
+    {
+     "q": "How did the students improve the robot?",
+     "answer": "They recorded each test, compared results, and changed one part at a time."
+    },
+    {
+     "q": "What did the writer learn?",
+     "answer": "Scientific progress depends on patience, careful observation, and courage to try again."
+    }
+   ]
+  },
+  {
+   "id": "as187_senior_01",
+   "stage": "senior",
+   "title": "Rethinking the Old Market",
+   "genre": "narrative",
+   "theme": "culture and urban renewal",
+   "text": "For decades, the old market stood at the center of our town, a traditional place where farmers sold vegetables and neighbors exchanged stories. In recent years, however, the building suffered from poor lighting and crowded passages, and many younger residents chose supermarkets instead. When the municipal government proposed a comprehensive renewal plan, opinions were divided. Some business owners feared that a modern market would lose its distinctive character and become another ordinary shopping center. Our student research group spent a semester documenting daily life there. We interviewed elderly shoppers, observed how people moved through the stalls, and illustrated the problem with photographs and diagrams. Our final report argued that preservation and improvement need not contradict each other. We suggested keeping the small stalls and the open courtyard while adding clear signs, better waste management and safe walkways. The council accepted several proposals. The experience taught me that a thoughtful interpretation of local culture can guide practical policy and contribute to genuine prosperity.",
+   "zh": "几十年来，老市场一直矗立在我们镇中心，那是一个传统的地方，农民在那里卖菜，邻居们互相聊家常。然而近年来，这座建筑灯光昏暗、通道拥挤，许多年轻居民转而选择超市。当市政府提出一项综合更新计划时，意见出现分歧。一些商户担心现代化的市场会失去独特风格，变成又一个普通的购物中心。我们学生研究小组用了一个学期记录那里的日常生活。我们采访年长的顾客，观察人们在摊位间走动的方式，并用照片和图表说明问题。我们的最终报告认为，保护与改善不必相互矛盾。我们建议保留小摊位和敞开庭院，同时增加清晰标识、更好的垃圾管理和安全的步道。议会接受了若干建议。这段经历让我明白，对地方文化的审慎理解可以指导务实的政策，并促进真正的繁荣。",
+   "questions": [
+    {
+     "q": "Why did many younger residents choose supermarkets?",
+     "answer": "Because the old market had poor lighting and crowded passages."
+    },
+    {
+     "q": "What did some business owners fear?",
+     "answer": "That a modern market would lose its distinctive character."
+    },
+    {
+     "q": "What methods did the student group use to study the market?",
+     "answer": "Interviews, observation, photographs and diagrams."
+    },
+    {
+     "q": "What was the group's main argument?",
+     "answer": "Preservation and improvement need not contradict each other."
+    }
+   ]
+  },
+  {
+   "id": "as187_senior_02",
+   "stage": "senior",
+   "title": "The Student Research Team",
+   "genre": "narrative",
+   "theme": "science and inquiry",
+   "text": "Our biology teacher once asked a simple question: why did the small pond behind the school lose its frogs? At first, we assumed the answer was obvious. We wanted to blame pollution, but we had no evidence. To investigate properly, our team designed a six-week study. We measured water temperature, recorded rainfall, counted insects and noted how often visitors walked near the shore. Our early observations seemed confusing because frog numbers dropped even in weeks when the water looked clean. Then we noticed that a new drain had changed the direction of the stream, creating deeper, colder pools and destroying the shallow grass where young frogs hide. We presented this interpretation with all our data, including the uncertainties. Our conclusion led the school to restore part of the stream bank. The project demonstrated that a scientific explanation requires precision, patience and the willingness to abandon a convenient assumption.",
+   "zh": "生物老师曾问了一个简单的问题：学校后面的小池塘为什么没有了青蛙？起初，我们以为答案很明显。我们想归咎于污染，但没有证据。为了认真调查，我们团队设计了一项为期六周的研究。我们测量水温，记录降雨量，统计昆虫数量，还记录访客靠近岸边的频率。早期的观察似乎令人困惑，因为即使在水看起来很干净的几周里，青蛙数量也下降了。后来我们注意到，一条新排水沟改变了溪流方向，形成了更深更冷的水潭，并破坏了幼蛙藏身的浅草地。我们用全部数据展示了这一解释，包括其中的不确定性。我们的结论促使学校修复了一部分溪岸。这个项目表明，科学解释需要精确、耐心，以及放弃便利假设的意愿。",
+   "questions": [
+    {
+     "q": "What question did the biology teacher ask?",
+     "answer": "Why the small pond behind the school lost its frogs."
+    },
+    {
+     "q": "Why was the team's early observation confusing?",
+     "answer": "Frog numbers dropped even when the water looked clean."
+    },
+    {
+     "q": "What did the team finally discover?",
+     "answer": "A new drain changed the stream, creating deeper cold pools and destroying shallow grass."
+    },
+    {
+     "q": "What did the project demonstrate about scientific explanation?",
+     "answer": "It requires precision, patience, and willingness to abandon a convenient assumption."
+    }
+   ]
+  }
+ ],
+ "synthetic": true,
+ "human_review": false,
+ "note": "项目原创连续叙事锚定故事首批 12 篇（六学段各 2 篇），AI 辅助原创，未经真人教师复核；不等同 128 周全覆盖。"
+}

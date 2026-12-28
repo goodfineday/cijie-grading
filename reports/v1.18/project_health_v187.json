@@ -1,0 +1,234 @@
+{
+  "kind": "project_health_v187",
+  "version": "1.87.0",
+  "ok": true,
+  "total": 39,
+  "passed": 39,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "version_1_87_0",
+      "ok": true,
+      "detail": "1.87.0"
+    },
+    {
+      "name": "app_audit_all",
+      "ok": true,
+      "detail": "110/110"
+    },
+    {
+      "name": "core_1800_adv_1400",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "weeks_128",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "course_map",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "weekly_readers_128",
+      "ok": true,
+      "detail": "(128, 128)"
+    },
+    {
+      "name": "target_coverage_100",
+      "ok": true,
+      "detail": "1.0"
+    },
+    {
+      "name": "known_coverage_high",
+      "ok": true,
+      "detail": "0.996"
+    },
+    {
+      "name": "reader_precheck_0",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "anchor_stories_12",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "anchor_audit_passed",
+      "ok": true,
+      "detail": "0.995"
+    },
+    {
+      "name": "anchor_assignments_22",
+      "ok": true,
+      "detail": "22"
+    },
+    {
+      "name": "anchor_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audio_6540_zero",
+      "ok": true,
+      "detail": "6540"
+    },
+    {
+      "name": "audio_production_plan",
+      "ok": true,
+      "detail": "553.7"
+    },
+    {
+      "name": "content_quality_0_blockers",
+      "ok": true,
+      "detail": "(3200, 0)"
+    },
+    {
+      "name": "review_calibration",
+      "ok": true,
+      "detail": "{'likely_false_positive': 26, 'needs_human_spotcheck': 7}"
+    },
+    {
+      "name": "semantic_precheck_0",
+      "ok": true,
+      "detail": "(3200, 0)"
+    },
+    {
+      "name": "mastery_4d_spaced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "load_levels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "writing_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_real_data_claims",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "boundary_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc:LEARNING_LOOP_v1.87.md",
+      "ok": true,
+      "detail": "6624"
+    },
+    {
+      "name": "doc:SEMANTIC_QA_v1.87.md",
+      "ok": true,
+      "detail": "1950"
+    },
+    {
+      "name": "doc:READABILITY_v1.87.md",
+      "ok": true,
+      "detail": "560"
+    },
+    {
+      "name": "doc:AUDIO_MANIFEST_v1.87.md",
+      "ok": true,
+      "detail": "576"
+    },
+    {
+      "name": "doc:AUDIO_PRODUCTION_v1.87.md",
+      "ok": true,
+      "detail": "553"
+    },
+    {
+      "name": "doc:ANCHOR_STORIES_v1.87.md",
+      "ok": true,
+      "detail": "460"
+    },
+    {
+      "name": "doc:GRAMMAR_SCOPE_v1.87.md",
+      "ok": true,
+      "detail": "2767"
+    },
+    {
+      "name": "doc:MASTERY_v1.87.md",
+      "ok": true,
+      "detail": "974"
+    },
+    {
+      "name": "doc:LOAD_LEVEL_v1.87.md",
+      "ok": true,
+      "detail": "607"
+    },
+    {
+      "name": "doc:WRITING_FEEDBACK_v1.87.md",
+      "ok": true,
+      "detail": "466"
+    },
+    {
+      "name": "doc:CONTENT_QUALITY_v1.87.md",
+      "ok": true,
+      "detail": "665"
+    },
+    {
+      "name": "doc:TEACHER_CLASS_REPORT_v1.87.md",
+      "ok": true,
+      "detail": "947"
+    },
+    {
+      "name": "doc:UPGRADE_NOTES_v1.87.md",
+      "ok": true,
+      "detail": "4587"
+    },
+    {
+      "name": "dist_app_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_guide_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_storybook_exists",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "core_words": 1800,
+    "advanced_words": 1400,
+    "total_words": 3200,
+    "weeks": 128,
+    "weekly_readers": 128,
+    "anchor_stories": 12,
+    "anchor_story_assignments": 22,
+    "avg_target_word_coverage": 1.0,
+    "avg_known_word_coverage": 0.996,
+    "audio_manifest_rows": 6540,
+    "audio_anchor_story_rows": 12,
+    "bundled_audio": 0,
+    "audio_production_minutes": 553.7,
+    "content_quality_blockers": 0,
+    "calibration": {
+      "likely_false_positive": 26,
+      "needs_human_spotcheck": 7
+    },
+    "grammar_blocks": 24,
+    "stage_minutes": [
+      10,
+      12,
+      15,
+      18,
+      20,
+      25
+    ]
+  }
+}

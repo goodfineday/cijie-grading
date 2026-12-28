@@ -32,11 +32,11 @@ def _rows(path: Path):
 
 class TestV171Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.86.0")
-        self.assertIn('version = "1.86.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.86.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.87.0")
+        self.assertIn('version = "1.87.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.87.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
         zen = _json(".zenodo.json")
-        self.assertEqual(zen["version"], "1.86.0")
+        self.assertEqual(zen["version"], "1.87.0")
         self.assertEqual(zen["publication_date"], "2026-12-28")
         self.assertTrue(hasattr(cijie, "TEACHER_PACK_SCHEMA"))
         self.assertTrue(callable(cijie.export_teacher_pack))

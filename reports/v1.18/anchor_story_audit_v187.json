@@ -1,0 +1,28 @@
+{
+  "schema": "cijie-anchor-audit-v187-1.0",
+  "version": "1.87.0",
+  "stories": 12,
+  "unique_ids": 12,
+  "by_stage": {
+    "primary_low": 2,
+    "primary_mid": 2,
+    "primary_high": 2,
+    "bridge": 2,
+    "junior": 2,
+    "senior": 2
+  },
+  "avg_word_count": 123.8,
+  "min_word_count": 81,
+  "max_word_count": 162,
+  "avg_known_word_coverage": 0.995,
+  "min_known_word_coverage": 0.971,
+  "avg_focus_words": 17.4,
+  "min_focus_words": 3,
+  "flagged": 0,
+  "issues": [],
+  "passed": true,
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "12 篇锚定故事为项目原创/AI 辅助原创，未经真人教师复核；只覆盖六学段各 2 篇，不等同 128 周连续故事全覆盖。"
+}

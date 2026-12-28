@@ -1,0 +1,13 @@
+{
+  "schema": "cijie-reader-audit-v186-1.0",
+  "version": "1.87.0",
+  "readers": 128,
+  "unique_ids": 128,
+  "flagged": 0,
+  "issues": [],
+  "passed": true,
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "读本审计只检查目标词覆盖、篇幅、问题数量与 ID 唯一性，不判断文学自然度或教学适切性。"
+}

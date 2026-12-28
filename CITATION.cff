@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.86.0
+version: 1.87.0
 date-released: "2026-12-28"
 license: other-open
 authors:
@@ -15,43 +15,4 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  Version 1.86 adds reading alignment and learning-loop 3.0: 128 weekly word-scenes readers (25 original target-word sentences per week; target-word coverage 1.000, lemmatized known-word coverage 0.996, original graded stories kept as extension reading); four-dimensional mastery (recognize/listen/spell/use); productive/receptive word tiers; stage time-budgeted daily plans (10/12/15/18/20/25 minutes); 24 grammar-function blocks; writing rule feedback and speaking rubrics (rule-based, not grades); 6,528-row audio manifest (still 0 bundled audio). synthetic=true / human_review=false; 0 real students and 0 human teacher ratings.
-  Version 1.85 adds course continuity and learning-loop 2.0: six core stage packs (1,800 words, 72 weeks) plus six advanced stage packs (1,400 words, 56 weeks; G1/G2 100 words x 4 weeks, G3-G7 300 words x 12 weeks), 3,200 words and 128 weeks total with a course map; a separate supplemental layer adds collocations and usage for 210 senior G7 core words (depth 300/300, senses 15/300 disclosed); reading questions, sentence cloze, Chinese-to-English production, writing workspace, shadowing self-assessment with local recording playback, easy/ok/hard review ratings, mistake diagnosis, backup import/restore, multi-profile and print sheet; placement confidence hint; 128-row readability profile, 3,200-card rule precheck, a three-role AI-simulated panel with 375-row workbench routing, and a 6,400-row audio rights manifest (0 bundled audio); single-file offline app dist/cijie-learning-loop-v1.85.html. All content remains original or AI-assisted original (synthetic=true / human_review=false); real teacher ratings 0, real student data 0, real learning-effect evidence 0; AI simulation does not impersonate humans; no score-gain or absolute zero-legal-risk claim is made. Version 1.84 delivered six independent 300-word stage course packs (1,800 words total; 12 weeks x 25 words per stage) with weekly graded reading, phonics focus, language functions and output tasks, a 42-item placement test and stage-specific daily plans; v1.83 core:  an evidence-driven learning loop: a six-stage capability map across seven dimensions (listening, speaking, reading, writing, vocabulary, grammar/pragmatics, learning strategies); four multi-entry routes (zero start, primary grade 3, junior grade 7, senior start); a 28-item original diagnostic placement check; a daily 10-20 minute plan with 1/3/7/14-day spaced review, transparent five-level mastery, parent summary and offline teacher class report; a five-dimension semantic rubric, surface-plus-cross-card semantic precheck, a 420-probe regression calibration, a 375-row human review workbench and a 600-row audio production/rights manifest; and a single-file offline app dist/cijie-learning-loop-v1.83.html. All content is original or AI-assisted original (synthetic=true / human_review=false); real teacher ratings, real student records and bundled audio files remain 0; AI simulation does not impersonate humans; no score-gain or absolute zero-legal-risk claim is made. Version 1.82 upgrades the flagship course into a stage-path and listening/speaking/writing loop: six original stage paths (primary low/mid/high, primary-to-junior bridge, junior, senior) that partition the 15,753-word lexicon by G1-G7 without overlap, each with a 12-week theme plan; a 300-item offline listening lab data set with three modes (listen-and-choose-word, listen-and-choose-meaning, dictation) using device speechSynthesis only and zero bundled audio; 7 phonics support types, a 4-level writing progression and local progress summaries; a single-file offline app dist/cijie-stage-paths-v1.82.html, a printable stage guide and a stage pack. Content quality adds token-level inflection and phrasal-verb particle/object matching (phrase heuristic misses reduced from 522 to 59), a full-library human review queue CSV, an adversarial AI pre-review calibration and blank real-pilot tracking templates. All AI-assisted and simulated data remain synthetic=true / human_review=false; real teacher ratings and real student records are 0; ethics approval, legal review, copyright registration, trademark and DOI are not yet completed; no score-gain or absolute zero-legal-risk claim is made. Version 1.81 adds the six-week flagship course loop with multi-student profiles, dictation, weekly outputs, reports and full-profile backup (app state schema 1.3).
-  CiJie Grading Framework (CGF) is an original, reproducible six-dimension,
-  six-stage English vocabulary difficulty grading framework (CGF-1.4) with a
-  Chinese learner grade-alignment layer (GAI-1.2): a 15,753-word graded lexicon
-  with 100% standard American IPA coverage, 15,753 original core gloss/example
-  entries with original Chinese translations (G1-G7 core coverage 100%),
-  4,535 senses/phrases with unique Chinese translations (1,921 senses + 2,614
-  phrases), 3,145 usage notes covering 2,852 words (top-2000/3000/5000 coverage
-  95.95%/83.47%/55.08%), 91 graded passages (13 per band G1-G7) with Chinese
-  translations and comprehension questions, 263 above-grade pre-teaching rows,
-  9,314 topic-index rows over 8,848 words (56.17%), and 11 school-stage learning
-  packs (31,100 rows). It uses an original frequency profile
-  (CiJie-Original-Frequency-1.4) computed from public-domain Project Gutenberg
-  texts and 65 original CiJie corpus texts; no wordfreq or third-party frequency
-  table is used. Version 1.78 adds a working minimal English-learning loop for
-  the primary-to-junior transition: a 300-word depth-A sample (140 nouns, 90
-  verbs, 70 adjectives; all 300 with gloss, original example, Chinese
-  translation, usage note and two retrieval item types; 242/300 with both a
-  sense and a phrase), a 12-item heuristic placement check, a transparent
-  28-day spaced plan, six decodable G3/G4 passages (>=95% coverage), a
-  single-file offline HTML app (no network, no third-party scripts/fonts/media,
-  zero bundled audio), a 300-row original recording script, and a blank
-  human-pilot kit (two 20-item forms with zero word overlap,
-  awaiting_human_data). A 23,524-row full-layer provenance/review ledger records
-  every item as synthetic=true / human_review=false; a 12-profile synthetic
-  walkthrough is a software stress test, not evidence of learning effects.
-  Version 1.73 exposes
-  an interactive CAT prototype through CLI (`cijie cat start/answer/status`) and
-  local HTTP API (`/v1/cat/session`, `/v1/cat/answer`); its parameters are
-  CJI-mapped simulation values (synthetic_parameters=true, real_evidence=false),
-  not calibrated IRT parameters, and are not for high-stakes decisions. The
-  EAP/maximum-Fisher CAT simulation (600 simulated examinees x 120 simulated
-  items; synthetic, calibration_gate.eligible=false) and learning-gain
-  simulation (240 simulated students; synthetic, not real evidence) remain
-  simulation-only. No real student data has yet been collected; human teacher
-  double-rating, ethics approval, pre-registration, legal review, copyright
-  registration, trademark, timestamp/notarization and DOI are not yet completed.
-  The package includes a high-level Python SDK, local HTTP API, multi-format
-  exporters, spaced-review loop, model card, and data card.
+  Version 1.87 adds learning-loop 3.1: 12 original continuous-narrative anchor stories (2 per stage, synthetic=true / human_review=false); four-dimensional spaced mastery (recognize/listen/spell/use; level 4 requires success on at least 3 distinct dates); stable/mastered words require all four dimensions; support/standard/challenge load levels; writing feedback 2.0 (punctuation, lowercase i, repeated words, revision checklist; not a grade); 6,540-row audio manifest (12 anchor-story scripts added, still 0 bundled audio) with tiered production plan and QC checklist; single-file offline app with localStorage + IndexedDB mirror; 15,753-word lexicon and 3,200-word / 128-week course retained; 0 real students; synthetic=true / human_review=false.

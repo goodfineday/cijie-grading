@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cijie-grading"
-version = "1.86.0"
-description = "词阶 CiJie：六维六阶词汇难度分级算法（CGF-1.4 / GAI-1.2 学段对齐）。v1.86 在六学段核心 1,800 词 + 进阶 1,400 词 = 3,200 词 / 128 周课程之上，为每周生成独立「词境读本」（本周 25 个目标词原创语境句，目标词覆盖 100%、词形还原后已知词覆盖 99.6%，原分级故事保留为拓展故事阅读）；新增认读/听辨/拼写/运用四维掌握度、输出词/认读词分层、学段限时每日计划（10–25 分钟）、24 个语法—功能板块、写作规则反馈、口语四维量表与 128 篇读本朗读脚本（音频清单 6,528 行，仍 0 随包音频）。synthetic=true / human_review=false；真实学生数据 0、真人教师评分 0。"
+version = "1.87.0"
+description = "词阶 CiJie：六维六阶词汇难度分级算法（CGF-1.4 / GAI-1.2 学段对齐）。v1.87 学习闭环 3.1：在 3,200 词 / 128 周课程与 128 篇词境读本之上，新增 12 篇项目原创连续叙事锚定故事（六学段各 2 篇）、四维分维度间隔复习与跨日期稳定/掌握判定（4 级需至少 3 个不同日期成功）、支持/标准/挑战三档学习强度、写作反馈 2.0（标点/小写 i/重复词/修订清单，不是自动评分）、音频清单 6,540 行与分层生产计划（仍 0 随包音频）、localStorage + IndexedDB 双存储离线应用；主词库 15,753 词与冻结主内容库不变。synthetic=true / human_review=false；真实学生数据 0、真人教师评分 0。"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -31,7 +31,7 @@ cijie = "cijie.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-cijie = ["data/*.tsv", "templates/*.html", "NOTICE"]
+cijie = ["data/*.tsv", "data/*.json", "templates/*.html", "NOTICE"]
 
 
 

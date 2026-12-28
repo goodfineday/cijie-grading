@@ -1,0 +1,94 @@
+{
+  "schema": "cijie-teacher-class-report-v187-1.0",
+  "version": "1.87.0",
+  "date": "2026-12-28",
+  "student_count": 3,
+  "active_count": 3,
+  "avg_attempts": 12.0,
+  "avg_accuracy_pct": 90.7,
+  "avg_mastered": 2.3,
+  "stage_distribution": {
+    "primary_mid": 1,
+    "bridge": 1,
+    "senior": 1
+  },
+  "mastery_totals": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 2,
+    "4": 7
+  },
+  "top_weak_words": [
+    {
+      "word": "friend",
+      "students": 1
+    },
+    {
+      "word": "choice",
+      "students": 1
+    }
+  ],
+  "students": [
+    {
+      "student_id": "SYN-V187-01",
+      "stage": "primary_mid",
+      "stage_name": "小学中年级",
+      "total_attempts": 9,
+      "accuracy_pct": 88.9,
+      "mastered": 2,
+      "touched": 3,
+      "active_days": 3
+    },
+    {
+      "student_id": "SYN-V187-02",
+      "stage": "bridge",
+      "stage_name": "小初衔接",
+      "total_attempts": 9,
+      "accuracy_pct": 88.9,
+      "mastered": 2,
+      "touched": 3,
+      "active_days": 3
+    },
+    {
+      "student_id": "SYN-V187-03",
+      "stage": "senior",
+      "stage_name": "高中",
+      "total_attempts": 18,
+      "accuracy_pct": 94.4,
+      "mastered": 3,
+      "touched": 3,
+      "active_days": 3
+    }
+  ],
+  "teaching_suggestions": [
+    "班级高频错词：friend、choice；建议课前 3 分钟听写热身。"
+  ],
+  "not_standardized_assessment": true,
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "本报告仅汇总匿名本机练习记录，不是标准化测评、不排名、不预测考试成绩；不替代教师现场观察。",
+  "course_version": "v1.87",
+  "stage_course_words": 300,
+  "track_support": [
+    "core",
+    "advanced"
+  ],
+  "weekly_reader_mode": "word_scenes_reader",
+  "mastery_rules": {
+    "dimensions": [
+      "recognize",
+      "listen",
+      "spell",
+      "use"
+    ],
+    "level_4_requirement": "至少 4 次练习、正确率 >= 90%、连续答对 >= 3 次，且在至少 3 个不同日期成功（间隔成功）",
+    "level_3_requirement": "至少 3 次练习、正确率 >= 75%、连续答对 >= 2 次，且在至少 2 个不同日期成功",
+    "level_2_requirement": "至少 2 次练习、正确率 >= 50%",
+    "word_stable_requirement": "四个维度均达到 3 级",
+    "word_mastered_requirement": "四个维度均达到 4 级（含跨日期间隔成功）",
+    "not_assessment": true,
+    "note": "四维等级与稳定/掌握判定均为本机规则统计，不是心理测量、能力认证或标准化测评。"
+  }
+}

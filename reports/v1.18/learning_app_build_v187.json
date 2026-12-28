@@ -1,0 +1,271 @@
+{
+  "version": "1.87.0",
+  "kind": "learning_app_build_v187",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "calibrated": false,
+  "html_path": "dist/cijie-learning-loop-v1.87.html",
+  "html_bytes": 3591254,
+  "html_sha256": "fddeabfbd3b39f2dc87f79d1cc484cf06696a7f84c7df3b766be4cfe4d3f4c94",
+  "schema": "cijie-learning-pack-v187-1.0",
+  "app_schema": "cijie-learning-app-v187-1.0",
+  "stage_count": 6,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior"
+  ],
+  "core_words_total": 1800,
+  "advanced_words_total": 1400,
+  "total_course_words": 3200,
+  "core_weeks_total": 72,
+  "advanced_weeks_total": 56,
+  "total_weeks": 128,
+  "unique_weekly_readers": 128,
+  "anchor_stories_unique": 12,
+  "anchor_story_assignments": 22,
+  "anchor_story_audit_passed": true,
+  "anchor_story_flagged": 0,
+  "anchor_story_avg_word_count": 123.8,
+  "anchor_story_avg_known_coverage": 0.995,
+  "avg_target_word_coverage": 1.0,
+  "avg_known_word_coverage": 0.996,
+  "avg_target_token_density": 0.151,
+  "avg_word_count": 175.6,
+  "reader_precheck_passed": true,
+  "reader_precheck_flagged": 0,
+  "audio_manifest_rows": 6540,
+  "audio_word_rows": 3200,
+  "audio_sentence_rows": 3200,
+  "audio_passage_rows": 128,
+  "audio_anchor_story_rows": 12,
+  "bundled_audio_files": 0,
+  "audio_production_tiers": {
+    "tier1_reader_and_primary_words": 940,
+    "tier2_words_and_primary_sentences": 3200,
+    "tier3_other_sentences": 2400
+  },
+  "audio_production_minutes": 553.7,
+  "readability_summary": {
+    "schema": "cijie-readability-v186-1.0",
+    "passages": 128,
+    "core_passages": 72,
+    "advanced_passages": 56,
+    "unique_passage_ids": 128,
+    "avg_target_word_coverage": 1.0,
+    "min_target_word_coverage": 1.0,
+    "avg_target_token_density": 0.151,
+    "avg_known_word_coverage": 0.996,
+    "min_known_word_coverage": 0.983,
+    "avg_word_count": 175.6,
+    "min_word_count": 144,
+    "max_word_count": 222,
+    "low_target_coverage_rows": 0,
+    "low_known_coverage_rows": 0,
+    "note": "词境读本由本周目标词的原创语境句组成，目标词覆盖率与已知词覆盖率是文本工程指标；不等于真实学生的可解码性测量，也不代表连续叙事阅读能力。"
+  },
+  "audio_manifest_summary": {
+    "schema": "cijie-audio-manifest-v187-1.0",
+    "rows": 6540,
+    "word_rows": 3200,
+    "sentence_rows": 3200,
+    "passage_rows": 128,
+    "anchor_story_rows": 12,
+    "bundled_audio_files": 0
+  },
+  "mastery_model": {
+    "schema": "cijie-mastery-profile-v187-1.0",
+    "dimensions": [
+      "recognize",
+      "listen",
+      "spell",
+      "use"
+    ],
+    "names_zh": {
+      "recognize": "认读",
+      "listen": "听辨",
+      "spell": "拼写",
+      "use": "运用"
+    },
+    "levels": [
+      "未接触",
+      "见过",
+      "能辨认",
+      "能拼写",
+      "能运用"
+    ],
+    "rules": {
+      "dimensions": [
+        "recognize",
+        "listen",
+        "spell",
+        "use"
+      ],
+      "level_4_requirement": "至少 4 次练习、正确率 >= 90%、连续答对 >= 3 次，且在至少 3 个不同日期成功（间隔成功）",
+      "level_3_requirement": "至少 3 次练习、正确率 >= 75%、连续答对 >= 2 次，且在至少 2 个不同日期成功",
+      "level_2_requirement": "至少 2 次练习、正确率 >= 50%",
+      "word_stable_requirement": "四个维度均达到 3 级",
+      "word_mastered_requirement": "四个维度均达到 4 级（含跨日期间隔成功）",
+      "not_assessment": true,
+      "note": "四维等级与稳定/掌握判定均为本机规则统计，不是心理测量、能力认证或标准化测评。"
+    },
+    "rule_based": true,
+    "not_assessment": true
+  },
+  "load_level_policy": {
+    "support": {
+      "name_zh": "支持",
+      "minutes_delta": 0,
+      "optional_limit": 2,
+      "challenge_extension": false,
+      "note": "核心任务不变，选做任务最多 2 项；先保证每天完成核心任务。"
+    },
+    "standard": {
+      "name_zh": "标准",
+      "minutes_delta": 0,
+      "optional_limit": 3,
+      "challenge_extension": false,
+      "note": "核心任务 + 最多 3 项选做任务，按学段建议时长进行。"
+    },
+    "challenge": {
+      "name_zh": "挑战",
+      "minutes_delta": 5,
+      "optional_limit": 5,
+      "challenge_extension": true,
+      "note": "核心任务 + 最多 5 项选做任务，并增加 5 分钟连续叙事锚定故事拓展。"
+    }
+  },
+  "grammar_scope_blocks": 24,
+  "stage_task_plan": {
+    "primary_low": {
+      "minutes": 10,
+      "core": [
+        "review_due",
+        "new_words",
+        "reading",
+        "speaking_shadow"
+      ],
+      "optional": [
+        "warmup",
+        "sentence_cloze",
+        "output"
+      ]
+    },
+    "primary_mid": {
+      "minutes": 12,
+      "core": [
+        "review_due",
+        "warmup",
+        "new_words",
+        "reading",
+        "speaking_shadow"
+      ],
+      "optional": [
+        "dictation",
+        "sentence_cloze",
+        "output"
+      ]
+    },
+    "primary_high": {
+      "minutes": 15,
+      "core": [
+        "review_due",
+        "new_words",
+        "dictation",
+        "reading",
+        "sentence_cloze"
+      ],
+      "optional": [
+        "language_focus",
+        "speaking_shadow",
+        "output"
+      ]
+    },
+    "bridge": {
+      "minutes": 18,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading",
+        "sentence_cloze",
+        "language_focus"
+      ],
+      "optional": [
+        "dictation",
+        "reading_questions",
+        "output",
+        "speaking_shadow"
+      ]
+    },
+    "junior": {
+      "minutes": 20,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading",
+        "reading_questions",
+        "sentence_cloze",
+        "output"
+      ],
+      "optional": [
+        "dictation",
+        "language_focus",
+        "speaking_shadow"
+      ]
+    },
+    "senior": {
+      "minutes": 25,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading_questions",
+        "sentence_cloze",
+        "language_focus",
+        "output"
+      ],
+      "optional": [
+        "dictation",
+        "reading",
+        "speaking_shadow"
+      ]
+    }
+  },
+  "product_features": [
+    "core_plus_advanced_tracks",
+    "course_map",
+    "reading_questions",
+    "sentence_cloze",
+    "translation_mode",
+    "writing_workspace",
+    "speaking_shadow_self_assessment",
+    "mistake_diagnosis",
+    "review_ratings",
+    "backup_import_restore",
+    "multi_profile",
+    "print_sheet",
+    "teacher_class_report",
+    "128 周独立词境读本（25 个目标词原创语境句）",
+    "词形还原后的已知词覆盖画像",
+    "四维掌握度（认读/听辨/拼写/运用）",
+    "学段限时每日计划（核心任务 + 选做任务）",
+    "写作规则反馈",
+    "口语四维量表",
+    "24 个语法—功能板块",
+    "输出词/认读词分层",
+    "128 篇读本朗读脚本（音频仍待制作）",
+    "12 篇原创连续叙事锚定故事（六学段 × 2，首批）",
+    "四维分维度间隔复习与稳定/掌握判定（跨日期成功）",
+    "学习强度三档（支持 / 标准 / 挑战）",
+    "写作反馈 2.0（标点、重复词、句首变化、修订清单）",
+    "音频分层生产计划与 QC 清单（仍 0 个随包音频）",
+    "本机 IndexedDB 镜像存储（离线应用，实验性自动回退）"
+  ],
+  "boundary": "本页为项目原创学段课程工具（synthetic=true / human_review=false）：六学段核心包 1,800 词 + 进阶包 1,400 词 = 3,200 词 / 128 周；128 周各配独立词境读本（25 个目标词原创语境句），并另配 12 篇原创连续叙事锚定故事（六学段各 2 篇，不等同 128 周全覆盖）；四维掌握度、稳定/掌握判定与写作规则反馈均为规则统计，不是测评；音频清单 6,540 行（含 12 篇锚定故事朗读脚本），随包音频 0 个；真实学生数据 0、真人教师评分 0；不是官方课标、不是标准化测评；不宣称提分或绝对零法律风险；IPA 按项目决策暂不作为完全自有版权阻塞项。"
+}

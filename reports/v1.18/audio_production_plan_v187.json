@@ -1,0 +1,234 @@
+{
+  "schema": "cijie-audio-production-plan-v187-1.0",
+  "version": "1.87.0",
+  "rows": 6540,
+  "bundled_audio_files": 0,
+  "tiers": {
+    "tier1_reader_and_primary_words": {
+      "name_zh": "第一优先级：读本/锚定故事 + 小学低中核心词",
+      "items": 940,
+      "estimated_seconds": 14420.0,
+      "estimated_minutes": 240.3
+    },
+    "tier2_words_and_primary_sentences": {
+      "name_zh": "第二优先级：其余学段单词 + 小学低中例句",
+      "items": 3200,
+      "estimated_seconds": 9200.0,
+      "estimated_minutes": 153.3
+    },
+    "tier3_other_sentences": {
+      "name_zh": "第三优先级：其余学段例句",
+      "items": 2400,
+      "estimated_seconds": 9600.0,
+      "estimated_minutes": 160.0
+    }
+  },
+  "batches": [
+    {
+      "batch_id": "audio_pack_bridge_tier1",
+      "stage": "bridge",
+      "tier": "tier1_reader_and_primary_words",
+      "rows": 26,
+      "estimated_seconds": 2310.0,
+      "planned_filename": "audio/audio_pack_bridge_tier1.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 38.5
+    },
+    {
+      "batch_id": "audio_pack_bridge_tier2",
+      "stage": "bridge",
+      "tier": "tier2_words_and_primary_sentences",
+      "rows": 600,
+      "estimated_seconds": 1500.0,
+      "planned_filename": "audio/audio_pack_bridge_tier2.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 25.0
+    },
+    {
+      "batch_id": "audio_pack_bridge_tier3",
+      "stage": "bridge",
+      "tier": "tier3_other_sentences",
+      "rows": 600,
+      "estimated_seconds": 2400.0,
+      "planned_filename": "audio/audio_pack_bridge_tier3.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 40.0
+    },
+    {
+      "batch_id": "audio_pack_junior_tier1",
+      "stage": "junior",
+      "tier": "tier1_reader_and_primary_words",
+      "rows": 26,
+      "estimated_seconds": 2310.0,
+      "planned_filename": "audio/audio_pack_junior_tier1.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 38.5
+    },
+    {
+      "batch_id": "audio_pack_junior_tier2",
+      "stage": "junior",
+      "tier": "tier2_words_and_primary_sentences",
+      "rows": 600,
+      "estimated_seconds": 1500.0,
+      "planned_filename": "audio/audio_pack_junior_tier2.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 25.0
+    },
+    {
+      "batch_id": "audio_pack_junior_tier3",
+      "stage": "junior",
+      "tier": "tier3_other_sentences",
+      "rows": 600,
+      "estimated_seconds": 2400.0,
+      "planned_filename": "audio/audio_pack_junior_tier3.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 40.0
+    },
+    {
+      "batch_id": "audio_pack_primary_high_tier1",
+      "stage": "primary_high",
+      "tier": "tier1_reader_and_primary_words",
+      "rows": 26,
+      "estimated_seconds": 2310.0,
+      "planned_filename": "audio/audio_pack_primary_high_tier1.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 38.5
+    },
+    {
+      "batch_id": "audio_pack_primary_high_tier2",
+      "stage": "primary_high",
+      "tier": "tier2_words_and_primary_sentences",
+      "rows": 600,
+      "estimated_seconds": 1500.0,
+      "planned_filename": "audio/audio_pack_primary_high_tier2.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 25.0
+    },
+    {
+      "batch_id": "audio_pack_primary_high_tier3",
+      "stage": "primary_high",
+      "tier": "tier3_other_sentences",
+      "rows": 600,
+      "estimated_seconds": 2400.0,
+      "planned_filename": "audio/audio_pack_primary_high_tier3.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 40.0
+    },
+    {
+      "batch_id": "audio_pack_primary_low_tier1",
+      "stage": "primary_low",
+      "tier": "tier1_reader_and_primary_words",
+      "rows": 418,
+      "estimated_seconds": 2590.0,
+      "planned_filename": "audio/audio_pack_primary_low_tier1.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 43.2
+    },
+    {
+      "batch_id": "audio_pack_primary_low_tier2",
+      "stage": "primary_low",
+      "tier": "tier2_words_and_primary_sentences",
+      "rows": 400,
+      "estimated_seconds": 1600.0,
+      "planned_filename": "audio/audio_pack_primary_low_tier2.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 26.7
+    },
+    {
+      "batch_id": "audio_pack_primary_mid_tier1",
+      "stage": "primary_mid",
+      "tier": "tier1_reader_and_primary_words",
+      "rows": 418,
+      "estimated_seconds": 2590.0,
+      "planned_filename": "audio/audio_pack_primary_mid_tier1.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 43.2
+    },
+    {
+      "batch_id": "audio_pack_primary_mid_tier2",
+      "stage": "primary_mid",
+      "tier": "tier2_words_and_primary_sentences",
+      "rows": 400,
+      "estimated_seconds": 1600.0,
+      "planned_filename": "audio/audio_pack_primary_mid_tier2.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 26.7
+    },
+    {
+      "batch_id": "audio_pack_senior_tier1",
+      "stage": "senior",
+      "tier": "tier1_reader_and_primary_words",
+      "rows": 26,
+      "estimated_seconds": 2310.0,
+      "planned_filename": "audio/audio_pack_senior_tier1.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 38.5
+    },
+    {
+      "batch_id": "audio_pack_senior_tier2",
+      "stage": "senior",
+      "tier": "tier2_words_and_primary_sentences",
+      "rows": 600,
+      "estimated_seconds": 1500.0,
+      "planned_filename": "audio/audio_pack_senior_tier2.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 25.0
+    },
+    {
+      "batch_id": "audio_pack_senior_tier3",
+      "stage": "senior",
+      "tier": "tier3_other_sentences",
+      "rows": 600,
+      "estimated_seconds": 2400.0,
+      "planned_filename": "audio/audio_pack_senior_tier3.zip",
+      "status": "pending_own_recording_or_buyout_license",
+      "bundled": false,
+      "estimated_minutes": 40.0
+    }
+  ],
+  "total_estimated_seconds": 33220.0,
+  "total_estimated_minutes": 553.7,
+  "per_item_seconds_assumption": {
+    "word": 2.5,
+    "sentence": 4.0,
+    "passage": 90.0,
+    "anchor_story": 75.0
+  },
+  "qc_checklist": [
+    "口音统一为美式 GA；单词与例句可提供常速/慢速两档",
+    "音频格式 44.1 kHz / 16-bit / 单声道 WAV 母版，可转 MP3/AAC 分发",
+    "响度目标约 -16 LUFS，真峰值不超过 -1 dBFS，无削波、无静音头尾",
+    "脚本与清单 text 字段逐字核对；人名、数字、标点读法一致",
+    "逐文件登记 rights_type（自有录制/书面买断）、权利人、日期、SHA-256 与时长",
+    "未完成权属登记与 QC 前不得标记 bundled=true，也不得对外宣称已有随包音频"
+  ],
+  "rights_record_template": [
+    "asset_id",
+    "planned_filename",
+    "rights_type",
+    "rights_holder",
+    "record_date",
+    "sha256",
+    "duration_seconds",
+    "qc_status"
+  ],
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "本计划只是音频生产排期与 QC/权属模板，不是已制作音频；随包音频 0 个，朗读仍仅调用设备本地语音。"
+}

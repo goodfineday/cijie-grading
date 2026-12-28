@@ -1,0 +1,615 @@
+{
+  "schema": "cijie-review-calibration-v187-1.0",
+  "version": "1.87.0",
+  "source": "reports/v1.18/ai_panel_review_v186.json",
+  "reviewed_hint_rows": 33,
+  "flag_counts": {
+    "word_repeated": 9,
+    "translation_ratio": 20,
+    "example_punctuation": 4
+  },
+  "classification_counts": {
+    "likely_false_positive": 26,
+    "needs_human_spotcheck": 7
+  },
+  "rows": [
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "how",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "Show me how the new pump works.",
+      "ex_zh": "给我演示一下新水泵是怎么工作的。",
+      "zh": "怎样；如何",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "just",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "I just finished sharpening my pencil.",
+      "ex_zh": "我刚削好铅笔。",
+      "zh": "刚刚；只是",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "light",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "Please turn off the light when you leave.",
+      "ex_zh": "离开时请关灯。",
+      "zh": "光；灯；轻的",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（6 字）或译文/英文长度比 0.17，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "wind",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "A warm wind came through the open window.",
+      "ex_zh": "一阵暖风从敞开的窗户吹了进来。",
+      "zh": "风",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "foot",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "He hurt his foot while playing football.",
+      "ex_zh": "他踢足球时伤了脚。",
+      "zh": "脚；英尺",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "bed",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "The cat curled up at the foot of the bed.",
+      "ex_zh": "猫蜷缩在床脚。",
+      "zh": "床；花坛",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（4 字）或译文/英文长度比 0.17，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "loud",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "The drum makes a loud sound.",
+      "ex_zh": "鼓声很响。",
+      "zh": "大声的；响亮的",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "a",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "A red boat rested by the lake.",
+      "ex_zh": "一条红船停在湖边。",
+      "zh": "一个（用于辅音音素开头的词前）",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "core",
+      "word": "she",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "She paints pictures of birds and flowers.",
+      "ex_zh": "她画鸟和花朵。",
+      "zh": "她",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（1 字）或译文/英文长度比 0.17，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_mid",
+      "track": "core",
+      "word": "paper",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "Use a sheet of paper to fold a paper boat.",
+      "ex_zh": "用一张纸折一只纸船。",
+      "zh": "纸；报纸；论文",
+      "target_token_occurrences": 2,
+      "classification": "needs_human_spotcheck",
+      "reasons": [
+        "word_repeated: 目标词实际出现 2 次，需人工抽检是否影响例句自然度"
+      ],
+      "suggested_action": "human_spotcheck_required",
+      "human_review": false
+    },
+    {
+      "stage": "primary_mid",
+      "track": "core",
+      "word": "sign",
+      "flags": [
+        "example_punctuation"
+      ],
+      "ex": "A sign near the pond says, \"Do not feed the ducks.\"",
+      "ex_zh": "池塘边的一块牌子上写着：“请勿喂鸭子。”",
+      "zh": "标志；签名；迹象",
+      "target_token_occurrences": 1,
+      "classification": "needs_human_spotcheck",
+      "reasons": [
+        "example_punctuation: 例句未以 . ! ? 结尾，需人工确认是否引语/残缺"
+      ],
+      "suggested_action": "human_spotcheck_required",
+      "human_review": false
+    },
+    {
+      "stage": "primary_mid",
+      "track": "core",
+      "word": "important",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "It is important to brush your teeth.",
+      "ex_zh": "刷牙很重要。",
+      "zh": "重要的",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（3 字）或译文/英文长度比 0.17，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_high",
+      "track": "core",
+      "word": "sir",
+      "flags": [
+        "example_punctuation"
+      ],
+      "ex": "\"Excuse me, sir,\" said the boy, \"you dropped your glove.\"",
+      "ex_zh": "“打扰一下，先生，”男孩说，“您的手套掉了。”",
+      "zh": "先生",
+      "target_token_occurrences": 1,
+      "classification": "needs_human_spotcheck",
+      "reasons": [
+        "example_punctuation: 例句未以 . ! ? 结尾，需人工确认是否引语/残缺"
+      ],
+      "suggested_action": "human_spotcheck_required",
+      "human_review": false
+    },
+    {
+      "stage": "primary_high",
+      "track": "core",
+      "word": "later",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "See you later after school.",
+      "ex_zh": "放学后见。",
+      "zh": "后来；稍后",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "bridge",
+      "track": "core",
+      "word": "inquire",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "Please inquire at the front desk for the room number.",
+      "ex_zh": "请到前台询问房间号。",
+      "zh": "询问；打听",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "junior",
+      "track": "core",
+      "word": "critical",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "The doctor said the patient was in critical condition.",
+      "ex_zh": "医生说病人情况危急。",
+      "zh": "关键的；批判的",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "junior",
+      "track": "core",
+      "word": "concerned",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "The parents were concerned about the weather.",
+      "ex_zh": "家长们担心天气。",
+      "zh": "担心的；相关的",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "senior",
+      "track": "core",
+      "word": "attachment",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "Please open the attachment before the meeting.",
+      "ex_zh": "请在会前打开附件。",
+      "zh": "附件；依恋",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.20，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "senior",
+      "track": "core",
+      "word": "equivalent",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "One kilometer is equivalent to a thousand meters.",
+      "ex_zh": "一公里等于一千米。",
+      "zh": "等同的",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（3 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "advanced",
+      "word": "an",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "An orange rolled under the table.",
+      "ex_zh": "一个橙子滚到了桌子下面。",
+      "zh": "一个（用于元音音素开头的词前）",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_low",
+      "track": "advanced",
+      "word": "hi",
+      "flags": [
+        "example_punctuation"
+      ],
+      "ex": "He waved and said, \"Hi, Mia!\"",
+      "ex_zh": "他挥手说：“嗨，米娅！”",
+      "zh": "嗨；你好",
+      "target_token_occurrences": 1,
+      "classification": "needs_human_spotcheck",
+      "reasons": [
+        "example_punctuation: 例句未以 . ! ? 结尾，需人工确认是否引语/残缺"
+      ],
+      "suggested_action": "human_spotcheck_required",
+      "human_review": false
+    },
+    {
+      "stage": "primary_mid",
+      "track": "advanced",
+      "word": "zero",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "The score was zero to zero.",
+      "ex_zh": "比分是零比零。",
+      "zh": "零",
+      "target_token_occurrences": 2,
+      "classification": "needs_human_spotcheck",
+      "reasons": [
+        "word_repeated: 目标词实际出现 2 次，需人工抽检是否影响例句自然度"
+      ],
+      "suggested_action": "human_spotcheck_required",
+      "human_review": false
+    },
+    {
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "dr",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "Dr Lin checked the children's eyes in the school clinic.",
+      "ex_zh": "林医生在学校诊所检查了孩子们的眼睛。",
+      "zh": "博士；医生（称谓）",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "circle",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "Draw a circle around the answer.",
+      "ex_zh": "圈出答案。",
+      "zh": "圆圈",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（2 字）或译文/英文长度比 0.16，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "check",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "Check your answers before you hand in the paper.",
+      "ex_zh": "交卷前请检查答案。",
+      "zh": "检查；核对；支票",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（8 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "height",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "The height of the wall is two meters.",
+      "ex_zh": "这堵墙高两米。",
+      "zh": "高度",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（2 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "title",
+      "flags": [
+        "example_punctuation"
+      ],
+      "ex": "The title of the story is \"The Lost Key.\"",
+      "ex_zh": "这个故事的标题是《丢失的钥匙》。",
+      "zh": "标题；称号",
+      "target_token_occurrences": 1,
+      "classification": "needs_human_spotcheck",
+      "reasons": [
+        "example_punctuation: 例句未以 . ! ? 结尾，需人工确认是否引语/残缺"
+      ],
+      "suggested_action": "human_spotcheck_required",
+      "human_review": false
+    },
+    {
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "aid",
+      "flags": [
+        "word_repeated"
+      ],
+      "ex": "A first-aid kit can aid someone in a minor accident.",
+      "ex_zh": "急救箱可以在轻微事故中帮助别人。",
+      "zh": "帮助；援助",
+      "target_token_occurrences": 2,
+      "classification": "needs_human_spotcheck",
+      "reasons": [
+        "word_repeated: 目标词实际出现 2 次，需人工抽检是否影响例句自然度"
+      ],
+      "suggested_action": "human_spotcheck_required",
+      "human_review": false
+    },
+    {
+      "stage": "junior",
+      "track": "advanced",
+      "word": "abruptly",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "The music stopped abruptly when the power went out.",
+      "ex_zh": "停电时音乐戛然而止。",
+      "zh": "突然地；生硬地",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.20，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "junior",
+      "track": "advanced",
+      "word": "forbidden",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "Photography is forbidden inside the gallery.",
+      "ex_zh": "画廊内禁止拍照。",
+      "zh": "禁止的",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（3 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "senior",
+      "track": "advanced",
+      "word": "advisable",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "It is advisable to book tickets in advance.",
+      "ex_zh": "最好提前订票。",
+      "zh": "明智的；可取的",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.16，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "senior",
+      "track": "advanced",
+      "word": "apprentice",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "He works as an apprentice electrician.",
+      "ex_zh": "他当学徒电工。",
+      "zh": "学徒",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（2 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    },
+    {
+      "stage": "senior",
+      "track": "advanced",
+      "word": "solicitation",
+      "flags": [
+        "translation_ratio"
+      ],
+      "ex": "The city banned the solicitation of donations at traffic lights.",
+      "ex_zh": "市里禁止在红绿灯处募捐。",
+      "zh": "招揽；恳求",
+      "target_token_occurrences": 1,
+      "classification": "likely_false_positive",
+      "reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "suggested_action": "keep_with_note_and_spotcheck",
+      "human_review": false
+    }
+  ],
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "本校准只对 v1.86 AI 模拟评审的 33 条 revise_hint 做规则复核分类，不删除原提示、不冒充人工复核、不改变 human_review=false。"
+}

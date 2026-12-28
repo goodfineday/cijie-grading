@@ -1,5 +1,17 @@
 # 更新日志
 
+## [1.87.0] — 2026-12-28
+
+- 四维间隔掌握度 2.0：认读/听辨/拼写/运用各自记录跨日期成功日期、spaced_success、distinct_days、next_due；4 级需至少 4 次练习、正确率 ≥90%、连续答对 ≥3 次且在至少 3 个不同日期成功；四维均 ≥3 为稳定、四维均为 4 为掌握；新增分维度到期复习队列并挂入每日计划。
+- 学习强度三档：支持（选做最多 2 项）/ 标准（3 项）/ 挑战（加 5 分钟、选做最多 5 项并增加连续叙事锚定故事拓展）。
+- 新增 12 篇项目原创连续叙事锚定故事（六学段各 2 篇，平均 123.8 词，已知词覆盖均值 0.995，审计 0 标记）；核心包第 1/9 周、进阶包第 1 周/12 周包第 1/9 周挂载，共 22 个周次；与 128 周词境读本、原分级拓展故事形成三层阅读；`synthetic=true / human_review=false`。
+- 写作反馈 2.0：新增句末标点、小写 i、句首变化、重复实词与最多 3 条修订建议/4 项修订清单；仍不是自动评分。
+- 音频清单扩至 6,540 行（单词 3,200 + 例句 3,200 + 读本 128 + 锚定故事 12），新增分层生产计划（Tier1 940 / Tier2 3,200 / Tier3 2,400，约 553.7 分钟）与 QC/权利记录模板；随包音频仍为 0。
+- 新增 `src/cijie/learning_loop_v187.py`、`src/cijie/data/anchor_stories_v187.json`、`src/cijie/templates/learning_loop_v187.html`、`dist/cijie-learning-loop-v1.87.html`（3,591,254 字节，SHA-256 `fddeabfbd3b39f2dc87f79d1cc484cf06696a7f84c7df3b766be4cfe4d3f4c94`），审计 110/110 通过。
+- 离线应用状态键升级到 v187，兼容 v186/v185 旧键；新增 localStorage + IndexedDB 镜像、beforeunload/visibility 自动保存；不改写 v1.86 及更早冻结产物。
+- 内容质量：3,200 卡规则扫描阻断项 0；v1.86 AI 模拟评审 33 条 revise_hint 校准为 26 条 likely_false_positive + 7 条 needs_human_spotcheck；仍 `human_review=false`。
+- 新增 `scripts/build_learning_loop_v187.py`、`audit_learning_loop_v187.py`、`semantic_qa_v187.py`、`content_quality_v187.py`、`project_health_v187.py`、`history_guard_v187.py`、`doc_consistency_v187.py`、`rebuild_v187.py` 与 `tests/test_v87.py`；3,200 词 / 128 周课程与主词库 15,753 词不变；真实学生数据 0、真人教师评分 0。
+
 ## [1.86.0] — 2026-12-28
 
 - 阅读对齐：128 周各生成独立「词境读本」（本周 25 个目标词原创语境句，5 个学习日 × 5 句），目标词覆盖 1.000、词形还原后已知词覆盖 0.996、平均 175.6 词、目标词 token 密度 0.151；原分级故事保留为 `extension_passage` 拓展故事阅读；读本审计 128 篇、唯一 ID 128、标记 0。

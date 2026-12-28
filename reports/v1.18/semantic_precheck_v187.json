@@ -1,0 +1,25 @@
+{
+  "schema": "cijie-semantic-precheck-v185-1.0",
+  "version": "1.87.0",
+  "cards": 3200,
+  "flagged_cards": 0,
+  "code_counts": {},
+  "issues": [],
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "规则预审只覆盖目标词、占位符、中英混入、超长、空译文与跨卡重复；不能可靠判断新造语义错配、翻译腔与学段适切性，必须结合人工评分表。",
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior"
+  ],
+  "tracks": [
+    "core",
+    "advanced"
+  ],
+  "note_v187": "3,200 张课程卡与 v1.86 相同；v1.87 规则内容扫描见 content_quality_v187.json，锚定故事审计见 anchor_story_audit_v187.json。"
+}

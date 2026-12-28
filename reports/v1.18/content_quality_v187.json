@@ -1,0 +1,66 @@
+{
+  "schema": "cijie-content-quality-v187-1.0",
+  "version": "1.87.0",
+  "cards": 3200,
+  "with_depth": 2648,
+  "by_stage": {
+    "primary_low:core": {
+      "cards": 300,
+      "issues": 0
+    },
+    "primary_mid:core": {
+      "cards": 300,
+      "issues": 0
+    },
+    "primary_high:core": {
+      "cards": 300,
+      "issues": 0
+    },
+    "bridge:core": {
+      "cards": 300,
+      "issues": 0
+    },
+    "junior:core": {
+      "cards": 300,
+      "issues": 0
+    },
+    "senior:core": {
+      "cards": 300,
+      "issues": 0
+    },
+    "primary_low:advanced": {
+      "cards": 100,
+      "issues": 0
+    },
+    "primary_mid:advanced": {
+      "cards": 100,
+      "issues": 0
+    },
+    "primary_high:advanced": {
+      "cards": 300,
+      "issues": 0
+    },
+    "bridge:advanced": {
+      "cards": 300,
+      "issues": 0
+    },
+    "junior:advanced": {
+      "cards": 300,
+      "issues": 0
+    },
+    "senior:advanced": {
+      "cards": 300,
+      "issues": 0
+    }
+  },
+  "issue_cards": 0,
+  "code_counts": {},
+  "blocker_codes": {},
+  "blockers": 0,
+  "passed": true,
+  "sample_issues": [],
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "本报告为规则扫描：不修改冻结主内容库与课程包；规则通过不等于人工质检完成，真实内容复核仍为 0。"
+}
