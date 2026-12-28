@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cijie-grading"
-version = "1.88.0"
-description = "词阶 CiJie：六维六阶词汇难度分级算法（CGF-1.4 / GAI-1.2 学段对齐）。v1.88 学习应用 4.0：在 3,200 词 / 128 周课程、128 篇词境读本、12 篇连续叙事锚定故事与 6,540 行音频清单之上，新增存储韧性 3.0（rev/updated_at 冲突合并、IndexedDB 档案镜像、最近 5 份自动快照、损坏 JSON 隔离恢复、修复 v1.85 迁移键）、可安装 PWA 离线包（manifest + service worker + 192/512 原创图标）、14 天学习洞察（规则统计，不是测评）与 33 条 AI 模拟提示确定性校准；保留四维间隔掌握、三档学习强度、IndexedDB 双存储与写作反馈 2.0，均不是自动评分；全部 AI 辅助内容 synthetic=true / human_review=false，真实学生数据 0。"
+version = "1.89.0"
+description = "词阶 CiJie：六维六阶词汇难度分级算法（CGF-1.4 / GAI-1.2 学段对齐）。v1.89 学习应用 5.0：重排六学段课程词量为 150 / 240 / 250 / 140 / 1,020 / 1,400 = 3,200 词、181 周，累计 150→390→640→780→1,800→3,200 分别对齐小学 500–800、初中 1,600–2,000、高中选择性必修 3,000–3,200 的课标量级；每周新词分层 10 / 12 / 10 / 10 / 20 / 25；课程包与 11 档累计预设统一选词口径，排除功能词/数词/专名/缩写/屈折形式/高敏感词；181 篇可变词数词境读本、12 篇锚定故事、6,593 行音频清单（0 随包音频）；保留存储韧性 3.0、PWA 离线包、14 天学习洞察、四维间隔掌握与三档学习强度；全部 synthetic=true / human_review=false，真实学生数据 0。"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }

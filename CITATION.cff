@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.88.0
+version: 1.89.0
 date-released: "2026-12-28"
 license: other-open
 authors:
@@ -15,4 +15,4 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  Version 1.88 adds learning-app 4.0: storage resilience 3.0 (monotonic rev + updated_at conflict resolution, IndexedDB profile mirror, five automatic snapshots, corrupt-JSON quarantine and recovery, fixed v1.85 legacy key migration); an installable offline PWA package (manifest, service worker, original 192/512 icons); 14-day rule-based learning insights (not an assessment); deterministic calibration of 33 AI-simulated review hints (all likely_false_positive under explicit rules, still human_review=false); and a real headless Edge E2E suite (18/18). It keeps the 3,200-word / 128-week course, 128 weekly readers, 12 original continuous-narrative anchor stories, 6,540-row audio manifest, four-dimensional spaced mastery, three load levels the 15,753-word original lexicon, and synthetic=true / human_review=false / real_student_data=false (no real student data collected). Not an official curriculum and not a grade.
+  Version 1.89 adds learning-app 5.0 to the 15,753-word CiJie lexicon: six-stage course volume rebalance to 150/240/250/140/1,020/1,400 = 3,200 words over 181 weeks, cumulative 150→390→640→780→1,800→3,200 aligned in magnitude with Chinese curriculum benchmarks (primary 500–800, junior 1,600–2,000, senior selective 3,000–3,200); weekly new-word loads 10/12/10/10/20/25; unified selection with the 11 cumulative presets; function words, numerals, proper names, abbreviations, inflected forms and sensitive flags excluded from new-word quotas; 181 variable-length weekly word-scene readers, 12 original anchor stories, 6,593-row audio manifest with 0 bundled audio. Retains storage resilience 3.0, installable PWA, 14-day rule-based insights, four-dimensional spaced mastery and three load levels; all synthetic=true / human_review=false, with real student data 0. Not an official curriculum and not a standardized assessment.

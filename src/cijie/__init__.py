@@ -27,9 +27,10 @@ v1.82 从“6 周旗舰课程”升级为“全学段成长路径 + 听说读写
 v1.83 面向“证据驱动的学习闭环”：新增六学段能力图谱与四条多入口路径（零起点/小学三年级/初中七年级/高中）；新增 28 题原创诊断定级、每日学习计划、1/3/7/14 天间隔复习、透明掌握度、家长摘要与教师离线班级报告；新增语义评分表、表面+跨卡语义预审、420 探针回归校准、375 行人工复核工作台与 600 行音频生产权属清单；交付单文件离线应用 dist/cijie-learning-loop-v1.83.html。全部仍为原创或 AI 辅助原创（synthetic=true / human_review=false），真实教师评分 0、真实学生数据 0、随包音频 0，不宣称提分或绝对零法律风险。
 v1.86 落实“阅读对齐 + 四维掌握 + 学段限时 + 产出反馈”：128 周各生成独立「词境读本」（本周 25 个目标词的原创语境句按 5 个学习日分组），目标词覆盖率 100%、词形还原后已知词覆盖 99.6%，原分级故事保留为拓展故事阅读；每日计划按学段限时并拆分核心/选做任务；新增认读/听辨/拼写/运用四维掌握度、输出词/认读词分层、24 个语法—功能板块与每周句型任务、写作规则反馈、口语四维量表、128 篇读本朗读脚本（音频清单 6,528 行，仍 0 随包音频）。全部仍以 synthetic=true / human_review=false 如实标注，真实学生与真人教师数据仍为 0。
 v1.87 学习闭环 3.1：四维掌握度升级为分维度间隔复习与跨日期成功判定（至少 3 个不同日期成功才升 4 级；稳定/掌握需四维达标），新增支持/标准/挑战三档学习强度；新增 12 篇项目原创连续叙事锚定故事（六学段各 2 篇，AI 辅助原创，synthetic=true / human_review=false），形成词境读本 + 拓展故事 + 连续叙事三层阅读；写作反馈 2.0 增加标点、重复词、句首变化与修订清单（仍不是评分）；音频清单追加 12 篇锚定故事朗读脚本（共 6,540 行）并给出分层生产计划与 QC 清单，随包音频仍为 0；离线应用增加 IndexedDB 镜像存储。真实学生与真人教师数据仍为 0，不宣称提分或绝对零法律风险。
+v1.89 学习应用 5.0：重排六学段课程词量为 150 / 240 / 250 / 140 / 1,020 / 1,400 = 3,200 词 / 181 周，累计 150→390→640→780→1,800→3,200 对齐小学 500–800、初中 1,600–2,000、高中选择性必修 3,000–3,200 的课标量级；每周新词 10 / 12 / 10 / 10 / 20 / 25；课程包与 11 档累计预设统一选词口径，过滤功能词/数词/专名/缩写/屈折形式/高敏感词；181 篇可变词数词境读本、12 篇锚定故事、6,593 行音频清单（0 随包音频）；不改主词库 15,753 词与 CGF-1.4 / GAI-1.2；全部 synthetic=true / human_review=false，真实学生数据 0。
 """
 
-__version__ = "1.88.0"
+__version__ = "1.89.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -383,6 +384,34 @@ from .learning_loop_v188 import (  # noqa: E402
     classify_review_hint_v188,
     build_learning_pack_v188,
     learning_pack_v188_public,
+)
+
+from .learning_loop_v189 import (  # noqa: E402
+    COURSE_SCHEMA_V189,
+    COURSE_PACK_SCHEMA_V189,
+    PACK_SCHEMA_V189,
+    APP_SCHEMA_V189,
+    STATE_SCHEMA_V189,
+    INSIGHTS_SCHEMA_V189,
+    STORAGE_SCHEMA_V189,
+    PWA_SCHEMA_V189,
+    VOLUME_SCHEMA_V189,
+    STAGE_SPECS_V189,
+    CUMULATIVE_TARGETS_V189,
+    CURRICULUM_BENCHMARKS_V189,
+    STORAGE_POLICY_V189,
+    PWA_POLICY_V189,
+    build_learning_pack_v189,
+    learning_pack_v189_public,
+    build_course_packs_v189,
+    build_advanced_packs_v189,
+    build_course_map_v189,
+    preset_words_v189,
+    eligible_preset_words_v189,
+    new_learning_state_v189,
+    normalize_state_v189,
+    record_practice_v189,
+    build_learning_insights_v189,
 )
 
 from .review import (
@@ -810,6 +839,31 @@ __all__ = [
     "classify_review_hint_v188",
     "build_learning_pack_v188",
     "learning_pack_v188_public",
+    "COURSE_SCHEMA_V189",
+    "COURSE_PACK_SCHEMA_V189",
+    "PACK_SCHEMA_V189",
+    "APP_SCHEMA_V189",
+    "STATE_SCHEMA_V189",
+    "INSIGHTS_SCHEMA_V189",
+    "STORAGE_SCHEMA_V189",
+    "PWA_SCHEMA_V189",
+    "VOLUME_SCHEMA_V189",
+    "STAGE_SPECS_V189",
+    "CUMULATIVE_TARGETS_V189",
+    "CURRICULUM_BENCHMARKS_V189",
+    "STORAGE_POLICY_V189",
+    "PWA_POLICY_V189",
+    "build_learning_pack_v189",
+    "learning_pack_v189_public",
+    "build_course_packs_v189",
+    "build_advanced_packs_v189",
+    "build_course_map_v189",
+    "preset_words_v189",
+    "eligible_preset_words_v189",
+    "new_learning_state_v189",
+    "normalize_state_v189",
+    "record_practice_v189",
+    "build_learning_insights_v189",
 ]
 
 

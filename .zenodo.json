@@ -1,12 +1,12 @@
 {
   "title": "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法、原创词库与学段学习包",
-  "description": "Version 1.88 adds learning-app 4.0: storage resilience 3.0 (rev/updated_at conflict resolution, IndexedDB profile mirror, 5 automatic snapshots, corrupt JSON quarantine and recovery, v1.85 migration key fix), installable offline PWA package, 14-day rule-based learning insights (not an assessment), deterministic calibration of 33 AI-simulated review hints (human_review=false), and real headless Chromium E2E 18/18. Retains 3,200-word / 128-week course, 128 weekly readers, 12 original continuous-narrative anchor stories, 6,540-row audio manifest, four-dimensional spaced mastery and three load levels; synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a grade.",
+  "description": "Version 1.89 adds learning-app 5.0: six-stage course volume rebalance to 150/240/250/140/1,020/1,400 = 3,200 words over 181 weeks; cumulative 150→390→640→780→1,800→3,200 aligned in magnitude with Chinese curriculum benchmarks (primary 500–800, junior 1,600–2,000, senior selective 3,000–3,200); weekly loads 10/12/10/10/20/25; unified selection with 11 cumulative presets; function words/numerals/proper names/abbreviations/inflected forms excluded; 181 weekly readers, 12 anchor stories, 6,593-row audio manifest, 0 bundled audio. Retains storage resilience 3.0, installable PWA, 14-day rule-based insights, four-dimensional spaced mastery and three load levels; synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.",
   "creators": [
     {
       "name": "goodfineday"
     }
   ],
-  "version": "1.88.0",
+  "version": "1.89.0",
   "publication_date": "2026-12-28",
   "license": "other-open",
   "access_right": "open",

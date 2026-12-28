@@ -1,0 +1,299 @@
+{
+  "schema": "cijie-learning-app-audit-v189-1.0",
+  "version": "1.89.0",
+  "kind": "learning_app_audit_v189",
+  "passed": 57,
+  "failed": 0,
+  "total": 57,
+  "all_passed": true,
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "checks": [
+    {
+      "name": "01 version",
+      "ok": true,
+      "detail": "1.89.0"
+    },
+    {
+      "name": "02 schemas",
+      "ok": true,
+      "detail": "[\"cijie-learning-pack-v189-1.0\", \"cijie-curriculum-volume-v189-1.0\"]"
+    },
+    {
+      "name": "03a primary_low word counts",
+      "ok": true,
+      "detail": "{\"core\": 100, \"advanced\": 50}"
+    },
+    {
+      "name": "03b primary_low weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 10, \"adv_weeks\": 5, \"week_words\": 10}"
+    },
+    {
+      "name": "03a primary_mid word counts",
+      "ok": true,
+      "detail": "{\"core\": 144, \"advanced\": 96}"
+    },
+    {
+      "name": "03b primary_mid weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 12, \"adv_weeks\": 8, \"week_words\": 12}"
+    },
+    {
+      "name": "03a primary_high word counts",
+      "ok": true,
+      "detail": "{\"core\": 150, \"advanced\": 100}"
+    },
+    {
+      "name": "03b primary_high weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 15, \"adv_weeks\": 10, \"week_words\": 10}"
+    },
+    {
+      "name": "03a bridge word counts",
+      "ok": true,
+      "detail": "{\"core\": 80, \"advanced\": 60}"
+    },
+    {
+      "name": "03b bridge weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 8, \"adv_weeks\": 6, \"week_words\": 10}"
+    },
+    {
+      "name": "03a junior word counts",
+      "ok": true,
+      "detail": "{\"core\": 600, \"advanced\": 420}"
+    },
+    {
+      "name": "03b junior weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 30, \"adv_weeks\": 21, \"week_words\": 20}"
+    },
+    {
+      "name": "03a senior word counts",
+      "ok": true,
+      "detail": "{\"core\": 700, \"advanced\": 700}"
+    },
+    {
+      "name": "03b senior weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 28, \"adv_weeks\": 28, \"week_words\": 25}"
+    },
+    {
+      "name": "04 unique 3200",
+      "ok": true,
+      "detail": "{\"rows\": 3200, \"unique\": 3200}"
+    },
+    {
+      "name": "05 core+advanced total",
+      "ok": true,
+      "detail": "1774"
+    },
+    {
+      "name": "06 cumulative",
+      "ok": true,
+      "detail": "{\"primary_low\": 150, \"primary_mid\": 390, \"primary_high\": 640, \"bridge\": 780, \"junior\": 1800, \"senior\": 3200}"
+    },
+    {
+      "name": "07 week totals",
+      "ok": true,
+      "detail": "181"
+    },
+    {
+      "name": "08 filter leakage zero",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "09 no duplicate / empty cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "10 primary_low weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 10, \"advanced\": 5, \"target\": 10}"
+    },
+    {
+      "name": "10 primary_mid weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 12, \"advanced\": 8, \"target\": 12}"
+    },
+    {
+      "name": "10 primary_high weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 15, \"advanced\": 10, \"target\": 10}"
+    },
+    {
+      "name": "10 bridge weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 8, \"advanced\": 6, \"target\": 10}"
+    },
+    {
+      "name": "10 junior weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 30, \"advanced\": 21, \"target\": 20}"
+    },
+    {
+      "name": "10 senior weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 28, \"advanced\": 28, \"target\": 25}"
+    },
+    {
+      "name": "11 primary_low pure G1",
+      "ok": true,
+      "detail": "{\"G1\": 150}"
+    },
+    {
+      "name": "12 primary_mid pure G2",
+      "ok": true,
+      "detail": "{\"G2\": 240}"
+    },
+    {
+      "name": "13 primary_high no G4+",
+      "ok": true,
+      "detail": "{\"G1\": 108, \"G2\": 110, \"G3\": 32}"
+    },
+    {
+      "name": "14 bridge G3/G4 only",
+      "ok": true,
+      "detail": "{\"G3\": 127, \"G4\": 13}"
+    },
+    {
+      "name": "15 junior not G7-heavy",
+      "ok": true,
+      "detail": "{\"G3\": 659, \"G4\": 149, \"G5\": 162, \"G6\": 43, \"G7\": 7}"
+    },
+    {
+      "name": "16 senior not G7-heavy",
+      "ok": true,
+      "detail": "{\"G3\": 506, \"G4\": 279, \"G5\": 276, \"G6\": 278, \"G7\": 61}"
+    },
+    {
+      "name": "17 POS balance primary",
+      "ok": true,
+      "detail": "{\"primary_low\": {\"adj\": 30, \"noun\": 105, \"verb\": 15}, \"primary_mid\": {\"adj\": 51, \"noun\": 126, \"verb\": 63}, \"primary_high\": {\"adj\": 23, \"adv\": 10, \"noun\": 186, \"verb\": 31}}"
+    },
+    {
+      "name": "18 POS balance secondary",
+      "ok": true,
+      "detail": "{\"junior\": {\"adj\": 193, \"adv\": 77, \"noun\": 554, \"verb\": 196}, \"senior\": {\"adj\": 238, \"adv\": 114, \"noun\": 826, \"verb\": 222}}"
+    },
+    {
+      "name": "19 primary zipf sanity",
+      "ok": true,
+      "detail": "{\"primary_low\": 5.32, \"primary_mid\": 4.6, \"primary_high\": 4.7, \"bridge\": 5.28, \"junior\": 4.68, \"senior\": 4.26}"
+    },
+    {
+      "name": "20 primary_high vs primary_core",
+      "ok": true,
+      "detail": "{\"preset\": \"primary_core\", \"preset_words\": 800, \"preset_eligible_content_words\": 608, \"prefix_words\": 640, \"overlap_all\": 608, \"overlap_all_pct\": 95.0, \"overlap_eligible\": 608, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 95.0}"
+    },
+    {
+      "name": "21 junior vs junior_core",
+      "ok": true,
+      "detail": "{\"preset\": \"junior_core\", \"preset_words\": 1800, \"preset_eligible_content_words\": 1534, \"prefix_words\": 1800, \"overlap_all\": 1534, \"overlap_all_pct\": 85.2, \"overlap_eligible\": 1534, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 85.2}"
+    },
+    {
+      "name": "22 senior vs senior_core",
+      "ok": true,
+      "detail": "{\"preset\": \"senior_core\", \"preset_words\": 3500, \"preset_eligible_content_words\": 3172, \"prefix_words\": 3200, \"overlap_all\": 3172, \"overlap_all_pct\": 99.1, \"overlap_eligible\": 3172, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 99.1}"
+    },
+    {
+      "name": "23 senior inside senior_elective",
+      "ok": true,
+      "detail": "{\"preset\": \"senior_elective\", \"preset_words\": 4200, \"preset_eligible_content_words\": 3865, \"prefix_words\": 3200, \"overlap_all\": 3200, \"overlap_all_pct\": 100.0, \"overlap_eligible\": 3200, \"eligible_coverage_pct\": 82.8, \"prefix_inside_preset_pct\": 100.0}"
+    },
+    {
+      "name": "24 senior vs senior_selective",
+      "ok": true,
+      "detail": "{\"preset\": \"senior_selective\", \"preset_words\": 3100, \"preset_eligible_content_words\": 2775, \"prefix_words\": 3200, \"overlap_all\": 2775, \"overlap_all_pct\": 86.7, \"overlap_eligible\": 2775, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 86.7}"
+    },
+    {
+      "name": "25 no excluded word residue",
+      "ok": true,
+      "detail": "{}"
+    },
+    {
+      "name": "26 reader precheck",
+      "ok": true,
+      "detail": "{\"total\": null, \"flagged\": 0}"
+    },
+    {
+      "name": "27 weekly readers 181",
+      "ok": true,
+      "detail": "181"
+    },
+    {
+      "name": "28 reader ids wr189",
+      "ok": true,
+      "detail": "[\"wr189_primary_low_core_w01\", \"wr189_primary_low_core_w02\", \"wr189_primary_low_core_w03\"]"
+    },
+    {
+      "name": "29 anchor stories",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "30 audio manifest",
+      "ok": true,
+      "detail": "{\"schema\": \"cijie-audio-manifest-v187-1.0\", \"version\": \"1.89.0\", \"rows\": 6593, \"word_rows\": 3200, \"sentence_rows\": 3200, \"passage_rows\": 181, \"anchor_story_rows\": 12, \"bundled_audio_files\": 0}"
+    },
+    {
+      "name": "31 state/insights contract",
+      "ok": true,
+      "detail": "[\"cijie-learning-state-v189-1.0\", \"cijie-learning-insights-v189-1.0\", 1]"
+    },
+    {
+      "name": "32 storage contract",
+      "ok": true,
+      "detail": "cijie-storage-contract-v189-1.0"
+    },
+    {
+      "name": "33 PWA contract",
+      "ok": true,
+      "detail": "cijie-pwa-v1.89.0"
+    },
+    {
+      "name": "34 html hash matches build",
+      "ok": true,
+      "detail": "{\"bytes\": 3879625, \"sha\": \"bb54686c91fa3f9c83309e7540fbd35317a75a131e4efccda4206e9a5bf4b40d\"}"
+    },
+    {
+      "name": "35 html no placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "36 html content markers",
+      "ok": true,
+      "detail": "{\"v189\": 97, \"panel\": true}"
+    },
+    {
+      "name": "37 html no stale 175",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "38 pwa files",
+      "ok": true,
+      "detail": "9de297e0601ab61b8c6482658f5d762240ef4fb1c4509846be4293f60a918fd7"
+    },
+    {
+      "name": "39 pwa sw/manifest",
+      "ok": true,
+      "detail": "词阶 CiJie 学习闭环 5.0（离线 PWA）"
+    },
+    {
+      "name": "40 browser e2e 18/18",
+      "ok": true,
+      "detail": "{\"passed\": 18, \"total\": 18}"
+    },
+    {
+      "name": "41 frozen history guard",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}
