@@ -19,10 +19,10 @@ def _tsv(rel: str) -> list[dict]:
 
 class TestV177(unittest.TestCase):
     def test_version_metadata(self):
-        self.assertEqual(cijie.__version__, "1.85.0")
-        self.assertIn('version = "1.85.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.85.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(_json(".zenodo.json")["version"], "1.85.0")
+        self.assertEqual(cijie.__version__, "1.86.0")
+        self.assertIn('version = "1.86.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.86.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(_json(".zenodo.json")["version"], "1.86.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -147,19 +147,19 @@ class TestV177(unittest.TestCase):
         self.assertEqual(cijie.item_review_status("core", "not-a-word-xyz")["review_status"], "unknown")
 
     def test_data_contract_and_notice(self):
-        m = _json("dist_data/cijie-1.85.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.85.0")
+        m = _json("dist_data/cijie-1.86.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.86.0")
         self.assertEqual((m["counts"]["core_content"], m["counts"]["usage_notes"], m["counts"]["senses_phrases"]), (15753, 3145, 4535))
         self.assertEqual(m["evidence_profile"]["evidence_level"], "synthetic_ai_assisted")
-        st = _json("dist_data/cijie-1.85.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.85.0")
+        st = _json("dist_data/cijie-1.86.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.86.0")
         self.assertEqual(st["totals"], {"presets": 11, "rows": 31100, "with_core": 31100, "with_sense": 11082, "with_phrase": 12794, "with_usage": 23128})
         self.assertFalse(st["evidence_profile"]["calibrated"])
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, (ROOT / "src/cijie/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
-        self.assertEqual(nr, (ROOT / "dist_data/cijie-1.85.0/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
+        self.assertEqual(nr, (ROOT / "dist_data/cijie-1.86.0/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = (ROOT / "NOTICE").read_text(encoding="utf-8")
-        for tok in ("v1.85.0", "dist_data/cijie-1.85.0", "23,524", "91 篇", "synthetic=true / human_review=false"):
+        for tok in ("v1.86.0", "dist_data/cijie-1.86.0", "23,524", "91 篇", "synthetic=true / human_review=false"):
             self.assertIn(tok, nt)
 
     def test_docs_history_guard_and_consistency(self):

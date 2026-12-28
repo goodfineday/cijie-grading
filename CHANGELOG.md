@@ -1,5 +1,13 @@
 # 更新日志
 
+## [1.86.0] — 2026-12-28
+
+- 阅读对齐：128 周各生成独立「词境读本」（本周 25 个目标词原创语境句，5 个学习日 × 5 句），目标词覆盖 1.000、词形还原后已知词覆盖 0.996、平均 175.6 词、目标词 token 密度 0.151；原分级故事保留为 `extension_passage` 拓展故事阅读；读本审计 128 篇、唯一 ID 128、标记 0。
+- 学习闭环 3.0：四维掌握度（认读/听辨/拼写/运用）、输出词/认读词分层、10/12/15/18/20/25 分钟学段限时每日计划（核心 + 选做）、24 个语法—功能板块与每周句型任务、写作规则反馈（不是评分）、口语四维量表、周测。
+- 音频清单扩至 6,528 行（单词 3,200 + 例句 3,200 + 128 篇读本朗读脚本），仍 0 个随包音频，全部 `pending_own_recording_or_buyout_license`。
+- 单文件离线应用 `dist/cijie-learning-loop-v1.86.html`（3,416,368 字节，SHA-256 `56cef176d265ccfa770f2f63d0801d22b3ad48f90da9649e29a14d574e58f0d6`），`scripts/audit_learning_loop_v186.py` 77/77 通过。
+- 新增 `learning_loop_v186.py`、`learning_loop_v186.html`、`build_learning_loop_v186.py`、`audit_learning_loop_v186.py`、`semantic_qa_v186.py`、`project_health_v186.py`、`doc_consistency_v186.py`、`history_guard_v186.py`、`rebuild_v186.py`、`tests/test_v86.py` 与 v1.86 文档；v1.83/v1.84/v1.85 冻结资产与报告不改写；`synthetic=true / human_review=false`，真实学生数据 0、真人教师评分 0。
+
 ## [1.85.0] — 2026-12-28
 
 ### 课程连续性 · G7 深度补强 · 学习闭环 2.0 · 可解码性画像 · AI 模拟评审团

@@ -1,0 +1,211 @@
+{
+  "version": "1.86.0",
+  "kind": "learning_app_build_v186",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "calibrated": false,
+  "html_path": "dist/cijie-learning-loop-v1.86.html",
+  "html_bytes": 3416368,
+  "html_sha256": "56cef176d265ccfa770f2f63d0801d22b3ad48f90da9649e29a14d574e58f0d6",
+  "schema": "cijie-learning-pack-v186-1.0",
+  "app_schema": "cijie-learning-app-v186-1.0",
+  "stage_count": 6,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior"
+  ],
+  "core_words_total": 1800,
+  "advanced_words_total": 1400,
+  "total_course_words": 3200,
+  "core_weeks_total": 72,
+  "advanced_weeks_total": 56,
+  "total_weeks": 128,
+  "unique_weekly_readers": 128,
+  "avg_target_word_coverage": 1.0,
+  "avg_known_word_coverage": 0.996,
+  "avg_target_token_density": 0.151,
+  "avg_word_count": 175.6,
+  "reader_precheck_passed": true,
+  "reader_precheck_flagged": 0,
+  "audio_manifest_rows": 6528,
+  "audio_word_rows": 3200,
+  "audio_sentence_rows": 3200,
+  "audio_passage_rows": 128,
+  "bundled_audio_files": 0,
+  "readability_summary": {
+    "schema": "cijie-readability-v186-1.0",
+    "passages": 128,
+    "core_passages": 72,
+    "advanced_passages": 56,
+    "unique_passage_ids": 128,
+    "avg_target_word_coverage": 1.0,
+    "min_target_word_coverage": 1.0,
+    "avg_target_token_density": 0.151,
+    "avg_known_word_coverage": 0.996,
+    "min_known_word_coverage": 0.983,
+    "avg_word_count": 175.6,
+    "min_word_count": 144,
+    "max_word_count": 222,
+    "low_target_coverage_rows": 0,
+    "low_known_coverage_rows": 0,
+    "note": "词境读本由本周目标词的原创语境句组成，目标词覆盖率与已知词覆盖率是文本工程指标；不等于真实学生的可解码性测量，也不代表连续叙事阅读能力。"
+  },
+  "audio_manifest_summary": {
+    "rows": 6528,
+    "word_rows": 3200,
+    "sentence_rows": 3200,
+    "passage_rows": 128,
+    "bundled_audio_files": 0
+  },
+  "mastery_model": {
+    "dimensions": [
+      "recognize",
+      "listen",
+      "spell",
+      "use"
+    ],
+    "names_zh": {
+      "recognize": "认读",
+      "listen": "听辨",
+      "spell": "拼写",
+      "use": "运用"
+    },
+    "levels": [
+      "未接触",
+      "见过",
+      "能辨认",
+      "能拼写",
+      "能运用"
+    ],
+    "rule_based": true,
+    "not_assessment": true
+  },
+  "grammar_scope_blocks": 24,
+  "stage_task_plan": {
+    "primary_low": {
+      "minutes": 10,
+      "core": [
+        "review_due",
+        "new_words",
+        "reading",
+        "speaking_shadow"
+      ],
+      "optional": [
+        "warmup",
+        "sentence_cloze",
+        "output"
+      ]
+    },
+    "primary_mid": {
+      "minutes": 12,
+      "core": [
+        "review_due",
+        "warmup",
+        "new_words",
+        "reading",
+        "speaking_shadow"
+      ],
+      "optional": [
+        "dictation",
+        "sentence_cloze",
+        "output"
+      ]
+    },
+    "primary_high": {
+      "minutes": 15,
+      "core": [
+        "review_due",
+        "new_words",
+        "dictation",
+        "reading",
+        "sentence_cloze"
+      ],
+      "optional": [
+        "language_focus",
+        "speaking_shadow",
+        "output"
+      ]
+    },
+    "bridge": {
+      "minutes": 18,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading",
+        "sentence_cloze",
+        "language_focus"
+      ],
+      "optional": [
+        "dictation",
+        "reading_questions",
+        "output",
+        "speaking_shadow"
+      ]
+    },
+    "junior": {
+      "minutes": 20,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading",
+        "reading_questions",
+        "sentence_cloze",
+        "output"
+      ],
+      "optional": [
+        "dictation",
+        "language_focus",
+        "speaking_shadow"
+      ]
+    },
+    "senior": {
+      "minutes": 25,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading_questions",
+        "sentence_cloze",
+        "language_focus",
+        "output"
+      ],
+      "optional": [
+        "dictation",
+        "reading",
+        "speaking_shadow"
+      ]
+    }
+  },
+  "product_features": [
+    "core_plus_advanced_tracks",
+    "course_map",
+    "reading_questions",
+    "sentence_cloze",
+    "translation_mode",
+    "writing_workspace",
+    "speaking_shadow_self_assessment",
+    "mistake_diagnosis",
+    "review_ratings",
+    "backup_import_restore",
+    "multi_profile",
+    "print_sheet",
+    "teacher_class_report",
+    "128 周独立词境读本（25 个目标词原创语境句）",
+    "词形还原后的已知词覆盖画像",
+    "四维掌握度（认读/听辨/拼写/运用）",
+    "学段限时每日计划（核心任务 + 选做任务）",
+    "写作规则反馈",
+    "口语四维量表",
+    "24 个语法—功能板块",
+    "输出词/认读词分层",
+    "128 篇读本朗读脚本（音频仍待制作）"
+  ],
+  "boundary": "本页为项目原创学段课程工具（synthetic=true / human_review=false）：六学段核心包 1,800 词 + 进阶包 1,400 词 = 3,200 词 / 128 周；128 周各配独立词境读本（25 个目标词原创语境句，按 5 个学习日分组），不是连续叙事故事；原分级故事保留为拓展故事阅读；四维掌握度与写作规则反馈均为规则统计，不是测评；随包音频 0 个；真实学生数据 0、真人教师评分 0；不是官方课标、不是标准化测评；不宣称提分或绝对零法律风险；IPA 按项目决策暂不作为完全自有版权阻塞项。"
+}

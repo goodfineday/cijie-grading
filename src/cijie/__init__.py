@@ -25,9 +25,10 @@ v1.80 新增输出反馈闭环（拼写 8 类错因诊断、中译英 6 判定�
 v1.81 把 300 词 6 周衔接营推进为旗舰课程：新增多学生独立档案与全档案备份（状态格式 1.3，兼容 1.2/1.1/1.0）、10 词听写专项（调用设备本地语音，不夹带音频）、6 个周输出任务、家长一页纸/教师观察摘要/6 周结营报告与 Markdown 导出；新增全库内容 lint 基线、AI 模拟教师评审团与模拟班级试点（全部 synthetic=true / human_review=false）；真实学生与真人教师数据仍为 0，不宣称学习效果或绝对零法律风险。
 v1.82 从“6 周旗舰课程”升级为“全学段成长路径 + 听说读写闭环”：新增六条原创学段路径（小学低/中/高、小初衔接、初中、高中，不重叠覆盖 G1–G7 主词库 15,753 词）与每条 12 周主题计划，新增 300 组离线听力实验室数据（听音选词/听句选义/听写三种模式，零随包音频、仅调用设备本地 speechSynthesis）、7 类拼读支持、4 级写作阶梯与本地进度汇总；新增单文件离线应用 dist/cijie-stage-paths-v1.82.html、学段打印指南与阶段包；内容侧升级短语词元屈折与宾语插入匹配、生成全库人工复核队列、AI 规则预审对抗校准与真实试点空白台账；全部 AI 模拟数据仍 synthetic=true / human_review=false，真实教师与真实学生数据仍为 0。
 v1.83 面向“证据驱动的学习闭环”：新增六学段能力图谱与四条多入口路径（零起点/小学三年级/初中七年级/高中）；新增 28 题原创诊断定级、每日学习计划、1/3/7/14 天间隔复习、透明掌握度、家长摘要与教师离线班级报告；新增语义评分表、表面+跨卡语义预审、420 探针回归校准、375 行人工复核工作台与 600 行音频生产权属清单；交付单文件离线应用 dist/cijie-learning-loop-v1.83.html。全部仍为原创或 AI 辅助原创（synthetic=true / human_review=false），真实教师评分 0、真实学生数据 0、随包音频 0，不宣称提分或绝对零法律风险。
+v1.86 落实“阅读对齐 + 四维掌握 + 学段限时 + 产出反馈”：128 周各生成独立「词境读本」（本周 25 个目标词的原创语境句按 5 个学习日分组），目标词覆盖率 100%、词形还原后已知词覆盖 99.6%，原分级故事保留为拓展故事阅读；每日计划按学段限时并拆分核心/选做任务；新增认读/听辨/拼写/运用四维掌握度、输出词/认读词分层、24 个语法—功能板块与每周句型任务、写作规则反馈、口语四维量表、128 篇读本朗读脚本（音频清单 6,528 行，仍 0 随包音频）。全部仍以 synthetic=true / human_review=false 如实标注，真实学生与真人教师数据仍为 0。
 """
 
-__version__ = "1.85.0"
+__version__ = "1.86.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -269,6 +270,50 @@ from .learning_loop_v185 import (  # noqa: E402
     precheck_course_semantics_v185,
     build_ai_panel_review_v185,
     build_learning_pack_v185,
+)
+
+from .learning_loop_v186 import (  # noqa: E402
+    PACK_SCHEMA_V186,
+    APP_SCHEMA_V186,
+    COURSE_SCHEMA_V186,
+    READING_SCHEMA_V186,
+    READABILITY_SCHEMA_V186,
+    MASTERY_SCHEMA_V186,
+    LEARNER_SCHEMA_V186,
+    LEARNER_SUMMARY_SCHEMA_V186,
+    DAILY_PLAN_SCHEMA_V186,
+    PARENT_SUMMARY_SCHEMA_V186,
+    TEACHER_CLASS_SCHEMA_V186,
+    AUDIO_MANIFEST_SCHEMA_V186,
+    WRITING_RUBRIC_SCHEMA_V186,
+    SPEAKING_RUBRIC_SCHEMA_V186,
+    GRAMMAR_SCOPE_SCHEMA_V186,
+    TRACK_ORDER_V186,
+    SKILL_DIMENSIONS_V186,
+    SKILL_NAMES_ZH_V186,
+    STAGE_TASK_PLAN_V186,
+    GRAMMAR_SCOPE_V186,
+    build_course_packs_v186,
+    build_advanced_packs_v186,
+    build_stage_course_pack_v186,
+    build_course_map_v186,
+    build_grammar_scope_v186,
+    audit_readability_v186,
+    precheck_weekly_readers_v186,
+    build_audio_manifest_v186,
+    new_learning_state_v186,
+    record_practice_v186,
+    build_mastery_profile_v186,
+    summarize_learning_state_v186,
+    build_daily_plan_v186,
+    build_parent_summary_v186,
+    build_teacher_class_report_v186,
+    render_teacher_class_report_markdown_v186,
+    build_writing_rubric_v186,
+    evaluate_writing_v186,
+    build_speaking_rubric_v186,
+    build_weekly_check_v186,
+    build_learning_pack_v186,
 )
 
 from .review import (
@@ -566,6 +611,7 @@ __all__ = [
     "AI_PANEL_SCHEMA_V185",
     "COURSE_MAP_SCHEMA_V185",
     "TRACK_ORDER_V185",
+    "TRACK_ORDER_V186",
     "TRACK_NAMES_V185",
     "REVIEW_INTERVALS_V185",
     "REVIEW_RATINGS_V185",
@@ -593,6 +639,46 @@ __all__ = [
     "precheck_course_semantics_v185",
     "build_ai_panel_review_v185",
     "build_learning_pack_v185",
+    "PACK_SCHEMA_V186",
+    "APP_SCHEMA_V186",
+    "COURSE_SCHEMA_V186",
+    "READING_SCHEMA_V186",
+    "READABILITY_SCHEMA_V186",
+    "MASTERY_SCHEMA_V186",
+    "LEARNER_SCHEMA_V186",
+    "LEARNER_SUMMARY_SCHEMA_V186",
+    "DAILY_PLAN_SCHEMA_V186",
+    "PARENT_SUMMARY_SCHEMA_V186",
+    "TEACHER_CLASS_SCHEMA_V186",
+    "AUDIO_MANIFEST_SCHEMA_V186",
+    "WRITING_RUBRIC_SCHEMA_V186",
+    "SPEAKING_RUBRIC_SCHEMA_V186",
+    "GRAMMAR_SCOPE_SCHEMA_V186",
+    "SKILL_DIMENSIONS_V186",
+    "SKILL_NAMES_ZH_V186",
+    "STAGE_TASK_PLAN_V186",
+    "GRAMMAR_SCOPE_V186",
+    "build_course_packs_v186",
+    "build_advanced_packs_v186",
+    "build_stage_course_pack_v186",
+    "build_course_map_v186",
+    "build_grammar_scope_v186",
+    "audit_readability_v186",
+    "precheck_weekly_readers_v186",
+    "build_audio_manifest_v186",
+    "new_learning_state_v186",
+    "record_practice_v186",
+    "build_mastery_profile_v186",
+    "summarize_learning_state_v186",
+    "build_daily_plan_v186",
+    "build_parent_summary_v186",
+    "build_teacher_class_report_v186",
+    "render_teacher_class_report_markdown_v186",
+    "build_writing_rubric_v186",
+    "evaluate_writing_v186",
+    "build_speaking_rubric_v186",
+    "build_weekly_check_v186",
+    "build_learning_pack_v186",
 ]
 
 

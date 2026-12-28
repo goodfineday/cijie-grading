@@ -1,0 +1,400 @@
+{
+  "kind": "learning_app_audit_v186",
+  "version": "1.86.0",
+  "total": 77,
+  "passed": 77,
+  "failed": 0,
+  "all_passed": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "01 version",
+      "ok": true,
+      "detail": "1.86.0"
+    },
+    {
+      "name": "02 html exists",
+      "ok": true,
+      "detail": "3416368"
+    },
+    {
+      "name": "03 html sha matches",
+      "ok": true,
+      "detail": "56cef176d265ccfa770f2f63d0801d22b3ad48f90da9649e29a14d574e58f0d6"
+    },
+    {
+      "name": "04 placeholder replaced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "05 schema",
+      "ok": true,
+      "detail": "('cijie-learning-pack-v186-1.0', 'cijie-learning-app-v186-1.0')"
+    },
+    {
+      "name": "06 six stages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "07 core 1800",
+      "ok": true,
+      "detail": "1800"
+    },
+    {
+      "name": "08 advanced 1400",
+      "ok": true,
+      "detail": "1400"
+    },
+    {
+      "name": "09 total 3200",
+      "ok": true,
+      "detail": "3200"
+    },
+    {
+      "name": "10 weeks 72+56",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "11 core week shape",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "12 adv week shape",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13 weekly readers 128 unique",
+      "ok": true,
+      "detail": "128"
+    },
+    {
+      "name": "14 reader target hits 25",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "15 reader known coverage >=0.95",
+      "ok": true,
+      "detail": "0.983"
+    },
+    {
+      "name": "16 reader 5 questions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "17 extension reading kept",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "18 reader mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "19 reader not story claim",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "20 tier split",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "21 grammar scope 24",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "22 reader precheck",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "23 readability summary",
+      "ok": true,
+      "detail": "0.996"
+    },
+    {
+      "name": "24 audio rows 6528",
+      "ok": true,
+      "detail": "6528"
+    },
+    {
+      "name": "25 audio zero bundled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26 state schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "27 spell level 4",
+      "ok": true,
+      "detail": "{'attempts': 4, 'correct': 4, 'streak': 4, 'level': 4, 'last_mode': 'dictation', 'updated': '2026-12-28'}"
+    },
+    {
+      "name": "28 four dimensions",
+      "ok": true,
+      "detail": "{'word': 'course', 'levels': {'recognize': 1, 'listen': 0, 'spell': 4, 'use': 1}, 'weakest': 'listen', 'weakest_name_zh': '听辨'}"
+    },
+    {
+      "name": "29 summary four dimensional",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "30 stage plans",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "31 plan stage core counts",
+      "ok": true,
+      "detail": "{'primary_low': 4, 'primary_mid': 5, 'primary_high': 5, 'bridge': 6, 'junior': 7, 'senior': 7}"
+    },
+    {
+      "name": "32 plan minutes under budget",
+      "ok": true,
+      "detail": "{'primary_low': (10, 10), 'primary_mid': (11, 12), 'primary_high': (12, 15), 'bridge': (14, 18), 'junior': (18, 20), 'senior': (17, 25)}"
+    },
+    {
+      "name": "33 plan optional kept",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "34 plan reader passage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "35 writing rubric",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "36 writing feedback",
+      "ok": true,
+      "detail": "['mother', 'grow', 'herb', 'like', 'smell']"
+    },
+    {
+      "name": "37 writing suggestion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "38 speaking rubric",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "39 weekly check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "40 parent summary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "41 course map",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "42 reader boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "43 mastery boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "44 no official claim",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:词境读本",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:四维掌握度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:认读",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:听辨",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:拼写",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:运用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:规则检查",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:不是自动评分",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:10 分钟",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:25 分钟",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:延伸",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:不是连续叙事故事",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:cijie_learning_loop_v186_state_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:cijie_learning_loop_v185_state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:synthetic=true / human_review=false",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:不是官方课标",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:不是标准化测评",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:speechSynthesis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marker:window.print",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:配套教材",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:同步教材",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:官方课标认证",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:确保提分",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:保证提分",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:零风险",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-claim:自动评分系统",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "45 no external script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "46 no external http",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "47 html size sane",
+      "ok": true,
+      "detail": "3416368"
+    },
+    {
+      "name": "48 js extracted",
+      "ok": true,
+      "detail": "59315"
+    },
+    {
+      "name": "49 js syntax",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "50 js 4d keys",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "51 js v186 state key",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "html_sha256": "56cef176d265ccfa770f2f63d0801d22b3ad48f90da9649e29a14d574e58f0d6",
+  "html_bytes": 3416368,
+  "synthetic": true,
+  "human_review": false
+}

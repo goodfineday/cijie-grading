@@ -1,0 +1,782 @@
+{
+  "version": "1.86.0",
+  "writing_rubrics": {
+    "primary_low": {
+      "schema": "cijie-writing-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "primary_low",
+      "min_words": 15,
+      "max_sentence_words": 10,
+      "dimensions": [
+        {
+          "key": "task",
+          "name_zh": "任务完成",
+          "descriptors": [
+            "未完成",
+            "写到 1–2 句",
+            "覆盖任务要求",
+            "覆盖要求且有细节",
+            "完整且读者清楚"
+          ]
+        },
+        {
+          "key": "vocabulary",
+          "name_zh": "目标词运用",
+          "descriptors": [
+            "未用目标词",
+            "用 1–2 个",
+            "用 3–4 个",
+            "用 5–6 个且搭配基本正确",
+            "自然使用 7 个以上"
+          ]
+        },
+        {
+          "key": "grammar",
+          "name_zh": "语法与句长",
+          "descriptors": [
+            "多处错误",
+            "基本可读但错误较多",
+            "句长合适、少量错误",
+            "基本准确",
+            "准确且有句式变化"
+          ]
+        },
+        {
+          "key": "coherence",
+          "name_zh": "连贯与衔接",
+          "descriptors": [
+            "句子罗列",
+            "有 1 个连接词",
+            "有 2–3 个连接词",
+            "顺序清楚",
+            "衔接自然"
+          ]
+        }
+      ],
+      "rule_feedback_only": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "写作量表用于自评、互评或教师抽评；规则反馈只检查词数、句长、目标词与连接词，不评判思想表达，也不是自动评分。"
+    },
+    "primary_mid": {
+      "schema": "cijie-writing-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "primary_mid",
+      "min_words": 25,
+      "max_sentence_words": 12,
+      "dimensions": [
+        {
+          "key": "task",
+          "name_zh": "任务完成",
+          "descriptors": [
+            "未完成",
+            "写到 1–2 句",
+            "覆盖任务要求",
+            "覆盖要求且有细节",
+            "完整且读者清楚"
+          ]
+        },
+        {
+          "key": "vocabulary",
+          "name_zh": "目标词运用",
+          "descriptors": [
+            "未用目标词",
+            "用 1–2 个",
+            "用 3–4 个",
+            "用 5–6 个且搭配基本正确",
+            "自然使用 7 个以上"
+          ]
+        },
+        {
+          "key": "grammar",
+          "name_zh": "语法与句长",
+          "descriptors": [
+            "多处错误",
+            "基本可读但错误较多",
+            "句长合适、少量错误",
+            "基本准确",
+            "准确且有句式变化"
+          ]
+        },
+        {
+          "key": "coherence",
+          "name_zh": "连贯与衔接",
+          "descriptors": [
+            "句子罗列",
+            "有 1 个连接词",
+            "有 2–3 个连接词",
+            "顺序清楚",
+            "衔接自然"
+          ]
+        }
+      ],
+      "rule_feedback_only": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "写作量表用于自评、互评或教师抽评；规则反馈只检查词数、句长、目标词与连接词，不评判思想表达，也不是自动评分。"
+    },
+    "primary_high": {
+      "schema": "cijie-writing-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "primary_high",
+      "min_words": 40,
+      "max_sentence_words": 15,
+      "dimensions": [
+        {
+          "key": "task",
+          "name_zh": "任务完成",
+          "descriptors": [
+            "未完成",
+            "写到 1–2 句",
+            "覆盖任务要求",
+            "覆盖要求且有细节",
+            "完整且读者清楚"
+          ]
+        },
+        {
+          "key": "vocabulary",
+          "name_zh": "目标词运用",
+          "descriptors": [
+            "未用目标词",
+            "用 1–2 个",
+            "用 3–4 个",
+            "用 5–6 个且搭配基本正确",
+            "自然使用 7 个以上"
+          ]
+        },
+        {
+          "key": "grammar",
+          "name_zh": "语法与句长",
+          "descriptors": [
+            "多处错误",
+            "基本可读但错误较多",
+            "句长合适、少量错误",
+            "基本准确",
+            "准确且有句式变化"
+          ]
+        },
+        {
+          "key": "coherence",
+          "name_zh": "连贯与衔接",
+          "descriptors": [
+            "句子罗列",
+            "有 1 个连接词",
+            "有 2–3 个连接词",
+            "顺序清楚",
+            "衔接自然"
+          ]
+        }
+      ],
+      "rule_feedback_only": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "写作量表用于自评、互评或教师抽评；规则反馈只检查词数、句长、目标词与连接词，不评判思想表达，也不是自动评分。"
+    },
+    "bridge": {
+      "schema": "cijie-writing-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "bridge",
+      "min_words": 60,
+      "max_sentence_words": 18,
+      "dimensions": [
+        {
+          "key": "task",
+          "name_zh": "任务完成",
+          "descriptors": [
+            "未完成",
+            "写到 1–2 句",
+            "覆盖任务要求",
+            "覆盖要求且有细节",
+            "完整且读者清楚"
+          ]
+        },
+        {
+          "key": "vocabulary",
+          "name_zh": "目标词运用",
+          "descriptors": [
+            "未用目标词",
+            "用 1–2 个",
+            "用 3–4 个",
+            "用 5–6 个且搭配基本正确",
+            "自然使用 7 个以上"
+          ]
+        },
+        {
+          "key": "grammar",
+          "name_zh": "语法与句长",
+          "descriptors": [
+            "多处错误",
+            "基本可读但错误较多",
+            "句长合适、少量错误",
+            "基本准确",
+            "准确且有句式变化"
+          ]
+        },
+        {
+          "key": "coherence",
+          "name_zh": "连贯与衔接",
+          "descriptors": [
+            "句子罗列",
+            "有 1 个连接词",
+            "有 2–3 个连接词",
+            "顺序清楚",
+            "衔接自然"
+          ]
+        }
+      ],
+      "rule_feedback_only": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "写作量表用于自评、互评或教师抽评；规则反馈只检查词数、句长、目标词与连接词，不评判思想表达，也不是自动评分。"
+    },
+    "junior": {
+      "schema": "cijie-writing-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "junior",
+      "min_words": 80,
+      "max_sentence_words": 20,
+      "dimensions": [
+        {
+          "key": "task",
+          "name_zh": "任务完成",
+          "descriptors": [
+            "未完成",
+            "写到 1–2 句",
+            "覆盖任务要求",
+            "覆盖要求且有细节",
+            "完整且读者清楚"
+          ]
+        },
+        {
+          "key": "vocabulary",
+          "name_zh": "目标词运用",
+          "descriptors": [
+            "未用目标词",
+            "用 1–2 个",
+            "用 3–4 个",
+            "用 5–6 个且搭配基本正确",
+            "自然使用 7 个以上"
+          ]
+        },
+        {
+          "key": "grammar",
+          "name_zh": "语法与句长",
+          "descriptors": [
+            "多处错误",
+            "基本可读但错误较多",
+            "句长合适、少量错误",
+            "基本准确",
+            "准确且有句式变化"
+          ]
+        },
+        {
+          "key": "coherence",
+          "name_zh": "连贯与衔接",
+          "descriptors": [
+            "句子罗列",
+            "有 1 个连接词",
+            "有 2–3 个连接词",
+            "顺序清楚",
+            "衔接自然"
+          ]
+        }
+      ],
+      "rule_feedback_only": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "写作量表用于自评、互评或教师抽评；规则反馈只检查词数、句长、目标词与连接词，不评判思想表达，也不是自动评分。"
+    },
+    "senior": {
+      "schema": "cijie-writing-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "senior",
+      "min_words": 100,
+      "max_sentence_words": 25,
+      "dimensions": [
+        {
+          "key": "task",
+          "name_zh": "任务完成",
+          "descriptors": [
+            "未完成",
+            "写到 1–2 句",
+            "覆盖任务要求",
+            "覆盖要求且有细节",
+            "完整且读者清楚"
+          ]
+        },
+        {
+          "key": "vocabulary",
+          "name_zh": "目标词运用",
+          "descriptors": [
+            "未用目标词",
+            "用 1–2 个",
+            "用 3–4 个",
+            "用 5–6 个且搭配基本正确",
+            "自然使用 7 个以上"
+          ]
+        },
+        {
+          "key": "grammar",
+          "name_zh": "语法与句长",
+          "descriptors": [
+            "多处错误",
+            "基本可读但错误较多",
+            "句长合适、少量错误",
+            "基本准确",
+            "准确且有句式变化"
+          ]
+        },
+        {
+          "key": "coherence",
+          "name_zh": "连贯与衔接",
+          "descriptors": [
+            "句子罗列",
+            "有 1 个连接词",
+            "有 2–3 个连接词",
+            "顺序清楚",
+            "衔接自然"
+          ]
+        }
+      ],
+      "rule_feedback_only": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "写作量表用于自评、互评或教师抽评；规则反馈只检查词数、句长、目标词与连接词，不评判思想表达，也不是自动评分。"
+    }
+  },
+  "speaking_rubrics": {
+    "primary_low": {
+      "schema": "cijie-speaking-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "primary_low",
+      "dimensions": [
+        {
+          "key": "pronunciation",
+          "name_zh": "发音清晰度",
+          "levels": [
+            "多处影响理解",
+            "基本可懂",
+            "清晰自然"
+          ]
+        },
+        {
+          "key": "stress",
+          "name_zh": "重音与语调",
+          "levels": [
+            "平直",
+            "有关注重音",
+            "重音与语调自然"
+          ]
+        },
+        {
+          "key": "fluency",
+          "name_zh": "流利度",
+          "levels": [
+            "频繁停顿",
+            "有少量停顿",
+            "连贯流畅"
+          ]
+        },
+        {
+          "key": "content",
+          "name_zh": "内容与目标词",
+          "levels": [
+            "少于 3 个目标词",
+            "使用 3–5 个",
+            "使用 6 个以上且切题"
+          ]
+        }
+      ],
+      "self_assessment_levels": [
+        1,
+        2,
+        3
+      ],
+      "not_pronunciation_assessment": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "口语量表用于自评、同伴互评或教师抽评；应用内录音只在本机回放，不是发音测评。"
+    },
+    "primary_mid": {
+      "schema": "cijie-speaking-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "primary_mid",
+      "dimensions": [
+        {
+          "key": "pronunciation",
+          "name_zh": "发音清晰度",
+          "levels": [
+            "多处影响理解",
+            "基本可懂",
+            "清晰自然"
+          ]
+        },
+        {
+          "key": "stress",
+          "name_zh": "重音与语调",
+          "levels": [
+            "平直",
+            "有关注重音",
+            "重音与语调自然"
+          ]
+        },
+        {
+          "key": "fluency",
+          "name_zh": "流利度",
+          "levels": [
+            "频繁停顿",
+            "有少量停顿",
+            "连贯流畅"
+          ]
+        },
+        {
+          "key": "content",
+          "name_zh": "内容与目标词",
+          "levels": [
+            "少于 3 个目标词",
+            "使用 3–5 个",
+            "使用 6 个以上且切题"
+          ]
+        }
+      ],
+      "self_assessment_levels": [
+        1,
+        2,
+        3
+      ],
+      "not_pronunciation_assessment": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "口语量表用于自评、同伴互评或教师抽评；应用内录音只在本机回放，不是发音测评。"
+    },
+    "primary_high": {
+      "schema": "cijie-speaking-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "primary_high",
+      "dimensions": [
+        {
+          "key": "pronunciation",
+          "name_zh": "发音清晰度",
+          "levels": [
+            "多处影响理解",
+            "基本可懂",
+            "清晰自然"
+          ]
+        },
+        {
+          "key": "stress",
+          "name_zh": "重音与语调",
+          "levels": [
+            "平直",
+            "有关注重音",
+            "重音与语调自然"
+          ]
+        },
+        {
+          "key": "fluency",
+          "name_zh": "流利度",
+          "levels": [
+            "频繁停顿",
+            "有少量停顿",
+            "连贯流畅"
+          ]
+        },
+        {
+          "key": "content",
+          "name_zh": "内容与目标词",
+          "levels": [
+            "少于 3 个目标词",
+            "使用 3–5 个",
+            "使用 6 个以上且切题"
+          ]
+        }
+      ],
+      "self_assessment_levels": [
+        1,
+        2,
+        3
+      ],
+      "not_pronunciation_assessment": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "口语量表用于自评、同伴互评或教师抽评；应用内录音只在本机回放，不是发音测评。"
+    },
+    "bridge": {
+      "schema": "cijie-speaking-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "bridge",
+      "dimensions": [
+        {
+          "key": "pronunciation",
+          "name_zh": "发音清晰度",
+          "levels": [
+            "多处影响理解",
+            "基本可懂",
+            "清晰自然"
+          ]
+        },
+        {
+          "key": "stress",
+          "name_zh": "重音与语调",
+          "levels": [
+            "平直",
+            "有关注重音",
+            "重音与语调自然"
+          ]
+        },
+        {
+          "key": "fluency",
+          "name_zh": "流利度",
+          "levels": [
+            "频繁停顿",
+            "有少量停顿",
+            "连贯流畅"
+          ]
+        },
+        {
+          "key": "content",
+          "name_zh": "内容与目标词",
+          "levels": [
+            "少于 3 个目标词",
+            "使用 3–5 个",
+            "使用 6 个以上且切题"
+          ]
+        }
+      ],
+      "self_assessment_levels": [
+        1,
+        2,
+        3
+      ],
+      "not_pronunciation_assessment": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "口语量表用于自评、同伴互评或教师抽评；应用内录音只在本机回放，不是发音测评。"
+    },
+    "junior": {
+      "schema": "cijie-speaking-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "junior",
+      "dimensions": [
+        {
+          "key": "pronunciation",
+          "name_zh": "发音清晰度",
+          "levels": [
+            "多处影响理解",
+            "基本可懂",
+            "清晰自然"
+          ]
+        },
+        {
+          "key": "stress",
+          "name_zh": "重音与语调",
+          "levels": [
+            "平直",
+            "有关注重音",
+            "重音与语调自然"
+          ]
+        },
+        {
+          "key": "fluency",
+          "name_zh": "流利度",
+          "levels": [
+            "频繁停顿",
+            "有少量停顿",
+            "连贯流畅"
+          ]
+        },
+        {
+          "key": "content",
+          "name_zh": "内容与目标词",
+          "levels": [
+            "少于 3 个目标词",
+            "使用 3–5 个",
+            "使用 6 个以上且切题"
+          ]
+        }
+      ],
+      "self_assessment_levels": [
+        1,
+        2,
+        3
+      ],
+      "not_pronunciation_assessment": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "口语量表用于自评、同伴互评或教师抽评；应用内录音只在本机回放，不是发音测评。"
+    },
+    "senior": {
+      "schema": "cijie-speaking-rubric-v186-1.0",
+      "version": "1.86.0",
+      "stage": "senior",
+      "dimensions": [
+        {
+          "key": "pronunciation",
+          "name_zh": "发音清晰度",
+          "levels": [
+            "多处影响理解",
+            "基本可懂",
+            "清晰自然"
+          ]
+        },
+        {
+          "key": "stress",
+          "name_zh": "重音与语调",
+          "levels": [
+            "平直",
+            "有关注重音",
+            "重音与语调自然"
+          ]
+        },
+        {
+          "key": "fluency",
+          "name_zh": "流利度",
+          "levels": [
+            "频繁停顿",
+            "有少量停顿",
+            "连贯流畅"
+          ]
+        },
+        {
+          "key": "content",
+          "name_zh": "内容与目标词",
+          "levels": [
+            "少于 3 个目标词",
+            "使用 3–5 个",
+            "使用 6 个以上且切题"
+          ]
+        }
+      ],
+      "self_assessment_levels": [
+        1,
+        2,
+        3
+      ],
+      "not_pronunciation_assessment": true,
+      "synthetic": true,
+      "human_review": false,
+      "boundary": "口语量表用于自评、同伴互评或教师抽评；应用内录音只在本机回放，不是发音测评。"
+    }
+  },
+  "stage_task_plan": {
+    "primary_low": {
+      "minutes": 10,
+      "core": [
+        "review_due",
+        "new_words",
+        "reading",
+        "speaking_shadow"
+      ],
+      "optional": [
+        "warmup",
+        "sentence_cloze",
+        "output"
+      ]
+    },
+    "primary_mid": {
+      "minutes": 12,
+      "core": [
+        "review_due",
+        "warmup",
+        "new_words",
+        "reading",
+        "speaking_shadow"
+      ],
+      "optional": [
+        "dictation",
+        "sentence_cloze",
+        "output"
+      ]
+    },
+    "primary_high": {
+      "minutes": 15,
+      "core": [
+        "review_due",
+        "new_words",
+        "dictation",
+        "reading",
+        "sentence_cloze"
+      ],
+      "optional": [
+        "language_focus",
+        "speaking_shadow",
+        "output"
+      ]
+    },
+    "bridge": {
+      "minutes": 18,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading",
+        "sentence_cloze",
+        "language_focus"
+      ],
+      "optional": [
+        "dictation",
+        "reading_questions",
+        "output",
+        "speaking_shadow"
+      ]
+    },
+    "junior": {
+      "minutes": 20,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading",
+        "reading_questions",
+        "sentence_cloze",
+        "output"
+      ],
+      "optional": [
+        "dictation",
+        "language_focus",
+        "speaking_shadow"
+      ]
+    },
+    "senior": {
+      "minutes": 25,
+      "core": [
+        "review_due",
+        "weak_words",
+        "new_words",
+        "reading_questions",
+        "sentence_cloze",
+        "language_focus",
+        "output"
+      ],
+      "optional": [
+        "dictation",
+        "reading",
+        "speaking_shadow"
+      ]
+    }
+  },
+  "mastery_model": {
+    "dimensions": [
+      "recognize",
+      "listen",
+      "spell",
+      "use"
+    ],
+    "names_zh": {
+      "recognize": "认读",
+      "listen": "听辨",
+      "spell": "拼写",
+      "use": "运用"
+    },
+    "levels": [
+      "未接触",
+      "见过",
+      "能辨认",
+      "能拼写",
+      "能运用"
+    ],
+    "rule_based": true,
+    "not_assessment": true
+  },
+  "boundary": "写作与口语量表用于自评/互评/教师抽评；规则反馈与四维掌握度均为规则统计，不是自动评分或测评。"
+}

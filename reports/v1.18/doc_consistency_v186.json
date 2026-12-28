@@ -1,0 +1,354 @@
+{
+  "version": "1.86.0",
+  "ok": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "version_is_1_86_0",
+      "ok": true,
+      "detail": "1.86.0"
+    },
+    {
+      "name": "version_in_pyproject.toml",
+      "ok": true,
+      "detail": "pyproject.toml"
+    },
+    {
+      "name": "version_in_CITATION.cff",
+      "ok": true,
+      "detail": "CITATION.cff"
+    },
+    {
+      "name": "version_in_.zenodo.json",
+      "ok": true,
+      "detail": ".zenodo.json"
+    },
+    {
+      "name": "pyproject_description_v186",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_package_data",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_v186_section",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_v186_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_v186_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_no_overclaims",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog_v186",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "roadmap_v186",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "model_card_v186_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "data_card_v186_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_tokens_docs/UPGRADE_NOTES_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/LEARNING_LOOP_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/SEMANTIC_QA_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/READABILITY_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/AUDIO_MANIFEST_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/GRAMMAR_SCOPE_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/MASTERY_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/TEACHER_CLASS_REPORT_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_tokens_docs/PROJECT_HEALTH_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_no_overclaim_docs/LEARNING_LOOP_v1.86.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_no_overclaim_docs/SEMANTIC_QA_v1.86.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_no_overclaim_docs/READABILITY_v1.86.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_no_overclaim_docs/GRAMMAR_SCOPE_v1.86.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_no_overclaim_docs/MASTERY_v1.86.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_no_overclaim_docs/PROJECT_HEALTH_v1.86.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_no_overclaim_docs/UPGRADE_NOTES_v1.86.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_guide_matches_doc",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_teacher_matches_doc",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "template_synthetic_marker",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_meta_tokens_docs/UPGRADE_NOTES_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/LEARNING_LOOP_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/SEMANTIC_QA_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/READABILITY_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/AUDIO_MANIFEST_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/GRAMMAR_SCOPE_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/MASTERY_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/TEACHER_CLASS_REPORT_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/PROJECT_HEALTH_v1.86.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/SDK_AND_API.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/LEXICON.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/GRADE_ALIGNMENT.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_docs/ROADMAP.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_CITATION.cff",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "doc_meta_tokens_CHANGELOG.md",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "top_level_exports_v186",
+      "ok": true,
+      "detail": "v1.86 exports present"
+    },
+    {
+      "name": "legacy_build_daily_plan_preserved",
+      "ok": true,
+      "detail": "review.build_daily_plan preserved"
+    },
+    {
+      "name": "learning_pack_v186",
+      "ok": true,
+      "detail": "core=1800 adv=1400 weeks=128"
+    },
+    {
+      "name": "learning_app_file_matches_build_v186",
+      "ok": true,
+      "detail": "bytes=3416368 sha=56cef176d265"
+    },
+    {
+      "name": "learning_app_build_v186",
+      "ok": true,
+      "detail": "bytes=3416368"
+    },
+    {
+      "name": "learning_app_audit_v186",
+      "ok": true,
+      "detail": "passed=77/77"
+    },
+    {
+      "name": "semantic_precheck_v186",
+      "ok": true,
+      "detail": "cards=3200 flagged=0"
+    },
+    {
+      "name": "readability_v186",
+      "ok": true,
+      "detail": "passages=128 cov=1.0"
+    },
+    {
+      "name": "readability_csv_v186",
+      "ok": true,
+      "detail": "rows=128"
+    },
+    {
+      "name": "reader_audit_v186",
+      "ok": true,
+      "detail": "flagged=0"
+    },
+    {
+      "name": "audio_manifest_v186",
+      "ok": true,
+      "detail": "rows=6528"
+    },
+    {
+      "name": "no_bundled_audio_files_v186",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "teacher_class_report_sample_v186",
+      "ok": true,
+      "detail": "students=3"
+    },
+    {
+      "name": "project_health_v186",
+      "ok": true,
+      "detail": "version=1.86.0 passed=27/27"
+    },
+    {
+      "name": "history_guard_v186",
+      "ok": true,
+      "detail": "passed=43/43"
+    },
+    {
+      "name": "notice_src_copy_synced_v186",
+      "ok": true,
+      "detail": "bytes=19831"
+    },
+    {
+      "name": "dist_data_1_86_manifest",
+      "ok": true,
+      "detail": "lexicon_version=1.86.0"
+    },
+    {
+      "name": "dist_data_stage_packs_v186",
+      "ok": true,
+      "detail": "version=1.86.0 rows=31100"
+    },
+    {
+      "name": "dist_data_notice_synced_v186",
+      "ok": true,
+      "detail": "bytes=19831"
+    }
+  ],
+  "total": 69,
+  "passed": 69
+}
