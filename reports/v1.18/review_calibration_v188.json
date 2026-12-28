@@ -1,0 +1,681 @@
+{
+  "schema": "cijie-review-calibration-v188-1.0",
+  "version": "1.88.0",
+  "source": "reports/v1.18/review_calibration_v187.json",
+  "reviewed_hint_rows": 33,
+  "classification_counts": {
+    "likely_false_positive": 33
+  },
+  "reason_code_counts": {
+    "substring_or_hyphen_false_positive": 6,
+    "short_gloss_or_translation_ratio_threshold": 20,
+    "natural_repetition_in_fixed_phrase_or_compound": 3,
+    "quoted_or_bracketed_sentence_end_is_valid": 4
+  },
+  "rows": [
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "how",
+      "ex": "Show me how the new pump works.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "v188_reason_codes": [
+        "substring_or_hyphen_false_positive"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "just",
+      "ex": "I just finished sharpening my pencil.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "light",
+      "ex": "Please turn off the light when you leave.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（6 字）或译文/英文长度比 0.17，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "wind",
+      "ex": "A warm wind came through the open window.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "v188_reason_codes": [
+        "substring_or_hyphen_false_positive"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "foot",
+      "ex": "He hurt his foot while playing football.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "v188_reason_codes": [
+        "substring_or_hyphen_false_positive"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "bed",
+      "ex": "The cat curled up at the foot of the bed.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（4 字）或译文/英文长度比 0.17，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "loud",
+      "ex": "The drum makes a loud sound.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "a",
+      "ex": "A red boat rested by the lake.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "v188_reason_codes": [
+        "substring_or_hyphen_false_positive"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "core",
+      "word": "she",
+      "ex": "She paints pictures of birds and flowers.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（1 字）或译文/英文长度比 0.17，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_mid",
+      "track": "core",
+      "word": "paper",
+      "ex": "Use a sheet of paper to fold a paper boat.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词实际出现 2 次，需人工抽检是否影响例句自然度"
+      ],
+      "v188_reason_codes": [
+        "natural_repetition_in_fixed_phrase_or_compound"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_mid",
+      "track": "core",
+      "word": "sign",
+      "ex": "A sign near the pond says, \"Do not feed the ducks.\"",
+      "flags": [
+        "example_punctuation"
+      ],
+      "original_reasons": [
+        "example_punctuation: 例句未以 . ! ? 结尾，需人工确认是否引语/残缺"
+      ],
+      "v188_reason_codes": [
+        "quoted_or_bracketed_sentence_end_is_valid"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_mid",
+      "track": "core",
+      "word": "important",
+      "ex": "It is important to brush your teeth.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（3 字）或译文/英文长度比 0.17，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_high",
+      "track": "core",
+      "word": "sir",
+      "ex": "\"Excuse me, sir,\" said the boy, \"you dropped your glove.\"",
+      "flags": [
+        "example_punctuation"
+      ],
+      "original_reasons": [
+        "example_punctuation: 例句未以 . ! ? 结尾，需人工确认是否引语/残缺"
+      ],
+      "v188_reason_codes": [
+        "quoted_or_bracketed_sentence_end_is_valid"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_high",
+      "track": "core",
+      "word": "later",
+      "ex": "See you later after school.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "bridge",
+      "track": "core",
+      "word": "inquire",
+      "ex": "Please inquire at the front desk for the room number.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "junior",
+      "track": "core",
+      "word": "critical",
+      "ex": "The doctor said the patient was in critical condition.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "junior",
+      "track": "core",
+      "word": "concerned",
+      "ex": "The parents were concerned about the weather.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "senior",
+      "track": "core",
+      "word": "attachment",
+      "ex": "Please open the attachment before the meeting.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.20，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "senior",
+      "track": "core",
+      "word": "equivalent",
+      "ex": "One kilometer is equivalent to a thousand meters.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（3 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "advanced",
+      "word": "an",
+      "ex": "An orange rolled under the table.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "v188_reason_codes": [
+        "substring_or_hyphen_false_positive"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_low",
+      "track": "advanced",
+      "word": "hi",
+      "ex": "He waved and said, \"Hi, Mia!\"",
+      "flags": [
+        "example_punctuation"
+      ],
+      "original_reasons": [
+        "example_punctuation: 例句未以 . ! ? 结尾，需人工确认是否引语/残缺"
+      ],
+      "v188_reason_codes": [
+        "quoted_or_bracketed_sentence_end_is_valid"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_mid",
+      "track": "advanced",
+      "word": "zero",
+      "ex": "The score was zero to zero.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词实际出现 2 次，需人工抽检是否影响例句自然度"
+      ],
+      "v188_reason_codes": [
+        "natural_repetition_in_fixed_phrase_or_compound"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "dr",
+      "ex": "Dr Lin checked the children's eyes in the school clinic.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词按词形还原仅出现 1 次，疑似子串误报（如 show/how、window/wind）"
+      ],
+      "v188_reason_codes": [
+        "substring_or_hyphen_false_positive"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "circle",
+      "ex": "Draw a circle around the answer.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（2 字）或译文/英文长度比 0.16，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "check",
+      "ex": "Check your answers before you hand in the paper.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（8 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "height",
+      "ex": "The height of the wall is two meters.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（2 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "title",
+      "ex": "The title of the story is \"The Lost Key.\"",
+      "flags": [
+        "example_punctuation"
+      ],
+      "original_reasons": [
+        "example_punctuation: 例句未以 . ! ? 结尾，需人工确认是否引语/残缺"
+      ],
+      "v188_reason_codes": [
+        "quoted_or_bracketed_sentence_end_is_valid"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "primary_high",
+      "track": "advanced",
+      "word": "aid",
+      "ex": "A first-aid kit can aid someone in a minor accident.",
+      "flags": [
+        "word_repeated"
+      ],
+      "original_reasons": [
+        "word_repeated: 目标词实际出现 2 次，需人工抽检是否影响例句自然度"
+      ],
+      "v188_reason_codes": [
+        "natural_repetition_in_fixed_phrase_or_compound"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "junior",
+      "track": "advanced",
+      "word": "abruptly",
+      "ex": "The music stopped abruptly when the power went out.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.20，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "junior",
+      "track": "advanced",
+      "word": "forbidden",
+      "ex": "Photography is forbidden inside the gallery.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（3 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "senior",
+      "track": "advanced",
+      "word": "advisable",
+      "ex": "It is advisable to book tickets in advance.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（7 字）或译文/英文长度比 0.16，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "senior",
+      "track": "advanced",
+      "word": "apprentice",
+      "ex": "He works as an apprentice electrician.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（2 字）或译文/英文长度比 0.18，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    },
+    {
+      "schema": "cijie-review-calibration-v188-1.0",
+      "stage": "senior",
+      "track": "advanced",
+      "word": "solicitation",
+      "ex": "The city banned the solicitation of donations at traffic lights.",
+      "flags": [
+        "translation_ratio"
+      ],
+      "original_reasons": [
+        "translation_ratio: 中文释义较短（5 字）或译文/英文长度比 0.19，对短释义偏严，疑似阈值误报"
+      ],
+      "v188_reason_codes": [
+        "short_gloss_or_translation_ratio_threshold"
+      ],
+      "remaining_reasons": [],
+      "classification": "likely_false_positive",
+      "suggested_only_not_human_review": true,
+      "human_review": false
+    }
+  ],
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "boundary": "本校准只改进规则误报判定（引号句末标点、子串/连字符、自然重复、短释义阈值），不删除原提示、不冒充人工复核、不改变 human_review=false。"
+}

@@ -33,10 +33,10 @@ def _json(rel: str) -> dict:
 
 class TestV165Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.87.0")
-        self.assertIn('version = "1.87.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("1.87.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertIn("1.87.0", (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.88.0")
+        self.assertIn('version = "1.88.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("1.88.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertIn("1.88.0", (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
 
     def test_core_and_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")

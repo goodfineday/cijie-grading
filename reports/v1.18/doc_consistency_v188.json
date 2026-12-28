@@ -1,0 +1,485 @@
+{
+  "version": "1.88.0",
+  "ok": true,
+  "issues": [],
+  "total": 95,
+  "passed": 95,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "version_1_88_0",
+      "ok": true,
+      "detail": "1.88.0"
+    },
+    {
+      "name": "pyproject_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_desc",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_package_data_json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "citation_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "citation_meta_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zenodo_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zenodo_desc_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_v188_bullet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_history",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_src_synced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog_1_88",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog_entry_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "roadmap_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "model_card_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "data_card_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sdk_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lexicon_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "grade_alignment_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc:docs/LEARNING_LOOP_v1.88.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/PWA_v1.88.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/DATA_SAFETY_v1.88.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/INSIGHTS_v1.88.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/QUALITY_CALIBRATION_v1.88.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/UPGRADE_NOTES_v1.88.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:docs/PROJECT_HEALTH_v1.88.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "doc:dist/cijie-learning-loop-guide-v1.88.md",
+      "ok": true,
+      "detail": "missing="
+    },
+    {
+      "name": "export:STORAGE_POLICY_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:PWA_POLICY_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:PACK_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:APP_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:STATE_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:INSIGHTS_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:STORAGE_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:PWA_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:CALIBRATION_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:new_learning_state_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:normalize_state_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:record_practice_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:is_newer_state_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_learning_insights_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:classify_review_hint_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:build_learning_pack_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export:learning_pack_v188_public",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export_legacy:load_anchor_stories_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export_legacy:record_practice_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export_legacy:evaluate_writing_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export_legacy:build_learning_pack_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export_legacy:build_daily_plan_v187",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_course_summary",
+      "ok": true,
+      "detail": "{'stage_count': 6, 'core_words_per_stage': 300, 'core_words_total': 1800, 'advanced_words_total': 1400, 'total_course_words': 3200, 'core_weeks_total': 72, 'advanced_weeks_total': 56, 'total_weeks': 128, 'placement_items': 42, 'total_reading_weeks': 128, 'weekly_reader_rows': 128, 'unique_weekly_rea"
+    },
+    {
+      "name": "pack_audio_summary",
+      "ok": true,
+      "detail": "{'schema': 'cijie-audio-manifest-v187-1.0', 'rows': 6540, 'word_rows': 3200, 'sentence_rows': 3200, 'passage_rows': 128, 'anchor_story_rows': 12, 'bundled_audio_files': 0}"
+    },
+    {
+      "name": "pack_storage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_pwa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_insights",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_boundary_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_file_bytes_sha",
+      "ok": true,
+      "detail": "df6f0cbbcbec3aa171370d3568a6b9f699493e2bd69bf237453a434b5f1f8fdb"
+    },
+    {
+      "name": "build_fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_course",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_loop_v188_state_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_state_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_loop_v185_state_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_loop_v187_state_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:__snapshots__",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_quarantine_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:manifest.webmanifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:serviceWorker",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:beforeinstallprompt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie-pwa-v1.88.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:14 天学习洞察",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:bars = ins.days.map",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:synthetic=true / human_review=false",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:真实学生数据 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:本地语音",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:不是自动评分",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_index_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_manifest_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_manifest_fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audit_v188",
+      "ok": true,
+      "detail": "88/88"
+    },
+    {
+      "name": "calibration_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "health_v188",
+      "ok": true,
+      "detail": "29/29"
+    },
+    {
+      "name": "history_guard_v188",
+      "ok": true,
+      "detail": "104/104"
+    },
+    {
+      "name": "frozen_v187_intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_data_1_88_manifest",
+      "ok": true,
+      "detail": "{'lexicon': 15753, 'lexicon_clean': 15753, 'core_content': 15753, 'senses_phrases': 4535, 'word_topics': 9314, 'words_tagged': 8848, 'usage_notes': 3145, 'content_provenance': 15753}"
+    },
+    {
+      "name": "dist_data_stage_packs_v188",
+      "ok": true,
+      "detail": "('1.88.0', 22)"
+    },
+    {
+      "name": "dist_data_notice_synced_v188",
+      "ok": true,
+      "detail": "21833"
+    },
+    {
+      "name": "ci_v188_job",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ci_v188_restores_v187",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

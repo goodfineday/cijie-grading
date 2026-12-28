@@ -1,0 +1,172 @@
+{
+  "kind": "project_health_v188",
+  "version": "1.88.0",
+  "ok": true,
+  "total": 29,
+  "passed": 29,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "version_1_88_0",
+      "ok": true,
+      "detail": "1.88.0"
+    },
+    {
+      "name": "app_audit_all",
+      "ok": true,
+      "detail": "88/88"
+    },
+    {
+      "name": "build_matches_audit",
+      "ok": true,
+      "detail": "3613357"
+    },
+    {
+      "name": "core_1800_adv_1400",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "weeks_128",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_kept",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audio_6540_zero",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "storage_contract",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "storage_v185_fix",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_contract",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "insights_model",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "quality_calibration",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_18_18",
+      "ok": true,
+      "detail": "18/18"
+    },
+    {
+      "name": "e2e_desktop_only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_real_data_claims",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "boundary_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sdk_boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc:LEARNING_LOOP_v1.88.md",
+      "ok": true,
+      "detail": "4022"
+    },
+    {
+      "name": "doc:PWA_v1.88.md",
+      "ok": true,
+      "detail": "1161"
+    },
+    {
+      "name": "doc:DATA_SAFETY_v1.88.md",
+      "ok": true,
+      "detail": "1572"
+    },
+    {
+      "name": "doc:INSIGHTS_v1.88.md",
+      "ok": true,
+      "detail": "1491"
+    },
+    {
+      "name": "doc:QUALITY_CALIBRATION_v1.88.md",
+      "ok": true,
+      "detail": "1029"
+    },
+    {
+      "name": "doc:UPGRADE_NOTES_v1.88.md",
+      "ok": true,
+      "detail": "3016"
+    },
+    {
+      "name": "doc:PROJECT_HEALTH_v1.88.md",
+      "ok": true,
+      "detail": "3813"
+    },
+    {
+      "name": "dist_app_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_guide_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_pwa_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v187_frozen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "history_guard",
+      "ok": true,
+      "detail": "104/104"
+    }
+  ],
+  "summary": {
+    "html_bytes": 3613357,
+    "html_sha256": "df6f0cbbcbec3aa171370d3568a6b9f699493e2bd69bf237453a434b5f1f8fdb",
+    "pwa_index_bytes": 3613507,
+    "e2e": "18/18",
+    "audit": "88/88",
+    "calibration": {
+      "likely_false_positive": 33
+    },
+    "snapshots_keep": 5,
+    "insights_days": 14,
+    "course_words": 3200,
+    "weeks": 128,
+    "anchor_stories": 12,
+    "audio_rows": 6540,
+    "bundled_audio": 0
+  }
+}

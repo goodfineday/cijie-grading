@@ -1,0 +1,215 @@
+{
+  "version": "1.88.0",
+  "kind": "learning_app_build_v188",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "calibrated": false,
+  "html_path": "dist/cijie-learning-loop-v1.88.html",
+  "html_bytes": 3613357,
+  "html_sha256": "df6f0cbbcbec3aa171370d3568a6b9f699493e2bd69bf237453a434b5f1f8fdb",
+  "schema": "cijie-learning-pack-v188-1.0",
+  "app_schema": "cijie-learning-app-v188-1.0",
+  "stage_count": 6,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior"
+  ],
+  "core_words_total": 1800,
+  "advanced_words_total": 1400,
+  "total_course_words": 3200,
+  "core_weeks_total": 72,
+  "advanced_weeks_total": 56,
+  "total_weeks": 128,
+  "anchor_stories_unique": 12,
+  "anchor_story_assignments": 22,
+  "audio_manifest_rows": 6540,
+  "bundled_audio_files": 0,
+  "storage_contract": {
+    "schema": "cijie-storage-contract-v188-1.0",
+    "local_storage_prefix": "cijie_learning_loop_v188_state_",
+    "profiles_key": "cijie_learning_loop_v188_profiles",
+    "current_profile_key": "cijie_learning_loop_v188_current_profile",
+    "legacy_prefixes": [
+      "cijie_learning_loop_v187_state_",
+      "cijie_learning_loop_v186_state_",
+      "cijie_learning_loop_v185_state_"
+    ],
+    "legacy_exact_fallbacks": [
+      "cijie_learning_loop_v185_state",
+      "cijie_learning_loop_v184_state"
+    ],
+    "idb_name": "cijie_learning_v188",
+    "idb_store": "state",
+    "revision_field": "rev",
+    "timestamp_field": "updated_at",
+    "mirror_profiles": true,
+    "snapshots_keep": 5,
+    "snapshot_every_revisions": 10,
+    "conflict_resolution": "higher_rev_then_updated_at",
+    "corrupt_state_policy": "quarantine_raw_then_try_idb_then_fresh",
+    "snapshot_on": [
+      "load",
+      "profile_switch",
+      "every_10_revisions",
+      "before_reset",
+      "before_import"
+    ],
+    "no_cloud": true,
+    "export_import": true,
+    "v185_migration_fix": "prefix_with_trailing_underscore"
+  },
+  "pwa_contract": {
+    "schema": "cijie-pwa-contract-v188-1.0",
+    "name": "词阶 CiJie 学习闭环 4.0（离线 PWA）",
+    "short_name": "词阶 CiJie",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "theme_color": "#0f5c5c",
+    "background_color": "#f7f2e7",
+    "lang": "zh-CN",
+    "cache_name": "cijie-pwa-v1.88.0",
+    "icons": [
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ],
+    "precache": [
+      "./",
+      "./index.html",
+      "./manifest.webmanifest",
+      "./icons/icon-192.png",
+      "./icons/icon-512.png"
+    ],
+    "fetch_strategy": "same_origin_cache_first_then_network",
+    "offline_shell": true,
+    "external_resources": 0,
+    "install_button": true,
+    "boundary": "PWA 解决可安装与离线壳缓存，不新增音频、不替代真人复核；真实手机浏览器矩阵仍待实测。"
+  },
+  "pwa": {
+    "dir": "dist/cijie-pwa-v1.88",
+    "index": "dist/cijie-pwa-v1.88/index.html",
+    "index_sha256": "0709c60b11cc65c3b38c4db4864d822b4b227f1bf99eba9f7a06e0a9d197fc08",
+    "index_bytes": 3613507,
+    "manifest_sha256": "ad744ce35b0f904090d9ea9d7504ac601b85a198c876d0d9c75ac9fbe964cd81",
+    "sw_sha256": "7d3bd671853cd267245427f2acd514742beb4ceabda095b2d11fc90ca4d44a64",
+    "icons": {
+      "192": {
+        "sha256": "94640a12cfcc048529bf5a71cc669395910bd64483ab0013ebec0f59e7350876",
+        "bytes": 743,
+        "size": [
+          192,
+          192
+        ]
+      },
+      "512": {
+        "sha256": "e49582c4140061c1c102e4f1bf707303363f5c403da52f6d15966e6c7b45a281",
+        "bytes": 3073,
+        "size": [
+          512,
+          512
+        ]
+      }
+    },
+    "manifest": {
+      "name": "词阶 CiJie 学习闭环 4.0（离线 PWA）",
+      "short_name": "词阶 CiJie",
+      "description": "词阶 CiJie 原创英语分级学习离线应用（synthetic=true / human_review=false；不是官方课标或标准化测评）",
+      "id": "./",
+      "start_url": "./index.html",
+      "scope": "./",
+      "display": "standalone",
+      "orientation": "any",
+      "theme_color": "#0f5c5c",
+      "background_color": "#f7f2e7",
+      "lang": "zh-CN",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any maskable"
+        },
+        {
+          "src": "icons/icon-512.png",
+          "sizes": "512x512",
+          "type": "image/png",
+          "purpose": "any maskable"
+        }
+      ]
+    },
+    "cache_name": "cijie-pwa-v1.88.0",
+    "precache": [
+      "./",
+      "./index.html",
+      "./manifest.webmanifest",
+      "./icons/icon-192.png",
+      "./icons/icon-512.png"
+    ]
+  },
+  "quality_calibration": {
+    "reviewed_hint_rows": 33,
+    "classification_counts": {
+      "likely_false_positive": 33
+    },
+    "reason_code_counts": {
+      "substring_or_hyphen_false_positive": 6,
+      "short_gloss_or_translation_ratio_threshold": 20,
+      "natural_repetition_in_fixed_phrase_or_compound": 3,
+      "quoted_or_bracketed_sentence_end_is_valid": 4
+    },
+    "human_review": false
+  },
+  "product_features": [
+    "core_plus_advanced_tracks",
+    "course_map",
+    "reading_questions",
+    "sentence_cloze",
+    "translation_mode",
+    "writing_workspace",
+    "speaking_shadow_self_assessment",
+    "mistake_diagnosis",
+    "review_ratings",
+    "backup_import_restore",
+    "multi_profile",
+    "print_sheet",
+    "teacher_class_report",
+    "128 周独立词境读本（25 个目标词原创语境句）",
+    "词形还原后的已知词覆盖画像",
+    "四维掌握度（认读/听辨/拼写/运用）",
+    "学段限时每日计划（核心任务 + 选做任务）",
+    "写作规则反馈",
+    "口语四维量表",
+    "24 个语法—功能板块",
+    "输出词/认读词分层",
+    "128 篇读本朗读脚本（音频仍待制作）",
+    "12 篇原创连续叙事锚定故事（六学段 × 2，首批）",
+    "四维分维度间隔复习与稳定/掌握判定（跨日期成功）",
+    "学习强度三档（支持 / 标准 / 挑战）",
+    "写作反馈 2.0（标点、重复词、句首变化、修订清单）",
+    "音频分层生产计划与 QC 清单（仍 0 个随包音频）",
+    "本机 IndexedDB 镜像存储（离线应用，实验性自动回退）",
+    "可安装 PWA 离线包（manifest + service worker + 192/512 图标）",
+    "数据防丢 3.0：rev/updated_at 冲突合并、IndexedDB 档案镜像、最近 5 次自动快照",
+    "v1.85/v1.86/v1.87 旧状态迁移（修复 v1.85 前缀缺下划线问题）",
+    "14 天学习洞察与下一步建议（规则统计，不是测评）",
+    "33 条 AI 模拟提示确定性校准（规则复核，不冒充人工）"
+  ],
+  "boundary": "本页为项目原创学段课程工具（synthetic=true / human_review=false）：六学段核心包 1,800 词 + 进阶包 1,400 词 = 3,200 词 / 128 周；128 周各配独立词境读本（25 个目标词原创语境句），并另配 12 篇原创连续叙事锚定故事（六学段各 2 篇，不等同 128 周全覆盖）；四维掌握度、稳定/掌握判定与写作规则反馈均为规则统计，不是测评；音频清单 6,540 行（含 12 篇锚定故事朗读脚本），随包音频 0 个；真实学生数据 0、真人教师评分 0；不是官方课标、不是标准化测评；不宣称提分或绝对零法律风险；IPA 按项目决策暂不作为完全自有版权阻塞项。 v1.88 新增 PWA 可安装包、存储快照/恢复与 14 天学习洞察；仍为 synthetic=true / human_review=false，真实学生数据 0、随包音频 0；PWA 仅完成桌面 Chromium 无头实测，真实手机浏览器矩阵仍待实测。"
+}

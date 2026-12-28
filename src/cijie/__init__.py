@@ -29,7 +29,7 @@ v1.86 落实“阅读对齐 + 四维掌握 + 学段限时 + 产出反馈”：12
 v1.87 学习闭环 3.1：四维掌握度升级为分维度间隔复习与跨日期成功判定（至少 3 个不同日期成功才升 4 级；稳定/掌握需四维达标），新增支持/标准/挑战三档学习强度；新增 12 篇项目原创连续叙事锚定故事（六学段各 2 篇，AI 辅助原创，synthetic=true / human_review=false），形成词境读本 + 拓展故事 + 连续叙事三层阅读；写作反馈 2.0 增加标点、重复词、句首变化与修订清单（仍不是评分）；音频清单追加 12 篇锚定故事朗读脚本（共 6,540 行）并给出分层生产计划与 QC 清单，随包音频仍为 0；离线应用增加 IndexedDB 镜像存储。真实学生与真人教师数据仍为 0，不宣称提分或绝对零法律风险。
 """
 
-__version__ = "1.87.0"
+__version__ = "1.88.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -363,6 +363,26 @@ from .learning_loop_v187 import (  # noqa: E402
     build_weekly_check_v187,
     build_learning_pack_v187,
     learning_pack_v187_public,
+)
+
+from .learning_loop_v188 import (  # noqa: E402
+    PACK_SCHEMA_V188,
+    APP_SCHEMA_V188,
+    STATE_SCHEMA_V188,
+    INSIGHTS_SCHEMA_V188,
+    STORAGE_SCHEMA_V188,
+    PWA_SCHEMA_V188,
+    CALIBRATION_SCHEMA_V188,
+    STORAGE_POLICY_V188,
+    PWA_POLICY_V188,
+    new_learning_state_v188,
+    normalize_state_v188,
+    record_practice_v188,
+    is_newer_state_v188,
+    build_learning_insights_v188,
+    classify_review_hint_v188,
+    build_learning_pack_v188,
+    learning_pack_v188_public,
 )
 
 from .review import (
@@ -773,6 +793,23 @@ __all__ = [
     "build_weekly_check_v187",
     "build_learning_pack_v187",
     "learning_pack_v187_public",
+    "PACK_SCHEMA_V188",
+    "APP_SCHEMA_V188",
+    "STATE_SCHEMA_V188",
+    "INSIGHTS_SCHEMA_V188",
+    "STORAGE_SCHEMA_V188",
+    "PWA_SCHEMA_V188",
+    "CALIBRATION_SCHEMA_V188",
+    "STORAGE_POLICY_V188",
+    "PWA_POLICY_V188",
+    "new_learning_state_v188",
+    "normalize_state_v188",
+    "record_practice_v188",
+    "is_newer_state_v188",
+    "build_learning_insights_v188",
+    "classify_review_hint_v188",
+    "build_learning_pack_v188",
+    "learning_pack_v188_public",
 ]
 
 

@@ -1,12 +1,12 @@
 {
   "title": "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法、原创词库与学段学习包",
-  "description": "Version 1.87 adds learning-loop 3.1: 12 original continuous-narrative anchor stories (2 per stage, synthetic=true / human_review=false); four-dimensional spaced mastery (level 4 requires success on >=3 distinct dates; stable/mastered require all four dimensions); support/standard/challenge load levels; writing feedback 2.0 (punctuation, lowercase i, repeated words, revision checklist; not a grade); 6,540-row audio manifest (0 bundled audio) with tiered production plan and QC checklist; offline app with localStorage + IndexedDB mirror; 3,200-word / 128-week course retained; 0 real students and 0 human teacher ratings; synthetic=true / human_review=false.",
+  "description": "Version 1.88 adds learning-app 4.0: storage resilience 3.0 (rev/updated_at conflict resolution, IndexedDB profile mirror, 5 automatic snapshots, corrupt JSON quarantine and recovery, v1.85 migration key fix), installable offline PWA package, 14-day rule-based learning insights (not an assessment), deterministic calibration of 33 AI-simulated review hints (human_review=false), and real headless Chromium E2E 18/18. Retains 3,200-word / 128-week course, 128 weekly readers, 12 original continuous-narrative anchor stories, 6,540-row audio manifest, four-dimensional spaced mastery and three load levels; synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a grade.",
   "creators": [
     {
       "name": "goodfineday"
     }
   ],
-  "version": "1.87.0",
+  "version": "1.88.0",
   "publication_date": "2026-12-28",
   "license": "other-open",
   "access_right": "open",

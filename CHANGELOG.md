@@ -1,5 +1,15 @@
 # 更新日志
 
+## [1.88.0] — 2026-12-28
+
+- 学习应用 4.0（增量层 `learning_loop_v188.py`）：不改写 v1.87 及更早模块、主词库 15,753 词与冻结主内容库。
+- 存储韧性 3.0：状态新增 `rev` / `updated_at`；localStorage 与 IndexedDB 冲突按修订号→时间戳合并；档案列表与当前档案镜像到 IDB；最近 5 份自动快照（首次保存、切换档案、每 10 个修订号、导入/重置前）与页面“恢复最近自动备份”；坏 JSON 写入 `cijie_quarantine_*` 后尝试从 IDB 恢复；修复 v1.85 旧键前缀缺尾随下划线导致迁移失效的真实缺陷，并保留 `cijie_learning_loop_v185_state` / `v184` 精确键兜底。
+- 可安装 PWA 离线包 `dist/cijie-pwa-v1.88/`：`manifest.webmanifest`（standalone、theme_color #0f5c5c）、`sw.js`（缓存 `cijie-pwa-v1.88.0`、5 项预缓存、同源缓存优先、离线回退）、192/512 原创 PNG 图标与安装说明；单文件 `dist/cijie-learning-loop-v1.88.html`（3,613,357 字节，SHA-256 `df6f0cbbcbec3aa171370d3568a6b9f699493e2bd69bf237453a434b5f1f8fdb`）保留。
+- 14 天学习洞察：活跃天数、连续打卡、最长连续、到期/过期、易错词（练习 ≥3 次且正确率 <60%）、四维稳定/掌握与 5 类下一步建议；规则统计，不是测评。
+- 质量提示校准：33 条 v1.86 AI 模拟 `revise_hint` 经确定性规则复核全部为 `likely_false_positive`（引号句末 4 / 子串或连字符 6 / 自然重复 3 / 短释义阈值 20），`human_review=false`。
+- 真实浏览器 E2E `scripts/e2e_pwa_v188.py`：桌面 Microsoft Edge 无头 + 同源 iframe + 挂起资源，18/18 通过，覆盖 Service Worker 激活、5 项缓存、PWA 状态、v1.85 迁移、快照恢复、损坏恢复与离线回退；真实 Android/iOS 手机矩阵未实测。
+- 新增 `scripts/audit_learning_loop_v188.py`（88/88）、`project_health_v188.py`、`history_guard_v188.py`、`doc_consistency_v188.py`、`rebuild_v188.py`、`tests/test_v88.py`；v1.87 及更早冻结 HTML 与报告不改写。
+
 ## [1.87.0] — 2026-12-28
 
 - 四维间隔掌握度 2.0：认读/听辨/拼写/运用各自记录跨日期成功日期、spaced_success、distinct_days、next_due；4 级需至少 4 次练习、正确率 ≥90%、连续答对 ≥3 次且在至少 3 个不同日期成功；四维均 ≥3 为稳定、四维均为 4 为掌握；新增分维度到期复习队列并挂入每日计划。

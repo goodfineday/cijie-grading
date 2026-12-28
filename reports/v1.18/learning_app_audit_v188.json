@@ -1,0 +1,466 @@
+{
+  "kind": "learning_app_audit_v188",
+  "version": "1.88.0",
+  "ok": true,
+  "all_passed": true,
+  "total": 88,
+  "passed": 88,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "version",
+      "ok": true,
+      "detail": "1.88.0"
+    },
+    {
+      "name": "api:PACK_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:APP_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:STATE_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:INSIGHTS_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:STORAGE_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:PWA_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:CALIBRATION_SCHEMA_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:STORAGE_POLICY_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:PWA_POLICY_V188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:new_learning_state_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:normalize_state_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:record_practice_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:is_newer_state_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:build_learning_insights_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:classify_review_hint_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:build_learning_pack_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api:learning_pack_v188_public",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api_v187_preserved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "state_schema_fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "record_increments_rev",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_state_normalized",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "newer_by_rev",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "newer_by_timestamp_tie",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "newer_rejects_garbage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "storage_policy",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "storage_legacy_v185_fix",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "storage_legacy_exact_fallback",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "insights_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "insights_window_14",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "insights_counts",
+      "ok": true,
+      "detail": "(3, 3, 5)"
+    },
+    {
+      "name": "insights_accuracy",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "insights_leech",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "insights_suggestion",
+      "ok": true,
+      "detail": "{'code': 'fix_leech', 'zh': '用听写或看中文写英文集中练 1 个易错词：berry。'}"
+    },
+    {
+      "name": "insights_start_today",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "calibration_counts",
+      "ok": true,
+      "detail": "{'likely_false_positive': 33}"
+    },
+    {
+      "name": "calibration_reasons",
+      "ok": true,
+      "detail": "{'substring_or_hyphen_false_positive': 6, 'short_gloss_or_translation_ratio_threshold': 20, 'natural_repetition_in_fixed_phrase_or_compound': 3, 'quoted_or_bracketed_sentence_end_is_valid': 4}"
+    },
+    {
+      "name": "calibration_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_meta",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_course_unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_storage_contract",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_insights_model",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_meta",
+      "ok": true,
+      "detail": "(3613357, 3613357)"
+    },
+    {
+      "name": "build_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_course",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_loop_v188_state_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_state_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_loop_v185_state_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_loop_v185_state\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_learning_v188",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:__snapshots__",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:__profiles__",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:lastSnapshotRev >= 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie_quarantine_",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:manifest.webmanifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:serviceWorker.register",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:beforeinstallprompt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:appinstalled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:cijie-pwa-v1.88.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:14 天学习洞察",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:近 14 天活跃",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:bars = ins.days.map",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:nextQuestion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:synthetic=true / human_review=false",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_token:真实学生数据 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:__CIJIE_DATA__",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:__VERSION__",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:<script src=",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:<link rel=\"stylesheet\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:@import url(",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:src=\"http",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:href=\"http",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:cdn.",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_external:googleapis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "app_no_bundled_audio",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_manifest",
+      "ok": true,
+      "detail": "词阶 CiJie 学习闭环 4.0（离线 PWA）"
+    },
+    {
+      "name": "pwa_icons_png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_icon_hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_sw_contract",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_index_synced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_all_passed",
+      "ok": true,
+      "detail": "18/18"
+    },
+    {
+      "name": "e2e_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_covers_keys",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v187_frozen_intact",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "summary": {
+    "html_bytes": 3613357,
+    "html_sha256": "df6f0cbbcbec3aa171370d3568a6b9f699493e2bd69bf237453a434b5f1f8fdb",
+    "pwa_index_bytes": 3613507,
+    "e2e": "18/18",
+    "calibration": {
+      "likely_false_positive": 33
+    },
+    "snapshots_keep": 5,
+    "insights_days": 14,
+    "storage_rev_fields": true
+  }
+}

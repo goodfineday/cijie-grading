@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.87.0
+version: 1.88.0
 date-released: "2026-12-28"
 license: other-open
 authors:
@@ -15,4 +15,4 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  Version 1.87 adds learning-loop 3.1: 12 original continuous-narrative anchor stories (2 per stage, synthetic=true / human_review=false); four-dimensional spaced mastery (recognize/listen/spell/use; level 4 requires success on at least 3 distinct dates); stable/mastered words require all four dimensions; support/standard/challenge load levels; writing feedback 2.0 (punctuation, lowercase i, repeated words, revision checklist; not a grade); 6,540-row audio manifest (12 anchor-story scripts added, still 0 bundled audio) with tiered production plan and QC checklist; single-file offline app with localStorage + IndexedDB mirror; 15,753-word lexicon and 3,200-word / 128-week course retained; 0 real students; synthetic=true / human_review=false.
+  Version 1.88 adds learning-app 4.0: storage resilience 3.0 (monotonic rev + updated_at conflict resolution, IndexedDB profile mirror, five automatic snapshots, corrupt-JSON quarantine and recovery, fixed v1.85 legacy key migration); an installable offline PWA package (manifest, service worker, original 192/512 icons); 14-day rule-based learning insights (not an assessment); deterministic calibration of 33 AI-simulated review hints (all likely_false_positive under explicit rules, still human_review=false); and a real headless Edge E2E suite (18/18). It keeps the 3,200-word / 128-week course, 128 weekly readers, 12 original continuous-narrative anchor stories, 6,540-row audio manifest, four-dimensional spaced mastery, three load levels the 15,753-word original lexicon, and synthetic=true / human_review=false / real_student_data=false (no real student data collected). Not an official curriculum and not a grade.
