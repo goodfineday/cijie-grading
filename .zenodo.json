@@ -1,13 +1,13 @@
 {
   "title": "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法、原创词库与学段学习包",
-  "description": "Version 1.90 expands the learning loop to eight stages: adds CET-4 (900 words / 36 weeks, cumulative 4,100) and CET-6 (1,500 words / 50 weeks, cumulative 5,600); total 5,600 words over 267 weeks with weekly loads 10/12/10/10/20/25/25/30, 267 weekly readers, 16 anchor stories, 54-item placement and 11,483-row audio manifest with 0 bundled audio. CET volume ranges are common preparation references, not official syllabus lists; synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.",
+  "description": "Version 1.91 keeps the eight-stage learning loop (5,600 words over 267 weeks (accelerated self-study weeks), weekly loads 10/12/10/10/20/25/25/30, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio manifest with 0 bundled audio) and strengthens volume governance: packages renamed Foundation/Elevation with stage attainment = Foundation + Elevation; core-only cumulative volumes disclosed separately; senior-high milestones at about 2,100 and 3,200 words plus a 665-word / 27-week optional elective-extension branch; CET-6 cumulative coverage of eligible cet4_core words fixed to 100.0%; school-week pace conversion added. CET volume ranges are common preparation references, not official syllabus lists (the 2016 syllabus lists 5,418 entries with Band-6 words starred and is not copied); cet4_core/cet6_core are original presets. synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.",
   "creators": [
     {
       "name": "goodfineday"
     }
   ],
-  "version": "1.90.0",
-  "publication_date": "2026-12-28",
+  "version": "1.91.0",
+  "publication_date": "2026-12-29",
   "license": "other-open",
   "access_right": "open",
   "language": "zho",

@@ -31,7 +31,7 @@ v1.87 学习闭环 3.1：四维掌握度升级为分维度间隔复习与跨日�
 v1.89 学习应用 5.0：重排六学段课程词量为 150 / 240 / 250 / 140 / 1,020 / 1,400 = 3,200 词 / 181 周，累计 150→390→640→780→1,800→3,200 对齐小学 500–800、初中 1,600–2,000、高中选择性必修 3,000–3,200 的课标量级；每周新词 10 / 12 / 10 / 10 / 20 / 25；课程包与 11 档累计预设统一选词口径，过滤功能词/数词/专名/缩写/屈折形式/高敏感词；181 篇可变词数词境读本、12 篇锚定故事、6,593 行音频清单（0 随包音频）；不改主词库 15,753 词与 CGF-1.4 / GAI-1.2；全部 synthetic=true / human_review=false，真实学生数据 0。
 """
 
-__version__ = "1.90.0"
+__version__ = "1.91.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -445,6 +445,42 @@ from .learning_loop_v190 import (  # noqa: E402
     load_anchor_stories_v190,
     audit_anchor_stories_v190,
     build_placement_test_v190,
+)
+
+from .learning_loop_v191 import (  # noqa: E402
+    COURSE_SCHEMA_V191,
+    COURSE_PACK_SCHEMA_V191,
+    PACK_SCHEMA_V191,
+    APP_SCHEMA_V191,
+    STATE_SCHEMA_V191,
+    INSIGHTS_SCHEMA_V191,
+    STORAGE_SCHEMA_V191,
+    PWA_SCHEMA_V191,
+    VOLUME_SCHEMA_V191,
+    STAGE_ORDER_V191,
+    STAGE_SPECS_V191,
+    CUMULATIVE_TARGETS_V191,
+    CURRICULUM_BENCHMARKS_V191,
+    TRACK_LABELS_V191,
+    STAGE_COMPLETION_NOTE_V191,
+    PLACEMENT_POLICY_V191,
+    STORAGE_POLICY_V191,
+    PWA_POLICY_V191,
+    build_learning_pack_v191,
+    learning_pack_v191_public,
+    build_course_packs_v191,
+    build_advanced_packs_v191,
+    build_course_map_v191,
+    preset_words_v191,
+    eligible_preset_words_v191,
+    new_learning_state_v191,
+    normalize_state_v191,
+    record_practice_v191,
+    build_learning_insights_v191,
+    load_anchor_stories_v191,
+    audit_anchor_stories_v191,
+    build_placement_test_v191,
+    optional_branches_v191,
 )
 
 from .review import (
@@ -926,6 +962,39 @@ __all__ = [
     "load_anchor_stories_v190",
     "audit_anchor_stories_v190",
     "build_placement_test_v190",
+    "COURSE_SCHEMA_V191",
+    "COURSE_PACK_SCHEMA_V191",
+    "PACK_SCHEMA_V191",
+    "APP_SCHEMA_V191",
+    "STATE_SCHEMA_V191",
+    "INSIGHTS_SCHEMA_V191",
+    "STORAGE_SCHEMA_V191",
+    "PWA_SCHEMA_V191",
+    "VOLUME_SCHEMA_V191",
+    "STAGE_ORDER_V191",
+    "STAGE_SPECS_V191",
+    "CUMULATIVE_TARGETS_V191",
+    "CURRICULUM_BENCHMARKS_V191",
+    "TRACK_LABELS_V191",
+    "STAGE_COMPLETION_NOTE_V191",
+    "PLACEMENT_POLICY_V191",
+    "STORAGE_POLICY_V191",
+    "PWA_POLICY_V191",
+    "build_learning_pack_v191",
+    "learning_pack_v191_public",
+    "build_course_packs_v191",
+    "build_advanced_packs_v191",
+    "build_course_map_v191",
+    "preset_words_v191",
+    "eligible_preset_words_v191",
+    "new_learning_state_v191",
+    "normalize_state_v191",
+    "record_practice_v191",
+    "build_learning_insights_v191",
+    "load_anchor_stories_v191",
+    "audit_anchor_stories_v191",
+    "build_placement_test_v191",
+    "optional_branches_v191",
 ]
 
 

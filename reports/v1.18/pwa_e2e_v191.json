@@ -1,0 +1,110 @@
+{
+  "schema": "cijie-pwa-e2e-v191-1.0",
+  "version": "1.91.0",
+  "kind": "pwa_e2e_v191",
+  "browser": {
+    "engine": "Microsoft Edge (Chromium) headless",
+    "mode": "same-origin iframe + dump-dom + held resource"
+  },
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "01 page title v1.91",
+      "ok": true,
+      "detail": "词阶 CiJie · 学段课程学习应用 v1.91.0"
+    },
+    {
+      "name": "02 manifest link",
+      "ok": true,
+      "detail": "\"\""
+    },
+    {
+      "name": "03 manifest fields",
+      "ok": true,
+      "detail": "{\"name\":\"词阶 CiJie 学习闭环 6.1（离线 PWA）\",\"short_name\":\"词阶 CiJie\",\"display\":\"standalone\",\"icons\":2,\"start_url\":\"./index.html\",\"theme_color\":\"#0f5c5c\",\"scope\":\"./\"}"
+    },
+    {
+      "name": "04 icons reachable",
+      "ok": true,
+      "detail": "[[true,\"image/png\",743],[true,\"image/png\",3073]]"
+    },
+    {
+      "name": "05 service worker active",
+      "ok": true,
+      "detail": "{\"supported\":true,\"active\":true,\"keys\":[\"cijie-pwa-v1.91.0\"],\"cached\":true,\"entries\":5}"
+    },
+    {
+      "name": "06 cache contains offline shell",
+      "ok": true,
+      "detail": "{\"supported\":true,\"active\":true,\"keys\":[\"cijie-pwa-v1.91.0\"],\"cached\":true,\"entries\":5}"
+    },
+    {
+      "name": "07 PWA status shown",
+      "ok": true,
+      "detail": "localStorage：写入成功 · IndexedDB：可用 · 修订号 rev 0 · 最近保存 尚未保存 · 自动快照 0/5 · PWA 离线壳已注册"
+    },
+    {
+      "name": "08 practice click saved rev",
+      "ok": true,
+      "detail": "{\"rev\":1,\"updated_at\":\"2026-12-29T00:48:23.038Z\",\"history\":1,\"schema\":\"cijie_learning_state_v191\"}"
+    },
+    {
+      "name": "09 auto snapshot written",
+      "ok": true,
+      "detail": "{\"snapCount\":1}"
+    },
+    {
+      "name": "10 data status shows rev+snapshot",
+      "ok": true,
+      "detail": "localStorage：写入成功 · IndexedDB：可用 · 修订号 rev 1 · 最近保存 2026-12-29 00:48:23.038 UTC · 自动快照 1/5 · PWA 离线壳已注册"
+    },
+    {
+      "name": "11 v1.85 legacy key migration",
+      "ok": true,
+      "detail": "{\"stage\":\"primary_mid\",\"rev\":1,\"history\":1}"
+    },
+    {
+      "name": "12 snapshot restore works",
+      "ok": true,
+      "detail": "{\"beforeRev\":2,\"afterRev\":3,\"history\":1,\"msg\":\"已恢复到自动备份 rev 1（新修订号 rev 3）。\"}"
+    },
+    {
+      "name": "13 restore kept current in backup",
+      "ok": true,
+      "detail": "{\"snapshotCount\":2}"
+    },
+    {
+      "name": "14 corrupt local state recovered from IDB",
+      "ok": true,
+      "detail": "{\"stage\":\"primary_mid\",\"rev\":4,\"quarantined\":2}"
+    },
+    {
+      "name": "15 insights rendered",
+      "ok": true,
+      "detail": "近 14 天活跃1 天连续 1 天 · 最长 1 天累计练习1 次总正确率 0%到期 / 过期0 / 0四维稳定 0 · 掌握 0易错词0 个暂无柱高 = 当日练习次数（非成绩）；灰柱 = 未练习。下一步建议：按今日计划完成必做任务，再用 3 分钟回看 2 个最不熟的词。本周目标词 12 个：先读本周词境读本，再开始四维练习。以上均为本机记录的规则汇总，不是标准化测评、不预测成绩、不排名。"
+    },
+    {
+      "name": "16 14-day bars rendered",
+      "ok": true,
+      "detail": "\"\""
+    },
+    {
+      "name": "17a service worker controls page",
+      "ok": true,
+      "detail": "\"\""
+    },
+    {
+      "name": "17 offline fallback from SW cache",
+      "ok": true,
+      "detail": "近 14 天活跃1 天连续 1 天 · 最长 1 天累计练习1 次总正确率 0%到期 / 过期0 / 0四维稳定 0 · 掌握 0易错词0 个暂无柱高 = 当日练习次数（非成绩）；灰柱 = 未练习。下一步建议：按今日计划完成必做任务，再用 "
+    }
+  ],
+  "boundary": "仅桌面 Chromium（Microsoft Edge 无头）真实浏览器 E2E；真实 Android/iOS 手机矩阵未实测，测试记录不是真实学生数据。",
+  "edge_version_stdout_head": "<!DOCTYPE html>\r\n<html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><title>v1.91 E2E"
+}

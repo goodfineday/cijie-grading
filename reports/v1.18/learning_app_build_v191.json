@@ -1,0 +1,331 @@
+{
+  "version": "1.91.0",
+  "kind": "learning_app_build_v191",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "calibrated": false,
+  "html_path": "dist/cijie-learning-loop-v1.91.html",
+  "html_bytes": 5704500,
+  "html_sha256": "e4d17930a47199b57223e1354efe405759052db2fff3f6fdf40651a64d9825f0",
+  "schema": "cijie-learning-pack-v191-1.0",
+  "app_schema": "cijie-learning-app-v191-1.0",
+  "stage_count": 8,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior",
+    "cet4",
+    "cet6"
+  ],
+  "core_words_total": 3024,
+  "advanced_words_total": 2576,
+  "total_course_words": 5600,
+  "core_weeks_total": 148,
+  "advanced_weeks_total": 119,
+  "total_weeks": 267,
+  "weekly_reader_rows": 267,
+  "anchor_stories_unique": 16,
+  "anchor_story_assignments": 32,
+  "audio_manifest_rows": 11483,
+  "bundled_audio_files": 0,
+  "storage_contract": {
+    "schema": "cijie-storage-contract-v191-1.0",
+    "local_storage_prefix": "cijie_learning_loop_v191_state_",
+    "profiles_key": "cijie_learning_loop_v191_profiles",
+    "current_profile_key": "cijie_learning_loop_v191_current_profile",
+    "legacy_prefixes": [
+      "cijie_learning_loop_v190_state_",
+      "cijie_learning_loop_v188_state_",
+      "cijie_learning_loop_v187_state_",
+      "cijie_learning_loop_v186_state_",
+      "cijie_learning_loop_v185_state_"
+    ],
+    "legacy_exact_fallbacks": [
+      "cijie_learning_loop_v185_state",
+      "cijie_learning_loop_v184_state"
+    ],
+    "idb_name": "cijie_learning_v191",
+    "idb_store": "state",
+    "revision_field": "rev",
+    "timestamp_field": "updated_at",
+    "mirror_profiles": true,
+    "snapshots_keep": 5,
+    "snapshot_every_revisions": 10,
+    "conflict_resolution": "higher_rev_then_updated_at",
+    "corrupt_state_policy": "quarantine_raw_then_try_idb_then_fresh",
+    "snapshot_on": [
+      "load",
+      "profile_switch",
+      "every_10_revisions",
+      "before_reset",
+      "before_import"
+    ],
+    "no_cloud": true,
+    "export_import": true,
+    "v185_migration_fix": "prefix_with_trailing_underscore"
+  },
+  "pwa_contract": {
+    "schema": "cijie-pwa-contract-v191-1.0",
+    "name": "词阶 CiJie 学习闭环 6.1（离线 PWA）",
+    "short_name": "词阶 CiJie",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "theme_color": "#0f5c5c",
+    "background_color": "#f7f2e7",
+    "lang": "zh-CN",
+    "cache_name": "cijie-pwa-v1.91.0",
+    "icons": [
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ],
+    "precache": [
+      "./",
+      "./index.html",
+      "./manifest.webmanifest",
+      "./icons/icon-192.png",
+      "./icons/icon-512.png"
+    ],
+    "fetch_strategy": "same_origin_cache_first_then_network",
+    "offline_shell": true,
+    "external_resources": 0,
+    "install_button": true,
+    "boundary": "PWA 解决可安装与离线壳缓存，不新增音频、不替代真人复核；真实手机浏览器矩阵仍待实测。"
+  },
+  "pwa": {
+    "dir": "dist/cijie-pwa-v1.91",
+    "index": "dist/cijie-pwa-v1.91/index.html",
+    "index_sha256": "0b22c275b1338f2f3672872705cbf7ec126bb7814f9a2c7d9b6c9c5a1f172cee",
+    "index_bytes": 5704650,
+    "manifest_sha256": "41f770a6723ec713ebb93a87c3592a21ffde817fa2f7db85e4ebadc4ea1d9c26",
+    "sw_sha256": "5a921ff7e7053812f6831fa30e9e98516f26335b9ddcc94a760c4e2377e87944",
+    "icons": {
+      "192": {
+        "sha256": "94640a12cfcc048529bf5a71cc669395910bd64483ab0013ebec0f59e7350876",
+        "bytes": 743,
+        "size": [
+          192,
+          192
+        ]
+      },
+      "512": {
+        "sha256": "e49582c4140061c1c102e4f1bf707303363f5c403da52f6d15966e6c7b45a281",
+        "bytes": 3073,
+        "size": [
+          512,
+          512
+        ]
+      }
+    },
+    "manifest": {
+      "name": "词阶 CiJie 学习闭环 6.1（离线 PWA）",
+      "short_name": "词阶 CiJie",
+      "description": "词阶 CiJie 原创英语分级学习离线应用（synthetic=true / human_review=false；不是官方课标或标准化测评）",
+      "id": "./",
+      "start_url": "./index.html",
+      "scope": "./",
+      "display": "standalone",
+      "orientation": "any",
+      "theme_color": "#0f5c5c",
+      "background_color": "#f7f2e7",
+      "lang": "zh-CN",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any maskable"
+        },
+        {
+          "src": "icons/icon-512.png",
+          "sizes": "512x512",
+          "type": "image/png",
+          "purpose": "any maskable"
+        }
+      ]
+    },
+    "cache_name": "cijie-pwa-v1.91.0",
+    "precache": [
+      "./",
+      "./index.html",
+      "./manifest.webmanifest",
+      "./icons/icon-192.png",
+      "./icons/icon-512.png"
+    ]
+  },
+  "curriculum_volume": {
+    "total_words": 5600,
+    "total_weeks": 267,
+    "preset_alignment": {
+      "primary_high_vs_primary_core": {
+        "preset": "primary_core",
+        "preset_words": 800,
+        "preset_eligible_content_words": 608,
+        "prefix_words": 640,
+        "overlap_all": 608,
+        "overlap_all_pct": 95.0,
+        "overlap_eligible": 608,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 95.0
+      },
+      "junior_vs_junior_core": {
+        "preset": "junior_core",
+        "preset_words": 1800,
+        "preset_eligible_content_words": 1534,
+        "prefix_words": 1800,
+        "overlap_all": 1534,
+        "overlap_all_pct": 85.2,
+        "overlap_eligible": 1534,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 85.2
+      },
+      "senior_vs_senior_core": {
+        "preset": "senior_core",
+        "preset_words": 3500,
+        "preset_eligible_content_words": 3172,
+        "prefix_words": 3200,
+        "overlap_all": 3172,
+        "overlap_all_pct": 99.1,
+        "overlap_eligible": 3172,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 99.1
+      },
+      "senior_vs_senior_elective": {
+        "preset": "senior_elective",
+        "preset_words": 4200,
+        "preset_eligible_content_words": 3865,
+        "prefix_words": 3200,
+        "overlap_all": 3200,
+        "overlap_all_pct": 100.0,
+        "overlap_eligible": 3200,
+        "eligible_coverage_pct": 82.8,
+        "prefix_inside_preset_pct": 100.0
+      },
+      "senior_vs_senior_selective": {
+        "preset": "senior_selective",
+        "preset_words": 3100,
+        "preset_eligible_content_words": 2775,
+        "prefix_words": 3200,
+        "overlap_all": 2775,
+        "overlap_all_pct": 86.7,
+        "overlap_eligible": 2775,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 86.7
+      },
+      "senior_vs_cet4_core": {
+        "preset": "cet4_core",
+        "preset_words": 4500,
+        "preset_eligible_content_words": 4163,
+        "prefix_words": 3200,
+        "overlap_all": 3200,
+        "overlap_all_pct": 100.0,
+        "overlap_eligible": 3200,
+        "eligible_coverage_pct": 76.9,
+        "prefix_inside_preset_pct": 100.0
+      },
+      "cet4_vs_cet4_core": {
+        "preset": "cet4_core",
+        "preset_words": 4500,
+        "preset_eligible_content_words": 4163,
+        "prefix_words": 4100,
+        "overlap_all": 4100,
+        "overlap_all_pct": 100.0,
+        "overlap_eligible": 4100,
+        "eligible_coverage_pct": 98.5,
+        "prefix_inside_preset_pct": 100.0
+      },
+      "cet6_vs_cet4_core": {
+        "preset": "cet4_core",
+        "preset_words": 4500,
+        "preset_eligible_content_words": 4163,
+        "prefix_words": 5600,
+        "overlap_all": 4163,
+        "overlap_all_pct": 74.3,
+        "overlap_eligible": 4163,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 74.3
+      },
+      "cet6_vs_cet6_core": {
+        "preset": "cet6_core",
+        "preset_words": 6000,
+        "preset_eligible_content_words": 5651,
+        "prefix_words": 5600,
+        "overlap_all": 5600,
+        "overlap_all_pct": 100.0,
+        "overlap_eligible": 5600,
+        "eligible_coverage_pct": 99.1,
+        "prefix_inside_preset_pct": 100.0
+      }
+    },
+    "stage_word_targets": {
+      "primary_low": 150,
+      "primary_mid": 240,
+      "primary_high": 250,
+      "bridge": 140,
+      "junior": 1020,
+      "senior": 1400,
+      "cet4": 900,
+      "cet6": 1500
+    }
+  },
+  "product_features": [
+    "core_plus_advanced_tracks",
+    "course_map",
+    "reading_questions",
+    "sentence_cloze",
+    "translation_mode",
+    "writing_workspace",
+    "speaking_shadow_self_assessment",
+    "mistake_diagnosis",
+    "review_ratings",
+    "backup_import_restore",
+    "multi_profile",
+    "print_sheet",
+    "teacher_class_report",
+    "267 周独立词境读本（每周目标词原创语境句）",
+    "词形还原后的已知词覆盖画像",
+    "四维掌握度（认读/听辨/拼写/运用）",
+    "学段限时每日计划（核心任务 + 选做任务）",
+    "写作规则反馈",
+    "口语四维量表",
+    "24 个语法—功能板块",
+    "输出词/认读词分层",
+    "267 篇读本朗读脚本（音频仍待制作）",
+    "16 篇原创连续叙事锚定故事（八学段 × 2，首批）",
+    "四维分维度间隔复习与稳定/掌握判定（跨日期成功）",
+    "学习强度三档（支持 / 标准 / 挑战）",
+    "写作反馈 2.0（标点、重复词、句首变化、修订清单）",
+    "音频分层生产计划与 QC 清单（仍 0 个随包音频）",
+    "本机 IndexedDB 镜像存储（离线应用，实验性自动回退）",
+    "可安装 PWA 离线包（manifest + service worker + 192/512 图标）",
+    "数据防丢 3.0：rev/updated_at 冲突合并、IndexedDB 档案镜像、最近 5 次自动快照",
+    "v1.85/v1.86/v1.87 旧状态迁移（修复 v1.85 前缀缺下划线问题）",
+    "14 天学习洞察与下一步建议（规则统计，不是测评）",
+    "33 条 AI 模拟提示确定性校准（规则复核，不冒充人工）",
+    "v1.91 八学段词量：150 / 240 / 250 / 140 / 1020 / 1400 / 900 / 1500 = 5,600 个可入课内容词，累计 150→390→640→780→1800→3200→4100→5600",
+    "用户界面把 core / advanced 呈现为「基础段 / 提升段」，并明确学段达标 = 基础段 + 提升段；面板同时显示仅基础段累计",
+    "高中新增必修约 2,100 与选择性必修 3,200 里程碑；新增高中选修提高 665 词 / 27 周可选分支（不插入线性主路径）",
+    "CET-6 选词先补齐 CET-4 剩余可入课词，使 CET-4 可入课池累计覆盖达到 100%；CET-6 仍保持 5,600 累计与 99.1% 自身池覆盖",
+    "新增学校同步节奏折算、11 档预设总词目/可入课内容词口径换算与 54 题起点诊断边界说明",
+    "修正四六级官方表述：2016 大纲词表共 5,418 个词目（六级词加星），项目未复制官方词表，不声称官方覆盖率",
+    "过滤功能词、数词、专名、缩写、屈折形式与高敏感内容词（不占新词配额）",
+    "54 题起点诊断（小学至高中 42 题 + 大学四六级 12 题）；16 篇原创连续叙事锚定故事（八学段各 2 篇）",
+    "学段词量口径面板：课标/四六级量级对照、仅基础段/完整累计、预设对齐度、同步节奏与口径换算"
+  ],
+  "boundary": "学段课程包为项目原创词量重排与能力梯度设计，不是官方课标、官方考试大纲或教材目录，不声称官方覆盖率；八学段 5,600 个可入课内容词按 150/240/250/140/1020/1400/900/1500 分配，共 267 个学习周；学段达标 = 基础段 + 提升段，只完成基础段不等于达到累计目标；高中第 12 周末约 2,100 词对应必修里程碑，高中有 665 词 / 27 周选修提高可选分支；大学四级累计 4,100、大学六级累计 5,600 个可入课内容词；官方 2016 四六级大纲词表共 5,418 个词目（六级词加星），本项目未复制官方词表，仅按自有 cet4_core / cet6_core 预设与常见备考量级对照；功能词、数词、专名、缩写、屈折形式与高敏感内容词不占新词配额；54 题起点诊断不是标准化测评、不是词汇量测量；全部内容为项目原创或 AI 辅助原创（synthetic=true / human_review=false），仍待真人教师复核与真实试点；不宣称提分、不宣称绝对零法律风险；IPA 暂不作为完全自有版权阻塞项。"
+}

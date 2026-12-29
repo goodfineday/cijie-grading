@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.90.0
-date-released: "2026-12-28"
+version: 1.91.0
+date-released: "2026-12-29"
 license: other-open
 authors:
   - family-names: "goodfineday"
@@ -15,4 +15,4 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  The 15,753-word main lexicon and the CGF-1.4 / GAI-1.2 grading algorithm remain unchanged; no real student data were collected. Version 1.90 expands the learning loop to eight stages by adding College English Test Band 4 (CET-4: 900 words / 36 weeks, cumulative 4,100) and Band 6 (CET-6: 1,500 words / 50 weeks, cumulative 5,600). Total 5,600 words over 267 weeks (150/240/250/140/1,020/1,400/900/1,500), weekly loads 10/12/10/10/20/25/25/30, with 267 weekly word-scene readers, 16 original anchor stories, a 54-item placement diagnostic and an 11,483-row audio manifest with 0 bundled audio. CET-4/CET-6 volume ranges are common test-preparation references only, not official syllabus word lists. All content is synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.
+  The 15,753-word main lexicon and the CGF-1.4 / GAI-1.2 grading algorithm remain unchanged; no real student data were collected. Version 1.91 keeps the eight-stage learning loop (total 5,600 words over 267 accelerated self-study weeks, weekly loads 10/12/10/10/20/25/25/30) and revises its volume governance: the two packages are renamed Foundation (基础段, 3,024) and Elevation (提升段, 2,576), with stage attainment = Foundation + Elevation; core-only cumulative volumes are disclosed separately (100/244/394/474/1,074/1,774/2,274/3,024); senior-high milestones at about 2,100 words (compulsory reference) and 3,200 words (selective compulsory reference) plus a 665-word / 27-week optional elective-extension branch (cumulative 3,865 content words, aligned to the 4,200 preset) are added; CET-6 cumulative coverage of the eligible cet4_core pool is fixed to 100.0%. The 54-item placement is renamed a starting-point diagnostic (not a standardized test or vocabulary-size estimate). CET-4/CET-6 volume ranges are common test-preparation references only: the 2016 CET syllabus lists 5,418 entries with Band-6 words starred, which this project does not copy; cet4_core/cet6_core are original cumulative presets. With 267 weekly word-scene readers, 16 original anchor stories and an 11,483-row audio manifest with 0 bundled audio. All content is synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.

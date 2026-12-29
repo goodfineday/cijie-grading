@@ -20,11 +20,11 @@ def _j(name: str) -> dict:
 
 class V188Tests(unittest.TestCase):
     def test_metadata_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.90.0")
-        for rel, needle in (("pyproject.toml", 'version = "1.90.0"'), ("CITATION.cff", "version: 1.90.0"), (".zenodo.json", '"version": "1.90.0"')):
+        self.assertEqual(cijie.__version__, "1.91.0")
+        for rel, needle in (("pyproject.toml", 'version = "1.91.0"'), ("CITATION.cff", "version: 1.91.0"), (".zenodo.json", '"version": "1.91.0"')):
             self.assertIn(needle, (ROOT / rel).read_text(encoding="utf-8"), rel)
         py = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
-        for tok in ("学习应用 6.0", "PWA", "存储韧性 3.0", "14 天学习洞察", "11,483", "锚定故事"):
+        for tok in ("学习应用 6.1", "PWA", "存储韧性 3.0", "14 天学习洞察", "11,483", "锚定故事"):
             self.assertIn(tok, py)
         for name in ("STORAGE_POLICY_V188", "PWA_POLICY_V188", "PACK_SCHEMA_V188", "APP_SCHEMA_V188", "STATE_SCHEMA_V188",
                      "INSIGHTS_SCHEMA_V188", "STORAGE_SCHEMA_V188", "PWA_SCHEMA_V188", "CALIBRATION_SCHEMA_V188",
@@ -36,16 +36,16 @@ class V188Tests(unittest.TestCase):
 
     def test_notice_and_readme_current_history(self):
         nt = (ROOT / "NOTICE").read_text(encoding="utf-8")
-        for tok in ("当前发行版：v1.90.0", "dist_data/cijie-1.90.0", "学习端 v1.90 产物", "学习端 v1.89 产物", "学习端 v1.88 产物", "学习端 v1.87 产物", "110/110", "88/88", "synthetic=true / human_review=false", "真实学生数据 0"):
+        for tok in ("当前发行版：v1.91.0", "dist_data/cijie-1.91.0", "学习端 v1.90 产物", "学习端 v1.89 产物", "学习端 v1.88 产物", "学习端 v1.87 产物", "110/110", "88/88", "synthetic=true / human_review=false", "真实学生数据 0"):
             self.assertIn(tok, nt)
         self.assertEqual((ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n"), (ROOT / "src" / "cijie" / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         rd = (ROOT / "README.md").read_text(encoding="utf-8")
-        for tok in ("> **v1.90 当前版本", "> **v1.89 历史版本", "> **v1.88 历史版本", "> **v1.87 历史版本", "数据防丢 3.0", "PWA", "14 天学习洞察", "四维间隔掌握", "12 篇项目原创连续叙事锚定故事", "6,540", "IndexedDB", "不是自动评分"):
+        for tok in ("> **v1.91 当前版本", "> **v1.89 历史版本", "> **v1.88 历史版本", "> **v1.87 历史版本", "数据防丢 3.0", "PWA", "14 天学习洞察", "四维间隔掌握", "12 篇项目原创连续叙事锚定故事", "6,540", "IndexedDB", "不是自动评分"):
             self.assertIn(tok, rd)
 
     def test_state_contract_and_migration(self):
         st = v188.new_learning_state_v188("primary_mid", 3, "core", "standard")
-        self.assertEqual((st["schema"], st["version"], st["rev"], st["updated_at"]), (v188.STATE_SCHEMA_V188, "1.90.0", 0, ""))
+        self.assertEqual((st["schema"], st["version"], st["rev"], st["updated_at"]), (v188.STATE_SCHEMA_V188, "1.91.0", 0, ""))
         a = v188.record_practice_v188(st, "apple", True, mode="dictation", date="2026-12-01")
         b = v188.record_practice_v188(a, "apple", False, mode="dictation", date="2026-12-02")
         self.assertEqual((a["rev"], b["rev"]), (1, 2))
@@ -96,7 +96,7 @@ class V188Tests(unittest.TestCase):
 
     def test_pack_and_boundary(self):
         p = cijie.learning_pack_v188_public()
-        self.assertEqual((p["schema"], p["app_schema"], p["version"], p["kind"]), ("cijie-learning-pack-v188-1.0", "cijie-learning-app-v188-1.0", "1.90.0", "learning_engine_v188"))
+        self.assertEqual((p["schema"], p["app_schema"], p["version"], p["kind"]), ("cijie-learning-pack-v188-1.0", "cijie-learning-app-v188-1.0", "1.91.0", "learning_engine_v188"))
         self.assertEqual((p["synthetic"], p["human_review"], p["real_student_data"], p["calibrated"], p["not_official_curriculum"]), (True, False, False, False, True))
         self.assertEqual((p["course_summary"]["total_course_words"], p["course_summary"]["total_weeks"], p["course_summary"]["anchor_stories_unique"]), (3200, 128, 12))
         self.assertEqual(p["storage_contract"], v188.STORAGE_POLICY_V188)
@@ -163,13 +163,13 @@ class V188Tests(unittest.TestCase):
         self.assertEqual(_j("learning_app_audit_v187.json")["passed"], 110)
 
     def test_dist_data_v188_manifest_and_notice(self):
-        dd = ROOT / "dist_data" / "cijie-1.90.0"
+        dd = ROOT / "dist_data" / "cijie-1.91.0"
         m = json.loads((dd / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual((m["lexicon_version"], m["algorithm_version"]), ("1.90.0", "CGF-1.4"))
+        self.assertEqual((m["lexicon_version"], m["algorithm_version"]), ("1.91.0", "CGF-1.4"))
         self.assertEqual(m["counts"]["lexicon"], 15753)
         self.assertFalse(m["evidence_profile"]["human_reviewed"])
         sp = json.loads((dd / "stage_packs" / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual((sp["version"], sp["totals"]["rows"], sp["totals"]["presets"], len(sp["files"])), ("1.90.0", 31100, 11, 22))
+        self.assertEqual((sp["version"], sp["totals"]["rows"], sp["totals"]["presets"], len(sp["files"])), ("1.91.0", 31100, 11, 22))
         self.assertEqual((ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n"), (dd / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
 
     def test_ci_workflow(self):

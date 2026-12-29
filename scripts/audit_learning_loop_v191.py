@@ -1,0 +1,258 @@
+# -*- coding: utf-8 -*-
+"""v1.91 八学段（含大学四级/六级）课程包、词量口径、阅读预检、状态契约、HTML/PWA 与历史守卫审计。"""
+from __future__ import annotations
+
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+import cijie  # noqa: E402
+from cijie import learning_loop_v184 as v184  # noqa: E402
+from cijie import learning_loop_v191 as v191  # noqa: E402
+
+R = ROOT / "reports" / "v1.18"
+checks = []
+
+
+def chk(name, ok, detail=""):
+    checks.append({"name": name, "ok": bool(ok), "detail": detail if isinstance(detail, str) else json.dumps(detail, ensure_ascii=False)})
+
+
+def sha(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def main() -> int:
+    pack = json.loads((R / "learning_pack_v191.json").read_text(encoding="utf-8"))
+    vol = pack["curriculum_volume_v191"]
+    build = json.loads((R / "learning_app_build_v191.json").read_text(encoding="utf-8"))
+    e2e = json.loads((R / "pwa_e2e_v191.json").read_text(encoding="utf-8"))
+    lex = v184._lexicon_by_word()
+    order = list(v191.STAGE_ORDER_V191)
+
+    chk("01 version", pack["version"] == "1.91.0" and cijie.__version__ == "1.91.0" and build["version"] == "1.91.0", pack["version"])
+    chk("02 schemas", pack["schema"] == "cijie-learning-pack-v191-1.0" and pack["app_schema"] == "cijie-learning-app-v191-1.0"
+        and vol["schema"] == "cijie-curriculum-volume-v191-1.0", [pack["schema"], vol["schema"]])
+    chk("02b eight stage order", order == ["primary_low", "primary_mid", "primary_high", "bridge", "junior", "senior", "cet4", "cet6"]
+        and list(v191.STAGE_SPECS_V191) == order and len(pack["stage_paths"]) == 8, order)
+
+    core = pack["stage_course_packs"]
+    adv = pack["stage_advanced_packs"]
+    targets = {"primary_low": 150, "primary_mid": 240, "primary_high": 250, "bridge": 140, "junior": 1020, "senior": 1400, "cet4": 900, "cet6": 1500}
+    core_n = {"primary_low": 100, "primary_mid": 144, "primary_high": 150, "bridge": 80, "junior": 600, "senior": 700, "cet4": 500, "cet6": 750}
+    adv_n = {"primary_low": 50, "primary_mid": 96, "primary_high": 100, "bridge": 60, "junior": 420, "senior": 700, "cet4": 400, "cet6": 750}
+    core_w = {"primary_low": 10, "primary_mid": 12, "primary_high": 15, "bridge": 8, "junior": 30, "senior": 28, "cet4": 20, "cet6": 25}
+    adv_w = {"primary_low": 5, "primary_mid": 8, "primary_high": 10, "bridge": 6, "junior": 21, "senior": 28, "cet4": 16, "cet6": 25}
+    ww = {"primary_low": 10, "primary_mid": 12, "primary_high": 10, "bridge": 10, "junior": 20, "senior": 25, "cet4": 25, "cet6": 30}
+    cum = {"primary_low": 150, "primary_mid": 390, "primary_high": 640, "bridge": 780, "junior": 1800, "senior": 3200, "cet4": 4100, "cet6": 5600}
+
+    all_words = []
+    stage_words = {}
+    for s in order:
+        cw = [c["w"] for c in core[s]["cards"]]
+        aw = [c["w"] for c in adv[s]["cards"]]
+        stage_words[s] = cw + aw
+        all_words.extend(cw + aw)
+        chk(f"03a {s} word counts", len(cw) == core_n[s] and len(aw) == adv_n[s] and len(cw) + len(aw) == targets[s],
+            {"core": len(cw), "advanced": len(aw)})
+        chk(f"03b {s} weeks/load", core[s]["weeks_count"] == core_w[s] and adv[s]["weeks_count"] == adv_w[s]
+            and core[s]["week_words"] == ww[s] and adv[s]["week_words"] == ww[s],
+            {"core_weeks": core[s]["weeks_count"], "adv_weeks": adv[s]["weeks_count"], "week_words": ww[s]})
+    chk("04 unique 5600", len(all_words) == 5600 and len(set(all_words)) == 5600, {"rows": len(all_words), "unique": len(set(all_words))})
+    chk("05 core+advanced total", pack["course_summary"]["core_words_total"] == 3024 and pack["course_summary"]["advanced_words_total"] == 2576
+        and pack["course_summary"]["total_course_words"] == 5600, pack["course_summary"]["core_words_total"])
+    chk("06 cumulative", {x["stage"]: x["cumulative_words"] for x in vol["cumulative"]} == cum and vol["total_words"] == 5600
+        and vol["unique_words"] == 5600, {x["stage"]: x["cumulative_words"] for x in vol["cumulative"]})
+    chk("07 week totals", vol["total_weeks"] == 267 == sum(core_w[s] + adv_w[s] for s in order)
+        and pack["course_summary"]["total_weeks"] == 267 and pack["course_summary"]["core_weeks_total"] == 148
+        and pack["course_summary"]["advanced_weeks_total"] == 119, vol["total_weeks"])
+    chk("07b placement items summary", pack["course_summary"].get("placement_items") == 54, pack["course_summary"].get("placement_items"))
+
+    leaks = [(w, v191._excluded_reason_v191(w, lex.get(w) or {})) for w in all_words if v191._excluded_reason_v191(w, lex.get(w) or {})]
+    chk("08 filter leakage zero", not leaks, leaks[:5])
+    chk("09 no duplicate / empty cards", all(c.get("w") and c.get("zh") for s in order for c in core[s]["cards"] + adv[s]["cards"]), "")
+    for s in order:
+        chk(f"10 {s} weeks nonempty", all(len(w.get("target_words", [])) == ww[s] for w in core[s]["weeks"] + adv[s]["weeks"])
+            and len(core[s]["weeks"]) == core_w[s] and len(adv[s]["weeks"]) == adv_w[s],
+            {"core": len(core[s]["weeks"]), "advanced": len(adv[s]["weeks"]), "target": ww[s]})
+
+    bands = {x["stage"]: x["bands"] for x in vol["stages"]}
+    chk("11 primary_low pure G1", bands["primary_low"] == {"G1": 150}, bands["primary_low"])
+    chk("12 primary_mid pure G2", bands["primary_mid"] == {"G2": 240}, bands["primary_mid"])
+    chk("13 primary_high no G4+", all(k in ("G1", "G2", "G3") for k in bands["primary_high"]), bands["primary_high"])
+    chk("14 bridge G3/G4 only", all(k in ("G3", "G4") for k in bands["bridge"]), bands["bridge"])
+    chk("15 junior not G7-heavy", bands["junior"].get("G7", 0) <= 20 and bands["junior"].get("G3", 0) >= 500, bands["junior"])
+    chk("16 senior not G7-heavy", bands["senior"].get("G7", 0) <= 100 and bands["senior"].get("G3", 0) >= 400
+        and sum(bands["senior"].get(k, 0) for k in ("G5", "G6")) >= 450, bands["senior"])
+    chk("16a cet4 band profile", sum(bands["cet4"].values()) == 900 and bands["cet4"].get("G3", 0) <= 200
+        and bands["cet4"].get("G7", 0) <= 180 and sum(bands["cet4"].get(k, 0) for k in ("G4", "G5")) >= 450, bands["cet4"])
+    chk("16b cet6 advanced profile", sum(bands["cet6"].values()) == 1500 and sum(bands["cet6"].get(k, 0) for k in ("G5", "G6", "G7")) >= 900
+        and bands["cet6"].get("G7", 0) >= 300 and bands["cet6"].get("G4", 0) >= 350, bands["cet6"])
+
+    pos = {x["stage"]: x["pos"] for x in vol["stages"]}
+    chk("17 POS balance primary", pos["primary_low"].get("verb", 0) >= 12 and pos["primary_low"].get("noun", 0) >= 80
+        and pos["primary_high"].get("verb", 0) >= 20 and pos["primary_mid"].get("verb", 0) >= 30,
+        {k: pos[k] for k in ("primary_low", "primary_mid", "primary_high")})
+    chk("18 POS balance secondary", all(pos[s].get("verb", 0) >= 100 and pos[s].get("noun", 0) >= 400 for s in ("junior", "senior")),
+        {k: pos[k] for k in ("junior", "senior")})
+    chk("18a POS balance CET", pos["cet4"].get("verb", 0) >= 120 and pos["cet4"].get("noun", 0) >= 500
+        and pos["cet6"].get("verb", 0) >= 180 and pos["cet6"].get("noun", 0) >= 800,
+        {k: pos[k] for k in ("cet4", "cet6")})
+    zipf = {x["stage"]: x["avg_zipf"] for x in vol["stages"]}
+    chk("19 primary zipf sanity", all(zipf[s] >= 4.5 for s in ("primary_low", "primary_mid", "primary_high")), zipf)
+    chk("19a CET zipf sanity", 3.85 <= zipf["cet4"] <= 4.10 and 3.55 <= zipf["cet6"] <= 3.85 and zipf["cet6"] < zipf["cet4"],
+        {k: zipf[k] for k in ("primary_low", "primary_mid", "primary_high", "bridge", "junior", "senior", "cet4", "cet6")})
+
+    pa = vol["preset_alignment"]
+    chk("20 primary_high vs primary_core", pa["primary_high_vs_primary_core"]["overlap_all_pct"] >= 94.0
+        and pa["primary_high_vs_primary_core"]["eligible_coverage_pct"] == 100.0, pa["primary_high_vs_primary_core"])
+    chk("21 junior vs junior_core", pa["junior_vs_junior_core"]["overlap_all_pct"] >= 85.0
+        and pa["junior_vs_junior_core"]["eligible_coverage_pct"] == 100.0, pa["junior_vs_junior_core"])
+    chk("22 senior vs senior_core", pa["senior_vs_senior_core"]["overlap_all_pct"] >= 99.0
+        and pa["senior_vs_senior_core"]["eligible_coverage_pct"] == 100.0, pa["senior_vs_senior_core"])
+    chk("23 senior inside senior_elective", pa["senior_vs_senior_elective"]["overlap_all_pct"] == 100.0, pa["senior_vs_senior_elective"])
+    chk("24 senior vs senior_selective", pa["senior_vs_senior_selective"]["overlap_all_pct"] >= 85.0, pa["senior_vs_senior_selective"])
+    c4 = pa["cet4_vs_cet4_core"]
+    c6 = pa["cet6_vs_cet6_core"]
+    sc4 = pa["senior_vs_cet4_core"]
+    c6c4 = pa["cet6_vs_cet4_core"]
+    chk("25 senior inside cet4_core", sc4["overlap_all_pct"] == 100.0 and sc4["eligible_coverage_pct"] >= 75.0, sc4)
+    chk("25a cet4 vs cet4_core", c4["prefix_words"] == 4100 and c4["overlap_all_pct"] == 100.0
+        and c4["eligible_coverage_pct"] >= 98.0, c4)
+    chk("25b cet6 vs cet4_core", c6c4["prefix_words"] == 5600 and c6c4["overlap_all_pct"] >= 70.0
+        and c6c4["eligible_coverage_pct"] == 100.0, c6c4)
+    chk("25c cet6 vs cet6_core", c6["prefix_words"] == 5600 and c6["overlap_all_pct"] == 100.0
+        and c6["eligible_coverage_pct"] >= 99.0, c6)
+    chk("25d no excluded word residue", not vol["excluded_word_checks"], vol["excluded_word_checks"])
+    chk("25e CET boundaries", vol.get("not_official_curriculum") is True and len(vol["benchmarks"]) == 6
+        and {"cet4", "cet6"}.issubset({b.get("key") for b in vol["benchmarks"]}), [b.get("key") for b in vol["benchmarks"]])
+
+    pre = pack["reader_precheck_summary"]
+    chk("26 reader precheck", pre.get("flagged") == 0 and pre.get("passed", 0) > 0 and pre.get("schema") == "cijie-reader-audit-v191-1.0",
+        {"total": pre.get("total"), "flagged": pre.get("flagged")})
+    chk("27 weekly readers 267", pack["course_summary"]["weekly_reader_rows"] == 267 and pack["course_summary"]["unique_weekly_readers"] == 267,
+        pack["course_summary"]["weekly_reader_rows"])
+    rid_ok = True
+    rid_sample = []
+    for s in order:
+        for w in core[s]["weeks"] + adv[s]["weeks"]:
+            rid = str((w.get("passage") or {}).get("id") or "")
+            if not rid.startswith("wr190_"):
+                rid_ok = False
+            rid_sample.append(rid)
+    chk("28 reader ids wr190", rid_ok and len(set(rid_sample)) >= 267, rid_sample[:3])
+    chk("29 anchor stories", pack["course_summary"]["anchor_stories_unique"] == 16 and pack["course_summary"]["anchor_story_assignments"] == 32
+        and all(core[s]["anchor_story_count"] == 2 for s in order), pack["course_summary"]["anchor_story_assignments"])
+    am = pack["audio_manifest_summary"]
+    chk("30 audio manifest", am["version"] == "1.91.0" and am["rows"] == 11483 and am["word_rows"] == 5600 and am["sentence_rows"] == 5600
+        and am["passage_rows"] == 267 and am["anchor_story_rows"] == 16 and am["bundled_audio_files"] == 0, am)
+    asa = pack["anchor_story_audit_summary"]
+    chk("30a anchor story audit", asa.get("stories") == 16 and asa.get("unique_ids") == 16 and asa.get("flagged") == 0
+        and asa.get("passed") is True, asa)
+
+    pl = pack["placement"]
+    chk("30b placement 54 items", pl["schema"] == "cijie-placement-v191-1.0" and pl["item_count"] == 54 and len(pl["items"]) == 54
+        and pl["scoring_thresholds"].get("cet4") == 44 and pl["scoring_thresholds"].get("cet6") == 50
+        and {"CET4", "CET6"}.issubset(set(pl["bands"])), {"count": pl["item_count"], "thresholds": pl["scoring_thresholds"]})
+    chk("30c placement band items", all(sum(1 for x in pl["items"] if x.get("band") == b) == 6 for b in pl["bands"]), pl["bands"])
+    sp_codes = [x.get("code") for x in pack["stage_paths"]]
+    chk("30d stage paths & task plan", sp_codes == order and all(x in pack["stage_task_plan"] for x in order)
+        and pack["stage_task_plan"]["cet4"]["minutes"] == 25 and pack["stage_task_plan"]["cet6"]["minutes"] == 30, sp_codes)
+    routes = {x.get("code"): x.get("entry_stage") for x in pack["entry_routes"]}
+    chk("30e entry routes", len(pack["entry_routes"]) >= 6 and routes.get("cet4_start") == "cet4" and routes.get("cet6_start") == "cet6", routes)
+    chk("30f capability map", [x.get("stage") for x in pack["capability_map"]] == order, [x.get("stage") for x in pack["capability_map"]])
+    gs = pack["grammar_scope"]
+    chk("30g grammar scope CET", isinstance(gs, dict) and all(x in gs.get("stages", {}) for x in order)
+        and len(gs["stages"]["cet4"]) >= 1 and len(gs["stages"]["cet6"]) >= 1,
+        {k: len(v) for k, v in (gs.get("stages") or {}).items() if k in ("cet4", "cet6")})
+
+    st = v191.new_learning_state_v191()
+    st2 = v191.record_practice_v191(st, stage_words["cet4"][0], True, "dictation", "2026-12-28")
+    ins = v191.build_learning_insights_v191(st2)
+    chk("31 state/insights contract", st["schema"] == "cijie-learning-state-v191-1.0" and st["version"] == "1.91.0"
+        and st2["schema"] == "cijie-learning-state-v191-1.0" and ins["schema"] == "cijie-learning-insights-v191-1.0"
+        and st2["rev"] >= 1 and bool(st2["history"]), [st["schema"], ins["schema"], st2.get("rev")])
+    chk("32 storage contract", pack["storage_contract"]["schema"] == "cijie-storage-contract-v191-1.0"
+        and "cijie_learning_loop_v191_state_" in json.dumps(pack["storage_contract"], ensure_ascii=False), pack["storage_contract"].get("schema"))
+    chk("33 PWA contract", pack["pwa_contract"]["cache_name"] == "cijie-pwa-v1.91.0", pack["pwa_contract"]["cache_name"])
+
+    html_path = ROOT / "dist" / "cijie-learning-loop-v1.91.html"
+    html = html_path.read_text(encoding="utf-8")
+    chk("34 html hash matches build", html_path.stat().st_size == build["html_bytes"] and sha(html_path) == build["html_sha256"],
+        {"bytes": html_path.stat().st_size, "sha": sha(html_path)})
+    chk("35 html no placeholders", "__CIJIE_DATA__" not in html and "__VOLUME_PANEL__" not in html and "__VERSION__" not in html, "")
+    chk("36 html content markers", "v1.91.0" in html and "学段词量口径面板" in html and "5,600" in html and "267 个" in html
+        and "54 题起点诊断" in html and "大学四级（CET-4）" in html and "大学六级（CET-6）" in html
+        and "学段达标 = 基础段 + 提升段" in html and "高中必修" in html and "665 词" in html,
+        {"v191": html.count("1.91.0"), "panel": "学段词量口径面板" in html})
+    chk("36a track labels & completion", vol["track_labels"]["core"]["name_zh"] == "基础段"
+        and vol["track_labels"]["advanced"]["name_zh"] == "提升段"
+        and all(s.get("completion_rule") == "stage_target_requires_core_plus_advanced" for s in vol["stages"]), vol["track_labels"])
+    chk("36b core-only cumulative exposed", {x["stage"]: x["cumulative_words_if_core_only"] for x in vol["cumulative"]} ==
+        {"primary_low": 100, "primary_mid": 244, "primary_high": 394, "bridge": 474,
+         "junior": 1074, "senior": 1774, "cet4": 2274, "cet6": 3024},
+        {x["stage"]: x["cumulative_words_if_core_only"] for x in vol["cumulative"]})
+    chk("36c senior milestones & optional branch", any(m["cumulative_words"] == 2100 and m["stage_week"] == 12 for m in vol["stages"][5]["milestones"])
+        and any(m["cumulative_words"] == 3200 for m in vol["stages"][5]["milestones"])
+        and len(vol.get("optional_branches") or []) == 1
+        and vol["optional_branches"][0]["additional_words"] == 665 and vol["optional_branches"][0]["weeks"] == 27,
+        vol.get("optional_branches"))
+    chk("36d preset accounting & pace", len(vol.get("preset_accounting") or []) == 11
+        and vol["preset_accounting"][-2]["preset_total_words"] == 4500 and vol["preset_accounting"][-2]["eligible_content_words"] == 4163
+        and vol["preset_accounting"][-1]["preset_total_words"] == 6000 and vol["preset_accounting"][-1]["eligible_content_words"] == 5651
+        and vol["pace_policy"]["weeks_are_course_weeks"] is True
+        and vol["stages"][4]["school_weeks_reference"] == 108 and vol["stages"][4]["sync_week_words"] == 9.4,
+        {"preset": vol["preset_accounting"][-1], "pace": vol["pace_policy"]["note"]})
+    chk("36e placement policy & CET official note", vol["placement_policy"]["not_vocabulary_size_estimate"] is True
+        and "5,418" in vol["official_cet_note"] and "未复制" in vol["official_cet_note"]
+        and "不代表官方大纲覆盖率" in vol["official_cet_note"], vol["placement_policy"]["title"])
+    chk("37 html no stale versions", "181 周" not in html and "42 题诊断定级" not in html and "六学段" not in html
+        and "学习应用 5.0" not in html and "128 篇读本朗读脚本" not in html and "12 篇原创连续叙事锚定故事" not in html, "")
+    pwa = build["pwa"]
+    chk("38 pwa files", (ROOT / pwa["index"]).is_file() and sha(ROOT / pwa["index"]) == pwa["index_sha256"]
+        and pwa["index_sha256"] != build["html_sha256"] and pwa["cache_name"] == "cijie-pwa-v1.91.0", pwa["index_sha256"])
+    sw = (ROOT / pwa["dir"] / "sw.js").read_text(encoding="utf-8")
+    man = json.loads((ROOT / pwa["dir"] / "manifest.webmanifest").read_text(encoding="utf-8"))
+    chk("39 pwa sw/manifest", "cijie-pwa-v1.91.0" in sw and man["name"].find("学习闭环 6.1") >= 0 and man["start_url"] == "./index.html",
+        man["name"])
+    chk("40 browser e2e 18/18", e2e.get("all_passed") is True and e2e.get("passed") == 18 and e2e.get("failed") == 0,
+        {"passed": e2e.get("passed"), "total": e2e.get("total")})
+
+    frozen = {
+        "cijie-learning-loop-v1.83.html": (343858, "ef40640d7f5acbc5059b11708d50047d6e5f8e69d7904a641d9f0c0910f68bf7"),
+        "cijie-learning-loop-v1.84.html": (1475768, "145e4db3028aee63ff8ae19a7925181ca4d905dd143b8bd1f8af7145cd9cff97"),
+        "cijie-learning-loop-v1.85.html": (2726763, "00f10ae3e70629416dd448ef63d70a9995278d907807a335487a514f301e120f"),
+        "cijie-learning-loop-v1.86.html": (3416368, "56cef176d265ccfa770f2f63d0801d22b3ad48f90da9649e29a14d574e58f0d6"),
+        "cijie-learning-loop-v1.87.html": (3591254, "fddeabfbd3b39f2dc87f79d1cc484cf06696a7f84c7df3b766be4cfe4d3f4c94"),
+        "cijie-learning-loop-v1.88.html": (3613357, "df6f0cbbcbec3aa171370d3568a6b9f699493e2bd69bf237453a434b5f1f8fdb"),
+        "cijie-learning-loop-v1.89.html": (3879625, "bb54686c91fa3f9c83309e7540fbd35317a75a131e4efccda4206e9a5bf4b40d"),
+        "cijie-learning-loop-v1.90.html": (5643558, "b954c9c785ee58c90399048addd527efeee26c27f8cc0f664bcf8f79db468cd4"),
+    }
+    bad = []
+    for name, (size, digest) in frozen.items():
+        p = ROOT / "dist" / name
+        if not p.is_file() or p.stat().st_size != size or sha(p) != digest:
+            bad.append(name)
+    chk("41 frozen history guard", not bad, bad)
+
+    passed = sum(1 for c in checks if c["ok"])
+    report = {
+        "schema": "cijie-learning-app-audit-v191-1.0", "version": "1.91.0", "kind": "learning_app_audit_v191",
+        "passed": passed, "failed": len(checks) - passed, "total": len(checks), "all_passed": passed == len(checks),
+        "synthetic": True, "human_review": False, "real_student_data": False,
+        "checks": checks,
+    }
+    (R / "learning_app_audit_v191.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"learning_app_audit_v191: {passed}/{len(checks)} passed (failed={len(checks)-passed})")
+    for c in checks:
+        if not c["ok"]:
+            print("FAIL", c["name"], c["detail"][:300])
+    return 0 if report["all_passed"] else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
