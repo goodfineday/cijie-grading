@@ -1,6 +1,7 @@
-# 词阶 CiJie Data Card（v1.92）
+# 词阶 CiJie Data Card（v1.93）
 
-> **v1.92 当前版本（v1.92.0，2026-12-29）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v192.json`、`curriculum_volume_v192.json`、`learning_app_build_v192.json`、`learning_app_audit_v192.json`、`pwa_e2e_v192.json`、`project_health_v192.json`、`doc_consistency_v192.json`、`history_guard_v192.json` 与 `dist/cijie-pwa-v1.92/`；八学段内容词仍为 5,600 个 / 267 个加速自学周，新增等效总词目（累计 320→560→810→1,019→2,054→3,455→4,355→5,858；功能词累计 258 个）、稳定掌握目标（内容词×0.85）、三线定位、学制/起点路径、短语 1,031 条、词性配额与每周词性交错、语境可解码性启发式；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
+> **v1.93 当前版本（v1.93.0，2026-12-29）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v193.json`、`curriculum_volume_v193.json`、`learning_app_build_v193.json`、`learning_app_audit_v193.json`、`pwa_e2e_v193.json`、`project_health_v193.json`、`doc_consistency_v193.json`、`history_guard_v193.json`、`reports/v1.18/SYNTHETIC_TEACHER_PANEL_v1.93.md` 与 `dist/cijie-learning-loop-v1.93.html`、`dist/cijie-pwa-v1.93/`；词族归并复用主词库自有 `word_family_id / family_method / lemma / family_size` 字段，不新增第三方词族表；功能词螺旋、短语配额、双目标、负荷门控、年龄门控、主题矩阵与 AI 模拟教研面板均为派生规划数据（synthetic=true / human_review=false）；不改写冻结主数据；真实学生数据 0、人工复核 0。
+> **v1.92 历史版本（v1.92.0，2026-12-29）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v192.json`、`curriculum_volume_v192.json`、`learning_app_build_v192.json`、`learning_app_audit_v192.json`、`pwa_e2e_v192.json`、`project_health_v192.json`、`doc_consistency_v192.json`、`history_guard_v192.json` 与 `dist/cijie-pwa-v1.92/`；八学段内容词仍为 5,600 个 / 267 个加速自学周，新增等效总词目（累计 320→560→810→1,019→2,054→3,455→4,355→5,858；功能词累计 258 个）、稳定掌握目标（内容词×0.85）、三线定位、学制/起点路径、短语 1,031 条、词性配额与每周词性交错、语境可解码性启发式；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
 
 > **v1.87 历史版本（v1.87.0，2026-12-28）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v187.json` 与 `src/cijie/data/anchor_stories_v187.json`（12 篇原创连续叙事锚定故事，六学段各 2 篇）、四维间隔掌握策略、学习强度策略、6,540 行音频清单与分层生产计划；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
 

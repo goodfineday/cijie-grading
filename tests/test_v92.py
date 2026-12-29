@@ -21,7 +21,7 @@ def _j(name: str):
 
 class V192Tests(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.92.0")
+        self.assertEqual(cijie.__version__, "1.93.0")
         for name in ("COUNTING_NOTE_V192", "SCHOOL_SYSTEM_POLICIES_V192", "GRADE_PATHWAYS_V192",
                      "ATTAINMENT_POSITION_POLICY_V192", "MASTERY_POLICY_V192", "POS_BALANCE_POLICY_V192",
                      "WEEKLY_LOAD_POLICY_V192", "STAGE_ORDER_V192", "STAGE_SPECS_V192", "STAGE_MILESTONES_V192",
@@ -134,7 +134,7 @@ class V192Tests(unittest.TestCase):
         text = html.read_text(encoding="utf-8")
         for token in ("三层词量口径", "等效总词目", "三线定位", "六三制", "五四制", "稳定掌握目标", "5,858"):
             self.assertIn(token, text)
-        self.assertEqual(b["pwa_contract"]["cache_name"], "cijie-pwa-v1.92.0")
+        self.assertEqual(b["pwa_contract"]["cache_name"], "cijie-pwa-v1.92.0")  # 冻结 v1.92 构建契约
 
 
 if __name__ == "__main__":

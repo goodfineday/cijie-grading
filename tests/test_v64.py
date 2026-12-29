@@ -24,8 +24,8 @@ def _rows(path: Path):
 
 class TestV164Data(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.92.0")
-        self.assertIn('version = "1.92.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "1.93.0")
+        self.assertIn('version = "1.93.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
 
     def test_core_translations(self):
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")

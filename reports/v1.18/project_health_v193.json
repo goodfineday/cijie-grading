@@ -1,0 +1,164 @@
+{
+  "schema": "cijie-project-health-v193-1.0",
+  "version": "1.93.0",
+  "kind": "project_health_v193",
+  "ok": true,
+  "total": 25,
+  "passed": 25,
+  "failed": 0,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior",
+    "cet4",
+    "cet6"
+  ],
+  "total_course_words": 5600,
+  "total_weeks": 267,
+  "total_word_families": 5088,
+  "total_equivalent_words": 5858,
+  "total_family_equivalent_words": 5346,
+  "function_words_total_unique": 258,
+  "phrase_entries_total": 1031,
+  "phrase_required_total": 535,
+  "html": "dist/cijie-learning-loop-v1.93.html",
+  "html_bytes": 5885010,
+  "html_sha256": "c0d309545217d154efe41e95e343b6f3ef50b5560d9b39e51453a3a31988ae2c",
+  "pwa_cache": "cijie-pwa-v1.93.0",
+  "audit": "107/107",
+  "e2e": "19/19",
+  "history_guard": "170/170",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "checks": [
+    {
+      "name": "version_1_93_0",
+      "ok": true,
+      "detail": "1.93.0"
+    },
+    {
+      "name": "html_exists",
+      "ok": true,
+      "detail": "5885010"
+    },
+    {
+      "name": "html_hash",
+      "ok": true,
+      "detail": "c0d309545217d154efe41e95e343b6f3ef50b5560d9b39e51453a3a31988ae2c"
+    },
+    {
+      "name": "audit_all",
+      "ok": true,
+      "detail": "107/107"
+    },
+    {
+      "name": "e2e_all",
+      "ok": true,
+      "detail": "19/19"
+    },
+    {
+      "name": "history_guard",
+      "ok": true,
+      "detail": "170/170"
+    },
+    {
+      "name": "pack_version",
+      "ok": true,
+      "detail": "1.93.0"
+    },
+    {
+      "name": "eight_stages",
+      "ok": true,
+      "detail": "['primary_low', 'primary_mid', 'primary_high', 'bridge', 'junior', 'senior', 'cet4', 'cet6']"
+    },
+    {
+      "name": "content_words_5600",
+      "ok": true,
+      "detail": "5600"
+    },
+    {
+      "name": "four_layer_targets",
+      "ok": true,
+      "detail": "{'words': 5600, 'families': 5088}"
+    },
+    {
+      "name": "function_spiral_258",
+      "ok": true,
+      "detail": "258"
+    },
+    {
+      "name": "phrase_quota_535",
+      "ok": true,
+      "detail": "535"
+    },
+    {
+      "name": "reference_lines_10",
+      "ok": true,
+      "detail": "['primary_2_lower', 'primary_2_upper', 'junior_3', 'junior_3plus_base', 'junior_3plus_full', 'senior_compulsory', 'senior_selective_low', 'senior_selective_high', 'cet4_official', 'cet6_official']"
+    },
+    {
+      "name": "dual_targets_and_load",
+      "ok": true,
+      "detail": "{'recognition_cumulative': 5600, 'production_range': [2800, 3200]}"
+    },
+    {
+      "name": "theme_matrix_audit",
+      "ok": true,
+      "detail": "3811"
+    },
+    {
+      "name": "synthetic_panel_6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "positions_5",
+      "ok": true,
+      "detail": "{'primary_low': '小学低年级启航（不作达标要求）', 'primary_mid': '小学一级感知与拼读', 'primary_high': '义教二级中上部（内容词目 640 / 词族等效 747 / 内容词目等效 755）', 'bridge': '初一先修（不计入小学达标）', 'junior': '三级+满配附近/中考拔高（内容词目 1,800 / 词族等效 1,914 / 内容词目等效 1,985）', 'senior': '选择性必修上限附近/四级衔接（内容词目 3,200 / 词族等效 3,196 / 内容词目等效 3,415）', 'cet4': '四级参考附近（词族口径略低：4,029 对 4,147）', 'cet6': '六级参考附近/高分冲刺（词族口径略低：5,346 对 5,418）'}"
+    },
+    {
+      "name": "pathways_4",
+      "ok": true,
+      "detail": "['six_three_first_grade', 'six_three_third_grade', 'five_four_first_grade', 'five_four_third_grade']"
+    },
+    {
+      "name": "mastery_adjusted",
+      "ok": true,
+      "detail": "[128, 332, 544, 663, 1530, 2720, 3485, 4760]"
+    },
+    {
+      "name": "pos_balanced",
+      "ok": true,
+      "detail": "[{'adj': 28, 'noun': 94, 'verb': 28}, {'adj': 43, 'noun': 155, 'verb': 42}, {'adj': 33, 'adv': 10, 'noun': 168, 'verb': 39}]"
+    },
+    {
+      "name": "first_week_pos_diverse",
+      "ok": true,
+      "detail": "{'primary_low': 3, 'primary_mid': 3, 'primary_high': 4, 'bridge': 4, 'junior': 4, 'senior': 4, 'cet4': 4, 'cet6': 4}"
+    },
+    {
+      "name": "readers_precheck",
+      "ok": true,
+      "detail": "267"
+    },
+    {
+      "name": "pwa_contract",
+      "ok": true,
+      "detail": "cijie-pwa-v1.93.0"
+    },
+    {
+      "name": "storage_contract",
+      "ok": true,
+      "detail": "cijie_learning_loop_v193_state_"
+    },
+    {
+      "name": "synthetic_boundary",
+      "ok": true,
+      "detail": "{'pack': True, 'vol': True}"
+    }
+  ]
+}

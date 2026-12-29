@@ -20,7 +20,7 @@ def _j(name: str):
 
 class V191Tests(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.92.0")
+        self.assertEqual(cijie.__version__, "1.93.0")
         for name in ("STAGE_ORDER_V191", "STAGE_SPECS_V191", "CUMULATIVE_TARGETS_V191", "CURRICULUM_BENCHMARKS_V191",
                      "STORAGE_POLICY_V191", "PWA_POLICY_V191", "build_course_packs_v191", "build_advanced_packs_v191",
                      "build_course_map_v191", "preset_words_v191", "eligible_preset_words_v191", "build_learning_pack_v191",
@@ -156,7 +156,7 @@ class V191Tests(unittest.TestCase):
 
     def test_state_and_insights(self):
         st = v191.new_learning_state_v191()
-        self.assertEqual((st["schema"], st["version"], st["rev"]), (v191.STATE_SCHEMA_V191, "1.92.0", 0))
+        self.assertEqual((st["schema"], st["version"], st["rev"]), (v191.STATE_SCHEMA_V191, "1.93.0", 0))
         a = v191.record_practice_v191(st, "campus", True, mode="dictation", date="2026-12-28")
         self.assertEqual((a["rev"], a["schema"]), (1, v191.STATE_SCHEMA_V191))
         ins = v191.build_learning_insights_v191(a, "2026-12-28")
