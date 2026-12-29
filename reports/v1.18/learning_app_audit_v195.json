@@ -1,0 +1,619 @@
+{
+  "schema": "cijie-learning-app-audit-v195-1.0",
+  "version": "1.95.0",
+  "kind": "learning_app_audit_v195",
+  "passed": 121,
+  "failed": 0,
+  "total": 121,
+  "all_passed": true,
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "checks": [
+    {
+      "name": "01 version",
+      "ok": true,
+      "detail": "1.95.0"
+    },
+    {
+      "name": "02 schemas",
+      "ok": true,
+      "detail": "[\"cijie-learning-pack-v195-1.0\", \"cijie-curriculum-volume-v195-1.0\"]"
+    },
+    {
+      "name": "02b eight stage order",
+      "ok": true,
+      "detail": "[\"primary_low\", \"primary_mid\", \"primary_high\", \"bridge\", \"junior\", \"senior\", \"cet4\", \"cet6\"]"
+    },
+    {
+      "name": "03a primary_low word counts",
+      "ok": true,
+      "detail": "{\"core\": 100, \"advanced\": 50}"
+    },
+    {
+      "name": "03b primary_low weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 10, \"adv_weeks\": 5, \"week_words\": 10}"
+    },
+    {
+      "name": "03a primary_mid word counts",
+      "ok": true,
+      "detail": "{\"core\": 144, \"advanced\": 96}"
+    },
+    {
+      "name": "03b primary_mid weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 12, \"adv_weeks\": 8, \"week_words\": 12}"
+    },
+    {
+      "name": "03a primary_high word counts",
+      "ok": true,
+      "detail": "{\"core\": 150, \"advanced\": 100}"
+    },
+    {
+      "name": "03b primary_high weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 15, \"adv_weeks\": 10, \"week_words\": 10}"
+    },
+    {
+      "name": "03a bridge word counts",
+      "ok": true,
+      "detail": "{\"core\": 80, \"advanced\": 60}"
+    },
+    {
+      "name": "03b bridge weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 8, \"adv_weeks\": 6, \"week_words\": 10}"
+    },
+    {
+      "name": "03a junior word counts",
+      "ok": true,
+      "detail": "{\"core\": 600, \"advanced\": 420}"
+    },
+    {
+      "name": "03b junior weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 30, \"adv_weeks\": 21, \"week_words\": 20}"
+    },
+    {
+      "name": "03a senior word counts",
+      "ok": true,
+      "detail": "{\"core\": 700, \"advanced\": 700}"
+    },
+    {
+      "name": "03b senior weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 28, \"adv_weeks\": 28, \"week_words\": 25}"
+    },
+    {
+      "name": "03a cet4 word counts",
+      "ok": true,
+      "detail": "{\"core\": 500, \"advanced\": 400}"
+    },
+    {
+      "name": "03b cet4 weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 20, \"adv_weeks\": 16, \"week_words\": 25}"
+    },
+    {
+      "name": "03a cet6 word counts",
+      "ok": true,
+      "detail": "{\"core\": 750, \"advanced\": 750}"
+    },
+    {
+      "name": "03b cet6 weeks/load",
+      "ok": true,
+      "detail": "{\"core_weeks\": 25, \"adv_weeks\": 25, \"week_words\": 30}"
+    },
+    {
+      "name": "04 unique 5600",
+      "ok": true,
+      "detail": "{\"rows\": 5600, \"unique\": 5600}"
+    },
+    {
+      "name": "05 core+advanced total",
+      "ok": true,
+      "detail": "3024"
+    },
+    {
+      "name": "06 cumulative",
+      "ok": true,
+      "detail": "{\"primary_low\": 150, \"primary_mid\": 390, \"primary_high\": 640, \"bridge\": 780, \"junior\": 1800, \"senior\": 3200, \"cet4\": 4100, \"cet6\": 5600}"
+    },
+    {
+      "name": "07 week totals",
+      "ok": true,
+      "detail": "267"
+    },
+    {
+      "name": "07b placement items summary",
+      "ok": true,
+      "detail": "54"
+    },
+    {
+      "name": "08 filter leakage zero",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "09 no duplicate / empty cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "10 primary_low weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 10, \"advanced\": 5, \"target\": 10}"
+    },
+    {
+      "name": "10 primary_mid weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 12, \"advanced\": 8, \"target\": 12}"
+    },
+    {
+      "name": "10 primary_high weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 15, \"advanced\": 10, \"target\": 10}"
+    },
+    {
+      "name": "10 bridge weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 8, \"advanced\": 6, \"target\": 10}"
+    },
+    {
+      "name": "10 junior weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 30, \"advanced\": 21, \"target\": 20}"
+    },
+    {
+      "name": "10 senior weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 28, \"advanced\": 28, \"target\": 25}"
+    },
+    {
+      "name": "10 cet4 weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 20, \"advanced\": 16, \"target\": 25}"
+    },
+    {
+      "name": "10 cet6 weeks nonempty",
+      "ok": true,
+      "detail": "{\"core\": 25, \"advanced\": 25, \"target\": 30}"
+    },
+    {
+      "name": "11 primary_low pure G1",
+      "ok": true,
+      "detail": "{\"G1\": 150}"
+    },
+    {
+      "name": "12 primary_mid pure G2",
+      "ok": true,
+      "detail": "{\"G2\": 240}"
+    },
+    {
+      "name": "13 primary_high no G4+",
+      "ok": true,
+      "detail": "{\"G1\": 106, \"G2\": 109, \"G3\": 35}"
+    },
+    {
+      "name": "14 bridge G3/G4 only",
+      "ok": true,
+      "detail": "{\"G3\": 127, \"G4\": 13}"
+    },
+    {
+      "name": "15 junior not G7-heavy",
+      "ok": true,
+      "detail": "{\"G3\": 656, \"G4\": 149, \"G5\": 165, \"G6\": 43, \"G7\": 7}"
+    },
+    {
+      "name": "16 senior not G7-heavy",
+      "ok": true,
+      "detail": "{\"G3\": 500, \"G4\": 283, \"G5\": 278, \"G6\": 278, \"G7\": 61}"
+    },
+    {
+      "name": "16a cet4 band profile",
+      "ok": true,
+      "detail": "{\"G3\": 125, \"G4\": 228, \"G5\": 267, \"G6\": 147, \"G7\": 133}"
+    },
+    {
+      "name": "16b cet6 advanced profile",
+      "ok": true,
+      "detail": "{\"G3\": 24, \"G4\": 428, \"G5\": 341, \"G6\": 320, \"G7\": 387}"
+    },
+    {
+      "name": "17 POS balance primary",
+      "ok": true,
+      "detail": "{\"primary_low\": {\"adj\": 28, \"noun\": 94, \"verb\": 28}, \"primary_mid\": {\"adj\": 43, \"noun\": 155, \"verb\": 42}, \"primary_high\": {\"adj\": 32, \"adv\": 10, \"noun\": 169, \"verb\": 39}}"
+    },
+    {
+      "name": "18 POS balance secondary",
+      "ok": true,
+      "detail": "{\"junior\": {\"adj\": 196, \"adv\": 77, \"noun\": 551, \"verb\": 196}, \"senior\": {\"adj\": 238, \"adv\": 115, \"noun\": 825, \"verb\": 222}}"
+    },
+    {
+      "name": "18a POS balance CET",
+      "ok": true,
+      "detail": "{\"cet4\": {\"adj\": 179, \"adv\": 60, \"noun\": 519, \"verb\": 142}, \"cet6\": {\"adj\": 305, \"adv\": 98, \"noun\": 885, \"verb\": 212}}"
+    },
+    {
+      "name": "19 primary zipf sanity",
+      "ok": true,
+      "detail": "{\"primary_low\": 5.39, \"primary_mid\": 4.98, \"primary_high\": 4.3, \"bridge\": 5.27, \"junior\": 4.68, \"senior\": 4.26, \"cet4\": 3.96, \"cet6\": 3.72}"
+    },
+    {
+      "name": "19a CET zipf sanity",
+      "ok": true,
+      "detail": "{\"primary_low\": 5.39, \"primary_mid\": 4.98, \"primary_high\": 4.3, \"bridge\": 5.27, \"junior\": 4.68, \"senior\": 4.26, \"cet4\": 3.96, \"cet6\": 3.72}"
+    },
+    {
+      "name": "20 primary_high vs primary_core",
+      "ok": true,
+      "detail": "{\"preset\": \"primary_core\", \"preset_words\": 800, \"preset_eligible_content_words\": 605, \"prefix_words\": 640, \"overlap_all\": 605, \"overlap_all_pct\": 94.5, \"overlap_eligible\": 605, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 94.5}"
+    },
+    {
+      "name": "21 junior vs junior_core",
+      "ok": true,
+      "detail": "{\"preset\": \"junior_core\", \"preset_words\": 1800, \"preset_eligible_content_words\": 1530, \"prefix_words\": 1800, \"overlap_all\": 1530, \"overlap_all_pct\": 85.0, \"overlap_eligible\": 1530, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 85.0}"
+    },
+    {
+      "name": "22 senior vs senior_core",
+      "ok": true,
+      "detail": "{\"preset\": \"senior_core\", \"preset_words\": 3500, \"preset_eligible_content_words\": 3157, \"prefix_words\": 3200, \"overlap_all\": 3157, \"overlap_all_pct\": 98.7, \"overlap_eligible\": 3157, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 98.7}"
+    },
+    {
+      "name": "23 senior inside senior_elective",
+      "ok": true,
+      "detail": "{\"preset\": \"senior_elective\", \"preset_words\": 4200, \"preset_eligible_content_words\": 3847, \"prefix_words\": 3200, \"overlap_all\": 3200, \"overlap_all_pct\": 100.0, \"overlap_eligible\": 3200, \"eligible_coverage_pct\": 83.2, \"prefix_inside_preset_pct\": 100.0}"
+    },
+    {
+      "name": "24 senior vs senior_selective",
+      "ok": true,
+      "detail": "{\"preset\": \"senior_selective\", \"preset_words\": 3100, \"preset_eligible_content_words\": 2762, \"prefix_words\": 3200, \"overlap_all\": 2762, \"overlap_all_pct\": 86.3, \"overlap_eligible\": 2762, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 86.3}"
+    },
+    {
+      "name": "25 senior inside cet4_core",
+      "ok": true,
+      "detail": "{\"preset\": \"cet4_core\", \"preset_words\": 4500, \"preset_eligible_content_words\": 4143, \"prefix_words\": 3200, \"overlap_all\": 3200, \"overlap_all_pct\": 100.0, \"overlap_eligible\": 3200, \"eligible_coverage_pct\": 77.2, \"prefix_inside_preset_pct\": 100.0}"
+    },
+    {
+      "name": "25a cet4 vs cet4_core",
+      "ok": true,
+      "detail": "{\"preset\": \"cet4_core\", \"preset_words\": 4500, \"preset_eligible_content_words\": 4143, \"prefix_words\": 4100, \"overlap_all\": 4100, \"overlap_all_pct\": 100.0, \"overlap_eligible\": 4100, \"eligible_coverage_pct\": 99.0, \"prefix_inside_preset_pct\": 100.0}"
+    },
+    {
+      "name": "25b cet6 vs cet4_core",
+      "ok": true,
+      "detail": "{\"preset\": \"cet4_core\", \"preset_words\": 4500, \"preset_eligible_content_words\": 4143, \"prefix_words\": 5600, \"overlap_all\": 4143, \"overlap_all_pct\": 74.0, \"overlap_eligible\": 4143, \"eligible_coverage_pct\": 100.0, \"prefix_inside_preset_pct\": 74.0}"
+    },
+    {
+      "name": "25c cet6 vs cet6_core",
+      "ok": true,
+      "detail": "{\"preset\": \"cet6_core\", \"preset_words\": 6000, \"preset_eligible_content_words\": 5625, \"prefix_words\": 5600, \"overlap_all\": 5600, \"overlap_all_pct\": 100.0, \"overlap_eligible\": 5600, \"eligible_coverage_pct\": 99.6, \"prefix_inside_preset_pct\": 100.0}"
+    },
+    {
+      "name": "25d no excluded word residue",
+      "ok": true,
+      "detail": "{}"
+    },
+    {
+      "name": "25e CET boundaries",
+      "ok": true,
+      "detail": "[\"primary_2\", \"junior_3plus\", \"senior_selective\", \"senior_elective\", \"cet4\", \"cet6\"]"
+    },
+    {
+      "name": "26 reader precheck",
+      "ok": true,
+      "detail": "{\"total\": null, \"flagged\": 0}"
+    },
+    {
+      "name": "27 weekly readers 267",
+      "ok": true,
+      "detail": "267"
+    },
+    {
+      "name": "28 reader ids wr192",
+      "ok": true,
+      "detail": "[\"wr192_primary_low_core_w01\", \"wr192_primary_low_core_w02\", \"wr192_primary_low_core_w03\"]"
+    },
+    {
+      "name": "29 anchor stories",
+      "ok": true,
+      "detail": "32"
+    },
+    {
+      "name": "30 audio manifest",
+      "ok": true,
+      "detail": "{\"schema\": \"cijie-audio-manifest-v195-1.0\", \"version\": \"1.95.0\", \"rows\": 11483, \"word_rows\": 5600, \"sentence_rows\": 5600, \"passage_rows\": 267, \"anchor_story_rows\": 16, \"bundled_audio_files\": 0}"
+    },
+    {
+      "name": "30a anchor story audit",
+      "ok": true,
+      "detail": "{\"schema\": \"cijie-anchor-story-audit-v195-1.0\", \"stories\": 16, \"unique_ids\": 16, \"by_stage\": {\"primary_low\": 2, \"primary_mid\": 2, \"primary_high\": 2, \"bridge\": 2, \"junior\": 2, \"senior\": 2, \"cet4\": 2, \"cet6\": 2}, \"avg_word_count\": 124.7, \"min_word_count\": 81, \"max_word_count\": 162, \"avg_known_word_coverage\": 0.994, \"min_known_word_coverage\": 0.971, \"avg_focus_words\": 15.1, \"min_focus_words\": 3, \"flagged\": 0, \"passed\": true, \"boundary\": \"16 篇锚定故事为项目原创/AI 辅助原创，未经真人教师复核；覆盖八学段各 2 篇，不等同 267 周连续故事全覆盖。\"}"
+    },
+    {
+      "name": "30b placement 54 items",
+      "ok": true,
+      "detail": "{\"count\": 54, \"thresholds\": {\"senior\": 36, \"junior\": 30, \"bridge\": 24, \"primary_high\": 18, \"primary_mid\": 12, \"primary_low\": 0, \"cet4\": 44, \"cet6\": 50}}"
+    },
+    {
+      "name": "30c placement band items",
+      "ok": true,
+      "detail": "[\"G1\", \"G2\", \"G3\", \"G4\", \"G5\", \"G6\", \"G7\", \"CET4\", \"CET6\"]"
+    },
+    {
+      "name": "30d stage paths & task plan",
+      "ok": true,
+      "detail": "[\"primary_low\", \"primary_mid\", \"primary_high\", \"bridge\", \"junior\", \"senior\", \"cet4\", \"cet6\"]"
+    },
+    {
+      "name": "30e entry routes",
+      "ok": true,
+      "detail": "{\"primary_low_start\": \"primary_low\", \"primary_mid_start\": \"primary_mid\", \"bridge_start\": \"bridge\", \"junior_start\": \"junior\", \"senior_start\": \"senior\", \"cet4_start\": \"cet4\", \"cet6_start\": \"cet6\"}"
+    },
+    {
+      "name": "30f capability map",
+      "ok": true,
+      "detail": "[\"primary_low\", \"primary_mid\", \"primary_high\", \"bridge\", \"junior\", \"senior\", \"cet4\", \"cet6\"]"
+    },
+    {
+      "name": "30g grammar scope CET",
+      "ok": true,
+      "detail": "{\"cet4\": 4, \"cet6\": 4}"
+    },
+    {
+      "name": "31 state/insights contract",
+      "ok": true,
+      "detail": "[\"cijie-learning-state-v195-1.0\", \"cijie-learning-insights-v195-1.0\", 1]"
+    },
+    {
+      "name": "32 storage contract",
+      "ok": true,
+      "detail": "cijie-storage-contract-v195-1.0"
+    },
+    {
+      "name": "33 PWA contract",
+      "ok": true,
+      "detail": "cijie-pwa-v1.95.0"
+    },
+    {
+      "name": "34 html hash matches build",
+      "ok": true,
+      "detail": "{\"bytes\": 6466958, \"sha\": \"79b182ef76841d702972742e10b7d5635823d75714c10a9e88d04f56486fbe84\"}"
+    },
+    {
+      "name": "35 html no placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "36 html content markers",
+      "ok": true,
+      "detail": "{\"v195\": 121, \"panel\": true}"
+    },
+    {
+      "name": "36a track labels & completion",
+      "ok": true,
+      "detail": "{\"core\": {\"name_zh\": \"基础段\", \"short_name\": \"基础\", \"package_zh\": \"基础课程包\", \"role\": \"第一轮：建立本学段高频基础与认读\"}, \"advanced\": {\"name_zh\": \"提升段\", \"short_name\": \"提升\", \"package_zh\": \"提升课程包\", \"role\": \"第二轮：完成学段累计目标与阅读输出\"}}"
+    },
+    {
+      "name": "36b core-only cumulative exposed",
+      "ok": true,
+      "detail": "{\"primary_low\": 100, \"primary_mid\": 244, \"primary_high\": 394, \"bridge\": 474, \"junior\": 1074, \"senior\": 1774, \"cet4\": 2274, \"cet6\": 3024}"
+    },
+    {
+      "name": "36c senior milestones & optional branch",
+      "ok": true,
+      "detail": "[{\"code\": \"senior_elective_optional\", \"name_zh\": \"高中选修提高（可选分支）\", \"after_stage\": \"senior\", \"base_cumulative_words\": 3200, \"additional_words\": 647, \"target_cumulative_words\": 3847, \"approx_benchmark_total_words\": 4200, \"week_words\": 25, \"weeks\": 26, \"source_preset\": \"senior_elective\", \"four_layer\": {\"content_words\": {\"base\": 3200, \"additional\": 647, \"target\": 3847}, \"word_families\": {\"base\": 2979, \"additional_new\": 587, \"target\": 3566}, \"headword_equivalent\": {\"base\": 3425, \"additional\": 647, \"target\": 4072}, \"family_equivalent\": {\"base\": 3204, \"additional_new\": 587, \"target\": 3791}, \"additional_derivation_headwords\": 75, \"additional_base_headwords\": 572, \"delta_vs_4000_4200\": {\"headword_equivalent_delta\": 72, \"family_equivalent_delta\": -209}, \"note\": \"选修提高分支完整四层口径；内容词目等效进入约 4,000–4,200 区间，但词族等效仍低于 4,000（因词族口径按 word_family_id 归并派生词），不把内容词目口径单独宣称为达标。\"}, \"note\": \"从 senior_elective 剩余可入课内容词中取 647 词，约 26 周（每周 25 词）；四层口径：内容词目 3847、词族 3566（新增 587 族）、内容词目等效 4072、词族等效 3791。对应高中课标选修提高类约 4,000–4,200 词的量级仅指内容词目等效口径；该分支与 CET-4 并行，不插入八学段线性主路径，也不作为 CET-4 前置。\", \"synthetic\": true, \"human_review\": false}]"
+    },
+    {
+      "name": "36d preset accounting & pace",
+      "ok": true,
+      "detail": "{\"preset\": {\"preset\": \"cet6_core\", \"preset_total_words\": 6000, \"eligible_content_words\": 5625, \"function_and_closed_words\": 258, \"other_filtered_words\": 117, \"filtered_out_words\": 375, \"total_equivalent_words\": 5883, \"note\": \"preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。\"}, \"pace\": \"应用内 267 周按每周 5 个学习日设计，是加速自学周；不是学校学年周。v1.95 默认推荐学校同步节奏，加速周用于复习/冲刺可选模式。\"}"
+    },
+    {
+      "name": "36e placement policy & CET official note",
+      "ok": true,
+      "detail": "54 题起点诊断"
+    },
+    {
+      "name": "37 html no stale versions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "38 pwa files",
+      "ok": true,
+      "detail": "b32fb94964ac487e91559f71f1b3c68de421d12db53135ad675f2e01a5e3a376"
+    },
+    {
+      "name": "39 pwa sw/manifest",
+      "ok": true,
+      "detail": "词阶 CiJie 学习闭环 6.5（离线 PWA）"
+    },
+    {
+      "name": "40 browser e2e 19/19",
+      "ok": true,
+      "detail": "{\"passed\": 19, \"total\": 19}"
+    },
+    {
+      "name": "41 frozen history guard",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "42 equivalent total targets",
+      "ok": true,
+      "detail": "{\"primary_low\": 205, \"primary_mid\": 490, \"primary_high\": 777, \"bridge\": 935, \"junior\": 2005, \"senior\": 3425, \"cet4\": 4343, \"cet6\": 5858}"
+    },
+    {
+      "name": "43 function word inventory",
+      "ok": true,
+      "detail": "{\"function_words\": 258, \"phrases\": 1034}"
+    },
+    {
+      "name": "44 grade pathways 4",
+      "ok": true,
+      "detail": "[[\"six_three_first_grade\", 640, 777], [\"six_three_third_grade\", 490, 627], [\"five_four_first_grade\", 640, 777], [\"five_four_third_grade\", 490, 627]]"
+    },
+    {
+      "name": "45 school systems & weekly load policy",
+      "ok": true,
+      "detail": "{\"systems\": [\"6-3\", \"5-4\"], \"default_mode\": \"school_sync\"}"
+    },
+    {
+      "name": "46 junior milestones",
+      "ok": true,
+      "detail": "[{\"label\": \"内容词进度检查点（1,360 内容词目 / 1,320 词族）\", \"cumulative_words\": 1360, \"cumulative_word_families\": 1320, \"cumulative_total_equivalent_words\": 1545, \"cumulative_family_equivalent_words\": 1505, \"stage_week\": 29, \"kind\": \"checkpoint\", \"note\": \"此处尚未到达三级 1,600 参考线；按 v1.95 动态累计，三级 1,600 约在初中第 32 周（内容词目等效）/第 34 周（词族等效）首次到达。\"}, {\"label\": \"内容词进度检查点（1,540 内容词目 / 1,487 词族）\", \"cumulative_words\": 1540, \"cumulative_word_families\": 1487, \"cumulative_total_equivalent_words\": 1725, \"cumulative_family_equivalent_words\": 1672, \"stage_week\": 38, \"kind\": \"checkpoint\", \"note\": \"三级+基础 1,800 参考线约在初中第 42 周（内容词目等效）/第 45 周（词族等效）首次到达。\"}, {\"label\": \"初中课程出口（1,800 内容词目 / 1,728 词族 / 内容词目等效 2,005 / 词族等效 1,933）\", \"cumulative_words\": 1800, \"cumulative_word_families\": 1728, \"cumulative_total_equivalent_words\": 2005, \"cumulative_family_equivalent_words\": 1933, \"stage_week\": 51, \"kind\": \"exit\", \"note\": \"接近三级+满配约 2,000（内容词目等效 +0.3%，词族等效 -3.3%），不是“略超”；课程走完不等于全员达标，家长报告按参考线单列。\"}]"
+    },
+    {
+      "name": "47 mastery adjusted targets",
+      "ok": true,
+      "detail": "{\"primary_low\": 128, \"primary_mid\": 332, \"primary_high\": 544, \"bridge\": 663, \"junior\": 1530, \"senior\": 2720, \"cet4\": 3485, \"cet6\": 4760}"
+    },
+    {
+      "name": "48 first-week POS diversity & ordering",
+      "ok": true,
+      "detail": "{\"primary_low\": [\"day\", \"do\", \"good\", \"boy\", \"child\"], \"cet4\": [\"amendment\", \"recollect\", \"unnatural\", \"politely\", \"criticism\"], \"cet6\": [\"bewilderment\", \"legitimate\", \"sentimental\", \"simultaneously\", \"uncertainty\"]}"
+    },
+    {
+      "name": "49 position labels & attainment",
+      "ok": true,
+      "detail": "{\"primary_low\": \"小学低年级启航（不作达标要求）\", \"primary_mid\": \"小学一级感知与拼读\", \"primary_high\": \"义教二级中上部（内容词目 640 / 词族等效 769 / 内容词目等效 777）\", \"bridge\": \"初一先修（不计入小学达标）\", \"junior\": \"三级+满配附近/中考拔高（内容词目 1,800 / 词族等效 1,933 / 内容词目等效 2,005）\", \"senior\": \"选择性必修上限附近/四级衔接（内容词目 3,200 / 词族等效 3,204 / 内容词目等效 3,425）\", \"cet4\": \"四级参考附近（词族口径略低：4,036 对 4,147）\", \"cet6\": \"六级参考附近/高分冲刺（词族口径略低：5,341 对 5,418）\"}"
+    },
+    {
+      "name": "50 boundaries stay synthetic",
+      "ok": true,
+      "detail": "{\"vol_synthetic\": true, \"pack_synthetic\": true}"
+    },
+    {
+      "name": "51 word family accounting",
+      "ok": true,
+      "detail": "{\"families\": 5083, \"family_eq\": 5341}"
+    },
+    {
+      "name": "52 function word spiral quotas",
+      "ok": true,
+      "detail": "{\"primary_low\": 55, \"primary_mid\": 45, \"primary_high\": 37, \"bridge\": 18, \"junior\": 50, \"senior\": 20, \"cet4\": 18, \"cet6\": 15}"
+    },
+    {
+      "name": "53 dynamic reference attainment",
+      "ok": true,
+      "detail": "{\"primary_2_lower\": [[\"primary_high\", \"core\", 8], [\"primary_high\", \"core\", 9]], \"primary_2_upper\": [[\"bridge\", \"core\", 1], [\"bridge\", \"core\", 2]], \"junior_3\": [[\"junior\", \"advanced\", 31], [\"junior\", \"advanced\", 33]], \"junior_3plus_base\": [[\"junior\", \"advanced\", 41], [\"junior\", \"advanced\", 44]], \"junior_3plus_full\": [[\"junior\", \"advanced\", 51], [\"senior\", \"core\", 3]], \"senior_compulsory\": [[\"senior\", \"core\", 3], [\"senior\", \"core\", 8]], \"senior_selective_low\": [[\"senior\", \"advanced\", 39], [\"senior\", \"advanced\", 48]], \"senior_selective_high\": [[\"senior\", \"advanced\", 47], [\"senior\", \"advanced\", 56]], \"cet4_official\": [[\"cet4\", \"advanced\", 29], [\"cet6\", \"core\", 4]], \"cet6_official\": [[\"cet6\", \"advanced\", 36], [null, null, null]]}"
+    },
+    {
+      "name": "54 dual targets recognition/production",
+      "ok": true,
+      "detail": "{\"recognition_cumulative\": 5600, \"production_range\": [2800, 3200]}"
+    },
+    {
+      "name": "55 phrase quota",
+      "ok": true,
+      "detail": "1000"
+    },
+    {
+      "name": "56 load caps & age gate",
+      "ok": true,
+      "detail": "{\"primary_low\": 15, \"primary_mid\": 20, \"primary_high\": 25, \"bridge\": 25, \"junior\": 30, \"senior\": 35, \"cet4\": 35, \"cet6\": 40}"
+    },
+    {
+      "name": "57 theme matrix audit",
+      "ok": true,
+      "detail": "{\"general_share_pct\": 60.4, \"lexicon_share_pct\": 68.1, \"cet6\": 68.4}"
+    },
+    {
+      "name": "58 pathway planner",
+      "ok": true,
+      "detail": "{\"six_three_first_grade_to_cet6_accelerated\": 267, \"six_three_third_grade_to_cet6_accelerated\": 252, \"junior_to_cet6_with_300_known_words\": 178, \"senior_to_cet6_school_sync_with_800_known_words\": 133}"
+    },
+    {
+      "name": "59 synthetic teacher panel",
+      "ok": true,
+      "detail": "[\"小学英语教研员（AI 模拟）\", \"初中英语教研员（AI 模拟）\", \"高中英语教研员（AI 模拟）\", \"大学英语四六级教研员（AI 模拟）\", \"儿童发展与学习负荷审阅（AI 模拟）\", \"语言测量与证据审阅（AI 模拟）\"]"
+    },
+    {
+      "name": "60 storage migration safety",
+      "ok": true,
+      "detail": "{\"prefix\": \"cijie_learning_loop_v195_state_\", \"profiles_key\": \"cijie_learning_loop_v192_profiles\"}"
+    },
+    {
+      "name": "61 v195 html markers",
+      "ok": true,
+      "detail": "{\"v195_panel\": true}"
+    },
+    {
+      "name": "62 insights v195 fields",
+      "ok": true,
+      "detail": "[\"stage\", \"recognition_cumulative_target\", \"production_range\", \"current_stable_words\", \"current_mastered_words\", \"recognition_progress_pct\", \"production_lower_progress_pct\", \"note\", \"not_assessment\"]"
+    },
+    {
+      "name": "63 spelling variants merged",
+      "ok": true,
+      "detail": "{\"variants_removed\": 26, \"carrier_cards\": 27, \"variants_left_in_course\": []}"
+    },
+    {
+      "name": "64 family ordering base before derivation",
+      "ok": true,
+      "detail": "{\"families_reordered\": 44, \"remaining_violations\": 36, \"cross_stage_deferred_count\": 35, \"whole_word_first_only_family_count\": 78}"
+    },
+    {
+      "name": "65 interval review load simulation",
+      "ok": true,
+      "detail": "{\"primary_low\": [12.7, 15], \"primary_mid\": [14.04, 20], \"primary_high\": [13.7, 25], \"bridge\": [13.7, 25], \"junior\": [23.4, 30], \"senior\": [28.75, 35], \"cet4\": [28.75, 35], \"cet6\": [34.1, 40]}"
+    },
+    {
+      "name": "66 junior dual-track exit and grade-3 starter bridge",
+      "ok": true,
+      "detail": "{\"junior\": {\"content_words\": 1800, \"word_families\": 1728, \"headword_equivalent\": 2005, \"family_equivalent\": 1933, \"vs_2000_headword_gap\": -5, \"vs_2000_family_gap\": 67}, \"bridge\": [{\"content_words\": 490, \"word_families\": 484, \"headword_equivalent\": 627, \"family_equivalent\": 621}, {\"content_words\": 640, \"word_families\": 632, \"headword_equivalent\": 777, \"family_equivalent\": 769}]}"
+    },
+    {
+      "name": "67 optional advanced branch four-layer accounting",
+      "ok": true,
+      "detail": "{\"content_words\": {\"base\": 3200, \"additional\": 647, \"target\": 3847}, \"word_families\": {\"base\": 2979, \"additional_new\": 587, \"target\": 3566}, \"headword_equivalent\": {\"base\": 3425, \"additional\": 647, \"target\": 4072}, \"family_equivalent\": {\"base\": 3204, \"additional_new\": 587, \"target\": 3791}}"
+    },
+    {
+      "name": "68 stage_paths grade bands consistent with spec",
+      "ok": true,
+      "detail": "{\"primary_low\": [[\"1–2 年级（预备/启航）\"], [\"G1\"]], \"primary_mid\": [[\"3–4 年级\"], [\"G2\"]], \"primary_high\": [[\"5–6 年级\"], [\"G1\", \"G2\", \"G3\"]], \"bridge\": [[\"初一前暑期/初一先修\"], [\"G3\", \"G4\"]], \"junior\": [[\"7–9 年级\"], [\"G3\", \"G4\", \"G5\", \"G6\"]], \"senior\": [[\"10–12 年级\"], [\"G3\", \"G4\", \"G5\", \"G6\"]], \"cet4\": [[\"大学阶段/高中后\"], [\"G4\", \"G5\", \"G6\", \"G7\"]], \"cet6\": [[\"大学阶段/四级后\"], [\"G4\", \"G5\", \"G6\", \"G7\"]]}"
+    },
+    {
+      "name": "69 milestone stale numbers fixed",
+      "ok": true,
+      "detail": "官方参考 4,147：内容词目等效在四级第 29 周到达，词族等效到 CET-6 第 4 周才到达；四级出口词族口径低 111（-2.7%）。严格词族口径缺口来"
+    },
+    {
+      "name": "70 function words learnable",
+      "ok": true,
+      "detail": "{\"packs\": 258, \"weeks\": 258}"
+    },
+    {
+      "name": "71 supplement phrases learnable",
+      "ok": true,
+      "detail": "{\"packs\": 441, \"weeks\": 441}"
+    },
+    {
+      "name": "72 week ordering diagnostics",
+      "ok": true,
+      "detail": "{\"primary_low\": [6.06, 5.39], \"primary_mid\": [5.69, 4.98], \"primary_high\": [5.95, 4.3], \"bridge\": [5.46, 5.27], \"junior\": [5.13, 4.68], \"senior\": [4.51, 4.26], \"cet4\": [4.03, 3.96], \"cet6\": [3.85, 3.72]}"
+    },
+    {
+      "name": "73 CET bridge packs disclosed",
+      "ok": true,
+      "detail": "{\"cet4_bridge_optional\": [12, 111, {\"content_words\": 4112, \"word_families\": 3804, \"headword_equivalent\": 4355, \"family_equivalent\": 4047, \"residual_family_gap\": 100}], \"cet6_bridge_optional\": [13, 77, {\"content_words\": 5613, \"word_families\": 5091, \"headword_equivalent\": 5871, \"family_equivalent\": 5349, \"residual_family_gap\": 69}]}"
+    },
+    {
+      "name": "74 full learning load simulation",
+      "ok": true,
+      "detail": "{\"primary_low\": [20.4, 15, 3.9], \"primary_mid\": [22.16, 20, 9.5], \"primary_high\": [22.8, 25, 10.0], \"bridge\": [22.8, 25, 10.0], \"junior\": [36.6, 30, 12.5], \"senior\": [45.6, 35, 13.0], \"cet4\": [45.6, 35, 13.0], \"cet6\": [53.4, 40, 14.8]}"
+    },
+    {
+      "name": "75 new spelling variants removed",
+      "ok": true,
+      "detail": "[\"offence\", \"parlour\", \"plough\", \"practise\", \"programme\", \"realise\", \"recognise\", \"theatre\"]"
+    },
+    {
+      "name": "76 template renders support modules",
+      "ok": true,
+      "detail": "{\"tpl\": true, \"built\": true}"
+    }
+  ]
+}

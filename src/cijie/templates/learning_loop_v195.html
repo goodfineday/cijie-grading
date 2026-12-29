@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>词阶 CiJie · 学段课程学习应用 v__VERSION__</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fffdf8;--ink:#1f2a24;--muted:#5d6b63;--line:#d9d3c4;--accent:#1f6f5c;--accent2:#b4532a;--ok:#1f7a45;--bad:#a33a2c;--soft:#e8f1ec;}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(135deg,#1f4d43,#1f6f5c);color:#fff;padding:22px 16px}
+header .wrap{max-width:1080px;margin:0 auto}
+h1{margin:0 0 6px;font-size:clamp(22px,4vw,32px)}
+header p{margin:4px 0;opacity:.92;font-size:14px}
+main{max-width:1080px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+h2{font-size:20px;margin:4px 0 10px}
+h3{font-size:16px;margin:12px 0 6px}
+.muted{color:var(--muted);font-size:13px}
+.boundary{background:#fff7e8;border:1px solid #e8cfa0;border-radius:10px;padding:10px 12px;font-size:13px;color:#5a4420}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stage-btn{text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;color:var(--ink)}
+.stage-btn.active{border:2px solid var(--accent);background:var(--soft)}
+.stage-btn b{display:block;font-size:16px}
+.stage-btn span{font-size:12px;color:var(--muted)}
+.pill{display:inline-block;background:var(--soft);color:#174f42;border-radius:999px;padding:2px 9px;font-size:12px;margin:2px 4px 2px 0}
+.pill b{font-weight:600}
+.word-chip{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 8px;margin:3px 4px 3px 0;cursor:pointer;font-size:13px;color:var(--ink)}
+.word-chip.done{border-color:var(--accent);background:var(--soft)}
+ul{margin:6px 0 10px;padding-left:20px}
+.quiz-box{border:1px dashed var(--line);border-radius:12px;padding:14px;margin-top:10px;background:#fff}
+.big-btn{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin:6px 6px 6px 0}
+.big-btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.opt{display:block;width:100%;text-align:left;margin:7px 0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-size:15px;color:var(--ink)}
+.opt:hover{border-color:var(--accent)}
+.opt.ok{background:#e5f5e9;border-color:var(--ok)}
+.opt.bad{background:#fbe9e5;border-color:var(--bad)}
+input[type=text],textarea,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+select{max-width:360px}
+.feedback{font-weight:700;margin-top:8px}
+.feedback.ok{color:var(--ok)}
+.feedback.bad{color:var(--bad)}
+.week{border-left:3px solid var(--accent);padding:8px 10px;margin:8px 0;background:#fff;border-radius:0 10px 10px 0}
+.week h3{margin:0 0 4px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+.stat b{font-size:22px;display:block}
+.write-item{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:#fff}
+.write-item label{display:block;margin:4px 0;font-size:14px}
+.task{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:7px 0;background:#fff}
+.task b{display:block}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qitem{border-bottom:1px solid #eee;padding:8px 0}
+.qitem:last-child{border-bottom:0}
+.passage{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0}
+.passage p{margin:6px 0}
+details{margin:6px 0}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid var(--line);padding:5px 7px;text-align:left}
+footer{max-width:1080px;margin:0 auto;padding:10px 16px 28px;color:var(--muted);font-size:12px}
+.insights{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:8px 0}
+.insights .ki{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.insights .ki b{display:block;font-size:20px;color:var(--accent)}
+.spark{display:flex;align-items:flex-end;gap:3px;height:72px;margin:8px 0;padding:6px 8px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.spark .bar{flex:1;min-width:4px;background:var(--accent);border-radius:3px 3px 0 0;opacity:.85}
+.spark .bar.zero{background:var(--line);opacity:.6}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:12px;color:var(--muted);margin:2px 4px 2px 0}
+.status-ok{color:var(--ok);font-weight:600}.status-warn{color:var(--bad);font-weight:600}
+
+@media print{
+  body{background:#fff}
+  header{background:#fff;color:#000;border-bottom:2px solid #000}
+  .actions,.big-btn,.stage-btn,.word-chip{break-inside:avoid}
+  .no-print{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>词阶 CiJie · 学段课程学习应用 6.5</h1>
+    <p>版本 v__VERSION__ · 离线单文件 / 可安装 PWA · 54 题起点诊断 · 八学段基础段 + 提升段课程包（5,600 内容词 / 5,084 词族 / 词族等效 5,342 / 等效总词目 5,858）· 四层词量口径 · 动态参考线 · 认读/产出双目标 · 学制/起点路径 · 四维间隔掌握 · 三档学习强度 · 16 篇连续叙事锚定故事 · 学段限时每日计划 · 阅读问答 · 句内填空 · 写作反馈 2.0 · 跟读自评 · 家长摘要 · 教师离线班级报告</p>
+    <p>synthetic=true / human_review=false · 0 个随包音频 · 不是官方课标 · 不是标准化测评 · 数据只存本机，不上传云端</p>
+    <button class="big-btn secondary no-print" id="installPwa" hidden style="margin-top:8px">安装离线应用到桌面</button>
+  </div>
+</header>
+<main>
+  <div class="boundary" id="boundary"></div>
+
+  <section class="card">
+    <h2>一、54 题起点诊断</h2>
+    <p class="muted">共 54 题（G1–G7 每带 6 题共 42 题，大学四级 6 题、大学六级 6 题；词义辨析、看义选词、句内填空三种题型）。它只用于给出课程起点建议，<b>不是标准化考试，也不是词汇量测量</b>，不排名、不预测成绩。54 题无法验证前置学段的全部词汇：若直接进入高中、CET-4 或 CET-6，请把累计数字视为课程路径目标，先用第 1 周复习前置高频词，或由教师做补漏。结果附粗略置信提示（临界/低/中/高，非统计置信区间），可随时重新诊断或手动切学段。</p>
+    <div id="placementBox"></div>
+    <div class="actions" style="margin-top:8px">
+      <button class="big-btn" id="submitPlacement">提交起点诊断</button>
+      <button class="big-btn secondary" id="resetPlacementAnswers">清空作答</button>
+    </div>
+    <div id="placementResult" class="feedback"></div>
+  </section>
+
+  <section class="card">
+    <h2>二、八学段课程包与我的一周</h2>
+    <p class="muted">八学段按 150 / 240 / 250 / 140 / 1,020 / 1,400 / 900 / 1,500 个<b>可入课内容词</b>梯度编排（累计 150→390→640→780→1,800→3,200→4,100→5,600），每周 10–30 词、分 5 天学习，共 267 个<b>加速自学周</b>（不是学校学年周；默认推荐按学校同步节奏推进，并受每日总负荷封顶约束）；每学段分「基础段」与「提升段」两包，<b>课程走完 = 基础段 + 提升段，但课程走完 ≠ 学段达标</b>：参考达标线由下方动态参考线按周单列。每周围绕独立「词境读本」（10–30 个目标词原创语境句）、句型板块、句内填空与输出任务展开。另配 16 篇项目原创「连续叙事锚定故事」（八学段各 2 篇），原分级故事保留为拓展阅读。</p>
+    <p class="muted"><b>四层口径：</b>① <b>内容词目</b>：5,600 个可入课实词；② <b>词族</b>：按自有 word_family_id 归并派生词后为 5,084 个词族（594 个派生词目并入基础词）；③ <b>等效总词目</b>：内容词目 + 按学段螺旋首次引入的功能词（小学低 55 → 小学中 100 → … → 六级累计 258），八学段累计 205→490→777→935→2,005→3,425→4,343→5,858；④ <b>词族等效总词目</b>：词族 + 功能词，累计 205→487→769→922→1,933→3,204→4,036→5,342，最接近官方“派生词不单列”口径。稳定掌握仍为累计内容词 × 0.85 的规划假设（不是测评常模）。定位：小学出口 777/769 位于义教二级 605–805 约 86%/82% 的区间上部（不是满配上限）；初中 2,005/1,933 接近三级+满配 2,000；高中 3,425/3,204 词族口径对齐选择性必修上限 3,200；CET-4 4,343/4,036（参考 4,147）；CET-6 5,858/5,342（参考 5,418，词族口径差 -76 / -1.4%）。</p>
+    <p class="muted"><b>动态参考线与学制：</b>不再把“课程走完”统称达标。按周累计计算 10 条参考线首次到达周次：义教二级下限 605 在小学高第 8 周（内容词目等效）/第 9 周（词族等效），二级上限 805 在小初衔接第 1/2 周；三级 1,600 在初中第 31/33 周，三级+基础 1,800 在初中第 41/44 周，三级+满配 2,000 在初中第 51 周/高中第 3 周；高中必修 2,100 在高中第 3/8 周，选择性必修下限 3,000 在高中第 39/48 周，上限 3,200 在高中第 47/56 周；CET-4 4,147 在四级第 29 周（词族口径六级第 4 周），CET-6 5,418 在六级第 36 周（词族口径课程末差 76 词）。另设「高中选修提高」可选分支 647 词 / 26 周（内容词目 3,847 / 词族 3,566 / 内容词目等效 4,072 / 词族等效 3,791），不插入主路径。六三制/五四制 × 一年级起点/三年级起点四条路径、认读/产出双目标、功能词螺旋、短语必学配额、每日负荷封顶与年龄门控见面板。默认推荐学校同步节奏；低龄加速模式不默认，需监护人确认。</p>
+    <div class="stages" id="stageCards"></div>
+    <div id="trackBar" class="actions" style="margin-top:8px"></div>
+    <div id="stageDetail" style="margin-top:12px"></div>
+    <div id="weekNav" style="margin-top:10px"></div>
+    <div id="weekDetail"></div>
+    <div id="wordDetail"></div>
+  </section>
+
+  <section class="card">
+    <h2>二·补：学段词量口径面板（v1.95）</h2>
+    <p class="muted">八学段新词量 150 / 240 / 250 / 140 / 1,020 / 1,400 / 900 / 1,500 = 5,600 个<b>内容词目</b>。四层核心口径：<b>内容词目</b> 累计 150→390→640→780→1,800→3,200→4,100→5,600；<b>词族</b> 150→387→632→767→1,728→2,979→3,793→5,084；<b>功能词</b>按学段螺旋首次引入 55/45/37/18/50/20/18/15（累计 55→100→137→155→205→225→243→258，后续学段复习）；<b>等效总词目</b> 205→490→777→935→2,005→3,425→4,343→5,858；<b>词族等效总词目</b> 205→487→769→922→1,933→3,204→4,036→5,342。课程走完 = 基础段+提升段，但课程走完 ≠ 学段达标；动态参考线逐周单列。稳定掌握目标 = 累计内容词 × 0.85（规划假设）。学习周是每周 5 天的加速自学周，不是学校学年周。四六级官方 2016 大纲词表共 5,418 个词目（六级词加星），本项目未复制官方词表，量级仅作常见备考对照。</p>
+    <!--__VOLUME_PANEL__-->
+  </section>
+
+  <section class="card">
+    <h2>三、今日学习计划（10–30 分钟）</h2>
+    <p class="muted">计划依据当前学段、课程包、当前周与日期在本机生成，并按学段限时：小学低年级约 10 分钟 4 项必做任务，小学中年级 12 分钟，小学高年级 15 分钟，小初衔接 15 分钟，初中 20 分钟，高中 25 分钟，大学四级 25 分钟，大学六级 30 分钟；其余任务列为选做，不要求一次全做。可在下方切换学习强度：支持（选做最多 2 项）、标准（最多 3 项）、挑战（增加 5 分钟并加入连续叙事锚定故事）。</p>
+    <div id="loadLevelBox" class="actions" style="margin-bottom:8px"></div>
+    <div id="dailyPlan"></div>
+  </section>
+
+  <section class="card">
+    <h2>四、今天练什么</h2>
+    <p class="muted">练习队列优先抽取到期词、错词和本周目标词。答对按 3/7/14 天延长复习，答错次日再测；答对后可自选“轻松/一般/吃力”，把下次复习调整到 7–14 天、3 天或默认间隔。<b>练习模式包括听音选义、看词选义、听写、句内填空和看中文写英文</b>，从辨认逐步走向产出。语音只调用设备本地 speechSynthesis，不加载任何外部音频。</p>
+    <div class="actions">
+      <button class="big-btn secondary mode-btn active" data-mode="listen_word">听音选义</button>
+      <button class="big-btn secondary mode-btn" data-mode="word_to_meaning">看词选义</button>
+      <button class="big-btn secondary mode-btn" data-mode="dictation">听写</button>
+      <button class="big-btn secondary mode-btn" data-mode="sentence_gap">句内填空</button>
+      <button class="big-btn secondary mode-btn" data-mode="translation">看中文写英文</button>
+      <button class="big-btn secondary" id="nextQuestion">换一题</button>
+    </div>
+    <div class="quiz-box" id="practiceBox"></div>
+  </section>
+
+  <section class="card">
+    <h2>五、阅读问答与句内填空</h2>
+    <p class="muted">阅读问答题先口头或书面回答再看参考答案；句内填空从本周目标词中抽 5 个，答完按错因记录。题目与答案均为项目原创/AI 辅助原创（synthetic=true / human_review=false）。</p>
+    <h3>阅读问答题</h3>
+    <div id="readingQuestionsBox"></div>
+    <div id="readingAssessMsg" class="feedback"></div>
+    <h3>句内填空（本周目标词 5 题）</h3>
+    <div id="sentencePracticeBox"></div>
+  </section>
+
+  <section class="card">
+    <h2>六、写作工作台与跟读自评</h2>
+    <p class="muted">写作草稿与跟读录音只保存在本机浏览器，不上传服务器；写作“规则检查”2.0 统计词数、句子、目标词、连接词，并检查句末标点、小写 i、句首变化、重复实词，给出可执行修订清单——仍不是自动评分；跟读是自评，不是发音测评。</p>
+    <div id="writingBox"></div>
+    <div id="speakingBox" style="margin-top:10px"></div>
+  </section>
+
+  <section class="card">
+    <h2>七、学习洞察、四维间隔掌握度（认读/听辨/拼写/运用）、错因诊断与家长摘要</h2>
+    <div class="write-item"><h3>近 14 天学习洞察（规则统计，不是测评）</h3><div id="insightsBox"></div></div>
+    <div class="grid2" id="summaryBox"></div>
+    <div id="diagnosisBox" class="write-item"></div>
+    <div id="parentSummary" class="write-item"></div>
+    <div class="write-item">
+      <h3>本机数据与自动备份</h3>
+      <p id="dataStatusBox" class="muted">正在检查本机存储…</p>
+      <div class="actions no-print">
+        <button class="big-btn secondary" id="restoreSnapshot">恢复最近自动备份</button>
+      </div>
+      <div id="backupMsg" class="feedback"></div>
+      <p class="muted">v1.91 起每次修改都写 localStorage 与 IndexedDB（兼容 v1.88 状态），并保留最近 5 份自动快照；换设备仍请用下方“导出 JSON / 导入学习记录”。所有数据仅存在本机浏览器，不上传服务器。</p>
+    </div>
+    <div class="write-item"><h3>学习档案（多孩子 / 多班级）</h3><div class="actions"><label for="profileSelect">当前档案</label><select id="profileSelect"></select><button class="big-btn secondary" id="newProfile">新建档案</button></div><p class="muted">每个档案独立保存学习记录；换设备请先导出 JSON，再在新设备导入。</p></div>
+    <div class="actions" style="margin-top:10px">
+      <button class="big-btn" id="exportState">导出本机学习记录 JSON</button>
+      <label class="big-btn secondary" for="importStateFile" style="display:inline-block;cursor:pointer">导入学习记录</label>
+      <input type="file" id="importStateFile" accept="application/json,.json" style="max-width:220px">
+      <button class="big-btn secondary" id="printPage">打印学习单</button>
+      <button class="big-btn secondary" id="resetState">清空当前档案</button>
+    </div>
+    <div id="importMsg" class="feedback"></div>
+  </section>
+
+  <section class="card">
+    <h2>八、教师离线班级报告</h2>
+    <p class="muted">粘贴或导入多名学生导出的学习记录 JSON 数组（每项含 student_id 与 state），全部在本机浏览器内汇总，不上传服务器。报告只呈现学生数、平均正确率、学段分布、到期复习量与练习次数，不排名、不用于分班或预测考试成绩。</p>
+    <textarea id="classInput" rows="5" placeholder='例如：[{"student_id":"S01","state":{...}},{"student_id":"S02","state":{...}}]'></textarea>
+    <div class="actions" style="margin-top:6px">
+      <input type="file" id="classFile" accept="application/json,.json" style="max-width:260px">
+      <button class="big-btn" id="buildClassReport">生成离线班级摘要</button>
+      <button class="big-btn secondary" id="downloadClassCsv">导出班级摘要 CSV</button>
+    </div>
+    <div id="classReport" style="margin-top:10px"></div>
+  </section>
+
+  <section class="card">
+    <h2>九、能力图谱、课程地图、语义评分表、AI 评审摘要与音频权属</h2>
+    <div id="capabilityBox"></div>
+    <div id="routesBox" style="margin-top:10px"></div>
+    <div id="courseMapBox" style="margin-top:10px"></div>
+    <div id="rubricBox" style="margin-top:10px"></div>
+    <div id="panelBox" style="margin-top:10px"></div>
+    <div id="audioBox" style="margin-top:10px"></div>
+  </section>
+</main>
+<footer>
+  <p>数据与内容：词阶 CiJie 项目原创或 AI 辅助原创（synthetic=true / human_review=false），真实学生数据 0、真人教师评分 0；待真人教师复核与真实试点。</p>
+  <p>学段课程包不是官方课标或教材配套；基础段 3,024 词 + 提升段 2,576 词，共 5,600 个可入课内容词，<b>课程走完 = 基础段 + 提升段（课程走完 ≠ 学段达标）</b>；267 个学习周各配独立词境读本（每周 10–30 个目标词原创语境句），另配 16 篇原创连续叙事锚定故事（八学段各 2 篇），原分级故事保留为拓展故事阅读；四维间隔掌握度（至少跨 3 个不同日期成功才升 4 级）与写作规则反馈为规则统计，不是自动评分或测评。v1.95 新增词族口径（5,600 内容词目 = 5,084 词族）与四层披露、10 条动态参考达标线、认读/产出双目标、功能词八学段螺旋与短语必学配额、每日负荷封顶与年龄门控、主题适龄矩阵、路径化动态里程碑和 AI 模拟教研面板；课程走完与学段达标解耦；官方 2016 四六级大纲词表共 5,418 个词目（六级词加星），本项目未复制官方词表，不声称官方覆盖率；54 题为起点诊断，不是词汇量测量。仍不排名、不预测成绩、不宣称提分，也不宣称绝对零法律风险。</p>
+</footer>
+
+<script id="cijie-data" type="application/json">/*__CIJIE_DATA__*/null</script>
+<script>
+(function () {
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("cijie-data").textContent);
+  var PACKS = DATA.stage_course_packs || {};
+  var ADV = DATA.stage_advanced_packs || {};
+  var STAGES = DATA.stage_paths || [];
+  var STATE_PREFIX = "cijie_learning_loop_v195_state_";
+  var PROFILES_KEY = "cijie_learning_loop_v192_profiles";
+  var CURRENT_PROFILE_KEY = "cijie_learning_loop_v192_current_profile";
+  // 修复 v1.87：v185 的状态键前缀也带尾随下划线；并保留精确键兜底
+  var LEGACY_KEYS = ["cijie_learning_loop_v192_state_", "cijie_learning_loop_v191_state_", "cijie_learning_loop_v190_state_", "cijie_learning_loop_v189_state_", "cijie_learning_loop_v188_state_", "cijie_learning_loop_v187_state_", "cijie_learning_loop_v186_state_", "cijie_learning_loop_v185_state_"];
+  var LEGACY_EXACT_KEYS = ["cijie_learning_loop_v185_state", "cijie_learning_loop_v184_state"];
+  var IDB_NAME = "cijie_learning_v195";
+  var IDB_STORE = "state";
+  var SNAPSHOTS_KEEP = 5;
+  var SNAPSHOT_EVERY = 10;
+  var persistAsked = false;
+  var lastSnapshotRev = -1;
+  var snapshotCount = 0;
+  var snapshotChain = Promise.resolve();
+  var deferredInstallPrompt = null;
+  var pwaStatusText = "单文件模式";
+  var localStateCorrupt = false;
+  var DEFAULT_PROFILE = "default";
+  var MODE = "listen_word";
+  var CURRENT = null;
+  var CARD_INDEX = {};
+  var placementAnswers = {};
+  var classReportData = null;
+  var mediaRecorder = null;
+  var recordedChunks = [];
+  var recordedUrl = "";
+  var currentStream = null;
+
+  STAGES.forEach(function (s) {
+    ["core", "advanced"].forEach(function (track) {
+      var pack = (track === "core" ? PACKS[s.code] : ADV[s.code]) || { cards: [] };
+      var idx = {};
+      (pack.cards || []).forEach(function (c) { idx[c.w] = c; });
+      CARD_INDEX[s.code + "|" + track] = idx;
+    });
+  });
+
+  function el(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function pad(n) { return n < 10 ? "0" + n : "" + n; }
+  function today() {
+    var d = new Date();
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+  function addDays(iso, n) {
+    var p = iso.split("-");
+    var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10));
+    d.setDate(d.getDate() + n);
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+  function stageByCode(code) {
+    for (var i = 0; i < STAGES.length; i++) if (STAGES[i].code === code) return STAGES[i];
+    return STAGES[0];
+  }
+  function trackName(track) { return track === "advanced" ? "提升课程包" : "基础课程包"; }
+  function packOf(code, track) {
+    var t = track || "core";
+    return (t === "advanced" ? ADV[code] : PACKS[code]) || PACKS[STAGES[0].code];
+  }
+  function currentTrack() { return state.track === "advanced" ? "advanced" : "core"; }
+  function currentPack() { return packOf(state.stage, currentTrack()); }
+  function currentWeek() {
+    var p = currentPack();
+    if (!p || !p.weeks || !p.weeks.length) return null;
+    var idx = Math.min(p.weeks.length - 1, Math.max(0, parseInt(state.week || 1, 10) - 1));
+    return p.weeks[idx];
+  }
+  function weekOf(code, week, track) {
+    var weeks = packOf(code, track).weeks || [];
+    var w = parseInt(week, 10) || 1;
+    if (w < 1) w = 1;
+    if (w > weeks.length) w = weeks.length;
+    return weeks[w - 1];
+  }
+  function cardOf(code, word, track) {
+    var idx = CARD_INDEX[code + "|" + (track || currentTrack())] || {};
+    return idx[word] || null;
+  }
+  function allCards(code, track) { return packOf(code, track).cards || []; }
+
+  function loadProfiles() {
+    try {
+      var raw = window.localStorage.getItem(PROFILES_KEY);
+      if (raw) {
+        var p = JSON.parse(raw);
+        if (p && typeof p === "object" && Object.keys(p).length) return p;
+      }
+    } catch (e) { /* ignore */ }
+    return { "default": "我的学习档案" };
+  }
+  function saveProfiles(p) {
+    try { window.localStorage.setItem(PROFILES_KEY, JSON.stringify(p)); } catch (e) { /* ignore */ }
+  }
+  function currentProfileId() {
+    try {
+      var id = window.localStorage.getItem(CURRENT_PROFILE_KEY);
+      if (id && loadProfiles()[id]) return id;
+    } catch (e) { /* ignore */ }
+    return DEFAULT_PROFILE;
+  }
+  var profiles = loadProfiles();
+  var profileId = currentProfileId();
+  if (!profiles[profileId]) { profiles[profileId] = "我的学习档案"; profileId = DEFAULT_PROFILE; }
+
+  function freshState() {
+    return {
+      version: "cijie_learning_state_v195",
+      stage: "primary_low",
+      load_level: "standard",
+      track: "core",
+      week: 1,
+      placement: null,
+      cards: {},
+      history: [],
+      writing: { checks_done: 0, draft: "", saved: {} },
+      reading_answers: {},
+      speaking: { sessions: 0, ratings: [] },
+      mistake_stats: {},
+      ratings: {},
+      skill_mastery: {},
+      updated: "",
+      rev: 0,
+      updated_at: ""
+    };
+  }
+  function normalizeState(s) {
+    if (!s || typeof s !== "object" || !s.stage || !PACKS[s.stage]) return freshState();
+    if (!s.track || (s.track !== "core" && s.track !== "advanced")) s.track = "core";
+    if (!s.cards) s.cards = {};
+    if (!s.history) s.history = [];
+    if (!s.writing || typeof s.writing !== "object") s.writing = { checks_done: 0, draft: "", saved: {} };
+    if (!s.writing.saved) s.writing.saved = {};
+    if (!s.reading_answers) s.reading_answers = {};
+    if (!s.speaking || typeof s.speaking !== "object") s.speaking = { sessions: 0, ratings: [] };
+    if (!s.mistake_stats) s.mistake_stats = {};
+    if (!s.ratings) s.ratings = {};
+    if (!s.skill_mastery || typeof s.skill_mastery !== "object") s.skill_mastery = {};
+    if (["support", "standard", "challenge"].indexOf(s.load_level) < 0) s.load_level = "standard";
+    var rv = parseInt(s.rev, 10);
+    s.rev = isFinite(rv) && rv > 0 ? rv : 0;
+    s.updated_at = String(s.updated_at || "");
+    if (s.updated_at && s.updated_at.indexOf("T") < 0) s.updated_at = s.updated_at.slice(0, 10) + "T00:00:00";
+    s.version = "cijie_learning_state_v195";
+    Object.keys(s.skill_mastery).forEach(function (w) {
+      var p = s.skill_mastery[w] || {};
+      SKILL_DIMS.forEach(function (d) { p[d] = normalizeSkillRec(p[d]); });
+      s.skill_mastery[w] = p;
+    });
+    return s;
+  }
+  function stateRev(s) { var r = parseInt((s || {}).rev, 10); return isFinite(r) && r > 0 ? r : 0; }
+  function stateNewer(a, b) {
+    var ra = stateRev(a), rb = stateRev(b);
+    if (ra !== rb) return ra > rb;
+    var ta = String((a || {}).updated_at || (a || {}).updated || "");
+    var tb = String((b || {}).updated_at || (b || {}).updated || "");
+    return ta > tb;
+  }
+  function idbOpen() {
+    return new Promise(function (resolve, reject) {
+      if (!window.indexedDB) { reject(new Error("no-idb")); return; }
+      var req = window.indexedDB.open(IDB_NAME, 1);
+      req.onupgradeneeded = function () {
+        var db = req.result;
+        if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
+      };
+      req.onsuccess = function () { resolve(req.result); };
+      req.onerror = function () { reject(req.error || new Error("idb-open")); };
+    });
+  }
+  function idbPut(key, value) {
+    return idbOpen().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction(IDB_STORE, "readwrite");
+        tx.objectStore(IDB_STORE).put(value, key);
+        tx.oncomplete = function () { try { db.close(); } catch (e) { /* ignore */ } resolve(true); };
+        tx.onerror = function () { try { db.close(); } catch (e) { /* ignore */ } reject(tx.error || new Error("idb-put")); };
+      });
+    }).catch(function () { return false; });
+  }
+  function idbGet(key) {
+    return idbOpen().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var req = db.transaction(IDB_STORE, "readonly").objectStore(IDB_STORE).get(key);
+        req.onsuccess = function () { try { db.close(); } catch (e) { /* ignore */ } resolve(req.result || null); };
+        req.onerror = function () { try { db.close(); } catch (e) { /* ignore */ } reject(req.error || new Error("idb-get")); };
+      });
+    }).catch(function () { return null; });
+  }
+  function quarantineRaw(key, raw) {
+    try { window.localStorage.setItem("cijie_quarantine_" + key + "_" + Date.now(), String(raw).slice(0, 200000)); } catch (e) { /* ignore */ }
+  }
+  function loadState() {
+    var key = STATE_PREFIX + profileId;
+    var raw = null;
+    try { raw = window.localStorage.getItem(key); } catch (e) { raw = null; }
+    if (!raw) {
+      try {
+        for (var i = 0; i < LEGACY_KEYS.length && !raw; i += 1) {
+          raw = window.localStorage.getItem(LEGACY_KEYS[i] + profileId);
+        }
+        if (!raw && profileId === DEFAULT_PROFILE) {
+          for (var j = 0; j < LEGACY_EXACT_KEYS.length && !raw; j += 1) {
+            raw = window.localStorage.getItem(LEGACY_EXACT_KEYS[j]);
+          }
+        }
+      } catch (e) { raw = null; }
+    }
+    if (!raw) return freshState();
+    try { return normalizeState(JSON.parse(raw)); }
+    catch (e) { localStateCorrupt = true; quarantineRaw(key, raw); return freshState(); }
+  }
+  var state = loadState();
+
+  function updateDataStatus(localOk) {
+    var box = el("dataStatusBox");
+    if (!box) return;
+    var hasIDB = !!window.indexedDB;
+    var localNow = localOk !== undefined ? localOk : true;
+    var when = state.updated_at ? String(state.updated_at).replace("T", " ").replace("Z", " UTC") : "尚未保存";
+    box.innerHTML = '<span class="' + (localNow ? "status-ok" : "status-warn") + '">localStorage：' + (localNow ? "写入成功" : "不可用/已降级") +
+      '</span> · <span class="' + (hasIDB ? "status-ok" : "status-warn") + '">IndexedDB：' + (hasIDB ? "可用" : "不可用") +
+      '</span> · 修订号 <b>rev ' + esc(stateRev(state)) + '</b> · 最近保存 ' + esc(when) +
+      ' · 自动快照 <b>' + esc(snapshotCount) + '/' + SNAPSHOTS_KEEP + '</b> · ' + esc(pwaStatusText);
+  }
+  function saveSnapshotNow(force) {
+    if (!window.indexedDB) return Promise.resolve(false);
+    if (!force && lastSnapshotRev >= 0 && stateRev(state) - lastSnapshotRev < SNAPSHOT_EVERY) return Promise.resolve(false);
+    lastSnapshotRev = stateRev(state);
+    var snapKey = "__snapshots__" + profileId;
+    var copy = JSON.parse(JSON.stringify(state));
+    snapshotChain = snapshotChain.then(function () {
+      return idbGet(snapKey).then(function (list) {
+        list = Array.isArray(list) ? list : [];
+        if (list.length && stateRev(list[list.length - 1].state) === stateRev(copy) && list[list.length - 1].updated_at === copy.updated_at) return list;
+        list.push({ rev: stateRev(copy), updated_at: copy.updated_at || "", saved_at: new Date().toISOString(), state: copy });
+        if (list.length > SNAPSHOTS_KEEP) list = list.slice(-SNAPSHOTS_KEEP);
+        snapshotCount = list.length;
+        return idbPut(snapKey, list).then(function () { return list; });
+      });
+    }).then(function (list) {
+      if (Array.isArray(list)) snapshotCount = list.length;
+      updateDataStatus();
+      return list;
+    }).catch(function () { return null; });
+    return snapshotChain;
+  }
+  function saveState(opts) {
+    opts = opts || {};
+    state = normalizeState(state);
+    state.updated = today();
+    state.rev = stateRev(state) + 1;
+    state.updated_at = new Date().toISOString();
+    var localOk = false;
+    try { window.localStorage.setItem(STATE_PREFIX + profileId, JSON.stringify(state)); localOk = true; } catch (e) { localOk = false; }
+    try { idbPut(profileId, JSON.parse(JSON.stringify(state))); } catch (e) { /* ignore */ }
+    try {
+      idbPut("__profiles__", profiles);
+      idbPut("__current__", profileId);
+    } catch (e) { /* ignore */ }
+    try {
+      if (!persistAsked && navigator.storage && navigator.storage.persist) {
+        persistAsked = true;
+        navigator.storage.persist().catch(function () { /* ignore */ });
+      }
+    } catch (e) { /* ignore */ }
+    saveSnapshotNow(!!opts.forceSnapshot);
+    updateDataStatus(localOk);
+    return state;
+  }
+  function hydrateMetaFromIdb() {
+    if (!window.indexedDB) return Promise.resolve(false);
+    var hasLocalProfiles = false, hasLocalCurrent = false;
+    try {
+      hasLocalProfiles = !!window.localStorage.getItem(PROFILES_KEY);
+      hasLocalCurrent = !!window.localStorage.getItem(CURRENT_PROFILE_KEY);
+    } catch (e) { hasLocalProfiles = false; hasLocalCurrent = false; }
+    return Promise.all([idbGet("__profiles__"), idbGet("__current__")]).then(function (res) {
+      var savedProfiles = res[0], savedCurrent = res[1];
+      if (!savedProfiles || typeof savedProfiles !== "object" || !Object.keys(savedProfiles).length) return false;
+      var changed = false;
+      Object.keys(savedProfiles).forEach(function (k) {
+        if (!profiles[k]) { profiles[k] = savedProfiles[k]; changed = true; }
+      });
+      if (changed || !hasLocalProfiles) saveProfiles(profiles);
+      if ((!hasLocalCurrent || !hasLocalProfiles) && savedCurrent && profiles[savedCurrent]) {
+        profileId = savedCurrent;
+        try { window.localStorage.setItem(CURRENT_PROFILE_KEY, profileId); } catch (e) { /* ignore */ }
+        changed = true;
+      }
+      if (hasLocalProfiles && !changed) return false;
+      state = loadState();
+      renderProfiles(); renderAll();
+      return true;
+    }).catch(function () { return false; });
+  }
+  function hydrateStateFromIdb() {
+    if (!window.indexedDB) { updateDataStatus(); return; }
+    hydrateMetaFromIdb().then(function () {
+      var loadingProfile = profileId;
+      var hasUsableLocal = false;
+      try { hasUsableLocal = !!window.localStorage.getItem(STATE_PREFIX + loadingProfile) && !localStateCorrupt; } catch (e) { hasUsableLocal = false; }
+      return idbGet(loadingProfile).then(function (saved) {
+        if (profileId !== loadingProfile) return;
+        if (!saved) {
+          idbPut(loadingProfile, JSON.parse(JSON.stringify(state)));
+          updateDataStatus();
+          return;
+        }
+        var savedState = normalizeState(saved);
+        if (stateNewer(savedState, state) || (!hasUsableLocal && stateRev(state) === 0)) {
+          state = savedState;
+          try { window.localStorage.setItem(STATE_PREFIX + profileId, JSON.stringify(state)); } catch (e) { /* ignore */ }
+          lastSnapshotRev = stateRev(state);
+          renderAll();
+          updateDataStatus(true);
+        } else {
+          idbPut(loadingProfile, JSON.parse(JSON.stringify(state)));
+          updateDataStatus();
+        }
+      });
+    }).catch(function () { updateDataStatus(); });
+  }
+  function persistProfiles() {
+    saveProfiles(profiles);
+    try { window.localStorage.setItem(CURRENT_PROFILE_KEY, profileId); } catch (e) { /* ignore */ }
+    try { idbPut("__profiles__", profiles); idbPut("__current__", profileId); } catch (e) { /* ignore */ }
+  }
+  function adoptState(obj, opts) {
+    saveSnapshotNow(true);
+    var keepRev = stateRev(state);
+    state = normalizeState(obj);
+    state.rev = Math.max(stateRev(state), keepRev);
+    saveState({ forceSnapshot: true });
+    renderAll();
+  }
+  function restoreLatestSnapshot() {
+    var msg = el("backupMsg");
+    if (!window.indexedDB) {
+      if (msg) { msg.className = "feedback bad"; msg.textContent = "当前浏览器不支持 IndexedDB，无法读取自动备份；可使用导出的 JSON 文件导入。"; }
+      return;
+    }
+    var snapKey = "__snapshots__" + profileId;
+    idbGet(snapKey).then(function (list) {
+      list = Array.isArray(list) ? list : [];
+      if (!list.length) {
+        if (msg) { msg.className = "feedback bad"; msg.textContent = "暂无可恢复的自动备份。"; }
+        return;
+      }
+      var pick = null;
+      for (var i = list.length - 1; i >= 0; i -= 1) {
+        if (stateRev(list[i].state) < stateRev(state)) { pick = list[i]; break; }
+      }
+      if (!pick && stateRev(state) === 0) pick = list[list.length - 1];
+      if (!pick) {
+        if (msg) { msg.className = "feedback bad"; msg.textContent = "当前没有早于当前修订号的自动备份可恢复。"; }
+        return;
+      }
+      var restoredRev = stateRev(pick.state);
+      var when = pick.saved_at ? String(pick.saved_at).replace("T", " ").slice(0, 19) : "";
+      if (!window.confirm("恢复自动备份（rev " + restoredRev + "，保存于 " + when + "）？当前记录会先写入备份列表。")) return;
+      var cur = { rev: stateRev(state), updated_at: state.updated_at || "", saved_at: new Date().toISOString(), state: JSON.parse(JSON.stringify(state)) };
+      if (list.length && stateRev(list[list.length - 1].state) !== cur.rev) list.push(cur);
+      if (list.length > SNAPSHOTS_KEEP) list = list.slice(-SNAPSHOTS_KEEP);
+      snapshotCount = list.length;
+      idbPut(snapKey, list).then(function () {
+        var keepRev = stateRev(state);
+        state = normalizeState(JSON.parse(JSON.stringify(pick.state)));
+        state.rev = Math.max(stateRev(state), keepRev);
+        saveState({ forceSnapshot: false });
+        renderAll();
+        if (msg) { msg.className = "feedback ok"; msg.textContent = "已恢复到自动备份 rev " + restoredRev + "（新修订号 rev " + stateRev(state) + "）。"; }
+      });
+    }).catch(function () {
+      if (msg) { msg.className = "feedback bad"; msg.textContent = "读取自动备份失败，请重试或使用导出的 JSON。"; }
+    });
+  }
+
+  function dueCards() {
+    var out = [];
+    var t = today();
+    Object.keys(state.cards || {}).forEach(function (w) {
+      var c = state.cards[w];
+      if (c && c.due && c.due <= t) out.push(w);
+    });
+    return out;
+  }
+  function masteryOf(c) {
+    if (!c || !c.attempts) return 0;
+    var acc = c.correct / c.attempts;
+    if (c.attempts >= 4 && acc >= 0.9 && c.streak >= 3) return 4;
+    if (c.attempts >= 3 && acc >= 0.75 && c.streak >= 2) return 3;
+    if (c.attempts >= 2 && acc >= 0.5) return 2;
+    return 1;
+  }
+  var MASTERY_LABELS = ["未接触", "见过", "能辨认", "能拼写", "已掌握"];
+  var MISTAKE_LABELS = {
+    spelling: ["拼写", "按音节拆词，听写前先默读一遍，再逐字母回写。"],
+    listening: ["听辨", "先听清元音和重音位置，再对照文本跟读两遍。"],
+    meaning: ["词义", "回到词卡看核心义和例句，用中文复述例句再选。"],
+    context: ["语境", "先读完整句，找主语和动作线索，再判断空缺词性。"],
+    production: ["产出", "从中文回译到英文，先口头说出再写，避免只背字母顺序。"],
+    grammar: ["语法", "圈出句子的主语和谓语，检查时态、单复数与搭配。"],
+    speaking: ["发音", "放慢速度跟读，录下自己再对比，重点听重音和尾音。"],
+    other: ["其他", "把错题放回本周词卡，隔天再测一次。"]
+  };
+  function mistakeType(mode) {
+    var m = String(mode || "").toLowerCase();
+    if (m === "dictation" || m === "spelling") return "spelling";
+    if (m.indexOf("listen") === 0) return "listening";
+    if (m === "word_to_meaning" || m === "meaning_to_word" || m === "meaning") return "meaning";
+    if (m === "sentence_gap" || m === "sentence_cloze" || m === "context") return "context";
+    if (m === "translation" || m === "production" || m === "writing") return "production";
+    if (m === "grammar" || m === "language_focus") return "grammar";
+    if (m === "speaking" || m === "shadow" || m === "shadowing") return "speaking";
+    return "other";
+  }
+
+  var SKILL_DIMS = ["recognize", "listen", "spell", "use"];
+  var SKILL_NAMES = { recognize: "认读", listen: "听辨", spell: "拼写", use: "运用" };
+  var SKILL_LEVELS = ["未接触", "见过", "能辨认", "能拼写", "能运用"];
+  var MODE_SKILL = { word_to_meaning: "recognize", meaning_to_word: "recognize", meaning: "recognize", listen_word: "listen", listen_meaning: "listen", listening: "listen", dictation: "spell", spelling: "spell", sentence_gap: "use", sentence_cloze: "use", context: "use", translation: "use", production: "use", writing: "use", grammar: "use", language_focus: "use", speaking: "use", shadow: "use", shadowing: "use" };
+  function normalizeSkillRec(r) {
+    r = (r && typeof r === "object") ? r : {};
+    r.attempts = parseInt(r.attempts || 0, 10) || 0;
+    r.correct = parseInt(r.correct || 0, 10) || 0;
+    r.streak = parseInt(r.streak || 0, 10) || 0;
+    r.best_streak = parseInt(r.best_streak || 0, 10) || 0;
+    r.spaced_success = parseInt(r.spaced_success || 0, 10) || 0;
+    r.distinct_days = parseInt(r.distinct_days || 0, 10) || 0;
+    if (!Array.isArray(r.success_dates)) r.success_dates = [];
+    var uniq = {};
+    r.success_dates.forEach(function (d) { if (d) uniq[String(d)] = true; });
+    r.success_dates = Object.keys(uniq).sort().slice(-30);
+    r.spaced_success = r.success_dates.length;
+    if (!Array.isArray(r.modes)) r.modes = [];
+    r.last_date = r.last_date || "";
+    r.last_success_date = r.last_success_date || "";
+    r.next_due = r.next_due || "";
+    r.last_mode = r.last_mode || "";
+    r.level = skillLevelOf(r);
+    return r;
+  }
+  function skillLevelOf(r) {
+    var att = (r && r.attempts) || 0, cor = (r && r.correct) || 0, st = (r && r.streak) || 0;
+    if (!att) return 0;
+    var acc = cor / att;
+    var dates = (r && r.success_dates) || [];
+    var spaced = {};
+    dates.forEach(function (d) { if (d) spaced[d] = true; });
+    var sd = Object.keys(spaced).length;
+    if (att >= 4 && acc >= 0.9 && st >= 3 && sd >= 3) return 4;
+    if (att >= 3 && acc >= 0.75 && st >= 2 && sd >= 2) return 3;
+    if (att >= 2 && acc >= 0.5) return 2;
+    return 1;
+  }
+  function nextDueDays(r, correct) {
+    if (!correct) return 1;
+    var lv = skillLevelOf(r);
+    if (lv >= 4) return 14;
+    if (lv >= 3) return 7;
+    if (lv >= 2) return 3;
+    return 1;
+  }
+  function touchSkill(word, correct, mode) {
+    if (!state.skill_mastery) state.skill_mastery = {};
+    var p = state.skill_mastery[word] || {};
+    SKILL_DIMS.forEach(function (d) { p[d] = normalizeSkillRec(p[d]); });
+    var dim = MODE_SKILL[String(mode || "").toLowerCase()] || "use";
+    var r = p[dim];
+    var day = today();
+    r.attempts += 1;
+    if (correct) { r.correct += 1; r.streak += 1; if (r.streak > r.best_streak) r.best_streak = r.streak; } else { r.streak = 0; }
+    if (r.last_date !== day) { r.distinct_days += 1; r.last_date = day; }
+    if (correct) {
+      if (r.success_dates.indexOf(day) < 0) r.success_dates.push(day);
+      r.success_dates = r.success_dates.slice().sort().slice(-30);
+      r.spaced_success = r.success_dates.length;
+      r.last_success_date = day;
+    }
+    if (r.modes.indexOf(String(mode)) < 0) r.modes.push(String(mode));
+    r.level = skillLevelOf(r);
+    r.next_due = addDays(day, nextDueDays(r, !!correct));
+    r.last_mode = mode;
+    r.updated = day;
+    p[dim] = r;
+    state.skill_mastery[word] = p;
+    return dim;
+  }
+  function dueSkillQueue() {
+    var t = today();
+    var rows = [];
+    var sm = state.skill_mastery || {};
+    Object.keys(sm).forEach(function (w) {
+      SKILL_DIMS.forEach(function (d) {
+        var r = (sm[w] || {})[d] || {};
+        if ((r.level || 0) > 0 && r.next_due && r.next_due <= t) {
+          rows.push({ word: w, dim: d, dim_zh: SKILL_NAMES[d], level: r.level || 0, next_due: r.next_due, spaced_success: r.spaced_success || 0 });
+        }
+      });
+    });
+    rows.sort(function (a, b) { return (a.next_due < b.next_due ? -1 : (a.next_due > b.next_due ? 1 : 0)) || a.level - b.level || a.word.localeCompare(b.word); });
+    return rows;
+  }
+  function masteryProfile() {
+    var sm = state.skill_mastery || {};
+    var counts = {}, dueCounts = {}, stable = 0, mastered = 0, spacedTotal = 0, words = 0;
+    SKILL_DIMS.forEach(function (d) { counts[d] = [0, 0, 0, 0, 0]; dueCounts[d] = 0; });
+    var t = today();
+    Object.keys(sm).forEach(function (w) {
+      var p = sm[w] || {};
+      words += 1;
+      var lv = {}, stableOk = true, masteredOk = true;
+      SKILL_DIMS.forEach(function (d) {
+        var r = p[d] || {};
+        lv[d] = r.level || 0;
+        counts[d][lv[d]] += 1;
+        spacedTotal += (r.spaced_success || 0);
+        if (lv[d] < 3) stableOk = false;
+        if (lv[d] < 4) masteredOk = false;
+        if (lv[d] > 0 && r.next_due && r.next_due <= t) dueCounts[d] += 1;
+      });
+      if (stableOk) stable += 1;
+      if (masteredOk) mastered += 1;
+    });
+    return { words: words, stable: stable, mastered: mastered, spaced_total: spacedTotal, level_counts: counts, due_counts: dueCounts };
+  }
+  function recordPractice(word, correct, mode) {
+    var c = state.cards[word] || { attempts: 0, correct: 0, streak: 0, best_streak: 0, stage: state.stage };
+    c.attempts += 1;
+    if (correct) { c.correct += 1; c.streak += 1; } else { c.streak = 0; }
+    if (c.streak > (c.best_streak || 0)) c.best_streak = c.streak;
+    c.stage = state.stage;
+    var interval = correct ? (c.streak >= 3 ? 14 : (c.streak >= 2 ? 7 : 3)) : 1;
+    c.interval_days = interval;
+    c.due = addDays(today(), interval);
+    c.last_mode = mode;
+    touchSkill(word, !!correct, mode);
+    c.skill_levels = {};
+    c.skill_due = {};
+    c.skill_spaced = {};
+    SKILL_DIMS.forEach(function (d) {
+      var sr = ((state.skill_mastery[word] || {})[d] || {});
+      c.skill_levels[d] = sr.level || 0;
+      c.skill_due[d] = sr.next_due || "";
+      c.skill_spaced[d] = sr.spaced_success || 0;
+    });
+    state.cards[word] = c;
+    var h = { date: today(), word: word, mode: mode, correct: !!correct, interval_days: interval, stage: state.stage };
+    if (!correct) {
+      var et = mistakeType(mode);
+      state.mistake_stats[et] = (state.mistake_stats[et] || 0) + 1;
+      h.mistake_type = et;
+    }
+    state.history.push(h);
+    if (state.history.length > 1200) state.history = state.history.slice(-1200);
+    saveState();
+  }
+  function applyRating(word, rating) {
+    var c = state.cards[word];
+    if (!c) return "";
+    var streak = c.streak || 0;
+    var interval = rating === "easy" ? (streak >= 2 ? 14 : 7) : (rating === "hard" ? 3 : (c.interval_days || 3));
+    c.interval_days = interval;
+    c.due = addDays(today(), interval);
+    c.last_rating = rating;
+    state.ratings[word] = rating;
+    var h = state.history[state.history.length - 1];
+    if (h && h.word === word) { h.rating = rating; h.interval_days = interval; }
+    saveState();
+    return "已记录：下次复习 " + c.due + "（" + interval + " 天后）。";
+  }
+  function recordSelf(kind, score) {
+    if (kind === "speaking") {
+      state.speaking.sessions = (state.speaking.sessions || 0) + 1;
+      state.speaking.ratings = (state.speaking.ratings || []).concat([score]).slice(-50);
+    } else if (kind === "reading") {
+      state.reading_answers.last_score = score;
+      state.reading_answers.last_date = today();
+    } else if (kind === "writing") {
+      state.writing.checks_done = (state.writing.checks_done || 0) + 1;
+      state.writing.last_score = score;
+    }
+    saveState();
+    renderSummary();
+  }
+
+  function summarize(st) {
+    var s = st || state;
+    var cards = s.cards || {};
+    var attempted = 0, correct = 0, mastered = 0, rows = [];
+    Object.keys(cards).forEach(function (w) {
+      var c = cards[w];
+      if (!c || !c.attempts) return;
+      attempted += 1; correct += c.correct || 0;
+      var m = masteryOf(c);
+      if (m >= 4) mastered += 1;
+      rows.push({ word: w, attempts: c.attempts, correct: c.correct || 0, accuracy_pct: Math.round((c.correct || 0) / c.attempts * 1000) / 10, streak: c.streak || 0, mastery: m });
+    });
+    rows.sort(function (a, b) { return a.accuracy_pct - b.accuracy_pct || b.attempts - a.attempts || a.word.localeCompare(b.word); });
+    var t = today();
+    var due = 0;
+    Object.keys(cards).forEach(function (w) { if (cards[w] && cards[w].due && cards[w].due <= t) due += 1; });
+    var dates = {};
+    (s.history || []).forEach(function (h) { if (h.date) dates[h.date] = true; });
+    var stg = stageByCode(s.stage || "primary_low");
+    var tr = s.track === "advanced" ? "advanced" : "core";
+    var pk = packOf(s.stage || "primary_low", tr);
+    return {
+      stage: s.stage || "primary_low", stage_name: stg.name_zh, track: tr, track_name: trackName(tr),
+      week: parseInt(s.week || 1, 10), attempted: attempted, correct: correct,
+      accuracy_pct: attempted ? Math.round(correct / attempted * 1000) / 10 : null,
+      mastered: mastered, due: due, weak: rows.slice(0, 8), days_active: Object.keys(dates).length,
+      history_count: (s.history || []).length, course_words: (pk.cards || []).length,
+      skill_ok: (function () { var out = { recognize: 0, listen: 0, spell: 0, use: 0 }; var sm = s.skill_mastery || {}; Object.keys(sm).forEach(function (w) { SKILL_DIMS.forEach(function (d) { if (((sm[w] || {})[d] || {}).level >= 3) out[d] += 1; }); }); return out; })(),
+      mastery_v187: (function () {
+        var sm = s.skill_mastery || {}, stable = 0, mastered = 0, dueDims = 0, t2 = today();
+        Object.keys(sm).forEach(function (w) {
+          var p = sm[w] || {}, ok3 = true, ok4 = true;
+          SKILL_DIMS.forEach(function (d) {
+            var r = p[d] || {}, lv = r.level || 0;
+            if (lv < 3) ok3 = false;
+            if (lv < 4) ok4 = false;
+            if (lv > 0 && r.next_due && r.next_due <= t2) dueDims += 1;
+          });
+          if (ok3) stable += 1;
+          if (ok4) mastered += 1;
+        });
+        return { stable: stable, mastered: mastered, due_dims: dueDims };
+      })()
+    };
+  }
+  function diagnosisList() {
+    var ms = state.mistake_stats || {};
+    return Object.keys(ms).sort(function (a, b) { return (ms[b] || 0) - (ms[a] || 0) || a.localeCompare(b); }).slice(0, 6).map(function (k) {
+      var lab = MISTAKE_LABELS[k] || MISTAKE_LABELS.other;
+      return { type: k, label: lab[0], count: ms[k] || 0, advice: lab[1] };
+    });
+  }
+
+  var STAGE_POLICY = {
+    primary_low: { minutes: 10, core: ["review_due", "new_words", "reading", "speaking_shadow"] },
+    primary_mid: { minutes: 12, core: ["review_due", "warmup", "new_words", "reading", "speaking_shadow"] },
+    primary_high: { minutes: 15, core: ["review_due", "new_words", "dictation", "reading", "sentence_cloze"] },
+    bridge: { minutes: 18, core: ["review_due", "weak_words", "new_words", "reading", "sentence_cloze", "language_focus"] },
+    junior: { minutes: 20, core: ["review_due", "weak_words", "new_words", "reading", "reading_questions", "sentence_cloze", "output"] },
+    senior: { minutes: 25, core: ["review_due", "weak_words", "new_words", "reading_questions", "sentence_cloze", "language_focus", "output"] },
+    cet4: { minutes: 25, core: ["review_due", "weak_words", "new_words", "reading_questions", "sentence_cloze", "language_focus", "output"] },
+    cet6: { minutes: 30, core: ["review_due", "weak_words", "new_words", "reading_questions", "sentence_cloze", "language_focus", "output"] }
+  };
+  var TASK_TYPE_ORDER = ["review_due", "weak_words", "warmup", "new_words", "dictation", "reading", "language_focus", "output", "reading_questions", "sentence_cloze", "speaking_shadow"];
+  var LOAD_LEVELS = {
+    support: { name: "支持", delta: 0, optional: 2, ext: false },
+    standard: { name: "标准", delta: 0, optional: 3, ext: false },
+    challenge: { name: "挑战", delta: 5, optional: 5, ext: true }
+  };
+  function currentLoad() {
+    var lv = state.load_level;
+    return LOAD_LEVELS[lv] ? lv : "standard";
+  }
+  function renderLoadLevel() {
+    var host = el("loadLevelBox");
+    if (!host) return;
+    var cur = currentLoad();
+    host.innerHTML = '<span class="muted" style="align-self:center">学习强度：</span>' + Object.keys(LOAD_LEVELS).map(function (k) {
+      return '<button class="big-btn secondary mode-btn' + (k === cur ? " active" : "") + '" data-load="' + k + '">' + LOAD_LEVELS[k].name + "</button>";
+    }).join("") + '<span class="muted" style="align-self:center">' + (cur === "support" ? "必做任务不变，选做最多 2 项" : (cur === "challenge" ? "加 5 分钟 + 锚定故事拓展" : "必做任务 + 选做最多 3 项")) + "</span>";
+    host.querySelectorAll("[data-load]").forEach(function (b) {
+      b.onclick = function () { state.load_level = b.getAttribute("data-load"); saveState(); renderLoadLevel(); renderDailyPlan(); renderSummary(); };
+    });
+  }
+  function dailyPlan() {
+    var code = state.stage;
+    var w = weekOf(code, state.week, currentTrack());
+    if (!w) return { core: [], optional: [], optionalTotal: 0, load: "standard", policy: LOAD_LEVELS.standard, budget: 0 };
+    var s = summarize();
+    var due = dueCards().slice(0, 6);
+    var weak = s.weak.map(function (x) { return x.word; }).slice(0, 6);
+    var skillDue = dueSkillQueue().slice(0, 6);
+    var d = new Date().getDay();
+    var idx = (d >= 1 && d <= 5) ? d - 1 : 4;
+    var todayWords = (w.daily_words && w.daily_words[idx]) || (w.daily_words && w.daily_words[0]) || [];
+    var skillTxt = skillDue.length ? "四维到期：" + skillDue.map(function (x) { return x.dim_zh + " " + x.word + "（" + x.next_due + "）"; }).join("、") + "。" : "";
+    var tasks = [];
+    tasks.push({ title: "1. 复习到期词", body: (skillTxt ? skillTxt + " " : "") + (due.length ? "词卡到期：" + due.join("、") : (skillTxt ? "" : "今天没有到期词，可直接进入本周新词。")), words: due });
+    tasks.push({ title: "2. 错词回炉", body: weak.length ? weak.join("、") : "暂无错词记录，保持每天练习。", words: weak });
+    tasks.push({ title: "3. 拼读/听音热身", body: (w.phonics_focus.label || "") + " · " + (w.phonics_focus.focus || "") + "；" + (w.phonics_focus.practice || ""), phonics: w.phonics_focus });
+    tasks.push({ title: "4. 第 " + w.week + " 周主题目标词（今日 5 词）", body: "主题：" + w.theme + "；" + todayWords.join("、"), words: todayWords });
+    tasks.push({ title: "5. 听写/拼写", body: "听写今日 5 词，并写出中文意思：" + todayWords.join("、"), words: todayWords });
+    tasks.push({ title: "6. 词境读本", body: "《" + w.passage.title + "》（" + w.passage.grade_band + "，主题 " + w.passage.theme + "；" + (w.target_words || []).length + " 个目标词原创语境句）" + (w.anchor_story ? "；连续叙事锚定故事：《" + w.anchor_story.title + "》" : "") + (w.extension_passage && w.extension_passage.title ? "；拓展故事：《" + w.extension_passage.title + "》" : ""), passage: w.passage, anchor: w.anchor_story || null });
+    tasks.push({ title: "7. 语言功能输出", body: (w.language_focus.function_zh || "") + "；句型：" + (w.language_focus.patterns || []).join(" / ") + "；任务：" + (w.language_focus.prompt || "") + "（" + (w.language_focus.stage_expectation || "") + "）", language: w.language_focus });
+    tasks.push({ title: "8. 本周输出任务", body: (w.output_task.type || "") + "：" + (w.output_task.title || "") + "；" + (w.output_task.prompt || ""), output: w.output_task });
+    tasks.push({ title: "9. 阅读问答", body: "本周阅读有 " + ((w.passage.questions || []).length) + " 个问题，到下方“阅读问答”区先口头或书面回答，再看参考答案。", questions: w.passage.questions || [] });
+    tasks.push({ title: "10. 句内填空", body: "本周有 " + ((w.sentence_practice || []).length) + " 道句内填空题，到下方“句内填空”区完成。", items: w.sentence_practice || [] });
+    tasks.push({ title: "11. 跟读自评", body: "听本周 2 个词和 1 句短文，跟读并录音回听，到下方“跟读自评”区记录。", words: todayWords.slice(0, 2) });
+    var policy = STAGE_POLICY[code] || STAGE_POLICY.primary_high;
+    var loadKey = currentLoad();
+    var lcfg = LOAD_LEVELS[loadKey];
+    var core = tasks.filter(function (t, i) { return policy.core.indexOf(TASK_TYPE_ORDER[i]) >= 0; });
+    var optional = tasks.filter(function (t, i) { return policy.core.indexOf(TASK_TYPE_ORDER[i]) < 0; });
+    core.forEach(function (t, i) { t.title = (i + 1) + ". " + t.title.replace(/^\d+\.\s*/, ""); });
+    optional.forEach(function (t) { t.title = "选做 · " + t.title.replace(/^\d+\.\s*/, ""); });
+    if (lcfg.ext) {
+      var anchor = w.anchor_story || null;
+      optional.unshift({ type: "extension_reading", title: "选做 · 挑战拓展：连续叙事锚定故事", body: anchor ? "《" + anchor.title + "》（" + anchor.word_count + " 词，目标词 " + anchor.focus_word_count + " 个）：先默读，再用中文复述主要事件。" : "回看本周词境读本并朗读一遍。", anchor: anchor });
+    }
+    return { core: core, optional: optional, optionalTotal: optional.length, load: loadKey, policy: lcfg, budget: policy.minutes + lcfg.delta, stagePolicy: policy };
+  }
+
+  function speak(text) {
+    try {
+      if (window.speechSynthesis && window.SpeechSynthesisUtterance) {
+        window.speechSynthesis.cancel();
+        var u = new SpeechSynthesisUtterance(String(text));
+        u.lang = "en-US";
+        u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+        return true;
+      }
+    } catch (e) { /* 降级为文本 */ }
+    return false;
+  }
+
+  function renderProfiles() {
+    var sel = el("profileSelect");
+    if (!sel) return;
+    sel.innerHTML = Object.keys(profiles).map(function (id) {
+      return '<option value="' + esc(id) + '"' + (id === profileId ? " selected" : "") + ">" + esc(profiles[id]) + "</option>";
+    }).join("");
+  }
+
+  function renderPlacement() {
+    var host = el("placementBox");
+    var items = (DATA.placement && DATA.placement.items) || [];
+    host.innerHTML = items.map(function (it) {
+      var opts = it.options.map(function (o, idx) {
+        var checked = placementAnswers[it.id] === idx ? " checked" : "";
+        return '<label style="display:block;margin:3px 0"><input type="radio" name="pl_' + esc(it.id) + '" value="' + idx + '"' + checked + '> ' + esc(o) + "</label>";
+      }).join("");
+      return '<div class="qitem"><div><b>' + esc(it.id) + " · " + esc(it.band) + "</b> " + esc(it.prompt) + "</div>" + opts + "</div>";
+    }).join("");
+    host.querySelectorAll("input[type=radio]").forEach(function (r) {
+      r.addEventListener("change", function () {
+        placementAnswers[r.name.replace("pl_", "")] = parseInt(r.value, 10);
+      });
+    });
+    if (state.placement && state.placement.done) {
+      el("placementResult").textContent = "上次起点建议：" + state.placement.correct + "/" + state.placement.total +
+        "（" + state.placement.pct + "%）→ 推荐 " + stageByCode(state.placement.stage).name_zh + "（" + state.placement.date + "）";
+    }
+  }
+
+  function submitPlacement() {
+    var items = (DATA.placement && DATA.placement.items) || [];
+    var correct = 0;
+    items.forEach(function (it) { if (placementAnswers[it.id] === it.answer) correct += 1; });
+    var total = items.length;
+    var pct = total ? Math.round(correct / total * 1000) / 10 : 0;
+    var ths = (DATA.placement && DATA.placement.scoring_thresholds) || {};
+    var stage = "primary_low";
+    ["cet6", "cet4", "senior", "junior", "bridge", "primary_high", "primary_mid", "primary_low"].forEach(function (k) {
+      if (stage === "primary_low" && correct >= (ths[k] || 0)) stage = k;
+    });
+    if (correct === 0) stage = "primary_low";
+    // 粗略置信提示（与后端口径一致）
+    var thList = Object.keys(ths).map(function (k) { return ths[k]; }).sort(function (a, b) { return a - b; });
+    var nearest = thList[0], dist = Math.abs(correct - nearest);
+    thList.forEach(function (t) { if (Math.abs(correct - t) < dist) { nearest = t; dist = Math.abs(correct - t); } });
+    var level = dist === 0 ? "临界" : (dist <= 2 ? "低" : (dist <= 4 ? "中" : "高"));
+    state.stage = stage;
+    state.track = "core";
+    state.week = 1;
+    state.placement = { done: true, correct: correct, total: total, pct: pct, stage: stage, date: today(), confidence_level: level };
+    saveState();
+    el("placementResult").textContent = "本次起点建议：" + correct + "/" + total + "（" + pct + "%）→ 建议起点 " + stageByCode(stage).name_zh + "；置信提示：" + level + "（仅课程起点建议，非标准化测评、不是词汇量测量）。已切换到该学段基础段第 1 周；54 题不验证前置全部词汇，若从高中/四六级起步请先做前置高频词补漏。";
+    renderAll();
+  }
+
+  function renderTrackBar() {
+    var host = el("trackBar");
+    if (!host) return;
+    host.innerHTML = ["core", "advanced"].map(function (t) {
+      var p = packOf(state.stage, t);
+      return '<button class="big-btn secondary mode-btn' + (currentTrack() === t ? " active" : "") + '" data-track="' + t + '">' + trackName(t) + "（" + (p.word_count || 0) + " 词 / " + ((p.weeks || []).length) + " 周）</button>";
+    }).join("");
+    host.querySelectorAll("[data-track]").forEach(function (b) {
+      b.onclick = function () {
+        state.track = b.getAttribute("data-track");
+        state.week = 1;
+        saveState();
+        renderAll();
+      };
+    });
+  }
+
+  function renderStages() {
+    var host = el("stageCards");
+    host.innerHTML = STAGES.map(function (s) {
+      var p = PACKS[s.code] || {};
+      var a = ADV[s.code] || {};
+      var active = state.stage === s.code ? " active" : "";
+      return '<button class="stage-btn' + active + '" data-stage="' + esc(s.code) + '"><b>' + esc(s.name_zh) + "</b><span>" + esc((s.grade_bands || []).join("/")) + " · 基础段 " + esc(p.word_count || 0) + " + 提升段 " + esc(a.word_count || 0) + " 词</span></button>";
+    }).join("");
+    host.querySelectorAll(".stage-btn").forEach(function (b) {
+      b.onclick = function () {
+        state.stage = b.getAttribute("data-stage");
+        state.week = 1;
+        saveState();
+        renderAll();
+      };
+    });
+    var s = stageByCode(state.stage);
+    var p = currentPack();
+    var stats = p.stats || {};
+    var cm = DATA.course_map || {};
+    var cmStage = null;
+    (cm.stages || []).forEach(function (x) { if (x.stage === state.stage) cmStage = x; });
+    el("stageDetail").innerHTML = '<div class="write-item"><h3>' + esc(s.name_zh) + "（" + esc((s.grade_bands || []).join("/")) + "）· " + esc(trackName(currentTrack())) + " · 课程走完需基础段+提升段（≠学段达标）</h3>" +
+      '<p class="muted">' + esc(s.cefr_hint || "") + " · 每天约 " + esc(s.daily_minutes) + " 分钟 · 本包 " + esc(p.word_count) + " 词 / " + (p.weeks || []).length + " 个学习周 / 每周 " + esc(p.week_words || 25) + " 词</p>" +
+      '<div>' + (s.focus || []).map(function (x) { return '<span class="pill">' + esc(x) + "</span>"; }).join("") + "</div>" +
+      '<p class="muted"><b>课程走完口径：</b>课程走完 = 基础段 + 提升段，但课程走完 ≠ 学段达标；参考达标线与缺口按周在下方动态参考线单列，不把课程完成等同于达标。</p>' +
+      '<p class="muted">深度覆盖：释义 ' + esc(stats.with_senses) + '/' + esc(p.word_count) + ' · 短语 ' + esc(stats.with_phrases) + '/' + esc(p.word_count) + ' · 用法 ' + esc(stats.with_usage) + '/' + esc(p.word_count) + ' · 综合深度 ' + esc(stats.with_depth) + '/' + esc(p.word_count) + '。</p>' +
+      '<p class="muted"><b>配套学习模块：</b>功能词螺旋 ' + esc((p.function_word_pack || {}).count || 0) + ' 个；补充必学短语 ' + esc((p.phrase_supplement_pack || {}).count || 0) + ' 条。均已按周分配到每周学习页，可点击发音、查看释义与原创例句。</p>' +
+      (cmStage ? '<p class="muted">课程连续性：本学段词库 ' + esc(cmStage.stage_lexicon_words) + ' 词；基础段+提升段覆盖 ' + esc(cmStage.course_covered_words) + ' 词（' + esc(cmStage.coverage_pct) + '%），剩余 ' + esc(cmStage.remaining_after_advanced) + ' 词作为拓展阅读。</p>' +
+        '<p class="muted"><b>累计口径：</b>完整完成基础段+提升段后累计 <b>' + esc(cmStage.cumulative_words) + '</b> 个内容词（词族 ' + esc(cmStage.word_families_cumulative != null ? cmStage.word_families_cumulative : '—') + ' 个；等效总词目约 <b>' + esc(cmStage.total_equivalent_words) + '</b>、词族等效 <b>' + esc(cmStage.family_equivalent_total != null ? cmStage.family_equivalent_total : (cmStage.family_equivalent_total_words != null ? cmStage.family_equivalent_total_words : '—')) + '</b>，计入功能词 ' + esc(cmStage.function_words_cumulative) + ' 个）；若只完成基础段，累计仅 <b>' + esc(cmStage.cumulative_words_if_core_only) + '</b> 词，还差 ' + esc(cmStage.cumulative_words_if_core_only != null ? cmStage.cumulative_words - cmStage.cumulative_words_if_core_only : 0) + ' 词，需完成提升段。</p>' +
+        '<p class="muted"><b>定位与学制：</b>' + esc(cmStage.position_label || '') + '；' + esc((cmStage.attainment_position || {}).note || '') + '。默认学段：' + esc(Array.isArray(cmStage.school_grades_default) ? cmStage.school_grades_default.join(' / ') : (cmStage.school_grades_default || '')) + '；三年级起点：' + esc(Array.isArray(cmStage.school_grades_third_grade_start) ? cmStage.school_grades_third_grade_start.join(' / ') : (cmStage.school_grades_third_grade_start || '')) + '。</p>' +
+        '<p class="muted"><b>稳定掌握目标：</b>累计内容词 ' + esc(cmStage.mastery_adjusted_target ? cmStage.mastery_adjusted_target.stable_content_words_target : '') + ' 词（按 ' + esc(cmStage.mastery_adjusted_target ? Math.round((cmStage.mastery_adjusted_target.retention || 0) * 100) : 85) + '% 保留率规划假设，不是测评常模）；实现路径可在下方汇总与学习洞察中查看。</p>' +
+        '<p class="muted"><b>节奏：</b>' + esc(cmStage.weeks) + ' 个加速学习周（每周 5 个学习日）；若按学校约 ' + esc(cmStage.school_weeks_reference) + ' 个教学周同步推进，折算约每周 ' + esc(cmStage.sync_week_words) + ' 词。学习周不是学校学年周。</p>' +
+        ((cmStage.milestones || []).length ? '<p class="muted"><b>学段里程碑：</b></p><ul>' + cmStage.milestones.map(function (m) { return '<li>' + esc(m.label) + '（第 ' + esc(m.stage_week) + ' 周）：' + esc(m.note) + '</li>'; }).join('') + '</ul>' : '') +
+        ((state.stage === 'senior' && (cm.optional_branches || []).length) ? '<p class="muted"><b>可选分支：</b></p><ul>' + cm.optional_branches.map(function (b) { return '<li>' + esc(b.name_zh) + '：' + esc(b.note) + '</li>'; }).join('') + '</ul>' : '') : "") +
+      '<p class="muted">' + esc(p.next_track_hint || "完成本包后按课程地图进入下一阶段。") + "</p>" +
+      '<details><summary>本学段可做到（can-do）与出口建议</summary><ul>' +
+      (s.can_do || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") +
+      (s.exit_criteria || []).map(function (x) { return "<li>" + esc(x) + "（仅作下一步学习建议，不是测评成绩）</li>"; }).join("") +
+      "</ul></details></div>";
+  }
+
+  function renderQuestions(passageId, questions) {
+    if (!questions || !questions.length) return '<p class="muted">本周阅读暂无语义问答题。</p>';
+    return questions.map(function (q, i) {
+      var key = passageId + "_" + i;
+      var saved = (state.reading_answers || {})[key] || "";
+      return '<div class="task"><b>Q' + (i + 1) + ". " + esc(q.q) + '</b><textarea rows="2" data-rq="' + esc(key) + '" placeholder="先写下或口头回答，再看参考答案">' + esc(saved) + '</textarea><details><summary>查看参考答案</summary><p class="muted">' + esc(q.answer || "") + '</p></details></div>';
+    }).join("") + '<div class="actions"><button class="big-btn secondary" id="readingGood">读懂了（3）</button><button class="big-btn secondary" id="readingOk">基本读懂（2）</button><button class="big-btn secondary" id="readingHard">需要再读（1）</button></div>';
+  }
+
+  function renderWeek() {
+    var code = state.stage;
+    var weeks = currentPack().weeks || [];
+    var sel = '<label for="weekSelect"><b>选择学习周</b></label> <select id="weekSelect">';
+    weeks.forEach(function (w) {
+      sel += '<option value="' + w.week + '"' + (w.week === parseInt(state.week, 10) ? " selected" : "") + ">第 " + w.week + " 周 · " + esc(w.theme) + (w.checkpoint ? "（阶段 checkpoint）" : "") + "</option>";
+    });
+    sel += "</select>";
+    el("weekNav").innerHTML = sel;
+    el("weekSelect").onchange = function () {
+      state.week = parseInt(this.value, 10) || 1;
+      saveState();
+      renderAll();
+    };
+    var w = weekOf(code, state.week, currentTrack());
+    if (!w) { el("weekDetail").innerHTML = ""; return; }
+    var cards = (w.target_words || []).map(function (word) {
+      var c = cardOf(code, word);
+      var cls = "word-chip" + ((state.cards[word] && state.cards[word].attempts) ? " done" : "");
+      return '<button class="' + cls + '" data-word="' + esc(word) + '">' + esc(word) + (c && c.zh ? " · " + esc(c.zh) : "") + "</button>";
+    }).join("");
+    var ph = w.phonics_focus || {};
+    var lf = w.language_focus || {};
+    var ot = w.output_task || {};
+    var ps = w.passage || {};
+    var rd = w.readability || {};
+    var fw = w.function_words || [];
+    var phs = w.phrase_supplement || [];
+    var fwHtml = fw.length ? '<div class="task"><b>本周功能词螺旋（' + fw.length + ' 个）</b><div class="muted">功能词不占内容词位；低龄段先听读、跟读、放到句型里替换，不要求全部孤立拼写。</div><ul>' + fw.map(function (f) {
+      return '<li><button class="word-chip fw-say" data-say="' + esc(f.word) + '">' + esc(f.word) + '</button> ' + esc(f.zh || '') + (f.ipa ? ' <span class="muted">/' + esc(f.ipa) + '/</span>' : '') + (f.example ? '<br><span class="muted">' + esc(f.example) + '（' + esc(f.example_zh || '') + '）</span>' : '') + '</li>';
+    }).join('') + '</ul></div>' : '';
+    var phHtml = phs.length ? '<div class="task"><b>本周必学短语（' + phs.length + ' 条）</b><div class="muted">补充短语来自项目自有短语库，单独学习，不并入内容词/词族计数。</div><ul>' + phs.map(function (x) {
+      return '<li><button class="word-chip ph-say" data-say="' + esc(x.p) + '">' + esc(x.p) + '</button> ' + esc(x.zh || '') + (x.band ? ' <span class="pill">' + esc(x.band) + '</span>' : '') + (x.ex ? '<br><span class="muted">' + esc(x.ex) + '（' + esc(x.ex_zh || '') + '）</span>' : '') + '</li>';
+    }).join('') + '</ul></div>' : '';
+    el("weekDetail").innerHTML = '<div class="week"><h3>第 ' + w.week + " 周 · " + esc(w.theme) + " · " + esc(trackName(currentTrack())) + '</h3><p class="muted">阶段：' + esc(w.phase) + " · " + esc(w.phase_focus) + (w.checkpoint ? " · 本周为 checkpoint 周" : "") + (w.reading_mode === "revisit_core_passage" ? " · 阅读为基础段回看（回看基础阅读）" : "") + "</p>" +
+      '<div><b>本周 " + w.target_words.length + " 个目标词（点击查看词卡）</b><div style="margin-top:5px">' + cards + "</div></div>" +
+      fwHtml + phHtml +
+      '<div class="passage"><b>词境读本：《' + esc(ps.title) + '》</b> <span class="pill">' + esc(ps.grade_band) + " · " + esc(ps.theme) + '</span> <span class="pill">目标词覆盖 ' + Math.round((rd.target_word_coverage || 0) * 100) + "% · 词表内比例 " + Math.round((rd.in_lexicon_token_ratio || 0) * 100) + '%</span>' +
+      '<p>' + esc(ps.text) + '</p><details><summary>显示参考译文</summary><p class="muted">' + esc(ps.zh) + "</p></details></div>" +
+      (w.anchor_story ? ('<div class="passage"><b>连续叙事锚定故事：《' + esc(w.anchor_story.title) + '》</b> <span class="pill">' + esc(w.anchor_story.genre || "story") + " · " + esc(w.anchor_story.theme || "") + ' · ' + esc(w.anchor_story.word_count || 0) + ' 词</span><p>' + esc(w.anchor_story.text) + '</p><details><summary>显示参考译文</summary><p class="muted">' + esc(w.anchor_story.zh) + '</p></details><details><summary>故事问题（' + ((w.anchor_story.questions || []).length) + ' 题）</summary>' + (w.anchor_story.questions || []).map(function (q, i) { return "<p><b>Q" + (i + 1) + "：" + esc(q.q) + "</b><br><span class=\"muted\">参考：" + esc(q.answer || "") + "</span></p>"; }).join("") + '</details></div>') : "") +
+      '<div class="grid2"><div class="task"><b>拼读专项：' + esc(ph.label || "") + '</b><div class="muted">' + esc(ph.focus || "") + "</div><div>" + esc(ph.practice || "") + '</div><div class="muted">' + (ph.tips || []).map(esc).join("；") + "</div></div>" +
+      '<div class="task"><b>语言功能：' + esc(lf.function_zh || "") + '</b><div>句型：' + esc((lf.patterns || []).join(" / ")) + '</div><div class="muted">' + esc(lf.prompt || "") + "（" + esc(lf.stage_expectation || "") + "）</div></div>" +
+      '<div class="task"><b>本周输出任务：' + esc(ot.type || "") + " · " + esc(ot.title || "") + '</b><div class="muted">' + esc(ot.prompt || "") + "</div></div></div>" +
+      "<details><summary>本周 can-do</summary><ul>" + (w.can_do || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></details></div>";
+    el("weekDetail").querySelectorAll(".word-chip").forEach(function (b) {
+      b.onclick = function () {
+        if (b.getAttribute("data-say")) { speak(b.getAttribute("data-say")); return; }
+        showWord(b.getAttribute("data-word"));
+      };
+    });
+    el("readingQuestionsBox").innerHTML = renderQuestions(ps.id || ("week" + w.week), ps.questions || []);
+    el("readingQuestionsBox").querySelectorAll("[data-rq]").forEach(function (t) {
+      t.addEventListener("input", function () {
+        state.reading_answers[t.getAttribute("data-rq")] = t.value;
+        saveState();
+      });
+    });
+    if (el("readingGood")) el("readingGood").onclick = function () { recordSelf("reading", 3); el("readingAssessMsg").textContent = "已记录：读懂了。"; };
+    if (el("readingOk")) el("readingOk").onclick = function () { recordSelf("reading", 2); el("readingAssessMsg").textContent = "已记录：基本读懂。"; };
+    if (el("readingHard")) el("readingHard").onclick = function () { recordSelf("reading", 1); el("readingAssessMsg").textContent = "已记录：需要再读。"; };
+  }
+
+  function showWord(word) {
+    var c = cardOf(state.stage, word);
+    if (!c) return;
+    var senses = (c.senses || []).map(function (s) { return "<li>" + esc(s.zh || s.meaning_zh || JSON.stringify(s)) + "</li>"; }).join("");
+    var phrases = (c.phrases || []).map(function (p) { return "<li><b>" + esc(p.p) + "</b> " + esc(p.zh) + " — " + esc(p.ex) + "（" + esc(p.ex_zh) + "）</li>"; }).join("");
+    var usage = (c.usage || []).map(function (u) { return "<li><b>" + esc(u.c) + "</b> " + esc(u.zh) + "： " + esc(u.tip) + " — " + esc(u.ex) + "（" + esc(u.ex_zh) + "）</li>"; }).join("");
+    var st = (state.cards[word] && state.cards[word].attempts) ? state.cards[word] : null;
+    el("wordDetail").innerHTML = '<div class="write-item"><h3>' + esc(c.w) + ' <span class="pill">' + esc(c.pos) + " · " + esc(c.pos_zh) + '</span> <span class="pill">' + esc(c.band) + '</span></h3>' +
+      '<p><b>' + esc(c.zh) + "</b> " + (c.ipa ? " /" + esc(c.ipa) + "/" : "") + '</p><p>' + esc(c.ex) + ' <span class="muted">' + esc(c.ex_zh) + "</span></p>" +
+      '<div class="actions"><button class="big-btn secondary" id="speakWord">播放读音</button><button class="big-btn secondary" id="closeWord">收起词卡</button></div>' +
+      (senses ? "<h3>义项</h3><ul>" + senses + "</ul>" : "") +
+      (phrases ? "<h3>短语/搭配</h3><ul>" + phrases + "</ul>" : "") +
+      (usage ? "<h3>用法</h3><ul>" + usage + "</ul>" : "") +
+      '<p class="muted">综合掌握度：' + (st ? MASTERY_LABELS[masteryOf(st)] + "（" + st.correct + "/" + st.attempts + "，连续答对 " + st.streak + " 次，下次复习 " + esc(st.due) + "）" : "未接触") + "</p>" +
+      '<p class="muted">四维间隔掌握：' + SKILL_DIMS.map(function (d) { var r = ((state.skill_mastery || {})[c.w] || {})[d] || {}; return SKILL_NAMES[d] + " " + SKILL_LEVELS[r.level || 0] + (r.next_due ? "（下次 " + r.next_due + "，跨日成功 " + (r.spaced_success || 0) + " 次）" : ""); }).join(" · ") + "（规则统计，4 级需跨 3 个不同日期成功）</p></div>";
+    el("speakWord").onclick = function () { speak(c.w); };
+    el("closeWord").onclick = function () { el("wordDetail").innerHTML = ""; };
+  }
+
+  function renderDailyPlan() {
+    var plan = dailyPlan();
+    var tasks = plan.core;
+    var w = weekOf(state.stage, state.week, currentTrack());
+    var s = summarize();
+    if (!w) { el("dailyPlan").innerHTML = ""; return; }
+    var lcfg = plan.policy;
+    var html = '<p class="muted">学段：<b>' + esc(s.stage_name) + "</b> · " + esc(trackName(s.track)) + " · 建议每天 " + esc(stageByCode(state.stage).daily_minutes) + " 分钟 · 当前第 " + w.week + " 周《" + esc(w.theme) + "》 · 本包 " + esc(s.course_words) + " 词 · 强度：<b>" + esc(lcfg.name) + "</b></p>";
+    html += '<p class="muted">必做任务 ' + tasks.length + ' 项，建议 ' + plan.budget + ' 分钟内完成；可选（选做）任务 ' + plan.optionalTotal + ' 项，当前强度最多展示 ' + lcfg.optional + ' 项，不要求一次全做。</p>';
+    tasks.forEach(function (t) {
+      html += '<div class="task"><b>' + esc(t.title) + '</b><div>' + esc(t.body) + "</div>";
+      if (t.words && t.words.length) html += '<div style="margin-top:4px">' + t.words.map(function (x) { return '<button class="word-chip" data-daily-word="' + esc(x) + '">' + esc(x) + "</button>"; }).join("") + "</div>";
+      if (t.passage) html += '<details><summary>查看本周词境读本全文</summary><div class="passage"><p>' + esc(t.passage.text) + '</p><p class="muted">' + esc(t.passage.zh) + "</p></div></details>";
+      html += "</div>";
+    });
+    var opt = plan.optional.slice(0, lcfg.optional);
+    if (opt.length) {
+      html += '<p class="muted" style="margin-top:8px"><b>选做任务（按当前强度显示 ' + opt.length + '/' + plan.optionalTotal + ' 项）</b></p>';
+      opt.forEach(function (t) {
+        html += '<div class="task" style="opacity:.92"><b>' + esc(t.title) + '</b><div>' + esc(t.body) + "</div>";
+        if (t.anchor) html += '<details><summary>查看锚定故事全文</summary><div class="passage"><p>' + esc(t.anchor.text) + '</p><p class="muted">' + esc(t.anchor.zh) + "</p></div></details>";
+        html += "</div>";
+      });
+    }
+    el("dailyPlan").innerHTML = html;
+    el("dailyPlan").querySelectorAll("[data-daily-word]").forEach(function (b) {
+      b.onclick = function () { showWord(b.getAttribute("data-daily-word")); };
+    });
+  }
+
+  function renderSentencePractice() {
+    var host = el("sentencePracticeBox");
+    if (!host) return;
+    var w = weekOf(state.stage, state.week, currentTrack());
+    if (!w) { host.innerHTML = ""; return; }
+    var items = w.sentence_practice || [];
+    if (!items.length) { host.innerHTML = '<p class="muted">本周暂无句内填空题。</p>'; return; }
+    host.innerHTML = items.map(function (it, i) {
+      var opts = (it.options || []).map(function (o, idx) {
+        return '<button class="opt" data-sq="' + i + '" data-idx="' + idx + '">' + esc(o) + "</button>";
+      }).join("");
+      return '<div class="task" data-sq-item="' + i + '"><b>Q' + (i + 1) + "：" + esc(it.prompt) + '</b><div class="muted">' + esc(it.sentence_zh || "") + "</div>" + opts + '<div class="feedback" id="sqfb' + i + '"></div></div>';
+    }).join("");
+    host.querySelectorAll("[data-sq]").forEach(function (b) {
+      b.onclick = function () {
+        var i = parseInt(b.getAttribute("data-sq"), 10);
+        var idx = parseInt(b.getAttribute("data-idx"), 10);
+        var it = items[i];
+        var ok = idx === it.answer;
+        var box = host.querySelector('[data-sq-item="' + i + '"]');
+        if (box.getAttribute("data-done") === "1") return;
+        box.setAttribute("data-done", "1");
+        box.querySelectorAll(".opt").forEach(function (x) {
+          var xi = parseInt(x.getAttribute("data-idx"), 10);
+          if (xi === it.answer) x.className = "opt ok";
+          else if (xi === idx) x.className = "opt bad";
+          x.disabled = true;
+        });
+        recordPractice(it.word, ok, "sentence_gap");
+        el("sqfb" + i).className = "feedback " + (ok ? "ok" : "bad");
+        el("sqfb" + i).textContent = ok ? "正确：" + it.word + "。" : "再记一次：" + it.word + "（正确答案）。";
+        renderSummary(); renderDailyPlan();
+      };
+    });
+  }
+
+  function renderWriting() {
+    var host = el("writingBox");
+    if (!host) return;
+    var w = weekOf(state.stage, state.week, currentTrack());
+    if (!w) { host.innerHTML = ""; return; }
+    var ot = w.output_task || {};
+    var prog = DATA.writing_progression || [];
+    var level = null;
+    prog.forEach(function (p) {
+      if ((p.stages || []).indexOf(state.stage) >= 0) {
+        if (!level || (p.level || 0) > (level.level || 0)) level = p;
+      }
+    });
+    var key = state.stage + "_" + currentTrack() + "_w" + w.week;
+    var draft = (state.writing.saved || {})[key] || "";
+    var checks = (level && level.self_check) || [];
+    host.innerHTML = '<div class="write-item"><h3>写作工作台：' + esc(ot.type || "") + " · " + esc(ot.title || "") + "</h3>" +
+      '<p><b>任务：</b>' + esc(ot.prompt || "") + "</p>" +
+      (level ? '<p class="muted">写作阶梯：Level ' + esc(level.level) + " " + esc(level.name) + " — " + esc(level.goal) + "</p>" : "") +
+      '<textarea id="writingDraft" rows="6" placeholder="在这里写你的英文草稿（只保存在本机浏览器）">' + esc(draft) + "</textarea>" +
+      '<div class="write-item"><b>自评检查清单</b>' + checks.map(function (c, i) {
+        return '<label><input type="checkbox" class="wcheck" data-wcheck="' + i + '"> ' + esc(c) + "</label>";
+      }).join("") + "</div>" +
+      '<div class="actions"><button class="big-btn" id="saveWriting">保存草稿</button><button class="big-btn secondary" id="writingRuleCheck">规则检查</button><button class="big-btn secondary" id="writingDone">完成本次自评</button><button class="big-btn secondary" id="printSheet">打印学习单</button></div>' +
+      '<div id="writingMsg" class="feedback"></div></div>';
+    el("writingDraft").addEventListener("input", function () {
+      state.writing.saved[key] = el("writingDraft").value;
+      state.writing.draft = el("writingDraft").value;
+      saveState();
+    });
+    el("saveWriting").onclick = function () {
+      state.writing.saved[key] = el("writingDraft").value;
+      state.writing.draft = el("writingDraft").value;
+      saveState();
+      el("writingMsg").className = "feedback ok";
+      el("writingMsg").textContent = "草稿已保存到本机学习记录。";
+    };
+    el("writingRuleCheck").onclick = function () {
+      var raw = (el("writingDraft").value || "");
+      var txt = raw.trim();
+      var toks = txt.toLowerCase().match(/[a-z]+(?:'[a-z]+)?/g) || [];
+      var sents = txt.split(/[.!?]+/).map(function (x) { return x.trim(); }).filter(Boolean);
+      var target = w.target_words || [];
+      var used = [];
+      toks.forEach(function (tok) { target.forEach(function (tw) { var lw = String(tw).toLowerCase(); if (used.indexOf(tw) < 0 && (tok === lw || tok.indexOf(lw) === 0)) used.push(tw); }); });
+      var conns = ["and", "but", "because", "so", "then", "first", "second", "finally", "however", "although", "when", "while", "if", "also", "after", "before"];
+      var connList = conns.filter(function (c) { return (" " + txt.toLowerCase() + " ").indexOf(" " + c + " ") >= 0; });
+      var conn = connList.length;
+      var maxS = 0; sents.forEach(function (x) { var n = (x.toLowerCase().match(/[a-z]+(?:'[a-z]+)?/g) || []).length; if (n > maxS) maxS = n; });
+      var missingEnd = !!txt && ".!?".indexOf(txt.charAt(txt.length - 1)) < 0;
+      var lowerI = (raw.match(/(^|[^A-Za-z'])i(?![A-Za-z'])/g) || []).length;
+      var starters = [], starterSet = {};
+      sents.forEach(function (x) { var m = x.match(/^\s*([A-Za-z']+)/); if (m) { starters.push(m[1].toLowerCase()); starterSet[m[1].toLowerCase()] = true; } });
+      var variety = Object.keys(starterSet).length;
+      var stop = { a: 1, an: 1, the: 1, and: 1, but: 1, or: 1, so: 1, because: 1, then: 1, first: 1, second: 1, finally: 1, i: 1, you: 1, he: 1, she: 1, it: 1, we: 1, they: 1, my: 1, your: 1, his: 1, her: 1, our: 1, their: 1, is: 1, am: 1, are: 1, was: 1, were: 1, be: 1, to: 1, of: 1, in: 1, on: 1, at: 1, for: 1, with: 1, this: 1, that: 1, have: 1, has: 1, had: 1, do: 1, does: 1, did: 1, not: 1, no: 1 };
+      var wc = {};
+      toks.forEach(function (t) { if (t.length >= 3 && !stop[t]) wc[t] = (wc[t] || 0) + 1; });
+      var repeated = Object.keys(wc).filter(function (k) { return wc[k] >= 3; }).sort(function (a, b) { return wc[b] - wc[a] || a.localeCompare(b); }).slice(0, 3);
+      var tips = [], steps = [];
+      if (toks.length < 15) tips.push("词数 " + toks.length + "，可再补充原因或例子。");
+      if (used.length < 3) { tips.push("本周目标词使用 " + used.length + " 个，建议至少用 3 个。"); steps.push("圈出并补用至少 3 个本周目标词，每个写进一个完整句。"); }
+      if (!conn) { tips.push("可尝试加入 and / but / because / then 等连接词。"); steps.push("加入 1–2 个连接词（and / but / because / then / finally）。"); }
+      if (maxS > 18) tips.push("最长句 " + maxS + " 词，建议拆成两句。");
+      if (missingEnd) { tips.push("结尾缺少句末标点（. / ! / ?）。"); steps.push("给最后一句补上句末标点，并通读全文。"); }
+      if (lowerI) { tips.push("出现了小写 i；英语中的“我”应写成大写 I。"); steps.push("把所有小写 i 改成大写 I，再通读一遍。"); }
+      if (sents.length >= 3 && variety <= Math.max(1, Math.floor(sents.length / 2))) { tips.push("多句开头重复（" + variety + "/" + sents.length + " 种）；尝试用连接词、时间词或不同主语开头。"); steps.push("挑 2 句改用不同开头（时间词、连接词或不同主语）。"); }
+      if (repeated.length) { tips.push("重复较多的实词：" + repeated.map(function (x) { return x + "×" + wc[x]; }).join("、") + "；可用同义词或代词替换。"); steps.push("把重复实词中的 1–2 处换成同义词或代词。"); }
+      if (!tips.length) tips.push("规则检查未发现明显表面问题；仍请按自评清单检查。");
+      if (!steps.length) steps.push("按自评量表再读一遍：任务是否完整、目标词是否自然、句子是否连贯。");
+      el("writingMsg").className = "feedback ok";
+      el("writingMsg").innerHTML = "<b>规则反馈（不是评分）</b>：词数 " + toks.length + "，句子 " + sents.length + "，目标词 " + used.length + "/" + target.length + "，连接词 " + conn + "，句首变化 " + variety + "/" + sents.length + "。<br><b>修订清单：</b>" + steps.slice(0, 3).map(function (x) { return "① " + esc(x); }).join(" ") + "<br><span class=\"muted\">" + tips.map(esc).join(" ") + "</span>";
+    };
+    el("writingDone").onclick = function () {
+      var done = host.querySelectorAll(".wcheck:checked").length;
+      state.writing.saved[key] = el("writingDraft").value;
+      recordSelf("writing", done > 0 ? 3 : 1);
+      el("writingMsg").className = "feedback ok";
+      el("writingMsg").textContent = "已记录本次写作自评（自检项 " + done + "/" + checks.length + "；仅为自评，不是自动评分）。";
+    };
+    el("printSheet").onclick = function () { try { window.print(); } catch (e) { /* ignore */ } };
+  }
+
+  function renderSpeaking() {
+    var host = el("speakingBox");
+    if (!host) return;
+    var w = weekOf(state.stage, state.week, currentTrack());
+    if (!w) { host.innerHTML = ""; return; }
+    var words = (w.target_words || []).slice(0, 2);
+    var sentence = String((w.passage || {}).text || "").split(/(?<=[.!?])\s+/)[0] || "";
+    host.innerHTML = '<div class="write-item"><h3>跟读自评（听—跟读—回听）</h3>' +
+      '<p><b>本周跟读词：</b>' + words.map(esc).join(" / ") + '</p>' +
+      '<p><b>跟读句：</b>' + esc(sentence) + '</p>' +
+      '<div class="actions"><button class="big-btn secondary" id="speakModelWords">播放示范词</button><button class="big-btn secondary" id="speakModelSentence">播放示范句</button>' +
+      '<button class="big-btn" id="recordStart">开始录音</button><button class="big-btn secondary" id="recordStop">停止录音</button><button class="big-btn secondary" id="recordPlay">回放录音</button></div>' +
+      '<p class="muted">录音只在本机浏览器内处理，不上传服务器；没有麦克风权限时可只做跟读自评。</p>' +
+      '<audio id="recordAudio" controls style="max-width:100%"></audio>' +
+      '<div class="actions"><button class="big-btn secondary" data-speak-score="3">读得清楚（3）</button><button class="big-btn secondary" data-speak-score="2">基本清楚（2）</button><button class="big-btn secondary" data-speak-score="1">需要再练（1）</button></div>' +
+      '<div id="speakingMsg" class="feedback"></div></div>';
+    el("speakModelWords").onclick = function () { speak(words.join(". ")); };
+    el("speakModelSentence").onclick = function () { speak(sentence); };
+    host.querySelectorAll("[data-speak-score]").forEach(function (b) {
+      b.onclick = function () { recordSelf("speaking", parseInt(b.getAttribute("data-speak-score"), 10)); el("speakingMsg").className = "feedback ok"; el("speakingMsg").textContent = "已记录跟读自评（仅自评，不是发音测评）。"; };
+    });
+    el("recordStart").onclick = function () { startRecording(); };
+    el("recordStop").onclick = function () { stopRecording(); };
+    el("recordPlay").onclick = function () {
+      var a = el("recordAudio");
+      if (!a || !a.src) { el("speakingMsg").className = "feedback bad"; el("speakingMsg").textContent = "还没有录音，可先点“开始录音”。"; return; }
+      a.play();
+    };
+  }
+  function startRecording() {
+    var msg = el("speakingMsg");
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+      msg.className = "feedback bad"; msg.textContent = "当前浏览器不支持录音，可继续跟读并做自评。"; return;
+    }
+    stopRecording();
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+      currentStream = stream; recordedChunks = [];
+      mediaRecorder = new MediaRecorder(stream);
+      mediaRecorder.ondataavailable = function (ev) { if (ev.data && ev.data.size > 0) recordedChunks.push(ev.data); };
+      mediaRecorder.onstop = function () {
+        try {
+          var blob = new Blob(recordedChunks, { type: "audio/webm" });
+          recordedUrl = URL.createObjectURL(blob);
+          el("recordAudio").src = recordedUrl;
+          msg.className = "feedback ok"; msg.textContent = "录音完成，可点“回放录音”听自己的跟读。";
+        } catch (e) { /* ignore */ }
+        if (currentStream) { currentStream.getTracks().forEach(function (t) { t.stop(); }); currentStream = null; }
+      };
+      mediaRecorder.start();
+      msg.className = "feedback ok"; msg.textContent = "正在录音……请跟读上面的词和句子。";
+    }).catch(function () {
+      msg.className = "feedback bad"; msg.textContent = "未获得麦克风权限，可继续跟读并做自评。";
+    });
+  }
+  function stopRecording() {
+    try {
+      if (mediaRecorder && mediaRecorder.state === "recording") mediaRecorder.stop();
+    } catch (e) { /* ignore */ }
+  }
+
+  function practiceQueue() {
+    var q = [];
+    var push = function (w) { if (w && cardOf(state.stage, w) && q.indexOf(w) < 0) q.push(w); };
+    dueCards().forEach(push);
+    summarize().weak.forEach(function (x) { push(x.word); });
+    var w = weekOf(state.stage, state.week, currentTrack());
+    (w.target_words || []).forEach(function (x) { if (!state.cards[x]) push(x); });
+    if (!q.length) (w.target_words || []).forEach(push);
+    if (!q.length) allCards(state.stage).forEach(function (c) { push(c.w); });
+    return q;
+  }
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function makeSpec(card, mode) {
+    if (mode === "dictation") {
+      return { word: card.w, mode: mode, prompt: "听读音，输入英文拼写", card: card, options: [], answer: -1, answerText: card.w, input: true };
+    }
+    if (mode === "translation") {
+      return { word: card.w, mode: mode, prompt: "看中文，写出英文单词：" + card.zh, card: card, options: [], answer: -1, answerText: card.w, input: true };
+    }
+    if (mode === "sentence_gap") {
+      var w = weekOf(state.stage, state.week, currentTrack());
+      var candidates = (w.sentence_practice || []).filter(function (x) { return x.word === card.w; });
+      var it = candidates.length ? candidates[0] : null;
+      if (!it) {
+        var ex = String(card.ex || "");
+        if (ex && ex.toLowerCase().indexOf(card.w.toLowerCase()) >= 0) {
+          var blank = ex.replace(new RegExp("\\b" + card.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\w*\\b", "i"), "______");
+          var opts0 = [card.w].concat(allCards(state.stage).filter(function (c) { return c.w !== card.w; }).slice(0, 3).map(function (c) { return c.w; }));
+          opts0 = shuffle(opts0);
+          it = { word: card.w, prompt: "选择最合适的词填入句子：" + blank, options: opts0, answer: opts0.indexOf(card.w), answer_text: card.w, sentence_zh: card.ex_zh || "" };
+        } else {
+          it = { word: card.w, prompt: "选择正确的中文意思：" + card.w, options: [card.zh], answer: 0, answer_text: card.zh, sentence_zh: "" };
+        }
+      }
+      var opts = (it.options || []).map(function (o, i) { return { text: o, ok: i === it.answer }; });
+      return { word: it.word, mode: mode, prompt: it.prompt, card: cardOf(state.stage, it.word) || card, options: opts.map(function (o) { return o.text; }), answer: it.answer, answerText: it.options[it.answer], input: false };
+    }
+    var opts = [{ text: card.zh, ok: true }];
+    var pool = shuffle(allCards(state.stage).filter(function (c) { return c.w !== card.w && c.zh; }));
+    for (var i = 0; i < pool.length && opts.length < 4; i++) {
+      var exists = false;
+      for (var j = 0; j < opts.length; j++) if (opts[j].text === pool[i].zh) exists = true;
+      if (!exists) opts.push({ text: pool[i].zh, ok: false });
+    }
+    opts = shuffle(opts);
+    var answer = 0;
+    opts.forEach(function (o, k) { if (o.ok) answer = k; });
+    return { word: card.w, mode: mode, prompt: mode === "listen_word" ? "听读音，选出正确的中文意思" : "看单词，选出正确的中文意思", card: card, options: opts.map(function (o) { return o.text; }), answer: answer, answerText: card.zh, input: false };
+  }
+
+  function renderPractice() {
+    var host = el("practiceBox");
+    var queue = practiceQueue();
+    if (!queue.length) { host.innerHTML = '<p class="muted">当前学段暂无可用练习词。</p>'; return; }
+    var word = queue[Math.floor(Math.random() * queue.length)];
+    var card = cardOf(state.stage, word);
+    CURRENT = makeSpec(card, MODE);
+    var html = "<div><b>" + esc(CURRENT.prompt) + '</b> <span class="pill">' + esc(CURRENT.card.band) + " · 第 " + esc(state.week) + " 周 · " + esc(trackName(currentTrack())) + "</span></div>";
+    if (MODE === "word_to_meaning") {
+      html += '<div style="font-size:26px;font-weight:700;margin:10px 0">' + esc(CURRENT.word) + " " + (CURRENT.card.ipa ? '<span class="muted">/' + esc(CURRENT.card.ipa) + "/</span>" : "") + "</div>";
+    }
+    html += '<div id="listenText" class="muted"></div>';
+    if (CURRENT.input) {
+      html += '<input type="text" id="dictInput" placeholder="' + (MODE === "translation" ? "输入英文单词" : "输入英文拼写") + '" autocomplete="off" autocapitalize="off" spellcheck="false">';
+      html += '<div class="actions" style="margin-top:8px"><button class="big-btn" id="checkDict">检查答案</button></div>';
+    } else {
+      html += CURRENT.options.map(function (o, idx) { return '<button class="opt" data-idx="' + idx + '">' + esc(o) + "</button>"; }).join("");
+    }
+    html += '<div class="actions" style="margin-top:8px"><button class="big-btn secondary" id="playAudio">播放读音</button><button class="big-btn secondary" id="showText">显示文本（降级）</button></div>';
+    html += '<div class="feedback" id="practiceFeedback"></div><div class="actions" id="ratingRow"></div>';
+    host.innerHTML = html;
+    el("playAudio").onclick = function () { speak(CURRENT.word); };
+    el("showText").onclick = function () { el("listenText").textContent = "文本降级：" + CURRENT.word + " — " + CURRENT.card.zh; };
+    function finish(ok) {
+      if (!CURRENT) return;
+      recordPractice(CURRENT.word, ok, CURRENT.mode || MODE);
+      var fb = el("practiceFeedback");
+      fb.className = "feedback " + (ok ? "ok" : "bad");
+      fb.textContent = ok ? "回答正确：" + CURRENT.word + " — " + CURRENT.card.zh + "。已记录，按间隔安排下次复习。" : "再记一次：" + CURRENT.word + " — " + CURRENT.card.zh + "。将在明天回炉。";
+      host.querySelectorAll(".opt").forEach(function (b) { b.disabled = true; });
+      if (ok) {
+        var rr = el("ratingRow");
+        rr.innerHTML = "这次感觉：" + [["easy", "轻松"], ["ok", "一般"], ["hard", "吃力"]].map(function (x) {
+          return '<button class="big-btn secondary" data-rating="' + x[0] + '">' + x[1] + "</button>";
+        }).join("");
+        rr.querySelectorAll("[data-rating]").forEach(function (b) {
+          b.onclick = function () {
+            var msg = applyRating(CURRENT.word, b.getAttribute("data-rating"));
+            rr.innerHTML = '<span class="muted">' + esc(msg) + "</span>";
+            renderSummary(); renderDailyPlan();
+          };
+        });
+      }
+      renderSummary(); renderDailyPlan(); renderWeek(); renderSentencePractice();
+    }
+    if (CURRENT.input) {
+      var check = function () {
+        if (!el("dictInput")) return;
+        var val = (el("dictInput").value || "").trim().toLowerCase();
+        if (!val) return;
+        finish(val === String(CURRENT.word).toLowerCase());
+      };
+      el("checkDict").onclick = check;
+      el("dictInput").addEventListener("keydown", function (ev) { if (ev.key === "Enter") check(); });
+    } else {
+      host.querySelectorAll(".opt").forEach(function (b) {
+        b.onclick = function () {
+          var idx = parseInt(b.getAttribute("data-idx"), 10);
+          var ok = idx === CURRENT.answer;
+          b.className = "opt " + (ok ? "ok" : "bad");
+          if (!ok) host.querySelectorAll(".opt").forEach(function (x) { if (parseInt(x.getAttribute("data-idx"), 10) === CURRENT.answer) x.className = "opt ok"; });
+          finish(ok);
+        };
+      });
+    }
+  }
+
+  function buildInsights() {
+    var hist = (state.history || []).filter(function (h) { return h && h.date; });
+    var byDay = {};
+    hist.forEach(function (h) {
+      var d = String(h.date).slice(0, 10);
+      if (!byDay[d]) byDay[d] = { attempts: 0, correct: 0 };
+      byDay[d].attempts += 1;
+      if (h.correct) byDay[d].correct += 1;
+    });
+    var t = today();
+    var days = [];
+    for (var off = 13; off >= 0; off -= 1) {
+      var d = addDays(t, -off);
+      var row = byDay[d] || { attempts: 0, correct: 0 };
+      days.push({ date: d, attempts: row.attempts, correct: row.correct, accuracy: row.attempts ? Math.round(row.correct / row.attempts * 1000) / 1000 : 0 });
+    }
+    var active = Object.keys(byDay).filter(function (d) { return byDay[d].attempts > 0; }).sort();
+    var cursor = byDay[t] && byDay[t].attempts > 0 ? t : addDays(t, -1);
+    var currentStreak = 0;
+    while (byDay[cursor] && byDay[cursor].attempts > 0) { currentStreak += 1; cursor = addDays(cursor, -1); }
+    var longest = 0, run = 0, prevMs = null;
+    active.forEach(function (ds) {
+      var ms = new Date(ds + "T00:00:00").getTime();
+      run = (prevMs != null && Math.round((ms - prevMs) / 86400000) === 1) ? run + 1 : 1;
+      if (run > longest) longest = run;
+      prevMs = ms;
+    });
+    var totalAttempts = hist.length;
+    var totalCorrect = hist.filter(function (h) { return !!h.correct; }).length;
+    var overallAccuracy = totalAttempts ? Math.round(totalCorrect / totalAttempts * 1000) / 1000 : 0;
+    var dueToday = 0, overdue = 0, leech = [];
+    Object.keys(state.cards || {}).forEach(function (w) {
+      var c = state.cards[w] || {};
+      if (c.due && c.due <= t) dueToday += 1;
+      if (c.due && c.due < t) overdue += 1;
+      var at = parseInt(c.attempts, 10) || 0, co = parseInt(c.correct, 10) || 0;
+      if (at >= 3 && co / at < 0.6) leech.push({ word: w, attempts: at, correct: co, accuracy: Math.round(co / at * 1000) / 1000 });
+    });
+    leech.sort(function (a, b) { return (a.accuracy - b.accuracy) || (b.attempts - a.attempts) || a.word.localeCompare(b.word); });
+    var mp = masteryProfile();
+    var rec;
+    if (!totalAttempts) rec = { code: "start_today", zh: "今天先完成 1 轮 5 分钟的听音选义或看词选义，建立第一份练习记录。" };
+    else if (dueToday > 0) rec = { code: "review_due", zh: "先复习 " + dueToday + " 个到期词（其中 " + overdue + " 个已过期），再开始新词。" };
+    else if (leech.length) rec = { code: "fix_leech", zh: "用听写或看中文写英文集中练 " + Math.min(3, leech.length) + " 个易错词：" + leech.slice(0, 3).map(function (x) { return x.word; }).join("、") + "。" };
+    else if (currentStreak >= 3) rec = { code: "keep_streak", zh: "已连续练习 " + currentStreak + " 天；今天保持 10–15 分钟，优先做 1 次口头复述。" };
+    else rec = { code: "continue", zh: "按今日计划完成必做任务，再用 3 分钟回看 2 个最不熟的词。" };
+    var actions = [];
+    if (dueToday > 0) actions.push({ label: "到期复习 " + dueToday + " 词", detail: "进入今日计划或练习队列，优先处理已过期词。" });
+    if (leech.length) actions.push({ label: "易错词 " + leech.length + " 个", detail: "用听写与看中文写英文交替练习，答对后再隔日复习。" });
+    if (mp.words < 10) actions.push({ label: "本周目标词 " + ((currentWeek() && currentWeek().target_words) ? currentWeek().target_words.length : 25) + " 个", detail: "先读本周词境读本，再开始四维练习。" });
+    if (!actions.length) actions.push({ label: "3 分钟口头复述", detail: "读完本周读本后，用中文说出主要事件，再挑 1 个目标词造句。" });
+    return {
+      days: days, active_days_14: days.filter(function (d) { return d.attempts > 0; }).length,
+      current_streak: currentStreak, longest_streak: longest, total_attempts: totalAttempts,
+      overall_accuracy: overallAccuracy, due_today: dueToday, overdue: overdue,
+      leech_words: leech.slice(0, 8), leech_count: leech.length,
+      touched_words: mp.words, stable_words: mp.stable, mastered_words: mp.mastered,
+      recommendation: rec, next_actions: actions.slice(0, 3)
+    };
+  }
+  function renderInsights() {
+    var host = el("insightsBox");
+    if (!host) return;
+    var ins = buildInsights();
+    var maxAttempts = 1;
+    ins.days.forEach(function (d) { if (d.attempts > maxAttempts) maxAttempts = d.attempts; });
+    var bars = ins.days.map(function (d) {
+      var h = d.attempts ? Math.max(8, Math.round(d.attempts / maxAttempts * 60)) : 3;
+      var title = d.date + "：练习 " + d.attempts + " 次，正确率 " + (d.attempts ? Math.round(d.accuracy * 100) + "%" : "—");
+      return '<div class="bar' + (d.attempts ? "" : " zero") + '" style="height:' + h + 'px" title="' + esc(title) + '"></div>';
+    }).join("");
+    var leechTxt = ins.leech_words.length ? ins.leech_words.slice(0, 5).map(function (x) { return esc(x.word) + "（" + Math.round(x.accuracy * 100) + "%）"; }).join("、") : "暂无";
+    host.innerHTML =
+      '<div class="insights">' +
+      '<div class="ki"><span class="muted">近 14 天活跃</span><b>' + ins.active_days_14 + ' 天</b><span class="muted">连续 ' + ins.current_streak + ' 天 · 最长 ' + ins.longest_streak + ' 天</span></div>' +
+      '<div class="ki"><span class="muted">累计练习</span><b>' + ins.total_attempts + ' 次</b><span class="muted">总正确率 ' + (ins.total_attempts ? Math.round(ins.overall_accuracy * 100) + "%" : "—") + '</span></div>' +
+      '<div class="ki"><span class="muted">到期 / 过期</span><b>' + ins.due_today + ' / ' + ins.overdue + '</b><span class="muted">四维稳定 ' + ins.stable_words + ' · 掌握 ' + ins.mastered_words + '</span></div>' +
+      '<div class="ki"><span class="muted">易错词</span><b>' + ins.leech_count + ' 个</b><span class="muted">' + leechTxt + '</span></div>' +
+      '</div>' +
+      '<div class="spark" aria-label="近 14 天练习次数条形图">' + bars + '</div>' +
+      '<div class="muted">柱高 = 当日练习次数（非成绩）；灰柱 = 未练习。</div>' +
+      '<p><b>下一步建议：</b>' + esc(ins.recommendation.zh) + '</p>' +
+      '<ul>' + ins.next_actions.map(function (a) { return '<li><b>' + esc(a.label) + '</b>：' + esc(a.detail) + '</li>'; }).join("") + '</ul>' +
+      '<p class="muted">以上均为本机记录的规则汇总，不是标准化测评、不预测成绩、不排名。</p>';
+  }
+  function initPwa() {
+    var manifestLink = document.querySelector('link[rel="manifest"]');
+    var btn = el("installPwa");
+    if (!manifestLink) { pwaStatusText = "单文件模式（离线可用）"; updateDataStatus(); return; }
+    pwaStatusText = "PWA 已启用";
+    if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+      navigator.serviceWorker.register("./sw.js").then(function () { pwaStatusText = "PWA 离线壳已注册"; updateDataStatus(); })
+        .catch(function () { pwaStatusText = "PWA 壳注册失败（仍可离线打开本页）"; updateDataStatus(); });
+    }
+    var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || navigator.standalone;
+    if (btn && !standalone) btn.hidden = false;
+    if (btn) btn.onclick = function () {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        var p = deferredInstallPrompt.userChoice || Promise.resolve();
+        p.then(function () { deferredInstallPrompt = null; btn.hidden = true; }).catch(function () {});
+        return;
+      }
+      if (standalone) { window.alert("当前已在独立应用模式下运行。"); return; }
+      window.alert("安装方式：\n· Chrome / Edge：地址栏右侧“安装”图标，或浏览器菜单 → 安装应用。\n· iPhone / iPad Safari：分享 → 添加到主屏幕。\n· Android Chrome：菜单 → 添加到主屏幕。\n安装后无需联网即可打开；学习记录仍只保存在本机浏览器。");
+    };
+  }
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    var btn = el("installPwa");
+    if (btn) btn.hidden = false;
+  });
+  window.addEventListener("appinstalled", function () {
+    deferredInstallPrompt = null;
+    var btn = el("installPwa");
+    if (btn) btn.hidden = true;
+    pwaStatusText = "已安装为桌面应用";
+    updateDataStatus();
+  });
+
+  function renderSummary() {
+    var s = summarize();
+    var ins = buildInsights();
+    el("summaryBox").innerHTML =
+      '<div class="stat"><span class="muted">已练词数</span><b>' + s.attempted + '</b><span class="muted">' + esc(s.track_name) + " " + s.course_words + " 词</span></div>" +
+      '<div class="stat"><span class="muted">平均正确率</span><b>' + (s.accuracy_pct == null ? "—" : s.accuracy_pct + "%") + '</b><span class="muted">正确 ' + s.correct + " 次</span></div>" +
+      '<div class="stat"><span class="muted">词卡已掌握</span><b>' + s.mastered + '</b><span class="muted">5 级掌握度</span></div>' +
+      '<div class="stat"><span class="muted">四维稳定 / 掌握</span><b>' + s.mastery_v187.stable + " / " + s.mastery_v187.mastered + '</b><span class="muted">四维均 ≥3 / =4</span></div>' +
+      (function () {
+        var cm = DATA.course_map || {}, cs = null;
+        (cm.stages || []).forEach(function (x) { if (x.stage === state.stage) cs = x; });
+        if (!cs || !cs.mastery_adjusted_target) return '';
+        var mt = cs.mastery_adjusted_target, target = mt.stable_content_words_target || 0;
+        var gap = Math.max(0, target - (s.mastery_v187.stable || 0));
+        return '<div class="stat"><span class="muted">稳定掌握目标（累计内容词×' + Math.round((mt.retention || 0.85) * 100) + '%）</span><b>' + target + '</b><span class="muted">当前四维稳定 ' + s.mastery_v187.stable + ' 词 · 缺口 ' + gap + ' 词（规划目标，非测评）</span></div>';
+      })() +
+      '<div class="stat"><span class="muted">今日到期复习</span><b>' + s.due + '</b><span class="muted">四维到期 ' + s.mastery_v187.due_dims + " 项 · 累计 " + s.history_count + " 次</span></div>";
+    var w = weekOf(state.stage, state.week, currentTrack());
+    var weakTxt = s.weak.length ? s.weak.slice(0, 5).map(function (x) { return x.word + "（" + x.accuracy_pct + "%）"; }).join("、") : "暂无";
+    el("parentSummary").innerHTML = '<h3>家长摘要（本机生成）</h3><ul>' +
+      "<li>当前学段：" + esc(s.stage_name) + "（" + esc(s.track_name) + "）；当前第 " + s.week + " 周《" + esc(w ? w.theme : "") + "》。</li>" +
+      "<li>已练 " + s.attempted + " 词，平均正确率 " + (s.accuracy_pct == null ? "暂无" : s.accuracy_pct + "%") + "，已掌握 " + s.mastered + " 词，练习天数 " + s.days_active + " 天。</li>" +
+      "<li>今日到期复习 " + s.due + " 词；需要回炉的词：" + esc(weakTxt) + "。</li>" +
+      "<li>本周输出任务：" + esc(w ? w.output_task.title + " — " + w.output_task.prompt : "") + "</li>" +
+      "<li>四维掌握（达到“能拼写”及以上）：认读 " + s.skill_ok.recognize + " 词、听辨 " + s.skill_ok.listen + " 词、拼写 " + s.skill_ok.spell + " 词、运用 " + s.skill_ok.use + " 词；四维稳定 " + s.mastery_v187.stable + " 词、四维掌握 " + s.mastery_v187.mastered + " 词（4 级需跨 3 个不同日期成功，规则统计，不是测评）。</li>" +
+      "<li>今日四维到期复习 " + s.mastery_v187.due_dims + " 项；学习强度：" + esc((LOAD_LEVELS[currentLoad()] || LOAD_LEVELS.standard).name) + "。</li>" +
+      (function () {
+        var cm = DATA.course_map || {}, cs = null;
+        (cm.stages || []).forEach(function (x) { if (x.stage === state.stage) cs = x; });
+        if (!cs || !cs.mastery_adjusted_target) return '';
+        return "<li>稳定掌握规划目标：" + esc(cs.mastery_adjusted_target.stable_content_words_target) + " 个累计内容词（内容词×" + Math.round((cs.mastery_adjusted_target.retention || 0.85) * 100) + "%），当前四维稳定 " + s.mastery_v187.stable + " 词；这是规划目标，不是测评常模。</li>";
+      })() +
+      "<li>近 14 天活跃 " + ins.active_days_14 + " 天，连续 " + ins.current_streak + " 天；建议：" + esc(ins.recommendation.zh) + "</li>" +
+      "<li>跟读自评 " + (state.speaking.sessions || 0) + " 次；写作自评 " + (state.writing.checks_done || 0) + " 次（自评不等于测评分数）。</li>" +
+      '<li class="muted">仅汇总本机练习记录，不比较分数、不排名、不预测考试成绩。</li></ul>';
+    var diag = diagnosisList();
+    el("diagnosisBox").innerHTML = diag.length ? "<h3>错因诊断与补救建议（规则统计）</h3><ul>" + diag.map(function (d) {
+      return "<li><b>" + esc(d.label) + "</b>（" + d.count + " 次）：" + esc(d.advice) + "</li>";
+    }).join("") + "</ul>" : '<p class="muted">暂无错题；开始练习后这里会按错因给出补救建议。</p>';
+  }
+
+  function computeClassReport(records) {
+    var rows = [];
+    records.forEach(function (r, i) {
+      if (!r) return;
+      var st = normalizeState(r.state || r);
+      var s = summarize(st);
+      rows.push({ student_id: String(r.student_id || ("S" + (i + 1))), stage: s.stage_name, track: s.track_name, week: s.week, attempted: s.attempted, accuracy_pct: s.accuracy_pct, mastered: s.mastered, due: s.due, days_active: s.days_active });
+    });
+    var active = rows.filter(function (x) { return x.attempted > 0; });
+    var avg = active.length ? Math.round(active.reduce(function (sum, x) { return sum + (x.accuracy_pct || 0); }, 0) / active.length * 10) / 10 : null;
+    var dist = {};
+    rows.forEach(function (x) { dist[x.stage] = (dist[x.stage] || 0) + 1; });
+    return { students: rows.length, active_students: active.length, avg_accuracy_pct: avg, stage_distribution: dist, total_due: rows.reduce(function (sum, x) { return sum + x.due; }, 0), total_attempted: rows.reduce(function (sum, x) { return sum + x.attempted; }, 0), rows: rows, synthetic: true, human_review: false };
+  }
+  function renderClassReport(rep) {
+    if (!rep || !rep.students) { el("classReport").innerHTML = '<p class="muted">暂无可汇总的记录。</p>'; return; }
+    var html = '<p><b>学生数：</b>' + rep.students + "（有练习记录 " + rep.active_students + "） · <b>平均正确率：</b>" + (rep.avg_accuracy_pct == null ? "—" : rep.avg_accuracy_pct + "%") + " · <b>到期复习合计：</b>" + rep.total_due + " 词</p>";
+    html += "<table><thead><tr><th>学生编号</th><th>学段</th><th>课程包</th><th>周</th><th>已练词</th><th>正确率</th><th>已掌握</th><th>到期复习</th><th>练习天数</th></tr></thead><tbody>";
+    rep.rows.forEach(function (r) {
+      html += "<tr><td>" + esc(r.student_id) + "</td><td>" + esc(r.stage) + "</td><td>" + esc(r.track) + "</td><td>" + r.week + "</td><td>" + r.attempted + "</td><td>" + (r.accuracy_pct == null ? "—" : r.accuracy_pct + "%") + "</td><td>" + r.mastered + "</td><td>" + r.due + "</td><td>" + r.days_active + "</td></tr>";
+    });
+    html += "</tbody></table><p class=\"muted\">本报告在浏览器本地汇总，不上传服务器；仅呈现学习进度，不排名、不用于分班或预测考试成绩。</p>";
+    el("classReport").innerHTML = html;
+  }
+  function buildClassReport() {
+    var raw = (el("classInput").value || "").trim();
+    if (!raw) { el("classReport").innerHTML = '<p class="muted">请先粘贴或导入学生记录 JSON 数组。</p>'; return; }
+    try {
+      var arr = JSON.parse(raw);
+      if (!Array.isArray(arr)) arr = [arr];
+      classReportData = computeClassReport(arr);
+      renderClassReport(classReportData);
+    } catch (e) {
+      el("classReport").innerHTML = '<p class="feedback bad">JSON 解析失败，请检查格式。</p>';
+    }
+  }
+  function downloadClassCsv() {
+    if (!classReportData) { buildClassReport(); if (!classReportData) return; }
+    var lines = ["student_id,stage,track,week,attempted,accuracy_pct,mastered,due,days_active"];
+    classReportData.rows.forEach(function (r) {
+      lines.push([r.student_id, r.stage, r.track, r.week, r.attempted, r.accuracy_pct == null ? "" : r.accuracy_pct, r.mastered, r.due, r.days_active].join(","));
+    });
+    try {
+      var blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "cijie-class-summary-" + today() + ".csv";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    } catch (e) { /* ignore */ }
+  }
+
+  function renderMeta() {
+    el("boundary").textContent = "边界：本应用用于项目原创课程的学习练习与记录，synthetic=true / human_review=false；真实学生数据 0、真人教师评分 0、随包音频 0；不是官方课标、不是标准化测评、不宣称提分、不宣称绝对零法律风险。基础段 3,024 词 + 提升段 2,576 词，共 5,600 个内容词目 = 5,084 个词族（按 word_family_id 归并派生词）；功能词按学段螺旋首次引入 55/45/37/18/50/20/18/15（累计 258），八学段累计等效总词目 205→490→777→935→2,005→3,425→4,343→5,858、词族等效总词目 205→487→769→922→1,933→3,204→4,036→5,342。课程走完 = 基础段 + 提升段，但课程走完 ≠ 学段达标；10 条参考达标线按周动态计算首次到达周次与缺口；稳定掌握目标 = 累计内容词 × 0.85（规划假设，不是测评常模）；267 个学习周各配独立词境读本（每周 10–30 个目标词原创语境句），另配 16 篇原创连续叙事锚定故事（八学段各 2 篇）。四维间隔掌握度（4 级需跨 3 个不同日期成功）、写作规则反馈、认读/产出双目标（规划假设）均为规则或规划口径，不是测评。本机使用 localStorage + IndexedDB 镜像双存储、最近 5 份自动快照，不上传云端。v1.95 新增词族口径与四层披露、10 条动态参考线、认读/产出双目标、功能词螺旋与短语必学配额（1000 条）、每日负荷封顶与年龄门控、主题适龄矩阵（词库原值 general/未标注约 68.1%，课程词规则初筛后约 60.4%，仍待细化）、路径化动态里程碑和 AI 模拟教研面板（6 角色，synthetic=true / human_review=false）；官方 2016 四六级大纲词表共 5,418 个词目（六级词加星），本项目未复制官方词表，不声称官方覆盖率；54 题为起点诊断，不是词汇量测量。PWA 仅完成桌面 Chromium 无头实测，真实手机浏览器矩阵仍待实测。";
+    var caps = DATA.capability_map || [];
+    el("capabilityBox").innerHTML = "<h3>八学段 7 维能力图谱</h3>" + caps.map(function (c) {
+      return '<div class="write-item"><b>' + esc(c.name_zh) + "</b>（" + esc((c.grade_bands || []).join("/")) + "）<ul>" + Object.keys(c.dimensions || {}).map(function (k) { return "<li><b>" + esc(k) + "</b>：" + esc(c.dimensions[k]) + "</li>"; }).join("") + "</ul></div>";
+    }).join("");
+    el("routesBox").innerHTML = "<h3>多入口路径（" + (DATA.entry_routes || []).length + " 条）</h3>" + (DATA.entry_routes || []).map(function (r) {
+      return '<div class="task"><b>' + esc(r.name_zh) + " → " + esc(r.entry_stage) + '</b><div>' + esc(r.grade_note) + '</div><div class="muted">诊断重点：' + esc((r.diagnostic_focus || []).join("、")) + "；衔接：" + esc(r.bridge_plan) + (r.prerequisite_expected_words ? "；前置路径累计约 " + esc(r.prerequisite_expected_words) + " 词（路径目标，不是已验证掌握量）" : "") + "</div></div>";
+    }).join("");
+    var cm = DATA.course_map || {};
+    var cmHtml = "<h3>课程连续性地图（基础段 → 提升段 → 拓展阅读）</h3><table><thead><tr><th>学段</th><th>基础段</th><th>提升段</th><th>仅基础段累计</th><th>完整累计</th><th>同步周词量</th></tr></thead><tbody>";
+    (cm.stages || []).forEach(function (s) {
+      cmHtml += "<tr><td>" + esc(s.name_zh) + "</td><td>" + s.core_words + "</td><td>" + s.advanced_words + "</td><td>" + s.core_cumulative_words + "</td><td>" + s.cumulative_words + "</td><td>" + s.sync_week_words + "</td></tr>";
+    });
+    cmHtml += "</tbody></table><p class=\"muted\">课程地图只表示本项目课程包的覆盖关系，不是官方课标或教材目录。完整累计为“基础段+提升段”都完成后的路径目标；仅基础段累计远低于学段目标。</p>";
+    el("courseMapBox").innerHTML = cmHtml;
+    el("rubricBox").innerHTML = "<h3>语义评分表（人工复核用）</h3><ul>" + (DATA.semantic_rubric || []).map(function (r) { return "<li><b>" + esc(r.dimension || r.code || "") + "</b>：" + esc(r.description || r.guide || JSON.stringify(r)) + "</li>"; }).join("") + "</ul>";
+    var am = DATA.audio_manifest_summary || {};
+    var ap = DATA.audio_production_plan || {};
+    el("audioBox").innerHTML = "<h3>音频权属与生产计划</h3><p>清单 " + esc(am.rows || 0) + " 行（单词 " + esc(am.word_rows || 0) + " + 例句 " + esc(am.sentence_rows || 0) + " + 读本 " + esc(am.passage_rows || 0) + " + 锚定故事 " + esc(am.anchor_story_rows || 0) + "）；<b>0 个随包音频</b>（" + esc(am.bundled_audio_files || 0) + " 个已随包）。</p><p>分层生产计划：" + esc(ap.rows || 0) + " 行，估算 " + esc(ap.total_estimated_minutes || 0) + " 分钟；Tier1 " + esc((ap.tiers && ap.tiers.tier1_reader_and_primary_words && ap.tiers.tier1_reader_and_primary_words.items) || 0) + " 行。</p><p class=\"muted\">当前状态 pending_own_recording_or_buyout_license；应用只调用设备本地 speechSynthesis，无英文语音时显示文本降级。若需稳定音质，按原创录音或合法买断 TTS 推进并记录权属。</p>";
+    var ps = DATA.ai_panel_summary || {};
+    el("panelBox").innerHTML = "<h3>AI 模拟评审团摘要（规则多视角，非真人）</h3><p>课程卡 " + esc(ps.cards || 0) + " 张；处置分布：" + esc(JSON.stringify(ps.action_counts || {})) + "；待复核工作台 " + esc(ps.workbench_rows || 0) + " 行：" + esc(JSON.stringify(ps.workbench_action_counts || {})) + "。</p><p class=\"muted\">所有建议均为 suggested_only_not_human_review，不改变 human_review=false，不替代真人复核。</p>";
+  }
+
+  function renderAll() {
+    renderProfiles(); renderTrackBar(); renderStages(); renderWeek(); renderLoadLevel(); renderDailyPlan();
+    renderSentencePractice(); renderWriting(); renderSpeaking(); renderPractice(); renderSummary();
+    renderInsights(); updateDataStatus();
+  }
+
+  el("submitPlacement").onclick = submitPlacement;
+  el("resetPlacementAnswers").onclick = function () {
+    placementAnswers = {};
+    el("placementResult").textContent = "";
+    renderPlacement();
+  };
+  document.querySelectorAll(".mode-btn[data-mode]").forEach(function (b) {
+    b.onclick = function () {
+      MODE = b.getAttribute("data-mode");
+      document.querySelectorAll(".mode-btn[data-mode]").forEach(function (x) { x.classList.toggle("active", x === b); });
+      renderPractice();
+    };
+  });
+  el("nextQuestion").onclick = renderPractice;
+  el("exportState").onclick = function () {
+    var blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+    try {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "cijie-learning-state-" + profileId + "-" + today() + ".json";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    } catch (e) { el("parentSummary").textContent = JSON.stringify(state); }
+  };
+  el("importStateFile").onchange = function () {
+    var f = this.files && this.files[0];
+    if (!f) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        var obj = JSON.parse(String(reader.result || "{}"));
+        if (obj && obj.state && obj.student_id) obj = obj.state;
+        if (!obj || !obj.stage || !PACKS[obj.stage]) throw new Error("bad state");
+        adoptState(obj, { snapshot: true });
+        el("importMsg").className = "feedback ok";
+        el("importMsg").textContent = "已导入当前档案的学习记录。";
+      } catch (e) {
+        el("importMsg").className = "feedback bad";
+        el("importMsg").textContent = "导入失败：请选择本应用导出的学习记录 JSON。";
+      }
+    };
+    reader.readAsText(f, "utf-8");
+  };
+  el("printPage").onclick = function () { try { window.print(); } catch (e) { /* ignore */ } };
+  el("profileSelect").onchange = function () {
+    saveState({ forceSnapshot: true });
+    profileId = this.value;
+    persistProfiles();
+    state = loadState();
+    lastSnapshotRev = stateRev(state);
+    renderAll();
+    hydrateStateFromIdb();
+  };
+  el("newProfile").onclick = function () {
+    var name = window.prompt("给新档案起个名字（例如：哥哥 / 弟弟 / 班级A）", "新学习档案");
+    if (!name) return;
+    saveState();
+    var id = "p" + Date.now();
+    profiles[id] = String(name).slice(0, 30);
+    profileId = id;
+    persistProfiles();
+    state = freshState();
+    saveState();
+    renderAll();
+  };
+  el("resetState").onclick = function () {
+    if (!window.confirm("确定清空当前档案的学习记录吗？当前状态会先写入自动备份（最近 5 份），可在“恢复最近自动备份”中找回。")) return;
+    saveState({ forceSnapshot: true });
+    var keepRev = stateRev(state);
+    state = freshState(); state.rev = keepRev; placementAnswers = {};
+    saveState({ forceSnapshot: false }); renderPlacement(); renderAll();
+  };
+  el("restoreSnapshot").onclick = restoreLatestSnapshot;
+  el("buildClassReport").onclick = buildClassReport;
+  el("downloadClassCsv").onclick = downloadClassCsv;
+  el("classFile").onchange = function () {
+    var f = this.files && this.files[0];
+    if (!f) return;
+    var reader = new FileReader();
+    reader.onload = function () { el("classInput").value = String(reader.result || ""); };
+    reader.readAsText(f, "utf-8");
+  };
+
+  window.addEventListener("beforeunload", function () { try { saveState(); } catch (e) { /* ignore */ } });
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") { try { saveState(); } catch (e) { /* ignore */ } } });
+  renderMeta();
+  renderPlacement();
+  renderAll();
+  initPwa();
+  hydrateStateFromIdb();
+})();
+</script>
+</body>
+</html>
