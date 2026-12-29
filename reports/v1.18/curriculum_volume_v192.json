@@ -1,0 +1,2368 @@
+{
+  "schema": "cijie-curriculum-volume-v192-1.0",
+  "version": "1.92.0",
+  "total_words": 5600,
+  "unique_words": 5600,
+  "total_equivalent_words": 5858,
+  "total_weeks": 267,
+  "weekly_load": {
+    "primary_low": 10,
+    "primary_mid": 12,
+    "primary_high": 10,
+    "bridge": 10,
+    "junior": 20,
+    "senior": 25,
+    "cet4": 25,
+    "cet6": 30
+  },
+  "stages": [
+    {
+      "stage": "primary_low",
+      "name_zh": "小学低年级",
+      "total_words": 150,
+      "core_words": 100,
+      "advanced_words": 50,
+      "foundation_words": 100,
+      "elevation_words": 50,
+      "track_labels": {
+        "core": {
+          "name_zh": "基础段",
+          "short_name": "基础",
+          "package_zh": "基础课程包",
+          "role": "第一轮：建立本学段高频基础与认读"
+        },
+        "advanced": {
+          "name_zh": "提升段",
+          "short_name": "提升",
+          "package_zh": "提升课程包",
+          "role": "第二轮：完成学段累计目标与阅读输出"
+        }
+      },
+      "week_words": 10,
+      "weeks": 15,
+      "school_weeks_reference": 72,
+      "sync_week_words": 2.1,
+      "pace_note": "课程周为每周 5 个学习日的加速自学周；按学校约 72 个教学周折算，约每周 2.1 词。",
+      "daily_words_avg": 2.0,
+      "daily_minutes": 10,
+      "cumulative_words": 150,
+      "cumulative_words_if_core_only": 100,
+      "core_only_gap_vs_target": 50,
+      "function_words_cumulative": 170,
+      "total_equivalent_words": 320,
+      "total_equivalent_words_if_core_only": 270,
+      "mastery_adjusted_target": {
+        "retention_assumption": 0.85,
+        "stable_content_words_target": 128,
+        "stable_total_equivalent_words_target": 272
+      },
+      "phrases_in_stage": 132,
+      "phrase_cards_in_stage": 74,
+      "unique_phrases_in_stage": 132,
+      "completion_rule": "stage_target_requires_core_plus_advanced",
+      "milestones": [
+        {
+          "label": "预备/启航认读（150 内容词 / ≈320 总词目）",
+          "cumulative_words": 150,
+          "cumulative_total_equivalent_words": 320,
+          "stage_week": 15,
+          "kind": "exit",
+          "note": "对应小学低年级/零起点启航；以听音、认读为主，不要求全部拼写。"
+        }
+      ],
+      "bands": {
+        "G1": 150
+      },
+      "pos": {
+        "adj": 28,
+        "noun": 94,
+        "verb": 28
+      },
+      "pos_pct": {
+        "noun": 62.7,
+        "verb": 18.7,
+        "adj": 18.7
+      },
+      "avg_word_length": 4.46,
+      "avg_zipf": 5.39,
+      "first_week_words": [
+        "day",
+        "do",
+        "good",
+        "boy",
+        "child",
+        "home",
+        "like",
+        "old",
+        "house",
+        "night"
+      ],
+      "first_week_pos": {
+        "noun": 6,
+        "verb": 2,
+        "adj": 2
+      },
+      "first_week_pos_count": 3,
+      "source_preset": "primary_core",
+      "source_trace": {
+        "from_primary_core": 150,
+        "from_junior_core": 0,
+        "from_senior_core": 0,
+        "from_senior_elective": 0,
+        "from_cet4_core": 0,
+        "from_cet6_core": 0
+      },
+      "curriculum_range": "小学低年级（1–2 年级预备/三年级起点启航，不作小学达标要求）",
+      "position_label": "小学低年级启航（不作达标要求）",
+      "school_grades_default": "1–2 年级（预备/启航）",
+      "school_grades_third_grade_start": "三年级零起点启航（可选先修）",
+      "attainment_position": {}
+    },
+    {
+      "stage": "primary_mid",
+      "name_zh": "小学中年级",
+      "total_words": 240,
+      "core_words": 144,
+      "advanced_words": 96,
+      "foundation_words": 144,
+      "elevation_words": 96,
+      "track_labels": {
+        "core": {
+          "name_zh": "基础段",
+          "short_name": "基础",
+          "package_zh": "基础课程包",
+          "role": "第一轮：建立本学段高频基础与认读"
+        },
+        "advanced": {
+          "name_zh": "提升段",
+          "short_name": "提升",
+          "package_zh": "提升课程包",
+          "role": "第二轮：完成学段累计目标与阅读输出"
+        }
+      },
+      "week_words": 12,
+      "weeks": 20,
+      "school_weeks_reference": 72,
+      "sync_week_words": 3.3,
+      "pace_note": "课程周为每周 5 个学习日的加速自学周；按学校约 72 个教学周折算，约每周 3.3 词。",
+      "daily_words_avg": 2.4,
+      "daily_minutes": 12,
+      "cumulative_words": 390,
+      "cumulative_words_if_core_only": 244,
+      "core_only_gap_vs_target": 146,
+      "function_words_cumulative": 170,
+      "total_equivalent_words": 560,
+      "total_equivalent_words_if_core_only": 414,
+      "mastery_adjusted_target": {
+        "retention_assumption": 0.85,
+        "stable_content_words_target": 332,
+        "stable_total_equivalent_words_target": 476
+      },
+      "phrases_in_stage": 154,
+      "phrase_cards_in_stage": 82,
+      "unique_phrases_in_stage": 154,
+      "completion_rule": "stage_target_requires_core_plus_advanced",
+      "milestones": [
+        {
+          "label": "一级感知与拼读（390 内容词 / ≈560 总词目）",
+          "cumulative_words": 390,
+          "cumulative_total_equivalent_words": 560,
+          "stage_week": 20,
+          "kind": "exit",
+          "note": "一年级起点/三年级起点均可使用；重点是可认读、可跟读、可完成简单交际。"
+        }
+      ],
+      "bands": {
+        "G2": 240
+      },
+      "pos": {
+        "adj": 43,
+        "noun": 155,
+        "verb": 42
+      },
+      "pos_pct": {
+        "noun": 64.6,
+        "verb": 17.5,
+        "adj": 17.9
+      },
+      "avg_word_length": 4.72,
+      "avg_zipf": 4.98,
+      "first_week_words": [
+        "place",
+        "work",
+        "right",
+        "side",
+        "set",
+        "world",
+        "far",
+        "keep",
+        "name",
+        "woman",
+        "fire",
+        "air"
+      ],
+      "first_week_pos": {
+        "noun": 8,
+        "verb": 2,
+        "adj": 2
+      },
+      "first_week_pos_count": 3,
+      "source_preset": "primary_core",
+      "source_trace": {
+        "from_primary_core": 240,
+        "from_junior_core": 0,
+        "from_senior_core": 0,
+        "from_senior_elective": 0,
+        "from_cet4_core": 0,
+        "from_cet6_core": 0
+      },
+      "curriculum_range": "小学中年级（3–4 年级，三年级起点主线入口）",
+      "position_label": "小学一级感知与拼读",
+      "school_grades_default": "3–4 年级",
+      "school_grades_third_grade_start": "3–4 年级",
+      "attainment_position": {}
+    },
+    {
+      "stage": "primary_high",
+      "name_zh": "小学高年级",
+      "total_words": 250,
+      "core_words": 150,
+      "advanced_words": 100,
+      "foundation_words": 150,
+      "elevation_words": 100,
+      "track_labels": {
+        "core": {
+          "name_zh": "基础段",
+          "short_name": "基础",
+          "package_zh": "基础课程包",
+          "role": "第一轮：建立本学段高频基础与认读"
+        },
+        "advanced": {
+          "name_zh": "提升段",
+          "short_name": "提升",
+          "package_zh": "提升课程包",
+          "role": "第二轮：完成学段累计目标与阅读输出"
+        }
+      },
+      "week_words": 10,
+      "weeks": 25,
+      "school_weeks_reference": 72,
+      "sync_week_words": 3.5,
+      "pace_note": "课程周为每周 5 个学习日的加速自学周；按学校约 72 个教学周折算，约每周 3.5 词。",
+      "daily_words_avg": 2.0,
+      "daily_minutes": 15,
+      "cumulative_words": 640,
+      "cumulative_words_if_core_only": 394,
+      "core_only_gap_vs_target": 246,
+      "function_words_cumulative": 170,
+      "total_equivalent_words": 810,
+      "total_equivalent_words_if_core_only": 564,
+      "mastery_adjusted_target": {
+        "retention_assumption": 0.85,
+        "stable_content_words_target": 544,
+        "stable_total_equivalent_words_target": 688
+      },
+      "phrases_in_stage": 100,
+      "phrase_cards_in_stage": 53,
+      "unique_phrases_in_stage": 100,
+      "completion_rule": "stage_target_requires_core_plus_advanced",
+      "milestones": [
+        {
+          "label": "义教二级满配参考（640 内容词 / ≈810 总词目）",
+          "cumulative_words": 640,
+          "cumulative_total_equivalent_words": 810,
+          "stage_week": 25,
+          "kind": "exit",
+          "note": "对照 505 词 + 100–300 拓展的 605–805 总词目区间；项目线约 810，处于满配上限（约 +5），不是区间中段。"
+        }
+      ],
+      "bands": {
+        "G1": 108,
+        "G2": 110,
+        "G3": 32
+      },
+      "pos": {
+        "adj": 33,
+        "adv": 10,
+        "noun": 168,
+        "verb": 39
+      },
+      "pos_pct": {
+        "noun": 67.2,
+        "verb": 15.6,
+        "adj": 13.2,
+        "adv": 4.0
+      },
+      "avg_word_length": 5.29,
+      "avg_zipf": 4.28,
+      "first_week_words": [
+        "time",
+        "let",
+        "great",
+        "away",
+        "man",
+        "way",
+        "life",
+        "thing",
+        "miss",
+        "half"
+      ],
+      "first_week_pos": {
+        "noun": 6,
+        "verb": 2,
+        "adj": 1,
+        "adv": 1
+      },
+      "first_week_pos_count": 4,
+      "source_preset": "primary_core + G3 衔接补充",
+      "source_trace": {
+        "from_primary_core": 218,
+        "from_junior_core": 32,
+        "from_senior_core": 0,
+        "from_senior_elective": 0,
+        "from_cet4_core": 0,
+        "from_cet6_core": 0
+      },
+      "curriculum_range": "小学高年级（5–6 年级；义教二级满配参考，640 内容词≈810 总词目）",
+      "position_label": "义教二级满配参考（内容词 640≈总词目 810）",
+      "school_grades_default": "5–6 年级",
+      "school_grades_third_grade_start": "5–6 年级",
+      "attainment_position": {
+        "standard_reference": "义教二级 505 词 + 100–300 拓展，约 605–805 总词目",
+        "extension_reference": "义教二级满配约 805 总词目",
+        "project_content_words": 640,
+        "project_total_equivalent_words": 810,
+        "position": "满配上限（约 +5 总词目，+0.6%）",
+        "label": "小学二级满配参考"
+      }
+    },
+    {
+      "stage": "bridge",
+      "name_zh": "小初衔接",
+      "total_words": 140,
+      "core_words": 80,
+      "advanced_words": 60,
+      "foundation_words": 80,
+      "elevation_words": 60,
+      "track_labels": {
+        "core": {
+          "name_zh": "基础段",
+          "short_name": "基础",
+          "package_zh": "基础课程包",
+          "role": "第一轮：建立本学段高频基础与认读"
+        },
+        "advanced": {
+          "name_zh": "提升段",
+          "short_name": "提升",
+          "package_zh": "提升课程包",
+          "role": "第二轮：完成学段累计目标与阅读输出"
+        }
+      },
+      "week_words": 10,
+      "weeks": 14,
+      "school_weeks_reference": 18,
+      "sync_week_words": 7.8,
+      "pace_note": "课程周为每周 5 个学习日的加速自学周；按学校约 18 个教学周折算，约每周 7.8 词。",
+      "daily_words_avg": 2.0,
+      "daily_minutes": 15,
+      "cumulative_words": 780,
+      "cumulative_words_if_core_only": 474,
+      "core_only_gap_vs_target": 306,
+      "function_words_cumulative": 239,
+      "total_equivalent_words": 1019,
+      "total_equivalent_words_if_core_only": 713,
+      "mastery_adjusted_target": {
+        "retention_assumption": 0.85,
+        "stable_content_words_target": 663,
+        "stable_total_equivalent_words_target": 866
+      },
+      "phrases_in_stage": 64,
+      "phrase_cards_in_stage": 40,
+      "unique_phrases_in_stage": 64,
+      "completion_rule": "stage_target_requires_core_plus_advanced",
+      "milestones": [
+        {
+          "label": "小初衔接/初一先修（780 内容词 / ≈1,019 总词目）",
+          "cumulative_words": 780,
+          "cumulative_total_equivalent_words": 1019,
+          "stage_week": 14,
+          "kind": "exit",
+          "note": "已越过小学二级上限，应归入初一先修；若跳过，初中结业累计会少 140 词，需在初中阶段补漏。"
+        }
+      ],
+      "bands": {
+        "G3": 127,
+        "G4": 13
+      },
+      "pos": {
+        "adj": 26,
+        "adv": 14,
+        "noun": 80,
+        "verb": 20
+      },
+      "pos_pct": {
+        "noun": 57.1,
+        "verb": 14.3,
+        "adj": 18.6,
+        "adv": 10.0
+      },
+      "avg_word_length": 5.51,
+      "avg_zipf": 5.28,
+      "first_week_words": [
+        "money",
+        "lay",
+        "used",
+        "really",
+        "story",
+        "word",
+        "care",
+        "high",
+        "king",
+        "believe"
+      ],
+      "first_week_pos": {
+        "noun": 5,
+        "verb": 2,
+        "adj": 2,
+        "adv": 1
+      },
+      "first_week_pos_count": 4,
+      "source_preset": "junior_core（G3–G4 衔接池）",
+      "source_trace": {
+        "from_primary_core": 0,
+        "from_junior_core": 140,
+        "from_senior_core": 0,
+        "from_senior_elective": 0,
+        "from_cet4_core": 0,
+        "from_cet6_core": 0
+      },
+      "curriculum_range": "小初衔接/初一先修（780 内容词≈1,019 总词目，不计入小学毕业达标）",
+      "position_label": "初一先修（不计入小学达标）",
+      "school_grades_default": "初一前暑期/初一先修",
+      "school_grades_third_grade_start": "初一前暑期/初一先修",
+      "attainment_position": {}
+    },
+    {
+      "stage": "junior",
+      "name_zh": "初中",
+      "total_words": 1020,
+      "core_words": 600,
+      "advanced_words": 420,
+      "foundation_words": 600,
+      "elevation_words": 420,
+      "track_labels": {
+        "core": {
+          "name_zh": "基础段",
+          "short_name": "基础",
+          "package_zh": "基础课程包",
+          "role": "第一轮：建立本学段高频基础与认读"
+        },
+        "advanced": {
+          "name_zh": "提升段",
+          "short_name": "提升",
+          "package_zh": "提升课程包",
+          "role": "第二轮：完成学段累计目标与阅读输出"
+        }
+      },
+      "week_words": 20,
+      "weeks": 51,
+      "school_weeks_reference": 108,
+      "sync_week_words": 9.4,
+      "pace_note": "课程周为每周 5 个学习日的加速自学周；按学校约 108 个教学周折算，约每周 9.4 词。",
+      "daily_words_avg": 4.0,
+      "daily_minutes": 20,
+      "cumulative_words": 1800,
+      "cumulative_words_if_core_only": 1074,
+      "core_only_gap_vs_target": 726,
+      "function_words_cumulative": 254,
+      "total_equivalent_words": 2054,
+      "total_equivalent_words_if_core_only": 1328,
+      "mastery_adjusted_target": {
+        "retention_assumption": 0.85,
+        "stable_content_words_target": 1530,
+        "stable_total_equivalent_words_target": 1746
+      },
+      "phrases_in_stage": 325,
+      "phrase_cards_in_stage": 226,
+      "unique_phrases_in_stage": 325,
+      "completion_rule": "stage_target_requires_core_plus_advanced",
+      "milestones": [
+        {
+          "label": "三级基础参考（1,360 内容词 / ≈1,614 总词目）",
+          "cumulative_words": 1360,
+          "cumulative_total_equivalent_words": 1614,
+          "stage_week": 29,
+          "kind": "checkpoint",
+          "note": "第 29 周末约 1,360 内容词，折合总词目约 1,614，可作义教三级基础量级检查点。"
+        },
+        {
+          "label": "三级+参考（1,540 内容词 / ≈1,794 总词目）",
+          "cumulative_words": 1540,
+          "cumulative_total_equivalent_words": 1794,
+          "stage_week": 38,
+          "kind": "checkpoint",
+          "note": "第 38 周末约 1,540 内容词，折合总词目约 1,794，接近三级+ 1,800 总词目量级。"
+        },
+        {
+          "label": "初中/中考拔高出口（1,800 内容词 / ≈2,054 总词目）",
+          "cumulative_words": 1800,
+          "cumulative_total_equivalent_words": 2054,
+          "stage_week": 51,
+          "kind": "exit",
+          "note": "完整完成本学段后约 2,054 总词目，略超三级+满配（1,800+200≈2,000）；适合中考拔高与高中先修，不宜作全员课标达标线。"
+        }
+      ],
+      "bands": {
+        "G3": 659,
+        "G4": 149,
+        "G5": 162,
+        "G6": 43,
+        "G7": 7
+      },
+      "pos": {
+        "adj": 193,
+        "adv": 77,
+        "noun": 554,
+        "verb": 196
+      },
+      "pos_pct": {
+        "noun": 54.3,
+        "verb": 19.2,
+        "adj": 18.9,
+        "adv": 7.5
+      },
+      "avg_word_length": 6.34,
+      "avg_zipf": 4.68,
+      "first_week_words": [
+        "illustration",
+        "position",
+        "natural",
+        "suddenly",
+        "attention",
+        "direction",
+        "charge",
+        "wonderful",
+        "education",
+        "beginning",
+        "army",
+        "surprise",
+        "fresh",
+        "reading",
+        "strength",
+        "therefore",
+        "plan",
+        "desire",
+        "instant",
+        "class"
+      ],
+      "first_week_pos": {
+        "noun": 10,
+        "verb": 4,
+        "adj": 4,
+        "adv": 2
+      },
+      "first_week_pos_count": 4,
+      "source_preset": "junior_core + senior_core（G3–G5 补充）",
+      "source_trace": {
+        "from_primary_core": 0,
+        "from_junior_core": 754,
+        "from_senior_core": 266,
+        "from_senior_elective": 0,
+        "from_cet4_core": 0,
+        "from_cet6_core": 0
+      },
+      "curriculum_range": "初中 7–9 年级（1,800 内容词≈2,054 总词目；三级+满配略超，作中考拔高）",
+      "position_label": "三级+满配/中考拔高（内容词 1,800≈总词目 2,054）",
+      "school_grades_default": "7–9 年级",
+      "school_grades_third_grade_start": "7–9 年级",
+      "attainment_position": {
+        "standard_reference": "义教三级约 1,600 总词目（可拓展至 1,700–1,900）",
+        "extension_reference": "义教三级+ 约 1,800 + 200 拓展 ≈ 2,000 总词目",
+        "project_content_words": 1800,
+        "project_total_equivalent_words": 2054,
+        "position": "三级+满配略超（约 +54 总词目，+2.7%）",
+        "label": "三级+满配 / 中考拔高"
+      }
+    },
+    {
+      "stage": "senior",
+      "name_zh": "高中",
+      "total_words": 1400,
+      "core_words": 700,
+      "advanced_words": 700,
+      "foundation_words": 700,
+      "elevation_words": 700,
+      "track_labels": {
+        "core": {
+          "name_zh": "基础段",
+          "short_name": "基础",
+          "package_zh": "基础课程包",
+          "role": "第一轮：建立本学段高频基础与认读"
+        },
+        "advanced": {
+          "name_zh": "提升段",
+          "short_name": "提升",
+          "package_zh": "提升课程包",
+          "role": "第二轮：完成学段累计目标与阅读输出"
+        }
+      },
+      "week_words": 25,
+      "weeks": 56,
+      "school_weeks_reference": 108,
+      "sync_week_words": 13.0,
+      "pace_note": "课程周为每周 5 个学习日的加速自学周；按学校约 108 个教学周折算，约每周 13.0 词。",
+      "daily_words_avg": 5.0,
+      "daily_minutes": 25,
+      "cumulative_words": 3200,
+      "cumulative_words_if_core_only": 1774,
+      "core_only_gap_vs_target": 1426,
+      "function_words_cumulative": 255,
+      "total_equivalent_words": 3455,
+      "total_equivalent_words_if_core_only": 2029,
+      "mastery_adjusted_target": {
+        "retention_assumption": 0.85,
+        "stable_content_words_target": 2720,
+        "stable_total_equivalent_words_target": 2937
+      },
+      "phrases_in_stage": 146,
+      "phrase_cards_in_stage": 111,
+      "unique_phrases_in_stage": 146,
+      "completion_rule": "stage_target_requires_core_plus_advanced",
+      "milestones": [
+        {
+          "label": "选择性必修下限参考（2,750 内容词 / ≈3,005 总词目）",
+          "cumulative_words": 2750,
+          "cumulative_total_equivalent_words": 3005,
+          "stage_week": 38,
+          "kind": "checkpoint",
+          "note": "第 38 周末约 2,750 内容词，折合总词目约 3,005，进入选择性必修 3,000–3,200 区间。"
+        },
+        {
+          "label": "选择性必修上限参考（2,950 内容词 / ≈3,205 总词目）",
+          "cumulative_words": 2950,
+          "cumulative_total_equivalent_words": 3205,
+          "stage_week": 46,
+          "kind": "checkpoint",
+          "note": "第 46 周末约 2,950 内容词，折合总词目约 3,205，达到选择性必修上限量级。"
+        },
+        {
+          "label": "选择性必修+拔高出口（3,200 内容词 / ≈3,455 总词目）",
+          "cumulative_words": 3200,
+          "cumulative_total_equivalent_words": 3455,
+          "stage_week": 56,
+          "kind": "exit",
+          "note": "约为选择性必修上限 +8%，低于选修提高 4,000–4,200；适合高考拔高与 CET-4 衔接，不标为课标达标线。"
+        }
+      ],
+      "bands": {
+        "G3": 506,
+        "G4": 279,
+        "G5": 276,
+        "G6": 278,
+        "G7": 61
+      },
+      "pos": {
+        "adj": 238,
+        "adv": 114,
+        "noun": 826,
+        "verb": 222
+      },
+      "pos_pct": {
+        "noun": 59.0,
+        "verb": 15.9,
+        "adj": 17.0,
+        "adv": 8.1
+      },
+      "avg_word_length": 7.04,
+      "avg_zipf": 4.26,
+      "first_week_words": [
+        "punishment",
+        "unfortunate",
+        "mysterious",
+        "constantly",
+        "suggestion",
+        "understanding",
+        "astonishment",
+        "successful",
+        "rid",
+        "conclusion",
+        "instruction",
+        "connection",
+        "delightful",
+        "consideration",
+        "absolutely",
+        "capture",
+        "admiration",
+        "examination",
+        "statement",
+        "remarkable",
+        "employment",
+        "rob",
+        "expedition",
+        "description",
+        "doubtless"
+      ],
+      "first_week_pos": {
+        "noun": 14,
+        "verb": 4,
+        "adj": 5,
+        "adv": 2
+      },
+      "first_week_pos_count": 4,
+      "source_preset": "senior_core + senior_elective（28 词）",
+      "source_trace": {
+        "from_primary_core": 0,
+        "from_junior_core": 0,
+        "from_senior_core": 1372,
+        "from_senior_elective": 28,
+        "from_cet4_core": 0,
+        "from_cet6_core": 0
+      },
+      "curriculum_range": "高中 10–12 年级（3,200 内容词≈3,455 总词目；选择性必修+约 8%，作高考拔高/四级衔接）",
+      "position_label": "选择性必修+拔高（内容词 3,200≈总词目 3,455）",
+      "school_grades_default": "10–12 年级",
+      "school_grades_third_grade_start": "10–12 年级",
+      "attainment_position": {
+        "standard_reference": "高中选择性必修 3,000–3,200 总词目",
+        "extension_reference": "高中选修提高 4,000–4,200 总词目",
+        "project_content_words": 3200,
+        "project_total_equivalent_words": 3455,
+        "position": "高于选择性必修上限约 8%，低于选修提高",
+        "label": "选择性必修+拔高 / 四级衔接"
+      }
+    },
+    {
+      "stage": "cet4",
+      "name_zh": "大学四级（CET-4）",
+      "total_words": 900,
+      "core_words": 500,
+      "advanced_words": 400,
+      "foundation_words": 500,
+      "elevation_words": 400,
+      "track_labels": {
+        "core": {
+          "name_zh": "基础段",
+          "short_name": "基础",
+          "package_zh": "基础课程包",
+          "role": "第一轮：建立本学段高频基础与认读"
+        },
+        "advanced": {
+          "name_zh": "提升段",
+          "short_name": "提升",
+          "package_zh": "提升课程包",
+          "role": "第二轮：完成学段累计目标与阅读输出"
+        }
+      },
+      "week_words": 25,
+      "weeks": 36,
+      "school_weeks_reference": 36,
+      "sync_week_words": 25.0,
+      "pace_note": "课程周为每周 5 个学习日的加速自学周；按学校约 36 个教学周折算，约每周 25.0 词。",
+      "daily_words_avg": 5.0,
+      "daily_minutes": 25,
+      "cumulative_words": 4100,
+      "cumulative_words_if_core_only": 2274,
+      "core_only_gap_vs_target": 1826,
+      "function_words_cumulative": 255,
+      "total_equivalent_words": 4355,
+      "total_equivalent_words_if_core_only": 2529,
+      "mastery_adjusted_target": {
+        "retention_assumption": 0.85,
+        "stable_content_words_target": 3485,
+        "stable_total_equivalent_words_target": 3702
+      },
+      "phrases_in_stage": 56,
+      "phrase_cards_in_stage": 49,
+      "unique_phrases_in_stage": 56,
+      "completion_rule": "stage_target_requires_core_plus_advanced",
+      "milestones": [
+        {
+          "label": "CET-4 课程出口（4,100 内容词 / ≈4,355 总词目）",
+          "cumulative_words": 4100,
+          "cumulative_total_equivalent_words": 4355,
+          "stage_week": 36,
+          "kind": "exit",
+          "note": "常见备考约 4,000–4,500，项目线≈4,355，处于区间内；覆盖自有 cet4_core 过滤后可入课池 98.5%，不代表官方词表覆盖率。"
+        }
+      ],
+      "bands": {
+        "G3": 125,
+        "G4": 234,
+        "G5": 273,
+        "G6": 140,
+        "G7": 128
+      },
+      "pos": {
+        "adj": 178,
+        "adv": 61,
+        "noun": 528,
+        "verb": 133
+      },
+      "pos_pct": {
+        "noun": 58.7,
+        "verb": 14.8,
+        "adj": 19.8,
+        "adv": 6.8
+      },
+      "avg_word_length": 7.01,
+      "avg_zipf": 3.97,
+      "first_week_words": [
+        "muscle",
+        "recollect",
+        "heroic",
+        "wisely",
+        "universe",
+        "gallery",
+        "wireless",
+        "destiny",
+        "crawl",
+        "amendment",
+        "jar",
+        "parental",
+        "mare",
+        "sack",
+        "starve",
+        "boot",
+        "dearly",
+        "handful",
+        "clan",
+        "earl",
+        "stark",
+        "unnatural",
+        "prompt",
+        "mirth",
+        "email"
+      ],
+      "first_week_pos": {
+        "noun": 14,
+        "verb": 4,
+        "adj": 5,
+        "adv": 2
+      },
+      "first_week_pos_count": 4,
+      "source_preset": "cet4_core",
+      "source_trace": {
+        "from_primary_core": 0,
+        "from_junior_core": 0,
+        "from_senior_core": 0,
+        "from_senior_elective": 0,
+        "from_cet4_core": 900,
+        "from_cet6_core": 0
+      },
+      "curriculum_range": "大学英语四级备考（4,100 内容词≈4,355 总词目；常见 4,000–4,500 区间内）",
+      "position_label": "四级备考（区间内，≈4,355 总词目）",
+      "school_grades_default": "大学阶段/高中后",
+      "school_grades_third_grade_start": "大学阶段/高中后",
+      "attainment_position": {
+        "standard_reference": "2016 大纲四级词目约 4,147；常见备考约 4,000–4,500",
+        "extension_reference": "含派生词拓展口径约 6,000+",
+        "project_content_words": 4100,
+        "project_total_equivalent_words": 4355,
+        "position": "常见 4,000–4,500 区间内（约 4,355）",
+        "label": "四级备考（区间内）"
+      }
+    },
+    {
+      "stage": "cet6",
+      "name_zh": "大学六级（CET-6）",
+      "total_words": 1500,
+      "core_words": 750,
+      "advanced_words": 750,
+      "foundation_words": 750,
+      "elevation_words": 750,
+      "track_labels": {
+        "core": {
+          "name_zh": "基础段",
+          "short_name": "基础",
+          "package_zh": "基础课程包",
+          "role": "第一轮：建立本学段高频基础与认读"
+        },
+        "advanced": {
+          "name_zh": "提升段",
+          "short_name": "提升",
+          "package_zh": "提升课程包",
+          "role": "第二轮：完成学段累计目标与阅读输出"
+        }
+      },
+      "week_words": 30,
+      "weeks": 50,
+      "school_weeks_reference": 50,
+      "sync_week_words": 30.0,
+      "pace_note": "课程周为每周 5 个学习日的加速自学周；按学校约 50 个教学周折算，约每周 30.0 词。",
+      "daily_words_avg": 6.0,
+      "daily_minutes": 30,
+      "cumulative_words": 5600,
+      "cumulative_words_if_core_only": 3024,
+      "core_only_gap_vs_target": 2576,
+      "function_words_cumulative": 258,
+      "total_equivalent_words": 5858,
+      "total_equivalent_words_if_core_only": 3282,
+      "mastery_adjusted_target": {
+        "retention_assumption": 0.85,
+        "stable_content_words_target": 4760,
+        "stable_total_equivalent_words_target": 4979
+      },
+      "phrases_in_stage": 54,
+      "phrase_cards_in_stage": 45,
+      "unique_phrases_in_stage": 54,
+      "completion_rule": "stage_target_requires_core_plus_advanced",
+      "milestones": [
+        {
+          "label": "CET-6 高分/冲刺出口（5,600 内容词 / ≈5,858 总词目）",
+          "cumulative_words": 5600,
+          "cumulative_total_equivalent_words": 5858,
+          "stage_week": 50,
+          "kind": "exit",
+          "note": "常见备考约 5,500–6,000，项目线≈5,858，位于区间上半；适合高分/冲刺定位，若只求达标可把新词量降至约 1,100–1,300。"
+        }
+      ],
+      "bands": {
+        "G3": 24,
+        "G4": 422,
+        "G5": 345,
+        "G6": 330,
+        "G7": 379
+      },
+      "pos": {
+        "adj": 305,
+        "adv": 95,
+        "noun": 877,
+        "verb": 223
+      },
+      "pos_pct": {
+        "noun": 58.5,
+        "verb": 14.9,
+        "adj": 20.3,
+        "adv": 6.3
+      },
+      "avg_word_length": 7.6,
+      "avg_zipf": 3.72,
+      "first_week_words": [
+        "resident",
+        "collapse",
+        "reliable",
+        "simultaneously",
+        "impact",
+        "resource",
+        "flexible",
+        "perspective",
+        "regulate",
+        "globalization",
+        "hypothesis",
+        "potential",
+        "bias",
+        "constraint",
+        "ensure",
+        "finance",
+        "crucial",
+        "ratio",
+        "sweetly",
+        "monitor",
+        "regime",
+        "incentive",
+        "diminish",
+        "dimension",
+        "priority",
+        "recession",
+        "diverse",
+        "scenario",
+        "reject",
+        "northwest"
+      ],
+      "first_week_pos": {
+        "noun": 17,
+        "verb": 5,
+        "adj": 6,
+        "adv": 2
+      },
+      "first_week_pos_count": 4,
+      "source_preset": "cet6_core",
+      "source_trace": {
+        "from_primary_core": 0,
+        "from_junior_core": 0,
+        "from_senior_core": 0,
+        "from_senior_elective": 0,
+        "from_cet4_core": 63,
+        "from_cet6_core": 1437
+      },
+      "curriculum_range": "大学英语六级备考（5,600 内容词≈5,858 总词目；常见 5,500–6,000 区间上半，作高分/冲刺）",
+      "position_label": "六级高分/冲刺（≈5,858 总词目，区间上半）",
+      "school_grades_default": "大学阶段/四级后",
+      "school_grades_third_grade_start": "大学阶段/四级后",
+      "attainment_position": {
+        "standard_reference": "2016 大纲总词目 5,418；常见备考 5,500–6,000",
+        "extension_reference": "含派生词拓展口径约 7,969",
+        "project_content_words": 5600,
+        "project_total_equivalent_words": 5858,
+        "position": "常见 5,500–6,000 区间上半（约 5,858）",
+        "label": "六级高分 / 冲刺"
+      }
+    }
+  ],
+  "cumulative": [
+    {
+      "stage": "primary_low",
+      "cumulative_words": 150,
+      "cumulative_words_if_core_only": 100,
+      "function_words_cumulative": 170,
+      "cumulative_total_equivalent_words": 320,
+      "ratio_pct": 2.7
+    },
+    {
+      "stage": "primary_mid",
+      "cumulative_words": 390,
+      "cumulative_words_if_core_only": 244,
+      "function_words_cumulative": 170,
+      "cumulative_total_equivalent_words": 560,
+      "ratio_pct": 7.0
+    },
+    {
+      "stage": "primary_high",
+      "cumulative_words": 640,
+      "cumulative_words_if_core_only": 394,
+      "function_words_cumulative": 170,
+      "cumulative_total_equivalent_words": 810,
+      "ratio_pct": 11.4
+    },
+    {
+      "stage": "bridge",
+      "cumulative_words": 780,
+      "cumulative_words_if_core_only": 474,
+      "function_words_cumulative": 239,
+      "cumulative_total_equivalent_words": 1019,
+      "ratio_pct": 13.9
+    },
+    {
+      "stage": "junior",
+      "cumulative_words": 1800,
+      "cumulative_words_if_core_only": 1074,
+      "function_words_cumulative": 254,
+      "cumulative_total_equivalent_words": 2054,
+      "ratio_pct": 32.1
+    },
+    {
+      "stage": "senior",
+      "cumulative_words": 3200,
+      "cumulative_words_if_core_only": 1774,
+      "function_words_cumulative": 255,
+      "cumulative_total_equivalent_words": 3455,
+      "ratio_pct": 57.1
+    },
+    {
+      "stage": "cet4",
+      "cumulative_words": 4100,
+      "cumulative_words_if_core_only": 2274,
+      "function_words_cumulative": 255,
+      "cumulative_total_equivalent_words": 4355,
+      "ratio_pct": 73.2
+    },
+    {
+      "stage": "cet6",
+      "cumulative_words": 5600,
+      "cumulative_words_if_core_only": 3024,
+      "function_words_cumulative": 258,
+      "cumulative_total_equivalent_words": 5858,
+      "ratio_pct": 100.0
+    }
+  ],
+  "counting_layers": {
+    "content_words": "可入课内容词：课程选词池，用于每周新词与累计进度；本项目 5,600。",
+    "total_equivalent_words": "等效总词目：内容词 + 功能词/封闭类基础词（含 a/I 等单字母词）；本项目 5,858。",
+    "stable_mastery_words": "稳定掌握词：按四维掌握度与间隔复习折算；不是累计覆盖，也不是标准化测词。",
+    "phrases": "短语与搭配单独计数，不并入内容词或等效总词目。"
+  },
+  "track_labels": {
+    "core": {
+      "name_zh": "基础段",
+      "short_name": "基础",
+      "package_zh": "基础课程包",
+      "role": "第一轮：建立本学段高频基础与认读"
+    },
+    "advanced": {
+      "name_zh": "提升段",
+      "short_name": "提升",
+      "package_zh": "提升课程包",
+      "role": "第二轮：完成学段累计目标与阅读输出"
+    }
+  },
+  "completion_note": "学段达标 = 基础段 + 提升段；只完成基础段不等于达到该学段累计目标。",
+  "counting_note": "本项目词量有三层口径：①可入课内容词（5,600，项目选词池）；②等效总词目（内容词 + 功能词/封闭类基础词，小学≈810、初中≈2,054、高中≈3,455、CET-4≈4,355、CET-6≈5,858）；③稳定掌握词（按掌握度与间隔复习折算，不等于累计覆盖）。功能词、数词、专名、缩写、屈折形式与高敏感词不占新词配额，但功能词/封闭类基础词是总词目的一部分；功能词由每周句型与词境读本承担，并在词量面板单列。",
+  "preset_accounting": [
+    {
+      "preset": "primary_basic",
+      "preset_total_words": 500,
+      "eligible_content_words": 356,
+      "function_and_closed_words": 137,
+      "other_filtered_words": 7,
+      "filtered_out_words": 144,
+      "total_equivalent_words": 493,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "primary_core",
+      "preset_total_words": 800,
+      "eligible_content_words": 608,
+      "function_and_closed_words": 170,
+      "other_filtered_words": 22,
+      "filtered_out_words": 192,
+      "total_equivalent_words": 778,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "junior_basic",
+      "preset_total_words": 1600,
+      "eligible_content_words": 1336,
+      "function_and_closed_words": 237,
+      "other_filtered_words": 27,
+      "filtered_out_words": 264,
+      "total_equivalent_words": 1573,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "junior_core",
+      "preset_total_words": 1800,
+      "eligible_content_words": 1534,
+      "function_and_closed_words": 239,
+      "other_filtered_words": 27,
+      "filtered_out_words": 266,
+      "total_equivalent_words": 1773,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "senior_compulsory",
+      "preset_total_words": 2100,
+      "eligible_content_words": 1801,
+      "function_and_closed_words": 244,
+      "other_filtered_words": 55,
+      "filtered_out_words": 299,
+      "total_equivalent_words": 2045,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "senior_basic",
+      "preset_total_words": 3000,
+      "eligible_content_words": 2676,
+      "function_and_closed_words": 254,
+      "other_filtered_words": 70,
+      "filtered_out_words": 324,
+      "total_equivalent_words": 2930,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "senior_selective",
+      "preset_total_words": 3100,
+      "eligible_content_words": 2775,
+      "function_and_closed_words": 254,
+      "other_filtered_words": 71,
+      "filtered_out_words": 325,
+      "total_equivalent_words": 3029,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "senior_core",
+      "preset_total_words": 3500,
+      "eligible_content_words": 3172,
+      "function_and_closed_words": 254,
+      "other_filtered_words": 74,
+      "filtered_out_words": 328,
+      "total_equivalent_words": 3426,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "senior_elective",
+      "preset_total_words": 4200,
+      "eligible_content_words": 3865,
+      "function_and_closed_words": 255,
+      "other_filtered_words": 80,
+      "filtered_out_words": 335,
+      "total_equivalent_words": 4120,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "cet4_core",
+      "preset_total_words": 4500,
+      "eligible_content_words": 4163,
+      "function_and_closed_words": 255,
+      "other_filtered_words": 82,
+      "filtered_out_words": 337,
+      "total_equivalent_words": 4418,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    },
+    {
+      "preset": "cet6_core",
+      "preset_total_words": 6000,
+      "eligible_content_words": 5651,
+      "function_and_closed_words": 258,
+      "other_filtered_words": 91,
+      "filtered_out_words": 349,
+      "total_equivalent_words": 5909,
+      "note": "preset_total_words 含功能词/数词/专名/屈折/高敏感词；eligible_content_words 是课程选词池；total_equivalent_words = 可入课内容词 + 功能词/封闭类基础词（含单字母词），用于与总词目量级对照，不含专名、屈折形与高敏感词。"
+    }
+  ],
+  "optional_branches": [
+    {
+      "code": "senior_elective_optional",
+      "name_zh": "高中选修提高（可选分支）",
+      "after_stage": "senior",
+      "base_cumulative_words": 3200,
+      "additional_words": 665,
+      "target_cumulative_words": 3865,
+      "approx_benchmark_total_words": 4200,
+      "week_words": 25,
+      "weeks": 27,
+      "source_preset": "senior_elective",
+      "note": "从 senior_elective 剩余可入课内容词中取 665 词，约 27 周（每周 25 词）；对应高中课标选修提高类约 4,000–4,200 词的量级。该分支与 CET-4 并行，不插入八学段线性主路径，也不作为 CET-4 前置。",
+      "synthetic": true,
+      "human_review": false
+    }
+  ],
+  "pace_policy": {
+    "weeks_are_course_weeks": true,
+    "weekly_days": 5,
+    "note": "应用内 267 周按每周 5 个学习日设计，是加速自学周；不是学校学年周。v1.92 默认推荐学校同步节奏，加速周用于复习/冲刺可选模式。",
+    "school_weeks_reference": {
+      "primary_low": 72,
+      "primary_mid": 72,
+      "primary_high": 72,
+      "bridge": 18,
+      "junior": 108,
+      "senior": 108,
+      "cet4": 36,
+      "cet6": 50
+    },
+    "sync_week_words": {
+      "primary_low": 2.1,
+      "primary_mid": 3.3,
+      "primary_high": 3.5,
+      "bridge": 7.8,
+      "junior": 9.4,
+      "senior": 13.0,
+      "cet4": 25.0,
+      "cet6": 30.0
+    },
+    "school_systems": {
+      "6-3": {
+        "name_zh": "六三制（小学 6 年 + 初中 3 年）",
+        "school_weeks": {
+          "primary_low": 72,
+          "primary_mid": 72,
+          "primary_high": 72,
+          "bridge": 18,
+          "junior": 108,
+          "senior": 108,
+          "cet4": 36,
+          "cet6": 50
+        },
+        "sync_week_words": {
+          "primary_low": 2.1,
+          "primary_mid": 3.3,
+          "primary_high": 3.5,
+          "bridge": 7.8,
+          "junior": 9.4,
+          "senior": 13.0,
+          "cet4": 25.0,
+          "cet6": 30.0
+        },
+        "note": "默认参考口径；每学年按约 36 个教学周折算，小学每段约 72 周、初中约 108 周、高中约 108 周。"
+      },
+      "5-4": {
+        "name_zh": "五四制（小学 5 年 + 初中 4 年）",
+        "school_weeks": {
+          "primary_low": 60,
+          "primary_mid": 60,
+          "primary_high": 60,
+          "bridge": 18,
+          "junior": 144,
+          "senior": 108,
+          "cet4": 36,
+          "cet6": 50
+        },
+        "sync_week_words": {
+          "primary_low": 2.5,
+          "primary_mid": 4.0,
+          "primary_high": 4.2,
+          "bridge": 7.8,
+          "junior": 7.1,
+          "senior": 13.0,
+          "cet4": 25.0,
+          "cet6": 30.0
+        },
+        "note": "小学共约 180 个教学周（每段约 60 周），初中共约 144 周；课程词量不变，学校同步周折算更紧，建议优先使用学校同步模式而非加速模式。"
+      }
+    },
+    "weekly_load_policy": {
+      "default_mode": "school_sync",
+      "default_note": "默认推荐学校同步节奏（小学每周约 2–4 个新词，初中约 9 个，高中约 13 个）；267 周每周 10–30 词为加速自学/复习冲刺模式，不是默认作业负担。",
+      "early_primary_note": "小学低/中年级若使用加速模式，建议把每日 10–12 分钟提高到 15–20 分钟，或把每周新词降到 6–8 个；低龄学生优先听读、认读与短句输出，不要求全部拼写。",
+      "cet6_note": "CET-6 每周 30 词 / 30 分钟偏重，可改为每周 20–25 词、约 60–75 周完成，或把 1,500 词拆为 1,100–1,300 词的达标包 + 200–400 词冲刺包。"
+    }
+  },
+  "school_systems": {
+    "6-3": {
+      "name_zh": "六三制（小学 6 年 + 初中 3 年）",
+      "school_weeks": {
+        "primary_low": 72,
+        "primary_mid": 72,
+        "primary_high": 72,
+        "bridge": 18,
+        "junior": 108,
+        "senior": 108,
+        "cet4": 36,
+        "cet6": 50
+      },
+      "note": "默认参考口径；每学年按约 36 个教学周折算，小学每段约 72 周、初中约 108 周、高中约 108 周。"
+    },
+    "5-4": {
+      "name_zh": "五四制（小学 5 年 + 初中 4 年）",
+      "school_weeks": {
+        "primary_low": 60,
+        "primary_mid": 60,
+        "primary_high": 60,
+        "bridge": 18,
+        "junior": 144,
+        "senior": 108,
+        "cet4": 36,
+        "cet6": 50
+      },
+      "note": "小学共约 180 个教学周（每段约 60 周），初中共约 144 周；课程词量不变，学校同步周折算更紧，建议优先使用学校同步模式而非加速模式。"
+    }
+  },
+  "grade_pathways": [
+    {
+      "code": "six_three_first_grade",
+      "name_zh": "六三制 · 一年级起点",
+      "system": "6-3",
+      "start_stage": "primary_low",
+      "sequence": [
+        "primary_low",
+        "primary_mid",
+        "primary_high",
+        "bridge",
+        "junior",
+        "senior",
+        "cet4",
+        "cet6"
+      ],
+      "school_stage_map": {
+        "primary_low": "1–2 年级",
+        "primary_mid": "3–4 年级",
+        "primary_high": "5–6 年级",
+        "bridge": "初一前暑期/初一先修",
+        "junior": "7–9 年级",
+        "senior": "10–12 年级"
+      },
+      "primary_exit_content_words": 640,
+      "primary_exit_total_equivalent_words": 810,
+      "note": "小学出口 640 内容词≈810 总词目，已到义教二级满配参考上限；适合一年级起点或较强小学英语环境，不宜把 640 直接说成 600–800 的中段。"
+    },
+    {
+      "code": "six_three_third_grade",
+      "name_zh": "六三制 · 三年级起点",
+      "system": "6-3",
+      "start_stage": "primary_mid",
+      "sequence": [
+        "primary_mid",
+        "primary_high",
+        "bridge",
+        "junior",
+        "senior",
+        "cet4",
+        "cet6"
+      ],
+      "school_stage_map": {
+        "primary_mid": "3–4 年级",
+        "primary_high": "5–6 年级",
+        "bridge": "初一前暑期/初一先修",
+        "junior": "7–9 年级",
+        "senior": "10–12 年级"
+      },
+      "primary_exit_content_words": 490,
+      "primary_exit_total_equivalent_words": 660,
+      "note": "三年级起点直接从 primary_mid 入，小学出口约 490 内容词≈660 总词目，位于义教二级区间中段；若希望达到满配上限，可先修 primary_low 150 词补漏包。"
+    },
+    {
+      "code": "five_four_first_grade",
+      "name_zh": "五四制 · 一年级起点",
+      "system": "5-4",
+      "start_stage": "primary_low",
+      "sequence": [
+        "primary_low",
+        "primary_mid",
+        "primary_high",
+        "bridge",
+        "junior",
+        "senior",
+        "cet4",
+        "cet6"
+      ],
+      "school_stage_map": {
+        "primary_low": "1–2 年级",
+        "primary_mid": "3 年级",
+        "primary_high": "4–5 年级",
+        "bridge": "初一前暑期/初一先修",
+        "junior": "6–9 年级",
+        "senior": "10–12 年级"
+      },
+      "primary_exit_content_words": 640,
+      "primary_exit_total_equivalent_words": 810,
+      "note": "小学 5 年学校周更紧（每段约 60 周），建议采用学校同步节奏；小学出口量级与六三制相同。"
+    },
+    {
+      "code": "five_four_third_grade",
+      "name_zh": "五四制 · 三年级起点",
+      "system": "5-4",
+      "start_stage": "primary_mid",
+      "sequence": [
+        "primary_mid",
+        "primary_high",
+        "bridge",
+        "junior",
+        "senior",
+        "cet4",
+        "cet6"
+      ],
+      "school_stage_map": {
+        "primary_mid": "3 年级",
+        "primary_high": "4–5 年级",
+        "bridge": "初一前暑期/初一先修",
+        "junior": "6–9 年级",
+        "senior": "10–12 年级"
+      },
+      "primary_exit_content_words": 490,
+      "primary_exit_total_equivalent_words": 660,
+      "note": "五四制三年级起点可用 primary_low 作暑期补漏，再用 primary_mid + primary_high 完成小学出口；毕业出口约 490 内容词≈660 总词目。"
+    }
+  ],
+  "attainment_positions": {
+    "primary_high": {
+      "standard_reference": "义教二级 505 词 + 100–300 拓展，约 605–805 总词目",
+      "extension_reference": "义教二级满配约 805 总词目",
+      "project_content_words": 640,
+      "project_total_equivalent_words": 810,
+      "position": "满配上限（约 +5 总词目，+0.6%）",
+      "label": "小学二级满配参考"
+    },
+    "junior": {
+      "standard_reference": "义教三级约 1,600 总词目（可拓展至 1,700–1,900）",
+      "extension_reference": "义教三级+ 约 1,800 + 200 拓展 ≈ 2,000 总词目",
+      "project_content_words": 1800,
+      "project_total_equivalent_words": 2054,
+      "position": "三级+满配略超（约 +54 总词目，+2.7%）",
+      "label": "三级+满配 / 中考拔高"
+    },
+    "senior": {
+      "standard_reference": "高中选择性必修 3,000–3,200 总词目",
+      "extension_reference": "高中选修提高 4,000–4,200 总词目",
+      "project_content_words": 3200,
+      "project_total_equivalent_words": 3455,
+      "position": "高于选择性必修上限约 8%，低于选修提高",
+      "label": "选择性必修+拔高 / 四级衔接"
+    },
+    "cet4": {
+      "standard_reference": "2016 大纲四级词目约 4,147；常见备考约 4,000–4,500",
+      "extension_reference": "含派生词拓展口径约 6,000+",
+      "project_content_words": 4100,
+      "project_total_equivalent_words": 4355,
+      "position": "常见 4,000–4,500 区间内（约 4,355）",
+      "label": "四级备考（区间内）"
+    },
+    "cet6": {
+      "standard_reference": "2016 大纲总词目 5,418；常见备考 5,500–6,000",
+      "extension_reference": "含派生词拓展口径约 7,969",
+      "project_content_words": 5600,
+      "project_total_equivalent_words": 5858,
+      "position": "常见 5,500–6,000 区间上半（约 5,858）",
+      "label": "六级高分 / 冲刺"
+    }
+  },
+  "mastery_policy": {
+    "coverage_layer": "累计覆盖 = 课程接触到的内容词/等效总词目，不等于稳定掌握。",
+    "stable_layer": "稳定掌握 = 四维掌握度达到至少 3 级（认读/听辨/拼写/运用），按本机规则统计。",
+    "mastered_layer": "掌握 = 四维均达 4 级并满足跨日期成功条件；仍不是标准化测评。",
+    "retention_assumption": 0.85,
+    "formula": "稳定掌握目标 = 学段累计内容词 × 0.85（四舍五入）；等效总词目目标 = 学段累计等效总词目 × 0.85。",
+    "note": "0.85 是项目规划假设，用于提醒“学过≠掌握”，不是遗忘曲线常模或测评常模；目标可按班级/个人调整。"
+  },
+  "pos_balance_policy": {
+    "primary_low": {
+      "target_verb_pct": [
+        16,
+        24
+      ],
+      "target_adj_pct": [
+        22,
+        30
+      ],
+      "target_noun_pct": [
+        50,
+        62
+      ],
+      "note": "低龄阶段需要动词+名词+形容词可组合造句；v1.92 将基础/提升两段交错混合，避免某一段全是名词。"
+    },
+    "other_stages": {
+      "target_verb_pct": [
+        14,
+        25
+      ],
+      "target_adj_pct": [
+        15,
+        24
+      ],
+      "target_noun_pct": [
+        50,
+        62
+      ],
+      "note": "各课程包与每周词表尽量混合词性，避免块状编排。"
+    },
+    "actual_note": "v1.92 只重排顺序与小学低年级配额，不改变 5,600 词总量与各学段总词量。"
+  },
+  "ordering_policy": {
+    "method": "同词集内按词性均匀交错；非 CET-6 学段按 CGF 带适配 + 自有词频 + 词性/后缀实用度启发式排序，CET-6 保留预设顺序仅做词性交错。",
+    "first_week_preview": {
+      "primary_low": [
+        "day",
+        "do",
+        "good",
+        "boy",
+        "child",
+        "home",
+        "like",
+        "old",
+        "house",
+        "night"
+      ],
+      "primary_mid": [
+        "place",
+        "work",
+        "right",
+        "side",
+        "set",
+        "world",
+        "far",
+        "keep",
+        "name",
+        "woman",
+        "fire",
+        "air"
+      ],
+      "primary_high": [
+        "time",
+        "let",
+        "great",
+        "away",
+        "man",
+        "way",
+        "life",
+        "thing",
+        "miss",
+        "half"
+      ],
+      "bridge": [
+        "money",
+        "lay",
+        "used",
+        "really",
+        "story",
+        "word",
+        "care",
+        "high",
+        "king",
+        "believe"
+      ],
+      "junior": [
+        "illustration",
+        "position",
+        "natural",
+        "suddenly",
+        "attention",
+        "direction",
+        "charge",
+        "wonderful",
+        "education",
+        "beginning",
+        "army",
+        "surprise",
+        "fresh",
+        "reading",
+        "strength",
+        "therefore",
+        "plan",
+        "desire",
+        "instant",
+        "class"
+      ],
+      "senior": [
+        "punishment",
+        "unfortunate",
+        "mysterious",
+        "constantly",
+        "suggestion",
+        "understanding",
+        "astonishment",
+        "successful",
+        "rid",
+        "conclusion",
+        "instruction",
+        "connection",
+        "delightful",
+        "consideration",
+        "absolutely",
+        "capture",
+        "admiration",
+        "examination",
+        "statement",
+        "remarkable",
+        "employment",
+        "rob",
+        "expedition",
+        "description",
+        "doubtless"
+      ],
+      "cet4": [
+        "muscle",
+        "recollect",
+        "heroic",
+        "wisely",
+        "universe",
+        "gallery",
+        "wireless",
+        "destiny",
+        "crawl",
+        "amendment",
+        "jar",
+        "parental",
+        "mare",
+        "sack",
+        "starve",
+        "boot",
+        "dearly",
+        "handful",
+        "clan",
+        "earl",
+        "stark",
+        "unnatural",
+        "prompt",
+        "mirth",
+        "email"
+      ],
+      "cet6": [
+        "resident",
+        "collapse",
+        "reliable",
+        "simultaneously",
+        "impact",
+        "resource",
+        "flexible",
+        "perspective",
+        "regulate",
+        "globalization",
+        "hypothesis",
+        "potential",
+        "bias",
+        "constraint",
+        "ensure",
+        "finance",
+        "crucial",
+        "ratio",
+        "sweetly",
+        "monitor",
+        "regime",
+        "incentive",
+        "diminish",
+        "dimension",
+        "priority",
+        "recession",
+        "diverse",
+        "scenario",
+        "reject",
+        "northwest"
+      ]
+    },
+    "first_week_pos": {
+      "primary_low": {
+        "noun": 6,
+        "verb": 2,
+        "adj": 2
+      },
+      "primary_mid": {
+        "noun": 8,
+        "verb": 2,
+        "adj": 2
+      },
+      "primary_high": {
+        "noun": 6,
+        "verb": 2,
+        "adj": 1,
+        "adv": 1
+      },
+      "bridge": {
+        "noun": 5,
+        "verb": 2,
+        "adj": 2,
+        "adv": 1
+      },
+      "junior": {
+        "noun": 10,
+        "verb": 4,
+        "adj": 4,
+        "adv": 2
+      },
+      "senior": {
+        "noun": 14,
+        "verb": 4,
+        "adj": 5,
+        "adv": 2
+      },
+      "cet4": {
+        "noun": 14,
+        "verb": 4,
+        "adj": 5,
+        "adv": 2
+      },
+      "cet6": {
+        "noun": 17,
+        "verb": 5,
+        "adj": 6,
+        "adv": 2
+      }
+    },
+    "note": "排序是课程可读性与迁移优先级的工程启发式，不是官方考试优先级或心理测量排序。"
+  },
+  "function_word_inventory": {
+    "total_unique_words": 258,
+    "by_stage_cumulative": {
+      "primary_low": 170,
+      "primary_mid": 170,
+      "primary_high": 170,
+      "bridge": 239,
+      "junior": 254,
+      "senior": 255,
+      "cet4": 255,
+      "cet6": 258
+    },
+    "sample_words": [
+      "a",
+      "about",
+      "above",
+      "according",
+      "across",
+      "after",
+      "again",
+      "against",
+      "ah",
+      "all",
+      "along",
+      "alongside",
+      "also",
+      "although",
+      "always",
+      "am",
+      "amid",
+      "among",
+      "amongst",
+      "an",
+      "and",
+      "another",
+      "any",
+      "anybody",
+      "anyone",
+      "anything",
+      "are",
+      "around",
+      "as",
+      "at",
+      "back",
+      "be",
+      "because",
+      "been",
+      "before",
+      "behind",
+      "being",
+      "below",
+      "beneath",
+      "besides",
+      "between",
+      "beyond",
+      "both",
+      "but",
+      "by",
+      "bye",
+      "can",
+      "cannot",
+      "could",
+      "despite",
+      "did",
+      "does",
+      "down",
+      "during",
+      "each",
+      "eight",
+      "eighteen",
+      "eighth",
+      "eighty",
+      "either"
+    ],
+    "words": [
+      "a",
+      "about",
+      "above",
+      "according",
+      "across",
+      "after",
+      "again",
+      "against",
+      "ah",
+      "all",
+      "along",
+      "alongside",
+      "also",
+      "although",
+      "always",
+      "am",
+      "amid",
+      "among",
+      "amongst",
+      "an",
+      "and",
+      "another",
+      "any",
+      "anybody",
+      "anyone",
+      "anything",
+      "are",
+      "around",
+      "as",
+      "at",
+      "back",
+      "be",
+      "because",
+      "been",
+      "before",
+      "behind",
+      "being",
+      "below",
+      "beneath",
+      "besides",
+      "between",
+      "beyond",
+      "both",
+      "but",
+      "by",
+      "bye",
+      "can",
+      "cannot",
+      "could",
+      "despite",
+      "did",
+      "does",
+      "down",
+      "during",
+      "each",
+      "eight",
+      "eighteen",
+      "eighth",
+      "eighty",
+      "either",
+      "eleven",
+      "enough",
+      "even",
+      "ever",
+      "every",
+      "everybody",
+      "everyone",
+      "everything",
+      "except",
+      "few",
+      "fifteen",
+      "fifth",
+      "fifty",
+      "first",
+      "five",
+      "for",
+      "forty",
+      "four",
+      "fourteen",
+      "fourth",
+      "from",
+      "goodbye",
+      "had",
+      "has",
+      "have",
+      "he",
+      "hello",
+      "her",
+      "here",
+      "hers",
+      "herself",
+      "hi",
+      "him",
+      "himself",
+      "his",
+      "hooray",
+      "how",
+      "hundred",
+      "i",
+      "if",
+      "in",
+      "including",
+      "inside",
+      "into",
+      "is",
+      "it",
+      "its",
+      "itself",
+      "just",
+      "less",
+      "little",
+      "many",
+      "may",
+      "me",
+      "might",
+      "million",
+      "mine",
+      "more",
+      "most",
+      "much",
+      "must",
+      "my",
+      "myself",
+      "neither",
+      "never",
+      "nine",
+      "nineteen",
+      "ninety",
+      "ninth",
+      "no",
+      "nobody",
+      "none",
+      "nor",
+      "not",
+      "nothing",
+      "now",
+      "of",
+      "off",
+      "often",
+      "oh",
+      "on",
+      "once",
+      "one",
+      "only",
+      "onto",
+      "opposite",
+      "or",
+      "other",
+      "ought",
+      "our",
+      "ours",
+      "ourselves",
+      "out",
+      "outside",
+      "over",
+      "past",
+      "per",
+      "please",
+      "regarding",
+      "round",
+      "second",
+      "seven",
+      "seventeen",
+      "seventh",
+      "seventy",
+      "several",
+      "shall",
+      "she",
+      "should",
+      "since",
+      "six",
+      "sixteen",
+      "sixth",
+      "sixty",
+      "so",
+      "some",
+      "somebody",
+      "someone",
+      "something",
+      "sometimes",
+      "still",
+      "such",
+      "ten",
+      "tenth",
+      "than",
+      "thank",
+      "thanks",
+      "that",
+      "the",
+      "their",
+      "theirs",
+      "them",
+      "themselves",
+      "then",
+      "there",
+      "these",
+      "they",
+      "third",
+      "thirteen",
+      "thirtieth",
+      "thirty",
+      "this",
+      "those",
+      "though",
+      "thousand",
+      "three",
+      "through",
+      "throughout",
+      "till",
+      "to",
+      "too",
+      "toward",
+      "towards",
+      "twelfth",
+      "twelve",
+      "twentieth",
+      "twenty",
+      "two",
+      "under",
+      "underneath",
+      "unless",
+      "unlike",
+      "until",
+      "up",
+      "upon",
+      "us",
+      "usually",
+      "very",
+      "via",
+      "was",
+      "we",
+      "well",
+      "were",
+      "what",
+      "when",
+      "whenever",
+      "where",
+      "whereas",
+      "wherever",
+      "whether",
+      "which",
+      "while",
+      "who",
+      "whom",
+      "whose",
+      "why",
+      "will",
+      "with",
+      "within",
+      "without",
+      "would",
+      "wow",
+      "yes",
+      "yet",
+      "you",
+      "your",
+      "yours",
+      "yourself"
+    ],
+    "note": "功能词/封闭类基础词（含数词与单字母词）不占每周新词配额，由句型与词境读本承担；计入等效总词目但不计入 5,600 内容词。"
+  },
+  "phrase_inventory": {
+    "total_phrase_entries": 1031,
+    "unique_phrases": 1031,
+    "by_stage": {
+      "primary_low": {
+        "entries": 132,
+        "unique_in_stage": 132,
+        "cards_with_phrases": 74
+      },
+      "primary_mid": {
+        "entries": 154,
+        "unique_in_stage": 154,
+        "cards_with_phrases": 82
+      },
+      "primary_high": {
+        "entries": 100,
+        "unique_in_stage": 100,
+        "cards_with_phrases": 53
+      },
+      "bridge": {
+        "entries": 64,
+        "unique_in_stage": 64,
+        "cards_with_phrases": 40
+      },
+      "junior": {
+        "entries": 325,
+        "unique_in_stage": 325,
+        "cards_with_phrases": 226
+      },
+      "senior": {
+        "entries": 146,
+        "unique_in_stage": 146,
+        "cards_with_phrases": 111
+      },
+      "cet4": {
+        "entries": 56,
+        "unique_in_stage": 56,
+        "cards_with_phrases": 49
+      },
+      "cet6": {
+        "entries": 54,
+        "unique_in_stage": 54,
+        "cards_with_phrases": 45
+      }
+    },
+    "note": "短语/搭配来自课程词卡的 phrases 字段；单独统计，不并入内容词或等效总词目。"
+  },
+  "placement_policy": {
+    "title": "54 题起点诊断",
+    "item_count": 54,
+    "items_per_band": 6,
+    "purpose": "给出课程起点建议，不是标准化考试，不是词汇量测量，不排名、不预测成绩。",
+    "not_vocabulary_size_estimate": true,
+    "prerequisite_note": "54 题只抽样各带 6 题，不能验证前置学段的全部词汇。若直接进入高中、CET-4 或 CET-6，请把累计数字视为课程路径目标，而不是已掌握词量；建议先用第 1 周复习前置高频词，或由教师做补漏。",
+    "thresholds_are_expert_cut_scores": true
+  },
+  "official_cet_note": "全国大学英语四、六级考试大纲（2016 年修订版）附有词表，共 5,418 个词目，其中六级词用★标出；本项目未复制、未逐词对照该官方词表，cet4_core / cet6_core 为自有累计预设。4,100 / 5,600 为可入课内容词，折算等效总词目约 4,355 / 5,858；它们只表示对自有预设可入课内容词池的覆盖，不代表官方大纲覆盖率。常见备考资料常按四级约 4,000–4,500、六级约 5,500–6,000（含派生词等）统计，口径不同；另有机构拆解称 2016 词表四级约 4,147 词目、四六级含派生词合计 7,969 词汇，仅作参考。",
+  "benchmarks": [
+    {
+      "key": "primary_2",
+      "label": "义教课标 2022 二级（小学毕业）",
+      "range": [
+        605,
+        805
+      ],
+      "note": "约 505 词 + 100~300 拓展（官方表述约 500+100~300）；项目小学出口 640 内容词≈810 总词目，处于满配上限并约 +5，不能再说“落在 600–800 中间”。"
+    },
+    {
+      "key": "junior_3plus",
+      "label": "义教课标 2022 三级/三级+（初中毕业）",
+      "range": [
+        1600,
+        2000
+      ],
+      "note": "三级约 1,600 + 100~300 拓展，三级+ 约 1,800 + 200 拓展≈2,000；项目初中出口 1,800 内容词≈2,054 总词目，属于三级+满配略超，宜作中考拔高而非全员达标线。"
+    },
+    {
+      "key": "senior_selective",
+      "label": "高中课标 2017 版 2020 修订 选择性必修",
+      "range": [
+        3000,
+        3200
+      ],
+      "note": "必修 2,000~2,100，选择性必修 3,000~3,200，选修提高 4,000~4,200；项目高中出口 3,200 内容词≈3,455 总词目，高于选择性必修上限约 8%，宜标“选择性必修+拔高/四级衔接”。"
+    },
+    {
+      "key": "senior_elective",
+      "label": "高中课标选修提高类（参考）",
+      "range": [
+        4000,
+        4200
+      ],
+      "note": "项目另设高中选修提高可选分支，从 senior_elective 剩余可入课内容词补约 665 词 / 27 周（累计约 3,865 内容词，对应 4,200 预设量级）。"
+    },
+    {
+      "key": "cet4",
+      "label": "大学英语四级 CET-4（常见备考参考）",
+      "range": [
+        4000,
+        4500
+      ],
+      "note": "官方 2016 大纲词表共 5,418 个词目（六级词加星），机构拆解四级词目约 4,147、含派生词约 6,308。项目未使用官方词表；CET-4 累计 4,100 内容词≈4,355 总词目，位于常见 4,000–4,500 区间内。"
+    },
+    {
+      "key": "cet6",
+      "label": "大学英语六级 CET-6（常见备考参考）",
+      "range": [
+        5500,
+        6000
+      ],
+      "note": "官方 2016 大纲总词目 5,418，含派生词口径约 7,969。项目 CET-6 累计 5,600 内容词≈5,858 总词目，位于常见区间上半，宜标“高分/冲刺”；若只求达标可降低约 200–400 新词。"
+    }
+  ],
+  "preset_alignment": {
+    "primary_high_vs_primary_core": {
+      "preset": "primary_core",
+      "preset_words": 800,
+      "preset_eligible_content_words": 608,
+      "prefix_words": 640,
+      "overlap_all": 608,
+      "overlap_all_pct": 95.0,
+      "overlap_eligible": 608,
+      "eligible_coverage_pct": 100.0,
+      "prefix_inside_preset_pct": 95.0
+    },
+    "junior_vs_junior_core": {
+      "preset": "junior_core",
+      "preset_words": 1800,
+      "preset_eligible_content_words": 1534,
+      "prefix_words": 1800,
+      "overlap_all": 1534,
+      "overlap_all_pct": 85.2,
+      "overlap_eligible": 1534,
+      "eligible_coverage_pct": 100.0,
+      "prefix_inside_preset_pct": 85.2
+    },
+    "senior_vs_senior_core": {
+      "preset": "senior_core",
+      "preset_words": 3500,
+      "preset_eligible_content_words": 3172,
+      "prefix_words": 3200,
+      "overlap_all": 3172,
+      "overlap_all_pct": 99.1,
+      "overlap_eligible": 3172,
+      "eligible_coverage_pct": 100.0,
+      "prefix_inside_preset_pct": 99.1
+    },
+    "senior_vs_senior_elective": {
+      "preset": "senior_elective",
+      "preset_words": 4200,
+      "preset_eligible_content_words": 3865,
+      "prefix_words": 3200,
+      "overlap_all": 3200,
+      "overlap_all_pct": 100.0,
+      "overlap_eligible": 3200,
+      "eligible_coverage_pct": 82.8,
+      "prefix_inside_preset_pct": 100.0
+    },
+    "senior_vs_senior_selective": {
+      "preset": "senior_selective",
+      "preset_words": 3100,
+      "preset_eligible_content_words": 2775,
+      "prefix_words": 3200,
+      "overlap_all": 2775,
+      "overlap_all_pct": 86.7,
+      "overlap_eligible": 2775,
+      "eligible_coverage_pct": 100.0,
+      "prefix_inside_preset_pct": 86.7
+    },
+    "senior_vs_cet4_core": {
+      "preset": "cet4_core",
+      "preset_words": 4500,
+      "preset_eligible_content_words": 4163,
+      "prefix_words": 3200,
+      "overlap_all": 3200,
+      "overlap_all_pct": 100.0,
+      "overlap_eligible": 3200,
+      "eligible_coverage_pct": 76.9,
+      "prefix_inside_preset_pct": 100.0
+    },
+    "cet4_vs_cet4_core": {
+      "preset": "cet4_core",
+      "preset_words": 4500,
+      "preset_eligible_content_words": 4163,
+      "prefix_words": 4100,
+      "overlap_all": 4100,
+      "overlap_all_pct": 100.0,
+      "overlap_eligible": 4100,
+      "eligible_coverage_pct": 98.5,
+      "prefix_inside_preset_pct": 100.0
+    },
+    "cet6_vs_cet4_core": {
+      "preset": "cet4_core",
+      "preset_words": 4500,
+      "preset_eligible_content_words": 4163,
+      "prefix_words": 5600,
+      "overlap_all": 4163,
+      "overlap_all_pct": 74.3,
+      "overlap_eligible": 4163,
+      "eligible_coverage_pct": 100.0,
+      "prefix_inside_preset_pct": 74.3
+    },
+    "cet6_vs_cet6_core": {
+      "preset": "cet6_core",
+      "preset_words": 6000,
+      "preset_eligible_content_words": 5651,
+      "prefix_words": 5600,
+      "overlap_all": 5600,
+      "overlap_all_pct": 100.0,
+      "overlap_eligible": 5600,
+      "eligible_coverage_pct": 99.1,
+      "prefix_inside_preset_pct": 100.0
+    }
+  },
+  "excluded_word_checks": {},
+  "eligible_pools": {
+    "primary_core_eligible": 608,
+    "junior_core_eligible": 1534,
+    "senior_core_eligible": 3172,
+    "senior_elective_eligible": 3865,
+    "cet4_core_eligible": 4163,
+    "cet6_core_eligible": 5651
+  },
+  "filter_policy": {
+    "excluded_pos": [
+      "abbr",
+      "art",
+      "aux",
+      "conj",
+      "det",
+      "interj",
+      "modal",
+      "num",
+      "part",
+      "prep",
+      "pron"
+    ],
+    "excluded_entry_types": [
+      "abbreviation",
+      "inflected",
+      "proper_name"
+    ],
+    "excluded_content_flags": [
+      "high",
+      "medium"
+    ],
+    "excluded_closed_class_words": [
+      "again",
+      "also",
+      "always",
+      "as",
+      "back",
+      "bye",
+      "down",
+      "even",
+      "ever",
+      "hello",
+      "here",
+      "hi",
+      "how",
+      "just",
+      "never",
+      "no",
+      "not",
+      "now",
+      "off",
+      "often",
+      "only",
+      "out",
+      "over",
+      "please",
+      "so",
+      "sometimes",
+      "still",
+      "thank",
+      "thanks",
+      "then",
+      "there",
+      "too",
+      "up",
+      "usually",
+      "very",
+      "well",
+      "what",
+      "when",
+      "where",
+      "which",
+      "who",
+      "whom",
+      "whose",
+      "why",
+      "yes"
+    ],
+    "irregular_forms_blocked": 99,
+    "note": "功能词/数词由每周句型与词境读本承担，不占新词配额；专名、缩写、屈折形式与高敏感标记词不进入课程词表。功能词/封闭类基础词计入等效总词目。"
+  },
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "not_official_curriculum": true,
+  "boundary": "小学/初中/高中课标与大学英语四六级常见备考量级仅用于量级对照，不是官方词表覆盖声明；内容词、等效总词目与稳定掌握词是三层不同口径；课程词表全部来自项目自有词库与原创累计预设，仍待真人教师复核与真实学生试点。"
+}

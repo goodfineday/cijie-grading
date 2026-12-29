@@ -29,9 +29,12 @@ v1.83 面向“证据驱动的学习闭环”：新增六学段能力图谱与�
 v1.86 落实“阅读对齐 + 四维掌握 + 学段限时 + 产出反馈”：128 周各生成独立「词境读本」（本周 25 个目标词的原创语境句按 5 个学习日分组），目标词覆盖率 100%、词形还原后已知词覆盖 99.6%，原分级故事保留为拓展故事阅读；每日计划按学段限时并拆分核心/选做任务；新增认读/听辨/拼写/运用四维掌握度、输出词/认读词分层、24 个语法—功能板块与每周句型任务、写作规则反馈、口语四维量表、128 篇读本朗读脚本（音频清单 6,528 行，仍 0 随包音频）。全部仍以 synthetic=true / human_review=false 如实标注，真实学生与真人教师数据仍为 0。
 v1.87 学习闭环 3.1：四维掌握度升级为分维度间隔复习与跨日期成功判定（至少 3 个不同日期成功才升 4 级；稳定/掌握需四维达标），新增支持/标准/挑战三档学习强度；新增 12 篇项目原创连续叙事锚定故事（六学段各 2 篇，AI 辅助原创，synthetic=true / human_review=false），形成词境读本 + 拓展故事 + 连续叙事三层阅读；写作反馈 2.0 增加标点、重复词、句首变化与修订清单（仍不是评分）；音频清单追加 12 篇锚定故事朗读脚本（共 6,540 行）并给出分层生产计划与 QC 清单，随包音频仍为 0；离线应用增加 IndexedDB 镜像存储。真实学生与真人教师数据仍为 0，不宣称提分或绝对零法律风险。
 v1.89 学习应用 5.0：重排六学段课程词量为 150 / 240 / 250 / 140 / 1,020 / 1,400 = 3,200 词 / 181 周，累计 150→390→640→780→1,800→3,200 对齐小学 500–800、初中 1,600–2,000、高中选择性必修 3,000–3,200 的课标量级；每周新词 10 / 12 / 10 / 10 / 20 / 25；课程包与 11 档累计预设统一选词口径，过滤功能词/数词/专名/缩写/屈折形式/高敏感词；181 篇可变词数词境读本、12 篇锚定故事、6,593 行音频清单（0 随包音频）；不改主词库 15,753 词与 CGF-1.4 / GAI-1.2；全部 synthetic=true / human_review=false，真实学生数据 0。
+v1.90 学习应用 6.0：新增大学英语四级（CET-4）与六级（CET-6），八学段共 5,600 内容词 / 267 周（150 / 240 / 250 / 140 / 1,020 / 1,400 / 900 / 1,500），累计 150→390→640→780→1,800→3,200→4,100→5,600；新增 12 道大学起点诊断（共 54 题）、2 篇 CET 锚定故事（共 16 篇）与四六级官方口径边界说明；全部内容仍为原创/AI 辅助原创，synthetic=true / human_review=false，真实学生数据 0。
+v1.91 学习应用 6.1：把「核心/进阶」改称「基础段/提升段」并明确学段达标 = 基础段 + 提升段，披露仅基础段累计 100/244/394/474/1,074/1,774/2,274/3,024；新增高中必修约 2,100 / 选择性必修 3,200 里程碑与 665 词 / 27 周选修提高可选分支；CET-6 补齐 `cet4_core` 剩余 63 词使累计覆盖 100.0%；新增学校同步周参考与五口径换算；54 题诊断定级改称 54 题起点诊断；267 篇词境读本、16 篇锚定故事、11,483 行音频清单（0 随包音频）。
+v1.92 学习应用 6.2：统一“内容词 / 等效总词目 / 稳定掌握”三层口径——5,600 内容词不变，加上 258 个功能词/封闭类基础词后等效总词目累计 320→560→810→1019→2054→3455→4355→5858；明确三线定位（小学≈810 为义教二级满配上限、初中≈2054 为三级+满配略超/中考拔高、高中≈3455 为选择性必修+约8%拔高、CET-4≈4355 区间内、CET-6≈5858 区间上半）；修正里程碑（初中新增 1,360/1,540 内容词≈1,614/1,794 总词目参考点；高中改为第 38/46 周末 2,750/2,950 内容词≈3,005/3,205 总词目作选择性必修上下限参考，删除把 2,100 内容词误标必修的里程碑）；新增六三制/五四制 × 一年级/三年级起点四条学段路径（三年级起点小学出口 490 内容词≈660 总词目）；新增功能词/短语清单与稳定掌握目标（累计内容词×0.85 规划假设）；词性治理（小学低 28 动词/28 形容词/94 名词，小学中 42/43/155，小学高 39/33/168/10 副词；每学段首周词性≥3 种）与每周词性均匀交错、CET-4/6 高价值词优先与 CET-6 保留预设梯度；学习洞察新增 mastery_adjusted 稳定掌握缺口；全部仍 synthetic=true / human_review=false，真实学生数据 0。
 """
 
-__version__ = "1.91.0"
+__version__ = "1.92.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -481,6 +484,51 @@ from .learning_loop_v191 import (  # noqa: E402
     audit_anchor_stories_v191,
     build_placement_test_v191,
     optional_branches_v191,
+)
+
+from .learning_loop_v192 import (  # noqa: E402
+    COURSE_SCHEMA_V192,
+    COURSE_PACK_SCHEMA_V192,
+    PACK_SCHEMA_V192,
+    APP_SCHEMA_V192,
+    STATE_SCHEMA_V192,
+    INSIGHTS_SCHEMA_V192,
+    STORAGE_SCHEMA_V192,
+    PWA_SCHEMA_V192,
+    VOLUME_SCHEMA_V192,
+    STAGE_ORDER_V192,
+    STAGE_SPECS_V192,
+    STAGE_MILESTONES_V192,
+    CUMULATIVE_TARGETS_V192,
+    CUMULATIVE_TOTAL_EQUIVALENT_TARGETS_V192,
+    CURRICULUM_BENCHMARKS_V192,
+    TRACK_LABELS_V192,
+    STAGE_COMPLETION_NOTE_V192,
+    PLACEMENT_POLICY_V192,
+    STORAGE_POLICY_V192,
+    PWA_POLICY_V192,
+    COUNTING_NOTE_V192,
+    SCHOOL_SYSTEM_POLICIES_V192,
+    GRADE_PATHWAYS_V192,
+    ATTAINMENT_POSITION_POLICY_V192,
+    MASTERY_POLICY_V192,
+    POS_BALANCE_POLICY_V192,
+    WEEKLY_LOAD_POLICY_V192,
+    build_learning_pack_v192,
+    learning_pack_v192_public,
+    build_course_packs_v192,
+    build_advanced_packs_v192,
+    build_course_map_v192,
+    preset_words_v192,
+    eligible_preset_words_v192,
+    new_learning_state_v192,
+    normalize_state_v192,
+    record_practice_v192,
+    build_learning_insights_v192,
+    load_anchor_stories_v192,
+    audit_anchor_stories_v192,
+    build_placement_test_v192,
+    optional_branches_v192,
 )
 
 from .review import (
@@ -995,6 +1043,48 @@ __all__ = [
     "audit_anchor_stories_v191",
     "build_placement_test_v191",
     "optional_branches_v191",
+    "COURSE_SCHEMA_V192",
+    "COURSE_PACK_SCHEMA_V192",
+    "PACK_SCHEMA_V192",
+    "APP_SCHEMA_V192",
+    "STATE_SCHEMA_V192",
+    "INSIGHTS_SCHEMA_V192",
+    "STORAGE_SCHEMA_V192",
+    "PWA_SCHEMA_V192",
+    "VOLUME_SCHEMA_V192",
+    "STAGE_ORDER_V192",
+    "STAGE_SPECS_V192",
+    "STAGE_MILESTONES_V192",
+    "CUMULATIVE_TARGETS_V192",
+    "CUMULATIVE_TOTAL_EQUIVALENT_TARGETS_V192",
+    "CURRICULUM_BENCHMARKS_V192",
+    "TRACK_LABELS_V192",
+    "STAGE_COMPLETION_NOTE_V192",
+    "PLACEMENT_POLICY_V192",
+    "STORAGE_POLICY_V192",
+    "PWA_POLICY_V192",
+    "COUNTING_NOTE_V192",
+    "SCHOOL_SYSTEM_POLICIES_V192",
+    "GRADE_PATHWAYS_V192",
+    "ATTAINMENT_POSITION_POLICY_V192",
+    "MASTERY_POLICY_V192",
+    "POS_BALANCE_POLICY_V192",
+    "WEEKLY_LOAD_POLICY_V192",
+    "build_learning_pack_v192",
+    "learning_pack_v192_public",
+    "build_course_packs_v192",
+    "build_advanced_packs_v192",
+    "build_course_map_v192",
+    "preset_words_v192",
+    "eligible_preset_words_v192",
+    "new_learning_state_v192",
+    "normalize_state_v192",
+    "record_practice_v192",
+    "build_learning_insights_v192",
+    "load_anchor_stories_v192",
+    "audit_anchor_stories_v192",
+    "build_placement_test_v192",
+    "optional_branches_v192",
 ]
 
 

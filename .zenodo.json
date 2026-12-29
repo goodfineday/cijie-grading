@@ -1,12 +1,12 @@
 {
   "title": "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法、原创词库与学段学习包",
-  "description": "Version 1.91 keeps the eight-stage learning loop (5,600 words over 267 weeks (accelerated self-study weeks), weekly loads 10/12/10/10/20/25/25/30, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio manifest with 0 bundled audio) and strengthens volume governance: packages renamed Foundation/Elevation with stage attainment = Foundation + Elevation; core-only cumulative volumes disclosed separately; senior-high milestones at about 2,100 and 3,200 words plus a 665-word / 27-week optional elective-extension branch; CET-6 cumulative coverage of eligible cet4_core words fixed to 100.0%; school-week pace conversion added. CET volume ranges are common preparation references, not official syllabus lists (the 2016 syllabus lists 5,418 entries with Band-6 words starred and is not copied); cet4_core/cet6_core are original presets. synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.",
+  "description": "Version 1.92 keeps the eight-stage learning loop (5,600 content words over 267 accelerated self-study weeks, weekly loads 10/12/10/10/20/25/25/30, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio manifest with 0 bundled audio) and unifies three counting layers: content words (5,600), total equivalent words including 258 function/closed-class words (cumulative 320/560/810/1019/2054/3455/4355/5858), and a stable-mastery target (85% of cumulative content words, a planning assumption). Three positioning lines are stated (primary ≈810 full-configuration ceiling, junior ≈2,054 level-3-plus full configuration slightly exceeded, senior ≈3,455 about 8% above the selective-compulsory ceiling, CET-4 ≈4,355 within the common 4,000–4,500 range, CET-6 ≈5,858 in the upper half of 5,500–6,000); milestones are corrected (junior 1,360/1,540 content words ≈1,614/1,794 total equivalent; senior weeks 38/46 at 2,750/2,950 content words ≈3,005/3,205 total equivalent); four grade pathways (6-3 and 5-4 systems × grade-1 and grade-3 starts) are added; POS quotas for primary low/middle/high are balanced and weekly POS interleaving is applied; CET-4/CET-6 high-value-first ordering is added while CET-6 keeps its preset gradient. CET volume ranges are common preparation references, not official syllabus lists (the 2016 syllabus lists 5,418 entries with Band-6 words starred and is not copied); cet4_core/cet6_core are original presets. synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.",
   "creators": [
     {
       "name": "goodfineday"
     }
   ],
-  "version": "1.91.0",
+  "version": "1.92.0",
   "publication_date": "2026-12-29",
   "license": "other-open",
   "access_right": "open",

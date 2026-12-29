@@ -3,9 +3,9 @@
 from __future__ import annotations
 
 try:
-    from doc_consistency_v188 import check as _check
+    from doc_consistency_v192 import check as _check
 except Exception:  # pragma: no cover
-    from scripts.doc_consistency_v188 import check as _check
+    from scripts.doc_consistency_v192 import check as _check
 
 
 def check() -> dict:

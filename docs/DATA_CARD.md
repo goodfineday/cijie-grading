@@ -1,10 +1,12 @@
-# 词阶 CiJie Data Card（v1.91）
+# 词阶 CiJie Data Card（v1.92）
+
+> **v1.92 当前版本（v1.92.0，2026-12-29）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v192.json`、`curriculum_volume_v192.json`、`learning_app_build_v192.json`、`learning_app_audit_v192.json`、`pwa_e2e_v192.json`、`project_health_v192.json`、`doc_consistency_v192.json`、`history_guard_v192.json` 与 `dist/cijie-pwa-v1.92/`；八学段内容词仍为 5,600 个 / 267 个加速自学周，新增等效总词目（累计 320→560→810→1,019→2,054→3,455→4,355→5,858；功能词累计 258 个）、稳定掌握目标（内容词×0.85）、三线定位、学制/起点路径、短语 1,031 条、词性配额与每周词性交错、语境可解码性启发式；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
 
 > **v1.87 历史版本（v1.87.0，2026-12-28）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v187.json` 与 `src/cijie/data/anchor_stories_v187.json`（12 篇原创连续叙事锚定故事，六学段各 2 篇）、四维间隔掌握策略、学习强度策略、6,540 行音频清单与分层生产计划；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
 
 > **v1.88 历史版本（v1.88.0，2026-12-28）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v188.json`、`learning_app_audit_v188.json`、`review_calibration_v188.json`、`pwa_e2e_v188.json` 与 `dist/cijie-pwa-v1.88/`（PWA 离线包）；状态 schema 增加 `rev` 与 `updated_at`，本机可选自动快照（最多 5 份）；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
 
-> **v1.91 当前版本（v1.91.0，2026-12-29）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v191.json`、`curriculum_volume_v191.json`、`learning_app_build_v191.json`、`learning_app_audit_v191.json`、`pwa_e2e_v191.json`、`project_health_v191.json`、`doc_consistency_v191.json`、`history_guard_v191.json` 与 `dist/cijie-pwa-v1.91/`；八学段课程词量仍为 5,600 个可入课内容词 / 267 个加速自学周；新增基础段/提升段口径、仅基础段累计、高中里程碑与 665 词可选分支、学校同步周折算、11 档预设口径换算与四六级官方词表口径；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
+> **v1.91 历史版本（v1.91.0，2026-12-29）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v191.json`、`curriculum_volume_v191.json`、`learning_app_build_v191.json`、`learning_app_audit_v191.json`、`pwa_e2e_v191.json`、`project_health_v191.json`、`doc_consistency_v191.json`、`history_guard_v191.json` 与 `dist/cijie-pwa-v1.91/`；八学段课程词量仍为 5,600 个可入课内容词 / 267 个加速自学周；新增基础段/提升段口径、仅基础段累计、高中里程碑与 665 词可选分支、学校同步周折算、11 档预设口径换算与四六级官方词表口径；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
 
 > **v1.90 历史版本（v1.90.0，2026-12-28）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v190.json`、`curriculum_volume_v190.json`、`learning_app_build_v190.json`、`learning_app_audit_v190.json`、`pwa_e2e_v190.json` 与 `dist/cijie-pwa-v1.90/`；八学段课程词量 5,600 词 / 267 周（新增 CET-4 900 词、CET-6 1,500 词），累计 5,600；不新增或改写冻结主数据；真实学生数据 0、真人教师评分 0、人工复核 0。
 
