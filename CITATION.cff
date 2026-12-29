@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.93.0
+version: 1.94.0
 date-released: "2026-12-29"
 license: other-open
 authors:
@@ -15,4 +15,17 @@ keywords:
   - psychometrics
   - education
 abstract: >- Version 1.93 keeps the eight-stage learning loop (5,600 content words / 5,088 word families over 267 accelerated self-study weeks, weekly loads 10/12/10/10/20/25/25/30) and introduces four explicit counting layers: content headwords (5,600), word families (5,088, with 512 derived headwords merged), headword-equivalent totals including 258 spiralled function/closed-class words (cumulative 195/470/755/910/1985/3415/4335/5858), and family-equivalent totals (cumulative 195/467/747/897/1914/3196/4029/5346), the latter closest to official counts that do not list derived words separately. Course completion is decoupled from attainment: 10 dynamic reference lines compute the first-reached week in both bases (e.g. CET-4 4,147 at CET-4 week 29; CET-6 5,418 at CET-6 week 36 in headword-equivalent, family-equivalent short by 72 at course end). Recognition/production dual targets, function-word spiral quotas (45/35/35/15/55/30/20/23), a 535-phrase required quota, daily load caps and age gates, a theme/register matrix (68.1% of course words general/unlabeled), a pathway planner with known-word credit, and a six-role synthetic teacher panel (synthetic=true / human_review=false) are added. The 54-item placement is a starting-point diagnostic, not a standardized test or vocabulary-size estimate. CET-4/CET-6 ranges are common preparation references only: the 2016 CET syllabus lists 5,418 entries with Band-6 words starred, which this project does not copy. With 267 weekly word-scene readers, 16 original anchor stories and an 11,483-row audio manifest with 0 bundled audio. All content is synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.
-  The 15,753-word main lexicon and the CGF-1.4 / GAI-1.2 grading algorithm remain unchanged; no real student data were collected. Version 1.92 keeps the eight-stage learning loop (5,600 content words over 267 accelerated self-study weeks, weekly loads 10/12/10/10/20/25/25/30) and makes three volume layers explicit: content words (5,600), total equivalent words including 258 function/closed-class words (cumulative 320/560/810/1019/2054/3455/4355/5858), and a stable-mastery target (85% of cumulative content words, a planning assumption rather than a norm). Three positioning lines are stated: primary ≈810 at the full-configuration ceiling, junior ≈2,054 slightly above the level-3-plus full configuration, senior ≈3,455 about 8% above the selective-compulsory ceiling, CET-4 ≈4,355 within the common 4,000–4,500 range, and CET-6 ≈5,858 in the upper half of 5,500–6,000. Milestones are corrected (junior 1,360/1,540 content words ≈1,614/1,794 total equivalent; senior weeks 38/46 at 2,750/2,950 content words ≈3,005/3,205 total equivalent as selective-compulsory lower/upper references). Four grade pathways (6-3 and 5-4 systems × grade-1 and grade-3 starts) are added; POS quotas for primary low/middle/high are balanced and weekly POS interleaving is applied; CET-4/CET-6 high-value-first ordering is added while CET-6 keeps its preset gradient. The 54-item placement is a starting-point diagnostic, not a standardized test or vocabulary-size estimate. CET-4/CET-6 ranges are common preparation references only: the 2016 CET syllabus lists 5,418 entries with Band-6 words starred, which this project does not copy. With 267 weekly word-scene readers, 16 original anchor stories and an 11,483-row audio manifest with 0 bundled audio. All content is synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.
+abstract: >-
+  Version 1.94 keeps the eight-stage learning loop (5,600 content words / 5,084 word families over 267 accelerated
+  self-study weeks, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio
+  manifest with 0 bundled audio) and adds learning-app 6.4: four counting layers with 258 spiralled function words
+  (headword-equivalent cumulative 205/490/777/935/2005/3425/4343/5858; family-equivalent cumulative
+  205/487/769/922/1933/3204/4036/5342), 10 dynamic reference lines, recognition/production dual targets,
+  grade-band-aligned function-word spiral (55/45/37/18/50/20/18/15), 1,000 required phrases backed by 1,034 card
+  phrases plus 441 self-authored phrase supplements, 23 merged US/UK spelling-variant pairs, within-stage base-before-
+  derivation family ordering (42 fixes, 35 cross-stage preview families documented), theme keyword pre-screening
+  (general/unlabeled share 68.1% -> 60.4%, synthetic), deterministic spaced-review load simulation, junior dual-track
+  exit, optional 40-word grade-3 starter bridge pack, four-layer optional advanced branch accounting, pathway planner
+  and 6-role synthetic teacher panel. CET-4/CET-6 are compared with the 5,418-entry 2016 official outline in scale
+  only; no official word list is copied. All new content is synthetic=true / human_review=false; not an official
+  curriculum and no real-student data. The 15,753-word main lexicon and the CGF-1.4 / GAI-1.2 grading algorithm remain unchanged; real student data 0.

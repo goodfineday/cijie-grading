@@ -1,12 +1,12 @@
 {
   "title": "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法、原创词库与学段学习包",
-  "description": "Version 1.93 keeps the eight-stage learning loop (5,600 content words / 5,088 word families over 267 accelerated self-study weeks, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio manifest with 0 bundled audio) and adds four counting layers: content headwords (5,600), word families (5,088), headword-equivalent totals with 258 spiralled function words (195/470/755/910/1985/3415/4335/5858), and family-equivalent totals (195/467/747/897/1914/3196/4029/5346). Course completion is decoupled from attainment via 10 dynamic reference lines (CET-4 4,147 at week 29; CET-6 5,418 at week 36 headword-equivalent, family-equivalent short by 72); recognition/production dual targets, function-word spiral (45/35/35/15/55/30/20/23), 535 required phrases, daily load caps and age gates, theme matrix (68.1% general/unlabeled), pathway planner and six-role AI-simulated teacher panel are included. CET volume ranges are common preparation references, not official syllabus lists (the 2016 syllabus lists 5,418 entries with Band-6 words starred and is not copied); cet4_core/cet6_core are original presets. synthetic=true / human_review=false / real_student_data=false; not an official curriculum and not a standardized assessment.",
+  "description": "Version 1.94 keeps the eight-stage learning loop (5,600 content words / 5,084 word families over 267 accelerated self-study weeks, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio manifest with 0 bundled audio) and adds learning-app 6.4: four counting layers with 258 spiralled function words (headword-equivalent 205/490/777/935/2005/3425/4343/5858; family-equivalent 205/487/769/922/1933/3204/4036/5342), 10 dynamic reference lines, dual targets, grade-band-aligned function-word spiral, 1,000 required phrases (1,034 card phrases + 441 self-authored supplements), 23 spelling-variant merges, within-stage base-before-derivation ordering (42 fixes; 35 cross-stage preview families), theme keyword pre-screening (68.1% -> 60.4%), spaced-review load simulation, junior dual-track exit, optional 40-word grade-3 starter bridge, four-layer optional advanced branch, pathway planner and 6-role synthetic teacher panel. CET-4/CET-6 scale references 5,418; no official list copied. synthetic=true / human_review=false; not an official curriculum; no real-student data.",
   "creators": [
     {
       "name": "goodfineday"
     }
   ],
-  "version": "1.93.0",
+  "version": "1.94.0",
   "publication_date": "2026-12-29",
   "license": "other-open",
   "access_right": "open",
