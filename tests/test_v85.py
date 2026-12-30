@@ -25,10 +25,10 @@ class TestV185Engine(unittest.TestCase):
         cls.pack = cijie.build_learning_pack_v185()
 
     def test_version_metadata_and_exports(self):
-        self.assertEqual(cijie.__version__, "2.0.0")
+        self.assertEqual(cijie.__version__, "2.1.0")
         self.assertEqual((cijie.__algorithm_version__, cijie.__framework_version__), ("CGF-1.4", "CiJie-2.2"))
-        for rel, needle in (("pyproject.toml", 'version = "2.0.0"'), ("CITATION.cff", "version: 2.0.0"),
-                            (".zenodo.json", '"version": "2.0.0"')):
+        for rel, needle in (("pyproject.toml", 'version = "2.1.0"'), ("CITATION.cff", "version: 2.1.0"),
+                            (".zenodo.json", '"version": "2.1.0"')):
             self.assertIn(needle, (ROOT / rel).read_text(encoding="utf-8"), rel)
         names = ["COURSE_SCHEMA_V185", "COURSE_PACK_SCHEMA_V185", "APP_SCHEMA_V185", "PACK_SCHEMA_V185",
                  "COURSE_MAP_SCHEMA_V185", "READABILITY_SCHEMA_V185", "AI_PANEL_SCHEMA_V185",
@@ -135,7 +135,7 @@ class TestV185Engine(unittest.TestCase):
 
     def test_placement_confidence_and_override(self):
         t = cijie.build_placement_test_v185()
-        self.assertEqual((t["schema"], t["version"], t["item_count"]), ("cijie-placement-v185-1.0", "2.0.0", 42))
+        self.assertEqual((t["schema"], t["version"], t["item_count"]), ("cijie-placement-v185-1.0", "2.1.0", 42))
         items = t["items"]
         self.assertEqual([it["id"] for it in items], [f"P{i:02d}" for i in range(1, 43)])
         for score, stage in ((0, "primary_low"), (12, "primary_mid"), (18, "primary_high"), (24, "bridge"), (30, "junior"), (36, "senior"), (42, "senior")):
@@ -150,7 +150,7 @@ class TestV185Engine(unittest.TestCase):
 
     def test_state_tracks_ratings_and_self_assessment(self):
         st = cijie.new_learning_state_v185("senior", 12, "core")
-        self.assertEqual((st["schema"], st["version"], st["track"], st["week"]), ("cijie-learning-state-v185-1.0", "2.0.0", "core", 12))
+        self.assertEqual((st["schema"], st["version"], st["track"], st["week"]), ("cijie-learning-state-v185-1.0", "2.1.0", "core", 12))
         for k in ("writing", "reading_answers", "speaking", "mistake_stats", "ratings"):
             self.assertIn(k, st)
         # G1 进阶只有 4 周，摘要/计划会把周次夹到 4
@@ -186,7 +186,7 @@ class TestV185Engine(unittest.TestCase):
     def test_daily_plan_11_tasks_and_summaries(self):
         st = cijie.new_learning_state_v185("senior", 1, "core")
         plan = cijie.build_daily_plan_v185(st, "2026-12-28")
-        self.assertEqual((plan["schema"], plan["version"], plan["track"]), ("cijie-daily-plan-v185-1.0", "2.0.0", "core"))
+        self.assertEqual((plan["schema"], plan["version"], plan["track"]), ("cijie-daily-plan-v185-1.0", "2.1.0", "core"))
         self.assertEqual(len(plan["tasks"]), 11)
         self.assertEqual([t["type"] for t in plan["tasks"]],
                          ["review_due", "weak_words", "warmup", "new_words", "dictation", "reading", "language_focus", "output", "reading_questions", "sentence_cloze", "speaking_shadow"])
@@ -197,7 +197,7 @@ class TestV185Engine(unittest.TestCase):
         self.assertEqual(adv["track_name"], "进阶课程包")
         self.assertEqual(len(adv["tasks"]), 11)
         parent = cijie.build_parent_summary_v185(st, "2026-12-28")
-        self.assertEqual((parent["schema"], parent["version"], parent["track"]), ("cijie-parent-summary-v185-1.0", "2.0.0", "core"))
+        self.assertEqual((parent["schema"], parent["version"], parent["track"]), ("cijie-parent-summary-v185-1.0", "2.1.0", "core"))
         self.assertTrue(parent.get("not_standardized_assessment", True))
         # 错误统计进入摘要与家长建议
         st = cijie.record_practice_v185(st, "consequently", False, "dictation", "2026-12-28")
@@ -208,7 +208,7 @@ class TestV185Engine(unittest.TestCase):
             {"student_id": "SYN-V185-A", "state": st},
             {"student_id": "SYN-V185-B", "state": cijie.new_learning_state_v185("primary_mid", 1, "advanced")},
         ], "2026-12-28")
-        self.assertEqual((tea["schema"], tea["version"], tea["student_count"], tea["active_count"]), ("cijie-teacher-class-report-v185-1.0", "2.0.0", 2, 1))
+        self.assertEqual((tea["schema"], tea["version"], tea["student_count"], tea["active_count"]), ("cijie-teacher-class-report-v185-1.0", "2.1.0", 2, 1))
         self.assertTrue(tea["synthetic"] and not tea["human_review"] and not tea["real_student_data"])
         md = cijie.render_teacher_class_report_markdown_v185(tea)
         self.assertIn("v1.85", md)
@@ -216,19 +216,19 @@ class TestV185Engine(unittest.TestCase):
 
     def test_quality_audits(self):
         read = cijie.audit_readability_v185(self.core, self.adv)
-        self.assertEqual((read["schema"], read["version"], read["passages"], read["core_passages"], read["advanced_revisit_rows"]), ("cijie-readability-v185-1.0", "2.0.0", 128, 72, 56))
+        self.assertEqual((read["schema"], read["version"], read["passages"], read["core_passages"], read["advanced_revisit_rows"]), ("cijie-readability-v185-1.0", "2.1.0", 128, 72, 56))
         self.assertAlmostEqual(read["avg_target_word_coverage"], 0.016, places=3)
         self.assertEqual(read["low_target_coverage_rows"], 126)
         self.assertEqual(len(read["rows"]), 128)
         self.assertTrue(read["synthetic"] and not read["human_review"])
         pc = cijie.precheck_course_semantics_v185(self.core, self.adv)
-        self.assertEqual((pc["schema"], pc["version"], pc["cards"], pc["flagged_cards"]), ("cijie-semantic-precheck-v185-1.0", "2.0.0", 3200, 0))
+        self.assertEqual((pc["schema"], pc["version"], pc["cards"], pc["flagged_cards"]), ("cijie-semantic-precheck-v185-1.0", "2.1.0", 3200, 0))
         am = cijie.build_audio_manifest_v185(self.core, self.adv)
-        self.assertEqual((am["schema"], am["version"], am["rows"], am["word_rows"], am["sentence_rows"], am["bundled_audio_files"]), ("cijie-audio-manifest-v185-1.0", "2.0.0", 6400, 3200, 3200, 0))
+        self.assertEqual((am["schema"], am["version"], am["rows"], am["word_rows"], am["sentence_rows"], am["bundled_audio_files"]), ("cijie-audio-manifest-v185-1.0", "2.1.0", 6400, 3200, 3200, 0))
         self.assertEqual(len(am["items"]), 6400)
         self.assertTrue(all(i["bundled"] is False and i["status"] == "pending_own_recording_or_buyout_license" for i in am["items"]))
         panel = cijie.build_ai_panel_review_v185(self.core, self.adv)
-        self.assertEqual((panel["schema"], panel["version"], panel["cards"]), ("cijie-ai-panel-review-v185-1.0", "2.0.0", 3200))
+        self.assertEqual((panel["schema"], panel["version"], panel["cards"]), ("cijie-ai-panel-review-v185-1.0", "2.1.0", 3200))
         self.assertEqual(panel["action_counts"], {"accept_ai_simulated": 3167, "revise_hint": 33})
         self.assertEqual(len(panel["card_rows"]), 3200)
         self.assertEqual(panel["workbench_rows"], 375)
@@ -239,7 +239,7 @@ class TestV185Engine(unittest.TestCase):
 
     def test_learning_pack_contract(self):
         p = self.pack
-        self.assertEqual((p["schema"], p["app_schema"], p["version"], p["kind"]), ("cijie-learning-pack-v185-1.0", "cijie-learning-app-v185-1.0", "2.0.0", "learning_engine_v185"))
+        self.assertEqual((p["schema"], p["app_schema"], p["version"], p["kind"]), ("cijie-learning-pack-v185-1.0", "cijie-learning-app-v185-1.0", "2.1.0", "learning_engine_v185"))
         self.assertEqual(p["course_summary"], {"stage_count": 6, "core_words_per_stage": 300, "core_words_total": 1800,
                                                "advanced_words_total": 1400, "total_course_words": 3200,
                                                "core_weeks_total": 72, "advanced_weeks_total": 56, "total_weeks": 128,
@@ -333,14 +333,14 @@ class TestV185ArtifactsAndDocs(unittest.TestCase):
         # NOTICE 同步当前 dist_data/cijie-1.85.0
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, (ROOT / "src/cijie/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
-        self.assertEqual(nr, (ROOT / "dist_data/cijie-2.0.0/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
+        self.assertEqual(nr, (ROOT / "dist_data/cijie-2.1.0/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        for tok in ("当前发行版：v2.0.0", "dist_data/cijie-2.0.0", "学习端 v1.86 产物", "学习端 v1.85 产物", "学习端 v1.84 产物", "6,528 行", "3,200", "42 题", "synthetic=true / human_review=false", "真实学生数据 0"):
+        for tok in ("当前发行版：v2.1.0", "dist_data/cijie-2.1.0", "学习端 v1.86 产物", "学习端 v1.85 产物", "学习端 v1.84 产物", "6,528 行", "3,200", "42 题", "synthetic=true / human_review=false", "真实学生数据 0"):
             self.assertIn(tok, nt)
-        m = _json("dist_data/cijie-2.0.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "2.0.0")
-        spm = _json("dist_data/cijie-2.0.0/stage_packs/manifest.json")
-        self.assertEqual((spm["version"], spm["totals"]["rows"], spm["totals"]["presets"]), ("2.0.0", 31100, 11))
+        m = _json("dist_data/cijie-2.1.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "2.1.0")
+        spm = _json("dist_data/cijie-2.1.0/stage_packs/manifest.json")
+        self.assertEqual((spm["version"], spm["totals"]["rows"], spm["totals"]["presets"]), ("2.1.0", 31100, 11))
 
 
 if __name__ == "__main__":

@@ -24,10 +24,10 @@ class TestV179PackAndDepth(unittest.TestCase):
         cls.cards = cls.pack["cards"]
 
     def test_version_metadata_and_exports(self):
-        self.assertEqual(cijie.__version__, "2.0.0")
+        self.assertEqual(cijie.__version__, "2.1.0")
         self.assertEqual((cijie.__algorithm_version__, cijie.__framework_version__), ("CGF-1.4", "CiJie-2.2"))
-        for rel, needle in (("pyproject.toml", 'version = "2.0.0"'), ("CITATION.cff", "version: 2.0.0"),
-                            (".zenodo.json", '"version": "2.0.0"')):
+        for rel, needle in (("pyproject.toml", 'version = "2.1.0"'), ("CITATION.cff", "version: 2.1.0"),
+                            (".zenodo.json", '"version": "2.1.0"')):
             self.assertIn(needle, (ROOT / rel).read_text(encoding="utf-8"), rel)
         self.assertTrue((ROOT / "src" / "cijie" / "templates" / "learning_loop_v179.html").exists())
         for name in ("APP_STATE_SCHEMA", "CAMP_WEEKS", "CAMP_DAYS", "CAMP_DAILY_NEW", "CAMP_PLAN_SCHEMA",
@@ -43,7 +43,7 @@ class TestV179PackAndDepth(unittest.TestCase):
 
     def test_pack_300_depth_complete(self):
         p = self.pack
-        self.assertEqual(p["version"], "2.0.0")
+        self.assertEqual(p["version"], "2.1.0")
         self.assertEqual(p["schema"], "cijie-launch-pack-1.0")
         self.assertEqual(p["app_schema"], "cijie-learning-app-state-1.1")
         self.assertTrue(p["synthetic"])
@@ -138,7 +138,7 @@ class TestV179PackAndDepth(unittest.TestCase):
     def test_camp_plan_42_days(self):
         plan = cijie.build_camp_plan(self.cards, weeks=6, daily_new=8, start_band="G1")
         self.assertEqual(plan["schema"], "cijie-camp-plan-1.0")
-        self.assertEqual(plan["version"], "2.0.0")
+        self.assertEqual(plan["version"], "2.1.0")
         self.assertEqual((plan["days"], plan["weeks"], plan["daily_new"]), (42, 6, 8))
         self.assertEqual(plan["pool_total"], 300)
         self.assertEqual(plan["introduced_total"], 300)
@@ -341,16 +341,16 @@ class TestV179Artifacts(unittest.TestCase):
         self.assertTrue((ROOT / "scripts" / "rebuild_v179.py").exists())
 
     def test_dist_data_and_notice_sync(self):
-        dist = ROOT / "dist_data" / "cijie-2.0.0"
-        m = _json("dist_data/cijie-2.0.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "2.0.0")
+        dist = ROOT / "dist_data" / "cijie-2.1.0"
+        m = _json("dist_data/cijie-2.1.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "2.1.0")
         self.assertEqual(m["algorithm_version"], "CGF-1.4")
         self.assertEqual((m["counts"]["lexicon"], m["counts"]["core_content"], m["counts"]["usage_notes"], m["counts"]["senses_phrases"]),
                          (15753, 15753, 3145, 4535))
         self.assertEqual(m["evidence_profile"]["evidence_level"], "synthetic_ai_assisted")
         self.assertFalse(m["evidence_profile"]["calibrated"])
-        st = _json("dist_data/cijie-2.0.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "2.0.0")
+        st = _json("dist_data/cijie-2.1.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "2.1.0")
         self.assertEqual((st["totals"]["presets"], st["totals"]["rows"]), (11, 31100))
         self.assertEqual((st["totals"]["with_sense"], st["totals"]["with_phrase"], st["totals"]["with_usage"]), (11082, 12794, 23128))
         self.assertFalse(st["evidence_profile"]["calibrated"])
@@ -358,9 +358,9 @@ class TestV179Artifacts(unittest.TestCase):
         self.assertEqual(nr, (ROOT / "src/cijie/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         self.assertEqual(nr, (dist / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        for tok in ("v2.0.0", "dist_data/cijie-2.0.0", "学习端 v1.83 产物", "0 个随包音频", "synthetic=true / human_review=false"):
+        for tok in ("v2.1.0", "dist_data/cijie-2.1.0", "学习端 v1.83 产物", "0 个随包音频", "synthetic=true / human_review=false"):
             self.assertIn(tok, nt)
-        self.assertTrue((ROOT / "dist_data" / "cijie-2.0.0" / "manifest.json").exists())
+        self.assertTrue((ROOT / "dist_data" / "cijie-2.1.0" / "manifest.json").exists())
 
     def test_docs_exist_and_state_limits(self):
         for rel in ("docs/UPGRADE_NOTES_v1.79.md", "docs/LEARNING_LOOP_v1.79.md", "docs/DEPTH_A_300_v1.79.md",
