@@ -1,4 +1,7 @@
-# 词阶 CiJie Data Card（v1.99）
+# 词阶 CiJie Data Card（v2.0）
+
+> **v2.0 当前版本（v2.0.0，2026-12-31）**：主词库 15,753 词、冻结主内容库与 CGF-1.4 / GAI-1.2 不变；学习应用 7.0 保持八学段 5,600 内容词目（150 / 240 / 250 / 140 / 1,020 / 1,400 / 900 / 1,500）/ 267 个加速自学周，四层口径为内容词目 5,600 / 词族 5,083 / 内容词目等效 5,858 / 词族等效 5,341；新增三线目标（保底/标准/拓展，±2% 容差）、连续已会率诊断敏感性（8 画像）、29 学期年级—学期负荷矩阵、高学段内容深度补齐队列（首批 200 词）、低龄读本 token 改写队列、K-12 与成人 CET 路径分离；单文件 `dist/cijie-learning-loop-v2.0.html`（7,106,880 字节，SHA-256 `bcce1ead2e1587225e627e495bc5393422493645d01c1e9ab02ba98807234f83`），PWA `dist/cijie-pwa-v2.0/`（缓存 `cijie-pwa-v2.0.0`）；审计 144/144、真实浏览器 E2E 20/20；全部 synthetic=true / human_review=false，不代表真人教师意见。
+<!-- v2.0-current -->
 
 > **v1.95 历史版本（v1.95.0，2026-12-29）**：主词库 15,753 词与冻结主数据保持不变；新增学习端派生产物 `learning_pack_v195.json`、`curriculum_volume_v195.json`、`learning_app_build_v195.json`、`learning_app_audit_v195.json`、`pwa_e2e_v195.json`、`project_health_v195.json`、`doc_consistency_v195.json`、`history_guard_v195.json`、`reports/v1.18/SYNTHETIC_TEACHER_PANEL_v1.95.md` 与 `dist/cijie-learning-loop-v1.95.html`、`dist/cijie-pwa-v1.95/`；四层口径 5,600 内容词目 / 5,083 词族 / 5,858 内容词目等效 / 5,341 词族等效；功能词 258 与补充短语 441 按周挂到 `function_words` / `phrase_supplement` 可学，短语必学配额 1,000（词卡 1,034 + 自有补充 441 = 1,475 可用）；拼写变体 30 组（池内移除 26 个）；CET-4/CET-6 补强包（12/13 新词 + 111/77 词族复习）；三年级起点补强包 150 词；35 个跨学段前瞻词族逐项 `anchor_preview`；完整学习日负荷场景如实披露超封顶；主题规则初筛 60.4% 仍为 `synthetic=true / human_review=false`，不写回冻结词库；所有新字段保持数据契约与 `synthetic=true / human_review=false / real_student_data=false`。
 

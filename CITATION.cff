@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.99.0
-date-released: "2026-12-30"
+version: 2.0.0
+date-released: "2026-12-31"
 license: other-open
 authors:
   - family-names: "goodfineday"
@@ -15,9 +15,9 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  Version 1.99 keeps the eight-stage learning loop (5,600 content words / 5,083 word families over 267 accelerated
+  Version 2.0 keeps the eight-stage learning loop (5,600 content words / 5,083 word families over 267 accelerated
   self-study weeks, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio
-  manifest with 0 bundled audio) and adds learning-app 6.6 stage-structure governance: four counting layers with
+  manifest with 0 bundled audio) and adds learning-app 7.0 governance: four counting layers with
   258 spiralled function words (headword-equivalent cumulative 205/490/777/935/2005/3425/4343/5858;
   family-equivalent cumulative 205/487/769/922/1933/3204/4036/5341), learning-role and band-purity disclosure
   (junior 35.7%, senior 44.1%, CET-4 31.1%, CET-6 25.8% below 50% purity), three sustainable pacing modes
@@ -30,6 +30,7 @@ abstract: >-
   not an official curriculum and no real-student data. The 15,753-word main lexicon and the CGF-1.4 / GAI-1.2
   grading algorithm remain unchanged.
   real student data 0.
-v1.98 update: diagnostic-driven entry plans (school-baseline new learning 626/830/387/515), 522-week school calendar (bridge embedded; CET-4 36 weeks + CET-6 54 weeks), band-purity feasibility ceiling (CET-6 max 39.2% so legacy 50% KPI is mathematically infeasible; purity is descriptive only), primary-high three-tier handling (218 productive + 27 receptive + 5 deferred; 10 register false positives overridden in course stats), text coverage audit (65.2/80.0/90.6/91.9/96.5/97.2/97.7/98.0%) and weekly support glossaries; synthetic=true / human_review=false; audit 137/137, E2E 19/19.
+v1.98 update: diagnostic-driven entry plans (school-baseline new learning 626/830/387/515), 522-week school calendar (bridge embedded; CET-4 36 weeks + CET-6 54 weeks), band-purity feasibility ceiling (CET-6 max 39.2% so legacy 50% KPI is mathematically infeasible; purity is descriptive only), primary-high three-tier handling (218 productive + 27 receptive + 5 deferred; 10 register false positives overridden in course stats), text coverage audit (65.2/80.0/90.6/91.9/96.5/97.2/97.7/98.0%) and weekly support glossaries; synthetic=true / human_review=false; audit 144/144, E2E 20/20.
 
-v1.99 update: conditional scheduling (school_baseline 522 weeks, zero_prior 604 weeks), senior 90+18 exam review window, four bridge delivery modes, pre-teach caps 5/6/8 with hover glosses, primary-high deferred preview tagging, optional CET target-line family review packs (111/77 groups), course depth coverage audit (basic fields 100%, three-layer 8.1%); synthetic=true / human_review=false; audit 137/137, E2E 19/19.
+v1.99 update: conditional scheduling (school_baseline 522 weeks, zero_prior 604 weeks), senior 90+18 exam review window, four bridge delivery modes, pre-teach caps 5/6/8 with hover glosses, primary-high deferred preview tagging, optional CET target-line family review packs (111/77 groups), course depth coverage audit (basic fields 100%, three-layer 8.1%); synthetic=true / human_review=false; audit 144/144, E2E 20/20.
+v2.0 update: three-line targets (floor/standard/extension, ±2% tolerance; third-grade-start compact bridge 84 words reaches 705), continuous known-rate diagnostic sensitivity (8 profiles; zero_prior 604 weeks, school_baseline 522, rate_95 522, rate_40 538), grade-term load matrix (29 terms; school_baseline peak 12.72/week all fit; senior term 6 review-only), depth priority queue (first 200 words; three-layer 8.1%→predicted 11.7%; 1,224 words to 30%), early-reader rewrite queue (primary_low 321 tokens etc.; token rewrite without growing 5,600), and K-12 vs adult CET path split (adult with senior baseline 90 weeks; zero-prior CET-only 172 weeks); synthetic=true / human_review=false.

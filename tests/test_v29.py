@@ -18,7 +18,7 @@ import corpus_manifest_audit  # noqa: E402
 
 class V126Test(unittest.TestCase):
     def test_version_and_core(self) -> None:
-        self.assertRegex(cijie.__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(cijie.__version__, r"^\d+\.\d+\.\d+$")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(len(CORE_ENTRIES), 15753)
         for w in ("aggregate", "optimization", "validation"):

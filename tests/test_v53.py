@@ -24,7 +24,7 @@ from cijie.usage_notes import USAGE_BY_WORD, USAGE_PROVENANCE
 
 class TestV53(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertRegex(__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(__version__, r"^\d+\.\d+\.\d+$")
         self.assertIn("usage_notes_for_word", cijie.__all__)
         self.assertIn("validate_usage_notes", cijie.__all__)
 

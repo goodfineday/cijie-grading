@@ -28,7 +28,7 @@ def _run_cli(argv):
 
 class TestV58Exporters(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertRegex(cijie.__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(cijie.__version__, r"^\d+\.\d+\.\d+$")
         for name in (
             "export_learning_pack", "preset_word_list", "EXPORT_SCHEMA",
             "init_learner_state", "apply_responses", "build_daily_plan", "diagnose_state",

@@ -23,8 +23,8 @@ class TestV199Governance(unittest.TestCase):
         cls.vol = cls.pack["curriculum_volume_v199"]
 
     def test_version(self):
-        self.assertEqual(cijie.__version__, "1.99.0")
-        self.assertEqual(self.pack["version"], "1.99.0")
+        self.assertEqual(cijie.__version__, "2.0.0")
+        self.assertEqual(self.pack["version"], "2.0.0")
 
     def test_total_frozen(self):
         self.assertEqual(self.vol["total_words"], 5600)

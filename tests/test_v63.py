@@ -24,7 +24,7 @@ def _rows(path: Path):
 
 class TestV163Translations(unittest.TestCase):
     def test_version_and_data_files(self):
-        self.assertRegex(cijie.__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(cijie.__version__, r"^\d+\.\d+\.\d+$")
         core = _rows(ROOT / "data" / "cijie_core_content.tsv")
         self.assertEqual(len(core), 15753)
         self.assertEqual(core[0]["example_zh"] != "", True)

@@ -54,7 +54,7 @@ def _request(url: str, payload=None, method=None, raw_body=None):
 
 class TestV57SDK(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertRegex(cijie.__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(cijie.__version__, r"^\d+\.\d+\.\d+$")
         for name in ("lookup_word", "batch_grade", "analyze_wordlist", "analyze_text", "analyze_real_efficacy"):
             self.assertTrue(hasattr(cijie, name), name)
 

@@ -21,7 +21,7 @@ def read_tsv(p: Path):
 
 class V135Test(unittest.TestCase):
     def test_version(self):
-        self.assertRegex(cijie.__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(cijie.__version__, r"^\d+\.\d+\.\d+$")
         self.assertEqual(cijie.__algorithm_version__, 'CGF-1.4')
 
     def test_zero_low_confidence_and_full_coverage(self):

@@ -20,7 +20,7 @@ from cijie.usage_notes_v154 import USAGE_V154_ROWS
 
 class TestV55(unittest.TestCase):
     def test_version_and_modules(self):
-        self.assertRegex(__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(__version__, r"^\d+\.\d+\.\d+$")
         self.assertEqual(len(SENSE_V154_ENTRIES), 80)
         self.assertEqual(len(PHRASE_V154_ENTRIES), 100)
         self.assertEqual(len(USAGE_V154_ROWS), 240)

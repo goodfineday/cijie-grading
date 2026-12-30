@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class TestV161UsageLayer(unittest.TestCase):
     def test_version(self):
-        self.assertRegex(__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(__version__, r"^\d+\.\d+\.\d+$")
 
     def test_batch_totals(self):
         self.assertEqual((len(USAGE_V161_A_ROWS), len(USAGE_V161_B_ROWS), len(USAGE_V161_C_ROWS), len(USAGE_V161_D_ROWS), len(USAGE_V161_E_ROWS)), (112, 110, 110, 110, 111))

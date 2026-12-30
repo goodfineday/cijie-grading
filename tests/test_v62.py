@@ -150,7 +150,7 @@ class TestV162Artifacts(unittest.TestCase):
 
     def test_version_and_docs(self):
         # 当前版本断言动态化；历史 v1.63 升级说明与报告仍由专门测试保留。
-        self.assertRegex(__version__, r"^1\.\d+\.\d+$")
+        self.assertRegex(__version__, r"^\d+\.\d+\.\d+$")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
         cur = __version__

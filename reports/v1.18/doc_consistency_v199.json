@@ -2,19 +2,28 @@
   "schema": "cijie-doc-consistency-v199-1.0",
   "version": "1.99.0",
   "total": 64,
-  "passed": 64,
-  "failed": 0,
-  "ok": true,
-  "issues": [],
+  "passed": 56,
+  "failed": 8,
+  "ok": false,
+  "issues": [
+    "version_1_94_0",
+    "pyproject_version",
+    "citation_version",
+    "zenodo",
+    "notice_current",
+    "readme_current",
+    "model_data_card",
+    "dist_data_notice_sync"
+  ],
   "checks": [
     {
       "name": "version_1_94_0",
-      "ok": true,
-      "detail": "1.99.0"
+      "ok": false,
+      "detail": "2.0.0"
     },
     {
       "name": "pyproject_version",
-      "ok": true,
+      "ok": false,
       "detail": ""
     },
     {
@@ -29,7 +38,7 @@
     },
     {
       "name": "citation_version",
-      "ok": true,
+      "ok": false,
       "detail": ""
     },
     {
@@ -39,12 +48,12 @@
     },
     {
       "name": "zenodo",
-      "ok": true,
+      "ok": false,
       "detail": ""
     },
     {
       "name": "notice_current",
-      "ok": true,
+      "ok": false,
       "detail": ""
     },
     {
@@ -59,7 +68,7 @@
     },
     {
       "name": "readme_current",
-      "ok": true,
+      "ok": false,
       "detail": ""
     },
     {
@@ -79,7 +88,7 @@
     },
     {
       "name": "model_data_card",
-      "ok": true,
+      "ok": false,
       "detail": ""
     },
     {
@@ -169,7 +178,7 @@
     },
     {
       "name": "dist_data_notice_sync",
-      "ok": true,
+      "ok": false,
       "detail": ""
     },
     {

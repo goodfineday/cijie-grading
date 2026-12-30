@@ -28,10 +28,10 @@ def _rows(path: Path):
 
 class TestV176Data(unittest.TestCase):
     def test_version_metadata_and_module(self):
-        self.assertEqual(cijie.__version__, "1.99.0")
-        self.assertIn('version = "1.99.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.99.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(_json(".zenodo.json")["version"], "1.99.0")
+        self.assertEqual(cijie.__version__, "2.0.0")
+        self.assertIn('version = "2.0.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 2.0.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(_json(".zenodo.json")["version"], "2.0.0")
         self.assertEqual(len(SENSE_V175_ENTRIES), 61)
         self.assertEqual(len(PHRASE_V175_ENTRIES), 74)
 
@@ -195,13 +195,13 @@ class TestV176Reports(unittest.TestCase):
         self.assertTrue(all(flow["completed"] for flow in wk["cat_flows"]))
 
     def test_dist_contract_and_stage_packs(self):
-        m = _json("dist_data/cijie-1.99.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.99.0")
+        m = _json("dist_data/cijie-2.0.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "2.0.0")
         self.assertEqual(m["counts"]["senses_phrases"], 4535)
         self.assertEqual(m["counts"]["usage_notes"], 3145)
         self.assertEqual(m["counts"]["word_topics"], 9314)
-        st = _json("dist_data/cijie-1.99.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.99.0")
+        st = _json("dist_data/cijie-2.0.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "2.0.0")
         self.assertEqual(st["totals"], {"presets": 11, "rows": 31100, "with_core": 31100,
                                         "with_sense": 11082, "with_phrase": 12794, "with_usage": 23128})
 

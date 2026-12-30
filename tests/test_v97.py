@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""v1.99.0 回归测试：学段结构四本账、学年折算与学校同步审计、小学高适龄清理清单、主题多标签初筛，以及 v1.96 保留能力。"""
+"""v2.0.0 回归测试：学段结构四本账、学年折算与学校同步审计、小学高适龄清理清单、主题多标签初筛，以及 v1.96 保留能力。"""
 import hashlib
 import json
 import sys
@@ -20,10 +20,10 @@ def _j(name):
 
 class V197Tests(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.99.0")
-        self.assertIn('version = "1.99.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.99.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))["version"], "1.99.0")
+        self.assertEqual(cijie.__version__, "2.0.0")
+        self.assertIn('version = "2.0.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 2.0.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))["version"], "2.0.0")
 
     def test_four_layer_targets(self):
         self.assertEqual(cijie.CUMULATIVE_TARGETS_v197["cet6"], 5600)
