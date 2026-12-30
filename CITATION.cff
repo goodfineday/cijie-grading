@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.98.0
+version: 1.99.0
 date-released: "2026-12-30"
 license: other-open
 authors:
@@ -15,7 +15,7 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  Version 1.98 keeps the eight-stage learning loop (5,600 content words / 5,083 word families over 267 accelerated
+  Version 1.99 keeps the eight-stage learning loop (5,600 content words / 5,083 word families over 267 accelerated
   self-study weeks, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio
   manifest with 0 bundled audio) and adds learning-app 6.6 stage-structure governance: four counting layers with
   258 spiralled function words (headword-equivalent cumulative 205/490/777/935/2005/3425/4343/5858;
@@ -31,3 +31,5 @@ abstract: >-
   grading algorithm remain unchanged.
   real student data 0.
 v1.98 update: diagnostic-driven entry plans (school-baseline new learning 626/830/387/515), 522-week school calendar (bridge embedded; CET-4 36 weeks + CET-6 54 weeks), band-purity feasibility ceiling (CET-6 max 39.2% so legacy 50% KPI is mathematically infeasible; purity is descriptive only), primary-high three-tier handling (218 productive + 27 receptive + 5 deferred; 10 register false positives overridden in course stats), text coverage audit (65.2/80.0/90.6/91.9/96.5/97.2/97.7/98.0%) and weekly support glossaries; synthetic=true / human_review=false; audit 137/137, E2E 19/19.
+
+v1.99 update: conditional scheduling (school_baseline 522 weeks, zero_prior 604 weeks), senior 90+18 exam review window, four bridge delivery modes, pre-teach caps 5/6/8 with hover glosses, primary-high deferred preview tagging, optional CET target-line family review packs (111/77 groups), course depth coverage audit (basic fields 100%, three-layer 8.1%); synthetic=true / human_review=false; audit 137/137, E2E 19/19.

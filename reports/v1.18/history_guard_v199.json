@@ -1,0 +1,943 @@
+{
+  "version": "1.99.0",
+  "ok": true,
+  "total": 187,
+  "passed": 187,
+  "checks": [
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.93.html",
+      "ok": true,
+      "detail": "5885010"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.93.html",
+      "ok": true,
+      "detail": "c0d309545217d154efe41e95e343b6f3ef50b5560d9b39e51453a3a31988ae2c"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.93.html",
+      "ok": true,
+      "detail": "5885010"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.92.html",
+      "ok": true,
+      "detail": "5763262"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.92.html",
+      "ok": true,
+      "detail": "9c6d1cf4b84c3d9eae26af208cff7a785fe883eda6f1952eb6253d2392906182"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.92.html",
+      "ok": true,
+      "detail": "5763262"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.91.html",
+      "ok": true,
+      "detail": "5704500"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.91.html",
+      "ok": true,
+      "detail": "e4d17930a47199b57223e1354efe405759052db2fff3f6fdf40651a64d9825f0"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.91.html",
+      "ok": true,
+      "detail": "5704500"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.90.html",
+      "ok": true,
+      "detail": "5643558"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.90.html",
+      "ok": true,
+      "detail": "b954c9c785ee58c90399048addd527efeee26c27f8cc0f664bcf8f79db468cd4"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.90.html",
+      "ok": true,
+      "detail": "5643558"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.89.html",
+      "ok": true,
+      "detail": "3879625"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.89.html",
+      "ok": true,
+      "detail": "bb54686c91fa3f9c83309e7540fbd35317a75a131e4efccda4206e9a5bf4b40d"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.89.html",
+      "ok": true,
+      "detail": "3879625"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.88.html",
+      "ok": true,
+      "detail": "3613357"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.88.html",
+      "ok": true,
+      "detail": "df6f0cbbcbec3aa171370d3568a6b9f699493e2bd69bf237453a434b5f1f8fdb"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.88.html",
+      "ok": true,
+      "detail": "3613357"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.87.html",
+      "ok": true,
+      "detail": "3591254"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.87.html",
+      "ok": true,
+      "detail": "fddeabfbd3b39f2dc87f79d1cc484cf06696a7f84c7df3b766be4cfe4d3f4c94"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.87.html",
+      "ok": true,
+      "detail": "3591254"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.86.html",
+      "ok": true,
+      "detail": "3416368"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.86.html",
+      "ok": true,
+      "detail": "56cef176d265ccfa770f2f63d0801d22b3ad48f90da9649e29a14d574e58f0d6"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.86.html",
+      "ok": true,
+      "detail": "3416368"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.85.html",
+      "ok": true,
+      "detail": "2726763"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.85.html",
+      "ok": true,
+      "detail": "00f10ae3e70629416dd448ef63d70a9995278d907807a335487a514f301e120f"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.85.html",
+      "ok": true,
+      "detail": "2726763"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.84.html",
+      "ok": true,
+      "detail": "1475768"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.84.html",
+      "ok": true,
+      "detail": "145e4db3028aee63ff8ae19a7925181ca4d905dd143b8bd1f8af7145cd9cff97"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.84.html",
+      "ok": true,
+      "detail": "1475768"
+    },
+    {
+      "name": "frozen_exists:dist/cijie-learning-loop-v1.83.html",
+      "ok": true,
+      "detail": "343858"
+    },
+    {
+      "name": "frozen_sha:dist/cijie-learning-loop-v1.83.html",
+      "ok": true,
+      "detail": "ef40640d7f5acbc5059b11708d50047d6e5f8e69d7904a641d9f0c0910f68bf7"
+    },
+    {
+      "name": "frozen_size:dist/cijie-learning-loop-v1.83.html",
+      "ok": true,
+      "detail": "343858"
+    },
+    {
+      "name": "v183_report_present:reports/v1.18/learning_pack_v183.json",
+      "ok": true,
+      "detail": "400639"
+    },
+    {
+      "name": "v183_report_present:reports/v1.18/learning_app_build_v183.json",
+      "ok": true,
+      "detail": "1176"
+    },
+    {
+      "name": "v183_report_present:reports/v1.18/learning_app_audit_v183.json",
+      "ok": true,
+      "detail": "2354"
+    },
+    {
+      "name": "v183_report_present:reports/v1.18/project_health_v183.json",
+      "ok": true,
+      "detail": "3919"
+    },
+    {
+      "name": "v183_report_present:reports/v1.18/doc_consistency_v183.json",
+      "ok": true,
+      "detail": "4855"
+    },
+    {
+      "name": "v183_report_present:reports/v1.18/history_guard_v183.json",
+      "ok": true,
+      "detail": "3393"
+    },
+    {
+      "name": "v183_doc_present:docs/LEARNING_LOOP_v1.83.md",
+      "ok": true,
+      "detail": "7397"
+    },
+    {
+      "name": "v183_doc_present:docs/PROJECT_HEALTH_v1.83.md",
+      "ok": true,
+      "detail": "2231"
+    },
+    {
+      "name": "v183_doc_present:docs/UPGRADE_NOTES_v1.83.md",
+      "ok": true,
+      "detail": "3012"
+    },
+    {
+      "name": "v183_doc_present:reports/v1.18/RELEASE_REPORT_v1.83.0.md",
+      "ok": true,
+      "detail": "9224"
+    },
+    {
+      "name": "v183_doc_present:tests/test_v83.py",
+      "ok": true,
+      "detail": "31861"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/learning_pack_v184.json",
+      "ok": true,
+      "detail": "1923654"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/learning_app_build_v184.json",
+      "ok": true,
+      "detail": "1730"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/learning_app_audit_v184.json",
+      "ok": true,
+      "detail": "4013"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/project_health_v184.json",
+      "ok": true,
+      "detail": "5776"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/doc_consistency_v184.json",
+      "ok": true,
+      "detail": "4987"
+    },
+    {
+      "name": "v184_report_present:reports/v1.18/history_guard_v184.json",
+      "ok": true,
+      "detail": "4440"
+    },
+    {
+      "name": "v184_doc_present:docs/LEARNING_LOOP_v1.84.md",
+      "ok": true,
+      "detail": "13288"
+    },
+    {
+      "name": "v184_doc_present:docs/PROJECT_HEALTH_v1.84.md",
+      "ok": true,
+      "detail": "2754"
+    },
+    {
+      "name": "v184_doc_present:docs/UPGRADE_NOTES_v1.84.md",
+      "ok": true,
+      "detail": "3574"
+    },
+    {
+      "name": "v184_doc_present:reports/v1.18/RELEASE_REPORT_v1.84.0.md",
+      "ok": true,
+      "detail": "5533"
+    },
+    {
+      "name": "v184_doc_present:tests/test_v84.py",
+      "ok": true,
+      "detail": "22650"
+    },
+    {
+      "name": "v185_report_present:reports/v1.18/learning_pack_v185.json",
+      "ok": true,
+      "detail": "3561536"
+    },
+    {
+      "name": "v185_report_present:reports/v1.18/learning_app_build_v185.json",
+      "ok": true,
+      "detail": "3308"
+    },
+    {
+      "name": "v185_report_present:reports/v1.18/learning_app_audit_v185.json",
+      "ok": true,
+      "detail": "8151"
+    },
+    {
+      "name": "v185_report_present:reports/v1.18/project_health_v185.json",
+      "ok": true,
+      "detail": "2927"
+    },
+    {
+      "name": "v185_report_present:reports/v1.18/doc_consistency_v185.json",
+      "ok": true,
+      "detail": "7433"
+    },
+    {
+      "name": "v185_report_present:reports/v1.18/history_guard_v185.json",
+      "ok": true,
+      "detail": "3266"
+    },
+    {
+      "name": "v185_doc_present:docs/LEARNING_LOOP_v1.85.md",
+      "ok": true,
+      "detail": "6203"
+    },
+    {
+      "name": "v185_doc_present:docs/PROJECT_HEALTH_v1.85.md",
+      "ok": true,
+      "detail": "4117"
+    },
+    {
+      "name": "v185_doc_present:docs/UPGRADE_NOTES_v1.85.md",
+      "ok": true,
+      "detail": "8703"
+    },
+    {
+      "name": "v185_doc_present:reports/v1.18/RELEASE_REPORT_v1.85.0.md",
+      "ok": true,
+      "detail": "7002"
+    },
+    {
+      "name": "v185_doc_present:tests/test_v85.py",
+      "ok": true,
+      "detail": "24217"
+    },
+    {
+      "name": "v186_report_present:reports/v1.18/learning_pack_v186.json",
+      "ok": true,
+      "detail": "4391386"
+    },
+    {
+      "name": "v186_report_present:reports/v1.18/learning_app_build_v186.json",
+      "ok": true,
+      "detail": "5651"
+    },
+    {
+      "name": "v186_report_present:reports/v1.18/learning_app_audit_v186.json",
+      "ok": true,
+      "detail": "8165"
+    },
+    {
+      "name": "v186_report_present:reports/v1.18/project_health_v186.json",
+      "ok": true,
+      "detail": "3169"
+    },
+    {
+      "name": "v186_report_present:reports/v1.18/doc_consistency_v186.json",
+      "ok": true,
+      "detail": "7616"
+    },
+    {
+      "name": "v186_report_present:reports/v1.18/history_guard_v186.json",
+      "ok": true,
+      "detail": "5706"
+    },
+    {
+      "name": "v186_doc_present:docs/LEARNING_LOOP_v1.86.md",
+      "ok": true,
+      "detail": "7162"
+    },
+    {
+      "name": "v186_doc_present:docs/PROJECT_HEALTH_v1.86.md",
+      "ok": true,
+      "detail": "3602"
+    },
+    {
+      "name": "v186_doc_present:docs/UPGRADE_NOTES_v1.86.md",
+      "ok": true,
+      "detail": "6866"
+    },
+    {
+      "name": "v186_doc_present:reports/v1.18/RELEASE_REPORT_v1.86.0.md",
+      "ok": true,
+      "detail": "6181"
+    },
+    {
+      "name": "v186_doc_present:tests/test_v86.py",
+      "ok": true,
+      "detail": "21289"
+    },
+    {
+      "name": "v187_report_present:reports/v1.18/learning_pack_v187.json",
+      "ok": true,
+      "detail": "4578385"
+    },
+    {
+      "name": "v187_report_present:reports/v1.18/learning_app_build_v187.json",
+      "ok": true,
+      "detail": "8295"
+    },
+    {
+      "name": "v187_report_present:reports/v1.18/learning_app_audit_v187.json",
+      "ok": true,
+      "detail": "11582"
+    },
+    {
+      "name": "v187_report_present:reports/v1.18/project_health_v187.json",
+      "ok": true,
+      "detail": "4618"
+    },
+    {
+      "name": "v187_report_present:reports/v1.18/doc_consistency_v187.json",
+      "ok": true,
+      "detail": "14641"
+    },
+    {
+      "name": "v187_report_present:reports/v1.18/history_guard_v187.json",
+      "ok": true,
+      "detail": "8856"
+    },
+    {
+      "name": "v187_doc_present:docs/LEARNING_LOOP_v1.87.md",
+      "ok": true,
+      "detail": "6624"
+    },
+    {
+      "name": "v187_doc_present:docs/PROJECT_HEALTH_v1.87.md",
+      "ok": true,
+      "detail": "4161"
+    },
+    {
+      "name": "v187_doc_present:docs/UPGRADE_NOTES_v1.87.md",
+      "ok": true,
+      "detail": "4587"
+    },
+    {
+      "name": "v187_doc_present:reports/v1.18/RELEASE_REPORT_v1.87.0.md",
+      "ok": true,
+      "detail": "7634"
+    },
+    {
+      "name": "v187_doc_present:tests/test_v87.py",
+      "ok": true,
+      "detail": "21634"
+    },
+    {
+      "name": "v188_report_present:reports/v1.18/learning_pack_v188.json",
+      "ok": true,
+      "detail": "4581584"
+    },
+    {
+      "name": "v188_report_present:reports/v1.18/learning_app_build_v188.json",
+      "ok": true,
+      "detail": "7965"
+    },
+    {
+      "name": "v188_report_present:reports/v1.18/learning_app_audit_v188.json",
+      "ok": true,
+      "detail": "9364"
+    },
+    {
+      "name": "v188_report_present:reports/v1.18/project_health_v188.json",
+      "ok": true,
+      "detail": "3264"
+    },
+    {
+      "name": "v188_report_present:reports/v1.18/doc_consistency_v188.json",
+      "ok": true,
+      "detail": "10068"
+    },
+    {
+      "name": "v188_report_present:reports/v1.18/history_guard_v188.json",
+      "ok": true,
+      "detail": "13712"
+    },
+    {
+      "name": "v188_report_present:reports/v1.18/pwa_e2e_v188.json",
+      "ok": true,
+      "detail": "4416"
+    },
+    {
+      "name": "v188_doc_present:docs/LEARNING_LOOP_v1.88.md",
+      "ok": true,
+      "detail": "4022"
+    },
+    {
+      "name": "v188_doc_present:docs/PROJECT_HEALTH_v1.88.md",
+      "ok": true,
+      "detail": "3813"
+    },
+    {
+      "name": "v188_doc_present:docs/UPGRADE_NOTES_v1.88.md",
+      "ok": true,
+      "detail": "3016"
+    },
+    {
+      "name": "v188_doc_present:reports/v1.18/RELEASE_REPORT_v1.88.0.md",
+      "ok": true,
+      "detail": "8997"
+    },
+    {
+      "name": "v188_doc_present:tests/test_v88.py",
+      "ok": true,
+      "detail": "13019"
+    },
+    {
+      "name": "v189_report_present:reports/v1.18/learning_pack_v189.json",
+      "ok": true,
+      "detail": "4939574"
+    },
+    {
+      "name": "v189_report_present:reports/v1.18/learning_app_build_v189.json",
+      "ok": true,
+      "detail": "9867"
+    },
+    {
+      "name": "v189_report_present:reports/v1.18/learning_app_audit_v189.json",
+      "ok": true,
+      "detail": "9547"
+    },
+    {
+      "name": "v189_report_present:reports/v1.18/project_health_v189.json",
+      "ok": true,
+      "detail": "2996"
+    },
+    {
+      "name": "v189_report_present:reports/v1.18/doc_consistency_v189.json",
+      "ok": true,
+      "detail": "5720"
+    },
+    {
+      "name": "v189_report_present:reports/v1.18/history_guard_v189.json",
+      "ok": true,
+      "detail": "13870"
+    },
+    {
+      "name": "v189_report_present:reports/v1.18/pwa_e2e_v189.json",
+      "ok": true,
+      "detail": "4416"
+    },
+    {
+      "name": "v189_doc_present:docs/LEARNING_LOOP_v1.89.md",
+      "ok": true,
+      "detail": "8726"
+    },
+    {
+      "name": "v189_doc_present:docs/PROJECT_HEALTH_v1.89.md",
+      "ok": true,
+      "detail": "2600"
+    },
+    {
+      "name": "v189_doc_present:docs/UPGRADE_NOTES_v1.89.md",
+      "ok": true,
+      "detail": "3132"
+    },
+    {
+      "name": "v189_doc_present:reports/v1.18/RELEASE_REPORT_v1.89.0.md",
+      "ok": true,
+      "detail": "10108"
+    },
+    {
+      "name": "v189_doc_present:tests/test_v89.py",
+      "ok": true,
+      "detail": "6490"
+    },
+    {
+      "name": "v190_report_present:reports/v1.18/learning_pack_v190.json",
+      "ok": true,
+      "detail": "7243524"
+    },
+    {
+      "name": "v190_report_present:reports/v1.18/learning_app_build_v190.json",
+      "ok": true,
+      "detail": "11854"
+    },
+    {
+      "name": "v190_report_present:reports/v1.18/learning_app_audit_v190.json",
+      "ok": true,
+      "detail": "15159"
+    },
+    {
+      "name": "v190_report_present:reports/v1.18/project_health_v190.json",
+      "ok": true,
+      "detail": "3380"
+    },
+    {
+      "name": "v190_report_present:reports/v1.18/doc_consistency_v190.json",
+      "ok": true,
+      "detail": "6474"
+    },
+    {
+      "name": "v190_report_present:reports/v1.18/history_guard_v190.json",
+      "ok": true,
+      "detail": "16152"
+    },
+    {
+      "name": "v190_report_present:reports/v1.18/pwa_e2e_v190.json",
+      "ok": true,
+      "detail": "4416"
+    },
+    {
+      "name": "v190_doc_present:docs/LEARNING_LOOP_v1.90.md",
+      "ok": true,
+      "detail": "6712"
+    },
+    {
+      "name": "v190_doc_present:docs/PROJECT_HEALTH_v1.90.md",
+      "ok": true,
+      "detail": "2937"
+    },
+    {
+      "name": "v190_doc_present:docs/UPGRADE_NOTES_v1.90.md",
+      "ok": true,
+      "detail": "2584"
+    },
+    {
+      "name": "v190_doc_present:reports/v1.18/RELEASE_REPORT_v1.90.0.md",
+      "ok": true,
+      "detail": "7925"
+    },
+    {
+      "name": "v190_doc_present:tests/test_v90.py",
+      "ok": true,
+      "detail": "9185"
+    },
+    {
+      "name": "v191_report_present:reports/v1.18/learning_pack_v191.json",
+      "ok": true,
+      "detail": "7304029"
+    },
+    {
+      "name": "v191_report_present:reports/v1.18/learning_app_build_v191.json",
+      "ok": true,
+      "detail": "12716"
+    },
+    {
+      "name": "v191_report_present:reports/v1.18/learning_app_audit_v191.json",
+      "ok": true,
+      "detail": "17271"
+    },
+    {
+      "name": "v191_report_present:reports/v1.18/project_health_v191.json",
+      "ok": true,
+      "detail": "3914"
+    },
+    {
+      "name": "v191_report_present:reports/v1.18/doc_consistency_v191.json",
+      "ok": true,
+      "detail": "6474"
+    },
+    {
+      "name": "v191_report_present:reports/v1.18/history_guard_v191.json",
+      "ok": true,
+      "detail": "18699"
+    },
+    {
+      "name": "v191_report_present:reports/v1.18/pwa_e2e_v191.json",
+      "ok": true,
+      "detail": "4416"
+    },
+    {
+      "name": "v191_doc_present:docs/LEARNING_LOOP_v1.91.md",
+      "ok": true,
+      "detail": "9520"
+    },
+    {
+      "name": "v191_doc_present:docs/PROJECT_HEALTH_v1.91.md",
+      "ok": true,
+      "detail": "4378"
+    },
+    {
+      "name": "v191_doc_present:docs/UPGRADE_NOTES_v1.91.md",
+      "ok": true,
+      "detail": "3941"
+    },
+    {
+      "name": "v191_doc_present:reports/v1.18/RELEASE_REPORT_v1.91.0.md",
+      "ok": true,
+      "detail": "6761"
+    },
+    {
+      "name": "v191_doc_present:tests/test_v91.py",
+      "ok": true,
+      "detail": "12246"
+    },
+    {
+      "name": "v192_report_present:reports/v1.18/learning_pack_v192.json",
+      "ok": true,
+      "detail": "7359004"
+    },
+    {
+      "name": "v192_report_present:reports/v1.18/learning_app_build_v192.json",
+      "ok": true,
+      "detail": "29267"
+    },
+    {
+      "name": "v192_report_present:reports/v1.18/learning_app_audit_v192.json",
+      "ok": true,
+      "detail": "20950"
+    },
+    {
+      "name": "v192_report_present:reports/v1.18/project_health_v192.json",
+      "ok": true,
+      "detail": "4401"
+    },
+    {
+      "name": "v192_report_present:reports/v1.18/doc_consistency_v192.json",
+      "ok": true,
+      "detail": "4386"
+    },
+    {
+      "name": "v192_report_present:reports/v1.18/history_guard_v192.json",
+      "ok": true,
+      "detail": "20124"
+    },
+    {
+      "name": "v192_report_present:reports/v1.18/pwa_e2e_v192.json",
+      "ok": true,
+      "detail": "4416"
+    },
+    {
+      "name": "v192_doc_present:docs/LEARNING_LOOP_v1.92.md",
+      "ok": true,
+      "detail": "9529"
+    },
+    {
+      "name": "v192_doc_present:docs/PROJECT_HEALTH_v1.92.md",
+      "ok": true,
+      "detail": "3863"
+    },
+    {
+      "name": "v192_doc_present:docs/UPGRADE_NOTES_v1.92.md",
+      "ok": true,
+      "detail": "3999"
+    },
+    {
+      "name": "v192_doc_present:reports/v1.18/RELEASE_REPORT_v1.92.0.md",
+      "ok": true,
+      "detail": "7988"
+    },
+    {
+      "name": "v192_doc_present:tests/test_v92.py",
+      "ok": true,
+      "detail": "9338"
+    },
+    {
+      "name": "v193_report_present:reports/v1.18/learning_pack_v193.json",
+      "ok": true,
+      "detail": "7499927"
+    },
+    {
+      "name": "v193_report_present:reports/v1.18/learning_app_build_v193.json",
+      "ok": true,
+      "detail": "96119"
+    },
+    {
+      "name": "v193_report_present:reports/v1.18/learning_app_audit_v193.json",
+      "ok": true,
+      "detail": "24737"
+    },
+    {
+      "name": "v193_report_present:reports/v1.18/project_health_v193.json",
+      "ok": true,
+      "detail": "4791"
+    },
+    {
+      "name": "v193_report_present:reports/v1.18/doc_consistency_v193.json",
+      "ok": true,
+      "detail": "4645"
+    },
+    {
+      "name": "v193_report_present:reports/v1.18/history_guard_v193.json",
+      "ok": true,
+      "detail": "22322"
+    },
+    {
+      "name": "v193_report_present:reports/v1.18/pwa_e2e_v193.json",
+      "ok": true,
+      "detail": "4555"
+    },
+    {
+      "name": "v193_doc_present:docs/LEARNING_LOOP_v1.93.md",
+      "ok": true,
+      "detail": "7535"
+    },
+    {
+      "name": "v193_doc_present:docs/PROJECT_HEALTH_v1.93.md",
+      "ok": true,
+      "detail": "5409"
+    },
+    {
+      "name": "v193_doc_present:docs/UPGRADE_NOTES_v1.93.md",
+      "ok": true,
+      "detail": "3230"
+    },
+    {
+      "name": "v193_doc_present:reports/v1.18/RELEASE_REPORT_v1.93.0.md",
+      "ok": true,
+      "detail": "2465"
+    },
+    {
+      "name": "v193_doc_present:tests/test_v93.py",
+      "ok": true,
+      "detail": "7973"
+    },
+    {
+      "name": "v188_build_version_intact",
+      "ok": true,
+      "detail": "1.88.0"
+    },
+    {
+      "name": "v188_pack_intact",
+      "ok": true,
+      "detail": "1.88.0"
+    },
+    {
+      "name": "v189_build_version_intact",
+      "ok": true,
+      "detail": "1.89.0"
+    },
+    {
+      "name": "v189_pack_intact",
+      "ok": true,
+      "detail": "1.89.0"
+    },
+    {
+      "name": "v190_build_version_intact",
+      "ok": true,
+      "detail": "1.90.0"
+    },
+    {
+      "name": "v190_pack_intact",
+      "ok": true,
+      "detail": "1.90.0"
+    },
+    {
+      "name": "v191_build_version_intact",
+      "ok": true,
+      "detail": "1.91.0"
+    },
+    {
+      "name": "v191_pack_intact",
+      "ok": true,
+      "detail": "1.91.0"
+    },
+    {
+      "name": "v192_build_version_intact",
+      "ok": true,
+      "detail": "1.92.0"
+    },
+    {
+      "name": "v192_pack_intact",
+      "ok": true,
+      "detail": "1.92.0"
+    },
+    {
+      "name": "v193_build_version_intact",
+      "ok": true,
+      "detail": "1.93.0"
+    },
+    {
+      "name": "v193_pack_intact",
+      "ok": true,
+      "detail": "1.93.0"
+    },
+    {
+      "name": "v199_new_present:dist/cijie-learning-loop-v1.99.html",
+      "ok": true,
+      "detail": "7040449"
+    },
+    {
+      "name": "v199_new_present:dist/cijie-pwa-v1.99/index.html",
+      "ok": true,
+      "detail": "7040599"
+    },
+    {
+      "name": "v199_new_present:dist/cijie-pwa-v1.99/manifest.webmanifest",
+      "ok": true,
+      "detail": "720"
+    },
+    {
+      "name": "v199_new_present:dist/cijie-pwa-v1.99/sw.js",
+      "ok": true,
+      "detail": "1483"
+    },
+    {
+      "name": "v199_new_present:dist/cijie-pwa-v1.99/icons/icon-192.png",
+      "ok": true,
+      "detail": "743"
+    },
+    {
+      "name": "v199_new_present:dist/cijie-pwa-v1.99/icons/icon-512.png",
+      "ok": true,
+      "detail": "3073"
+    },
+    {
+      "name": "v199_new_present:reports/v1.18/learning_pack_v199.json",
+      "ok": true,
+      "detail": "9104010"
+    },
+    {
+      "name": "v199_new_present:reports/v1.18/curriculum_volume_v199.json",
+      "ok": true,
+      "detail": "805330"
+    },
+    {
+      "name": "v199_new_present:reports/v1.18/learning_app_build_v199.json",
+      "ok": true,
+      "detail": "443721"
+    },
+    {
+      "name": "v199_new_present:reports/v1.18/learning_app_audit_v199.json",
+      "ok": true,
+      "detail": "39411"
+    },
+    {
+      "name": "v199_new_present:reports/v1.18/pwa_e2e_v199.json",
+      "ok": true,
+      "detail": "4555"
+    },
+    {
+      "name": "v199_new_present:docs/LEARNING_LOOP_v1.99.md",
+      "ok": true,
+      "detail": "13039"
+    },
+    {
+      "name": "v199_new_present:docs/UPGRADE_NOTES_v1.99.md",
+      "ok": true,
+      "detail": "2814"
+    },
+    {
+      "name": "v199_new_present:tests/test_v95.py",
+      "ok": true,
+      "detail": "11378"
+    },
+    {
+      "name": "version_is_1_94_0",
+      "ok": true,
+      "detail": "1.99.0"
+    }
+  ]
+}

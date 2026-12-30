@@ -1,0 +1,331 @@
+{
+  "schema": "cijie-doc-consistency-v199-1.0",
+  "version": "1.99.0",
+  "total": 64,
+  "passed": 64,
+  "failed": 0,
+  "ok": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "version_1_94_0",
+      "ok": true,
+      "detail": "1.99.0"
+    },
+    {
+      "name": "pyproject_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_desc",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pyproject_package_data",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "citation_version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "citation_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zenodo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_copy_sync",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notice_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "roadmap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "model_data_card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sdk",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lexicon_grade",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "learning_doc_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "learning_doc_no_stale",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "upgrade_notes_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "health_doc_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "release_report_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "panel_doc_tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "volume_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "build_hash_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "html_file_hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audit_all",
+      "ok": true,
+      "detail": "137"
+    },
+    {
+      "name": "e2e_all",
+      "ok": true,
+      "detail": "19"
+    },
+    {
+      "name": "health_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_data_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_data_version",
+      "ok": true,
+      "detail": "['1.99.0', '1.99.0']"
+    },
+    {
+      "name": "dist_data_notice_sync",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dist_data_notice_current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_stale_template",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "engine_boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "four_layer_targets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "function_words_258",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "function_words_primary_low_head",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spelling_variants",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "family_ordering",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phrases_1034_quota_1000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "load_simulation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "junior_dual_track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bridge_pack_150",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cet_bridge_packs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "support_content",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme_matrix",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reference_lines_10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dual_load_age",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme_panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "positions_5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pathways_4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "optional_branch_four_layer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mastery_targets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pos_quotas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first_week_pos",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cet_first_week",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readers_precheck",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "alignment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pwa_cache",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "placement_54",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stage_paths_grade_bands",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "synthetic_boundary",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

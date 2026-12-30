@@ -1,5 +1,17 @@
 # 更新日志
 
+## [1.99.0] — 2026-12-30
+- 学习应用 6.9（增量层 `learning_loop_v199.py`）：不改写 v1.98 及更早模块、主词库 15,753 词与冻结主内容库；八学段 150/240/250/140/1,020/1,400/900/1,500 = 5,600 内容词目，词族 5,083，四层口径 5,858 内容词目等效 / 5,341 词族等效，267 个加速自学周。
+- 条件化排课 `conditional_schedule_v199`：school_baseline / strong_self_learner 522 周；zero_prior 604 周（CET-4 70 周、CET-6 102 周）。
+- 高三复习窗口 `senior_exam_mode_v199`：高中 108 周 = 90 周新学 + 18 周复习；school_baseline 9.2 词/周、strong 7.6 词/周达标，zero_prior 15.56 超限。
+- 衔接四模式 `bridge_delivery_modes_v199`：18 周 7.8 词/周（2.24×小学高，可选）；24 周 5.83（独立默认）；嵌入初中合计 7.1（学校默认）；仅补诊断缺口。
+- 低龄读本支撑词分层 `early_reader_pre_teach_v199`：读前必看封顶 5/6/8，其余随文提示；裸覆盖率仍 65.2/80.0/90.6/91.9%。
+- 小学高后移词落地 `primary_high_tier_application_v199`：5 词标 deferred_preview，产出核心 218 词（87.2%），不改冻结词库与 5,600。
+- CET 目标线词族复习包 `cet_optional_review_packs_v199`：CET-4 111 组、CET-6 77 组，新增核心词 0，严格缺口 103/70 保留。
+- 内容深度审计 `course_depth_coverage_v199`：基础八字段 100%，三层完整 8.1%（456 词）；优先补齐 CET-4/CET-6/高中/初中。
+- 验证与产物：审计 **137/137**、E2E **19/19**、项目健康 **39/39**；单文件 `dist/cijie-learning-loop-v1.99.html`（7,040,449 字节，SHA-256 `29953f8581cc0705508679aa2b860ced48b02ae67be560d31712abca3f633164`），PWA `dist/cijie-pwa-v1.99/`（缓存 `cijie-pwa-v1.99.0`）。
+- 版权与诚实边界：未新增词条/义项/短语/用法或 IPA 来源，未引入第三方词频/语料/词典/词表；全部规则为项目原创或 AI 辅助原创（synthetic=true / human_review=false）；真实学生数据 0；不宣称提分或绝对零法律风险。
+
 ## [1.98.0] — 2026-12-30
 - 学习应用 6.8（增量层 `learning_loop_v198.py`）：不改写 v1.97 及更早模块、主词库 15,753 词与冻结主内容库；八学段内容词 150/240/250/140/1,020/1,400/900/1,500 = 5,600，词族 5,083，四层口径 5,858 内容词目等效 / 5,341 词族等效，267 个加速自学周。
 - 诊断驱动入口：`diagnostic_entry_plans_v198` 给出 zero_prior / school_baseline / strong_self_learner 三档；学校基线下初中实际新学 626（可跳过 394）、高中新学 730 / 含复习检测 830（可跳过 570）、CET-4 新学 387 / 含复习检测 458（可跳过 443）、CET-6 新学 515 / 含复习检测 674（可跳过 826）；角色展示别名 `gap_fill -> below_band_1`、`review -> below_band_2plus`，动态角色 `diagnostic_known_skip` / `remediation_learn` / `review_check`；已会比例为 synthetic 规划假设。
