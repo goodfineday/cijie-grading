@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""兼容入口：旧版 v1.93 文档一致性检查委派到当前版本 v1.95（历史报告保留不变）。"""
+"""兼容入口：旧版 v1.93 文档一致性检查委派到当前版本 v1.96（历史报告保留不变）。"""
 from __future__ import annotations
 
 try:
-    from doc_consistency_v195 import check as _check
+    from doc_consistency_v196 import check as _check
 except Exception:  # pragma: no cover
-    from scripts.doc_consistency_v195 import check as _check
+    from scripts.doc_consistency_v196 import check as _check
 
 
 def check() -> dict:

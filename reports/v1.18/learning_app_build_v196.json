@@ -1,0 +1,5535 @@
+{
+  "version": "1.96.0",
+  "kind": "learning_app_build_v196",
+  "synthetic": true,
+  "human_review": false,
+  "real_student_data": false,
+  "calibrated": false,
+  "html_path": "dist/cijie-learning-loop-v1.96.html",
+  "html_bytes": 6698812,
+  "html_sha256": "29d818b278f59bff292f54775140eda959054c1574c0f710b038a73a245320c3",
+  "schema": "cijie-learning-pack-v196-1.0",
+  "app_schema": "cijie-learning-app-v196-1.0",
+  "stage_count": 8,
+  "stages": [
+    "primary_low",
+    "primary_mid",
+    "primary_high",
+    "bridge",
+    "junior",
+    "senior",
+    "cet4",
+    "cet6"
+  ],
+  "core_words_total": 3024,
+  "advanced_words_total": 2576,
+  "total_course_words": 5600,
+  "core_weeks_total": 148,
+  "advanced_weeks_total": 119,
+  "total_weeks": 267,
+  "weekly_reader_rows": 267,
+  "anchor_stories_unique": 16,
+  "anchor_story_assignments": 32,
+  "audio_manifest_rows": 11483,
+  "bundled_audio_files": 0,
+  "storage_contract": {
+    "schema": "cijie-storage-contract-v196-1.0",
+    "local_storage_prefix": "cijie_learning_loop_v196_state_",
+    "profiles_key": "cijie_learning_loop_v192_profiles",
+    "current_profile_key": "cijie_learning_loop_v192_current_profile",
+    "legacy_prefixes": [
+      "cijie_learning_loop_v195_state_",
+      "cijie_learning_loop_v194_state_",
+      "cijie_learning_loop_v193_state_",
+      "cijie_learning_loop_v192_state_",
+      "cijie_learning_loop_v191_state_",
+      "cijie_learning_loop_v190_state_",
+      "cijie_learning_loop_v188_state_",
+      "cijie_learning_loop_v187_state_",
+      "cijie_learning_loop_v186_state_",
+      "cijie_learning_loop_v185_state_"
+    ],
+    "legacy_exact_fallbacks": [
+      "cijie_learning_loop_v185_state",
+      "cijie_learning_loop_v184_state"
+    ],
+    "idb_name": "cijie_learning_v196",
+    "idb_store": "state",
+    "revision_field": "rev",
+    "timestamp_field": "updated_at",
+    "mirror_profiles": true,
+    "snapshots_keep": 5,
+    "snapshot_every_revisions": 10,
+    "conflict_resolution": "higher_rev_then_updated_at",
+    "corrupt_state_policy": "quarantine_raw_then_try_idb_then_fresh",
+    "snapshot_on": [
+      "load",
+      "profile_switch",
+      "every_10_revisions",
+      "before_reset",
+      "before_import"
+    ],
+    "no_cloud": true,
+    "export_import": true,
+    "v185_migration_fix": "prefix_with_trailing_underscore"
+  },
+  "pwa_contract": {
+    "schema": "cijie-pwa-contract-v196-1.0",
+    "name": "词阶 CiJie 学习闭环 6.6（离线 PWA）",
+    "short_name": "词阶 CiJie",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "theme_color": "#0f5c5c",
+    "background_color": "#f7f2e7",
+    "lang": "zh-CN",
+    "cache_name": "cijie-pwa-v1.96.0",
+    "icons": [
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ],
+    "precache": [
+      "./",
+      "./index.html",
+      "./manifest.webmanifest",
+      "./icons/icon-192.png",
+      "./icons/icon-512.png"
+    ],
+    "fetch_strategy": "same_origin_cache_first_then_network",
+    "offline_shell": true,
+    "external_resources": 0,
+    "install_button": true,
+    "boundary": "PWA 解决可安装与离线壳缓存，不新增音频、不替代真人复核；真实手机浏览器矩阵仍待实测。"
+  },
+  "pwa": {
+    "dir": "dist/cijie-pwa-v1.96",
+    "index": "dist/cijie-pwa-v1.96/index.html",
+    "index_sha256": "101ce411d9885c3325a269e806d65352eaded97f65503c4258f6cefda52c2410",
+    "index_bytes": 6698962,
+    "manifest_sha256": "258addc335731ca16f652c9b9b6d99927dcd05133912bb34af5c7eecc09931ed",
+    "sw_sha256": "cd354eab4990d65f242104a25e7c090149f5dd08bc796877eb9d65016a007159",
+    "icons": {
+      "192": {
+        "sha256": "94640a12cfcc048529bf5a71cc669395910bd64483ab0013ebec0f59e7350876",
+        "bytes": 743,
+        "size": [
+          192,
+          192
+        ]
+      },
+      "512": {
+        "sha256": "e49582c4140061c1c102e4f1bf707303363f5c403da52f6d15966e6c7b45a281",
+        "bytes": 3073,
+        "size": [
+          512,
+          512
+        ]
+      }
+    },
+    "manifest": {
+      "name": "词阶 CiJie 学习闭环 6.6（离线 PWA）",
+      "short_name": "词阶 CiJie",
+      "description": "词阶 CiJie 原创英语分级学习离线应用（synthetic=true / human_review=false；不是官方课标或标准化测评）",
+      "id": "./",
+      "start_url": "./index.html",
+      "scope": "./",
+      "display": "standalone",
+      "orientation": "any",
+      "theme_color": "#0f5c5c",
+      "background_color": "#f7f2e7",
+      "lang": "zh-CN",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any maskable"
+        },
+        {
+          "src": "icons/icon-512.png",
+          "sizes": "512x512",
+          "type": "image/png",
+          "purpose": "any maskable"
+        }
+      ]
+    },
+    "cache_name": "cijie-pwa-v1.96.0",
+    "precache": [
+      "./",
+      "./index.html",
+      "./manifest.webmanifest",
+      "./icons/icon-192.png",
+      "./icons/icon-512.png"
+    ]
+  },
+  "curriculum_volume": {
+    "total_words": 5600,
+    "total_word_families": 5083,
+    "total_equivalent_words": 5858,
+    "total_family_equivalent_words": 5341,
+    "function_words_total_unique": 258,
+    "phrase_entries_total": 1034,
+    "phrase_required_total": 1000,
+    "total_weeks": 267,
+    "preset_alignment": {
+      "primary_high_vs_primary_core": {
+        "preset": "primary_core",
+        "preset_words": 800,
+        "preset_eligible_content_words": 605,
+        "prefix_words": 640,
+        "overlap_all": 605,
+        "overlap_all_pct": 94.5,
+        "overlap_eligible": 605,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 94.5
+      },
+      "junior_vs_junior_core": {
+        "preset": "junior_core",
+        "preset_words": 1800,
+        "preset_eligible_content_words": 1530,
+        "prefix_words": 1800,
+        "overlap_all": 1530,
+        "overlap_all_pct": 85.0,
+        "overlap_eligible": 1530,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 85.0
+      },
+      "senior_vs_senior_core": {
+        "preset": "senior_core",
+        "preset_words": 3500,
+        "preset_eligible_content_words": 3157,
+        "prefix_words": 3200,
+        "overlap_all": 3157,
+        "overlap_all_pct": 98.7,
+        "overlap_eligible": 3157,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 98.7
+      },
+      "senior_vs_senior_elective": {
+        "preset": "senior_elective",
+        "preset_words": 4200,
+        "preset_eligible_content_words": 3847,
+        "prefix_words": 3200,
+        "overlap_all": 3200,
+        "overlap_all_pct": 100.0,
+        "overlap_eligible": 3200,
+        "eligible_coverage_pct": 83.2,
+        "prefix_inside_preset_pct": 100.0
+      },
+      "senior_vs_senior_selective": {
+        "preset": "senior_selective",
+        "preset_words": 3100,
+        "preset_eligible_content_words": 2762,
+        "prefix_words": 3200,
+        "overlap_all": 2762,
+        "overlap_all_pct": 86.3,
+        "overlap_eligible": 2762,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 86.3
+      },
+      "senior_vs_cet4_core": {
+        "preset": "cet4_core",
+        "preset_words": 4500,
+        "preset_eligible_content_words": 4143,
+        "prefix_words": 3200,
+        "overlap_all": 3200,
+        "overlap_all_pct": 100.0,
+        "overlap_eligible": 3200,
+        "eligible_coverage_pct": 77.2,
+        "prefix_inside_preset_pct": 100.0
+      },
+      "cet4_vs_cet4_core": {
+        "preset": "cet4_core",
+        "preset_words": 4500,
+        "preset_eligible_content_words": 4143,
+        "prefix_words": 4100,
+        "overlap_all": 4100,
+        "overlap_all_pct": 100.0,
+        "overlap_eligible": 4100,
+        "eligible_coverage_pct": 99.0,
+        "prefix_inside_preset_pct": 100.0
+      },
+      "cet6_vs_cet4_core": {
+        "preset": "cet4_core",
+        "preset_words": 4500,
+        "preset_eligible_content_words": 4143,
+        "prefix_words": 5600,
+        "overlap_all": 4143,
+        "overlap_all_pct": 74.0,
+        "overlap_eligible": 4143,
+        "eligible_coverage_pct": 100.0,
+        "prefix_inside_preset_pct": 74.0
+      },
+      "cet6_vs_cet6_core": {
+        "preset": "cet6_core",
+        "preset_words": 6000,
+        "preset_eligible_content_words": 5625,
+        "prefix_words": 5600,
+        "overlap_all": 5600,
+        "overlap_all_pct": 100.0,
+        "overlap_eligible": 5600,
+        "eligible_coverage_pct": 99.6,
+        "prefix_inside_preset_pct": 100.0
+      }
+    },
+    "cumulative": [
+      {
+        "stage": "primary_low",
+        "cumulative_words": 150,
+        "cumulative_words_if_core_only": 100,
+        "cumulative_word_families": 150,
+        "cumulative_derivation_headwords": 1,
+        "function_words_cumulative": 55,
+        "cumulative_family_equivalent_words": 205,
+        "cumulative_total_equivalent_words": 205,
+        "ratio_pct": 2.7
+      },
+      {
+        "stage": "primary_mid",
+        "cumulative_words": 390,
+        "cumulative_words_if_core_only": 244,
+        "cumulative_word_families": 387,
+        "cumulative_derivation_headwords": 7,
+        "function_words_cumulative": 100,
+        "cumulative_family_equivalent_words": 487,
+        "cumulative_total_equivalent_words": 490,
+        "ratio_pct": 7.0
+      },
+      {
+        "stage": "primary_high",
+        "cumulative_words": 640,
+        "cumulative_words_if_core_only": 394,
+        "cumulative_word_families": 632,
+        "cumulative_derivation_headwords": 12,
+        "function_words_cumulative": 137,
+        "cumulative_family_equivalent_words": 769,
+        "cumulative_total_equivalent_words": 777,
+        "ratio_pct": 11.4
+      },
+      {
+        "stage": "bridge",
+        "cumulative_words": 780,
+        "cumulative_words_if_core_only": 474,
+        "cumulative_word_families": 767,
+        "cumulative_derivation_headwords": 17,
+        "function_words_cumulative": 155,
+        "cumulative_family_equivalent_words": 922,
+        "cumulative_total_equivalent_words": 935,
+        "ratio_pct": 13.9
+      },
+      {
+        "stage": "junior",
+        "cumulative_words": 1800,
+        "cumulative_words_if_core_only": 1074,
+        "cumulative_word_families": 1728,
+        "cumulative_derivation_headwords": 93,
+        "function_words_cumulative": 205,
+        "cumulative_family_equivalent_words": 1933,
+        "cumulative_total_equivalent_words": 2005,
+        "ratio_pct": 32.1
+      },
+      {
+        "stage": "senior",
+        "cumulative_words": 3200,
+        "cumulative_words_if_core_only": 1774,
+        "cumulative_word_families": 2979,
+        "cumulative_derivation_headwords": 266,
+        "function_words_cumulative": 225,
+        "cumulative_family_equivalent_words": 3204,
+        "cumulative_total_equivalent_words": 3425,
+        "ratio_pct": 57.1
+      },
+      {
+        "stage": "cet4",
+        "cumulative_words": 4100,
+        "cumulative_words_if_core_only": 2274,
+        "cumulative_word_families": 3793,
+        "cumulative_derivation_headwords": 373,
+        "function_words_cumulative": 243,
+        "cumulative_family_equivalent_words": 4036,
+        "cumulative_total_equivalent_words": 4343,
+        "ratio_pct": 73.2
+      },
+      {
+        "stage": "cet6",
+        "cumulative_words": 5600,
+        "cumulative_words_if_core_only": 3024,
+        "cumulative_word_families": 5083,
+        "cumulative_derivation_headwords": 595,
+        "function_words_cumulative": 258,
+        "cumulative_family_equivalent_words": 5341,
+        "cumulative_total_equivalent_words": 5858,
+        "ratio_pct": 100.0
+      }
+    ],
+    "cumulative_targets": [
+      150,
+      390,
+      640,
+      780,
+      1800,
+      3200,
+      4100,
+      5600
+    ],
+    "cumulative_word_family_targets": [
+      150,
+      387,
+      632,
+      767,
+      1728,
+      2979,
+      3793,
+      5083
+    ],
+    "cumulative_total_equivalent_targets": [
+      205,
+      490,
+      777,
+      935,
+      2005,
+      3425,
+      4343,
+      5858
+    ],
+    "cumulative_family_equivalent_targets": [
+      205,
+      487,
+      769,
+      922,
+      1933,
+      3204,
+      4036,
+      5341
+    ],
+    "stage_word_targets": {
+      "primary_low": 150,
+      "primary_mid": 240,
+      "primary_high": 250,
+      "bridge": 140,
+      "junior": 1020,
+      "senior": 1400,
+      "cet4": 900,
+      "cet6": 1500
+    },
+    "stage_word_family_targets": {
+      "primary_low": 150,
+      "primary_mid": 237,
+      "primary_high": 245,
+      "bridge": 135,
+      "junior": 961,
+      "senior": 1251,
+      "cet4": 814,
+      "cet6": 1290
+    },
+    "stage_equivalent_targets": {
+      "primary_low": 205,
+      "primary_mid": 490,
+      "primary_high": 777,
+      "bridge": 935,
+      "junior": 2005,
+      "senior": 3425,
+      "cet4": 4343,
+      "cet6": 5858
+    },
+    "stage_family_equivalent_targets": {
+      "primary_low": 205,
+      "primary_mid": 487,
+      "primary_high": 769,
+      "bridge": 922,
+      "junior": 1933,
+      "senior": 3204,
+      "cet4": 4036,
+      "cet6": 5341
+    },
+    "word_family_accounting": {
+      "schema": "cijie-word-family-accounting-v196-1.0",
+      "policy": {
+        "method": "使用词库自有 word_family_id；family_method=derivation 的词目并入其词族，不再单独计为一个词族；base 词目各计一个词族。",
+        "why": "官方词表说明通常不单列可根据构词法推导的派生词，也不列词组短语；只按内容词目与官方词目直接比较会高估项目词量。",
+        "boundary": "词族归并依赖项目自有词库的 word_family_id（人工种子 + 算法派生），不是官方词族表；个别词族仍可能拆分或合并，待真人教师复核。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "total_content_headwords": 5600,
+      "total_word_families": 5083,
+      "total_base_headwords": 5005,
+      "total_derivation_headwords": 595,
+      "derivation_share_of_content_pct": 10.6,
+      "derivation_reduction_vs_headwords": 517,
+      "function_words_total_unique": 258,
+      "total_family_equivalent_words": 5341,
+      "total_headword_equivalent_words": 5858,
+      "cumulative_word_families": {
+        "primary_low": 150,
+        "primary_mid": 387,
+        "primary_high": 632,
+        "bridge": 767,
+        "junior": 1728,
+        "senior": 2979,
+        "cet4": 3793,
+        "cet6": 5083
+      },
+      "cumulative_family_equivalent": {
+        "primary_low": 205,
+        "primary_mid": 487,
+        "primary_high": 769,
+        "bridge": 922,
+        "junior": 1933,
+        "senior": 3204,
+        "cet4": 4036,
+        "cet6": 5341
+      },
+      "by_stage": [
+        {
+          "stage": "primary_low",
+          "name_zh": "小学低年级",
+          "new_content_headwords": 150,
+          "new_word_families": 150,
+          "new_derivation_headwords": 1,
+          "cumulative_content_headwords": 150,
+          "cumulative_word_families": 150,
+          "cumulative_derivation_headwords": 1,
+          "cumulative_base_headwords": 149,
+          "function_words_cumulative": 55,
+          "headword_equivalent_total": 205,
+          "family_equivalent_total": 205,
+          "derivation_share_of_content_pct": 0.7
+        },
+        {
+          "stage": "primary_mid",
+          "name_zh": "小学中年级",
+          "new_content_headwords": 240,
+          "new_word_families": 237,
+          "new_derivation_headwords": 6,
+          "cumulative_content_headwords": 390,
+          "cumulative_word_families": 387,
+          "cumulative_derivation_headwords": 7,
+          "cumulative_base_headwords": 383,
+          "function_words_cumulative": 100,
+          "headword_equivalent_total": 490,
+          "family_equivalent_total": 487,
+          "derivation_share_of_content_pct": 1.8
+        },
+        {
+          "stage": "primary_high",
+          "name_zh": "小学高年级",
+          "new_content_headwords": 250,
+          "new_word_families": 245,
+          "new_derivation_headwords": 5,
+          "cumulative_content_headwords": 640,
+          "cumulative_word_families": 632,
+          "cumulative_derivation_headwords": 12,
+          "cumulative_base_headwords": 628,
+          "function_words_cumulative": 137,
+          "headword_equivalent_total": 777,
+          "family_equivalent_total": 769,
+          "derivation_share_of_content_pct": 1.9
+        },
+        {
+          "stage": "bridge",
+          "name_zh": "小初衔接",
+          "new_content_headwords": 140,
+          "new_word_families": 135,
+          "new_derivation_headwords": 5,
+          "cumulative_content_headwords": 780,
+          "cumulative_word_families": 767,
+          "cumulative_derivation_headwords": 17,
+          "cumulative_base_headwords": 763,
+          "function_words_cumulative": 155,
+          "headword_equivalent_total": 935,
+          "family_equivalent_total": 922,
+          "derivation_share_of_content_pct": 2.2
+        },
+        {
+          "stage": "junior",
+          "name_zh": "初中",
+          "new_content_headwords": 1020,
+          "new_word_families": 961,
+          "new_derivation_headwords": 76,
+          "cumulative_content_headwords": 1800,
+          "cumulative_word_families": 1728,
+          "cumulative_derivation_headwords": 93,
+          "cumulative_base_headwords": 1707,
+          "function_words_cumulative": 205,
+          "headword_equivalent_total": 2005,
+          "family_equivalent_total": 1933,
+          "derivation_share_of_content_pct": 5.2
+        },
+        {
+          "stage": "senior",
+          "name_zh": "高中",
+          "new_content_headwords": 1400,
+          "new_word_families": 1251,
+          "new_derivation_headwords": 173,
+          "cumulative_content_headwords": 3200,
+          "cumulative_word_families": 2979,
+          "cumulative_derivation_headwords": 266,
+          "cumulative_base_headwords": 2934,
+          "function_words_cumulative": 225,
+          "headword_equivalent_total": 3425,
+          "family_equivalent_total": 3204,
+          "derivation_share_of_content_pct": 8.3
+        },
+        {
+          "stage": "cet4",
+          "name_zh": "大学四级（CET-4）",
+          "new_content_headwords": 900,
+          "new_word_families": 814,
+          "new_derivation_headwords": 107,
+          "cumulative_content_headwords": 4100,
+          "cumulative_word_families": 3793,
+          "cumulative_derivation_headwords": 373,
+          "cumulative_base_headwords": 3727,
+          "function_words_cumulative": 243,
+          "headword_equivalent_total": 4343,
+          "family_equivalent_total": 4036,
+          "derivation_share_of_content_pct": 9.1
+        },
+        {
+          "stage": "cet6",
+          "name_zh": "大学六级（CET-6）",
+          "new_content_headwords": 1500,
+          "new_word_families": 1290,
+          "new_derivation_headwords": 222,
+          "cumulative_content_headwords": 5600,
+          "cumulative_word_families": 5083,
+          "cumulative_derivation_headwords": 595,
+          "cumulative_base_headwords": 5005,
+          "function_words_cumulative": 258,
+          "headword_equivalent_total": 5858,
+          "family_equivalent_total": 5341,
+          "derivation_share_of_content_pct": 10.6
+        }
+      ],
+      "reference_comparison": [
+        {
+          "stage": "primary_high",
+          "official_reference": 805,
+          "family_equivalent": 769,
+          "headword_equivalent": 777,
+          "delta_family": -36
+        },
+        {
+          "stage": "junior",
+          "official_reference": 2000,
+          "family_equivalent": 1933,
+          "headword_equivalent": 2005,
+          "delta_family": -67
+        },
+        {
+          "stage": "senior",
+          "official_reference": 3200,
+          "family_equivalent": 3204,
+          "headword_equivalent": 3425,
+          "delta_family": 4
+        },
+        {
+          "stage": "cet4",
+          "official_reference": 4147,
+          "family_equivalent": 4036,
+          "headword_equivalent": 4343,
+          "delta_family": -111
+        },
+        {
+          "stage": "cet6",
+          "official_reference": 5418,
+          "family_equivalent": 5341,
+          "headword_equivalent": 5858,
+          "delta_family": -77
+        }
+      ],
+      "note": "词族归并按词库自有 word_family_id；派生词目不再单独计为一个词族。官方词表通常不单列可推导派生词，因此词族等效是更接近官方的对照层；课程进度仍以内容词目展示。",
+      "synthetic": true,
+      "human_review": false
+    },
+    "family_ordering_v196": {
+      "policy": "同一词族内基础词先于派生词；只在同一学段内做位置校正，保持词集与 grade_band 纯净度不变。跨学段倒置（派生词所在学段早于基础词）单列为前瞻词族，不把基础词跨 band 提前。",
+      "families_with_base_and_derivative": 431,
+      "families_reordered": 44,
+      "within_stage_position_fixes": 44,
+      "example_swaps": [
+        {
+          "family_id": "paint",
+          "stage": "primary_high",
+          "before": [
+            "painter",
+            "paint"
+          ],
+          "after": [
+            "paint",
+            "painter"
+          ],
+          "swapped": [
+            "paint",
+            "painter"
+          ]
+        },
+        {
+          "family_id": "real",
+          "stage": "bridge",
+          "before": [
+            "really",
+            "real"
+          ],
+          "after": [
+            "real",
+            "really"
+          ],
+          "swapped": [
+            "real",
+            "really"
+          ]
+        },
+        {
+          "family_id": "final",
+          "stage": "junior",
+          "before": [
+            "finally",
+            "final"
+          ],
+          "after": [
+            "final",
+            "finally"
+          ],
+          "swapped": [
+            "final",
+            "finally"
+          ]
+        },
+        {
+          "family_id": "immediate",
+          "stage": "junior",
+          "before": [
+            "immediately",
+            "immediate"
+          ],
+          "after": [
+            "immediate",
+            "immediately"
+          ],
+          "swapped": [
+            "immediate",
+            "immediately"
+          ]
+        },
+        {
+          "family_id": "entire",
+          "stage": "junior",
+          "before": [
+            "entirely",
+            "entire"
+          ],
+          "after": [
+            "entire",
+            "entirely"
+          ],
+          "swapped": [
+            "entire",
+            "entirely"
+          ]
+        },
+        {
+          "family_id": "eager",
+          "stage": "junior",
+          "before": [
+            "eagerly",
+            "eager"
+          ],
+          "after": [
+            "eager",
+            "eagerly"
+          ],
+          "swapped": [
+            "eager",
+            "eagerly"
+          ]
+        },
+        {
+          "family_id": "agree",
+          "stage": "junior",
+          "before": [
+            "agreement",
+            "agree"
+          ],
+          "after": [
+            "agree",
+            "agreement"
+          ],
+          "swapped": [
+            "agree",
+            "agreement"
+          ]
+        },
+        {
+          "family_id": "evident",
+          "stage": "junior",
+          "before": [
+            "evidently",
+            "evident"
+          ],
+          "after": [
+            "evident",
+            "evidently"
+          ],
+          "swapped": [
+            "evident",
+            "evidently"
+          ]
+        },
+        {
+          "family_id": "rapid",
+          "stage": "junior",
+          "before": [
+            "rapidly",
+            "rapid"
+          ],
+          "after": [
+            "rapid",
+            "rapidly"
+          ],
+          "swapped": [
+            "rapid",
+            "rapidly"
+          ]
+        },
+        {
+          "family_id": "consider",
+          "stage": "junior",
+          "before": [
+            "considerable",
+            "consider"
+          ],
+          "after": [
+            "consider",
+            "considerable"
+          ],
+          "swapped": [
+            "consider",
+            "considerable"
+          ]
+        },
+        {
+          "family_id": "apparent",
+          "stage": "junior",
+          "before": [
+            "apparently",
+            "apparent"
+          ],
+          "after": [
+            "apparent",
+            "apparently"
+          ],
+          "swapped": [
+            "apparent",
+            "apparently"
+          ]
+        },
+        {
+          "family_id": "actual",
+          "stage": "junior",
+          "before": [
+            "actually",
+            "actual"
+          ],
+          "after": [
+            "actual",
+            "actually"
+          ],
+          "swapped": [
+            "actual",
+            "actually"
+          ]
+        }
+      ],
+      "remaining_violations": 36,
+      "cross_stage_deferred_count": 35,
+      "cross_stage_deferred_examples": [
+        {
+          "family_id": "teach",
+          "base": "teach",
+          "derivative": "teacher",
+          "derivative_stage": "primary_low",
+          "base_stage": "primary_high",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "teach",
+            "zh": "教；讲授",
+            "example": "She will teach us a simple song.",
+            "example_zh": "她会教我们一首简单的歌。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "care",
+          "base": "care",
+          "derivative": "careful",
+          "derivative_stage": "primary_mid",
+          "base_stage": "bridge",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "care",
+            "zh": "关心；照料；小心",
+            "example": "Handle the glass bowl with care.",
+            "example_zh": "拿玻璃碗时要小心。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "fame",
+          "base": "fame",
+          "derivative": "famous",
+          "derivative_stage": "primary_mid",
+          "base_stage": "senior",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "fame",
+            "zh": "名声",
+            "example": "The song brought her fame.",
+            "example_zh": "这首歌让她出了名。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "cheer",
+          "base": "cheer",
+          "derivative": "cheerful",
+          "derivative_stage": "primary_mid",
+          "base_stage": "junior",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "cheer",
+            "zh": "欢呼；鼓励",
+            "example": "The crowd began to cheer.",
+            "example_zh": "人群开始欢呼起来。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "busy",
+          "base": "busy",
+          "derivative": "business",
+          "derivative_stage": "bridge",
+          "base_stage": "junior",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "busy",
+            "zh": "忙碌的",
+            "example": "My mother is busy in the kitchen.",
+            "example_zh": "我妈妈在厨房里忙碌。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "exact",
+          "base": "exact",
+          "derivative": "exactly",
+          "derivative_stage": "junior",
+          "base_stage": "senior",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "exact",
+            "zh": "精确的；确切的",
+            "example": "Give me the exact number.",
+            "example_zh": "给我确切的数字。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "vary",
+          "base": "vary",
+          "derivative": "various",
+          "derivative_stage": "junior",
+          "base_stage": "cet4",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "vary",
+            "zh": "变化",
+            "example": "Prices vary from shop to shop.",
+            "example_zh": "各家商店的价格各不相同。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "govern",
+          "base": "govern",
+          "derivative": "government",
+          "derivative_stage": "junior",
+          "base_stage": "cet4",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "govern",
+            "zh": "治理",
+            "example": "A mayor helps govern the city.",
+            "example_zh": "市长协助治理这座城市。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "govern",
+          "base": "govern",
+          "derivative": "governor",
+          "derivative_stage": "senior",
+          "base_stage": "cet4",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "govern",
+            "zh": "治理",
+            "example": "A mayor helps govern the city.",
+            "example_zh": "市长协助治理这座城市。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "excite",
+          "base": "excite",
+          "derivative": "excitement",
+          "derivative_stage": "junior",
+          "base_stage": "cet6",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "excite",
+            "zh": "使兴奋",
+            "example": "The science show will excite young readers.",
+            "example_zh": "这场科学秀会激发小读者的兴趣。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "tend",
+          "base": "tend",
+          "derivative": "tender",
+          "derivative_stage": "junior",
+          "base_stage": "senior",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "tend",
+            "zh": "倾向；照料",
+            "example": "Plants tend to grow toward light.",
+            "example_zh": "植物往往朝阳光生长。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        },
+        {
+          "family_id": "nerve",
+          "base": "nerve",
+          "derivative": "nervous",
+          "derivative_stage": "junior",
+          "base_stage": "senior",
+          "handling": "transparent_affix_whole_word_first_with_anchor_preview",
+          "anchor_preview": {
+            "word": "nerve",
+            "zh": "神经；勇气",
+            "example": "He lost his nerve before the speech.",
+            "example_zh": "演讲前他失去了勇气。",
+            "note": "跨学段词族倒置：先整词接触派生词，同时在词卡/教师提示中预览基础词；不把基础词跨 grade_band 提前，保持学段纯净度。"
+          }
+        }
+      ],
+      "anchor_preview_count": 36,
+      "handling_counts_v196": {
+        "transparent_affix_whole_word_first_with_anchor_preview": 30,
+        "short_or_opaque_whole_word_first_with_anchor_preview": 6
+      },
+      "whole_word_first_only_family_count": 78,
+      "whole_word_first_only_examples": [
+        {
+          "family_id": "erase",
+          "words": [
+            "eraser"
+          ],
+          "stages": [
+            "primary_high"
+          ]
+        },
+        {
+          "family_id": "profess",
+          "words": [
+            "professor"
+          ],
+          "stages": [
+            "junior"
+          ]
+        },
+        {
+          "family_id": "careful",
+          "words": [
+            "carefully"
+          ],
+          "stages": [
+            "junior"
+          ]
+        },
+        {
+          "family_id": "electron",
+          "words": [
+            "electronic"
+          ],
+          "stages": [
+            "junior"
+          ]
+        },
+        {
+          "family_id": "natural",
+          "words": [
+            "naturally",
+            "unnatural",
+            "naturalist"
+          ],
+          "stages": [
+            "junior",
+            "cet4",
+            "cet6"
+          ]
+        },
+        {
+          "family_id": "digit",
+          "words": [
+            "digital"
+          ],
+          "stages": [
+            "junior"
+          ]
+        },
+        {
+          "family_id": "occasional",
+          "words": [
+            "occasionally"
+          ],
+          "stages": [
+            "senior"
+          ]
+        },
+        {
+          "family_id": "norm",
+          "words": [
+            "normal"
+          ],
+          "stages": [
+            "senior"
+          ]
+        },
+        {
+          "family_id": "centre",
+          "words": [
+            "central"
+          ],
+          "stages": [
+            "senior"
+          ]
+        },
+        {
+          "family_id": "disappoint",
+          "words": [
+            "disappointment"
+          ],
+          "stages": [
+            "senior"
+          ]
+        },
+        {
+          "family_id": "fear",
+          "words": [
+            "fearful",
+            "fearless"
+          ],
+          "stages": [
+            "senior",
+            "cet6"
+          ]
+        },
+        {
+          "family_id": "equip",
+          "words": [
+            "equipment"
+          ],
+          "stages": [
+            "senior"
+          ]
+        }
+      ],
+      "note": "仅含派生词、课程内没有基础词的词族按整词先学处理，已单独列出；基础词/派生词均按词库自有 word_family_id 与 family_method 判定。跨学段倒置不搬动基础词（避免破坏 grade_band 纯净度），改为逐项分类补充 anchor_preview 基础词预览，全部 35 项均有可读预览。",
+      "synthetic": true,
+      "human_review": false
+    },
+    "spelling_variant_accounting_v196": {
+      "policy": {
+        "rule": "同一拼写变体组只保留一个主词条（默认美式常见拼写）；另一变体不占课程新词位，在词卡/说明中作为 spelling_variants 展示。",
+        "refill_rule": "被移除的变体在同学段选词池中按原有优先顺序顺延补位，保持八学段 150/240/250/140/1020/1400/900/1500 与总量 5,600 不变、四层口径可重算。",
+        "groups_count": 30,
+        "groups": [
+          {
+            "preferred": "color",
+            "variant": "colour"
+          },
+          {
+            "preferred": "center",
+            "variant": "centre"
+          },
+          {
+            "preferred": "theater",
+            "variant": "theatre"
+          },
+          {
+            "preferred": "favorite",
+            "variant": "favourite"
+          },
+          {
+            "preferred": "honor",
+            "variant": "honour"
+          },
+          {
+            "preferred": "labor",
+            "variant": "labour"
+          },
+          {
+            "preferred": "neighbor",
+            "variant": "neighbour"
+          },
+          {
+            "preferred": "gray",
+            "variant": "grey"
+          },
+          {
+            "preferred": "mom",
+            "variant": "mum"
+          },
+          {
+            "preferred": "program",
+            "variant": "programme"
+          },
+          {
+            "preferred": "practice",
+            "variant": "practise"
+          },
+          {
+            "preferred": "realize",
+            "variant": "realise"
+          },
+          {
+            "preferred": "defense",
+            "variant": "defence"
+          },
+          {
+            "preferred": "offense",
+            "variant": "offence"
+          },
+          {
+            "preferred": "behavior",
+            "variant": "behaviour"
+          },
+          {
+            "preferred": "harbor",
+            "variant": "harbour"
+          },
+          {
+            "preferred": "humor",
+            "variant": "humour"
+          },
+          {
+            "preferred": "odor",
+            "variant": "odour"
+          },
+          {
+            "preferred": "favor",
+            "variant": "favour"
+          },
+          {
+            "preferred": "parlor",
+            "variant": "parlour"
+          },
+          {
+            "preferred": "armor",
+            "variant": "armour"
+          },
+          {
+            "preferred": "endeavor",
+            "variant": "endeavour"
+          },
+          {
+            "preferred": "recognize",
+            "variant": "recognise"
+          },
+          {
+            "preferred": "mold",
+            "variant": "mould"
+          },
+          {
+            "preferred": "plow",
+            "variant": "plough"
+          },
+          {
+            "preferred": "catalog",
+            "variant": "catalogue"
+          },
+          {
+            "preferred": "airplane",
+            "variant": "aeroplane"
+          },
+          {
+            "preferred": "tire",
+            "variant": "tyre"
+          },
+          {
+            "preferred": "curb",
+            "variant": "kerb"
+          },
+          {
+            "preferred": "draft",
+            "variant": "draught"
+          }
+        ],
+        "note": "30 组均为常见英美拼写差异（v1.96 新增 mold/plow/catalog/airplane/tire/curb/draft）；不以变体重复计入课程词量，也不删除词库主表（主词库 15,753 条保持冻结）。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "groups_total": 30,
+      "variants_removed_from_course_pools": 26,
+      "removed_words": [
+        "armour",
+        "behaviour",
+        "catalogue",
+        "centre",
+        "colour",
+        "defence",
+        "endeavour",
+        "favour",
+        "favourite",
+        "grey",
+        "harbour",
+        "honour",
+        "humour",
+        "labour",
+        "mould",
+        "mum",
+        "neighbour",
+        "odour",
+        "offence",
+        "parlour",
+        "plough",
+        "practise",
+        "programme",
+        "realise",
+        "recognise",
+        "theatre"
+      ],
+      "note": "被移除的拼写变体不占词位；同池顺延补位后仍保持 5,600 内容词目。"
+    },
+    "load_simulation_v196": {
+      "schema": "cijie-load-simulation-v196-1.0",
+      "policy": {
+        "daily_minutes_cap_by_stage": {
+          "primary_low": 15,
+          "primary_mid": 20,
+          "primary_high": 25,
+          "bridge": 25,
+          "junior": 30,
+          "senior": 35,
+          "cet4": 35,
+          "cet6": 40
+        },
+        "weekly_total_minutes_cap_by_stage": {
+          "primary_low": 75,
+          "primary_mid": 100,
+          "primary_high": 125,
+          "bridge": 125,
+          "junior": 150,
+          "senior": 175,
+          "cet4": 175,
+          "cet6": 200
+        },
+        "accelerated_week_words_cap_by_stage": {
+          "primary_low": 8,
+          "primary_mid": 8,
+          "primary_high": 10,
+          "bridge": 10,
+          "junior": 20,
+          "senior": 25,
+          "cet4": 25,
+          "cet6": 30
+        },
+        "accelerated_mode_default": false,
+        "default_mode": "school_sync",
+        "accelerated_mode_opt_in": true,
+        "early_primary_acceleration_requires_guardian": true,
+        "note": "封顶针对“复习+新词+阅读+输出”的每日总时长，不是只算新词；小学低/中默认学校同步，不默认开启加速周或挑战强度；低于封顶时优先保复习与听读。v1.96 增加确定性间隔重复负荷模拟以验证封顶可行性。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "assumptions": {
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ],
+        "new_word_minutes": 1.6,
+        "review_word_minutes": 0.35,
+        "reading_output_base_minutes_by_stage": {
+          "primary_low": 6,
+          "primary_mid": 6,
+          "primary_high": 7,
+          "bridge": 7,
+          "junior": 10,
+          "senior": 12,
+          "cet4": 12,
+          "cet6": 14
+        },
+        "new_words_schedule": "每周 5 个学习日（周一至周五）均分每周新词，周末不排新词但仍可能有到期复习/轻量阅读",
+        "weekly_cap_basis": "周总封顶按 5 个学习日（周一至周五）合计；周末轻量复习单独记录，不计入周总封顶",
+        "simulation_days": 90,
+        "listening_speaking_minutes_by_stage": {
+          "primary_low": 4,
+          "primary_mid": 4,
+          "primary_high": 5,
+          "bridge": 5,
+          "junior": 6,
+          "senior": 8,
+          "cet4": 8,
+          "cet6": 9
+        },
+        "spelling_extra_minutes_per_new_word": 0.45,
+        "error_retry_minutes_per_review": 0.12,
+        "weekly_assessment_minutes_by_stage": {
+          "primary_low": 8,
+          "primary_mid": 8,
+          "primary_high": 10,
+          "bridge": 10,
+          "junior": 15,
+          "senior": 18,
+          "cet4": 18,
+          "cet6": 20
+        },
+        "full_scenario": "完整学习日 = 简化场景（新词+间隔复习+阅读输出）+ 听说跟读 + 拼写加练 + 错词回炉 + 阶段测评（按 5 个学习日均摊）；用于检验原封顶是否偏乐观。",
+        "note": "以稳定期 90 天逐日模拟；复习按 1/3/7/14/30 天间隔各一次，未计入真实遗忘与补练；分钟假设为项目规划值，待真实试点校准。full_learning 为更接近完整学习日的保守场景，若超出封顶会如实标记，不把它藏起来。"
+      },
+      "by_stage": {
+        "primary_low": {
+          "weekly_new_words": 10,
+          "stage_total_words": 150,
+          "recommended_weeks_for_full_cap": 39,
+          "accelerated_speedup_ratio": 2.56,
+          "full_peak_cap_utilization_pct": 136.0,
+          "daily_new_words_avg": 2.0,
+          "steady_avg_daily_minutes": 10.82,
+          "steady_peak_daily_minutes": 12.7,
+          "peak_day": 32,
+          "peak_reviews_due": 10.0,
+          "daily_minutes_cap": 15,
+          "headroom_minutes": 2.3,
+          "fits_daily_cap": true,
+          "weekly_peak_minutes": 60.0,
+          "weekly_weekday_peak_minutes": 60.0,
+          "weekend_light_peak_minutes": 15.5,
+          "weekly_total_cap": 75,
+          "fits_weekly_cap": true,
+          "full_learning": {
+            "steady_avg_daily_minutes": 17.48,
+            "steady_peak_daily_minutes": 20.4,
+            "peak_day": 32,
+            "daily_minutes_cap": 15,
+            "headroom_minutes": -5.4,
+            "fits_daily_cap": false,
+            "weekly_weekday_peak_minutes": 97.3,
+            "weekly_total_cap": 75,
+            "headroom_minutes_weekly": -22.3,
+            "fits_weekly_cap": false,
+            "delta_vs_simplified_peak": 7.7,
+            "recommended_weekly_new_words_for_full_cap": 3.9,
+            "components": {
+              "listening_speaking_daily": 4.0,
+              "spelling_extra_per_new_word": 0.45,
+              "error_retry_per_review": 0.12,
+              "assessment_daily_amortized": 1.6
+            }
+          }
+        },
+        "primary_mid": {
+          "weekly_new_words": 12,
+          "stage_total_words": 240,
+          "recommended_weeks_for_full_cap": 26,
+          "accelerated_speedup_ratio": 1.26,
+          "full_peak_cap_utilization_pct": 110.8,
+          "daily_new_words_avg": 2.4,
+          "steady_avg_daily_minutes": 11.79,
+          "steady_peak_daily_minutes": 14.04,
+          "peak_day": 32,
+          "peak_reviews_due": 12.0,
+          "daily_minutes_cap": 20,
+          "headroom_minutes": 5.96,
+          "fits_daily_cap": true,
+          "weekly_peak_minutes": 66.0,
+          "weekly_weekday_peak_minutes": 66.0,
+          "weekend_light_peak_minutes": 16.2,
+          "weekly_total_cap": 100,
+          "fits_weekly_cap": true,
+          "full_learning": {
+            "steady_avg_daily_minutes": 18.75,
+            "steady_peak_daily_minutes": 22.16,
+            "peak_day": 32,
+            "daily_minutes_cap": 20,
+            "headroom_minutes": -2.16,
+            "fits_daily_cap": false,
+            "weekly_weekday_peak_minutes": 105.2,
+            "weekly_total_cap": 100,
+            "headroom_minutes_weekly": -5.2,
+            "fits_weekly_cap": false,
+            "delta_vs_simplified_peak": 8.12,
+            "recommended_weekly_new_words_for_full_cap": 9.5,
+            "components": {
+              "listening_speaking_daily": 4.0,
+              "spelling_extra_per_new_word": 0.45,
+              "error_retry_per_review": 0.12,
+              "assessment_daily_amortized": 1.6
+            }
+          }
+        },
+        "primary_high": {
+          "weekly_new_words": 10,
+          "stage_total_words": 250,
+          "recommended_weeks_for_full_cap": 25,
+          "accelerated_speedup_ratio": 1.0,
+          "full_peak_cap_utilization_pct": 91.2,
+          "daily_new_words_avg": 2.0,
+          "steady_avg_daily_minutes": 11.82,
+          "steady_peak_daily_minutes": 13.7,
+          "peak_day": 32,
+          "peak_reviews_due": 10.0,
+          "daily_minutes_cap": 25,
+          "headroom_minutes": 11.3,
+          "fits_daily_cap": true,
+          "weekly_peak_minutes": 65.0,
+          "weekly_weekday_peak_minutes": 65.0,
+          "weekend_light_peak_minutes": 17.5,
+          "weekly_total_cap": 125,
+          "fits_weekly_cap": true,
+          "full_learning": {
+            "steady_avg_daily_minutes": 19.77,
+            "steady_peak_daily_minutes": 22.8,
+            "peak_day": 32,
+            "daily_minutes_cap": 25,
+            "headroom_minutes": 2.2,
+            "fits_daily_cap": true,
+            "weekly_weekday_peak_minutes": 109.3,
+            "weekly_total_cap": 125,
+            "headroom_minutes_weekly": 15.7,
+            "fits_weekly_cap": true,
+            "delta_vs_simplified_peak": 9.1,
+            "recommended_weekly_new_words_for_full_cap": 10.0,
+            "components": {
+              "listening_speaking_daily": 5.0,
+              "spelling_extra_per_new_word": 0.45,
+              "error_retry_per_review": 0.12,
+              "assessment_daily_amortized": 2.0
+            }
+          }
+        },
+        "bridge": {
+          "weekly_new_words": 10,
+          "stage_total_words": 140,
+          "recommended_weeks_for_full_cap": 14,
+          "accelerated_speedup_ratio": 1.0,
+          "full_peak_cap_utilization_pct": 91.2,
+          "daily_new_words_avg": 2.0,
+          "steady_avg_daily_minutes": 11.82,
+          "steady_peak_daily_minutes": 13.7,
+          "peak_day": 32,
+          "peak_reviews_due": 10.0,
+          "daily_minutes_cap": 25,
+          "headroom_minutes": 11.3,
+          "fits_daily_cap": true,
+          "weekly_peak_minutes": 65.0,
+          "weekly_weekday_peak_minutes": 65.0,
+          "weekend_light_peak_minutes": 17.5,
+          "weekly_total_cap": 125,
+          "fits_weekly_cap": true,
+          "full_learning": {
+            "steady_avg_daily_minutes": 19.77,
+            "steady_peak_daily_minutes": 22.8,
+            "peak_day": 32,
+            "daily_minutes_cap": 25,
+            "headroom_minutes": 2.2,
+            "fits_daily_cap": true,
+            "weekly_weekday_peak_minutes": 109.3,
+            "weekly_total_cap": 125,
+            "headroom_minutes_weekly": 15.7,
+            "fits_weekly_cap": true,
+            "delta_vs_simplified_peak": 9.1,
+            "recommended_weekly_new_words_for_full_cap": 10.0,
+            "components": {
+              "listening_speaking_daily": 5.0,
+              "spelling_extra_per_new_word": 0.45,
+              "error_retry_per_review": 0.12,
+              "assessment_daily_amortized": 2.0
+            }
+          }
+        },
+        "junior": {
+          "weekly_new_words": 20,
+          "stage_total_words": 1020,
+          "recommended_weeks_for_full_cap": 82,
+          "accelerated_speedup_ratio": 1.6,
+          "full_peak_cap_utilization_pct": 122.0,
+          "daily_new_words_avg": 4.0,
+          "steady_avg_daily_minutes": 19.65,
+          "steady_peak_daily_minutes": 23.4,
+          "peak_day": 32,
+          "peak_reviews_due": 20.0,
+          "daily_minutes_cap": 30,
+          "headroom_minutes": 6.6,
+          "fits_daily_cap": true,
+          "weekly_peak_minutes": 110.0,
+          "weekly_weekday_peak_minutes": 110.0,
+          "weekend_light_peak_minutes": 27.0,
+          "weekly_total_cap": 150,
+          "fits_weekly_cap": true,
+          "full_learning": {
+            "steady_avg_daily_minutes": 30.83,
+            "steady_peak_daily_minutes": 36.6,
+            "peak_day": 32,
+            "daily_minutes_cap": 30,
+            "headroom_minutes": -6.6,
+            "fits_daily_cap": false,
+            "weekly_weekday_peak_minutes": 173.6,
+            "weekly_total_cap": 150,
+            "headroom_minutes_weekly": -23.6,
+            "fits_weekly_cap": false,
+            "delta_vs_simplified_peak": 13.2,
+            "recommended_weekly_new_words_for_full_cap": 12.5,
+            "components": {
+              "listening_speaking_daily": 6.0,
+              "spelling_extra_per_new_word": 0.45,
+              "error_retry_per_review": 0.12,
+              "assessment_daily_amortized": 3.0
+            }
+          }
+        },
+        "senior": {
+          "weekly_new_words": 25,
+          "stage_total_words": 1400,
+          "recommended_weeks_for_full_cap": 108,
+          "accelerated_speedup_ratio": 1.92,
+          "full_peak_cap_utilization_pct": 130.3,
+          "daily_new_words_avg": 5.0,
+          "steady_avg_daily_minutes": 24.06,
+          "steady_peak_daily_minutes": 28.75,
+          "peak_day": 32,
+          "peak_reviews_due": 25.0,
+          "daily_minutes_cap": 35,
+          "headroom_minutes": 6.25,
+          "fits_daily_cap": true,
+          "weekly_peak_minutes": 135.0,
+          "weekly_weekday_peak_minutes": 135.0,
+          "weekend_light_peak_minutes": 32.8,
+          "weekly_total_cap": 175,
+          "fits_weekly_cap": true,
+          "full_learning": {
+            "steady_avg_daily_minutes": 38.42,
+            "steady_peak_daily_minutes": 45.6,
+            "peak_day": 32,
+            "daily_minutes_cap": 35,
+            "headroom_minutes": -10.6,
+            "fits_daily_cap": false,
+            "weekly_weekday_peak_minutes": 216.2,
+            "weekly_total_cap": 175,
+            "headroom_minutes_weekly": -41.2,
+            "fits_weekly_cap": false,
+            "delta_vs_simplified_peak": 16.85,
+            "recommended_weekly_new_words_for_full_cap": 13.0,
+            "components": {
+              "listening_speaking_daily": 8.0,
+              "spelling_extra_per_new_word": 0.45,
+              "error_retry_per_review": 0.12,
+              "assessment_daily_amortized": 3.6
+            }
+          }
+        },
+        "cet4": {
+          "weekly_new_words": 25,
+          "stage_total_words": 900,
+          "recommended_weeks_for_full_cap": 70,
+          "accelerated_speedup_ratio": 1.92,
+          "full_peak_cap_utilization_pct": 130.3,
+          "daily_new_words_avg": 5.0,
+          "steady_avg_daily_minutes": 24.06,
+          "steady_peak_daily_minutes": 28.75,
+          "peak_day": 32,
+          "peak_reviews_due": 25.0,
+          "daily_minutes_cap": 35,
+          "headroom_minutes": 6.25,
+          "fits_daily_cap": true,
+          "weekly_peak_minutes": 135.0,
+          "weekly_weekday_peak_minutes": 135.0,
+          "weekend_light_peak_minutes": 32.8,
+          "weekly_total_cap": 175,
+          "fits_weekly_cap": true,
+          "full_learning": {
+            "steady_avg_daily_minutes": 38.42,
+            "steady_peak_daily_minutes": 45.6,
+            "peak_day": 32,
+            "daily_minutes_cap": 35,
+            "headroom_minutes": -10.6,
+            "fits_daily_cap": false,
+            "weekly_weekday_peak_minutes": 216.2,
+            "weekly_total_cap": 175,
+            "headroom_minutes_weekly": -41.2,
+            "fits_weekly_cap": false,
+            "delta_vs_simplified_peak": 16.85,
+            "recommended_weekly_new_words_for_full_cap": 13.0,
+            "components": {
+              "listening_speaking_daily": 8.0,
+              "spelling_extra_per_new_word": 0.45,
+              "error_retry_per_review": 0.12,
+              "assessment_daily_amortized": 3.6
+            }
+          }
+        },
+        "cet6": {
+          "weekly_new_words": 30,
+          "stage_total_words": 1500,
+          "recommended_weeks_for_full_cap": 102,
+          "accelerated_speedup_ratio": 2.03,
+          "full_peak_cap_utilization_pct": 133.5,
+          "daily_new_words_avg": 6.0,
+          "steady_avg_daily_minutes": 28.48,
+          "steady_peak_daily_minutes": 34.1,
+          "peak_day": 32,
+          "peak_reviews_due": 30.0,
+          "daily_minutes_cap": 40,
+          "headroom_minutes": 5.9,
+          "fits_daily_cap": true,
+          "weekly_peak_minutes": 160.0,
+          "weekly_weekday_peak_minutes": 160.0,
+          "weekend_light_peak_minutes": 38.5,
+          "weekly_total_cap": 200,
+          "fits_weekly_cap": true,
+          "full_learning": {
+            "steady_avg_daily_minutes": 44.88,
+            "steady_peak_daily_minutes": 53.4,
+            "peak_day": 32,
+            "daily_minutes_cap": 40,
+            "headroom_minutes": -13.4,
+            "fits_daily_cap": false,
+            "weekly_weekday_peak_minutes": 252.9,
+            "weekly_total_cap": 200,
+            "headroom_minutes_weekly": -52.9,
+            "fits_weekly_cap": false,
+            "delta_vs_simplified_peak": 19.3,
+            "recommended_weekly_new_words_for_full_cap": 14.8,
+            "components": {
+              "listening_speaking_daily": 9.0,
+              "spelling_extra_per_new_word": 0.45,
+              "error_retry_per_review": 0.12,
+              "assessment_daily_amortized": 4.0
+            }
+          }
+        }
+      },
+      "all_fit_daily_cap": true,
+      "all_fit_weekly_cap": true,
+      "all_fit_full_daily_cap": false,
+      "all_fit_full_weekly_cap": false,
+      "note": "确定性规划模拟；simplified 与 full_learning 两套结果并列披露，full_learning 超封顶时如实显示负余量，建议通过降低每周新词/延长周数/拆分任务解决；synthetic=true / human_review=false / real_student_data=false。",
+      "synthetic": true,
+      "human_review": false
+    },
+    "phrase_supplement_v196": {
+      "schema": "cijie-phrase-supplement-v196-1.0",
+      "total_supplement_added": 441,
+      "all_required_targets_fit": true
+    },
+    "learning_role_policy_v196": {
+      "policy": {
+        "schema": "cijie-learning-role-v196-1.0",
+        "definition": {
+          "first_time": "本学段首次新学：词库带位处于本学段目标带位区间（初中 G4–G5、高中 G5–G6、CET-4 G6–G7、CET-6 G7，小学各段为 G1–G3 对应区间）。",
+          "enrichment": "高阶拓展/前瞻：词库带位高于本学段目标带上限 2 带及以上（如初中 G6–G7、高中 G7）。",
+          "gap_fill": "前序学段补漏：词库带位低于本学段目标带位下限 1 带（如初中 G3、高中 G4、CET-4 G5、CET-6 G6）。",
+          "review": "前序学段复现/复习：词库带位低于本学段目标带位下限 2 带及以上（如高中 G3、CET-4 G4 及以下、CET-6 G5 及以下）。"
+        },
+        "target_floor_band": {
+          "primary_low": 1,
+          "primary_mid": 2,
+          "primary_high": 1,
+          "bridge": 3,
+          "junior": 4,
+          "senior": 5,
+          "cet4": 6,
+          "cet6": 7
+        },
+        "target_ceiling_band": {
+          "primary_low": 1,
+          "primary_mid": 2,
+          "primary_high": 3,
+          "bridge": 4,
+          "junior": 5,
+          "senior": 6,
+          "cet4": 7,
+          "cet6": 7
+        },
+        "on_or_above_rule": "学段新增词中词库带位 >= 学段目标下限（floor）的占比，称为“学段带位纯度”。它衡量新增词中真正属于本学段或更高带位的比例；gap_fill/review 反映学段内补前序常见词，不等于错误，但必须在学段结构中如实披露。",
+        "note": "带位来自项目自有词库 grade_band（G1–G7 映射小低→CET-6），是项目内部难度带，不是官方课标或考试等级。v1.96 起每张词卡带 learning_role_v196，供应用层按角色分层布置学习任务：first_time/enrichment 计新学，gap_fill 可快速过或并入补漏，review 只做复习检测。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "by_stage_summary": {
+        "primary_low": {
+          "total_new_words": 150,
+          "counts": {
+            "first_time": 150,
+            "enrichment": 0,
+            "gap_fill": 0,
+            "review": 0
+          },
+          "pct": {
+            "first_time": 100.0,
+            "enrichment": 0.0,
+            "gap_fill": 0.0,
+            "review": 0.0
+          },
+          "on_or_above_stage_band": 150,
+          "stage_band_purity_pct": 100.0,
+          "below_stage_band_count": 0,
+          "below_stage_band_pct": 0.0
+        },
+        "primary_mid": {
+          "total_new_words": 240,
+          "counts": {
+            "first_time": 240,
+            "enrichment": 0,
+            "gap_fill": 0,
+            "review": 0
+          },
+          "pct": {
+            "first_time": 100.0,
+            "enrichment": 0.0,
+            "gap_fill": 0.0,
+            "review": 0.0
+          },
+          "on_or_above_stage_band": 240,
+          "stage_band_purity_pct": 100.0,
+          "below_stage_band_count": 0,
+          "below_stage_band_pct": 0.0
+        },
+        "primary_high": {
+          "total_new_words": 250,
+          "counts": {
+            "first_time": 250,
+            "enrichment": 0,
+            "gap_fill": 0,
+            "review": 0
+          },
+          "pct": {
+            "first_time": 100.0,
+            "enrichment": 0.0,
+            "gap_fill": 0.0,
+            "review": 0.0
+          },
+          "on_or_above_stage_band": 250,
+          "stage_band_purity_pct": 100.0,
+          "below_stage_band_count": 0,
+          "below_stage_band_pct": 0.0
+        },
+        "bridge": {
+          "total_new_words": 140,
+          "counts": {
+            "first_time": 140,
+            "enrichment": 0,
+            "gap_fill": 0,
+            "review": 0
+          },
+          "pct": {
+            "first_time": 100.0,
+            "enrichment": 0.0,
+            "gap_fill": 0.0,
+            "review": 0.0
+          },
+          "on_or_above_stage_band": 140,
+          "stage_band_purity_pct": 100.0,
+          "below_stage_band_count": 0,
+          "below_stage_band_pct": 0.0
+        },
+        "junior": {
+          "total_new_words": 1020,
+          "counts": {
+            "first_time": 314,
+            "enrichment": 50,
+            "gap_fill": 656,
+            "review": 0
+          },
+          "pct": {
+            "first_time": 30.8,
+            "enrichment": 4.9,
+            "gap_fill": 64.3,
+            "review": 0.0
+          },
+          "on_or_above_stage_band": 364,
+          "stage_band_purity_pct": 35.7,
+          "below_stage_band_count": 656,
+          "below_stage_band_pct": 64.3
+        },
+        "senior": {
+          "total_new_words": 1400,
+          "counts": {
+            "first_time": 556,
+            "enrichment": 61,
+            "gap_fill": 283,
+            "review": 500
+          },
+          "pct": {
+            "first_time": 39.7,
+            "enrichment": 4.4,
+            "gap_fill": 20.2,
+            "review": 35.7
+          },
+          "on_or_above_stage_band": 617,
+          "stage_band_purity_pct": 44.1,
+          "below_stage_band_count": 783,
+          "below_stage_band_pct": 55.9
+        },
+        "cet4": {
+          "total_new_words": 900,
+          "counts": {
+            "first_time": 280,
+            "enrichment": 0,
+            "gap_fill": 267,
+            "review": 353
+          },
+          "pct": {
+            "first_time": 31.1,
+            "enrichment": 0.0,
+            "gap_fill": 29.7,
+            "review": 39.2
+          },
+          "on_or_above_stage_band": 280,
+          "stage_band_purity_pct": 31.1,
+          "below_stage_band_count": 620,
+          "below_stage_band_pct": 68.9
+        },
+        "cet6": {
+          "total_new_words": 1500,
+          "counts": {
+            "first_time": 387,
+            "enrichment": 0,
+            "gap_fill": 320,
+            "review": 793
+          },
+          "pct": {
+            "first_time": 25.8,
+            "enrichment": 0.0,
+            "gap_fill": 21.3,
+            "review": 52.9
+          },
+          "on_or_above_stage_band": 387,
+          "stage_band_purity_pct": 25.8,
+          "below_stage_band_count": 1113,
+          "below_stage_band_pct": 74.2
+        }
+      },
+      "low_purity_stages_below_50pct": [
+        "junior",
+        "senior",
+        "cet4",
+        "cet6"
+      ],
+      "note": "学段带位纯度 < 50% 的学段会在面板中标记；这表示该学段新增词中一半以上是前序常见词补漏/复习，不是词库错误，但不能按“全新难度带”宣传。应用层可据 learning_role_v196 分层布置。",
+      "synthetic": true,
+      "human_review": false
+    },
+    "pacing_modes_v196": {
+      "schema": "cijie-pacing-modes-v196-1.0",
+      "default_mode": "school_sync",
+      "self_study_default_mode": "standard_sustainable",
+      "accelerated_mode_default": false,
+      "modes": {
+        "school_sync": {
+          "name_zh": "学校同步（默认）",
+          "description": "按学校教学周参考推进；大学阶段 CET-4 按约 72 周、CET-6 按约 108 周，不再把四六级压成 36/50 周冲刺。",
+          "by_stage": {
+            "primary_low": {
+              "weekly_new_words": 2.1,
+              "weeks": 72,
+              "weekly_new_not_above_sustainable_recommendation": true,
+              "recommended_weekly_new_words_for_full_cap": 3.9
+            },
+            "primary_mid": {
+              "weekly_new_words": 3.3,
+              "weeks": 72,
+              "weekly_new_not_above_sustainable_recommendation": true,
+              "recommended_weekly_new_words_for_full_cap": 9.5
+            },
+            "primary_high": {
+              "weekly_new_words": 3.5,
+              "weeks": 72,
+              "weekly_new_not_above_sustainable_recommendation": true,
+              "recommended_weekly_new_words_for_full_cap": 10.0
+            },
+            "bridge": {
+              "weekly_new_words": 7.8,
+              "weeks": 18,
+              "weekly_new_not_above_sustainable_recommendation": true,
+              "recommended_weekly_new_words_for_full_cap": 10.0
+            },
+            "junior": {
+              "weekly_new_words": 9.4,
+              "weeks": 108,
+              "weekly_new_not_above_sustainable_recommendation": true,
+              "recommended_weekly_new_words_for_full_cap": 12.5
+            },
+            "senior": {
+              "weekly_new_words": 13.0,
+              "weeks": 108,
+              "weekly_new_not_above_sustainable_recommendation": true,
+              "recommended_weekly_new_words_for_full_cap": 13.0
+            },
+            "cet4": {
+              "weekly_new_words": 12.5,
+              "weeks": 72,
+              "weekly_new_not_above_sustainable_recommendation": true,
+              "recommended_weekly_new_words_for_full_cap": 13.0
+            },
+            "cet6": {
+              "weekly_new_words": 13.9,
+              "weeks": 108,
+              "weekly_new_not_above_sustainable_recommendation": true,
+              "recommended_weekly_new_words_for_full_cap": 14.8
+            }
+          },
+          "total_weeks": 630
+        },
+        "standard_sustainable": {
+          "name_zh": "标准可持续（自学默认）",
+          "description": "按完整学习日（含听说/拼写/错词/测评）封顶反推的每周新词建议值推进；不追求加速。",
+          "by_stage": {
+            "primary_low": {
+              "weekly_new_words": 3.9,
+              "weeks": 39,
+              "full_peak_daily_minutes": 20.4,
+              "daily_minutes_cap": 15,
+              "fits_daily_cap_by_model": true
+            },
+            "primary_mid": {
+              "weekly_new_words": 9.5,
+              "weeks": 26,
+              "full_peak_daily_minutes": 22.16,
+              "daily_minutes_cap": 20,
+              "fits_daily_cap_by_model": true
+            },
+            "primary_high": {
+              "weekly_new_words": 10.0,
+              "weeks": 25,
+              "full_peak_daily_minutes": 22.8,
+              "daily_minutes_cap": 25,
+              "fits_daily_cap_by_model": true
+            },
+            "bridge": {
+              "weekly_new_words": 10.0,
+              "weeks": 14,
+              "full_peak_daily_minutes": 22.8,
+              "daily_minutes_cap": 25,
+              "fits_daily_cap_by_model": true
+            },
+            "junior": {
+              "weekly_new_words": 12.5,
+              "weeks": 82,
+              "full_peak_daily_minutes": 36.6,
+              "daily_minutes_cap": 30,
+              "fits_daily_cap_by_model": true
+            },
+            "senior": {
+              "weekly_new_words": 13.0,
+              "weeks": 108,
+              "full_peak_daily_minutes": 45.6,
+              "daily_minutes_cap": 35,
+              "fits_daily_cap_by_model": true
+            },
+            "cet4": {
+              "weekly_new_words": 13.0,
+              "weeks": 70,
+              "full_peak_daily_minutes": 45.6,
+              "daily_minutes_cap": 35,
+              "fits_daily_cap_by_model": true
+            },
+            "cet6": {
+              "weekly_new_words": 14.8,
+              "weeks": 102,
+              "full_peak_daily_minutes": 53.4,
+              "daily_minutes_cap": 40,
+              "fits_daily_cap_by_model": true
+            }
+          },
+          "total_weeks": 466
+        },
+        "accelerated_sprint": {
+          "name_zh": "加速冲刺（可选）",
+          "description": "按应用内每周新词上限推进；部分学段会超出完整学习日封顶，仅作短期冲刺，不默认开启。",
+          "by_stage": {
+            "primary_low": {
+              "weekly_new_words": 10,
+              "weeks": 15,
+              "full_peak_daily_minutes": 20.4,
+              "daily_minutes_cap": 15,
+              "fits_daily_cap_by_model": false,
+              "speedup_ratio_vs_sustainable": 2.56
+            },
+            "primary_mid": {
+              "weekly_new_words": 12,
+              "weeks": 20,
+              "full_peak_daily_minutes": 22.16,
+              "daily_minutes_cap": 20,
+              "fits_daily_cap_by_model": false,
+              "speedup_ratio_vs_sustainable": 1.26
+            },
+            "primary_high": {
+              "weekly_new_words": 10,
+              "weeks": 25,
+              "full_peak_daily_minutes": 22.8,
+              "daily_minutes_cap": 25,
+              "fits_daily_cap_by_model": true,
+              "speedup_ratio_vs_sustainable": 1.0
+            },
+            "bridge": {
+              "weekly_new_words": 10,
+              "weeks": 14,
+              "full_peak_daily_minutes": 22.8,
+              "daily_minutes_cap": 25,
+              "fits_daily_cap_by_model": true,
+              "speedup_ratio_vs_sustainable": 1.0
+            },
+            "junior": {
+              "weekly_new_words": 20,
+              "weeks": 51,
+              "full_peak_daily_minutes": 36.6,
+              "daily_minutes_cap": 30,
+              "fits_daily_cap_by_model": false,
+              "speedup_ratio_vs_sustainable": 1.6
+            },
+            "senior": {
+              "weekly_new_words": 25,
+              "weeks": 56,
+              "full_peak_daily_minutes": 45.6,
+              "daily_minutes_cap": 35,
+              "fits_daily_cap_by_model": false,
+              "speedup_ratio_vs_sustainable": 1.92
+            },
+            "cet4": {
+              "weekly_new_words": 25,
+              "weeks": 36,
+              "full_peak_daily_minutes": 45.6,
+              "daily_minutes_cap": 35,
+              "fits_daily_cap_by_model": false,
+              "speedup_ratio_vs_sustainable": 1.92
+            },
+            "cet6": {
+              "weekly_new_words": 30,
+              "weeks": 50,
+              "full_peak_daily_minutes": 53.4,
+              "daily_minutes_cap": 40,
+              "fits_daily_cap_by_model": false,
+              "speedup_ratio_vs_sustainable": 2.03
+            }
+          },
+          "total_weeks": 267
+        }
+      },
+      "note": "三档口径并列披露：学校同步约 630 周、标准可持续约 466 周、加速冲刺 267 周。应用内 267 周课程包仍按每周 5 个学习日的加速周编排，但默认推荐节奏为学校同步；自学无学校进度约束时默认标准可持续；加速冲刺仅作可选。",
+      "synthetic": true,
+      "human_review": false,
+      "total_weeks_by_mode": {
+        "school_sync": 630,
+        "standard_sustainable": 466,
+        "accelerated_sprint": 267
+      },
+      "default_in_app_schedule": "accelerated_sprint_weeks_in_course_packs_but_not_default_pacing"
+    },
+    "optional_branches": [
+      {
+        "code": "senior_elective_optional",
+        "name_zh": "高中选修提高（可选分支）",
+        "after_stage": "senior",
+        "base_cumulative_words": 3200,
+        "additional_words": 647,
+        "target_cumulative_words": 3847,
+        "approx_benchmark_total_words": 4200,
+        "week_words": 13.0,
+        "weeks": 50,
+        "accelerated_week_words": 25,
+        "accelerated_weeks": 26,
+        "pacing_note": "默认按高中完整学习日建议节奏（约每周 13.0 词）推进；每周 25 词仅作加速冲刺选项。",
+        "source_preset": "senior_elective",
+        "four_layer": {
+          "content_words": {
+            "base": 3200,
+            "additional": 647,
+            "target": 3847
+          },
+          "word_families": {
+            "base": 2979,
+            "additional_new": 587,
+            "target": 3566
+          },
+          "headword_equivalent": {
+            "base": 3425,
+            "additional": 647,
+            "target": 4072
+          },
+          "family_equivalent": {
+            "base": 3204,
+            "additional_new": 587,
+            "target": 3791
+          },
+          "additional_derivation_headwords": 75,
+          "additional_base_headwords": 572,
+          "delta_vs_4000_4200": {
+            "headword_equivalent_delta_vs_4000": 72,
+            "family_equivalent_delta_vs_4000": -209,
+            "headword_equivalent_delta_vs_4200": -128,
+            "family_equivalent_delta_vs_4200": -409
+          },
+          "benchmark_interpretation": {
+            "reference_range": [
+              4000,
+              4200
+            ],
+            "headword_equivalent_status": "within_range",
+            "family_equivalent_status": "below_range",
+            "family_equivalent_gap_to_4000": 209,
+            "verdict": "按内容词目等效口径，进入约 4,000–4,200 区间；按更严格的词族等效口径，仅到 3791，距 4,000 仍差 209，不宣称词族口径达标。"
+          },
+          "note": "选修提高分支完整四层口径；内容词目等效进入约 4,000–4,200 区间，但词族等效仍低于 4,000（因词族口径按 word_family_id 归并派生词），不把内容词目口径单独宣称为达标。"
+        },
+        "note": "从 senior_elective 剩余可入课内容词中取 647 词；默认按可持续节奏约每周 13.0 词、约 50 周（加速 25 词/周约 26 周）。四层口径：内容词目 3847、词族 3566（新增 587 族）、内容词目等效 4072（在 4,000–4,200 区间内）、词族等效 3791（距 4,000 差 209）。对应高中课标选修提高类约 4,000–4,200 词的量级仅指内容词目等效口径，词族口径不宣称达标；该分支与 CET-4 并行，不插入八学段线性主路径，也不作为 CET-4 前置。",
+        "synthetic": true,
+        "human_review": false
+      }
+    ],
+    "cet_bridge_packs_v196": [
+      {
+        "code": "cet4_bridge_optional",
+        "name_zh": "CET-4 衔接复习包（可选，参考线附近）",
+        "after_stage": "cet4",
+        "official_reference": 4147,
+        "reference_line_positioning": "near_reference_line_not_full_coverage",
+        "current_content_words": 4100,
+        "current_word_families": 3793,
+        "current_headword_equivalent": 4343,
+        "current_family_equivalent": 4036,
+        "strict_family_gap": 111,
+        "remaining_pool_count": 25,
+        "edge_words_excluded": [
+          "lizard",
+          "emerald",
+          "lavender",
+          "slit",
+          "calmness",
+          "darkly",
+          "fanciful",
+          "nameless"
+        ],
+        "edge_words_excluded_count": 8,
+        "selection_criteria": "G4–G5 中频通用词，zipf 降序，过滤 8 个边角/低频派生词",
+        "new_words": [
+          "creator",
+          "flavour",
+          "minimum",
+          "plateau",
+          "annoy",
+          "antique",
+          "curate",
+          "greed",
+          "risky"
+        ],
+        "new_word_count": 9,
+        "after_bridge": {
+          "content_words": 4109,
+          "word_families": 3801,
+          "headword_equivalent": 4352,
+          "family_equivalent": 4044,
+          "residual_family_gap": 103
+        },
+        "family_review_count": 111,
+        "family_review_examples": [
+          {
+            "family_id": "like",
+            "words": [
+              "like",
+              "dislike"
+            ],
+            "base": "like"
+          },
+          {
+            "family_id": "good",
+            "words": [
+              "good",
+              "goodness"
+            ],
+            "base": "good"
+          },
+          {
+            "family_id": "come",
+            "words": [
+              "come",
+              "comment"
+            ],
+            "base": "come"
+          },
+          {
+            "family_id": "great",
+            "words": [
+              "great",
+              "greatly",
+              "greatness"
+            ],
+            "base": "great"
+          },
+          {
+            "family_id": "work",
+            "words": [
+              "work",
+              "worker"
+            ],
+            "base": "work"
+          },
+          {
+            "family_id": "right",
+            "words": [
+              "right",
+              "rightly"
+            ],
+            "base": "right"
+          },
+          {
+            "family_id": "hand",
+            "words": [
+              "hand",
+              "handful"
+            ],
+            "base": "hand"
+          },
+          {
+            "family_id": "end",
+            "words": [
+              "end",
+              "endless"
+            ],
+            "base": "end"
+          },
+          {
+            "family_id": "keep",
+            "words": [
+              "keep",
+              "keeper"
+            ],
+            "base": "keep"
+          },
+          {
+            "family_id": "sure",
+            "words": [
+              "sure",
+              "surely"
+            ],
+            "base": "sure"
+          },
+          {
+            "family_id": "help",
+            "words": [
+              "help",
+              "helpless",
+              "helpful"
+            ],
+            "base": "help"
+          },
+          {
+            "family_id": "use",
+            "words": [
+              "use",
+              "useful",
+              "useless"
+            ],
+            "base": "use"
+          }
+        ],
+        "note": "官方参考 4147：当前内容词目等效 4343 已高于参考线；严格词族等效 4036，缺口 111。本包定位为“参考线附近”的衔接复习，不宣称严格词族口径达标：已剔除 8 个边角/低频派生词，新增 9 个中频通用词（G4–G5 中频通用词，zipf 降序，过滤 8 个边角/低频派生词），并列出 111 个课程内双词目词族做重点复习；补强后词族等效 4044，剩余严格词族缺口 103。自有可入课池在 5,600 词后仅剩少量未入课内容词，不虚构更多新词，也不把蜥蜴/翡翠/薰衣草等边角词当作补强主力。",
+        "synthetic": true,
+        "human_review": false
+      },
+      {
+        "code": "cet6_bridge_optional",
+        "name_zh": "CET-6 衔接复习包（可选，参考线附近）",
+        "after_stage": "cet6",
+        "official_reference": 5418,
+        "reference_line_positioning": "near_reference_line_not_full_coverage",
+        "current_content_words": 5600,
+        "current_word_families": 5083,
+        "current_headword_equivalent": 5858,
+        "current_family_equivalent": 5341,
+        "strict_family_gap": 77,
+        "remaining_pool_count": 25,
+        "edge_words_excluded": [
+          "lizard",
+          "emerald",
+          "lavender",
+          "slit",
+          "calmness",
+          "darkly",
+          "fanciful",
+          "nameless"
+        ],
+        "edge_words_excluded_count": 8,
+        "selection_criteria": "G6 中频通用词，zipf 降序，过滤 8 个边角/低频派生词",
+        "new_words": [
+          "skillful",
+          "aviation",
+          "broadly",
+          "chronic",
+          "compose",
+          "contrive",
+          "disabled",
+          "enlist"
+        ],
+        "new_word_count": 8,
+        "after_bridge": {
+          "content_words": 5608,
+          "word_families": 5090,
+          "headword_equivalent": 5866,
+          "family_equivalent": 5348,
+          "residual_family_gap": 70
+        },
+        "family_review_count": 77,
+        "family_review_examples": [
+          {
+            "family_id": "like",
+            "words": [
+              "like",
+              "dislike",
+              "likeness"
+            ],
+            "base": "like"
+          },
+          {
+            "family_id": "good",
+            "words": [
+              "good",
+              "goodness",
+              "goodly"
+            ],
+            "base": "good"
+          },
+          {
+            "family_id": "come",
+            "words": [
+              "come",
+              "comment"
+            ],
+            "base": "come"
+          },
+          {
+            "family_id": "great",
+            "words": [
+              "great",
+              "greatly",
+              "greatness"
+            ],
+            "base": "great"
+          },
+          {
+            "family_id": "work",
+            "words": [
+              "work",
+              "worker"
+            ],
+            "base": "work"
+          },
+          {
+            "family_id": "life",
+            "words": [
+              "life",
+              "lifeless"
+            ],
+            "base": "life"
+          },
+          {
+            "family_id": "right",
+            "words": [
+              "right",
+              "rightly"
+            ],
+            "base": "right"
+          },
+          {
+            "family_id": "tell",
+            "words": [
+              "tell",
+              "teller"
+            ],
+            "base": "tell"
+          },
+          {
+            "family_id": "hand",
+            "words": [
+              "hand",
+              "handful"
+            ],
+            "base": "hand"
+          },
+          {
+            "family_id": "last",
+            "words": [
+              "last",
+              "lastly"
+            ],
+            "base": "last"
+          },
+          {
+            "family_id": "white",
+            "words": [
+              "white",
+              "whiteness"
+            ],
+            "base": "white"
+          },
+          {
+            "family_id": "heart",
+            "words": [
+              "heart",
+              "heartless"
+            ],
+            "base": "heart"
+          }
+        ],
+        "note": "官方参考 5418：当前内容词目等效 5858 已高于参考线；严格词族等效 5341，缺口 77。本包定位为“参考线附近”的衔接复习，不宣称严格词族口径达标：已剔除 8 个边角/低频派生词，新增 8 个中频通用词（G6 中频通用词，zipf 降序，过滤 8 个边角/低频派生词），并列出 77 个课程内双词目词族做重点复习；补强后词族等效 5348，剩余严格词族缺口 70。自有可入课池在 5,600 词后仅剩少量未入课内容词，不虚构更多新词，也不把蜥蜴/翡翠/薰衣草等边角词当作补强主力。",
+        "synthetic": true,
+        "human_review": false
+      }
+    ],
+    "junior_exit_dual_track_v196": {
+      "policy": {
+        "standard_exit": "对照义教三级 1,600 / 三级+基础 1,800 参考线，按学段进度到达即可；面向全体初中生的常规目标，不要求人人达到三级+满配 2,000。",
+        "enriched_exit": "完成初中基础段+提升段后的课程出口（内容词目 1,800 / 词族 1,728；内容词目等效 2,005 / 词族等效 1,933），接近三级+满配 2,000，作为中考拔高/学有余力学生目标。",
+        "senior_compulsory_bridge": "高中必修参考约 2,100 在高中前几周到达，说明初中拔高出口已覆盖必修的大部分；高一入学仍建议用起点诊断确认必修缺口，不把初中拔高出口等同于高中必修已达标。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "standard_exit_reference_lines": {
+        "junior_3": 1600,
+        "junior_3plus_base": 1800
+      },
+      "standard_exit": {
+        "label": "标准出口（默认，全体初中生常规目标）",
+        "definition": "按课程顺序完成初中累计前 1,600 个内容词，对照义教三级约 1,600 参考线；面向全体初中生的默认出口。",
+        "content_words": 1600,
+        "word_families": 1539,
+        "headword_equivalent": 1805,
+        "family_equivalent": 1744,
+        "reference_line": 1600,
+        "meets_1600_headword_equivalent": true,
+        "meets_1600_content_words": true,
+        "meets_1800_family_equivalent": false,
+        "note": "标准出口以内容词目 1,600 参考线为默认；若学校/地区要求三级+基础 1,800 或更高，应继续到拔高出口。"
+      },
+      "enriched_exit": {
+        "label": "拔高出口（可选，中考拔高/学有余力）",
+        "definition": "完成初中基础段+提升段全部 1,800 个内容词，作为学有余力学生向三级+满配 2,000 靠拢的拔高目标，不要求全员达到。",
+        "content_words": 1800,
+        "word_families": 1728,
+        "headword_equivalent": 2005,
+        "family_equivalent": 1933,
+        "vs_2000_headword_gap": -5,
+        "vs_2000_family_gap": 67
+      },
+      "standard_vs_enriched": {
+        "additional_content_words": 200,
+        "additional_headword_equivalent": 200,
+        "additional_family_equivalent": 189,
+        "note": "从标准出口到拔高出口新增约 200 个内容词，对应内容词目等效 +200、词族等效 +189。"
+      },
+      "junior_exit_vs_senior_compulsory_2100": {
+        "gap_headword_equivalent": 95,
+        "gap_family_equivalent": 167,
+        "note": "高中必修 2,100 参考线在高中前几周到达；初中拔高出口距该线仍差约 95（内容词目等效）/167（词族等效）。"
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    "primary_start_bridge_pack_v196": {
+      "word_count": 150,
+      "before_bridge": {
+        "content_words": 490,
+        "word_families": 484,
+        "headword_equivalent": 627,
+        "family_equivalent": 621
+      },
+      "after_bridge": {
+        "content_words": 640,
+        "word_families": 632,
+        "headword_equivalent": 777,
+        "family_equivalent": 769
+      }
+    },
+    "reference_attainment_v196": {
+      "schema": "cijie-reference-attainment-v196-1.0",
+      "policy": {
+        "two_lines": "课程走完（基础段+提升段）与参考达标线是两条线；课程走完不等于自动达标，参考达标也不要求把课程全部走完。",
+        "layer_warning": "同一目标在“等效总词目（内容词目+功能词）”与“词族等效（词族+功能词）”下到达周次不同；对外报告必须写明口径层。",
+        "default_report_basis": "家长/证书类报告默认先显示词族等效口径（最接近官方不单列派生词的统计），再并列展示等效总词目口径；不得只取较高的一套数字宣称达标。",
+        "dynamic_week_rule": "按实际课程包逐周累计计算首次到达周次；未到达则返回 null 并给出课程出口相对目标的缺口。",
+        "official_reference_only": true,
+        "synthetic": true,
+        "human_review": false
+      },
+      "total_weeks": 267,
+      "targets": [
+        {
+          "key": "primary_2_lower",
+          "stage": "primary_high",
+          "label": "义教二级基础参考（505+100）",
+          "target": 605,
+          "official_reference": "义教二级约 505 词 + 100–300 拓展的下沿",
+          "kind": "reference_low",
+          "target_stage_name_zh": "小学高年级",
+          "reached_headword_equivalent": {
+            "stage": "primary_high",
+            "track": "core",
+            "stage_week": 8,
+            "cumulative_content_words": 470,
+            "cumulative_word_families": 467,
+            "function_words_cumulative": 137,
+            "headword_equivalent": 607,
+            "family_equivalent": 604,
+            "stage_name_zh": "小学高年级",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": {
+            "stage": "primary_high",
+            "track": "core",
+            "stage_week": 9,
+            "cumulative_content_words": 480,
+            "cumulative_word_families": 477,
+            "function_words_cumulative": 137,
+            "headword_equivalent": 617,
+            "family_equivalent": 614,
+            "stage_name_zh": "小学高年级",
+            "after_target_stage": false
+          },
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 0,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "primary_2_upper",
+          "stage": "primary_high",
+          "label": "义教二级满配参考（505+300）",
+          "target": 805,
+          "official_reference": "义教二级约 505 词 + 300 拓展的上沿",
+          "kind": "reference_high",
+          "target_stage_name_zh": "小学高年级",
+          "reached_headword_equivalent": {
+            "stage": "bridge",
+            "track": "core",
+            "stage_week": 1,
+            "cumulative_content_words": 650,
+            "cumulative_word_families": 641,
+            "function_words_cumulative": 155,
+            "headword_equivalent": 805,
+            "family_equivalent": 796,
+            "stage_name_zh": "小初衔接",
+            "after_target_stage": true
+          },
+          "reached_family_equivalent": {
+            "stage": "bridge",
+            "track": "core",
+            "stage_week": 2,
+            "cumulative_content_words": 660,
+            "cumulative_word_families": 651,
+            "function_words_cumulative": 155,
+            "headword_equivalent": 815,
+            "family_equivalent": 806,
+            "stage_name_zh": "小初衔接",
+            "after_target_stage": true
+          },
+          "headword_gap_at_target_stage_end": 28,
+          "family_gap_at_target_stage_end": 36,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "junior_3",
+          "stage": "junior",
+          "label": "义教三级参考",
+          "target": 1600,
+          "official_reference": "义教三级约 1,600 词",
+          "kind": "reference",
+          "target_stage_name_zh": "初中",
+          "reached_headword_equivalent": {
+            "stage": "junior",
+            "track": "advanced",
+            "stage_week": 31,
+            "cumulative_content_words": 1400,
+            "cumulative_word_families": 1357,
+            "function_words_cumulative": 205,
+            "headword_equivalent": 1605,
+            "family_equivalent": 1562,
+            "stage_name_zh": "初中",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": {
+            "stage": "junior",
+            "track": "advanced",
+            "stage_week": 33,
+            "cumulative_content_words": 1440,
+            "cumulative_word_families": 1395,
+            "function_words_cumulative": 205,
+            "headword_equivalent": 1645,
+            "family_equivalent": 1600,
+            "stage_name_zh": "初中",
+            "after_target_stage": false
+          },
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 0,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "junior_3plus_base",
+          "stage": "junior",
+          "label": "义教三级+基础参考",
+          "target": 1800,
+          "official_reference": "义教三级+约 1,800 词",
+          "kind": "reference",
+          "target_stage_name_zh": "初中",
+          "reached_headword_equivalent": {
+            "stage": "junior",
+            "track": "advanced",
+            "stage_week": 41,
+            "cumulative_content_words": 1600,
+            "cumulative_word_families": 1539,
+            "function_words_cumulative": 205,
+            "headword_equivalent": 1805,
+            "family_equivalent": 1744,
+            "stage_name_zh": "初中",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": {
+            "stage": "junior",
+            "track": "advanced",
+            "stage_week": 44,
+            "cumulative_content_words": 1660,
+            "cumulative_word_families": 1597,
+            "function_words_cumulative": 205,
+            "headword_equivalent": 1865,
+            "family_equivalent": 1802,
+            "stage_name_zh": "初中",
+            "after_target_stage": false
+          },
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 0,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "junior_3plus_full",
+          "stage": "junior",
+          "label": "义教三级+满配参考",
+          "target": 2000,
+          "official_reference": "义教三级+约 1,800 词 + 约 200 拓展",
+          "kind": "reference_high",
+          "target_stage_name_zh": "初中",
+          "reached_headword_equivalent": {
+            "stage": "junior",
+            "track": "advanced",
+            "stage_week": 51,
+            "cumulative_content_words": 1800,
+            "cumulative_word_families": 1728,
+            "function_words_cumulative": 205,
+            "headword_equivalent": 2005,
+            "family_equivalent": 1933,
+            "stage_name_zh": "初中",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": {
+            "stage": "senior",
+            "track": "core",
+            "stage_week": 3,
+            "cumulative_content_words": 1875,
+            "cumulative_word_families": 1787,
+            "function_words_cumulative": 225,
+            "headword_equivalent": 2100,
+            "family_equivalent": 2012,
+            "stage_name_zh": "高中",
+            "after_target_stage": true
+          },
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 67,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "senior_compulsory",
+          "stage": "senior",
+          "label": "高中必修参考",
+          "target": 2100,
+          "official_reference": "高中必修约 2,000–2,100 词",
+          "kind": "reference",
+          "target_stage_name_zh": "高中",
+          "reached_headword_equivalent": {
+            "stage": "senior",
+            "track": "core",
+            "stage_week": 3,
+            "cumulative_content_words": 1875,
+            "cumulative_word_families": 1787,
+            "function_words_cumulative": 225,
+            "headword_equivalent": 2100,
+            "family_equivalent": 2012,
+            "stage_name_zh": "高中",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": {
+            "stage": "senior",
+            "track": "core",
+            "stage_week": 8,
+            "cumulative_content_words": 2000,
+            "cumulative_word_families": 1897,
+            "function_words_cumulative": 225,
+            "headword_equivalent": 2225,
+            "family_equivalent": 2122,
+            "stage_name_zh": "高中",
+            "after_target_stage": false
+          },
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 0,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "senior_selective_low",
+          "stage": "senior",
+          "label": "高中选择性必修下限",
+          "target": 3000,
+          "official_reference": "高中选择性必修约 3,000–3,200 词",
+          "kind": "reference_low",
+          "target_stage_name_zh": "高中",
+          "reached_headword_equivalent": {
+            "stage": "senior",
+            "track": "advanced",
+            "stage_week": 39,
+            "cumulative_content_words": 2775,
+            "cumulative_word_families": 2590,
+            "function_words_cumulative": 225,
+            "headword_equivalent": 3000,
+            "family_equivalent": 2815,
+            "stage_name_zh": "高中",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": {
+            "stage": "senior",
+            "track": "advanced",
+            "stage_week": 48,
+            "cumulative_content_words": 3000,
+            "cumulative_word_families": 2792,
+            "function_words_cumulative": 225,
+            "headword_equivalent": 3225,
+            "family_equivalent": 3017,
+            "stage_name_zh": "高中",
+            "after_target_stage": false
+          },
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 0,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "senior_selective_high",
+          "stage": "senior",
+          "label": "高中选择性必修上限",
+          "target": 3200,
+          "official_reference": "高中选择性必修约 3,200 词",
+          "kind": "reference_high",
+          "target_stage_name_zh": "高中",
+          "reached_headword_equivalent": {
+            "stage": "senior",
+            "track": "advanced",
+            "stage_week": 47,
+            "cumulative_content_words": 2975,
+            "cumulative_word_families": 2773,
+            "function_words_cumulative": 225,
+            "headword_equivalent": 3200,
+            "family_equivalent": 2998,
+            "stage_name_zh": "高中",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": {
+            "stage": "senior",
+            "track": "advanced",
+            "stage_week": 56,
+            "cumulative_content_words": 3200,
+            "cumulative_word_families": 2979,
+            "function_words_cumulative": 225,
+            "headword_equivalent": 3425,
+            "family_equivalent": 3204,
+            "stage_name_zh": "高中",
+            "after_target_stage": false
+          },
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 0,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "cet4_official",
+          "stage": "cet4",
+          "label": "CET-4 大纲词目参考",
+          "target": 4147,
+          "official_reference": "2016 四六级大纲常见拆分：四级约 4,147 词目",
+          "kind": "reference",
+          "target_stage_name_zh": "大学四级（CET-4）",
+          "reached_headword_equivalent": {
+            "stage": "cet4",
+            "track": "advanced",
+            "stage_week": 29,
+            "cumulative_content_words": 3925,
+            "cumulative_word_families": 3624,
+            "function_words_cumulative": 243,
+            "headword_equivalent": 4168,
+            "family_equivalent": 3867,
+            "stage_name_zh": "大学四级（CET-4）",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": {
+            "stage": "cet6",
+            "track": "core",
+            "stage_week": 4,
+            "cumulative_content_words": 4220,
+            "cumulative_word_families": 3890,
+            "function_words_cumulative": 258,
+            "headword_equivalent": 4478,
+            "family_equivalent": 4148,
+            "stage_name_zh": "大学六级（CET-6）",
+            "after_target_stage": true
+          },
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 111,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 0,
+          "family_reached_within_course": true
+        },
+        {
+          "key": "cet6_official",
+          "stage": "cet6",
+          "label": "CET-6 大纲总词目参考",
+          "target": 5418,
+          "official_reference": "2016 四六级大纲合计 5,418 词目（六级词加星）",
+          "kind": "reference",
+          "target_stage_name_zh": "大学六级（CET-6）",
+          "reached_headword_equivalent": {
+            "stage": "cet6",
+            "track": "advanced",
+            "stage_week": 36,
+            "cumulative_content_words": 5180,
+            "cumulative_word_families": 4694,
+            "function_words_cumulative": 258,
+            "headword_equivalent": 5438,
+            "family_equivalent": 4952,
+            "stage_name_zh": "大学六级（CET-6）",
+            "after_target_stage": false
+          },
+          "reached_family_equivalent": null,
+          "headword_gap_at_target_stage_end": 0,
+          "family_gap_at_target_stage_end": 77,
+          "headword_gap_at_course_end": 0,
+          "family_gap_at_course_end": 77,
+          "family_reached_within_course": false
+        }
+      ],
+      "by_stage": {
+        "primary_low": {
+          "reference_keys": [],
+          "course_end_headword_equivalent": 205,
+          "course_end_family_equivalent": 205
+        },
+        "primary_mid": {
+          "reference_keys": [],
+          "course_end_headword_equivalent": 490,
+          "course_end_family_equivalent": 487
+        },
+        "primary_high": {
+          "reference_keys": [
+            "primary_2_lower",
+            "primary_2_upper"
+          ],
+          "course_end_headword_equivalent": 777,
+          "course_end_family_equivalent": 769
+        },
+        "bridge": {
+          "reference_keys": [],
+          "course_end_headword_equivalent": 935,
+          "course_end_family_equivalent": 922
+        },
+        "junior": {
+          "reference_keys": [
+            "junior_3",
+            "junior_3plus_base",
+            "junior_3plus_full"
+          ],
+          "course_end_headword_equivalent": 2005,
+          "course_end_family_equivalent": 1933
+        },
+        "senior": {
+          "reference_keys": [
+            "senior_compulsory",
+            "senior_selective_low",
+            "senior_selective_high"
+          ],
+          "course_end_headword_equivalent": 3425,
+          "course_end_family_equivalent": 3204
+        },
+        "cet4": {
+          "reference_keys": [
+            "cet4_official"
+          ],
+          "course_end_headword_equivalent": 4343,
+          "course_end_family_equivalent": 4036
+        },
+        "cet6": {
+          "reference_keys": [
+            "cet6_official"
+          ],
+          "course_end_headword_equivalent": 5858,
+          "course_end_family_equivalent": 5341
+        }
+      },
+      "course_end_snapshot": {
+        "cumulative_content_words": 5600,
+        "cumulative_word_families": 5083,
+        "function_words_cumulative": 258,
+        "headword_equivalent": 5858,
+        "family_equivalent": 5341
+      },
+      "boundary": "所有到达周次均按当前 267 周加速自学序列逐周累计计算；不是学校学年进度，也不是官方考试通过线。",
+      "synthetic": true,
+      "human_review": false,
+      "real_student_data": false
+    },
+    "dual_target_policy": {
+      "definition_recognition": "认读：看到/听到词能辨义，或在语境中理解；对应应用内听音选义、看词选义、阅读问答。",
+      "definition_production": "产出：能拼写、中译英或在句子中主动使用；对应听写、中译英、句内填空与输出任务。",
+      "note": "产出目标为项目规划假设（约为认读目标的 40%–55%，低龄段取更低比例），用于家长/教师设定要求，不是心理测量常模，也不表示官方考试要求。",
+      "stage_targets": {
+        "primary_low": {
+          "recognition_cumulative": 150,
+          "production_range": [
+            60,
+            90
+          ]
+        },
+        "primary_mid": {
+          "recognition_cumulative": 390,
+          "production_range": [
+            150,
+            220
+          ]
+        },
+        "primary_high": {
+          "recognition_cumulative": 640,
+          "production_range": [
+            300,
+            400
+          ]
+        },
+        "bridge": {
+          "recognition_cumulative": 780,
+          "production_range": [
+            400,
+            500
+          ]
+        },
+        "junior": {
+          "recognition_cumulative": 1800,
+          "production_range": [
+            900,
+            1100
+          ]
+        },
+        "senior": {
+          "recognition_cumulative": 3200,
+          "production_range": [
+            1600,
+            1900
+          ]
+        },
+        "cet4": {
+          "recognition_cumulative": 4100,
+          "production_range": [
+            2200,
+            2500
+          ]
+        },
+        "cet6": {
+          "recognition_cumulative": 5600,
+          "production_range": [
+            2800,
+            3200
+          ]
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    "function_word_spiral": {
+      "policy": {
+        "total_unique_words": 258,
+        "introduce_quota_by_stage": {
+          "primary_low": 55,
+          "primary_mid": 45,
+          "primary_high": 37,
+          "bridge": 18,
+          "junior": 50,
+          "senior": 20,
+          "cet4": 18,
+          "cet6": 15
+        },
+        "expected_window_by_grade_band": {
+          "G1": [
+            "primary_low",
+            "primary_mid",
+            "primary_high"
+          ],
+          "G2": [
+            "bridge",
+            "junior"
+          ],
+          "G3": [
+            "junior",
+            "senior",
+            "cet4"
+          ],
+          "G4": [
+            "cet4",
+            "cet6"
+          ],
+          "G5": [
+            "cet6"
+          ],
+          "G6": [
+            "cet6"
+          ],
+          "G7": [
+            "cet6"
+          ]
+        },
+        "review_rule": "每个功能词的螺旋复习阶段 = 首次引入后的后续两个学段 + 所在学段出口；低龄阶段以听读与句型跟读为主，不要求孤立拼写。",
+        "assignment_rule": "先在每个 grade_band 内按“问候/课堂交际/基础应答与助动词优先 + 词库 zipf 词频从高到低”排序，再按学段配额依次填充；G1 内优先把 hello/hi/goodbye/please/thank/thanks/sorry/yes/no/am/is/are 等放进小学低，其余 G1 顺延到小学中/高，不允许把 G1 词拖到初中及以后。",
+        "note": "这是课程编排规划，不是官方词表顺序或心理测量排序；功能词在句型与词境读本中的自然出现早于“系统引入”。v1.96 修正 v1.93 仅按 zipf 排序导致 198 个功能词晚于词库 grade_band 的错序问题。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "total_unique_words": 258
+    },
+    "phrase_quota_policy": {
+      "policy": {
+        "required_target_by_stage": {
+          "primary_low": 30,
+          "primary_mid": 40,
+          "primary_high": 50,
+          "bridge": 30,
+          "junior": 150,
+          "senior": 240,
+          "cet4": 220,
+          "cet6": 240
+        },
+        "supplement_source": "data/cijie_senses_phrases.tsv 中项目自有原创短语（type=phrase），按 grade_band 与学段匹配去重后补充；不改写、不引用外部短语库。",
+        "minutes_per_new_phrase": 1.5,
+        "note": "词卡既有 phrases 先计入必学配额；不足部分由项目自有短语库按学段补充（senior 用 G5，CET-4 用 G6，CET-6 用 G7 优先再 G6），补充短语单独列入 phrase_supplement_v196，不删除词卡既有内容。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "total_required_target": 1000,
+      "total_actual_entries": 1034,
+      "total_supplement_added": 441,
+      "total_unique_available": 1475,
+      "by_stage": {
+        "primary_low": {
+          "phrase_entries_in_cards": 132,
+          "unique_phrases_in_cards": 132,
+          "supplement_phrases_added": 0,
+          "unique_phrases_total_available": 132,
+          "required_target": 30,
+          "extension_exposure": 102,
+          "required_share_of_total_pct": 22.7,
+          "phrases_per_100_new_words": 20.0,
+          "weeks": 15,
+          "weekly_required_avg": 2.0,
+          "weekly_required_minutes": 3.0,
+          "fits_actual_inventory": true,
+          "note": "配额内短语为必学表达；词卡既有短语之外的补充短语来自项目自有短语包，不删除词卡内容。"
+        },
+        "primary_mid": {
+          "phrase_entries_in_cards": 154,
+          "unique_phrases_in_cards": 154,
+          "supplement_phrases_added": 0,
+          "unique_phrases_total_available": 154,
+          "required_target": 40,
+          "extension_exposure": 114,
+          "required_share_of_total_pct": 26.0,
+          "phrases_per_100_new_words": 16.7,
+          "weeks": 20,
+          "weekly_required_avg": 2.0,
+          "weekly_required_minutes": 3.0,
+          "fits_actual_inventory": true,
+          "note": "配额内短语为必学表达；词卡既有短语之外的补充短语来自项目自有短语包，不删除词卡内容。"
+        },
+        "primary_high": {
+          "phrase_entries_in_cards": 100,
+          "unique_phrases_in_cards": 100,
+          "supplement_phrases_added": 0,
+          "unique_phrases_total_available": 100,
+          "required_target": 50,
+          "extension_exposure": 50,
+          "required_share_of_total_pct": 50.0,
+          "phrases_per_100_new_words": 20.0,
+          "weeks": 25,
+          "weekly_required_avg": 2.0,
+          "weekly_required_minutes": 3.0,
+          "fits_actual_inventory": true,
+          "note": "配额内短语为必学表达；词卡既有短语之外的补充短语来自项目自有短语包，不删除词卡内容。"
+        },
+        "bridge": {
+          "phrase_entries_in_cards": 67,
+          "unique_phrases_in_cards": 67,
+          "supplement_phrases_added": 0,
+          "unique_phrases_total_available": 67,
+          "required_target": 30,
+          "extension_exposure": 37,
+          "required_share_of_total_pct": 44.8,
+          "phrases_per_100_new_words": 21.4,
+          "weeks": 14,
+          "weekly_required_avg": 2.14,
+          "weekly_required_minutes": 3.2,
+          "fits_actual_inventory": true,
+          "note": "配额内短语为必学表达；词卡既有短语之外的补充短语来自项目自有短语包，不删除词卡内容。"
+        },
+        "junior": {
+          "phrase_entries_in_cards": 322,
+          "unique_phrases_in_cards": 322,
+          "supplement_phrases_added": 0,
+          "unique_phrases_total_available": 322,
+          "required_target": 150,
+          "extension_exposure": 172,
+          "required_share_of_total_pct": 46.6,
+          "phrases_per_100_new_words": 14.7,
+          "weeks": 51,
+          "weekly_required_avg": 2.94,
+          "weekly_required_minutes": 4.4,
+          "fits_actual_inventory": true,
+          "note": "配额内短语为必学表达；词卡既有短语之外的补充短语来自项目自有短语包，不删除词卡内容。"
+        },
+        "senior": {
+          "phrase_entries_in_cards": 146,
+          "unique_phrases_in_cards": 146,
+          "supplement_phrases_added": 94,
+          "unique_phrases_total_available": 240,
+          "required_target": 240,
+          "extension_exposure": 0,
+          "required_share_of_total_pct": 100.0,
+          "phrases_per_100_new_words": 17.1,
+          "weeks": 56,
+          "weekly_required_avg": 4.29,
+          "weekly_required_minutes": 6.4,
+          "fits_actual_inventory": true,
+          "note": "配额内短语为必学表达；词卡既有短语之外的补充短语来自项目自有短语包，不删除词卡内容。"
+        },
+        "cet4": {
+          "phrase_entries_in_cards": 60,
+          "unique_phrases_in_cards": 60,
+          "supplement_phrases_added": 160,
+          "unique_phrases_total_available": 220,
+          "required_target": 220,
+          "extension_exposure": 0,
+          "required_share_of_total_pct": 100.0,
+          "phrases_per_100_new_words": 24.4,
+          "weeks": 36,
+          "weekly_required_avg": 6.11,
+          "weekly_required_minutes": 9.2,
+          "fits_actual_inventory": true,
+          "note": "配额内短语为必学表达；词卡既有短语之外的补充短语来自项目自有短语包，不删除词卡内容。"
+        },
+        "cet6": {
+          "phrase_entries_in_cards": 53,
+          "unique_phrases_in_cards": 53,
+          "supplement_phrases_added": 187,
+          "unique_phrases_total_available": 240,
+          "required_target": 240,
+          "extension_exposure": 0,
+          "required_share_of_total_pct": 100.0,
+          "phrases_per_100_new_words": 16.0,
+          "weeks": 50,
+          "weekly_required_avg": 4.8,
+          "weekly_required_minutes": 7.2,
+          "fits_actual_inventory": true,
+          "note": "配额内短语为必学表达；词卡既有短语之外的补充短语来自项目自有短语包，不删除词卡内容。"
+        }
+      }
+    },
+    "learning_load_policy": {
+      "daily_minutes_cap_by_stage": {
+        "primary_low": 15,
+        "primary_mid": 20,
+        "primary_high": 25,
+        "bridge": 25,
+        "junior": 30,
+        "senior": 35,
+        "cet4": 35,
+        "cet6": 40
+      },
+      "weekly_total_minutes_cap_by_stage": {
+        "primary_low": 75,
+        "primary_mid": 100,
+        "primary_high": 125,
+        "bridge": 125,
+        "junior": 150,
+        "senior": 175,
+        "cet4": 175,
+        "cet6": 200
+      },
+      "accelerated_week_words_cap_by_stage": {
+        "primary_low": 8,
+        "primary_mid": 8,
+        "primary_high": 10,
+        "bridge": 10,
+        "junior": 20,
+        "senior": 25,
+        "cet4": 25,
+        "cet6": 30
+      },
+      "accelerated_mode_default": false,
+      "default_mode": "school_sync",
+      "accelerated_mode_opt_in": true,
+      "early_primary_acceleration_requires_guardian": true,
+      "note": "封顶针对“复习+新词+阅读+输出”的每日总时长，不是只算新词；小学低/中默认学校同步，不默认开启加速周或挑战强度；低于封顶时优先保复习与听读。v1.96 增加确定性间隔重复负荷模拟以验证封顶可行性。",
+      "synthetic": true,
+      "human_review": false
+    },
+    "age_gate_policy": {
+      "recommended_min_age_by_stage": {
+        "primary_low": 5,
+        "primary_mid": 8,
+        "primary_high": 10,
+        "bridge": 11,
+        "junior": 12,
+        "senior": 15,
+        "cet4": 16,
+        "cet6": 18
+      },
+      "prerequisite_stage": {
+        "primary_mid": "primary_low",
+        "primary_high": "primary_mid",
+        "bridge": "primary_high",
+        "junior": "bridge",
+        "senior": "junior",
+        "cet4": "senior",
+        "cet6": "cet4"
+      },
+      "gate_rule": "低于目标学段建议年龄或跳过相邻前置学段时，应用显示提示并要求家长/教师确认后才可继续；不做永久硬封锁，不阻止跳级或天才学生。",
+      "abstract_warning_rule": "进入 CET-4/CET-6 前若年龄低于建议值，提示该阶段学术/正式语域与抽象词占比更高，建议先完成高中阶段或做补漏诊断。",
+      "note": "年龄为建议值，不是法律或官方入学规定；适龄判断应结合学生实际英语水平、母语阅读能力与监护/教师意见。",
+      "synthetic": true,
+      "human_review": false
+    },
+    "theme_matrix_v196": {
+      "policy": {
+        "matrix_fields": "每学段统计主题 Top5、general 主题占比、平均音节、平均具体度、语域分布、child_eligible 占比与学术/正式语域占比。",
+        "cultural_bridge": "中国文化表达不另造封闭词表；优先在既有主题（food/nature/arts/family/history/society/festival 等）中通过原创例句、读本与输出任务承载，如节日、饮食、家庭、书法、茶、丝绸、建筑等。",
+        "backlog": "词库 theme 字段 general 占比偏高（全库约七成）；v1.96 对课程词的 general/未标注项增加基于中文释义与英文词形的高置信关键词初筛（resolved_theme），不写回冻结主词库；仍无法判定的抽象词保留 general_unlabeled，后续版本继续补主题多标签、中文文化表达标签并做真人抽检。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "by_stage": {
+        "primary_low": {
+          "words": 150,
+          "top_themes_excluding_general": [
+            {
+              "theme": "nature",
+              "count": 17,
+              "pct": 11.3
+            },
+            {
+              "theme": "family",
+              "count": 15,
+              "pct": 10.0
+            },
+            {
+              "theme": "body",
+              "count": 13,
+              "pct": 8.7
+            },
+            {
+              "theme": "time",
+              "count": 9,
+              "pct": 6.0
+            },
+            {
+              "theme": "animals",
+              "count": 9,
+              "pct": 6.0
+            }
+          ],
+          "lexicon_general_or_unlabeled": 48,
+          "lexicon_general_share_pct": 32.0,
+          "general_or_unlabeled": 47,
+          "general_share_pct": 31.3,
+          "general_reduction_pct_points": 0.7,
+          "theme_method_counts": {
+            "lexicon_theme": 102,
+            "unresolved": 47,
+            "zh_keyword_rules_v196": 1
+          },
+          "avg_syllables": 1.23,
+          "avg_concreteness": 3.4,
+          "long_word_share_pct": 3.3,
+          "register_counts": {
+            "everyday": 145,
+            "school": 2,
+            "unlabeled": 3
+          },
+          "academic_or_formal_pct": 0.0,
+          "academic_or_formal_share_pct": 0.0,
+          "child_eligible_count": 150,
+          "child_eligible_pct": 100.0,
+          "non_child_eligible_count": 0,
+          "non_child_eligible_pct": 0.0,
+          "non_child_eligible_examples": [],
+          "audit_flags": [],
+          "audit_note": "主题/适龄字段为词库自有标注 + 关键词初筛的审计结果，不代表人工逐词复核；early_stage child_eligible<95% 会列入待复核清单。"
+        },
+        "primary_mid": {
+          "words": 240,
+          "top_themes_excluding_general": [
+            {
+              "theme": "nature",
+              "count": 25,
+              "pct": 10.4
+            },
+            {
+              "theme": "body",
+              "count": 12,
+              "pct": 5.0
+            },
+            {
+              "theme": "travel",
+              "count": 10,
+              "pct": 4.2
+            },
+            {
+              "theme": "food",
+              "count": 6,
+              "pct": 2.5
+            },
+            {
+              "theme": "school",
+              "count": 6,
+              "pct": 2.5
+            }
+          ],
+          "lexicon_general_or_unlabeled": 130,
+          "lexicon_general_share_pct": 54.2,
+          "general_or_unlabeled": 115,
+          "general_share_pct": 47.9,
+          "general_reduction_pct_points": 6.2,
+          "theme_method_counts": {
+            "lexicon_theme": 110,
+            "unresolved": 115,
+            "zh_keyword_rules_v196": 15
+          },
+          "avg_syllables": 1.31,
+          "avg_concreteness": 3.44,
+          "long_word_share_pct": 5.0,
+          "register_counts": {
+            "everyday": 226,
+            "school": 6,
+            "unlabeled": 8
+          },
+          "academic_or_formal_pct": 0.0,
+          "academic_or_formal_share_pct": 0.0,
+          "child_eligible_count": 240,
+          "child_eligible_pct": 100.0,
+          "non_child_eligible_count": 0,
+          "non_child_eligible_pct": 0.0,
+          "non_child_eligible_examples": [],
+          "audit_flags": [],
+          "audit_note": "主题/适龄字段为词库自有标注 + 关键词初筛的审计结果，不代表人工逐词复核；early_stage child_eligible<95% 会列入待复核清单。"
+        },
+        "primary_high": {
+          "words": 250,
+          "top_themes_excluding_general": [
+            {
+              "theme": "food",
+              "count": 44,
+              "pct": 17.6
+            },
+            {
+              "theme": "animals",
+              "count": 28,
+              "pct": 11.2
+            },
+            {
+              "theme": "school",
+              "count": 12,
+              "pct": 4.8
+            },
+            {
+              "theme": "clothing",
+              "count": 11,
+              "pct": 4.4
+            },
+            {
+              "theme": "sports",
+              "count": 11,
+              "pct": 4.4
+            }
+          ],
+          "lexicon_general_or_unlabeled": 80,
+          "lexicon_general_share_pct": 32.0,
+          "general_or_unlabeled": 69,
+          "general_share_pct": 27.6,
+          "general_reduction_pct_points": 4.4,
+          "theme_method_counts": {
+            "lexicon_theme": 170,
+            "unresolved": 69,
+            "zh_keyword_rules_v196": 11
+          },
+          "avg_syllables": 1.57,
+          "avg_concreteness": 3.35,
+          "long_word_share_pct": 10.0,
+          "register_counts": {
+            "academic": 10,
+            "everyday": 129,
+            "school": 3,
+            "unlabeled": 108
+          },
+          "academic_or_formal_pct": 4.0,
+          "academic_or_formal_share_pct": 4.0,
+          "child_eligible_count": 218,
+          "child_eligible_pct": 87.2,
+          "non_child_eligible_count": 32,
+          "non_child_eligible_pct": 12.8,
+          "non_child_eligible_examples": [
+            "time",
+            "let",
+            "great",
+            "away",
+            "way",
+            "life",
+            "thing",
+            "miss",
+            "half",
+            "own",
+            "mind",
+            "course"
+          ],
+          "audit_flags": [
+            "early_stage_child_eligible_below_95pct(87.2%)",
+            "early_stage_academic_formal_above_2pct"
+          ],
+          "audit_note": "主题/适龄字段为词库自有标注 + 关键词初筛的审计结果，不代表人工逐词复核；early_stage child_eligible<95% 会列入待复核清单。"
+        },
+        "bridge": {
+          "words": 140,
+          "top_themes_excluding_general": [
+            {
+              "theme": "body",
+              "count": 5,
+              "pct": 3.6
+            },
+            {
+              "theme": "emotions",
+              "count": 5,
+              "pct": 3.6
+            },
+            {
+              "theme": "health",
+              "count": 4,
+              "pct": 2.9
+            },
+            {
+              "theme": "religion",
+              "count": 4,
+              "pct": 2.9
+            },
+            {
+              "theme": "military",
+              "count": 4,
+              "pct": 2.9
+            }
+          ],
+          "lexicon_general_or_unlabeled": 82,
+          "lexicon_general_share_pct": 58.6,
+          "general_or_unlabeled": 75,
+          "general_share_pct": 53.6,
+          "general_reduction_pct_points": 5.0,
+          "theme_method_counts": {
+            "lexicon_theme": 58,
+            "unresolved": 75,
+            "zh_keyword_rules_v196": 7
+          },
+          "avg_syllables": 1.59,
+          "avg_concreteness": 2.62,
+          "long_word_share_pct": 10.0,
+          "register_counts": {
+            "everyday": 123,
+            "school": 6,
+            "unlabeled": 11
+          },
+          "academic_or_formal_pct": 0.0,
+          "academic_or_formal_share_pct": 0.0,
+          "child_eligible_count": 27,
+          "child_eligible_pct": 19.3,
+          "non_child_eligible_count": 113,
+          "non_child_eligible_pct": 80.7,
+          "non_child_eligible_examples": [
+            "word",
+            "lay",
+            "used",
+            "real",
+            "care",
+            "king",
+            "fact",
+            "high",
+            "rest",
+            "believe",
+            "thus",
+            "case"
+          ],
+          "audit_flags": [],
+          "audit_note": "主题/适龄字段为词库自有标注 + 关键词初筛的审计结果，不代表人工逐词复核；early_stage child_eligible<95% 会列入待复核清单。"
+        },
+        "junior": {
+          "words": 1020,
+          "top_themes_excluding_general": [
+            {
+              "theme": "emotions",
+              "count": 43,
+              "pct": 4.2
+            },
+            {
+              "theme": "nature",
+              "count": 21,
+              "pct": 2.1
+            },
+            {
+              "theme": "school",
+              "count": 19,
+              "pct": 1.9
+            },
+            {
+              "theme": "body",
+              "count": 18,
+              "pct": 1.8
+            },
+            {
+              "theme": "health",
+              "count": 18,
+              "pct": 1.8
+            }
+          ],
+          "lexicon_general_or_unlabeled": 649,
+          "lexicon_general_share_pct": 63.6,
+          "general_or_unlabeled": 594,
+          "general_share_pct": 58.2,
+          "general_reduction_pct_points": 5.4,
+          "theme_method_counts": {
+            "lexicon_theme": 371,
+            "unresolved": 594,
+            "zh_keyword_rules_v196": 55
+          },
+          "avg_syllables": 1.99,
+          "avg_concreteness": 2.83,
+          "long_word_share_pct": 24.9,
+          "register_counts": {
+            "academic": 11,
+            "everyday": 710,
+            "school": 84,
+            "unlabeled": 215
+          },
+          "academic_or_formal_pct": 1.1,
+          "academic_or_formal_share_pct": 1.1,
+          "child_eligible_count": 264,
+          "child_eligible_pct": 25.9,
+          "non_child_eligible_count": 756,
+          "non_child_eligible_pct": 74.1,
+          "non_child_eligible_examples": [
+            "illustration",
+            "position",
+            "natural",
+            "suddenly",
+            "attention",
+            "direction",
+            "charge",
+            "wonderful",
+            "education",
+            "beginning",
+            "plan",
+            "surprise"
+          ],
+          "audit_flags": [
+            "general_share_above_55pct(58.2%)"
+          ],
+          "audit_note": "主题/适龄字段为词库自有标注 + 关键词初筛的审计结果，不代表人工逐词复核；early_stage child_eligible<95% 会列入待复核清单。"
+        },
+        "senior": {
+          "words": 1400,
+          "top_themes_excluding_general": [
+            {
+              "theme": "body",
+              "count": 53,
+              "pct": 3.8
+            },
+            {
+              "theme": "emotions",
+              "count": 39,
+              "pct": 2.8
+            },
+            {
+              "theme": "nature",
+              "count": 39,
+              "pct": 2.8
+            },
+            {
+              "theme": "travel",
+              "count": 36,
+              "pct": 2.6
+            },
+            {
+              "theme": "work",
+              "count": 21,
+              "pct": 1.5
+            }
+          ],
+          "lexicon_general_or_unlabeled": 971,
+          "lexicon_general_share_pct": 69.4,
+          "general_or_unlabeled": 856,
+          "general_share_pct": 61.1,
+          "general_reduction_pct_points": 8.2,
+          "theme_method_counts": {
+            "lexicon_theme": 429,
+            "unresolved": 856,
+            "zh_keyword_rules_v196": 115
+          },
+          "avg_syllables": 2.26,
+          "avg_concreteness": 2.84,
+          "long_word_share_pct": 38.5,
+          "register_counts": {
+            "academic": 119,
+            "everyday": 522,
+            "formal": 3,
+            "school": 83,
+            "unlabeled": 673
+          },
+          "academic_or_formal_pct": 8.7,
+          "academic_or_formal_share_pct": 8.7,
+          "child_eligible_count": 283,
+          "child_eligible_pct": 20.2,
+          "non_child_eligible_count": 1117,
+          "non_child_eligible_pct": 79.8,
+          "non_child_eligible_examples": [
+            "punish",
+            "unfortunate",
+            "mysterious",
+            "constantly",
+            "suggestion",
+            "understanding",
+            "astonishment",
+            "successful",
+            "rid",
+            "conclusion",
+            "instruction",
+            "connection"
+          ],
+          "audit_flags": [
+            "general_share_above_55pct(61.1%)"
+          ],
+          "audit_note": "主题/适龄字段为词库自有标注 + 关键词初筛的审计结果，不代表人工逐词复核；early_stage child_eligible<95% 会列入待复核清单。"
+        },
+        "cet4": {
+          "words": 900,
+          "top_themes_excluding_general": [
+            {
+              "theme": "body",
+              "count": 29,
+              "pct": 3.2
+            },
+            {
+              "theme": "nature",
+              "count": 27,
+              "pct": 3.0
+            },
+            {
+              "theme": "emotions",
+              "count": 21,
+              "pct": 2.3
+            },
+            {
+              "theme": "arts",
+              "count": 16,
+              "pct": 1.8
+            },
+            {
+              "theme": "work",
+              "count": 14,
+              "pct": 1.6
+            }
+          ],
+          "lexicon_general_or_unlabeled": 681,
+          "lexicon_general_share_pct": 75.7,
+          "general_or_unlabeled": 598,
+          "general_share_pct": 66.4,
+          "general_reduction_pct_points": 9.2,
+          "theme_method_counts": {
+            "lexicon_theme": 219,
+            "unresolved": 598,
+            "zh_keyword_rules_v196": 83
+          },
+          "avg_syllables": 2.31,
+          "avg_concreteness": 2.86,
+          "long_word_share_pct": 39.6,
+          "register_counts": {
+            "academic": 224,
+            "formal": 1,
+            "unlabeled": 675
+          },
+          "academic_or_formal_pct": 25.0,
+          "academic_or_formal_share_pct": 25.0,
+          "child_eligible_count": 6,
+          "child_eligible_pct": 0.7,
+          "non_child_eligible_count": 894,
+          "non_child_eligible_pct": 99.3,
+          "non_child_eligible_examples": [
+            "amendment",
+            "recollect",
+            "unnatural",
+            "politely",
+            "criticism",
+            "restraint",
+            "emotional",
+            "offspring",
+            "discharge",
+            "laboratory",
+            "reasoning",
+            "admirable"
+          ],
+          "audit_flags": [
+            "general_share_above_55pct(66.4%)"
+          ],
+          "audit_note": "主题/适龄字段为词库自有标注 + 关键词初筛的审计结果，不代表人工逐词复核；early_stage child_eligible<95% 会列入待复核清单。"
+        },
+        "cet6": {
+          "words": 1500,
+          "top_themes_excluding_general": [
+            {
+              "theme": "nature",
+              "count": 43,
+              "pct": 2.9
+            },
+            {
+              "theme": "body",
+              "count": 37,
+              "pct": 2.5
+            },
+            {
+              "theme": "travel",
+              "count": 28,
+              "pct": 1.9
+            },
+            {
+              "theme": "health",
+              "count": 27,
+              "pct": 1.8
+            },
+            {
+              "theme": "food",
+              "count": 20,
+              "pct": 1.3
+            }
+          ],
+          "lexicon_general_or_unlabeled": 1174,
+          "lexicon_general_share_pct": 78.3,
+          "general_or_unlabeled": 1026,
+          "general_share_pct": 68.4,
+          "general_reduction_pct_points": 9.9,
+          "theme_method_counts": {
+            "lexicon_theme": 326,
+            "unresolved": 1026,
+            "zh_keyword_rules_v196": 148
+          },
+          "avg_syllables": 2.52,
+          "avg_concreteness": 2.77,
+          "long_word_share_pct": 49.1,
+          "register_counts": {
+            "academic": 524,
+            "formal": 6,
+            "unlabeled": 970
+          },
+          "academic_or_formal_pct": 35.3,
+          "academic_or_formal_share_pct": 35.3,
+          "child_eligible_count": 4,
+          "child_eligible_pct": 0.3,
+          "non_child_eligible_count": 1496,
+          "non_child_eligible_pct": 99.7,
+          "non_child_eligible_examples": [
+            "bewilderment",
+            "legitimate",
+            "sentimental",
+            "simultaneously",
+            "uncertainty",
+            "achievement",
+            "expressive",
+            "concealment",
+            "assertion",
+            "manufacture",
+            "indication",
+            "respectful"
+          ],
+          "audit_flags": [
+            "general_share_above_55pct(68.4%)"
+          ],
+          "audit_note": "主题/适龄字段为词库自有标注 + 关键词初筛的审计结果，不代表人工逐词复核；early_stage child_eligible<95% 会列入待复核清单。"
+        }
+      },
+      "lexicon_general_share_pct": 72.5,
+      "note": "主题优先用词库 theme；对 general/空 的课程词用中文释义+英文词形做高置信关键词初筛（resolved_theme），规则结果不写回冻结主词库；未命中仍保留 general_unlabeled，并明确不是人工标注。",
+      "synthetic": true,
+      "human_review": false
+    },
+    "pathway_planner": {
+      "policy": "compute_pathway_plan_v196：按起始学段、目标学段、已掌握内容词抵扣、标准可持续/学校同步/加速冲刺模式与学习者年龄，动态重算各学段剩余词数、周数、周新词与年龄门控提醒。默认展示 standard_sustainable 与 school_sync 两条可持续路径，accelerated 仅作冲刺参考。",
+      "sample_plans": {
+        "six_three_first_grade_to_cet6_standard_sustainable": {
+          "schema": "cijie-pathway-plan-v196-1.0",
+          "start_stage": "primary_low",
+          "target_stage": "cet6",
+          "mode": "standard_sustainable",
+          "known_content_words_credit": 0,
+          "unused_credit_words": 0,
+          "stages": [
+            {
+              "stage": "primary_low",
+              "name_zh": "小学低年级",
+              "total_words": 150,
+              "credited_words": 0,
+              "remaining_words": 150,
+              "weeks": 39,
+              "weekly_new_words": 3.9,
+              "daily_minutes_planned": 10,
+              "daily_minutes_cap": 15,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "primary_mid",
+              "name_zh": "小学中年级",
+              "total_words": 240,
+              "credited_words": 0,
+              "remaining_words": 240,
+              "weeks": 26,
+              "weekly_new_words": 9.5,
+              "daily_minutes_planned": 12,
+              "daily_minutes_cap": 20,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "primary_high",
+              "name_zh": "小学高年级",
+              "total_words": 250,
+              "credited_words": 0,
+              "remaining_words": 250,
+              "weeks": 25,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 15,
+              "daily_minutes_cap": 25,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "bridge",
+              "name_zh": "小初衔接",
+              "total_words": 140,
+              "credited_words": 0,
+              "remaining_words": 140,
+              "weeks": 14,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 15,
+              "daily_minutes_cap": 25,
+              "school_weeks_reference": 18
+            },
+            {
+              "stage": "junior",
+              "name_zh": "初中",
+              "total_words": 1020,
+              "credited_words": 0,
+              "remaining_words": 1020,
+              "weeks": 82,
+              "weekly_new_words": 12.5,
+              "daily_minutes_planned": 20,
+              "daily_minutes_cap": 30,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "senior",
+              "name_zh": "高中",
+              "total_words": 1400,
+              "credited_words": 0,
+              "remaining_words": 1400,
+              "weeks": 108,
+              "weekly_new_words": 13.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "cet4",
+              "name_zh": "大学四级（CET-4）",
+              "total_words": 900,
+              "credited_words": 0,
+              "remaining_words": 900,
+              "weeks": 70,
+              "weekly_new_words": 13.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "cet6",
+              "name_zh": "大学六级（CET-6）",
+              "total_words": 1500,
+              "credited_words": 0,
+              "remaining_words": 1500,
+              "weeks": 102,
+              "weekly_new_words": 14.8,
+              "daily_minutes_planned": 30,
+              "daily_minutes_cap": 40,
+              "school_weeks_reference": 108
+            }
+          ],
+          "total_remaining_words": 5600,
+          "total_weeks": 466,
+          "max_daily_minutes_planned": 30,
+          "recommended_min_age": 18,
+          "age_gate_warnings": [],
+          "skipped_prerequisite_stage": [],
+          "prerequisite_note": "跳过相邻前置学段时，已掌握词抵扣只按数量估算；进入前建议用起点诊断或教师补漏确认实际缺口。",
+          "note": "路径估算为规划工具，默认按每学段每周新词上限逐周折算；已掌握词按学段顺序抵扣，不识别具体词义缺口。",
+          "synthetic": true,
+          "human_review": false,
+          "real_student_data": false
+        },
+        "six_three_third_grade_to_cet6_standard_sustainable": {
+          "schema": "cijie-pathway-plan-v196-1.0",
+          "start_stage": "primary_mid",
+          "target_stage": "cet6",
+          "mode": "standard_sustainable",
+          "known_content_words_credit": 0,
+          "unused_credit_words": 0,
+          "stages": [
+            {
+              "stage": "primary_mid",
+              "name_zh": "小学中年级",
+              "total_words": 240,
+              "credited_words": 0,
+              "remaining_words": 240,
+              "weeks": 26,
+              "weekly_new_words": 9.5,
+              "daily_minutes_planned": 12,
+              "daily_minutes_cap": 20,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "primary_high",
+              "name_zh": "小学高年级",
+              "total_words": 250,
+              "credited_words": 0,
+              "remaining_words": 250,
+              "weeks": 25,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 15,
+              "daily_minutes_cap": 25,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "bridge",
+              "name_zh": "小初衔接",
+              "total_words": 140,
+              "credited_words": 0,
+              "remaining_words": 140,
+              "weeks": 14,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 15,
+              "daily_minutes_cap": 25,
+              "school_weeks_reference": 18
+            },
+            {
+              "stage": "junior",
+              "name_zh": "初中",
+              "total_words": 1020,
+              "credited_words": 0,
+              "remaining_words": 1020,
+              "weeks": 82,
+              "weekly_new_words": 12.5,
+              "daily_minutes_planned": 20,
+              "daily_minutes_cap": 30,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "senior",
+              "name_zh": "高中",
+              "total_words": 1400,
+              "credited_words": 0,
+              "remaining_words": 1400,
+              "weeks": 108,
+              "weekly_new_words": 13.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "cet4",
+              "name_zh": "大学四级（CET-4）",
+              "total_words": 900,
+              "credited_words": 0,
+              "remaining_words": 900,
+              "weeks": 70,
+              "weekly_new_words": 13.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "cet6",
+              "name_zh": "大学六级（CET-6）",
+              "total_words": 1500,
+              "credited_words": 0,
+              "remaining_words": 1500,
+              "weeks": 102,
+              "weekly_new_words": 14.8,
+              "daily_minutes_planned": 30,
+              "daily_minutes_cap": 40,
+              "school_weeks_reference": 108
+            }
+          ],
+          "total_remaining_words": 5450,
+          "total_weeks": 427,
+          "max_daily_minutes_planned": 30,
+          "recommended_min_age": 18,
+          "age_gate_warnings": [],
+          "skipped_prerequisite_stage": [
+            "primary_low"
+          ],
+          "prerequisite_note": "跳过相邻前置学段时，已掌握词抵扣只按数量估算；进入前建议用起点诊断或教师补漏确认实际缺口。",
+          "note": "路径估算为规划工具，默认按每学段每周新词上限逐周折算；已掌握词按学段顺序抵扣，不识别具体词义缺口。",
+          "synthetic": true,
+          "human_review": false,
+          "real_student_data": false
+        },
+        "junior_to_cet6_with_300_known_words_standard_sustainable": {
+          "schema": "cijie-pathway-plan-v196-1.0",
+          "start_stage": "junior",
+          "target_stage": "cet6",
+          "mode": "standard_sustainable",
+          "known_content_words_credit": 300,
+          "unused_credit_words": 0,
+          "stages": [
+            {
+              "stage": "junior",
+              "name_zh": "初中",
+              "total_words": 1020,
+              "credited_words": 300,
+              "remaining_words": 720,
+              "weeks": 58,
+              "weekly_new_words": 12.5,
+              "daily_minutes_planned": 20,
+              "daily_minutes_cap": 30,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "senior",
+              "name_zh": "高中",
+              "total_words": 1400,
+              "credited_words": 0,
+              "remaining_words": 1400,
+              "weeks": 108,
+              "weekly_new_words": 13.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "cet4",
+              "name_zh": "大学四级（CET-4）",
+              "total_words": 900,
+              "credited_words": 0,
+              "remaining_words": 900,
+              "weeks": 70,
+              "weekly_new_words": 13.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "cet6",
+              "name_zh": "大学六级（CET-6）",
+              "total_words": 1500,
+              "credited_words": 0,
+              "remaining_words": 1500,
+              "weeks": 102,
+              "weekly_new_words": 14.8,
+              "daily_minutes_planned": 30,
+              "daily_minutes_cap": 40,
+              "school_weeks_reference": 108
+            }
+          ],
+          "total_remaining_words": 4520,
+          "total_weeks": 338,
+          "max_daily_minutes_planned": 30,
+          "recommended_min_age": 18,
+          "age_gate_warnings": [],
+          "skipped_prerequisite_stage": [
+            "bridge"
+          ],
+          "prerequisite_note": "跳过相邻前置学段时，已掌握词抵扣只按数量估算；进入前建议用起点诊断或教师补漏确认实际缺口。",
+          "note": "路径估算为规划工具，默认按每学段每周新词上限逐周折算；已掌握词按学段顺序抵扣，不识别具体词义缺口。",
+          "synthetic": true,
+          "human_review": false,
+          "real_student_data": false
+        },
+        "six_three_first_grade_to_cet6_accelerated": {
+          "schema": "cijie-pathway-plan-v196-1.0",
+          "start_stage": "primary_low",
+          "target_stage": "cet6",
+          "mode": "accelerated",
+          "known_content_words_credit": 0,
+          "unused_credit_words": 0,
+          "stages": [
+            {
+              "stage": "primary_low",
+              "name_zh": "小学低年级",
+              "total_words": 150,
+              "credited_words": 0,
+              "remaining_words": 150,
+              "weeks": 15,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 10,
+              "daily_minutes_cap": 15,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "primary_mid",
+              "name_zh": "小学中年级",
+              "total_words": 240,
+              "credited_words": 0,
+              "remaining_words": 240,
+              "weeks": 20,
+              "weekly_new_words": 12.0,
+              "daily_minutes_planned": 12,
+              "daily_minutes_cap": 20,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "primary_high",
+              "name_zh": "小学高年级",
+              "total_words": 250,
+              "credited_words": 0,
+              "remaining_words": 250,
+              "weeks": 25,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 15,
+              "daily_minutes_cap": 25,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "bridge",
+              "name_zh": "小初衔接",
+              "total_words": 140,
+              "credited_words": 0,
+              "remaining_words": 140,
+              "weeks": 14,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 15,
+              "daily_minutes_cap": 25,
+              "school_weeks_reference": 18
+            },
+            {
+              "stage": "junior",
+              "name_zh": "初中",
+              "total_words": 1020,
+              "credited_words": 0,
+              "remaining_words": 1020,
+              "weeks": 51,
+              "weekly_new_words": 20.0,
+              "daily_minutes_planned": 20,
+              "daily_minutes_cap": 30,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "senior",
+              "name_zh": "高中",
+              "total_words": 1400,
+              "credited_words": 0,
+              "remaining_words": 1400,
+              "weeks": 56,
+              "weekly_new_words": 25.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "cet4",
+              "name_zh": "大学四级（CET-4）",
+              "total_words": 900,
+              "credited_words": 0,
+              "remaining_words": 900,
+              "weeks": 36,
+              "weekly_new_words": 25.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "cet6",
+              "name_zh": "大学六级（CET-6）",
+              "total_words": 1500,
+              "credited_words": 0,
+              "remaining_words": 1500,
+              "weeks": 50,
+              "weekly_new_words": 30.0,
+              "daily_minutes_planned": 30,
+              "daily_minutes_cap": 40,
+              "school_weeks_reference": 108
+            }
+          ],
+          "total_remaining_words": 5600,
+          "total_weeks": 267,
+          "max_daily_minutes_planned": 30,
+          "recommended_min_age": 18,
+          "age_gate_warnings": [],
+          "skipped_prerequisite_stage": [],
+          "prerequisite_note": "跳过相邻前置学段时，已掌握词抵扣只按数量估算；进入前建议用起点诊断或教师补漏确认实际缺口。",
+          "note": "路径估算为规划工具，默认按每学段每周新词上限逐周折算；已掌握词按学段顺序抵扣，不识别具体词义缺口。",
+          "synthetic": true,
+          "human_review": false,
+          "real_student_data": false
+        },
+        "six_three_third_grade_to_cet6_accelerated": {
+          "schema": "cijie-pathway-plan-v196-1.0",
+          "start_stage": "primary_mid",
+          "target_stage": "cet6",
+          "mode": "accelerated",
+          "known_content_words_credit": 0,
+          "unused_credit_words": 0,
+          "stages": [
+            {
+              "stage": "primary_mid",
+              "name_zh": "小学中年级",
+              "total_words": 240,
+              "credited_words": 0,
+              "remaining_words": 240,
+              "weeks": 20,
+              "weekly_new_words": 12.0,
+              "daily_minutes_planned": 12,
+              "daily_minutes_cap": 20,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "primary_high",
+              "name_zh": "小学高年级",
+              "total_words": 250,
+              "credited_words": 0,
+              "remaining_words": 250,
+              "weeks": 25,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 15,
+              "daily_minutes_cap": 25,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "bridge",
+              "name_zh": "小初衔接",
+              "total_words": 140,
+              "credited_words": 0,
+              "remaining_words": 140,
+              "weeks": 14,
+              "weekly_new_words": 10.0,
+              "daily_minutes_planned": 15,
+              "daily_minutes_cap": 25,
+              "school_weeks_reference": 18
+            },
+            {
+              "stage": "junior",
+              "name_zh": "初中",
+              "total_words": 1020,
+              "credited_words": 0,
+              "remaining_words": 1020,
+              "weeks": 51,
+              "weekly_new_words": 20.0,
+              "daily_minutes_planned": 20,
+              "daily_minutes_cap": 30,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "senior",
+              "name_zh": "高中",
+              "total_words": 1400,
+              "credited_words": 0,
+              "remaining_words": 1400,
+              "weeks": 56,
+              "weekly_new_words": 25.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "cet4",
+              "name_zh": "大学四级（CET-4）",
+              "total_words": 900,
+              "credited_words": 0,
+              "remaining_words": 900,
+              "weeks": 36,
+              "weekly_new_words": 25.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "cet6",
+              "name_zh": "大学六级（CET-6）",
+              "total_words": 1500,
+              "credited_words": 0,
+              "remaining_words": 1500,
+              "weeks": 50,
+              "weekly_new_words": 30.0,
+              "daily_minutes_planned": 30,
+              "daily_minutes_cap": 40,
+              "school_weeks_reference": 108
+            }
+          ],
+          "total_remaining_words": 5450,
+          "total_weeks": 252,
+          "max_daily_minutes_planned": 30,
+          "recommended_min_age": 18,
+          "age_gate_warnings": [],
+          "skipped_prerequisite_stage": [
+            "primary_low"
+          ],
+          "prerequisite_note": "跳过相邻前置学段时，已掌握词抵扣只按数量估算；进入前建议用起点诊断或教师补漏确认实际缺口。",
+          "note": "路径估算为规划工具，默认按每学段每周新词上限逐周折算；已掌握词按学段顺序抵扣，不识别具体词义缺口。",
+          "synthetic": true,
+          "human_review": false,
+          "real_student_data": false
+        },
+        "junior_to_cet6_with_300_known_words": {
+          "schema": "cijie-pathway-plan-v196-1.0",
+          "start_stage": "junior",
+          "target_stage": "cet6",
+          "mode": "accelerated",
+          "known_content_words_credit": 300,
+          "unused_credit_words": 0,
+          "stages": [
+            {
+              "stage": "junior",
+              "name_zh": "初中",
+              "total_words": 1020,
+              "credited_words": 300,
+              "remaining_words": 720,
+              "weeks": 36,
+              "weekly_new_words": 20.0,
+              "daily_minutes_planned": 20,
+              "daily_minutes_cap": 30,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "senior",
+              "name_zh": "高中",
+              "total_words": 1400,
+              "credited_words": 0,
+              "remaining_words": 1400,
+              "weeks": 56,
+              "weekly_new_words": 25.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "cet4",
+              "name_zh": "大学四级（CET-4）",
+              "total_words": 900,
+              "credited_words": 0,
+              "remaining_words": 900,
+              "weeks": 36,
+              "weekly_new_words": 25.0,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "cet6",
+              "name_zh": "大学六级（CET-6）",
+              "total_words": 1500,
+              "credited_words": 0,
+              "remaining_words": 1500,
+              "weeks": 50,
+              "weekly_new_words": 30.0,
+              "daily_minutes_planned": 30,
+              "daily_minutes_cap": 40,
+              "school_weeks_reference": 108
+            }
+          ],
+          "total_remaining_words": 4520,
+          "total_weeks": 178,
+          "max_daily_minutes_planned": 30,
+          "recommended_min_age": 18,
+          "age_gate_warnings": [],
+          "skipped_prerequisite_stage": [
+            "bridge"
+          ],
+          "prerequisite_note": "跳过相邻前置学段时，已掌握词抵扣只按数量估算；进入前建议用起点诊断或教师补漏确认实际缺口。",
+          "note": "路径估算为规划工具，默认按每学段每周新词上限逐周折算；已掌握词按学段顺序抵扣，不识别具体词义缺口。",
+          "synthetic": true,
+          "human_review": false,
+          "real_student_data": false
+        },
+        "senior_to_cet6_school_sync_with_800_known_words": {
+          "schema": "cijie-pathway-plan-v196-1.0",
+          "start_stage": "senior",
+          "target_stage": "cet6",
+          "mode": "school_sync",
+          "known_content_words_credit": 800,
+          "unused_credit_words": 0,
+          "stages": [
+            {
+              "stage": "senior",
+              "name_zh": "高中",
+              "total_words": 1400,
+              "credited_words": 800,
+              "remaining_words": 600,
+              "weeks": 47,
+              "weekly_new_words": 12.96,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 108
+            },
+            {
+              "stage": "cet4",
+              "name_zh": "大学四级（CET-4）",
+              "total_words": 900,
+              "credited_words": 0,
+              "remaining_words": 900,
+              "weeks": 72,
+              "weekly_new_words": 12.5,
+              "daily_minutes_planned": 25,
+              "daily_minutes_cap": 35,
+              "school_weeks_reference": 72
+            },
+            {
+              "stage": "cet6",
+              "name_zh": "大学六级（CET-6）",
+              "total_words": 1500,
+              "credited_words": 0,
+              "remaining_words": 1500,
+              "weeks": 108,
+              "weekly_new_words": 13.89,
+              "daily_minutes_planned": 30,
+              "daily_minutes_cap": 40,
+              "school_weeks_reference": 108
+            }
+          ],
+          "total_remaining_words": 3000,
+          "total_weeks": 227,
+          "max_daily_minutes_planned": 30,
+          "recommended_min_age": 18,
+          "age_gate_warnings": [],
+          "skipped_prerequisite_stage": [
+            "junior"
+          ],
+          "prerequisite_note": "跳过相邻前置学段时，已掌握词抵扣只按数量估算；进入前建议用起点诊断或教师补漏确认实际缺口。",
+          "note": "路径估算为规划工具，默认按每学段每周新词上限逐周折算；已掌握词按学段顺序抵扣，不识别具体词义缺口。",
+          "synthetic": true,
+          "human_review": false,
+          "real_student_data": false
+        }
+      },
+      "synthetic": true,
+      "human_review": false
+    },
+    "synthetic_teacher_panel": {
+      "schema": "cijie-synthetic-teacher-panel-v196-1.0",
+      "reviewer_count": 6,
+      "reviewers": [
+        {
+          "role": "小学英语教研员（AI 模拟）",
+          "focus": "低龄认读、兴趣、负担与二级量级",
+          "verdict": "小学出口词族等效约 769、内容词目等效约 777，落在义教二级 605–805 区间中上部；三年级起点基础出口约 627/621，可选 150 词衔接补强包补齐至 777/769，需明确起点差异。",
+          "recommendations": [
+            "小学低/中不默认加速模式",
+            "功能词按螺旋首次引入，不要求低龄全部拼写",
+            "短语只把配额内列为必学"
+          ]
+        },
+        {
+          "role": "初中英语教研员（AI 模拟）",
+          "focus": "三级/三级+参考线与中考拔高区分",
+          "verdict": "三级 1,600 参考线首次到达：初中第 31 周（等效口径）/ 初中第 33 周（词族口径）；初中出口词族等效约 1933，接近三级+满配约 2,000，而不是明显超出。",
+          "recommendations": [
+            "家长报告按参考线显示，不把 51 周走完称为全员达标",
+            "第 42/45 周作为三级+基础检查点"
+          ]
+        },
+        {
+          "role": "高中英语教研员（AI 模拟）",
+          "focus": "必修/选择性必修/选修提高与四级衔接",
+          "verdict": "必修约 2,100 参考线首次到达：高中第 3 周（等效口径）/ 高中第 8 周（词族口径）；选择性必修上限 3,200 在词族口径下为 高中第 56 周，高中出口词族等效约 3204，基本对齐上限。",
+          "recommendations": [
+            "高一入学先按基线动态定位必修缺口",
+            "选修提高 4,000–4,200 保留为独立分支，不挤入主线"
+          ]
+        },
+        {
+          "role": "大学英语四六级教研员（AI 模拟）",
+          "focus": "四六级大纲口径与冲刺定位",
+          "verdict": "CET-4 参考 4,147：大学四级（CET-4）第 29 周（等效口径），词族口径出口约 4036（较参考低约 2.8%）；CET-6 参考 5,418：大学六级（CET-6）第 36 周（等效口径），词族口径出口约 5341（较参考低约 1.3%）。",
+          "recommendations": [
+            "不因 5,858 高于 5,418 而删词；必须同时披露词族口径",
+            "CET-6 出口继续标为高分/冲刺，不称全员达标"
+          ]
+        },
+        {
+          "role": "儿童发展与学习负荷审阅（AI 模拟）",
+          "focus": "时长封顶、年龄门控与家长知情",
+          "verdict": "各学段已有每日 10–30 分钟默认值与 15–40 分钟封顶；需强调加速模式不默认，低龄与四级/六级跨段需家长或教师确认。",
+          "recommendations": [
+            "总负荷按复习+新词+阅读+输出合计",
+            "CET-4/6 低于建议年龄时显示学术语域与抽象词警告"
+          ]
+        },
+        {
+          "role": "语言测量与证据审阅（AI 模拟）",
+          "focus": "口径、效度与证据边界",
+          "verdict": "四层口径与动态周次可追溯；认读/产出双目标、0.85 保持率假设均为规划值，尚无真实学生样本与信效度证据。",
+          "recommendations": [
+            "所有模拟面板保留 synthetic=true / human_review=false",
+            "下一阶段做真人教师复核与真实试点，不把规划值当常模"
+          ]
+        }
+      ],
+      "consensus": [
+        "不删词、不推翻 5,600 内容词总量；问题主要是口径与达标表述，而不是词量过多。",
+        "对外必须同时披露词族等效与等效总词目两套口径，默认报告优先词族等效。",
+        "功能词螺旋、短语配额、负荷封顶与年龄门控应作为默认课程治理规则。"
+      ],
+      "open_items_requiring_human_review": [
+        "词族归并规则由真人教师抽查（尤其 decide/decision、act/action、able/ability 等被拆分的词族）。",
+        "认读/产出比例、0.85 保持率、每日分钟封顶需真实学生试点校准。",
+        "主题 general 占比偏高，需补主题多标签与中国文化表达标签并由真人复核。"
+      ],
+      "synthetic": true,
+      "human_review": false,
+      "real_student_data": false,
+      "not_human_review": true,
+      "boundary": "以上角色全部由 AI 模拟，不是真人教师意见，不得用于宣称已获专家背书；只用于列出复核清单与下一轮真人抽检重点。"
+    },
+    "grade_pathways": [
+      {
+        "code": "six_three_first_grade",
+        "name_zh": "六三制 · 一年级起点",
+        "system": "6-3",
+        "start_stage": "primary_low",
+        "sequence": [
+          "primary_low",
+          "primary_mid",
+          "primary_high",
+          "bridge",
+          "junior",
+          "senior",
+          "cet4",
+          "cet6"
+        ],
+        "school_stage_map": {
+          "primary_low": "1–2 年级",
+          "primary_mid": "3–4 年级",
+          "primary_high": "5–6 年级",
+          "bridge": "初一前暑期/初一先修",
+          "junior": "7–9 年级",
+          "senior": "10–12 年级"
+        },
+        "primary_exit_content_words": 640,
+        "primary_exit_word_families": 632,
+        "primary_exit_total_equivalent_words": 777,
+        "primary_exit_family_equivalent_words": 769,
+        "note": "小学出口 640 内容词目 / 632 词族，词族等效约 769、内容词目等效约 777，位于义教二级 605–805 区间中上部（约 82%–86% 位置），不是满配上限；bridge 会越过小学二级上限，不计入小学出口。"
+      },
+      {
+        "code": "six_three_third_grade",
+        "name_zh": "六三制 · 三年级起点",
+        "system": "6-3",
+        "start_stage": "primary_mid",
+        "sequence": [
+          "primary_mid",
+          "primary_high",
+          "bridge",
+          "junior",
+          "senior",
+          "cet4",
+          "cet6"
+        ],
+        "school_stage_map": {
+          "primary_mid": "3–4 年级",
+          "primary_high": "5–6 年级",
+          "bridge": "初一前暑期/初一先修",
+          "junior": "7–9 年级",
+          "senior": "10–12 年级"
+        },
+        "primary_exit_content_words": 490,
+        "primary_exit_word_families": 484,
+        "primary_exit_total_equivalent_words": 627,
+        "primary_exit_family_equivalent_words": 621,
+        "note": "三年级起点从 primary_mid 入，小学出口约 490 内容词目 / 484 词族，词族等效约 621、内容词目等效约 627，位于义教二级区间下沿之上；缩短的是学习时长而非必须少的词量。若希望与一年级起点对齐，可选 150 词三年级起点衔接补强包（primary_start_bridge_pack_v196，覆盖 primary_low 全部内容词，完成后出口约 769/777），或先修 primary_low 150 词补漏包。"
+      },
+      {
+        "code": "five_four_first_grade",
+        "name_zh": "五四制 · 一年级起点",
+        "system": "5-4",
+        "start_stage": "primary_low",
+        "sequence": [
+          "primary_low",
+          "primary_mid",
+          "primary_high",
+          "bridge",
+          "junior",
+          "senior",
+          "cet4",
+          "cet6"
+        ],
+        "school_stage_map": {
+          "primary_low": "1–2 年级",
+          "primary_mid": "3 年级",
+          "primary_high": "4–5 年级",
+          "bridge": "初一前暑期/初一先修",
+          "junior": "6–9 年级",
+          "senior": "10–12 年级"
+        },
+        "primary_exit_content_words": 640,
+        "primary_exit_word_families": 632,
+        "primary_exit_total_equivalent_words": 777,
+        "primary_exit_family_equivalent_words": 769,
+        "note": "小学 5 年学校周更紧（每段约 60 周），建议采用学校同步节奏；小学出口量级与六三制一年级起点相同（640 内容词目 / 777 内容词目等效 / 769 词族等效）。"
+      },
+      {
+        "code": "five_four_third_grade",
+        "name_zh": "五四制 · 三年级起点",
+        "system": "5-4",
+        "start_stage": "primary_mid",
+        "sequence": [
+          "primary_mid",
+          "primary_high",
+          "bridge",
+          "junior",
+          "senior",
+          "cet4",
+          "cet6"
+        ],
+        "school_stage_map": {
+          "primary_mid": "3 年级",
+          "primary_high": "4–5 年级",
+          "bridge": "初一前暑期/初一先修",
+          "junior": "6–9 年级",
+          "senior": "10–12 年级"
+        },
+        "primary_exit_content_words": 490,
+        "primary_exit_word_families": 484,
+        "primary_exit_total_equivalent_words": 627,
+        "primary_exit_family_equivalent_words": 621,
+        "note": "五四制三年级起点可用 primary_low 作暑期补漏，再用 primary_mid + primary_high 完成小学出口；毕业出口约 490 内容词目 / 627 内容词目等效 / 621 词族等效，位于二级下沿之上。可选 150 词衔接补强包覆盖 primary_low 全部内容词，完成后与一年级起点出口持平（777/769）。"
+      }
+    ],
+    "attainment_positions": {
+      "primary_high": {
+        "standard_reference": "义教二级 505 词 + 100–300 拓展，约 605–805 总词目",
+        "extension_reference": "义教二级满配约 805 总词目",
+        "project_content_words": 640,
+        "project_word_families": 632,
+        "project_total_equivalent_words": 777,
+        "project_family_equivalent_words": 769,
+        "position": "区间中上部（内容词目等效 777，较 805 上限 -50 / -6.2%；词族等效 769，-58 / -7.2%）",
+        "label": "义教二级区间中上部（不是满配上限）"
+      },
+      "junior": {
+        "standard_reference": "义教三级约 1,600 总词目（可拓展至 1,700–1,900）",
+        "extension_reference": "义教三级+ 约 1,800 + 200 拓展 ≈ 2,000 总词目",
+        "project_content_words": 1800,
+        "project_word_families": 1728,
+        "project_total_equivalent_words": 2005,
+        "project_family_equivalent_words": 1933,
+        "position": "接近三级+满配（内容词目等效 2,005，较 2,000 高 5 / +0.3%；词族等效 1,933，-67 / -3.3%）",
+        "label": "三级+满配附近 / 中考拔高"
+      },
+      "senior": {
+        "standard_reference": "高中选择性必修 3,000–3,200 总词目",
+        "extension_reference": "高中选修提高 4,000–4,200 总词目",
+        "project_content_words": 3200,
+        "project_word_families": 2979,
+        "project_total_equivalent_words": 3425,
+        "project_family_equivalent_words": 3204,
+        "position": "词族口径基本对齐选择性必修上限（3,204 对 3,200，+0.1%）；内容词目等效 3,425（+7.0%）",
+        "label": "选择性必修上限附近 / 四级衔接"
+      },
+      "cet4": {
+        "standard_reference": "2016 大纲四级词目约 4,147；常见备考约 4,000–4,500",
+        "extension_reference": "含派生词拓展口径约 6,000+",
+        "project_content_words": 4100,
+        "project_word_families": 3793,
+        "project_total_equivalent_words": 4343,
+        "project_family_equivalent_words": 4036,
+        "position": "内容词目等效 4,343（较 4,147 高 4.7%）；词族等效 4,036（低 111 / -2.7%），处于四级参考附近",
+        "label": "四级参考附近（词族口径略低）"
+      },
+      "cet6": {
+        "standard_reference": "2016 大纲总词目 5,418；常见备考 5,500–6,000",
+        "extension_reference": "含派生词拓展口径约 7,969",
+        "project_content_words": 5600,
+        "project_word_families": 5083,
+        "project_total_equivalent_words": 5858,
+        "project_family_equivalent_words": 5341,
+        "position": "内容词目等效 5,858（较 5,418 高 8.1%）；词族等效 5,341（低 77 / -1.4%），不需删词",
+        "label": "六级参考附近 / 高分冲刺（词族口径略低）"
+      }
+    },
+    "mastery_policy": {
+      "coverage_layer": "累计覆盖 = 课程接触到的内容词/等效总词目，不等于稳定掌握。",
+      "stable_layer": "稳定掌握 = 四维掌握度达到至少 3 级（认读/听辨/拼写/运用），按本机规则统计。",
+      "mastered_layer": "掌握 = 四维均达 4 级并满足跨日期成功条件；仍不是标准化测评。",
+      "retention_assumption": 0.85,
+      "formula": "稳定掌握目标 = 学段累计内容词 × 0.85（四舍五入）；等效总词目目标 = 学段累计等效总词目 × 0.85。",
+      "note": "0.85 是项目规划假设，用于提醒“学过≠掌握”，不是遗忘曲线常模或测评常模；目标可按班级/个人调整。"
+    },
+    "pos_balance_policy": {
+      "primary_low": {
+        "target_verb_pct": [
+          16,
+          24
+        ],
+        "target_adj_pct": [
+          22,
+          30
+        ],
+        "target_noun_pct": [
+          50,
+          62
+        ],
+        "note": "低龄阶段需要动词+名词+形容词可组合造句；v1.96 将基础/提升两段交错混合，避免某一段全是名词。"
+      },
+      "other_stages": {
+        "target_verb_pct": [
+          14,
+          25
+        ],
+        "target_adj_pct": [
+          15,
+          24
+        ],
+        "target_noun_pct": [
+          50,
+          62
+        ],
+        "note": "各课程包与每周词表尽量混合词性，避免块状编排。"
+      },
+      "actual_note": "v1.96 只重排顺序与小学低年级配额，不改变 5,600 词总量与各学段总词量。"
+    },
+    "ordering_policy": {
+      "method": "同词集内按词性均匀交错；八学段统一按 CGF 带适配 + 自有词频 + 词性/后缀实用度启发式排序；CET-4 优先 G6/G5/G7 大学核心带，CET-6 优先 G7/G6/G5 进阶带，低学段文学/低频词后置。",
+      "first_week_preview": {
+        "primary_low": [
+          "day",
+          "do",
+          "good",
+          "boy",
+          "child",
+          "home",
+          "like",
+          "old",
+          "house",
+          "night"
+        ],
+        "primary_mid": [
+          "place",
+          "work",
+          "right",
+          "side",
+          "set",
+          "world",
+          "far",
+          "keep",
+          "name",
+          "woman",
+          "fire",
+          "air"
+        ],
+        "primary_high": [
+          "time",
+          "let",
+          "great",
+          "away",
+          "man",
+          "way",
+          "life",
+          "thing",
+          "miss",
+          "half"
+        ],
+        "bridge": [
+          "word",
+          "lay",
+          "used",
+          "real",
+          "care",
+          "king",
+          "fact",
+          "high",
+          "rest",
+          "believe"
+        ],
+        "junior": [
+          "illustration",
+          "position",
+          "natural",
+          "suddenly",
+          "attention",
+          "direction",
+          "charge",
+          "wonderful",
+          "education",
+          "beginning",
+          "plan",
+          "surprise",
+          "fresh",
+          "class",
+          "tone",
+          "therefore",
+          "south",
+          "desire",
+          "instant",
+          "history"
+        ],
+        "senior": [
+          "punish",
+          "unfortunate",
+          "mysterious",
+          "constantly",
+          "suggestion",
+          "understanding",
+          "astonishment",
+          "successful",
+          "rid",
+          "conclusion",
+          "instruction",
+          "connection",
+          "delightful",
+          "consideration",
+          "absolute",
+          "capture",
+          "admiration",
+          "examination",
+          "statement",
+          "remarkable",
+          "employ",
+          "rob",
+          "expedition",
+          "description",
+          "unconscious"
+        ],
+        "cet4": [
+          "amendment",
+          "recollect",
+          "unnatural",
+          "politely",
+          "criticism",
+          "restraint",
+          "emotional",
+          "offspring",
+          "discharge",
+          "laboratory",
+          "reasoning",
+          "admirable",
+          "tradition",
+          "complexion",
+          "establish",
+          "salvation",
+          "honestly",
+          "athletic",
+          "promotion",
+          "miniature",
+          "comprehend",
+          "substitute",
+          "artistic",
+          "caterpillar",
+          "reaction"
+        ],
+        "cet6": [
+          "bewilderment",
+          "legitimate",
+          "sentimental",
+          "simultaneously",
+          "uncertainty",
+          "achievement",
+          "expressive",
+          "concealment",
+          "assertion",
+          "manufacture",
+          "indication",
+          "respectful",
+          "legislation",
+          "realization",
+          "alteration",
+          "congratulate",
+          "impressive",
+          "corporation",
+          "infinitely",
+          "comprehension",
+          "displeasure",
+          "execute",
+          "circulation",
+          "inadequate",
+          "congregation",
+          "preservation",
+          "regardless",
+          "modification",
+          "nourishment",
+          "magistrate"
+        ]
+      },
+      "first_week_pos": {
+        "primary_low": {
+          "noun": 6,
+          "verb": 2,
+          "adj": 2
+        },
+        "primary_mid": {
+          "noun": 8,
+          "verb": 2,
+          "adj": 2
+        },
+        "primary_high": {
+          "noun": 6,
+          "verb": 2,
+          "adj": 1,
+          "adv": 1
+        },
+        "bridge": {
+          "noun": 5,
+          "verb": 2,
+          "adj": 3
+        },
+        "junior": {
+          "noun": 10,
+          "verb": 4,
+          "adj": 4,
+          "adv": 2
+        },
+        "senior": {
+          "verb": 6,
+          "adj": 6,
+          "adv": 1,
+          "noun": 12
+        },
+        "cet4": {
+          "noun": 14,
+          "verb": 4,
+          "adj": 5,
+          "adv": 2
+        },
+        "cet6": {
+          "noun": 17,
+          "verb": 6,
+          "adj": 5,
+          "adv": 2
+        }
+      },
+      "diagnostics": {
+        "policy": "周均 zipf 仅用于发现“首周过难/后周反而更容易”的排序异常，不代表官方优先级或心理测量排序。",
+        "by_stage": {
+          "primary_low": {
+            "first_week_avg_zipf": 6.06,
+            "stage_avg_zipf": 5.39,
+            "last_week_avg_zipf": 4.94,
+            "min_week_avg_zipf": 4.92,
+            "max_week_avg_zipf": 6.06,
+            "first_week_below_stage_avg": false,
+            "adjacent_later_easier_pairs": 0,
+            "all_later_easier_pairs": 0,
+            "core_last_week_avg_zipf": 5.23,
+            "advanced_first_week_avg_zipf": 5.17,
+            "weekly_avg_zipf": [
+              6.06,
+              5.93,
+              5.8,
+              5.62,
+              5.53,
+              5.48,
+              5.37,
+              5.36,
+              5.29,
+              5.23,
+              5.17,
+              5.09,
+              5.03,
+              4.92,
+              4.94
+            ]
+          },
+          "primary_mid": {
+            "first_week_avg_zipf": 5.69,
+            "stage_avg_zipf": 4.98,
+            "last_week_avg_zipf": 4.41,
+            "min_week_avg_zipf": 4.41,
+            "max_week_avg_zipf": 5.69,
+            "first_week_below_stage_avg": false,
+            "adjacent_later_easier_pairs": 0,
+            "all_later_easier_pairs": 0,
+            "core_last_week_avg_zipf": 4.95,
+            "advanced_first_week_avg_zipf": 4.91,
+            "weekly_avg_zipf": [
+              5.69,
+              5.46,
+              5.33,
+              5.25,
+              5.2,
+              5.17,
+              5.11,
+              5.07,
+              5.02,
+              4.97,
+              4.97,
+              4.95,
+              4.91,
+              4.83,
+              4.78,
+              4.73,
+              4.67,
+              4.61,
+              4.5,
+              4.41
+            ]
+          },
+          "primary_high": {
+            "first_week_avg_zipf": 5.95,
+            "stage_avg_zipf": 4.3,
+            "last_week_avg_zipf": 2.31,
+            "min_week_avg_zipf": 2.31,
+            "max_week_avg_zipf": 5.95,
+            "first_week_below_stage_avg": false,
+            "adjacent_later_easier_pairs": 0,
+            "all_later_easier_pairs": 0,
+            "core_last_week_avg_zipf": 4.16,
+            "advanced_first_week_avg_zipf": 4.27,
+            "weekly_avg_zipf": [
+              5.95,
+              5.66,
+              5.45,
+              4.78,
+              4.87,
+              4.78,
+              4.58,
+              4.64,
+              4.48,
+              4.4,
+              4.44,
+              4.39,
+              4.37,
+              4.3,
+              4.16,
+              4.27,
+              4.04,
+              4.01,
+              3.96,
+              3.74,
+              3.81,
+              3.55,
+              3.41,
+              3.15,
+              2.31
+            ]
+          },
+          "bridge": {
+            "first_week_avg_zipf": 5.46,
+            "stage_avg_zipf": 5.27,
+            "last_week_avg_zipf": 5.18,
+            "min_week_avg_zipf": 5.12,
+            "max_week_avg_zipf": 5.46,
+            "first_week_below_stage_avg": false,
+            "adjacent_later_easier_pairs": 0,
+            "all_later_easier_pairs": 0,
+            "core_last_week_avg_zipf": 5.25,
+            "advanced_first_week_avg_zipf": 5.19,
+            "weekly_avg_zipf": [
+              5.46,
+              5.42,
+              5.42,
+              5.37,
+              5.32,
+              5.29,
+              5.28,
+              5.25,
+              5.19,
+              5.17,
+              5.15,
+              5.12,
+              5.14,
+              5.18
+            ]
+          },
+          "junior": {
+            "first_week_avg_zipf": 5.13,
+            "stage_avg_zipf": 4.68,
+            "last_week_avg_zipf": 3.59,
+            "min_week_avg_zipf": 3.59,
+            "max_week_avg_zipf": 5.13,
+            "first_week_below_stage_avg": false,
+            "adjacent_later_easier_pairs": 0,
+            "all_later_easier_pairs": 0,
+            "core_last_week_avg_zipf": 4.65,
+            "advanced_first_week_avg_zipf": 4.62,
+            "weekly_avg_zipf": [
+              5.13,
+              5.06,
+              4.99,
+              5.0,
+              4.97,
+              4.92,
+              4.92,
+              4.9,
+              4.89,
+              4.87,
+              4.84,
+              4.84,
+              4.81,
+              4.81,
+              4.75,
+              4.78,
+              4.74,
+              4.78,
+              4.74,
+              4.75,
+              4.7,
+              4.68,
+              4.7,
+              4.7,
+              4.69,
+              4.69,
+              4.66,
+              4.66,
+              4.64,
+              4.65,
+              4.62,
+              4.61,
+              4.61,
+              4.6,
+              4.59,
+              4.57,
+              4.59,
+              4.55,
+              4.55,
+              4.57,
+              4.53,
+              4.51,
+              4.5,
+              4.52,
+              4.49,
+              4.51,
+              4.49,
+              4.47,
+              4.42,
+              4.35,
+              3.59
+            ]
+          },
+          "senior": {
+            "first_week_avg_zipf": 4.51,
+            "stage_avg_zipf": 4.26,
+            "last_week_avg_zipf": 3.98,
+            "min_week_avg_zipf": 3.98,
+            "max_week_avg_zipf": 4.51,
+            "first_week_below_stage_avg": false,
+            "adjacent_later_easier_pairs": 0,
+            "all_later_easier_pairs": 0,
+            "core_last_week_avg_zipf": 4.24,
+            "advanced_first_week_avg_zipf": 4.25,
+            "weekly_avg_zipf": [
+              4.51,
+              4.47,
+              4.46,
+              4.45,
+              4.44,
+              4.43,
+              4.43,
+              4.41,
+              4.39,
+              4.4,
+              4.37,
+              4.37,
+              4.36,
+              4.35,
+              4.35,
+              4.34,
+              4.33,
+              4.32,
+              4.31,
+              4.31,
+              4.29,
+              4.32,
+              4.28,
+              4.32,
+              4.27,
+              4.26,
+              4.26,
+              4.24,
+              4.25,
+              4.24,
+              4.24,
+              4.22,
+              4.21,
+              4.22,
+              4.25,
+              4.19,
+              4.19,
+              4.18,
+              4.18,
+              4.19,
+              4.18,
+              4.19,
+              4.18,
+              4.14,
+              4.16,
+              4.13,
+              4.13,
+              4.13,
+              4.12,
+              4.09,
+              4.09,
+              4.15,
+              4.11,
+              4.09,
+              4.07,
+              3.98
+            ]
+          },
+          "cet4": {
+            "first_week_avg_zipf": 4.03,
+            "stage_avg_zipf": 3.96,
+            "last_week_avg_zipf": 3.93,
+            "min_week_avg_zipf": 3.91,
+            "max_week_avg_zipf": 4.03,
+            "first_week_below_stage_avg": false,
+            "adjacent_later_easier_pairs": 0,
+            "all_later_easier_pairs": 0,
+            "core_last_week_avg_zipf": 3.96,
+            "advanced_first_week_avg_zipf": 3.95,
+            "weekly_avg_zipf": [
+              4.03,
+              3.97,
+              3.95,
+              3.92,
+              3.93,
+              3.96,
+              3.96,
+              3.96,
+              3.93,
+              3.93,
+              3.96,
+              3.99,
+              3.96,
+              3.98,
+              4.02,
+              4.02,
+              4.0,
+              3.99,
+              3.98,
+              3.96,
+              3.95,
+              3.94,
+              3.94,
+              3.92,
+              3.92,
+              3.93,
+              3.91,
+              3.96,
+              3.98,
+              3.96,
+              3.98,
+              3.94,
+              3.93,
+              3.93,
+              3.95,
+              3.93
+            ]
+          },
+          "cet6": {
+            "first_week_avg_zipf": 3.85,
+            "stage_avg_zipf": 3.72,
+            "last_week_avg_zipf": 3.72,
+            "min_week_avg_zipf": 3.45,
+            "max_week_avg_zipf": 3.85,
+            "first_week_below_stage_avg": false,
+            "adjacent_later_easier_pairs": 0,
+            "all_later_easier_pairs": 0,
+            "core_last_week_avg_zipf": 3.74,
+            "advanced_first_week_avg_zipf": 3.82,
+            "weekly_avg_zipf": [
+              3.85,
+              3.8,
+              3.77,
+              3.72,
+              3.65,
+              3.45,
+              3.69,
+              3.77,
+              3.74,
+              3.72,
+              3.65,
+              3.63,
+              3.74,
+              3.69,
+              3.67,
+              3.6,
+              3.56,
+              3.6,
+              3.59,
+              3.83,
+              3.8,
+              3.77,
+              3.75,
+              3.71,
+              3.74,
+              3.82,
+              3.72,
+              3.81,
+              3.8,
+              3.78,
+              3.77,
+              3.76,
+              3.75,
+              3.71,
+              3.79,
+              3.79,
+              3.76,
+              3.77,
+              3.74,
+              3.74,
+              3.71,
+              3.7,
+              3.69,
+              3.67,
+              3.66,
+              3.65,
+              3.64,
+              3.63,
+              3.7,
+              3.72
+            ]
+          }
+        },
+        "stages_with_first_week_easiest_flag": [],
+        "total_adjacent_later_easier_pairs": 0,
+        "note": "zipf 存在统一 imputation 下限，无法区分 mare/earl/mirth 等低频文学词；v1.96 同时用 grade_band 偏好把低学段文学词推迟。",
+        "synthetic": true,
+        "human_review": false
+      },
+      "note": "排序是课程可读性与迁移优先级的工程启发式，不是官方考试优先级或心理测量排序；v1.96 修正 CET-6 首周反而偏易、CET-4 首周出现 mare/earl/mirth 等文学低频词的问题。"
+    },
+    "weekly_load_policy": {
+      "default_mode": "school_sync",
+      "default_note": "默认推荐学校同步节奏（小学每周约 2–4 个新词，初中约 9 个，高中约 13 个）；267 周每周 10–30 词为加速自学/复习冲刺模式，不是默认作业负担。",
+      "early_primary_note": "小学低/中年级若使用加速模式，建议把每日 10–12 分钟提高到 15–20 分钟，或把每周新词降到 6–8 个；低龄学生优先听读、认读与短句输出，不要求全部拼写。",
+      "cet6_note": "CET-6 每周 30 词 / 30 分钟偏重，可改为每周 20–25 词、约 60–75 周完成，或把 1,500 词拆为 1,100–1,300 词的达标包 + 200–400 词冲刺包。"
+    },
+    "weekly_load": {
+      "primary_low": 10,
+      "primary_mid": 12,
+      "primary_high": 10,
+      "bridge": 10,
+      "junior": 20,
+      "senior": 25,
+      "cet4": 25,
+      "cet6": 30
+    }
+  },
+  "product_features": [
+    "core_plus_advanced_tracks",
+    "course_map",
+    "reading_questions",
+    "sentence_cloze",
+    "translation_mode",
+    "writing_workspace",
+    "speaking_shadow_self_assessment",
+    "mistake_diagnosis",
+    "review_ratings",
+    "backup_import_restore",
+    "multi_profile",
+    "print_sheet",
+    "teacher_class_report",
+    "267 周独立词境读本（每周目标词原创语境句）",
+    "词形还原后的已知词覆盖画像",
+    "四维掌握度（认读/听辨/拼写/运用）",
+    "学段限时每日计划（核心任务 + 选做任务）",
+    "写作规则反馈",
+    "口语四维量表",
+    "24 个语法—功能板块",
+    "输出词/认读词分层",
+    "267 篇读本朗读脚本（音频仍待制作）",
+    "16 篇原创连续叙事锚定故事（八学段 × 2，首批）",
+    "四维分维度间隔复习与稳定/掌握判定（跨日期成功）",
+    "学习强度三档（支持 / 标准 / 挑战）",
+    "写作反馈 2.0（标点、重复词、句首变化、修订清单）",
+    "音频分层生产计划与 QC 清单（仍 0 个随包音频）",
+    "本机 IndexedDB 镜像存储（离线应用，实验性自动回退）",
+    "可安装 PWA 离线包（manifest + service worker + 192/512 图标）",
+    "数据防丢 3.0：rev/updated_at 冲突合并、IndexedDB 档案镜像、最近 5 次自动快照",
+    "v1.85/v1.86/v1.87 旧状态迁移（修复 v1.85 前缀缺下划线问题）",
+    "14 天学习洞察与下一步建议（规则统计，不是测评）",
+    "33 条 AI 模拟提示确定性校准（规则复核，不冒充人工）",
+    "v1.96 四层词量口径：5,600 内容词目 / 5,083 词族 / 5,341 词族等效总词目 / 5,858 内容词目等效总词目；595 个派生词目并入基础词族",
+    "v1.96 参考达标线与课程走化解耦：10 条参考线逐周动态计算首次到达周次，并分别给出内容词目等效/词族等效两种结果与出口缺口",
+    "v1.96 学段出口重估：小学 640/632（777/769，位于二级 605–805 中上部）；初中 1,800/1,728（2,005/1,933，接近三级+满配）；高中 3,200/2,979（3,425/3,204，基本对齐选择性必修上限）；CET-4 4,100/3,793（4,343/4,036）；CET-6 5,600/5,083（5,858/5,341）",
+    "v1.96 认读/产出双目标：八学段认读累计 150→5,600，产出规划区间 60–90→2,800–3,200（规划假设，不是测评常模）",
+    "v1.96 功能词螺旋排课：258 个功能词按 55/45/37/18/50/20/18/15 分学段首次引入，累计 55→100→137→155→205→225→243→258；不再在小学低一次性计入 170",
+    "v1.96 短语配额：必学目标 1000 条（低 30/中 40/高 50/衔接 30/初中 150/高中 240/四级 220/六级 240），其余既有短语保留为认读/拓展",
+    "v1.96 学习负荷封顶与年龄门控：每日总时长封顶 15/20/25/25/30/35/35/40 分钟，加速模式不默认，低于建议年龄或跳段需家长/教师确认",
+    "v1.96 主题适龄矩阵：逐学段披露主题 Top5、general 占比、平均音节、具体度、语域与 child_eligible 占比；披露全库 general 约 72.5% 的补标待办",
+    "v1.96 路径化动态里程碑估算器：支持起始学段、目标学段、已掌握词抵扣、标准可持续/学校同步/加速冲刺模式与年龄门控",
+    "v1.96 学段新增词学习角色（带位纯度）：first_time/enrichment/gap_fill/review 四类；初中 35.7%、高中 44.1%、CET-4 31.1%、CET-6 25.8%，低于 50% 学段在面板标记，词卡带 learning_role_v196",
+    "v1.96 三档节奏：学校同步约 630 周（CET-4 72 周、CET-6 108 周）、标准可持续约 466 周（自学默认）、加速冲刺 267 周（可选，不默认）",
+    "v1.96 初中双轨出口：标准出口默认（1,600 内容词 / 1,805 内容词目等效 / 1,744 词族等效），拔高出口可选（2,005/1,933）",
+    "v1.96 CET 衔接复习包改为参考线附近定位：剔除 8 个边角/低频派生词，新增 9/8 个中频通用词，补强后剩余严格词族缺口 103/70，不宣称达标",
+    "v1.96 高中选修提高可选分支双重口径：内容词目等效 4,072 进入 4,000–4,200，词族等效 3,791 距 4,000 差 209；默认按 13 词/周可持续节奏（约 50 周）",
+    "v1.96 主题/适龄审计字段：child_eligible 计数与非适龄示例、非适龄占比、audit_flags（小学高 child_eligible 87.2% 标记待复核）",
+    "v1.96 AI 模拟教研面板：6 个模拟角色逐项审阅并列出真人复核清单，synthetic=true / human_review=false，不冒充真人",
+    "v1.96 存储迁移：状态键升级到 v196 并回退读取 v195/v194/v193/v192 等旧键；档案键保留 v192 名称避免丢失本机档案",
+    "学制与起点：六三制/五四制 × 一年级起点/三年级起点四条路径；默认推荐学校同步节奏，267 个加速周为可选",
+    "掌握度调整：稳定掌握目标=累计内容词×0.85（规划假设），应用内同时展示累计覆盖与稳定掌握缺口",
+    "54 题起点诊断（小学至高中 42 题 + 大学四六级 12 题）；16 篇原创连续叙事锚定故事（八学段各 2 篇）",
+    "学段词量口径面板：四层口径、参考达标线动态周次、双目标、功能词螺旋、短语配额、负荷/年龄门控、主题矩阵与模拟教研面板"
+  ],
+  "boundary": "学段课程包为项目原创词量重排与能力梯度设计，不是官方课标、官方考试大纲或教材目录，不声称官方覆盖率；八学段 5,600 个可入课内容词目按 150/240/250/140/1020/1400/900/1500 分配，共 267 个加速自学周；四层口径：内容词目 5,600、词族 5,083（595 个派生词目归并）、词族等效总词目 5,341、等效总词目 5,858；各学段出口词族等效约 205→487→769→922→1,933→3,204→4,036→5,341，等效总词目约 205→490→777→935→2,005→3,425→4,343→5,858；官方词表通常不单列可推导派生词，故词族等效是最接近官方的对照层，必须与等效总词目同时披露；课程走完（基础段+提升段）与参考达标线是两条线，不把走完课程统称达标；小学出口约 777/769 位于义教二级 605–805 中上部，三年级起点基础出口约 627/621，可选 150 词衔接补强包完成后为 777/769；初中标准出口约 1,600 内容词 / 1,744 词族等效（默认，对照三级 1,600）；拔高出口约 2,005/1,933 接近三级+满配约 2,000（可选）；高中出口约 3,425/3,204 接近选择性必修上限 3,200；CET-4 出口约 4,343/4,036（参考 4,147）；CET-6 出口约 5,858/5,341（参考 5,418，高分/冲刺定位）；CET 衔接复习包已剔除边角词并停在参考线附近，不宣称严格词族口径达标；高中选修提高可选分支内容词目等效 4,072 进入 4,000–4,200 区间，但词族等效 3,791 距 4,000 差 209，不把内容词目口径单独宣称为达标；学段新增词按学习角色披露带位纯度：初中 35.7%、高中 44.1%、CET-4 31.1%、CET-6 25.8%，前序带位常见词补漏/复习不按全新难度带宣传；三档节奏并列：学校同步约 630 周（CET-4 72 周、CET-6 108 周）、标准可持续约 466 周（自学默认）、加速冲刺 267 周（可选，不默认）；功能词按八学段螺旋首次引入配额累计（55→100→137→155→205→225→243→258），不再在小学低一次性计入 170；短语分学段必学配额 1000 条，其余词卡短语保留为认读/拓展；默认推荐学校同步节奏，加速模式不默认；每日总负荷封顶 15–40 分钟；低于建议年龄或跳段需家长/教师确认；认读/产出双目标、0.85 保持率和动态周次均为规划假设，不是标准化测评常模；AI 模拟教研面板 synthetic=true / human_review=false，不冒充真人；全部内容为项目原创或 AI 辅助原创，仍待真人教师复核与真实试点；不宣称提分，不宣称绝对零法律风险；IPA 暂不作为完全自有版权阻塞项。"
+}

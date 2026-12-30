@@ -34,7 +34,7 @@ v1.91 学习应用 6.1：把「核心/进阶」改称「基础段/提升段」�
 v1.92 学习应用 6.2：统一“内容词 / 等效总词目 / 稳定掌握”三层口径——5,600 内容词不变，加上 258 个功能词/封闭类基础词后等效总词目累计 320→560→810→1019→2054→3455→4355→5858；明确三线定位（小学≈810 为义教二级满配上限、初中≈2054 为三级+满配略超/中考拔高、高中≈3455 为选择性必修+约8%拔高、CET-4≈4355 区间内、CET-6≈5858 区间上半）；修正里程碑（初中新增 1,360/1,540 内容词≈1,614/1,794 总词目参考点；高中改为第 38/46 周末 2,750/2,950 内容词≈3,005/3,205 总词目作选择性必修上下限参考，删除把 2,100 内容词误标必修的里程碑）；新增六三制/五四制 × 一年级/三年级起点四条学段路径（三年级起点小学出口 490 内容词≈660 总词目）；新增功能词/短语清单与稳定掌握目标（累计内容词×0.85 规划假设）；词性治理（小学低 28 动词/28 形容词/94 名词，小学中 42/43/155，小学高 39/33/168/10 副词；每学段首周词性≥3 种）与每周词性均匀交错、CET-4/6 高价值词优先与 CET-6 保留预设梯度；学习洞察新增 mastery_adjusted 稳定掌握缺口；全部仍 synthetic=true / human_review=false，真实学生数据 0。
 """
 
-__version__ = "1.95.0"
+__version__ = "1.96.0"
 __algorithm_version__ = "CGF-1.4"
 __framework_version__ = "CiJie-2.2"
 
@@ -624,6 +624,27 @@ from .learning_loop_v195 import (  # noqa: E402
     audit_anchor_stories_v195, build_placement_test_v195, optional_branches_v195, compute_pathway_plan_v195,
     spelling_variants_for_word_v195, cet_bridge_packs_v195,
 )
+
+from .learning_loop_v196 import (  # noqa: E402
+    COURSE_SCHEMA_v196, COURSE_PACK_SCHEMA_v196, PACK_SCHEMA_v196, APP_SCHEMA_v196, STATE_SCHEMA_v196,
+    INSIGHTS_SCHEMA_v196, STORAGE_SCHEMA_v196, PWA_SCHEMA_v196, VOLUME_SCHEMA_v196, STAGE_ORDER_v196,
+    STAGE_SPECS_v196, STAGE_MILESTONES_v196, CUMULATIVE_TARGETS_v196,
+    CUMULATIVE_TOTAL_EQUIVALENT_TARGETS_v196, CUMULATIVE_WORD_FAMILY_TARGETS_v196,
+    CUMULATIVE_FAMILY_EQUIVALENT_TARGETS_v196, CURRICULUM_BENCHMARKS_v196, TRACK_LABELS_v196,
+    STAGE_COMPLETION_NOTE_v196, PLACEMENT_POLICY_v196, STORAGE_POLICY_v196, PWA_POLICY_v196,
+    COUNTING_NOTE_v196, SCHOOL_SYSTEM_POLICIES_v196, GRADE_PATHWAYS_v196, ATTAINMENT_POSITION_POLICY_v196,
+    MASTERY_POLICY_v196, POS_BALANCE_POLICY_v196, WEEKLY_LOAD_POLICY_v196, WORD_FAMILY_POLICY_v196,
+    REFERENCE_TARGETS_v196, REFERENCE_ATTAINMENT_POLICY_v196, DUAL_TARGET_POLICY_v196,
+    FUNCTION_WORD_SPIRAL_v196, PHRASE_QUOTA_POLICY_v196, LEARNING_LOAD_CAP_v196, AGE_GATE_POLICY_v196,
+    THEME_AND_CULTURE_POLICY_v196, SPELLING_VARIANT_POLICY_v196, SPELLING_VARIANT_GROUPS_v196,
+    JUNIOR_EXIT_DUAL_TRACK_v196, THEME_KEYWORD_RULES_v196, LEARNING_ROLE_POLICY_v196,
+    build_learning_pack_v196, learning_pack_v196_public, build_course_packs_v196, build_advanced_packs_v196,
+    build_course_map_v196, preset_words_v196, eligible_preset_words_v196, new_learning_state_v196,
+    normalize_state_v196, record_practice_v196, build_learning_insights_v196, load_anchor_stories_v196,
+    audit_anchor_stories_v196, build_placement_test_v196, optional_branches_v196, compute_pathway_plan_v196,
+    spelling_variants_for_word_v196, cet_bridge_packs_v196,
+)
+
 
 
 from .review import (
@@ -1294,4 +1315,65 @@ __all__ = [
     "optional_branches_v194",
     "compute_pathway_plan_v194",
     "spelling_variants_for_word_v194",
+    "COURSE_SCHEMA_v196",
+    "COURSE_PACK_SCHEMA_v196",
+    "PACK_SCHEMA_v196",
+    "APP_SCHEMA_v196",
+    "STATE_SCHEMA_v196",
+    "INSIGHTS_SCHEMA_v196",
+    "STORAGE_SCHEMA_v196",
+    "PWA_SCHEMA_v196",
+    "VOLUME_SCHEMA_v196",
+    "STAGE_ORDER_v196",
+    "STAGE_SPECS_v196",
+    "STAGE_MILESTONES_v196",
+    "CUMULATIVE_TARGETS_v196",
+    "CUMULATIVE_TOTAL_EQUIVALENT_TARGETS_v196",
+    "CUMULATIVE_WORD_FAMILY_TARGETS_v196",
+    "CUMULATIVE_FAMILY_EQUIVALENT_TARGETS_v196",
+    "CURRICULUM_BENCHMARKS_v196",
+    "TRACK_LABELS_v196",
+    "STAGE_COMPLETION_NOTE_v196",
+    "PLACEMENT_POLICY_v196",
+    "STORAGE_POLICY_v196",
+    "PWA_POLICY_v196",
+    "COUNTING_NOTE_v196",
+    "SCHOOL_SYSTEM_POLICIES_v196",
+    "GRADE_PATHWAYS_v196",
+    "ATTAINMENT_POSITION_POLICY_v196",
+    "MASTERY_POLICY_v196",
+    "POS_BALANCE_POLICY_v196",
+    "WEEKLY_LOAD_POLICY_v196",
+    "WORD_FAMILY_POLICY_v196",
+    "REFERENCE_TARGETS_v196",
+    "REFERENCE_ATTAINMENT_POLICY_v196",
+    "DUAL_TARGET_POLICY_v196",
+    "FUNCTION_WORD_SPIRAL_v196",
+    "PHRASE_QUOTA_POLICY_v196",
+    "LEARNING_LOAD_CAP_v196",
+    "AGE_GATE_POLICY_v196",
+    "THEME_AND_CULTURE_POLICY_v196",
+    "SPELLING_VARIANT_POLICY_v196",
+    "SPELLING_VARIANT_GROUPS_v196",
+    "JUNIOR_EXIT_DUAL_TRACK_v196",
+    "THEME_KEYWORD_RULES_v196",
+    "LEARNING_ROLE_POLICY_v196",
+    "build_learning_pack_v196",
+    "learning_pack_v196_public",
+    "build_course_packs_v196",
+    "build_advanced_packs_v196",
+    "build_course_map_v196",
+    "preset_words_v196",
+    "eligible_preset_words_v196",
+    "new_learning_state_v196",
+    "normalize_state_v196",
+    "record_practice_v196",
+    "build_learning_insights_v196",
+    "load_anchor_stories_v196",
+    "audit_anchor_stories_v196",
+    "build_placement_test_v196",
+    "optional_branches_v196",
+    "compute_pathway_plan_v196",
+    "spelling_variants_for_word_v196",
+    "cet_bridge_packs_v196",
 ]

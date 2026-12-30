@@ -1,5 +1,16 @@
 # 更新日志
 
+## [1.96.0] — 2026-12-30
+- 学习应用 6.6（增量层 `learning_loop_v196.py`）：不改写 v1.95 及更早模块、主词库 15,753 词与冻结主内容库；八学段内容词仍为 150 / 240 / 250 / 140 / 1,020 / 1,400 / 900 / 1,500 = 5,600，词族 5,083，四层口径 5,858 内容词目等效 / 5,341 词族等效，267 个加速自学周。
+- 学段学习角色与带位纯度：新增 `LEARNING_ROLE_POLICY_v196` 与 first_time / enrichment / gap_fill / review 四类角色；词卡写入 `learning_role_v196`，选词返回 `learning_role_summary_v196`，学段行披露学习角色计数/占比、`stage_band_purity_pct` 与 `below_stage_band_*`；小学低/中/高/衔接 100% 首次新学，初中/高中/CET-4/CET-6 纯度 35.7% / 44.1% / 31.1% / 25.8% 并列入 `low_purity_stages_below_50pct`。
+- 三档可持续节奏：`compute_pathway_plan_v196` 与 `pacing_modes_v196` 新增 `standard_sustainable`（默认，466 周）并保留 `school_sync`（630 周；CET-4 72 周、CET-6 108 周）与 `accelerated`（267 周，可选）；学校同步每周新词均不高于完整学习日建议值，标准可持续按模型通过，加速模式在初中/CET-6 等超封顶并如实提示。
+- 初中双轨出口：`junior_exit_dual_track_v196` 新增完整 `standard_exit`（内容词 1,600 / 词族 1,539 / 内容词目等效 1,805 / 词族等效 1,744）并与拔高出口 1,800 / 1,728 / 2,005 / 1,933 并列披露。
+- CET 衔接复习包重定义：定位改为“CET-4 / CET-6 衔接复习包（可选，参考线附近）”，剔除 lizard、emerald、lavender、slit、calmness、darkly、fanciful、nameless 8 个边角词；CET-4 从 G4–G5 通用中频词选 9 个（creator、flavour、minimum、plateau、annoy、antique、curate、greed、risky），CET-6 从 G6 中频词选 8 个（skillful、aviation、broadly、chronic、compose、contrive、disabled、enlist）；补强后词族等效 4,044 / 5,348，剩余缺口 103 / 70，明确 `near_reference_line_not_full_coverage`。
+- 高中选修与主题审计：选修提高 647 词默认 `week_words=13.0`、`weeks=50`（加速 25 词/周 × 26 周），四层口径增加 `headword_equivalent_delta_vs_4000=72`、`family_equivalent_delta_vs_4000=-209` 与 `benchmark_interpretation`；主题矩阵新增 `child_eligible_count`、`non_child_eligible_pct`、`academic_or_formal_share_pct`、`audit_flags`（小学高适龄 87.2% 低于 95% 标记；初中/高中/CET-4/CET-6 general 占比超 55% 标记）。
+- 可学化与存储：258 个功能词（55/45/37/18/50/20/18/15）与 441 条补充短语继续按周挂载，词卡 1,034 条 + 补充 441 条 = 1,475 条可用，必学配额 1,000 条；状态前缀升级为 `cijie_learning_loop_v196_state_`，兼容迁移 v1.95 及更早记录。
+- 产物与验证：单文件 `dist/cijie-learning-loop-v1.96.html`（6,698,812 字节，SHA-256 `29d818b278f59bff292f54775140eda959054c1574c0f710b038a73a245320c3`）；PWA `dist/cijie-pwa-v1.96/`（缓存 `cijie-pwa-v1.96.0`）；学习应用审计 **127/127**、真实浏览器 E2E **19/19**、项目健康 31/31。
+- **版权与诚实边界**：本轮未新增词条、义项、短语、用法或 IPA 来源，未引入任何新的第三方词频、语料、词典或词表；全部规则与模拟为项目原创或 AI 辅助原创（`synthetic=true / human_review=false`）；真实学生数据 0；不宣称提分或绝对零法律风险。
+
 ## [1.95.0] — 2026-12-29
 - 学习应用 6.5（增量层 `learning_loop_v195.py`）：不改写 v1.94 及更早模块、主词库 15,753 词与冻结主内容库；八学段内容词仍为 150 / 240 / 250 / 140 / 1,020 / 1,400 / 900 / 1,500 = 5,600，267 个加速自学周。
 - 数值修正：CET-4 milestone note 改为“低 111（-2.7%）”；CET-6 milestone note 与 `ATTAINMENT_POSITION_POLICY` 同步为 5,341 / 低 77 / -1.4%。

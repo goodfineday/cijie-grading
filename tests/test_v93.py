@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""v1.95.0 回归测试：四层词量口径、词族归一、动态参考达标线、认读/产出双目标、功能词螺旋与短语必学配额、每日负荷封顶与年龄门控、主题适龄矩阵、路径估算器与 AI 模拟教研面板。"""
+"""v1.96.0 回归测试：四层词量口径、词族归一、动态参考达标线、认读/产出双目标、功能词螺旋与短语必学配额、每日负荷封顶与年龄门控、主题适龄矩阵、路径估算器与 AI 模拟教研面板。"""
 import json
 import sys
 import unittest
@@ -19,10 +19,10 @@ def _j(name):
 
 class V193Tests(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "1.95.0")
-        self.assertIn('version = "1.95.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.95.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))["version"], "1.95.0")
+        self.assertEqual(cijie.__version__, "1.96.0")
+        self.assertIn('version = "1.96.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.96.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))["version"], "1.96.0")
 
     def test_four_layer_targets(self):
         self.assertEqual(cijie.CUMULATIVE_TARGETS_V193["cet6"], 5600)

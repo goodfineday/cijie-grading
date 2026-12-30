@@ -39,10 +39,10 @@ def _fresh_state(**overrides) -> dict:
 
 class TestV181Engine(unittest.TestCase):
     def test_version_metadata_and_exports(self):
-        self.assertEqual(cijie.__version__, "1.95.0")
+        self.assertEqual(cijie.__version__, "1.96.0")
         self.assertEqual((cijie.__algorithm_version__, cijie.__framework_version__), ("CGF-1.4", "CiJie-2.2"))
-        for rel, needle in (("pyproject.toml", 'version = "1.95.0"'), ("CITATION.cff", "version: 1.95.0"),
-                            (".zenodo.json", '"version": "1.95.0"')):
+        for rel, needle in (("pyproject.toml", 'version = "1.96.0"'), ("CITATION.cff", "version: 1.96.0"),
+                            (".zenodo.json", '"version": "1.96.0"')):
             self.assertIn(needle, (ROOT / rel).read_text(encoding="utf-8"), rel)
         self.assertTrue((ROOT / "src" / "cijie" / "templates" / "learning_loop_v181.html").exists())
         for name in ("APP_STATE_SCHEMA_V181", "BACKUP_SCHEMA", "REPORT_SCHEMA", "PARENT_REPORT_SCHEMA",
@@ -81,7 +81,7 @@ class TestV181Engine(unittest.TestCase):
 
     def test_pack_300_v181_contract_and_task_attachment(self):
         p = cijie.build_launch_pack_v181()
-        self.assertEqual(p["version"], "1.95.0")
+        self.assertEqual(p["version"], "1.96.0")
         self.assertEqual(p["schema"], "cijie-launch-pack-1.0")
         self.assertEqual(p["app_schema"], "cijie-learning-app-state-1.3")
         self.assertEqual(p["legacy_app_schemas"], ["cijie-learning-app-state-1.2", "cijie-learning-app-state-1.1", "cijie-learning-app-state-1.0"])
@@ -91,7 +91,7 @@ class TestV181Engine(unittest.TestCase):
         self.assertEqual(len(p["cards"]), 300)
         self.assertEqual(len({c["w"] for c in p["cards"]}), 300)
         st = cijie.pack_stats_v181(p)
-        self.assertEqual(st["version"], "1.95.0")
+        self.assertEqual(st["version"], "1.96.0")
         self.assertEqual(st["by_pos"], {"noun": 140, "verb": 90, "adj": 70})
         self.assertEqual(st["by_band"], {"G1": 115, "G2": 80, "G3": 101, "G4": 4})
         self.assertEqual((st["depth_both_complete"], st["with_production_spell"], st["with_production_zh"]), (300, 300, 300))
@@ -185,7 +185,7 @@ class TestV181Engine(unittest.TestCase):
         self.assertEqual(teacher["schema"], "cijie-teacher-report-1.0")
         self.assertEqual(grad["schema"], "cijie-graduation-report-1.0")
         self.assertEqual(combo["schema"], "cijie-learning-report-1.0")
-        self.assertEqual(combo["version"], "1.95.0")
+        self.assertEqual(combo["version"], "1.96.0")
         self.assertEqual(len(combo["week_output_tasks"]), 6)
         for r in (parent, teacher, grad, combo):
             self.assertEqual(r["student_name"], "小明")
@@ -237,7 +237,7 @@ class TestV181Engine(unittest.TestCase):
             {"id": "p1", "name": "重复应忽略", "state": s1},
         ], "p2", exported_at="2026-12-27T10:00:00")
         self.assertEqual(env["schema"], "cijie-learning-app-backup-1.0")
-        self.assertEqual(env["app_version"], "1.95.0")
+        self.assertEqual(env["app_version"], "1.96.0")
         self.assertEqual([p["id"] for p in env["profiles"]], ["p1", "p2"])
         self.assertEqual(env["active_id"], "p2")
         self.assertTrue(env["synthetic"] and not env["human_review"] and not env["real_student_data"])
@@ -353,22 +353,22 @@ class TestV181Engine(unittest.TestCase):
         self.assertTrue((ROOT / "scripts" / "rebuild_v181.py").exists())
 
     def test_dist_data_and_notice_sync(self):
-        dist = ROOT / "dist_data" / "cijie-1.95.0"
-        m = _json("dist_data/cijie-1.95.0/manifest.json")
-        self.assertEqual(m["lexicon_version"], "1.95.0")
+        dist = ROOT / "dist_data" / "cijie-1.96.0"
+        m = _json("dist_data/cijie-1.96.0/manifest.json")
+        self.assertEqual(m["lexicon_version"], "1.96.0")
         self.assertEqual(m["algorithm_version"], "CGF-1.4")
         self.assertEqual((m["counts"]["lexicon"], m["counts"]["core_content"], m["counts"]["usage_notes"], m["counts"]["senses_phrases"]), (15753, 15753, 3145, 4535))
         self.assertEqual(m["evidence_profile"]["evidence_level"], "synthetic_ai_assisted")
         self.assertFalse(m["evidence_profile"]["calibrated"])
-        st = _json("dist_data/cijie-1.95.0/stage_packs/manifest.json")
-        self.assertEqual(st["version"], "1.95.0")
+        st = _json("dist_data/cijie-1.96.0/stage_packs/manifest.json")
+        self.assertEqual(st["version"], "1.96.0")
         self.assertEqual((st["totals"]["presets"], st["totals"]["rows"], st["totals"]["with_sense"], st["totals"]["with_phrase"], st["totals"]["with_usage"]), (11, 31100, 11082, 12794, 23128))
         self.assertFalse(st["evidence_profile"]["calibrated"])
         nr = (ROOT / "NOTICE").read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(nr, (ROOT / "src/cijie/NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         self.assertEqual(nr, (dist / "NOTICE").read_bytes().replace(b"\r\n", b"\n"))
         nt = nr.decode("utf-8")
-        for tok in ("当前发行版：v1.95.0", "dist_data/cijie-1.95.0", "学习端 v1.83 产物", "0 个随包音频",
+        for tok in ("当前发行版：v1.96.0", "dist_data/cijie-1.96.0", "学习端 v1.83 产物", "0 个随包音频",
                     "synthetic=true / human_review=false", "学习端 v1.82 产物新增全学段"):
             self.assertIn(tok, nt)
         self.assertTrue((dist / "manifest.json").exists())

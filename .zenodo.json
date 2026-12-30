@@ -1,13 +1,13 @@
 {
   "title": "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法、原创词库与学段学习包",
-  "description": "Version 1.95 keeps the eight-stage learning loop (5,600 content words / 5,083 word families over 267 accelerated self-study weeks, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio manifest with 0 bundled audio) and adds learning-app 6.5: four counting layers with 258 spiralled function words (headword-equivalent 205/490/777/935/2005/3425/4343/5858; family-equivalent 205/487/769/922/1933/3204/4036/5341), 10 dynamic reference lines, dual targets, grade-band-aligned function-word spiral with 258 weekly cards, 1,000 required phrases (1,034 card phrases + 441 self-authored weekly supplements), 30 spelling-variant groups (26 removed), within-stage base-before-derivation ordering (44 fixes; 35 cross-stage preview families with anchor preview cards), theme keyword pre-screening (68.1% -> 60.4%), spaced-review load simulation plus a full-learning-day scenario that honestly exceeds caps in upper stages, optional CET-4/CET-6 bridge packs (12/13 new words + 111/77 family reviews; family-equivalent 4,047/5,349, residual gaps 100/69), optional 150-word grade-3 starter bridge, four-layer optional advanced branch, pathway planner and 6-role synthetic teacher panel. CET-4/CET-6 scale references 5,418; no official list copied. synthetic=true / human_review=false; not an official curriculum; no real-student data.",
+  "description": "Version 1.96 keeps the eight-stage learning loop (5,600 content words / 5,083 word families over 267 accelerated self-study weeks, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio manifest with 0 bundled audio) and adds learning-app 6.6 stage-structure governance: four counting layers with 258 spiralled function words (headword-equivalent 205/490/777/935/2005/3425/4343/5858; family-equivalent 205/487/769/922/1933/3204/4036/5341), learning-role and band-purity disclosure (junior 35.7%, senior 44.1%, CET-4 31.1%, CET-6 25.8%), three sustainable pacing modes (school_sync 630 weeks, standard_sustainable 466 weeks self-study default, accelerated 267 weeks optional), junior dual-track standard/enriched exits, optional CET-4/CET-6 bridge review packs (9/8 new words plus 111/77 family reviews; family-equivalent 4,044/5,348, residual gaps 103/70; near-reference-line positioning, not full coverage), senior elective 647 words over 50 weeks at 13/week, theme/age audit fields and flags (weighted general share 60.4% from 68.1%). CET-4/CET-6 scale references 5,418; no official list copied. synthetic=true / human_review=false; not an official curriculum; no real-student data.",
   "creators": [
     {
       "name": "goodfineday"
     }
   ],
-  "version": "1.95.0",
-  "publication_date": "2026-12-29",
+  "version": "1.96.0",
+  "publication_date": "2026-12-30",
   "license": "other-open",
   "access_right": "open",
   "language": "zho",
