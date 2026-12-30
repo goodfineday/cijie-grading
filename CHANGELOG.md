@@ -1,5 +1,16 @@
 # 更新日志
 
+## [1.98.0] — 2026-12-30
+- 学习应用 6.8（增量层 `learning_loop_v198.py`）：不改写 v1.97 及更早模块、主词库 15,753 词与冻结主内容库；八学段内容词 150/240/250/140/1,020/1,400/900/1,500 = 5,600，词族 5,083，四层口径 5,858 内容词目等效 / 5,341 词族等效，267 个加速自学周。
+- 诊断驱动入口：`diagnostic_entry_plans_v198` 给出 zero_prior / school_baseline / strong_self_learner 三档；学校基线下初中实际新学 626（可跳过 394）、高中新学 730 / 含复习检测 830（可跳过 570）、CET-4 新学 387 / 含复习检测 458（可跳过 443）、CET-6 新学 515 / 含复习检测 674（可跳过 826）；角色展示别名 `gap_fill -> below_band_1`、`review -> below_band_2plus`，动态角色 `diagnostic_known_skip` / `remediation_learn` / `review_check`；已会比例为 synthetic 规划假设。
+- 学校同步校历校准为 **522 周**：小学 216 + 初中 108 + 高中 108 + 大学 90（CET-4 36 周 + CET-6 54 周）；衔接 18 周不占正式校历（可选暑期/嵌入初中前 18 周）；`excess_weeks_vs_reference=0`、`aligned_with_real_school_calendar=true`；school_sync 周新学 2.1/3.3/3.5/7.8/5.8/6.8/10.8/9.5 均不超可持续建议；标准可持续 466 周、加速 267 周不变。
+- 带位纯度降为描述指标：`band_purity_feasibility_v198` 计算 5,600 词带位分布与数学上界（总带上限 4,227 / 75.5%；初中 100.0%、高中 75.1%、CET-4 87.6%、CET-6 39.2%）；CET-6 目标带位 G7 仅 588 词，旧 50% KPI 数学不可达；`kpi_mode=descriptive_only`、`hard_kpi_active=false`。
+- 小学高 250 词三层处理：`primary_high_tier_v198` 给出产出核心 218 + 认读扩展 27 + 后移衔接 5（quite/whole/perhaps/rather/however），产出适龄率 100%、认读适龄率 98.0%；10 个具体名词 register=academic 属词库误标，课程统计层覆写为 everyday/school（学术/正式有效占比 0.0%），不写回冻结词库、不机械替换 20 词。
+- 文本覆盖率与读前支撑词：`text_coverage_v198` 覆盖率 小学低 65.2% / 小学中 80.0% / 小学高 90.6% / 衔接 91.9% / 初中 96.5% / 高中 97.2% / CET-4 97.7% / CET-6 98.0%，低于目标学段列入 `stages_below_target`；267 周读本各生成 `support_glossary_v198`（最多 12 个越级词中文提示，不计入 5,600 词量口径）。
+- 模板与验证：新增 v1.98 面板与读前支撑词展示；学习应用审计 **137/137**，真实浏览器 E2E **19/19**，项目健康 **39/39**；状态前缀 `cijie_learning_loop_v198_state_`，兼容迁移 v1.97/v1.96/v1.95 及更早记录。
+- 产物：单文件 `dist/cijie-learning-loop-v1.98.html`（6,931,470 字节，SHA-256 `1ce61632fa2e30ab100ed82570bcacfac89a7b5909ac2facdbe7f1be844b18a3`），PWA `dist/cijie-pwa-v1.98/`（缓存 `cijie-pwa-v1.98.0`）。
+- **版权与诚实边界**：未新增词条、义项、短语、用法或 IPA 来源，未引入任何第三方词频、语料、词典或词表；全部规则与模拟为项目原创或 AI 辅助原创（`synthetic=true / human_review=false`）；真实学生数据 0；不宣称提分或绝对零法律风险。
+
 ## [1.97.0] — 2026-12-30
 - 学习应用 6.7（增量层 `learning_loop_v197.py`）：不改写 v1.96 及更早模块、主词库 15,753 词与冻结主内容库；八学段内容词 150/240/250/140/1,020/1,400/900/1,500 = 5,600，词族 5,083，四层口径 5,858 内容词目等效 / 5,341 词族等效，267 个加速自学周。
 - 学段结构四本账：`stage_structure_report_v197` 将 5,600 课程覆盖词目拆为带位新增 **2,428（43.4%）**、前序补漏 **1,526**、循环复习 **1,646**；初中 364（35.7%，KPI 60%）、高中 617（44.1%，KPI 55%）、CET-4 280（31.1%，KPI 50%）、CET-6 387（25.8%，KPI 50%）列入 `stages_below_kpi`，带位新增缺口 248/153/170/363，各学段生成 `band_new_pack` / `remediation_pack` / `review_pack`（含前 24 样本词），不删词搬词伪造纯度。
