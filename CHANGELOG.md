@@ -1,5 +1,15 @@
 # 更新日志
 
+## [1.97.0] — 2026-12-30
+- 学习应用 6.7（增量层 `learning_loop_v197.py`）：不改写 v1.96 及更早模块、主词库 15,753 词与冻结主内容库；八学段内容词 150/240/250/140/1,020/1,400/900/1,500 = 5,600，词族 5,083，四层口径 5,858 内容词目等效 / 5,341 词族等效，267 个加速自学周。
+- 学段结构四本账：`stage_structure_report_v197` 将 5,600 课程覆盖词目拆为带位新增 **2,428（43.4%）**、前序补漏 **1,526**、循环复习 **1,646**；初中 364（35.7%，KPI 60%）、高中 617（44.1%，KPI 55%）、CET-4 280（31.1%，KPI 50%）、CET-6 387（25.8%，KPI 50%）列入 `stages_below_kpi`，带位新增缺口 248/153/170/363，各学段生成 `band_new_pack` / `remediation_pack` / `review_pack`（含前 24 样本词），不删词搬词伪造纯度。
+- 学年口径折算与学校同步审计：`calendar_normalization_v197` 给出 36/48/52 周学年折算；学校同步 630 周 = **17.5 学年**，高于现实约 14.5 年（522 周）、多出 **108 周**，`exceeds_real_school_calendar=true`，建议名称“家庭同步复习节奏（非正式学校课时表）”；标准可持续 466 周 = 9.71 学年（48 周/年）；加速 267 周 = 5.13 学年（52 周/年）。
+- 小学高适龄性清理清单：`primary_high_cleanup_v197` 披露 250 词中适龄 218 词（**87.2%**），距 95% 目标至少替换 **20** 词，输出完整 32 词 `words_for_review`（time、let、great、away、way、life、thing、miss、half、own、mind、course、part、end、last、voice、country、project、money、same、story、soon、matter、next、sure、full、quite、whole、almost、perhaps、rather、however）；本版只出清单不改冻结词库。
+- 主题多标签初筛与 general 目标：`topic_multilabel_v197` 按自有规则每学段最多 3 个二级标签（初筛不写回词库）；初中多标签 5.2%、general 58.2%（bridge 53.6%、高中 61.1%、CET-4 66.4%、CET-6 68.4%），目标 general ≤ 50%，标 `needs_manual_review`。
+- 模板与验证：新增四个 v1.97 面板；学习应用审计由 127 增至 **131/131**，真实浏览器 E2E **19/19**，项目健康由 31 增至 **35/35**；状态前缀升级为 `cijie_learning_loop_v197_state_`，兼容迁移 v1.96 及更早记录。
+- 产物：单文件 `dist/cijie-learning-loop-v1.97.html`（6,785,411 字节，SHA-256 `42000c163499b8721f5e06888ce7b9b455f495bb94135205ff0b5a8b0cadcb3b`），PWA `dist/cijie-pwa-v1.97/`（缓存 `cijie-pwa-v1.97.0`）。
+- **版权与诚实边界**：未新增词条、义项、短语、用法或 IPA 来源，未引入任何第三方词频、语料、词典或词表；全部规则与模拟为项目原创或 AI 辅助原创（`synthetic=true / human_review=false`）；真实学生数据 0；不宣称提分或绝对零法律风险。
+
 ## [1.96.0] — 2026-12-30
 - 学习应用 6.6（增量层 `learning_loop_v196.py`）：不改写 v1.95 及更早模块、主词库 15,753 词与冻结主内容库；八学段内容词仍为 150 / 240 / 250 / 140 / 1,020 / 1,400 / 900 / 1,500 = 5,600，词族 5,083，四层口径 5,858 内容词目等效 / 5,341 词族等效，267 个加速自学周。
 - 学段学习角色与带位纯度：新增 `LEARNING_ROLE_POLICY_v196` 与 first_time / enrichment / gap_fill / review 四类角色；词卡写入 `learning_role_v196`，选词返回 `learning_role_summary_v196`，学段行披露学习角色计数/占比、`stage_band_purity_pct` 与 `below_stage_band_*`；小学低/中/高/衔接 100% 首次新学，初中/高中/CET-4/CET-6 纯度 35.7% / 44.1% / 31.1% / 25.8% 并列入 `low_purity_stages_below_50pct`。

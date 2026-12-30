@@ -29,10 +29,10 @@ def _rows(rel: str) -> list[dict]:
 
 class TestV76Data(unittest.TestCase):
     def test_version_metadata(self):
-        self.assertEqual(cijie.__version__, "1.96.0")
-        self.assertIn('version = "1.96.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 1.96.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(_json(".zenodo.json")["version"], "1.96.0")
+        self.assertEqual(cijie.__version__, "1.97.0")
+        self.assertIn('version = "1.97.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 1.97.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(_json(".zenodo.json")["version"], "1.97.0")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
         self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
 
@@ -168,12 +168,12 @@ class TestV76EvidenceAndReview(unittest.TestCase):
         self.assertEqual(lk["evidence_level"], "synthetic_ai_assisted")
         self.assertIs(lk["human_reviewed"], False)
         self.assertIs(lk["calibrated"], False)
-        man = _json("dist_data/cijie-1.96.0/manifest.json")
+        man = _json("dist_data/cijie-1.97.0/manifest.json")
         self.assertEqual(man["evidence_profile"]["evidence_level"], "synthetic_ai_assisted")
         self.assertEqual(man["evidence_profile"]["human_reviewed"], False)
         self.assertEqual(man["counts"]["usage_notes"], 3145)
         self.assertEqual(man["counts"]["senses_phrases"], 4535)
-        st = _json("dist_data/cijie-1.96.0/stage_packs/manifest.json")
+        st = _json("dist_data/cijie-1.97.0/stage_packs/manifest.json")
         self.assertIs(st["evidence_profile"]["calibrated"], False)
         self.assertEqual(st["totals"]["rows"], 31100)
         self.assertEqual((st["totals"]["with_sense"], st["totals"]["with_phrase"], st["totals"]["with_usage"]), (11082, 12794, 23128))

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CiJie Grading Framework (CGF), please cite this software release."
 type: software
 title: "CiJie Grading Framework (CGF) — 词阶词汇难度分级算法"
-version: 1.96.0
+version: 1.97.0
 date-released: "2026-12-30"
 license: other-open
 authors:
@@ -15,7 +15,7 @@ keywords:
   - psychometrics
   - education
 abstract: >-
-  Version 1.96 keeps the eight-stage learning loop (5,600 content words / 5,083 word families over 267 accelerated
+  Version 1.97 keeps the eight-stage learning loop (5,600 content words / 5,083 word families over 267 accelerated
   self-study weeks, 267 weekly readers, 16 anchor stories, 54-item starting-point diagnostic, 11,483-row audio
   manifest with 0 bundled audio) and adds learning-app 6.6 stage-structure governance: four counting layers with
   258 spiralled function words (headword-equivalent cumulative 205/490/777/935/2005/3425/4343/5858;
