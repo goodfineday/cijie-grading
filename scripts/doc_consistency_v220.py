@@ -27,7 +27,7 @@ def _j(name: str):
     return json.loads((R / name).read_text(encoding="utf-8"))
 
 
-def check() -> dict:
+def check(write: bool = False) -> dict:
     checks.clear()
     chk("version_1_94_0", cijie.__version__ == "2.2.0", cijie.__version__)
     py = _read("pyproject.toml")
@@ -221,12 +221,13 @@ def check() -> dict:
     passed = sum(1 for c in checks if c["ok"])
     out = {"schema": "cijie-doc-consistency-v220-1.0", "version": "2.2.0", "total": len(checks), "passed": passed,
            "failed": len(checks) - passed, "ok": passed == len(checks), "issues": [c["name"] for c in checks if not c["ok"]], "checks": checks}
-    (R / "doc_consistency_v220.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if write:
+        (R / "doc_consistency_v220.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return out
 
 
 def main() -> int:
-    out = check()
+    out = check(write=True)
     print(f"doc_consistency_v220: {out['passed']}/{out['total']} passed")
     for c in out["checks"]:
         if not c["ok"]:

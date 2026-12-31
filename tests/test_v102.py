@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""v2.2.0 回归测试：读本覆盖双口径、功能词需求前移、CET 四本账、拓展候选清洗、高学段深度样批、默认节奏与试点协议。"""
+"""v2.3.0 回归测试：读本覆盖双口径、功能词需求前移、CET 四本账、拓展候选清洗、高学段深度样批、默认节奏与试点协议。"""
 from __future__ import annotations
 
 import json
@@ -30,12 +30,12 @@ class TestV220Polish(unittest.TestCase):
         cls.vol = cls.pack["curriculum_volume_v220"]
 
     def test_version_metadata_and_storage(self):
-        self.assertEqual(cijie.__version__, "2.2.0")
-        for rel, needle in (("pyproject.toml", 'version = "2.2.0"'), ("CITATION.cff", "version: 2.2.0"),
-                            (".zenodo.json", '"version": "2.2.0"')):
+        self.assertEqual(cijie.__version__, "2.3.0")
+        for rel, needle in (("pyproject.toml", 'version = "2.3.0"'), ("CITATION.cff", "version: 2.3.0"),
+                            (".zenodo.json", '"version": "2.3.0"')):
             self.assertIn(needle, (ROOT / rel).read_text(encoding="utf-8"))
         self.assertEqual(STORAGE_POLICY_v220["local_storage_prefix"], "cijie_learning_loop_v220_state_")
-        self.assertEqual(self.pack["version"], "2.2.0")
+        self.assertEqual(self.pack["version"], "2.3.0")
 
     def test_coverage_double_targets_all_met(self):
         cov = self.vol["coverage_report_v220"]

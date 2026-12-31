@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""v2.2.0 治理层测试：五层能力目标、CET 拓展候选包、证据状态、审查清单与对外口径。"""
+"""v2.3.0 治理层测试：五层能力目标、CET 拓展候选包、证据状态、审查清单与对外口径。"""
 from __future__ import annotations
 
 import unittest
@@ -18,7 +18,7 @@ class TestV210AbilityAndEvidence(unittest.TestCase):
         cls.vol = cls.pack["curriculum_volume_v210"]
 
     def test_version_and_storage_migration(self):
-        self.assertEqual(cijie.__version__, "2.2.0")
+        self.assertEqual(cijie.__version__, "2.3.0")
         self.assertEqual(STORAGE_POLICY_v210["local_storage_prefix"], "cijie_learning_loop_v210_state_")
         self.assertIn("cijie_learning_loop_v200_state_", STORAGE_POLICY_v210["legacy_prefixes"])
 

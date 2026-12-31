@@ -1,3 +1,7 @@
+# v2.3 更新（2026-12-31）
+
+- 版本 2.3.0；当前学习端入口 `learning_loop_v230`、`build_learning_pack_v230`、`build_v230_governance`；保留 `spelling_variants`、`compute_pathway_plan_v230` 等接口；新增 `diagnostic_compact_policy_v230`、`volume_card_v230`、`extension_display_v230` 与 `DEPTH_SUPPLEMENT_V230`。
+
 > **v2.2 更新（2026-12-31）**：版本 `2.2.0`；新增 `learning_loop_v220` 与 `governance_v220`；顶层导出 `build_learning_pack_v220`、`compute_pathway_plan_v220`、`spelling_variants_for_word_v220`、`cet_bridge_packs_v220` 及 v220 常量；`curriculum_volume_v220` 新增 `ability_tiers_v220`、`exam_extension_v220`、`evidence_status_v220`、`review_checklists_v220`、`volume_communication_v220` 等治理字段；全部 synthetic=true / human_review=false。
 
 > **v2.0 历史更新（2026-12-31）**：版本 `2.0.0`；新增 `learning_loop_v200` 与 `governance_v200`；顶层导出 `build_learning_pack_v200`、`compute_pathway_plan_v200`、`spelling_variants_for_word_v200`、`cet_bridge_packs_v200` 及 v200 常量。`curriculum_volume_v200` 新增六个治理键：`three_line_targets_v200`、`continuous_diagnostic_v200`、`grade_term_load_matrix_v200`、`depth_priority_queue_v200`、`reader_rewrite_queue_v200`、`adult_path_v200`；应用内置六项治理面板；状态 schema `cijie-learning-state-v200-1.0`，存储键前缀 `cijie_learning_loop_v200_state_` 并兼容迁移 v1.99 及更早记录。

@@ -152,7 +152,7 @@ class TestV162Artifacts(unittest.TestCase):
         # 当前版本断言动态化；历史 v1.63 升级说明与报告仍由专门测试保留。
         self.assertRegex(__version__, r"^\d+\.\d+\.\d+$")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
-        self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
+        self.assertEqual(cijie.__framework_version__, "CiJie-2.3")
         cur = __version__
         short = "v" + ".".join(cur.split(".")[:2])
         checks = {

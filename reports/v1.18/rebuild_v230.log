@@ -1,0 +1,63 @@
+
+>>> build_learning_loop_v230.py
+{
+  "version": "2.3.0",
+  "html": "dist/cijie-learning-loop-v2.3.html",
+  "bytes": 7242234,
+  "sha256": "a86d2f2d1a58b464f837d073f69e349e4450d381b7013be55dc0c52eba8e8c98",
+  "pwa_index_sha256": "c2f8483482e7a8773b739bdde7bee4588d494181182f8ed4bc4fa980bee52e22",
+  "pwa_dir": "dist/cijie-pwa-v2.3",
+  "total_words": 5600,
+  "total_equivalent_words": 5858,
+  "total_weeks": 267,
+  "readers": 267,
+  "audio_rows": 11483
+}
+<<< build_learning_loop_v230.py ok (20.5s)
+
+>>> e2e_pwa_v230.py
+pwa_e2e_v230: 20/20 passed (failed=0)
+PASS 01 page title v2.3 :: 词阶 CiJie · 学段课程学习应用 v2.3.0
+PASS 02 manifest link :: ""
+PASS 03 manifest fields :: {"name":"词阶 CiJie 学习闭环 7.3（离线 PWA）","short_name":"词阶 CiJie","display":"standalone","icons":2,"start_url":"./index.html","theme_color":"#0f5c5c","scope":"./"}
+PASS 04 icons reachable :: [[true,"image/png",743],[true,"image/png",3073]]
+PASS 05 service worker active :: {"supported":true,"active":true,"keys":["cijie-pwa-v2.3.0"],"cached":true,"entries":5}
+PASS 06 cache contains offline shell :: {"supported":true,"active":true,"keys":["cijie-pwa-v2.3.0"],"cached":true,"entries":5}
+PASS 07 PWA status shown :: localStorage：写入成功 · IndexedDB：可用 · 修订号 rev 0 · 最近保存 尚未保存 · 自动快照 0/5 · PWA 离线壳已注册
+PASS 08 practice click saved rev :: {"rev":1,"updated_at":"2026-12-31T04:30:04.313Z","history":1,"schema":"cijie_learning_state_v230"}
+PASS 09 auto snapshot written :: {"snapCount":1}
+PASS 10 data status shows rev+snapshot :: localStorage：写入成功 · IndexedDB：可用 · 修订号 rev 1 · 最近保存 2026-12-31 04:30:04.313 UTC · 自动快照 1/5 · PWA 离线壳已注册
+PASS 11 v1.85 legacy key migration :: {"stage":"primary_mid","rev":1,"history":1}
+PASS 12 snapshot restore works :: {"beforeRev":2,"afterRev":3,"history":1,"msg":"已恢复到自动备份 rev 1（新修订号 rev 3）。"}
+PASS 13 restore kept current in backup :: {"snapshotCount":2}
+PASS 14 corrupt local state recovered from IDB :: {"stage":"primary_mid","rev":4,"quarantined":2}
+PASS 15 insights rendered :: 近 14 天活跃1 天连续 1 天 · 最长 1 天累计练习1 次总正确率 0%到期 / 过期0 / 0四维稳定 0 · 掌握 0易错词0 个暂无柱高 = 当日练习次数（非成绩）；灰柱 = 未练习。下一步建议：按今日计划完成必做任务，再用 3 分钟回看 2 个最不熟的词。本周目标词 12 个：先读本周词境读本，再开始四维练习。以上均为本机记录的规则汇总，不是
+PASS 16 14-day bars rendered :: ""
+PASS 17a service worker controls page :: ""
+PASS 17 offline fallback from SW cache :: 近 14 天活跃1 天连续 1 天 · 最长 1 天累计练习1 次总正确率 0%到期 / 过期0 / 0四维稳定 0 · 掌握 0易错词0 个暂无柱高 = 当日练习次数（非成绩）；灰柱 = 未练习。下一步建议：按今日计划完成必做任务，再用 
+PASS 18 v2.3 volume panel rendered :: {"panel":true,"fourLayers":true}
+PASS 18b v2.3 six-line governance panels rendered :: {"threeLine":true,"continuous":true,"termMatrix":true,"depthQueue":true,"readerQueue":true,"adultPath":true}
+<<< e2e_pwa_v230.py ok (15.8s)
+
+>>> audit_learning_loop_v230.py
+learning_app_audit_v230: 144/144 passed (failed=0)
+<<< audit_learning_loop_v230.py ok (11.3s)
+
+>>> export_stage_packs_v154.py
+<<< export_stage_packs_v154.py ok (3.5s)
+
+>>> export_data_contract_v140.py
+<<< export_data_contract_v140.py ok (2.9s)
+
+>>> history_guard_v230.py
+history_guard_v230: 187/187 passed
+<<< history_guard_v230.py ok (1.6s)
+
+>>> project_health_v230.py
+<<< project_health_v230.py ok (20.0s)
+
+>>> doc_consistency_v230.py
+doc_consistency_v230: 64/64 passed
+<<< doc_consistency_v230.py ok (1.7s)
+
+rebuild_v230: ALL STEPS PASSED

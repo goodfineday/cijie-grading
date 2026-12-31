@@ -26,7 +26,7 @@ class V140Test(unittest.TestCase):
     def test_version(self):
         self.assertRegex(cijie.__version__, r"^\d+\.\d+\.\d+$")
         self.assertEqual(cijie.__algorithm_version__, "CGF-1.4")
-        self.assertEqual(cijie.__framework_version__, "CiJie-2.2")
+        self.assertEqual(cijie.__framework_version__, "CiJie-2.3")
 
     def test_foundational_sets_in_g2(self):
         rows = {r["word"]: r for r in read_tsv(ROOT / "data" / "cijie_lexicon.tsv")}
