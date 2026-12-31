@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 try:
-    from doc_consistency_v193 import check as _check
+    from doc_consistency_v220 import check as _check
 except Exception:  # pragma: no cover
     from scripts.doc_consistency_v193 import check as _check
 

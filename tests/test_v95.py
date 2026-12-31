@@ -20,10 +20,10 @@ def _j(name):
 
 class V195Tests(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "2.1.0")
-        self.assertIn('version = "2.1.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 2.1.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertEqual(json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))["version"], "2.1.0")
+        self.assertEqual(cijie.__version__, "2.2.0")
+        self.assertIn('version = "2.2.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 2.2.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))["version"], "2.2.0")
 
     def test_four_layer_targets(self):
         self.assertEqual(cijie.CUMULATIVE_TARGETS_v195["cet6"], 5600)

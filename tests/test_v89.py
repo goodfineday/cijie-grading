@@ -19,7 +19,7 @@ def _j(name: str):
 
 class V189Tests(unittest.TestCase):
     def test_version_and_exports(self):
-        self.assertEqual(cijie.__version__, "2.1.0")
+        self.assertEqual(cijie.__version__, "2.2.0")
         for name in ("STAGE_SPECS_V189", "CUMULATIVE_TARGETS_V189", "STORAGE_POLICY_V189", "PWA_POLICY_V189",
                      "build_course_packs_v189", "build_advanced_packs_v189", "build_course_map_v189",
                      "preset_words_v189", "eligible_preset_words_v189", "build_learning_pack_v189",
@@ -88,7 +88,7 @@ class V189Tests(unittest.TestCase):
 
     def test_state_and_insights(self):
         st = v189.new_learning_state_v189()
-        self.assertEqual((st["schema"], st["version"], st["rev"]), (v189.STATE_SCHEMA_V189, "2.1.0", 0))
+        self.assertEqual((st["schema"], st["version"], st["rev"]), (v189.STATE_SCHEMA_V189, "2.2.0", 0))
         a = v189.record_practice_v189(st, "like", True, mode="dictation", date="2026-12-28")
         self.assertEqual((a["rev"], a["schema"]), (1, v189.STATE_SCHEMA_V189))
         ins = v189.build_learning_insights_v189(a, "2026-12-28")

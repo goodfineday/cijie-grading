@@ -15,8 +15,8 @@ class TestV200Governance(unittest.TestCase):
         cls.vol = cls.pack["curriculum_volume_v200"]
 
     def test_version(self) -> None:
-        self.assertEqual(cijie.__version__, "2.1.0")
-        self.assertEqual(self.pack["version"], "2.1.0")
+        self.assertEqual(cijie.__version__, "2.2.0")
+        self.assertEqual(self.pack["version"], "2.2.0")
 
     def test_six_governance_keys_present(self) -> None:
         for key in (

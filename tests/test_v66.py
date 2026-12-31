@@ -28,10 +28,10 @@ def _rows(p: Path):
 
 class TestV166Data(unittest.TestCase):
     def test_version_and_metadata(self):
-        self.assertEqual(cijie.__version__, "2.1.0")
-        self.assertIn('version = "2.1.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertIn("version: 2.1.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertIn('"version": "2.1.0"', (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertEqual(cijie.__version__, "2.2.0")
+        self.assertIn('version = "2.2.0"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("version: 2.2.0", (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertIn('"version": "2.2.0"', (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
 
     def test_usage_expansion(self):
         usage = _rows(ROOT / "data" / "cijie_usage_notes.tsv")
@@ -234,7 +234,7 @@ class TestV166Reports(unittest.TestCase):
         ):
             self.assertTrue((ROOT / rel).exists(), rel)
         for rel, tokens in {
-            "README.md": ["v2.1 当前版本", "3,145", "4,535", "91", "23,524", "没有真实学生数据"],
+            "README.md": ["v2.2 当前版本", "3,145", "4,535", "91", "23,524", "没有真实学生数据"],
             "docs/UPGRADE_NOTES_v1.66.md": ["1.66.0", "2,335", "3,216", "63", "AI 模拟", "不是真人"],
             "CHANGELOG.md": ["## [1.67.0]", "## [1.66.0]", "2,535", "3,295", "4.994"],
             "dist_data/cijie-1.66.0/NOTICE": ["1.66.0", "8,830"],

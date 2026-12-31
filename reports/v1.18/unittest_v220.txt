@@ -1,0 +1,220 @@
+{
+  "primary_core": {
+    "label": "小学核心（累计约 800）",
+    "target": 800,
+    "selected": 2,
+    "file": "F:\\闪念单词\\outputs\\TMP~1\\tmp2li04jzv\\presets\\primary_core.tsv"
+  }
+}
+{
+  "ok": true,
+  "data_origin": "synthetic_demo",
+  "synthetic": true,
+  "real_evidence": false,
+  "sample": {
+    "n_participants": 60,
+    "n_items": 30,
+    "n_responses": 1800,
+    "n_active_items": 30,
+    "n_active_participants": 60,
+    "dropped_items": [],
+    "sample_adequacy": "insufficient",
+    "thresholds": {
+      "pilot": {
+        "participants": 50,
+        "items": 100,
+        "responses": 1000
+      },
+      "formal": {
+        "participants": 100,
+        "items": 300,
+        "responses": 10000
+      }
+    }
+  },
+  "validity": {
+    "n_matched": 30,
+    "matched_item_ids": [
+      "ancient",
+      "apple",
+      "book",
+      "bridge",
+      "cat",
+      "dog",
+      "efficient",
+      "environment",
+      "evidence",
+      "family",
+      "friend",
+      "garden",
+      "happy",
+      "holiday",
+      "jump",
+      "market",
+      "morning",
+      "necessary",
+      "perspective",
+      "run",
+      "school",
+      "significant",
+      "strategy",
+      "teacher",
+      "technology",
+      "tradition",
+      "travel",
+      "water",
+      "weather",
+      "window"
+    ],
+    "spearman_rasch_vs_cji": 0.8242,
+    "spearman_rasch_vs_cji_ci95": [
+      0.6222,
+      0.9156
+    ],
+    "interpretation": "正相关（强）；相关不等于因果，需结合样本设计与置信区间解读",
+    "spearman_rasch_vs_gai": 0.8003,
+    "spearman_rasch_vs_gai_ci95": [
+      0.5707,
+      0.9037
+    ],
+    "spearman_rasch_vs_zipf": -0.6369,
+    "spearman_rasch_vs_zipf_ci95": [
+      -0.818,
+      -0.3228
+    ]
+  }
+}
+{
+  "ok": false,
+  "data_origin": "real",
+  "synthetic": false,
+  "real_evidence": false,
+  "error": "real cohort requires --attest-real confirmation"
+}
+{
+  "ok": true,
+  "data_origin": "real",
+  "synthetic": false,
+  "real_evidence": false,
+  "sample": {
+    "n_participants": 60,
+    "n_items": 30,
+    "n_responses": 1800,
+    "n_active_items": 30,
+    "n_active_participants": 60,
+    "dropped_items": [],
+    "sample_adequacy": "insufficient",
+    "thresholds": {
+      "pilot": {
+        "participants": 50,
+        "items": 100,
+        "responses": 1000
+      },
+      "formal": {
+        "participants": 100,
+        "items": 300,
+        "responses": 10000
+      }
+    }
+  },
+  "validity": {
+    "n_matched": 30,
+    "matched_item_ids": [
+      "ancient",
+      "apple",
+      "book",
+      "bridge",
+      "cat",
+      "dog",
+      "efficient",
+      "environment",
+      "evidence",
+      "family",
+      "friend",
+      "garden",
+      "happy",
+      "holiday",
+      "jump",
+      "market",
+      "morning",
+      "necessary",
+      "perspective",
+      "run",
+      "school",
+      "significant",
+      "strategy",
+      "teacher",
+      "technology",
+      "tradition",
+      "travel",
+      "water",
+      "weather",
+      "window"
+    ],
+    "spearman_rasch_vs_cji": 0.8242,
+    "spearman_rasch_vs_cji_ci95": [
+      0.6222,
+      0.9156
+    ],
+    "interpretation": "正相关（强）；相关不等于因果，需结合样本设计与置信区间解读",
+    "spearman_rasch_vs_gai": 0.8003,
+    "spearman_rasch_vs_gai_ci95": [
+      0.5707,
+      0.9037
+    ],
+    "spearman_rasch_vs_zipf": -0.6369,
+    "spearman_rasch_vs_zipf_ci95": [
+      -0.818,
+      -0.3228
+    ]
+  }
+}
+{
+  "schema": "cijie-pilot-kit-1.0",
+  "version": "2.2.0",
+  "algorithm_version": "CGF-1.4",
+  "preset": "primary_core",
+  "preset_label": "小学核心（累计约 800）",
+  "participants": 4,
+  "items": 8,
+  "seed": 42,
+  "contains_real_data": false,
+  "note": "空白采集模板，不含真实学生作答；p001... 为占位匿名 ID。",
+  "strata_counts": {
+    "Q1_easy": 3,
+    "Q2_low_mid": 2,
+    "Q3_high_mid": 2,
+    "Q4_hard": 1
+  },
+  "files": {
+    "items": "pilot_items.tsv",
+    "responses_template": "responses_template.csv",
+    "protocol": "pilot_protocol.md",
+    "preregistration": "preregistration_template.md"
+  },
+  "thresholds": {
+    "pilot": {
+      "participants": 50,
+      "items": 100,
+      "responses": 1000
+    },
+    "formal": {
+      "participants": 100,
+      "items": 300,
+      "responses": 10000
+    }
+  },
+  "out_dir": "F:\\闪念单词\\outputs\\TMP~1\\tmp6bajcmg5\\kit"
+}
+matched=3 unknown=0 target=primary_basic coverage=0.6667 need=1
+.....s........................s..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................F:\词汇分级\tests\test_v80.py:296: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\reports\\v1.18\\teacher_review_sheet_v180.csv' mode='r' encoding='utf-8-sig'>
+  tr = list(csv.DictReader((ROOT / "reports/v1.18/teacher_review_sheet_v180.csv").open(encoding="utf-8-sig")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\词汇分级\tests\test_v80.py:301: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\词汇分级\\reports\\v1.18\\pilot_data_template_v180.csv' mode='r' encoding='utf-8-sig'>
+  pilot = list(csv.DictReader((ROOT / "reports/v1.18/pilot_data_template_v180.csv").open(encoding="utf-8-sig")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....................................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 965 tests in 186.294s
+
+OK (skipped=2)
